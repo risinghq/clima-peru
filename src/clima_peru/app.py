@@ -37,8 +37,9 @@ from clima_peru.store import Store
 CitationFormat = Literal["bib", "ris"]
 ExportFormat = Literal["csv", "bib", "ris"]
 
+# Litestar adds the charset to a text type itself.
 MEDIA_TYPES: dict[ExportFormat, str] = {
-    "csv": "text/csv; charset=utf-8",
+    "csv": "text/csv",
     "bib": "application/x-bibtex; charset=utf-8",
     "ris": "application/x-research-info-systems; charset=utf-8",
 }
