@@ -1,0 +1,43 @@
+[project]
+name = "clima-peru"
+version = "0.1.0"
+description = "Search open research on climate change in Peru"
+requires-python = ">=3.13"
+dependencies = [
+  "fastembed>=0.10.0",
+  "httpx2>=2.18.2",
+  "litestar>=2.25.0",
+  "msgspec>=0.23.0",
+  "numpy>=2.3.0",
+  "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+clima = "clima_peru.cli:main"
+
+[dependency-groups]
+dev = ["basedpyright>=1.40.3", "pytest>=9.2.0", "ruff>=0.17.8"]
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B", "I", "UP", "SIM", "RUF"]
+# Spanish and Portuguese text is data here, not a typing slip.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+lines-after-imports = 2
+lines-between-types = 1
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers"
+
+[tool.basedpyright]
+pythonVersion = "3.13"
+typeCheckingMode = "strict"
