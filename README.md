@@ -12,7 +12,7 @@ corpus and start the site:
 mise install
 mise run install
 mise run corpus
-mise run build
+bun run --cwd web build
 mise run serve
 ```
 

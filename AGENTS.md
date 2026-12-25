@@ -4,10 +4,10 @@ Use the pinned tools from `mise.toml`. Run `mise run check` before handing off
 changes. Text on the site is plain Spanish. Code and documentation are English.
 
 Two things live in both halves and must agree: the slugs in
-`api/src/clima_peru/labels.py` with the names in `web/src/labels.ts`, and the
-site paths in `api/src/clima_peru/app.py` with the routes in `web/src/app.tsx`.
-When a corpus rule changes, change `web/src/pages/method.tsx` too, because it
-explains the rules to visitors.
+`src/clima_peru/labels.py` with the names in `web/src/labels.ts`, and the site
+paths in `src/clima_peru/app.py` with the routes in `web/src/app.tsx`. When a
+corpus rule changes, change `web/src/pages/method.tsx` too, because it explains
+the rules to visitors.
 
 Do not copy texts from the IGP observatory that inspired this site. They are
 signed work with no licence to reuse. See [docs/readme.md](docs/readme.md) for

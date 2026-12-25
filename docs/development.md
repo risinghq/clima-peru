@@ -10,18 +10,22 @@ mise run check
 
 ## Work on the site
 
-Build the site once with `mise run build`, since the API needs its files to
-start. Then run the API and the Vite server in two terminals:
+The API needs the built site to start, so build it once:
+
+```sh
+bun run --cwd web build
+```
+
+Then run the API and the Vite server in two terminals:
 
 ```sh
 mise run serve
 bun run --cwd web dev
 ```
 
-Vite sends `/api` to `http://localhost:8000`. Set `CLIMA_API` to use another
-address.
+Vite sends `/api` to `http://localhost:8000`.
 
-The API reads two variables. Paths are relative to `api`:
+The API reads two variables:
 
 | Variable       | Meaning                                | Default              |
 | -------------- | -------------------------------------- | -------------------- |
@@ -30,10 +34,10 @@ The API reads two variables. Paths are relative to `api`:
 
 ## Change a label
 
-The patterns are in [`labels.py`](../api/src/clima_peru/labels.py) and the
-Spanish names in [`labels.ts`](../web/src/labels.ts). After a change, run
-`uv run clima build` in `api`. It reuses the downloaded records and the vectors
-of the texts it has seen.
+The patterns are in [`labels.py`](../src/clima_peru/labels.py) and the Spanish
+names in [`labels.ts`](../web/src/labels.ts). After a change, run
+`uv run clima build`. It reuses the downloaded records and the vectors of the
+texts it has seen.
 
 ## Redraw the map
 

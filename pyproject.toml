@@ -19,7 +19,7 @@ clima = "clima_peru.cli:main"
 dev = ["basedpyright>=1.40.3", "pytest>=9.2.0", "ruff>=0.17.8"]
 
 [build-system]
-requires = ["uv_build>=0.13.15,<0.14"]
+requires = ["uv_build>=0.13.15,<0.15"]
 build-backend = "uv_build"
 
 [tool.ruff]
@@ -41,3 +41,4 @@ addopts = "--strict-markers"
 [tool.basedpyright]
 pythonVersion = "3.13"
 typeCheckingMode = "strict"
+include = ["src", "tests"]

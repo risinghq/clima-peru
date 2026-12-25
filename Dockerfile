@@ -5,12 +5,12 @@ RUN bun install --frozen-lockfile
 COPY web ./
 RUN bun run build
 
-FROM ghcr.io/astral-sh/uv:0.13.15-python3.13-trixie-slim AS api
+FROM ghcr.io/astral-sh/uv:0.14.0-python3.13-trixie-slim AS api
 WORKDIR /app
 ENV UV_COMPILE_BYTECODE=1 FASTEMBED_CACHE_PATH=/models PATH="/app/.venv/bin:$PATH"
-COPY api/pyproject.toml api/uv.lock ./
+COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-dev --no-install-project
-COPY api/src src
+COPY src src
 RUN uv sync --locked --no-dev
 
 # A new value of CORPUS_MONTH downloads the studies again. The cache keeps the

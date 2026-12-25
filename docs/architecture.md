@@ -14,7 +14,7 @@ state of its own, so a new corpus needs a restart and no migration.
 
 ## Build the corpus
 
-These modules are in `api/src/clima_peru`.
+These modules are in `src/clima_peru`.
 
 | Module            | Job                                                        |
 | ----------------- | ---------------------------------------------------------- |
