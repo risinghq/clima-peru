@@ -1,11 +1,17 @@
-/* The palette of the drawing: a vermilion sky, an ink earth, bone for snow and
-   paper, and the teal of the sea. section/draw.ts uses the same colours. */
+/* The palette of the drawing: a vermilion sky, the yellow of the sun, an ink earth,
+   bone for snow and paper, and the teal of the sea. section/draw.ts uses the same
+   colours. The sky has five: from dusk at the top to its low end by the sun. */
 @layer rising-brand {
   :root,
   [data-context] {
     color-scheme: light;
 
+    --dusk: #35090f;
+    --ember: #982a10;
+    --sky-high: #bf390f;
     --sky: #ec5323;
+    --sky-low: #f58849;
+    --sun: #ffb45e;
     --ink: #260c0f;
     --bone: #f8ecd6;
     --water: #167772;
@@ -21,6 +27,9 @@
     --tracking-tight: -0.02em;
     --display-page: clamp(2.375rem, 4.6vw, 4rem);
     --display-section: clamp(1.875rem, 3vw, 2.625rem);
+    --display-paper: clamp(1.625rem, 2.7vw, 2.375rem);
+    --display-long: clamp(1.25rem, 1.9vw, 1.625rem);
+    --display-finding: clamp(1.5rem, 2.1vw, 1.875rem);
     --display-small: 1.5rem;
     --radius-scale: 0;
 
@@ -48,6 +57,20 @@
     --border: oklch(0.5 0.16 35);
     --border-strong: oklch(0.42 0.13 32);
     --accent: var(--ink);
+    background: var(--surface);
+    color: var(--fg);
+  }
+
+  [data-ground="dusk"] {
+    --surface: var(--dusk);
+    --surface-hover: rgb(248 236 214 / 0.12);
+    --fg: var(--bone);
+    --fg-muted: oklch(0.88 0.035 70);
+    --accent: var(--sun);
+    --accent-fill: var(--bone);
+    --accent-fill-hover: #fff;
+    --on-accent: var(--ink);
+    --focus: var(--bone);
     background: var(--surface);
     color: var(--fg);
   }
@@ -92,4 +115,11 @@
     line-height: 1.08;
     text-wrap: balance;
   }
+}
+
+/* Outside the brand layer, because the base layer of the package comes after it
+   and sets its own selection. */
+::selection {
+  background: var(--sun);
+  color: var(--ink);
 }

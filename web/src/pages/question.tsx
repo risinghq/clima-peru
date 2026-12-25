@@ -1,15 +1,18 @@
 import "./question.css";
 import { Skeleton } from "@risinghq/ui/solid/elements";
 import { useParams } from "@solidjs/router";
-import { createMemo, Errored, For, Loading } from "solid-js";
+import { createMemo, Errored, For, Loading, Show } from "solid-js";
 
-import { readQuestion, type AnswerDetail } from "../api.ts";
+import { readQuestion, type AnswerDetail, type QuestionLink } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { Quote } from "../findings/quote.tsx";
 import { citation, longDate } from "../format.ts";
 import { Unavailable } from "../layout/failure.tsx";
+import { PageHero } from "../layout/page-hero.tsx";
 import { usePageTitle } from "../page-title.ts";
+import { QuestionList } from "../questions/question-list.tsx";
 import { Citations, Statements } from "../questions/statements.tsx";
+import { themeNamed, type Theme } from "../questions/themes.ts";
 
 /** The findings in the order the answer first cites them. */
 function citedIn({ answer }: AnswerDetail) {
@@ -35,28 +38,42 @@ function asText(detail: AnswerDetail) {
 
 function Proofs(props: { detail: AnswerDetail; cited: string[] }) {
   return (
-    <section class="proofs">
-      <h2>Lo que dicen los estudios</h2>
-      <ol>
-        <For each={props.cited}>
-          {(id, place) => {
-            const card = () => props.detail.findings[id]!;
-            return (
-              <li id={id}>
-                <p class="proof-message">
-                  <span>{place() + 1}</span>
-                  {card().finding.message}
-                </p>
-                <Quote text={card().finding.quote}>
-                  <a href={`/estudios/${card().study_id}#${id}`}>{card().title}</a>.{" "}
-                  {card().authors}, {card().year}.
-                </Quote>
-              </li>
-            );
-          }}
-        </For>
-      </ol>
+    <section class="proofs" data-ground="water">
+      <div class="page">
+        <h2>Lo que dicen los estudios</h2>
+        <ol>
+          <For each={props.cited}>
+            {(id, place) => {
+              const card = () => props.detail.findings[id]!;
+              return (
+                <li id={id}>
+                  <p class="proof-message">
+                    <span>{place() + 1}</span>
+                    {card().finding.message}
+                  </p>
+                  <Quote text={card().finding.quote}>
+                    <a href={`/estudios/${card().study_id}#${id}`}>{card().title}</a>.{" "}
+                    {card().authors}, {card().year}.
+                  </Quote>
+                </li>
+              );
+            }}
+          </For>
+        </ol>
+      </div>
     </section>
+  );
+}
+
+/** Where to go on: what else people ask about the same thing. */
+function Related(props: { theme: Theme; questions: QuestionLink[] }) {
+  return (
+    <Show when={props.questions.length}>
+      <section class="page question-related">
+        <h2>{props.theme.name}</h2>
+        <QuestionList questions={props.questions} />
+      </section>
+    </Show>
   );
 }
 
@@ -66,18 +83,16 @@ function Answered(props: { detail: AnswerDetail }) {
   const answer = () => props.detail.answer;
   const cited = createMemo(() => citedIn(props.detail));
   const numberOf = (id: string) => cited().indexOf(id) + 1;
+  const theme = () => themeNamed(props.detail.theme)!;
 
   return (
     <article>
-      <header class="question-head" data-ground="sky">
-        <div class="page">
-          <h1>{answer().question}</h1>
-          <p>
-            {answer().short.text}
-            <Citations findings={answer().short.findings} numberOf={numberOf} />
-          </p>
-        </div>
-      </header>
+      <PageHero title={answer().question} place={theme().place}>
+        <p>
+          {answer().short.text}
+          <Citations findings={answer().short.findings} numberOf={numberOf} />
+        </p>
+      </PageHero>
 
       <div class="page question-body">
         <Statements title="Lo que se sabe" items={answer().known} numberOf={numberOf} />
@@ -91,8 +106,9 @@ function Answered(props: { detail: AnswerDetail }) {
             <a href="/metodo">Cómo se comprueba</a>
           </span>
         </div>
-        <Proofs detail={props.detail} cited={cited()} />
       </div>
+      <Proofs detail={props.detail} cited={cited()} />
+      <Related theme={theme()} questions={props.detail.related} />
     </article>
   );
 }

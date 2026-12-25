@@ -14,13 +14,14 @@
     pointer-events: none;
   }
 
+  /* The two colours of the sky and the land. */
   & [data-chosen] path {
-    fill: var(--ink);
+    fill: var(--sky);
   }
 
   /* The small regions of the coast are all dots, so the dots change too. */
   & [data-chosen] circle {
-    fill: #ffb45e;
+    fill: var(--ink);
   }
 
   & a:focus {

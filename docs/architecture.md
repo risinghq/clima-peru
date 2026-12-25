@@ -78,8 +78,8 @@ gets the site's own not-found screen with status 404.
 `web` is a Solid 2 app built with Vite and `@risinghq/ui`. The folders of
 `web/src` follow the parts of the screen: `layout`, `section` (the drawing of
 the country), `map`, `search`, `findings`, `questions`, `evidence` (how much was
-studied, and what is open), `reuse` (the downloads) and `pages`. `api.ts` holds
-every request and its types. `search/query.ts` reads and writes the search in
-the address, so a link reproduces a search.
+studied, and what is open) and `pages`. `api.ts` holds every request and its
+types. `search/query.ts` reads and writes the search in the address, so a link
+reproduces a search. `brand.css` holds the palette and the type sizes.
 
 The API returns slugs such as `el-nino`. `labels.ts` gives them Spanish names.

@@ -52,8 +52,14 @@ bun src/section/draw.ts
 
 It writes the whole drawing to `section.svg`, which the themes crop. It also
 writes the layers of the moving scene to `scene/`: what stands behind the land,
-the land, and one file for each part that moves. `scene.tsx` stacks the layers
-and `scene.css` moves them. A visitor who asks for less motion sees them still.
+the land, and one file for each part that moves. `country.tsx` stacks the layers
+and `country.css` moves them. A visitor who asks for less motion sees them
+still.
+
+Two components show the country. `Scene` shows all of it, with its seven zones.
+`Stage` shows one place, at the foot of a page's title. `places.ts` says where
+each place is in the drawing. When you move a part of the drawing, check its
+place there too.
 
 ## Redraw the map
 

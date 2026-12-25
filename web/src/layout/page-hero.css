@@ -1,0 +1,71 @@
+/* The sky after sunset: dark over the words, and still burning behind the land. */
+.page-hero {
+  --stage-height: clamp(10rem, 19vw, 19rem);
+
+  overflow: clip;
+  background: linear-gradient(var(--dusk), var(--ember));
+
+  &[data-staged] {
+    background: linear-gradient(
+      var(--dusk),
+      var(--ember) calc(100% - var(--stage-height)),
+      var(--sky) calc(100% - var(--stage-height) * 0.5),
+      var(--sky-low)
+    );
+  }
+}
+
+.page-hero-words {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: start;
+  gap: var(--space-5);
+  max-width: 48rem;
+  padding-block: var(--space-8) var(--space-12);
+
+  & > h1 {
+    font-size: var(--display-page);
+    overflow-wrap: anywhere;
+    /* A title may choose its own line break. */
+    white-space: pre-line;
+  }
+
+  & > p {
+    max-width: 38rem;
+    font-size: var(--text-xl);
+    line-height: 1.4;
+  }
+}
+
+.page-hero[data-paper] .page-hero-words {
+  & > h1 {
+    font-size: var(--display-paper);
+    line-height: 1.18;
+  }
+
+  & > p {
+    max-width: 42rem;
+    font-size: var(--text-lg);
+    line-height: 1.45;
+  }
+}
+
+.page-hero[data-long-title] .page-hero-words > h1 {
+  max-width: 42rem;
+  font-size: var(--display-long);
+  line-height: 1.25;
+}
+
+/* Where the drawing fills the width, its peaks stand under the words. */
+@media (width < 64rem) {
+  .page-hero[data-staged] .page-hero-words {
+    padding-bottom: var(--space-16);
+  }
+}
+
+@media print {
+  .page-hero .stage {
+    display: none;
+  }
+}

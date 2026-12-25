@@ -1,7 +1,8 @@
 import "./quote.css";
 import { For, type ParentProps } from "solid-js";
 
-const NUMBER = /(\d+(?:[.,\u00a0 ]\d+)*(?:\s?%)?)/;
+// Not the digit of a name or a unit, as in CO2 and m3.
+const NUMBER = /((?<![\p{L}\d])\d+(?:[.,\u00a0 ]\d+)*(?:\s?%)?)/u;
 
 // `split` keeps what it captures, so every second part is a number.
 const partsOf = (text: string) => text.split(NUMBER);

@@ -1,0 +1,38 @@
+/* A window on the drawing. Its height sets the scale, so a phone sees the same place
+   with less around it. What rises above the window still shows. */
+.stage {
+  --unit: calc(var(--stage-height) / var(--place-height));
+
+  position: relative;
+  height: var(--stage-height);
+  container-type: inline-size;
+
+  & > .country {
+    position: absolute;
+    top: calc(var(--place-top) * var(--unit) * -1);
+    /* The place in the middle, or as near as the ends of the drawing let it. */
+    left: clamp(100cqw - 1440 * var(--unit), 50cqw - var(--place-x) * var(--unit), 0px);
+    width: calc(1440 * var(--unit));
+  }
+
+  /* The birds would fly behind the words, and the full glow would wash them out. */
+  & [data-part="flock"],
+  & [data-part="condor"] {
+    display: none;
+  }
+
+  & .country-glow {
+    width: 26%;
+  }
+}
+
+.stage[data-from-north] {
+  & > .country {
+    scale: -1 1;
+  }
+
+  & [data-part^="rain"],
+  & [data-part="storm-cloud"] {
+    display: none;
+  }
+}

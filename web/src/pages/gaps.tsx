@@ -8,6 +8,7 @@ import { OpenPoints } from "../evidence/open-points.tsx";
 import { count } from "../format.ts";
 import { REGIONS, TOPICS } from "../labels.ts";
 import { Failure } from "../layout/failure.tsx";
+import { PageHero } from "../layout/page-hero.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { THEMES } from "../questions/themes.ts";
 
@@ -66,13 +67,15 @@ export function GapsPage() {
   const evidence = createMemo(() => readEvidence());
 
   return (
-    <div class="page gaps">
-      <h1>Lo que falta investigar</h1>
-      <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
-        <Loading fallback={<Skeleton style={{ height: "60rem" }} />}>
-          <Gaps evidence={evidence()} />
-        </Loading>
-      </Errored>
-    </div>
+    <>
+      <PageHero title="Lo que falta investigar" />
+      <div class="page gaps">
+        <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
+          <Loading fallback={<Skeleton style={{ height: "60rem" }} />}>
+            <Gaps evidence={evidence()} />
+          </Loading>
+        </Errored>
+      </div>
+    </>
   );
 }

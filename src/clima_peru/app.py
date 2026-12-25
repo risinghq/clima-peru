@@ -73,6 +73,7 @@ SITE_PATHS = [
     "/preguntas/{slug:str}",
     "/estudios/{study_id:str}",
     "/vacios",
+    "/datos",
     "/metodo",
 ]
 
@@ -135,6 +136,9 @@ class AnswerDetail(msgspec.Struct, frozen=True):
     answer: Answer
     # Every finding the answer cites, by its id.
     findings: dict[str, FindingCard]
+    theme: str
+    # The other questions of its theme.
+    related: list[QuestionLink]
 
 
 class Overview(msgspec.Struct, frozen=True):
@@ -300,6 +304,12 @@ def read_question(library: NamedDependency[Library], slug: FromPath[str]) -> Ans
     return AnswerDetail(
         answer=answer,
         findings={each: _card(library, library.findings[each]) for each in sorted(cited)},
+        theme=THEME_OF[slug],
+        related=[
+            _question_link(library, each)
+            for each in _answers_by_theme(library)
+            if each is not answer and THEME_OF[each.slug] == THEME_OF[slug]
+        ],
     )
 
 

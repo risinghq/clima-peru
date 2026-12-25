@@ -1,6 +1,6 @@
 // Draws Peru as one cut from the sea to the jungle: `bun src/section/draw.ts`.
 // Each file in drawing/ holds one part of the country. It writes the drawing whole,
-// in section.svg, and in layers for scene.tsx, in scene/: what stands behind the
+// in section.svg, and in layers for country.tsx, in scene/: what stands behind the
 // land, the land, and one small file for each part that moves.
 
 import { writeFile } from "node:fs/promises";
@@ -75,7 +75,7 @@ const layers: Record<string, { box: Box; marks: Marks }> = {
     box: page,
     marks: [...country, ...upwelling, ...coastLife, ...highLife, ...cloudForest, ...rainforest],
   },
-  // The glow around the disc is a gradient of scene.css.
+  // The glow around the disc is a gradient of country.css.
   sun: { box: [14, 168, 156, 156], marks: sun.slice(1) },
   fog: { box: [SHORE - 48, SEA_LEVEL - 68, 180, 36], marks: fog },
   "storm-cloud": { box: [1250, 58, 190, 46], marks: storm.cloud },

@@ -99,6 +99,9 @@ export type AnswerDetail = {
     date: string;
   };
   findings: Record<string, FindingCard>;
+  theme: string;
+  /** The other questions of its theme. */
+  related: QuestionLink[];
 };
 
 export type Overview = {

@@ -3,7 +3,7 @@
   max-width: 14rem;
 
   & path {
-    fill: var(--neutral-5);
+    fill: color-mix(in oklch, var(--bone), var(--sky-low) 22%);
     stroke: var(--surface);
     stroke-width: 4;
 

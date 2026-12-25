@@ -5,7 +5,9 @@ import { createMemo, Errored, For, Loading } from "solid-js";
 import { readOverview, type QuestionLink } from "../api.ts";
 import { Failure } from "../layout/failure.tsx";
 import { useHashScroll } from "../layout/hash-scroll.ts";
+import { PageHero } from "../layout/page-hero.tsx";
 import { usePageTitle } from "../page-title.ts";
+import { QuestionList } from "../questions/question-list.tsx";
 import { ThemePicture } from "../questions/theme-picture.tsx";
 import { THEMES } from "../questions/themes.ts";
 
@@ -20,18 +22,7 @@ function Themes(props: { questions: QuestionLink[] }) {
             <ThemePicture theme={theme} ratio={1.6} />
             <h2>{theme.name}</h2>
           </div>
-          <ul>
-            <For each={props.questions.filter((each) => each.theme === theme.slug)}>
-              {(each) => (
-                <li>
-                  <a href={`/preguntas/${each.slug}`}>
-                    <strong>{each.question}</strong>
-                    <span>{each.short}</span>
-                  </a>
-                </li>
-              )}
-            </For>
-          </ul>
+          <QuestionList questions={props.questions.filter((each) => each.theme === theme.slug)} />
         </section>
       )}
     </For>
@@ -43,13 +34,15 @@ export function QuestionsPage() {
   const overview = createMemo(() => readOverview());
 
   return (
-    <div class="page questions-index">
-      <h1>Preguntas que la gente se hace</h1>
-      <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
-        <Loading fallback={<Skeleton style={{ height: "40rem" }} />}>
-          <Themes questions={overview().questions} />
-        </Loading>
-      </Errored>
-    </div>
+    <>
+      <PageHero title="Preguntas que la gente se hace" />
+      <div class="page questions-index">
+        <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
+          <Loading fallback={<Skeleton style={{ height: "40rem" }} />}>
+            <Themes questions={overview().questions} />
+          </Loading>
+        </Errored>
+      </div>
+    </>
   );
 }

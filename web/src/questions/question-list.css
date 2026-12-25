@@ -1,0 +1,27 @@
+.question-list {
+  max-width: 44rem;
+
+  & a {
+    display: grid;
+    gap: var(--space-2);
+    padding-bottom: var(--space-6);
+    color: inherit;
+    text-decoration: none;
+
+    &:hover strong {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.18em;
+    }
+  }
+
+  & strong {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  & span {
+    line-height: 1.5;
+  }
+}

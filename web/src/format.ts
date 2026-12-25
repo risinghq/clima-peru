@@ -15,6 +15,14 @@ export const sentences = (parts: (string | null | undefined)[]) =>
     .map((part) => `${part!.charAt(0).toUpperCase()}${part!.slice(1)}.`)
     .join(" ");
 
+const SHOWN_NAMES = 6;
+
+/** The first names of a list, and how many are left out. */
+export function shortList(names: string[]) {
+  const others = names.length - SHOWN_NAMES;
+  return names.slice(0, SHOWN_NAMES).join(", ") + (others > 0 ? ` y ${others} más` : "");
+}
+
 const date = new Intl.DateTimeFormat("es-PE", { dateStyle: "long", timeZone: "UTC" });
 
 /** `2026-12-25` as «25 de diciembre de 2026». */

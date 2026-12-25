@@ -111,6 +111,8 @@ def test_an_answer_comes_with_every_finding_it_cites(client: Client) -> None:
 
     assert body["answer"]["short"]["findings"] == [GLACIER_ID, POTATO_ID]
     assert set(body["findings"]) == {GLACIER_ID, POTATO_ID}
+    # The only question of the collection is not related to itself.
+    assert (body["theme"], body["related"]) == ("agua", [])
 
 
 @pytest.mark.parametrize("address", ["studies/W999", "questions/nada"])
@@ -149,7 +151,8 @@ def test_the_evidence_counts_topics_by_region_and_names_what_is_missing(client: 
 
 
 def test_site_addresses_open_the_page_and_others_do_not(client: Client) -> None:
-    for address in ("/", "/hallazgos", "/preguntas/agua", "/estudios/W1", "/vacios", "/metodo"):
+    pages = ("/", "/hallazgos", "/preguntas/agua", "/estudios/W1", "/vacios", "/datos", "/metodo")
+    for address in pages:
         assert "Clima Perú" in client.get(address).text
 
     assert client.get("/nada").status_code == 404

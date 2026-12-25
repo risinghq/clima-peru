@@ -1,112 +1,127 @@
 import "./method.css";
+import { createMemo, Errored, For, Loading } from "solid-js";
+
+import { readOverview, type Overview } from "../api.ts";
+import { count, findings, studies } from "../format.ts";
+import { PageHero } from "../layout/page-hero.tsx";
 import { usePageTitle } from "../page-title.ts";
-import { DataTools } from "../reuse/data-tools.tsx";
+import { PLACES } from "../section/places.ts";
+import { CheckedExample } from "./checked-example.tsx";
+
+const LIMITS = [
+  {
+    name: "Nadie revisó cada hallazgo",
+    about: "Las comprobaciones atrapan muchos errores, no todos.",
+  },
+  {
+    name: "Un hallazgo no es todo el estudio",
+    about: "Cuenta una parte. Antes de citarlo, lee el original.",
+  },
+  {
+    name: "Un estudio no cierra el tema",
+    about: "Otro puede encontrar algo distinto, con otros datos o en otro lugar.",
+  },
+  {
+    name: "Faltan estudios",
+    about: "No están los hechos solo desde otros países ni los que OpenAlex no registra.",
+  },
+  {
+    name: "Más hallazgos no es más cambio",
+    about: "Una región con muchos hallazgos se investigó más. Su clima no cambia más por eso.",
+  },
+  {
+    name: "A veces solo leímos el resumen",
+    about: "Pasa cuando el texto completo no es abierto. La página del estudio lo dice.",
+  },
+];
+
+/** What was read so far, in one sentence. */
+function Read(props: { overview: Overview }) {
+  return (
+    <>
+      Un modelo de inteligencia artificial leyó {studies(props.overview.studies)},{" "}
+      {count(props.overview.full_texts)} de ellos completos, y escribió{" "}
+      {findings(props.overview.findings)}. Cada uno lleva la frase que lo prueba.
+    </>
+  );
+}
+
+const READING =
+  "Un modelo de inteligencia artificial lee los estudios y escribe lo que encontraron.";
+
+function Limits() {
+  return (
+    <section class="page method-limits">
+      <h2>Lo que puede fallar</h2>
+      <ul>
+        <For each={LIMITS}>
+          {(limit) => (
+            <li>
+              <h3>{limit.name}</h3>
+              <p>{limit.about}</p>
+            </li>
+          )}
+        </For>
+      </ul>
+    </section>
+  );
+}
 
 export function MethodPage() {
   usePageTitle(() => "Cómo se hizo");
+  const overview = createMemo(() => readOverview());
 
   return (
-    <article class="page method">
-      <h1>
-        Una máquina lee.
-        <br />
-        Tú puedes comprobarlo.
-      </h1>
+    <article>
+      <PageHero title={"Una máquina lee.\nTú puedes comprobarlo."} place={PLACES.puna}>
+        <p>
+          <Errored fallback={READING}>
+            <Loading fallback={READING}>
+              <Read overview={overview()} />
+            </Loading>
+          </Errored>
+        </p>
+      </PageHero>
 
-      <section>
-        <h2>De dónde salen los estudios</h2>
-        <div>
+      <CheckedExample />
+      <Limits />
+
+      <div class="page method-notes">
+        <section>
+          <h2>De dónde salen los estudios</h2>
           <p>
             De <a href="https://openalex.org">OpenAlex</a>, un catálogo abierto de la investigación
             mundial. Entran los trabajos que tratan del clima, nombran al Perú y tienen al menos un
-            autor de una institución peruana. Quedan fuera los retractados, las bases de datos y los
-            boletines.
+            autor de una institución peruana. Quedan fuera los retractados.
           </p>
+        </section>
+        <section>
+          <h2>Cómo se responde una pregunta</h2>
           <p>
-            Cuando el texto completo es abierto, leemos el texto completo. Cuando no lo es, leemos
-            solo el resumen, y la página del estudio lo dice.
+            Nosotros elegimos las preguntas. Un modelo las responde solo con los hallazgos
+            publicados y pone al lado de cada frase los que la sostienen. Otro modelo revisa cada
+            frase, y lo que no se sostiene se quita.
           </p>
-        </div>
-      </section>
-
-      <section>
-        <h2>Cómo se escribe un hallazgo</h2>
-        <div>
+        </section>
+        <section>
+          <h2>Cómo corregir un error</h2>
           <p>
-            Un modelo de inteligencia artificial lee el estudio y escribe lo que encontró en español
-            sencillo. Con cada hallazgo entrega la frase del estudio que lo prueba. Después vienen
-            tres comprobaciones:
+            Si algo está mal,{" "}
+            <a href="https://github.com/risinghq/clima-peru/issues">avísanos en GitHub</a>. Cada
+            lectura es un archivo público, y ahí queda qué se corrigió y cuándo. También puedes{" "}
+            <a href="/datos">descargar los datos</a>.
           </p>
-          <ul>
-            <li>Un programa busca la frase en el texto. Tiene que estar tal cual.</li>
-            <li>
-              El programa revisa que cada número del hallazgo aparezca en esa frase. Solo las fechas
-              pueden venir de otra parte del estudio.
-            </li>
-            <li>Otro modelo compara la frase con el hallazgo y dice si significan lo mismo.</li>
-          </ul>
-          <p>El hallazgo que falla una de ellas no se publica.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>Cómo se responde una pregunta</h2>
-        <div>
+        </section>
+        <section>
+          <h2>De dónde viene la idea</h2>
           <p>
-            Nosotros elegimos las preguntas. Un modelo las responde usando solo los hallazgos
-            publicados, y pone al lado de cada frase los que la sostienen. Otro modelo revisa cada
-            frase contra esas pruebas. Lo que no se sostiene se quita.
+            De <a href="https://cienciaclimatica.igp.gob.pe/">Ciencia Climática</a>, del Instituto
+            Geofísico del Perú, donde especialistas escriben y firman sus interpretaciones. Si
+            buscas la lectura de un experto, ve allí. Este proyecto no tiene relación con el IGP ni
+            copia sus textos.
           </p>
-          <p>
-            La respuesta también dice en qué no coinciden los estudios y qué falta saber. Una
-            respuesta no conoce los estudios que no están aquí.
-          </p>
-        </div>
-      </section>
-
-      <section>
-        <h2>Lo que puede fallar</h2>
-        <div>
-          <ul>
-            <li>
-              Ninguna persona revisó cada hallazgo. Las comprobaciones atrapan muchos errores, no
-              todos.
-            </li>
-            <li>Un hallazgo cuenta una parte del estudio. Antes de citarlo, lee el original.</li>
-            <li>Que un estudio diga algo no quiere decir que esté demostrado para siempre.</li>
-            <li>
-              Faltan los estudios hechos solo desde otros países y los que OpenAlex no registra.
-            </li>
-            <li>
-              Más hallazgos en una región quiere decir que se investigó más, no que su clima cambie
-              más.
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="datos">
-        <h2>Usar los datos</h2>
-        <DataTools />
-      </section>
-
-      <section>
-        <h2>Corregir y saber más</h2>
-        <div>
-          <p>
-            Cada lectura es un archivo público en{" "}
-            <a href="https://github.com/risinghq/clima-peru">GitHub</a>. Si algo está mal,{" "}
-            <a href="https://github.com/risinghq/clima-peru/issues">avísanos</a> o propón el cambio.
-            Queda a la vista qué se corrigió y cuándo.
-          </p>
-          <p>
-            La idea viene de <a href="https://cienciaclimatica.igp.gob.pe/">Ciencia Climática</a>,
-            del Instituto Geofísico del Perú, donde especialistas escriben y firman sus
-            interpretaciones. Si buscas la lectura de un experto, ve allí. Este proyecto no tiene
-            relación con el IGP ni copia sus textos.
-          </p>
-        </div>
-      </section>
+        </section>
+      </div>
     </article>
   );
 }

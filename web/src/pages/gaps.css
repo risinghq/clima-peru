@@ -1,10 +1,5 @@
 .gaps {
-  padding-block: var(--space-12) var(--space-24);
-
-  & h1 {
-    margin-bottom: var(--space-10);
-    font-size: var(--display-page);
-  }
+  padding-block: var(--space-6) var(--space-24);
 }
 
 .gaps-section {
@@ -12,7 +7,10 @@
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-8);
   padding-block: var(--space-8) var(--space-16);
-  border-top: 2px solid var(--ink);
+
+  & + & {
+    border-top: 2px solid var(--ink);
+  }
 
   & h2 {
     font-size: var(--display-section);
