@@ -14,11 +14,15 @@ class FindingRecord(msgspec.Struct, frozen=True):
 
     id: str
     study_id: str
+    year: int
+    # The kind of publication, as the study names it.
+    publication: str
     finding: CheckedFinding
 
 
 def records_of(reading: Reading) -> list[FindingRecord]:
     """The findings of a reading. The id comes from the quote, so a corrected text keeps it."""
+    study = reading.study
     seen: Counter[str] = Counter()
     records: list[FindingRecord] = []
 
@@ -27,7 +31,7 @@ def records_of(reading: Reading) -> list[FindingRecord]:
         seen[key] += 1
         repeat = f"-{seen[key]}" if seen[key] > 1 else ""
         records.append(
-            FindingRecord(f"{reading.study.id}-{key}{repeat}", reading.study.id, finding)
+            FindingRecord(f"{study.id}-{key}{repeat}", study.id, study.year, study.kind, finding)
         )
 
     return records

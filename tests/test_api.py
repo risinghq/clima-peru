@@ -1,3 +1,6 @@
+import csv
+import io
+
 import pytest
 
 from litestar import Litestar
@@ -48,6 +51,7 @@ def test_a_question_with_no_answer_is_empty_not_an_error(client: Client, questio
 def test_values_of_one_facet_widen_and_facets_narrow(client: Client) -> None:
     assert studies(client, "?zone=costa&zone=nieve") == ["W1", "W2"]
     assert studies(client, "?topic=agua&kind=proyectado") == ["W3"]
+    assert studies(client, "?publication=article&since=2020&until=2021") == ["W3"]
 
 
 def test_a_facet_counts_what_choosing_another_value_would_show(client: Client) -> None:
@@ -57,7 +61,28 @@ def test_a_facet_counts_what_choosing_another_value_would_show(client: Client) -
     assert facets["regions"] == {"piura": 1}
 
 
-@pytest.mark.parametrize("address", ["?page=0", "?sort=random"])
+def test_a_search_downloads_whole_as_a_table(client: Client) -> None:
+    response = client.get("/api/findings/export?topic=agua")
+    rows = list(csv.DictReader(io.StringIO(response.text.removeprefix("\ufeff"))))
+
+    assert response.headers["content-disposition"] == 'attachment; filename="clima-peru.csv"'
+    assert [each["id"] for each in rows] == [GLACIER_ID, POTATO_ID]
+    assert rows[1]["cifra"] == "20 %"
+
+
+def test_a_study_is_cited_once_in_each_format(client: Client) -> None:
+    whole = client.get("/api/findings/export?format=ris&zone=puna&zone=valles").text
+    one = client.get("/api/studies/W3/cite?format=bib").text
+
+    assert whole.count("TY  - JOUR") == 1
+    assert "AU  - Ana Quispe\n" in whole
+    assert one.startswith("@article{quispe2021W3,")
+    assert "title = {{Potato yields in a warmer Puno}}" in one
+
+
+@pytest.mark.parametrize(
+    "address", ["?page=0", "?sort=random", "/export?format=pdf", "?since=ayer"]
+)
 def test_a_wrong_value_is_refused(client: Client, address: str) -> None:
     assert client.get(f"/api/findings{address}").status_code == 400
 
@@ -76,12 +101,12 @@ def test_a_study_comes_with_its_findings_limits_and_the_answers_that_cite_it(
     assert body["study"]["authors"] == [{"name": "Ana Quispe", "institutions": ["INAIGEM"]}]
     assert body["limits"] == "No midieron el espesor del hielo."
     assert [each["id"] for each in body["findings"]] == [GLACIER_ID]
-    assert [each["slug"] for each in body["findings"][0]["questions"]] == ["agua"]
+    assert [each["slug"] for each in body["findings"][0]["questions"]] == ["agua-de-los-glaciares"]
     assert {each["id"] for each in body["related"]} == {DENGUE_ID, POTATO_ID}
 
 
 def test_an_answer_comes_with_every_finding_it_cites(client: Client) -> None:
-    body = client.get("/api/questions/agua").json()
+    body = client.get("/api/questions/agua-de-los-glaciares").json()
 
     assert body["answer"]["short"]["findings"] == [GLACIER_ID, POTATO_ID]
     assert set(body["findings"]) == {GLACIER_ID, POTATO_ID}
@@ -106,8 +131,18 @@ def test_the_overview_shows_what_there_is_in_each_zone(client: Client) -> None:
     assert (zones["nieve"]["total"], zones["nieve"]["findings"]) == (1, [])
 
 
+def test_the_evidence_counts_topics_by_region_and_names_what_is_missing(client: Client) -> None:
+    body = client.get("/api/evidence").json()
+
+    assert body["regions"]["puno"] == {"agricultura": 1, "agua": 1}
+    assert body["topics"]["agua"] == 2
+    assert [(each["theme"], each["text"]) for each in body["missing"]] == [
+        ("agua", "Nadie midió el espesor del hielo.")
+    ]
+
+
 def test_site_addresses_open_the_page_and_others_do_not(client: Client) -> None:
-    for address in ("/", "/hallazgos", "/preguntas/agua", "/estudios/W1", "/metodo"):
+    for address in ("/", "/hallazgos", "/preguntas/agua", "/estudios/W1", "/vacios", "/metodo"):
         assert "Clima Perú" in client.get(address).text
 
     assert client.get("/nada").status_code == 404

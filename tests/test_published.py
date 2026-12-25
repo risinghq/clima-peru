@@ -3,6 +3,8 @@
 from pathlib import Path
 
 from clima_peru.answering.proof import fault
+from clima_peru.answering.questions import QUESTIONS
+from clima_peru.answering.themes import THEMES
 from clima_peru.answering.write import load_answers
 from clima_peru.finding_record import records_of
 from clima_peru.labels import REGIONS, TOPICS
@@ -17,6 +19,12 @@ def test_every_finding_has_known_labels() -> None:
         for finding in reading.findings:
             assert set(finding.topics) <= set(TOPICS), reading.study.id
             assert set(finding.regions) <= set(REGIONS), reading.study.id
+
+
+def test_every_question_has_one_theme() -> None:
+    themed = [slug for slugs in THEMES.values() for slug in slugs]
+
+    assert sorted(themed) == sorted(each.slug for each in QUESTIONS)
 
 
 def test_every_statement_of_an_answer_rests_on_published_findings() -> None:

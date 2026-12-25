@@ -50,6 +50,7 @@ These are in `src/clima_peru`.
 | `vector_cache.py`   | Keeps the vectors of earlier builds in `data/vectors.sqlite` |
 | `store.py`          | Writes and reads `corpus.sqlite`, with its word index        |
 | `search.py`         | Holds everything in memory, ranks, filters and counts        |
+| `export.py`         | Writes findings and references as CSV, BibTeX and RIS        |
 | `app.py`            | The API, and the built site beside it                        |
 
 `reading/codex.py` is the one place that calls a model. It runs the Codex CLI
@@ -57,14 +58,17 @@ with its shell and the web turned off, because the text of a paper is untrusted.
 
 ## The API
 
-| Path                    | Answer                                               |
-| ----------------------- | ---------------------------------------------------- |
-| `/api/findings`         | One page of findings, with the count of each filter  |
-| `/api/studies/{id}`     | One study, its findings and related ones             |
-| `/api/questions/{slug}` | One answer and every finding it cites                |
-| `/api/overview`         | The totals, the zones, the regions and the questions |
-| `/api/health`           | How many findings the process serves                 |
-| `/api/docs`             | The API reference                                    |
+| Path                     | Answer                                                |
+| ------------------------ | ----------------------------------------------------- |
+| `/api/findings`          | One page of findings, with the count of each filter   |
+| `/api/findings/export`   | Every result of a search as CSV, BibTeX or RIS        |
+| `/api/studies/{id}`      | One study, its findings and related ones              |
+| `/api/studies/{id}/cite` | The reference of one study as BibTeX or RIS           |
+| `/api/questions/{slug}`  | One answer and every finding it cites                 |
+| `/api/evidence`          | Findings per topic and region, gaps and disagreements |
+| `/api/overview`          | The totals, the zones, the regions and the questions  |
+| `/api/health`            | How many findings the process serves                  |
+| `/api/docs`              | The API reference                                     |
 
 With `CLIMA_SITE` set, the same process serves the built site. An unknown page
 gets the site's own not-found screen with status 404.
@@ -73,8 +77,9 @@ gets the site's own not-found screen with status 404.
 
 `web` is a Solid 2 app built with Vite and `@risinghq/ui`. The folders of
 `web/src` follow the parts of the screen: `layout`, `section` (the drawing of
-the country), `map`, `search`, `findings`, `questions` and `pages`. `api.ts`
-holds every request and its types. `search/query.ts` reads and writes the search
-in the address, so a link reproduces a search.
+the country), `map`, `search`, `findings`, `questions`, `evidence` (how much was
+studied, and what is open), `reuse` (the downloads) and `pages`. `api.ts` holds
+every request and its types. `search/query.ts` reads and writes the search in
+the address, so a link reproduces a search.
 
 The API returns slugs such as `el-nino`. `labels.ts` gives them Spanish names.

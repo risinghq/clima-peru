@@ -8,7 +8,10 @@ sentence that proves it. It is live at <https://clima.rising.sh>.
 - **Findings**: one message each, with its number, its place and its quote.
 - **Questions** people ask, answered only from those findings, with what is
   known, what is disputed and what nobody has measured.
-- **Search** by meaning, zone, topic and region.
+- **Search** by meaning, zone, topic, region, type of publication and year. Any
+  search downloads as CSV, BibTeX or RIS.
+- **Gaps**: how many findings each topic has in each region, and what the
+  studies say is still not known.
 - **Open data**: every reading is a JSON file in [`readings`](readings), and a
   correction is a pull request.
 - **A public API**, with its reference at `/api/docs`.

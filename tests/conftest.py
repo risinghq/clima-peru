@@ -122,12 +122,12 @@ READINGS = [GLACIER, DENGUE, POTATO]
 GLACIER_ID, DENGUE_ID, POTATO_ID = (records_of(each)[0].id for each in READINGS)
 
 WATER = Answer(
-    slug="agua",
+    slug="agua-de-los-glaciares",
     question="¿Qué pasará con el agua?",
     short=Statement("Habrá menos hielo y la papa rendiría menos.", [GLACIER_ID, POTATO_ID]),
     known=[Statement("El glaciar perdió 48 % de su área.", [GLACIER_ID])],
     disputed=[],
-    missing=[],
+    missing=[Statement("Nadie midió el espesor del hielo.", [GLACIER_ID])],
     actions=[],
     writer="writer",
     date="2026-12-21",

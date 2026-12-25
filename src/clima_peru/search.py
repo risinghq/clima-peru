@@ -16,7 +16,7 @@ from clima_peru.store import Store
 
 
 Sort = Literal["relevance", "interest", "newest"]
-FACETS = ("zones", "topics", "regions", "kinds")
+FACETS = ("zones", "topics", "regions", "kinds", "publications")
 
 WORD = re.compile(r"\w+")
 STOPWORDS = frozenset(
@@ -118,6 +118,10 @@ class Filters(msgspec.Struct, frozen=True):
     topics: frozenset[str] = frozenset()
     regions: frozenset[str] = frozenset()
     kinds: frozenset[str] = frozenset()
+    publications: frozenset[str] = frozenset()
+    # The first and the last year of publication, both included.
+    since: int | None = None
+    until: int | None = None
 
 
 class Facets(msgspec.Struct, frozen=True):
@@ -127,6 +131,7 @@ class Facets(msgspec.Struct, frozen=True):
     topics: dict[str, int]
     regions: dict[str, int]
     kinds: dict[str, int]
+    publications: dict[str, int]
 
 
 class Results(msgspec.Struct, frozen=True):
@@ -161,9 +166,9 @@ class Library:
 
         matching = [each for each in found if _passes(each, filters)]
         if sort == "newest":
-            matching.sort(key=self._year_of, reverse=True)
+            matching.sort(key=lambda each: each.year, reverse=True)
         elif sort == "interest" or not asked:
-            matching.sort(key=lambda each: (_interest_of(each), self._year_of(each)), reverse=True)
+            matching.sort(key=lambda each: (_interest_of(each), each.year), reverse=True)
 
         return Results(matching, Facets(**{each: _count(found, filters, each) for each in FACETS}))
 
@@ -206,9 +211,6 @@ class Library:
     def _vector_of(self, record: FindingRecord) -> Vectors:
         return self._vectors[self._rows[record.id]]
 
-    def _year_of(self, record: FindingRecord) -> int:
-        return self.readings[record.study_id].study.year
-
 
 def _telling_words(question: str) -> set[str]:
     """The words that tell findings apart; all of them when the question has no others."""
@@ -223,11 +225,18 @@ def _telling_words(question: str) -> set[str]:
 def _values(record: FindingRecord, facet: str) -> list[str]:
     if facet == "kinds":
         return [record.finding.kind]
+    if facet == "publications":
+        return [record.publication]
     values: list[str] = getattr(record.finding, facet)
     return values
 
 
 def _passes(record: FindingRecord, filters: Filters, *, skip: str = "") -> bool:
+    if filters.since is not None and record.year < filters.since:
+        return False
+    if filters.until is not None and record.year > filters.until:
+        return False
+
     for facet in FACETS:
         wanted: frozenset[str] = getattr(filters, facet)
         if facet != skip and wanted and wanted.isdisjoint(_values(record, facet)):

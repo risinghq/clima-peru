@@ -7,7 +7,7 @@ from collections import Counter
 from collections.abc import AsyncGenerator, Callable
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Annotated, Any
+from typing import Annotated, Any, Literal
 
 import msgspec
 
@@ -23,14 +23,25 @@ from litestar.static_files import (
 )
 from litestar.types import ControllerRouterHandler
 
-from clima_peru.answering.answer import Answer
+from clima_peru.answering.answer import Answer, Statement
+from clima_peru.answering.themes import THEME_OF, THEMES
 from clima_peru.embedder import Embedder
+from clima_peru.export import as_bibtex, as_csv, as_ris
 from clima_peru.finding_record import FindingRecord, records_of
 from clima_peru.paper import Study
-from clima_peru.reading.finding import CheckedFinding, Source
-from clima_peru.search import Embeds, Facets, Filters, Library, Sort
+from clima_peru.reading.finding import CheckedFinding, Reading, Source
+from clima_peru.search import Embeds, Facets, Filters, Library, Results, Sort
 from clima_peru.store import Store
 
+
+CitationFormat = Literal["bib", "ris"]
+ExportFormat = Literal["csv", "bib", "ris"]
+
+MEDIA_TYPES: dict[ExportFormat, str] = {
+    "csv": "text/csv; charset=utf-8",
+    "bib": "application/x-bibtex; charset=utf-8",
+    "ris": "application/x-research-info-systems; charset=utf-8",
+}
 
 PAGE_SIZE = 18
 # The findings the home page shows for each zone.
@@ -45,6 +56,7 @@ SITE_PATHS = [
     "/preguntas",
     "/preguntas/{slug:str}",
     "/estudios/{study_id:str}",
+    "/vacios",
     "/metodo",
 ]
 
@@ -58,6 +70,9 @@ class FindingCard(msgspec.Struct, frozen=True):
     title: str
     year: int
     authors: str
+    # The kind of publication, and the journal, university or event behind it.
+    publication: str
+    venue: str | None
     source: Source
 
 
@@ -70,11 +85,19 @@ class FindingPage(msgspec.Struct, frozen=True):
 
 
 class QuestionLink(msgspec.Struct, frozen=True):
+    """A question, and how much evidence its answer rests on."""
+
     slug: str
+    theme: str
     question: str
     short: str
-    # The studies behind the answer.
+    # The studies behind the answer, and how many of them were read whole.
     studies: int
+    full_texts: int
+    first_year: int
+    last_year: int
+    # How many points the studies disagree on.
+    disputed: int
 
 
 class StudyFinding(msgspec.Struct, frozen=True):
@@ -116,30 +139,60 @@ class Overview(msgspec.Struct, frozen=True):
     questions: list[QuestionLink]
 
 
+class OpenPoint(msgspec.Struct, frozen=True):
+    """Something the studies of one question leave unsettled."""
+
+    slug: str
+    theme: str
+    question: str
+    text: str
+
+
+class Evidence(msgspec.Struct, frozen=True):
+    # How many findings there are on each topic, and on each topic in each region.
+    topics: dict[str, int]
+    regions: dict[str, dict[str, int]]
+    missing: list[OpenPoint]
+    disputed: list[OpenPoint]
+
+
 def library_of(state: State) -> Library:
     library: Library = state.library
     return library
 
 
-@get("/findings", sync_to_thread=True)
-def list_findings(
+def results_of(
     library: NamedDependency[Library],
     q: Annotated[str, QueryParameter(max_length=300)] = "",
     zone: FromQuery[list[str] | None] = None,
     topic: FromQuery[list[str] | None] = None,
     region: FromQuery[list[str] | None] = None,
     kind: FromQuery[list[str] | None] = None,
+    publication: FromQuery[list[str] | None] = None,
+    since: FromQuery[int | None] = None,
+    until: FromQuery[int | None] = None,
     sort: FromQuery[Sort] = "relevance",
-    page: Annotated[int, QueryParameter(ge=1)] = 1,
-) -> FindingPage:
-    """Search the findings. Repeat `zone`, `topic`, `region` or `kind` to widen it."""
+) -> Results:
+    """What the address asks for. The list and its download read it the same way."""
     filters = Filters(
         zones=frozenset(zone or ()),
         topics=frozenset(topic or ()),
         regions=frozenset(region or ()),
         kinds=frozenset(kind or ()),
+        publications=frozenset(publication or ()),
+        since=since,
+        until=until,
     )
-    results = library.search(q, filters, sort)
+    return library.search(q, filters, sort)
+
+
+@get("/findings", sync_to_thread=True)
+def list_findings(
+    library: NamedDependency[Library],
+    results: NamedDependency[Results],
+    page: Annotated[int, QueryParameter(ge=1)] = 1,
+) -> FindingPage:
+    """Search the findings. Repeat a filter, such as `zone`, to widen the search."""
     start = (page - 1) * PAGE_SIZE
 
     return FindingPage(
@@ -151,12 +204,45 @@ def list_findings(
     )
 
 
+@get("/findings/export", sync_to_thread=True)
+def export_findings(
+    library: NamedDependency[Library],
+    results: NamedDependency[Results],
+    file_format: Annotated[ExportFormat, QueryParameter(name="format")] = "csv",
+) -> Response[str]:
+    """Every finding of a search as CSV, or its studies as BibTeX or RIS."""
+    readings = [library.readings[each.study_id] for each in results.findings]
+    if file_format == "csv":
+        text = as_csv(zip(results.findings, readings, strict=True))
+        return _download(text, "clima-peru", file_format)
+
+    # A study with several findings is one reference.
+    studies = {each.study.id: each.study for each in readings}
+    return _cite(list(studies.values()), "clima-peru", file_format)
+
+
+@get("/evidence", sync_to_thread=False)
+def read_evidence(library: NamedDependency[Library]) -> Evidence:
+    """How much there is on each topic in each region, and what stays unsettled."""
+    topics: Counter[str] = Counter()
+    regions: dict[str, Counter[str]] = {}
+    for record in library.findings.values():
+        topics.update(record.finding.topics)
+        for region in record.finding.regions:
+            regions.setdefault(region, Counter()).update(record.finding.topics)
+
+    answers = _answers_by_theme(library)
+    return Evidence(
+        topics=topics,
+        regions={region: dict(counts) for region, counts in regions.items()},
+        missing=[_open_point(each, point) for each in answers for point in each.missing],
+        disputed=[_open_point(each, point) for each in answers for point in each.disputed],
+    )
+
+
 @get("/studies/{study_id:str}", sync_to_thread=False)
 def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> StudyDetail:
-    reading = library.readings.get(study_id)
-    if reading is None:
-        raise NotFoundException(detail=f"No study has the id {study_id}")
-
+    reading = _reading_named(library, study_id)
     records = records_of(reading)
     return StudyDetail(
         study=reading.study,
@@ -176,6 +262,16 @@ def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> St
         ],
         related=[_card(library, each) for each in library.related(records[0])] if records else [],
     )
+
+
+@get("/studies/{study_id:str}/cite", sync_to_thread=False)
+def cite_study(
+    library: NamedDependency[Library],
+    study_id: FromPath[str],
+    file_format: Annotated[CitationFormat, QueryParameter(name="format")] = "bib",
+) -> Response[str]:
+    """The reference of one study, for a reference manager."""
+    return _cite([_reading_named(library, study_id).study], study_id, file_format)
 
 
 @get("/questions/{slug:str}", sync_to_thread=False)
@@ -206,13 +302,42 @@ def read_overview(library: NamedDependency[Library]) -> Overview:
         last_year=max(years),
         zones=_zone_summaries(library, zones),
         regions=regions,
-        questions=[_question_link(library, each) for each in library.answers.values()],
+        questions=[_question_link(library, each) for each in _answers_by_theme(library)],
     )
 
 
 @get("/health", sync_to_thread=False)
 def read_health(library: NamedDependency[Library]) -> dict[str, int]:
     return {"findings": len(library.findings)}
+
+
+def _reading_named(library: Library, study_id: str) -> Reading:
+    reading = library.readings.get(study_id)
+    if reading is None:
+        raise NotFoundException(detail=f"No study has the id {study_id}")
+    return reading
+
+
+def _cite(studies: list[Study], name: str, file_format: CitationFormat) -> Response[str]:
+    text = as_bibtex(studies) if file_format == "bib" else as_ris(studies)
+    return _download(text, name, file_format)
+
+
+def _download(text: str, name: str, file_format: ExportFormat) -> Response[str]:
+    return Response(
+        text,
+        media_type=MEDIA_TYPES[file_format],
+        headers={"Content-Disposition": f'attachment; filename="{name}.{file_format}"'},
+    )
+
+
+def _answers_by_theme(library: Library) -> list[Answer]:
+    slugs = (slug for theme in THEMES.values() for slug in theme)
+    return [library.answers[slug] for slug in slugs if slug in library.answers]
+
+
+def _open_point(answer: Answer, point: Statement) -> OpenPoint:
+    return OpenPoint(answer.slug, THEME_OF[answer.slug], answer.question, point.text)
 
 
 def _card(library: Library, record: FindingRecord) -> FindingCard:
@@ -222,8 +347,10 @@ def _card(library: Library, record: FindingRecord) -> FindingCard:
         finding=record.finding,
         study_id=record.study_id,
         title=reading.study.title,
-        year=reading.study.year,
+        year=record.year,
         authors=_short_authors(reading.study),
+        publication=record.publication,
+        venue=reading.study.source,
         source=reading.source,
     )
 
@@ -271,8 +398,20 @@ def _explains_its_figure(finding: CheckedFinding) -> bool:
 
 def _question_link(library: Library, answer: Answer) -> QuestionLink:
     cited = {each for statement in answer.statements() for each in statement.findings}
-    studies = {library.findings[each].study_id for each in cited}
-    return QuestionLink(answer.slug, answer.question, answer.short.text, len(studies))
+    readings = [library.readings[each] for each in {library.findings[id].study_id for id in cited}]
+    years = [each.study.year for each in readings]
+
+    return QuestionLink(
+        slug=answer.slug,
+        theme=THEME_OF[answer.slug],
+        question=answer.question,
+        short=answer.short.text,
+        studies=len(readings),
+        full_texts=sum(each.source == "full" for each in readings),
+        first_year=min(years),
+        last_year=max(years),
+        disputed=len(answer.disputed),
+    )
 
 
 def create_app(corpus: Path, site: Path | None = None, embedder: Embeds | None = None) -> Litestar:
@@ -287,8 +426,20 @@ def create_app(corpus: Path, site: Path | None = None, embedder: Embeds | None =
 
     api = Router(
         "/api",
-        route_handlers=[list_findings, read_study, read_question, read_overview, read_health],
-        dependencies={"library": Provide(library_of, sync_to_thread=False)},
+        route_handlers=[
+            list_findings,
+            export_findings,
+            read_study,
+            cite_study,
+            read_question,
+            read_overview,
+            read_evidence,
+            read_health,
+        ],
+        dependencies={
+            "library": Provide(library_of, sync_to_thread=False),
+            "results": Provide(results_of, sync_to_thread=True),
+        },
     )
     return Litestar(
         route_handlers=[api, *(_site_handlers(site) if site else ())],
