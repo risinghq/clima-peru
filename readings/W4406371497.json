@@ -1,0 +1,128 @@
+{
+  "study": {
+    "id": "W4406371497",
+    "title": "Design Improvements and Best Practices in Small-Scale Biodigesters for Sustainable Biogas Production: A Case Study in the Chillon Valley, Perú",
+    "year": 2025,
+    "kind": "article",
+    "source": "Energies",
+    "authors": [
+      {
+        "name": "Yoisdel Castillo Álvarez",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Reinier Jiménez Borges",
+        "institutions": [
+          "Universidad de Cienfuegos"
+        ]
+      },
+      {
+        "name": "Carlos Diego Patiño Vidal",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Fanny Mabel Carhuancho León",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "José Santos Pinares Buendia",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Jose Alberto Samaniego Nolasco",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      }
+    ],
+    "citations": 26,
+    "doi": "10.3390/en18020338",
+    "url": "https://doi.org/10.3390/en18020338",
+    "open_url": "https://www.mdpi.com/1996-1073/18/2/338/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el valle del Chillón, una mezcla con 70% de estiércol de vaca dio el mayor rendimiento de metano entre las probadas.",
+      "explanation": "Entre las mezclas probadas, la que combinó estiércol de vaca con residuos orgánicos dio el mayor rendimiento de metano.",
+      "quote": "The chosen ratio of 30% organic waste and 70% cattle manure proved to be the most efficient among the mixtures tested, achieving 63.75 L CH4/kg organic matter and exceeding the typical range of 30 to 60 L/kg reported for small-scale biodigesters without advanced controls.",
+      "figure": {
+        "value": "63,75 L por kilo",
+        "meaning": "biogás producido por kilo de materia orgánica"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "agricultura",
+        "residuos"
+      ],
+      "place": "valle del Chillón",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "En el valle del Chillón, enterrar el biodigestor a 1,1 metros ayudó a mantener estable su temperatura ante cambios exteriores.",
+      "explanation": "La profundidad ayudó a proteger el proceso de los cambios de temperatura, algo útil donde no hay calefacción confiable.",
+      "quote": "Burying the biodigester at a depth of 1.1 m ensures stable mesophilic temperatures between 25 ◦C and 35 ◦C, minimizing the detrimental effects of external climatic variations on microbial performance.",
+      "figure": {
+        "value": "1,1 m",
+        "meaning": "profundidad de enterramiento del biodigestor"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "valle del Chillón",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En el valle del Chillón, un modelo estimó menor producción de biogás y mayor variación sin recircular el biofertilizante.",
+      "explanation": "El modelo comparó la producción observada con recirculación con una estimación de la producción sin ella; esta última fue menor y algo más variable.",
+      "quote": "In contrast, the condition without recirculation shows an overall reduction in production and a slight increase in variability, reflecting the impact of the 15% decrease in production efficiency.",
+      "figure": {
+        "value": "15 %",
+        "meaning": "disminución de eficiencia sin recirculación"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "agricultura"
+      ],
+      "place": "valle del Chillón",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El trabajo prueba el diseño en un caso del valle del Chillón, por lo que no confirma el mismo rendimiento en otras regiones o escalas. Los autores señalan que aún falta evaluar su efecto en las cadenas agrícolas y en la economía local."
+}

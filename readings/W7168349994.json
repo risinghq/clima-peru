@@ -1,0 +1,114 @@
+{
+  "study": {
+    "id": "W7168349994",
+    "title": "Assessing and predicting land cover dynamics in a vicuña protected area in Peruvian highland arid ecosystems using a CA-Markov model",
+    "year": 2026,
+    "kind": "article",
+    "source": "International Journal of Remote Sensing",
+    "authors": [
+      {
+        "name": "Samuel Pizarro",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Narcisa G. Pricope",
+        "institutions": [
+          "Mississippi State University"
+        ]
+      },
+      {
+        "name": "Elgar Barboza",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Javier Ñaupari",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1080/01431161.2026.2703288",
+    "url": "https://doi.org/10.1080/01431161.2026.2703288",
+    "open_url": null
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Los bofedales de Pampa Galeras y zonas de conservación de San Cristóbal de Lucanas perdieron casi una octava parte de su superficie entre 1990 y 2020.",
+      "explanation": "Se compararon imágenes satelitales de Pampa Galeras y zonas de conservación de San Cristóbal de Lucanas durante tres décadas. Esto advierte una pérdida de humedales importantes para el agua y la vida altoandina.",
+      "quote": "Historical analysis reveals significant wetland losses (bofedales, −12.3%) and grassland reductions, with 66% of the territory experiencing at least one change over three decades",
+      "figure": {
+        "value": "−12,3 %",
+        "meaning": "pérdida de bofedales"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "agua",
+        "biodiversidad"
+      ],
+      "place": "Pampa Galeras Bárbara D’Achille National Reserve",
+      "period": "1990–2020",
+      "interest": 4
+    },
+    {
+      "message": "En Pampa Galeras y zonas de conservación de San Cristóbal de Lucanas, cambiaría menos territorio hacia 2050 que en las últimas décadas.",
+      "explanation": "El modelo proyectó los cambios de cobertura hasta 2050 y comparó su ritmo con el pasado. La transformación sería menor, aunque no desaparecería.",
+      "quote": "However, projections indicate a transition towards landscape stabilization, with declining transformation rates (1.91% to 1.65% annually) and increasing spatial stability (41% projected to change by 2050 versus 66% historically).",
+      "figure": {
+        "value": "41 %",
+        "meaning": "territorio que cambiaría"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "biodiversidad",
+        "riesgos"
+      ],
+      "place": "áreas de conservación de vicuñas de Ayacucho",
+      "period": "hacia 2050",
+      "interest": 3
+    },
+    {
+      "message": "En Pampa Galeras y zonas de conservación de San Cristóbal de Lucanas, los bofedales seguirían en riesgo y podrían recuperarse árboles y arbustos.",
+      "explanation": "La proyección separó los cambios según el tipo de paisaje y encontró trayectorias distintas. Esto señala que la conservación no tendrá el mismo resultado en todos los ecosistemas.",
+      "quote": "Despite overall stabilization, bofedales and geliturbated areas (periglacial landscapes from glacial retreat with freeze-thaw dynamics) show persistent vulnerability, while woody vegetation expansion suggests potential ecosystem recovery under protection.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "nieve"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "biodiversidad",
+        "agua"
+      ],
+      "place": "áreas de conservación de vicuñas de Ayacucho",
+      "period": "hacia 2050",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio relaciona los cambios con la variabilidad del clima y la actividad humana, pero no demuestra cuánto causó cada factor. Las proyecciones dependen del modelo y no aseguran que el futuro ocurra exactamente así."
+}

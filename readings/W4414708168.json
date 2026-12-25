@@ -1,0 +1,96 @@
+{
+  "study": {
+    "id": "W4414708168",
+    "title": "69-Year Geodetic Mass Balance of Nevado Coropuna (Peru), the World’s Largest Tropical Icefield, from 1955 to 2024",
+    "year": 2025,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Julián Llanto Verde",
+        "institutions": [
+          "Comisión Nacional de Investigación y Desarrollo Aeroespacial"
+        ]
+      },
+      {
+        "name": "Ramón Pellitero",
+        "institutions": [
+          "Universidad Nacional de Educación a Distancia"
+        ]
+      },
+      {
+        "name": "José Úbeda",
+        "institutions": [
+          "Universidad Complutense de Madrid"
+        ]
+      },
+      {
+        "name": "Alan D.J. Atkinson-Gordo",
+        "institutions": [
+          "Universidad de Extremadura"
+        ]
+      },
+      {
+        "name": "José Pasapera",
+        "institutions": [
+          "Comisión Nacional de Investigación y Desarrollo Aeroespacial"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.3390/rs17193344",
+    "url": "https://doi.org/10.3390/rs17193344",
+    "open_url": "https://www.mdpi.com/2072-4292/17/19/3344/pdf?version=1759288823"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "El hielo del Nevado Coropuna perdió espesor cada vez más rápido desde 1986, con el mayor descenso entre 2020 y 2023.",
+      "explanation": "Compararon imágenes aéreas y satelitales tomadas entre 1955 y 2024. La pérdida acelerada reduce la reserva de hielo de la montaña.",
+      "quote": "This data indicates that the Coropuna icefield remained largely stable between 1955 and 1986 with −0.04 m dh yr−1. Ice decline has accelerated since then to a maximum annual dh yr−1 of −0.73 ± 0.19 in the 2020–2023 timeframe.",
+      "figure": {
+        "value": "−0,73 ± 0,19 m por año",
+        "meaning": "Descenso anual máximo del hielo"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "Nevado Coropuna",
+      "period": "1955–2024",
+      "interest": 4
+    },
+    {
+      "message": "La pérdida de hielo del Coropuna no siguió un patrón claro con los eventos de El Niño y La Niña desde 2013.",
+      "explanation": "Compararon los cambios del hielo entre 2013 y 2024 con los ciclos del océano Pacífico. La tendencia general siguió siendo negativa incluso durante La Niña.",
+      "quote": "Since 2013, dh does not follow a trend related to ENSO events (Figure 16), but seems relatively independent of them, with an overall negative mass loss acceleration during the 2020–2023 La Niña ENSO event.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "mar"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "glaciares",
+        "el-nino"
+      ],
+      "place": "Nevado Coropuna",
+      "period": "2013–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "Las imágenes aéreas de 1955 y 1986 tienen más errores y dejan partes del hielo sin medir con precisión. El estudio no cuantifica qué parte del agua de los ríos Ocoña y Majes proviene del deshielo del Coropuna."
+}

@@ -1,0 +1,117 @@
+{
+  "study": {
+    "id": "W3132470335",
+    "title": "Leveraging multi-model season-ahead streamflow forecasts to trigger advanced flood preparedness in Peru",
+    "year": 2021,
+    "kind": "article",
+    "source": "Natural hazards and earth system sciences",
+    "authors": [
+      {
+        "name": "Colin P. Keating",
+        "institutions": [
+          "University of Wisconsin–Madison"
+        ]
+      },
+      {
+        "name": "Donghoon Lee",
+        "institutions": [
+          "University of Wisconsin–Madison",
+          "University of California, Santa Barbara"
+        ]
+      },
+      {
+        "name": "Juan Bazo",
+        "institutions": [
+          "Climate Centre",
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Paul J. Block",
+        "institutions": [
+          "University of Wisconsin–Madison"
+        ]
+      }
+    ],
+    "citations": 6,
+    "doi": "10.5194/nhess-21-2215-2021",
+    "url": "https://doi.org/10.5194/nhess-21-2215-2021",
+    "open_url": "https://doi.org/10.5194/nhess-21-2215-2021"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el río Marañón, un pronóstico local habría activado preparativos en tres de cuatro años de caudal muy alto.",
+      "explanation": "Compararon pronósticos locales con los usados hasta entonces en los años históricos del río Marañón. Habría dado más oportunidades para alistar ayuda antes de una crecida.",
+      "quote": "Out of these 4, the statistical model predicts action in 3 out of 4 years and GloFAS in 2 (2009 and 2012)",
+      "figure": {
+        "value": "3 de 4",
+        "meaning": "crecidas detectadas"
+      },
+      "kind": "solucion",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "río Marañón en San Regis",
+      "period": "1999–2017",
+      "interest": 4
+    },
+    {
+      "message": "En el río Piura, el pronóstico local habría activado preparativos correctamente 28 % más veces que las otras opciones en los años revisados.",
+      "explanation": "Compararon varios pronósticos con las crecidas registradas en el río Piura. El modelo local habría dado más señales útiles para prepararse antes de una inundación.",
+      "quote": "For the Piura River, the statistical model proves superior to all other approaches, correctly triggering 28 % more often in the hindcast period.",
+      "figure": {
+        "value": "28 %",
+        "meaning": "aumento de activaciones correctas"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "río Piura en Puente Sánchez Cerro",
+      "period": "1971–2017",
+      "interest": 4
+    },
+    {
+      "message": "En el Marañón, actuar ante un 50 % de probabilidad de caudal muy alto habría cubierto los cuatro años señalados, con una falsa alarma.",
+      "explanation": "Probaron un umbral menor para decidir cuándo actuar, usando los registros históricos del río Marañón. Así se habrían detectado los cuatro años de caudal muy alto, con una falsa alarma.",
+      "quote": "while both the statistical and multi-model predictions capture all four historical events when the required threshold exceedance probability is reduced to 50 %, with only one false alarm.",
+      "figure": {
+        "value": "50 %",
+        "meaning": "probabilidad para activar preparativos"
+      },
+      "kind": "solucion",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "río Marañón en San Regis",
+      "period": "1999–2017",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no determina el umbral óptimo para activar ayuda ni demuestra que las acciones reduzcan daños. Un promedio estacional alto puede ocultar picos diarios de caudal que también causan inundaciones."
+}

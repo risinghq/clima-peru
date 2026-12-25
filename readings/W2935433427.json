@@ -1,0 +1,81 @@
+{
+  "study": {
+    "id": "W2935433427",
+    "title": "Carbon Footprint of the Coffee Roasting Process Based on Two Technologies with Different Sources of Energy in Peru",
+    "year": 2018,
+    "kind": "article",
+    "source": "European Journal of Sustainable Development",
+    "authors": [
+      {
+        "name": "María de los Ángeles Franco",
+        "institutions": [
+          "University of Udine",
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Karin Bartl",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      }
+    ],
+    "citations": 10,
+    "doi": "10.14207/ejsd.2018.v7n3p90",
+    "url": "https://doi.org/10.14207/ejsd.2018.v7n3p90",
+    "open_url": "https://ecsdev.org/ojs/index.php/ejsd/article/download/673/668/1336"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Satipo, tostar café con energía solar emitió menos gases de calentamiento que hacerlo con la red eléctrica y gas.",
+      "explanation": "Compararon dos empresas de Satipo con datos de junio de 2016 a junio de 2017, contando las emisiones por kilo tostado. La opción solar dejó una huella menor en esta etapa del café.",
+      "quote": "The results indicated a CF of the solar energy roasting process of 0.318 and a CF of the local electricity grid production of 0.744 kg CO2-eq per kg of roasted coffee.",
+      "figure": {
+        "value": "0,318 kg de CO₂ equivalente por kg",
+        "meaning": "Emisiones al tostar con energía solar"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "energia",
+        "agricultura"
+      ],
+      "place": "provincia de Satipo",
+      "period": "2016–2017",
+      "interest": 3
+    },
+    {
+      "message": "En Satipo, el gas para calentar el tostador aportó la mayor parte de la huella del café producido con electricidad de la red y gas.",
+      "explanation": "En el proceso que usa electricidad de la red y gas, la quema de gas para calentar el tambor del tostador representó el 79 % de la huella de carbono.",
+      "quote": "An LPG fuel emissions input, which only accounts in this second local grid energy process, accounts 0.586 kg CO2-eq and represents 79% of the CF. This is due to the combustion of LPG fuel during the roasting stage for heating the drum.",
+      "figure": {
+        "value": "79 %",
+        "meaning": "Parte de la huella atribuida al gas"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "energia",
+        "agricultura"
+      ],
+      "place": "provincia de Satipo",
+      "period": "2016–2017",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio solo compara dos empresas y el proceso entre la entrada y la salida de la planta. No permite estimar la huella de todo el café peruano ni incluye su cultivo."
+}

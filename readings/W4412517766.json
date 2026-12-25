@@ -1,0 +1,126 @@
+{
+  "study": {
+    "id": "W4412517766",
+    "title": "Two Decades of Groundwater Variability in Peru Using Satellite Gravimetry Data",
+    "year": 2025,
+    "kind": "article",
+    "source": "Applied Sciences",
+    "authors": [
+      {
+        "name": "Edgard Gonzáles",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Victor Alvarez",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Kenny Gonzales",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      }
+    ],
+    "citations": 9,
+    "doi": "10.3390/app15148071",
+    "url": "https://doi.org/10.3390/app15148071",
+    "open_url": "https://www.mdpi.com/2076-3417/15/14/8071/pdf?version=1753005702"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Entre 2003 y 2023, el agua subterránea cayó entre 30% y 40% en la costa y los Andes del Perú, por la extracción y la variabilidad climática.",
+      "explanation": "La extracción excesiva y la variabilidad climática asociada a El Niño y La Niña contribuyeron a la caída del agua subterránea en la costa y los Andes del Perú.",
+      "quote": "This study documents a critical 30–40% decline in GWS across Peru’s coastal and Andean regions (2003–2023), driven by anthropogenic overextraction and ENSO-related climate variability.",
+      "figure": {
+        "value": "30–40 %",
+        "meaning": "caída del agua subterránea"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima",
+        "ica",
+        "arequipa",
+        "tacna",
+        "piura",
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "ciudades"
+      ],
+      "place": "costa y valles interandinos del Perú",
+      "period": "2003–2023",
+      "interest": 5
+    },
+    {
+      "message": "En el sur del Perú, el agua subterránea bajó de cerca de 70% a 32% de su máximo entre 2003 y 2023, la mayor caída entre las zonas estudiadas.",
+      "explanation": "Los porcentajes comparan el agua subterránea de cada año con el máximo observado durante el período estudiado. El sur tuvo la caída más pronunciada y sostenida.",
+      "quote": "The Southern Zone experienced the steepest and most sustained depletion, dropping from ~70% in 2003 to a critical low of 32% by 2023, reflecting the relative level of groundwater storage with respect to its estimated historical capacity.",
+      "figure": {
+        "value": "32 %",
+        "meaning": "almacenamiento relativo en 2023"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "zona sur del Perú",
+      "period": "2003–2023",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía peruana, la variabilidad climática explicó hasta 70% de los cambios en el agua almacenada entre 2003 y 2023.",
+      "explanation": "El Niño y La Niña impulsaron buena parte de esa variabilidad climática, que influyó en los cambios del agua almacenada en la Amazonía peruana.",
+      "quote": "Climatic variability, primarily driven by El Niño and La Niña events, accounted for up to 70% of water storage fluctuations in the Amazon region.",
+      "figure": {
+        "value": "70 %",
+        "meaning": "variaciones explicadas por el clima"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja",
+        "selva-alta"
+      ],
+      "regions": [
+        "amazonas",
+        "loreto",
+        "ucayali",
+        "madre-de-dios",
+        "san-martin"
+      ],
+      "topics": [
+        "agua",
+        "el-nino",
+        "tiempo"
+      ],
+      "place": "cuenca amazónica del Perú",
+      "period": "2003–2023",
+      "interest": 3
+    }
+  ],
+  "limits": "La resolución efectiva de los satélites es de unos 300 km, por lo que los resultados no describen con precisión cada acuífero o localidad. Los porcentajes expresan cambios relativos frente al periodo de referencia y no el volumen absoluto de agua almacenada."
+}

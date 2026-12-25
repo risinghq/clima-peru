@@ -1,0 +1,171 @@
+{
+  "study": {
+    "id": "W1874106356",
+    "title": "Spatio-temporal assessment of WRF, TRMM and in situ precipitation data in a tropical mountain environment (Cordillera Blanca, Peru)",
+    "year": 2016,
+    "kind": "article",
+    "source": "Hydrology and earth system sciences",
+    "authors": [
+      {
+        "name": "Lise Mourre",
+        "institutions": [
+          "Institut polytechnique de Grenoble",
+          "Centre National de la Recherche Scientifique",
+          "Institut des Géosciences de l'Environnement",
+          "Institut de Recherche pour le Développement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Thomas Condom",
+        "institutions": [
+          "Institut polytechnique de Grenoble",
+          "Centre National de la Recherche Scientifique",
+          "Institut des Géosciences de l'Environnement",
+          "Institut de Recherche pour le Développement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Clémentine Junquas",
+        "institutions": [
+          "Institut polytechnique de Grenoble",
+          "Centre National de la Recherche Scientifique",
+          "Institut des Géosciences de l'Environnement",
+          "Instituto Geofísico del Perú",
+          "Institut de Recherche pour le Développement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Thierry Lebel",
+        "institutions": [
+          "Institut polytechnique de Grenoble",
+          "Centre National de la Recherche Scientifique",
+          "Institut des Géosciences de l'Environnement",
+          "Institut de Recherche pour le Développement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Jean‐Emmanuel Sicart",
+        "institutions": [
+          "Institut polytechnique de Grenoble",
+          "Centre National de la Recherche Scientifique",
+          "Institut des Géosciences de l'Environnement",
+          "Institut de Recherche pour le Développement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "R. Figueroa",
+        "institutions": [
+          "Universidad Nacional Santiago Antúnez de Mayolo"
+        ]
+      },
+      {
+        "name": "Alejo R. Cochachin",
+        "institutions": []
+      }
+    ],
+    "citations": 89,
+    "doi": "10.5194/hess-20-125-2016",
+    "url": "https://doi.org/10.5194/hess-20-125-2016",
+    "open_url": "https://www.hydrol-earth-syst-sci.net/20/125/2016/hess-20-125-2016.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca alta del río Santa, un modelo calculó unas tres veces y media más lluvia anual que una estimación basada en pluviómetros.",
+      "explanation": "Compararon varias fuentes durante el año hidrológico 2012–2013 en una cuenca de unos 10 000 kilómetros cuadrados. La diferencia cambia cuánto agua se calcula para ríos, glaciares y obras.",
+      "quote": "The estimations of the annual precipitation over the upper Rio Santa catchment (about 10 000 km2) for the 27 km resolution products, range from 570 mm yr−1 for TRMM to 2910 mm yr−1 for WRF27 (and 830 mm yr−1 for KED27)",
+      "figure": {
+        "value": "2 910 mm/año",
+        "meaning": "lluvia anual calculada por el modelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "cuenca alta del río Santa",
+      "period": "agosto de 2012–julio de 2013",
+      "interest": 3
+    },
+    {
+      "message": "En la Cordillera Blanca, la lluvia diaria más intensa cae en las laderas, pero un mapa de lluvia la ubica en las cumbres.",
+      "explanation": "Un mapa de lluvia ubicó los máximos diarios en las cumbres, aunque estos suelen darse en las laderas.",
+      "quote": "As a consequence, daily rainfall maxima produced by KED are located over the summits, whereas it is well known that these maxima are rather located on the slopes, as correctly simulated by WRF3 (Fig. 7b).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "transecto junto al Huascarán",
+      "period": "2012–2013",
+      "interest": 3
+    },
+    {
+      "message": "En tres estaciones del valle del río Santa, la lluvia tuvo su pico entre las cuatro y las siete de la tarde.",
+      "explanation": "Tres estaciones registraron la lluvia hora por hora. Un modelo reprodujo ese ciclo, aunque con un pico menos marcado y un ligero retraso en dos estaciones.",
+      "quote": "In situ data at Corongo (station no. 2), Shilla (station no. 12) and Shancayan (station no. 16) display a clear precipitation peak in the late afternoon, between 16:00:00 and 19:00:00 LT (Fig. 9).",
+      "figure": {
+        "value": "16:00–19:00",
+        "meaning": "horario de mayor lluvia"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "valle del río Santa",
+      "period": "agosto de 2012–julio de 2013",
+      "interest": 3
+    },
+    {
+      "message": "En las zonas cubiertas de hielo de la Cordillera Blanca, los datos satelitales pueden confundir el hielo del suelo con lluvia.",
+      "explanation": "El hielo en el suelo puede producir una señal parecida a la de la lluvia o el hielo en la atmósfera. Por eso, esos datos son menos confiables para vigilar la lluvia en glaciares.",
+      "quote": "TRMM, with its coarse spatial resolution of 27 km, performs poorly over ice-covered surfaces, because ice on the ground behaves in a similar way as rain or ice drops in the atmosphere in terms of scattering the microwave energy (Yin et al., 2004).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "Cordillera Blanca",
+      "period": "2012–2013",
+      "interest": 3
+    }
+  ],
+  "limits": "La comparación cubre solo un año hidrológico, de agosto de 2012 a julio de 2013. La red tenía pocos pluviómetros por encima de 3 800 metros, por lo que no fija con certeza la lluvia en las cumbres."
+}

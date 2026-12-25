@@ -1,0 +1,144 @@
+{
+  "study": {
+    "id": "W7149016544",
+    "title": "Zoning of agroclimatic and productive areas for quinoa (Chenopodium quinoa Willd.) in Peru; an integration of F-AHP, TOPSIS, and GIS",
+    "year": 2026,
+    "kind": "article",
+    "source": "Scientific Reports",
+    "authors": [
+      {
+        "name": "Katerin M. Tuesta-Trauco",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Angel J. Medina-Medina",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Jhon A. Zabaleta-Santisteban",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Abner S. Rivera-Fernandez",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "José A. Sánchez-Vega",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Teodoro B. Silva-Melendez",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Marlen A. Grandez-Alberca",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Cecibel Portocarrero",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Rolando Salas López",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Lily Juarez-Contreras",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Samuel Pizarro",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Manuel Oliva Cruz",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Elgar Barboza",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.1038/s41598-026-46995-9",
+    "url": "https://doi.org/10.1038/s41598-026-46995-9",
+    "open_url": "https://www.nature.com/articles/s41598-026-46995-9_reference.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el Perú, casi la mitad del territorio es marginal para la quinua y solo una décima parte ofrece condiciones moderadas.",
+      "explanation": "El mapa nacional clasificó el territorio con datos de clima, suelo, relieve y acceso para el periodo 1970–2000. Esto ubica la mayor parte del posible cultivo en zonas con limitaciones y no identifica áreas altamente adecuadas.",
+      "quote": "The results obtained in the study area indicated that highly suitable, moderately suitable, marginally suitable, and unsuitable areas represented 0%, 10.95% (140,742.39 km2), 45.71% (587,451.16 km2), and 43.34% (557,020.85 km2), respectively.",
+      "figure": {
+        "value": "45,71 %",
+        "meaning": "territorio marginal para la quinua"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Perú",
+      "period": "1970–2000",
+      "interest": 4
+    },
+    {
+      "message": "Si las emisiones siguen altas, la quinua podría encontrar mejores condiciones en los Andes altos hacia fines de siglo.",
+      "explanation": "El modelo proyectó cambios de temperatura y lluvia para 2081–2100 bajo un escenario de emisiones altas. La superficie muy adecuada aumentaría, aunque esto describe condiciones favorables y no garantiza mayores cosechas.",
+      "quote": "In the period 2081–2100, with a distribution centred in the high Andean zones of Peru. There was a decrease in the areas considered moderately suitable 14.42% and an increase in the areas considered very suitable 1.63% (Table 15).",
+      "figure": {
+        "value": "1,63 %",
+        "meaning": "territorio muy adecuado proyectado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Andes altos del Perú",
+      "period": "2081–2100",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones usan un solo modelo climático y deben entenderse como escenarios posibles, no como predicciones seguras. El estudio no incluyó el acceso al riego ni la disponibilidad de semillas mejoradas, y la aptitud del terreno no equivale a un aumento garantizado del rendimiento."
+}

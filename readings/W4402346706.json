@@ -1,0 +1,141 @@
+{
+  "study": {
+    "id": "W4402346706",
+    "title": "From Rangelands to Cropland, Land-Use Change and Its Impact on Soil Organic Carbon Variables in a Peruvian Andean Highlands: A Machine Learning Modeling Approach",
+    "year": 2024,
+    "kind": "article",
+    "source": "Ecosystems",
+    "authors": [
+      {
+        "name": "Mariella Carbajal",
+        "institutions": [
+          "International Potato Center",
+          "North Carolina State University",
+          "International Potato Center (Kenya)"
+        ]
+      },
+      {
+        "name": "David A. Ramírez",
+        "institutions": [
+          "International Potato Center",
+          "International Potato Center (Kenya)"
+        ]
+      },
+      {
+        "name": "Cecilia Turín",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Sean M. Schaeffer",
+        "institutions": [
+          "University of Tennessee at Knoxville"
+        ]
+      },
+      {
+        "name": "Julie Konkel",
+        "institutions": [
+          "Blount County Government"
+        ]
+      },
+      {
+        "name": "Johan Ninanya",
+        "institutions": [
+          "International Potato Center",
+          "International Potato Center (Kenya)",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Javier Rinza",
+        "institutions": [
+          "International Potato Center",
+          "International Potato Center (Kenya)"
+        ]
+      },
+      {
+        "name": "Felipe de Mendiburu",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Percy Zorogastúa Cruz",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Liliana Villaorduña",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Roberto A. Quiroz",
+        "institutions": [
+          "Secretaría Nacional de Ciencia, Tecnología e Innovación"
+        ]
+      }
+    ],
+    "citations": 24,
+    "doi": "10.1007/s10021-024-00928-7",
+    "url": "https://doi.org/10.1007/s10021-024-00928-7",
+    "open_url": "https://link.springer.com/content/pdf/10.1007/s10021-024-00928-7.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Los bofedales de Junín guardan dos a tres veces más carbono en el suelo que los otros usos de la tierra.",
+      "explanation": "Se analizaron 198 muestras de suelo tomadas hasta 30 centímetros de profundidad en las tierras altas de Junín. Esto confirma que los bofedales son reservas clave de carbono para la zona.",
+      "quote": "“Bofedales” showed 2–3 times greater SOC (11.2 ± 1.60%) and RSOC (1.10 ± 0.23%) and more depleted δ13CSOC (− 27.0 ± 0.44 ‰) than other LULC, which reflects high C persistent, turnover rates, and plant productivity.",
+      "figure": {
+        "value": "11,2 %",
+        "meaning": "Carbono del suelo en bofedales"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "bofedales de la Reserva Nacional de Junín",
+      "period": "2024",
+      "interest": 4
+    },
+    {
+      "message": "En la Reserva Nacional de Junín, la proporción de suelos ricos en carbono sería cuatro veces mayor que en la zona de amortiguamiento.",
+      "explanation": "Las estimaciones con muestras de campo e imágenes satelitales indican que una mayor proporción de la superficie que almacena carbono tiene suelos ricos en carbono dentro de la reserva que en su zona de amortiguamiento.",
+      "quote": "Specifically, within the reserve itself, approximately 32% of the C storing surfaces had SOC values over 9.6%, compared to only 8% within its buffer zone (Figure 5).",
+      "figure": {
+        "value": "32 %",
+        "meaning": "Superficie de la reserva con alto carbono"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Reserva Nacional de Junín y zona de amortiguamiento",
+      "period": "2024",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio compara usos de tierra en un momento determinado, por lo que no demuestra por sí solo que un cambio específico haya causado la pérdida de carbono. El mapa se basó en pocas muestras y su clasificación tuvo un desempeño menor fuera del entrenamiento."
+}

@@ -1,0 +1,81 @@
+{
+  "study": {
+    "id": "W3133871288",
+    "title": "Assessing Near Real-Time Satellite Precipitation Products for Flood Simulations at Sub-Daily Scales in a Sparsely Gauged Watershed in Peruvian Andes",
+    "year": 2021,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Harold Llauca",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Karen León",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Juan Carlos Jimenez-Munoz",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Kevin Traverso",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Pedro Rau",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología"
+        ]
+      }
+    ],
+    "citations": 58,
+    "doi": "10.3390/rs13040826",
+    "url": "https://doi.org/10.3390/rs13040826",
+    "open_url": "https://www.mdpi.com/2072-4292/13/4/826/pdf?version=1614242104"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca del Vilcanota, los satélites podrían ayudar a vigilar crecidas con unas cinco horas de retraso.",
+      "explanation": "Se probaron lluvias estimadas por satélite y caudales horarios entre 2016 y 2020 en la cuenca. Esto abre una opción de vigilancia donde hay pocas estaciones de lluvia.",
+      "quote": "Operationally, and considering the latency of the SPPs with the best hydrological performance, hydrological monitoring of floods is feasible using the GSMaP-NRT’ and IMERG-E’ products with a 5 h delay.",
+      "figure": {
+        "value": "5 horas",
+        "meaning": "retraso de los datos satelitales"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "cuenca del río Vilcanota",
+      "period": "2016–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "La evaluación cubrió una sola cuenca y usó un modelo hidrológico conceptual, por lo que los resultados podrían cambiar en otras cuencas o con modelos más complejos. La escasez de estaciones de lluvia aumenta la incertidumbre sobre la variación espacial de las precipitaciones."
+}

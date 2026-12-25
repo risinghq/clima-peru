@@ -1,0 +1,149 @@
+{
+  "study": {
+    "id": "W7163812968",
+    "title": "Winter-Chill Attribution and CMIP6 Projections of ENSO-Driven Olive Yield Collapse on the Hyper-Arid Peruvian Coast",
+    "year": 2026,
+    "kind": "article",
+    "source": "Agronomy",
+    "authors": [
+      {
+        "name": "Javier Quille-Mamani",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "José Huanuqueño-Murillo",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "David Junior Quispe-Tito",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Germán Huayna",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Jorge Espinoza-Molina",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Karina Acosta-Caipa",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Heler Samir Pérez-Cubas",
+        "institutions": [
+          "Universitat Politècnica de València"
+        ]
+      },
+      {
+        "name": "Eusebio Ingol-Blanco",
+        "institutions": [
+          "New Mexico State University"
+        ]
+      },
+      {
+        "name": "Lía Ramos-Fernández",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Edwin Pino-Vargas",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/agronomy16121124",
+    "url": "https://doi.org/10.3390/agronomy16121124",
+    "open_url": "https://doi.org/10.3390/agronomy16121124"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Tacna, dos cosechas de aceituna casi se perdieron tras los inviernos cálidos de El Niño de 2015 y 2023.",
+      "explanation": "En La Yarada, las cosechas de 2016 y 2024 fueron muy bajas tras inviernos cálidos asociados a El Niño, mientras que las seis cosechas observadas después de inviernos frescos o neutros fueron productivas.",
+      "quote": "The two failure seasons (2016, harvest 1.60 t ha−1; 2024, harvest 0.68 t ha−1) follow the two strongest El Niño events of the satellite era (2015/16 and 2023/24), which lifted the May–August Tmean of the preceding chill window from a non-failure climatology of ≈16.7 ◦C to 18.2 ◦C (chill year 2015) and 18.5 ◦C (chill year 2023).",
+      "figure": {
+        "value": "0,68 t/ha",
+        "meaning": "cosecha de aceituna en 2024"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo",
+        "el-nino"
+      ],
+      "place": "La Yarada-Los Palos, cuenca del Caplina",
+      "period": "2015–2025",
+      "interest": 4
+    },
+    {
+      "message": "En Tacna, el calor invernal aparece como la causa más probable de dos fuertes caídas en la cosecha de aceituna.",
+      "explanation": "El análisis apunta al calor del invierno como factor principal de las caídas de 2016 y 2024. En la simulación, reducir el calor de la temporada de crecimiento apenas recuperó la cosecha.",
+      "quote": "The Tacna data flatly contradict this in the present climate: KDD35 is exactly zero across the record, the heat-side coefficient of the primary model is small and statistically insignificant, and the counterfactual analysis shows that heat restoration alone recovers essentially none of the 2016/2024 collapses.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "costa de Tacna",
+      "period": "2015–2024",
+      "interest": 3
+    },
+    {
+      "message": "Si las emisiones siguen altas, la cosecha de aceituna del huerto estudiado en Tacna podría caer 89 % hacia 2051–2070.",
+      "explanation": "Se aplicaron aumentos de temperatura de escenarios climáticos a los registros diarios del huerto y se calculó la cosecha resultante. Es una estimación de sensibilidad para este huerto, no un pronóstico seguro para toda la región.",
+      "quote": "The CMIP6 projections place this transition on a near-term horizon: even the optimistic SSP1-2.6 scenario already produces a −52% yield loss by 2031–2050, and the high-emissions SSP5-8.5 trajectory approaches the 2024 collapse regime (−89%, 0.65 t ha−1) already by 2051–2070.",
+      "figure": {
+        "value": "−89 %",
+        "meaning": "caída proyectada de la producción"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "costa de Tacna",
+      "period": "2051–2070",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis cubre un solo huerto y ocho campañas útiles; sus resultados no se pueden trasladar sin recalibración a otras zonas o variedades. Las proyecciones son estimaciones de sensibilidad: no incluyen cambios de variedades, adaptación ni cambios en la forma de las temperaturas."
+}

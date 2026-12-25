@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "W4403602261",
+    "title": "Estimation of Glacier Outline and Volume Changes in the Vilcanota Range Snow-Capped Mountains, Peru, Using Temporal Series of Landsat and a Combination of Satellite Radar and Aerial LIDAR Images",
+    "year": 2024,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Nilton Montoya",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      },
+      {
+        "name": "Hildo Loayza",
+        "institutions": [
+          "International Potato Center",
+          "International Potato Center (Kenya)",
+          "Universidad de Huánuco"
+        ]
+      },
+      {
+        "name": "Raymundo Gutiérrez",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Marcelo Bueno",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      },
+      {
+        "name": "Roberto A. Quiroz",
+        "institutions": [
+          "Secretaría Nacional de Ciencia, Tecnología e Innovación",
+          "Instituto de Innovación Agropecuaria de Panamá"
+        ]
+      }
+    ],
+    "citations": 5,
+    "doi": "10.3390/rs16203901",
+    "url": "https://doi.org/10.3390/rs16203901",
+    "open_url": "https://www.mdpi.com/2072-4292/16/20/3901/pdf?version=1729490674"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En 23 años, el glaciar Suyuparina perdió casi una cuarta parte de su superficie en la cordillera Vilcanota, Cusco.",
+      "explanation": "Compararon imágenes satelitales de 1990 y 2013 para medir el área del glaciar. Suyuparina retrocedió más rápido que el glaciar vecino.",
+      "quote": "The Suyuparina glacier, also part of the Cordillera Vilcanota, shrank from 1.47 ± 0.12 km2in 1990 to 1.14 ± 0.11 km2in 2013, representing a loss of 22.45% over 23 years.",
+      "figure": {
+        "value": "22,45 %",
+        "meaning": "pérdida del área cubierta de nieve"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "glaciares Suyuparina y Quisoquipina, cuenca del río Sallca",
+      "period": "1990–2013",
+      "interest": 4
+    },
+    {
+      "message": "El volumen del glaciar Quisoquipina se redujo entre 2006 y 2013 en la cordillera Vilcanota, Cusco.",
+      "explanation": "Usaron imágenes de radar y mediciones aéreas para estimar los cambios de volumen en ambos glaciares.",
+      "quote": "There is a noticeable linear reduction in volume, decreasing from 11.73 km3 to 11.04 km3 for Quisoquipina, while Suyuparina decreases from 6.26 km3to 5.93 km3 (see Table 2).",
+      "figure": {
+        "value": "11,04 km³",
+        "meaning": "volumen de nieve en 2013"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "glaciar Quisoquipina, cuenca del río Sallca",
+      "period": "2006–2013",
+      "interest": 3
+    }
+  ],
+  "limits": "El método no calcula el volumen real del glaciar, sino cambios estimados en la masa de nieve. La relación con el clima se basa en un registro de unos 20 años, por lo que no demuestra que una variable climática específica cause el retroceso."
+}

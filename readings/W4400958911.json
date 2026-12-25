@@ -1,0 +1,57 @@
+{
+  "study": {
+    "id": "W4400958911",
+    "title": "Emergency Mapping for Flood Events Using Satellite Imagery (Optical and/or Synthetic Aperture Radar) and Benchmarking between Open Source and Commercial Geospatial Analysis Tools",
+    "year": 2024,
+    "kind": "preprint",
+    "source": "Preprints.org",
+    "authors": [
+      {
+        "name": "Nancy Alvan Romero",
+        "institutions": [
+          "Sapienza University of Rome"
+        ]
+      },
+      {
+        "name": "Wilson A. Suarez Alayza",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.20944/preprints202407.1784.v1",
+    "url": "https://doi.org/10.20944/preprints202407.1784.v1",
+    "open_url": "https://www.preprints.org/frontend/manuscript/987413df88510fc3d348eb3b0f3df11c/download_pub"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Íllimo, el área inundada calculada cambió de casi 3 a más de 6 kilómetros cuadrados según el satélite y la herramienta.",
+      "explanation": "Compararon cinco mapas hechos con dos satélites y distintas herramientas para el mismo distrito. La diferencia impide tomar una sola cifra como el tamaño exacto de la inundación.",
+      "quote": "The flooded areas detected by different platforms varied, with S1_GEE detecting 3.45 km2, S1_SNAP 4.30 km2, S1_SARscape 6.37 km2, COSMO_SNAP 2.72 km2, and COSMO SARscape 4.63 km2.",
+      "figure": {
+        "value": "6,37 km²",
+        "meaning": "mayor área inundada calculada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "distrito de Íllimo",
+      "period": "marzo de 2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no pudo calcular el error de las áreas inundadas porque no había un mapa oficial peruano para validar los resultados. Los mapas identifican zonas con cambios, pero no indican la profundidad de la inundación."
+}

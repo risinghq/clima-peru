@@ -1,0 +1,120 @@
+{
+  "study": {
+    "id": "W4200568285",
+    "title": "Modelling Snowmelt Runoff from Tropical Andean Glaciers under Climate Change Scenarios in the Santa River Sub-Basin (Peru)",
+    "year": 2021,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "Elmer Calizaya",
+        "institutions": [
+          "Universidad Nacional del Altiplano",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Abel Mejía",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Elgar Barboza",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      },
+      {
+        "name": "Fredy Grimaldo Calizaya Llatasi",
+        "institutions": [
+          "Universidad Nacional del Altiplano",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Fernando Corroto",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+          "Universidad Autónoma de Madrid"
+        ]
+      },
+      {
+        "name": "Rolando Salas López",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Héctor V. Vásquez",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      },
+      {
+        "name": "Efraín Y. Turpo Cayo",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 19,
+    "doi": "10.3390/w13243535",
+    "url": "https://doi.org/10.3390/w13243535",
+    "open_url": "https://www.mdpi.com/2073-4441/13/24/3535/pdf?version=1639138887"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Con emisiones intermedias, el caudal anual del río Santa podría disminuir entre 2030 y 2080.",
+      "explanation": "El modelo proyectó el caudal anual para 2030, 2050 y 2080 bajo un escenario intermedio. Esto anticipa menos agua disponible en la subcuenca a largo plazo.",
+      "quote": "The average annual discharge reports a decrease over the years of assessment. Namely, for 2030, 2050 and 2080, 104.0, 101.3 and 98.8 m3/s are projected",
+      "figure": {
+        "value": "98,8 metros cúbicos por segundo",
+        "meaning": "Caudal anual proyectado para 2080"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "subcuenca del río Santa",
+      "period": "2030–2080",
+      "interest": 4
+    },
+    {
+      "message": "Si se cumplen los escenarios climáticos, el caudal del Santa podría subir entre enero y mayo, sobre todo en marzo y abril.",
+      "explanation": "El modelo calculó los caudales mensuales futuros bajo dos escenarios climáticos. La mayor subida se concentraría al final de la temporada lluviosa, mientras los valores más bajos aparecerían entre junio y agosto.",
+      "quote": "The runoff projection under climate change scenarios shows a substantial increase from January to May, reporting the highest increases in March and April, and the lowest records from June to August.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "subcuenca del río Santa",
+      "period": "2030, 2050 y 2080",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones dependen de los escenarios climáticos y de un modelo que subestimó los caudales de invierno. La cobertura de nubes también puede reducir la precisión de la superficie nevada estimada."
+}

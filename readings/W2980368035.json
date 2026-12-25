@@ -1,0 +1,81 @@
+{
+  "study": {
+    "id": "W2980368035",
+    "title": "Early warning tropical forest loss alerts in Peru using Landsat",
+    "year": 2019,
+    "kind": "article",
+    "source": "Environmental Research Communications",
+    "authors": [
+      {
+        "name": "Christian Vargas",
+        "institutions": []
+      },
+      {
+        "name": "Joselyn Montalban",
+        "institutions": []
+      },
+      {
+        "name": "Andrés Alejandro Leon",
+        "institutions": []
+      }
+    ],
+    "citations": 49,
+    "doi": "10.1088/2515-7620/ab4ec3",
+    "url": "https://doi.org/10.1088/2515-7620/ab4ec3",
+    "open_url": "https://iopscience.iop.org/article/10.1088/2515-7620/ab4ec3/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la selva peruana, casi una quinta parte de la pérdida de bosque detectada en claros pequeños pasó a formar parte de zonas mayores antes de acabar 2017.",
+      "explanation": "Compararon el tamaño de los claros cuando aparecieron con el área acumulada al terminar el año. Esto revela que parte de la pérdida pequeña siguió creciendo.",
+      "quote": "The analysis of forest cover loss patch size shows that 19% of the forest loss that was initially detected as less than 1 ha had become a larger area of deforestation by the end of the year.",
+      "figure": {
+        "value": "19 %",
+        "meaning": "Pérdida pequeña que creció"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja",
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "bosques tropicales húmedos del Perú",
+      "period": "2017",
+      "interest": 3
+    },
+    {
+      "message": "Las alertas detectaron 1 416 kilómetros de caminos en la selva, sobre todo en Madre de Dios, Ucayali y Loreto.",
+      "explanation": "Las imágenes identificaron caminos de más de 7,5 metros dentro del bosque. La mayoría se ubicó en esos tres departamentos.",
+      "quote": "In total, 1416 km of roads wider than 7.5 meters were detected by the alerts, most of which are located in the regions of Madre de Dios, Ucayali and Loreto.",
+      "figure": {
+        "value": "1 416 kilómetros",
+        "meaning": "Caminos detectados en el bosque"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios",
+        "ucayali",
+        "loreto"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "bosques tropicales húmedos del Perú",
+      "period": "2017",
+      "interest": 3
+    }
+  ],
+  "limits": "Las alertas detectan la pérdida con imágenes ópticas, por lo que las nubes pueden ocultar parte de los claros. El método no determina por sí solo si una pérdida fue legal o ilegal."
+}

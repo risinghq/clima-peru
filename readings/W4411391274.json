@@ -1,0 +1,110 @@
+{
+  "study": {
+    "id": "W4411391274",
+    "title": "Nutrient estimation in the Peruvian upwelling system based on a neural network approach",
+    "year": 2025,
+    "kind": "article",
+    "source": "Frontiers in Marine Science",
+    "authors": [
+      {
+        "name": "Cristhian Asto",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Sorbonne Université",
+          "Instituto del Mar del Peru",
+          "Institut Pierre-Simon Laplace",
+          "Laboratoire d'Océanographie et du Climat : Expérimentations et Approches Numériques",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Anthony Bosse",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université de Toulon",
+          "Aix-Marseille Université",
+          "Institut Méditerranéen d’Océanologie",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Alice Piétri",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Sorbonne Université",
+          "Institut Pierre-Simon Laplace",
+          "Laboratoire d'Océanographie et du Climat : Expérimentations et Approches Numériques",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Raphaëlle Sauzède",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Sorbonne Université",
+          "Institut de la Mer de Villefranche"
+        ]
+      },
+      {
+        "name": "Michelle Graco",
+        "institutions": [
+          "Instituto del Mar del Peru"
+        ]
+      },
+      {
+        "name": "Dimitri Gutiérrez",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia",
+          "Instituto del Mar del Peru"
+        ]
+      },
+      {
+        "name": "François Colas",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Ifremer",
+          "Université de Bretagne Occidentale",
+          "Laboratory for Ocean Physics and Satellite Remote Sensing",
+          "Institut Universitaire Européen de la Mer",
+          "Institut de Recherche pour le Développement",
+          "Université de Bretagne Occidentale"
+        ]
+      }
+    ],
+    "citations": 5,
+    "doi": "10.3389/fmars.2025.1558747",
+    "url": "https://doi.org/10.3389/fmars.2025.1558747",
+    "open_url": "https://doi.org/10.3389/fmars.2025.1558747"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Durante El Niño, se estimaron menos nutrientes en los primeros 200 metros del mar peruano.",
+      "explanation": "La disminución estimada de nutrientes se concentró principalmente en los primeros 200 metros del mar peruano durante El Niño.",
+      "quote": "The estimated nutrients from CANYON-PU under these settings are shown in Figures 9g–l revealing a general depletion of nutrients, primarily in the upper 200 m, when the El Niño event was active.",
+      "figure": {
+        "value": "200 m",
+        "meaning": "profundidad principal de disminución"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "oceano",
+        "el-nino",
+        "biodiversidad"
+      ],
+      "place": "frente a Talara",
+      "period": "2022–2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo sobreestima los nutrientes cerca de la superficie y pierde precisión por debajo de 400 a 500 metros. La aplicación con planeadores marinos no pudo compararse con mediciones directas de nutrientes."
+}

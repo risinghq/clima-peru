@@ -1,0 +1,108 @@
+{
+  "study": {
+    "id": "W4400575651",
+    "title": "Peruvian North Coast Climate Variability and Regional Ocean–Atmosphere Forcing",
+    "year": 2024,
+    "kind": "article",
+    "source": "Coasts",
+    "authors": [
+      {
+        "name": "Mark R. Jury",
+        "institutions": [
+          "University of Zululand",
+          "University of Puerto Rico-Mayaguez"
+        ]
+      },
+      {
+        "name": "Luis E. Alfaro-Garcia",
+        "institutions": [
+          "Universidad Nacional de Trujillo"
+        ]
+      }
+    ],
+    "citations": 10,
+    "doi": "10.3390/coasts4030026",
+    "url": "https://doi.org/10.3390/coasts4030026",
+    "open_url": "https://doi.org/10.3390/coasts4030026"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Frente al valle del Moche, el mar hasta 4 °C más cálido acompaña corrientes hacia el sur y caudales altos en los ríos.",
+      "explanation": "Compararon meses secos y lluviosos en la plataforma frente a La Libertad entre 1979 y 2023. Esto relaciona el calentamiento del mar con los periodos de mayor caudal de los ríos.",
+      "quote": "In contrast, high river discharge corresponded with warm SST anomalies +4 ◦C accompanied by 0.5 m/s poleward currents, low salinity, and a shallow downwelling circulation.",
+      "figure": {
+        "value": "+4 °C",
+        "meaning": "calentamiento del mar en meses lluviosos"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "agua",
+        "tiempo",
+        "el-nino"
+      ],
+      "place": "plataforma frente a la costa norte del Perú",
+      "period": "1979–2023",
+      "interest": 3
+    },
+    {
+      "message": "En los valles de la costa norte, el calor de la tarde trae lluvias cerca del atardecer, cuando el aire húmedo sube hacia los Andes.",
+      "explanation": "Revisaron datos horarios de lluvia, temperatura y viento durante las temporadas lluviosas de 2014–2015 y 2022–2023. La lluvia se concentra al final de la tarde, cuando entra la brisa marina.",
+      "quote": "Hourly data showed the 10 ◦C heating of Peru’s north coastal plains at midday, followed by an onshore airflow of 3 m/s that lifts over the west-facing Andes, generating mean diurnal rainfall ~1 mm/h near sunset.",
+      "figure": {
+        "value": "1 mm/h",
+        "meaning": "lluvia promedio cerca del atardecer"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "agua"
+      ],
+      "place": "valles occidentales de los Andes frente a la costa norte",
+      "period": "2014–2015 y 2022–2023",
+      "interest": 3
+    },
+    {
+      "message": "En el área del Moche, las lluvias de febrero y marzo son difíciles de anticipar con varios meses de ventaja.",
+      "explanation": "Evaluaron pronósticos hechos en octubre y noviembre para las lluvias de enero a marzo. La capacidad de acierto baja mucho al llegar a febrero y marzo, lo que limita las alertas con tanta anticipación.",
+      "quote": "November forecasts are only ~5% better than October, and seasonal forecasts barely exceed ‘chance’.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": "Moche, Trujillo",
+      "period": "1980–2017",
+      "interest": 3
+    }
+  ],
+  "limits": "Las relaciones encontradas no prueban por sí solas que el calentamiento del mar cause cada inundación. Los pronósticos de febrero y marzo tienen poca precisión con varios meses de anticipación."
+}

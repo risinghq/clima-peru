@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "W7134987578",
+    "title": "Spatial Downscaling of the CHIRPS Rainfall Product Using Machine Learning Methods: The Catamayo–Chira Transboundary Basin (Ecuador-Peru) Case",
+    "year": 2026,
+    "kind": "article",
+    "source": "Hydrology",
+    "authors": [
+      {
+        "name": "Jessica Katherine Gaona Alvarado",
+        "institutions": [
+          "Universidad Nacional de Loja"
+        ]
+      },
+      {
+        "name": "Luis-Felipe Duque",
+        "institutions": [
+          "Universidad Nacional de Loja"
+        ]
+      },
+      {
+        "name": "Raúl F. Vázquez",
+        "institutions": [
+          "University of Cuenca"
+        ]
+      },
+      {
+        "name": "Candy Ocaña",
+        "institutions": [
+          "Universidad Nacional de Jaén"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.3390/hydrology13030089",
+    "url": "https://doi.org/10.3390/hydrology13030089",
+    "open_url": "https://www.mdpi.com/2306-5338/13/3/89/pdf?version=1773219832"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca Catamayo-Chira, entre Ecuador y Perú, ya hay mapas de lluvia de un kilómetro para manejar mejor el agua.",
+      "explanation": "El equipo convirtió la información satelital de lluvia de cinco kilómetros a mapas de un kilómetro en la cuenca. Esto da más detalle para evaluar el agua disponible en una zona que abastece proyectos de riego.",
+      "quote": "The satellite-based 5 km Climate Hazards Group InfraRed Precipitation with Stations (CHIRPS) dataset was downscaled to 1 km estimates for the transnational basin of Catamayo–Chira, located between Ecuador and Peru, which supplies surface water to two crucial irrigation projects in southern Ecuador and northern Peru.",
+      "figure": {
+        "value": "1 km",
+        "meaning": "detalle de los mapas de lluvia"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca transfronteriza Catamayo-Chira",
+      "period": "2001–2023",
+      "interest": 3
+    },
+    {
+      "message": "Durante El Niño de 2017, la costa de la cuenca Catamayo-Chira recibió mucha más lluvia y las zonas altas del este, menos.",
+      "explanation": "Compararon los mapas de lluvia de 2017 con los de un año normal, 2001, en la cuenca. El contraste cambia dónde se concentra el agua y afecta la lectura de la disponibilidad hídrica.",
+      "quote": "In 2017, the coastal plain west of the Andes exhibits strong positive precipitation anomalies, while negative anomalies are observed in the eastern highlands.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "el-nino",
+        "agua",
+        "tiempo"
+      ],
+      "place": "cuenca transfronteriza Catamayo-Chira",
+      "period": "2017",
+      "interest": 4
+    }
+  ],
+  "limits": "La validación usó las mismas estaciones para corregir los mapas y comprobarlos, por lo que el desempeño puede parecer mejor de lo que sería en lugares sin estaciones. Los autores advierten que los resultados son menos confiables en zonas de terreno muy complejo y valles semiáridos aislados."
+}

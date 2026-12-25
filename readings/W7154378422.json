@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "W7154378422",
+    "title": "Modeling the potential hazard of wildfires under the influence of climatic, vegetative and anthropogenic factors in the Andean and Amazonian regions of Peru",
+    "year": 2026,
+    "kind": "preprint",
+    "source": null,
+    "authors": [
+      {
+        "name": "Yerson Ccanchi",
+        "institutions": [
+          "Instituto Geofísico del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Ricardo Zubieta",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Josep J. Prado",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Jose Sinticala",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5194/egusphere-2026-1902",
+    "url": "https://doi.org/10.5194/egusphere-2026-1902",
+    "open_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-1902/egusphere-2026-1902.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En los Andes, una quinta parte de los incendios ocurrió en apenas 5 a 10 % del territorio con peligro extremo.",
+      "explanation": "Compararon incendios registrados entre 2019 y 2024 con las zonas de peligro calculadas durante sequías. Esto concentra la alerta en áreas pequeñas de los Andes.",
+      "quote": "For example, approximately 20% of wildfire events recorded between 2019 and 2024 correspond to about 5–10% of the Andean region affected by extreme wildfire hazard (level 5) during drought periods (Fig. 3d–f).",
+      "figure": {
+        "value": "20 %",
+        "meaning": "incendios en zonas de peligro extremo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "regiones andinas del Perú",
+      "period": "2019–2024",
+      "interest": 3
+    },
+    {
+      "message": "En la Amazonía peruana, entre el 10 % y el 60 % de los incendios coincidieron con zonas de peligro alto a extremo en las temporadas de mayor actividad.",
+      "explanation": "Entre 2019 y 2024, esos incendios coincidieron con zonas de peligro alto a extremo que abarcaban entre el 5 % y el 10 % de la Amazonía peruana durante las temporadas de mayor actividad.",
+      "quote": "For example, between 10% and 60% of wildfire events during 2019–2024 correspond to approximately 5–10% of the Amazonian region affected by high to extreme wildfire hazard (levels 4 and 5) during peak fire seasons (Fig. 3g–i).",
+      "figure": {
+        "value": "60 %",
+        "meaning": "máxima proporción de incendios coincidentes"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "bosques",
+        "tiempo"
+      ],
+      "place": "regiones amazónicas del Perú",
+      "period": "2019–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo no representa bien la costa y en la Amazonía funciona mejor al juntar los niveles muy alto y extremo. Los registros oficiales son aproximados y pueden omitir incendios remotos o de gran altura."
+}

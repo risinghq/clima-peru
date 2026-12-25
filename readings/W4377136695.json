@@ -1,0 +1,105 @@
+{
+  "study": {
+    "id": "W4377136695",
+    "title": "Ecophysiological controls on water use of tropical cloud forest trees in response to experimental drought",
+    "year": 2023,
+    "kind": "article",
+    "source": "Tree Physiology",
+    "authors": [
+      {
+        "name": "Mauro Brum",
+        "institutions": [
+          "University of New Hampshire"
+        ]
+      },
+      {
+        "name": "Matthew A. Vadeboncoeur",
+        "institutions": [
+          "University of New Hampshire"
+        ]
+      },
+      {
+        "name": "Heidi Asbjornsen",
+        "institutions": [
+          "University of New Hampshire"
+        ]
+      },
+      {
+        "name": "Beisit Luz Puma Vilca",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      },
+      {
+        "name": "Darcy Galiano",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      },
+      {
+        "name": "Aline Barbara Horwath",
+        "institutions": []
+      },
+      {
+        "name": "Daniel B. Metcalfe",
+        "institutions": [
+          "Umeå University"
+        ]
+      }
+    ],
+    "citations": 20,
+    "doi": "10.1093/treephys/tpad070",
+    "url": "https://doi.org/10.1093/treephys/tpad070",
+    "open_url": "https://academic.oup.com/treephys/advance-article-pdf/doi/10.1093/treephys/tpad070/50411501/tpad070.pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Los árboles de un bosque nublado peruano cambiaron su uso de agua cuando el aire superó cierto nivel de sequedad.",
+      "explanation": "Durante dos años midieron el flujo de agua en árboles de un bosque donde se simuló una sequía. El uso de agua respondió de manera distinta al superar cierto nivel de sequedad del aire, tanto en los árboles sometidos a sequía como en los demás.",
+      "quote": "In 2 years of sap flow (Js) data, we found a threshold response of water use to vapor pressure deficit vapor pressure deficit (VPD) > 1.07 kPa independent of treatment, though control trees used more soil water than the treatment trees.",
+      "figure": {
+        "value": "1,07 kPa",
+        "meaning": "umbral de sequedad del aire"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "bosques",
+        "tiempo"
+      ],
+      "place": "bosque montano nublado peruano",
+      "period": "2 años",
+      "interest": 3
+    },
+    {
+      "message": "Tras seis meses de sequía, los árboles del bosque nublado peruano usaron el agua con mayor eficiencia.",
+      "explanation": "Compararon la composición del carbono en las hojas de varias especies durante una sequía provocada. El cambio indica que los árboles ajustaron su funcionamiento para gastar menos agua por unidad de carbono.",
+      "quote": "Finally, 6 months into the experiment, the TFR treatment significantly increased iWUE in all study species.",
+      "figure": {
+        "value": "6 meses",
+        "meaning": "tiempo hasta el cambio observado"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "bosques"
+      ],
+      "place": "bosque montano nublado peruano",
+      "period": "6 meses",
+      "interest": 3
+    }
+  ],
+  "limits": "El experimento duró dos años y solo incluyó varias especies dominantes, por lo que no permite afirmar que todos los árboles respondan igual. La posible reducción de la captura de carbono se plantea como un costo probable, pero no se midió directamente en todo el ecosistema."
+}

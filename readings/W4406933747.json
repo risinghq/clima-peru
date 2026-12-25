@@ -1,0 +1,107 @@
+{
+  "study": {
+    "id": "W4406933747",
+    "title": "Future Climate Projections for Tacna, Peru: Assessing Changes in Temperature and Precipitation",
+    "year": 2025,
+    "kind": "article",
+    "source": "Atmosphere",
+    "authors": [
+      {
+        "name": "Gustavo De la Cruz",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Adrian Huerta",
+        "institutions": [
+          "University of Bern",
+          "Oeschger Centre for Climate Change Research"
+        ]
+      },
+      {
+        "name": "Pablo Juan Franco León",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Edwin Pino-Vargas",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Lía Ramos-Fernández",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      }
+    ],
+    "citations": 8,
+    "doi": "10.3390/atmos16020144",
+    "url": "https://doi.org/10.3390/atmos16020144",
+    "open_url": "https://www.mdpi.com/2073-4433/16/2/144/pdf?version=1738118863"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si las emisiones siguen altas, las noches podrían calentarse hasta cinco grados, sobre todo en la puna de Tacna, hacia fin de siglo.",
+      "explanation": "El análisis proyectó cambios en la temperatura mínima de las cuatro zonas de Tacna hasta 2100. El mayor calentamiento nocturno aparecería en la meseta alta.",
+      "quote": "Meanwhile, Tmin is expected to rise by up to +5 ◦C, particularly in the Andean Plateau.",
+      "figure": {
+        "value": "+5 °C",
+        "meaning": "Aumento de la temperatura nocturna"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "meseta andina de Tacna",
+      "period": "hacia 2100",
+      "interest": 4
+    },
+    {
+      "message": "Si las emisiones siguen altas, la lluvia anual podría caer hasta una quinta parte en las zonas altas de Tacna hacia fin de siglo.",
+      "explanation": "Los modelos compararon la lluvia futura con el periodo histórico en las cuatro zonas de Tacna. La caída sería mayor en las alturas, aunque las proyecciones tienen bastante incertidumbre.",
+      "quote": "Precipitation is projected to decrease by up to 20% annually in higher elevations, albeit with considerable uncertainty; however, no significant changes are expected in seasonal patterns.",
+      "figure": {
+        "value": "20 %",
+        "meaning": "Disminución anual de la lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "zonas altas de Tacna",
+      "period": "hacia 2100",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones de lluvia son inciertas, especialmente en la costa y las zonas bajas. Los propios autores advierten que los modelos representan peor la temperatura máxima y los detalles del relieve local."
+}

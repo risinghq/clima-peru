@@ -1,0 +1,90 @@
+{
+  "study": {
+    "id": "W7171653699",
+    "title": "Enhancing Rice Yield Prediction Through Cross-Sensor Time-Series Integration",
+    "year": 2026,
+    "kind": "article",
+    "source": "AgriEngineering",
+    "authors": [
+      {
+        "name": "Javier Quille-Mamani",
+        "institutions": [
+          "Universitat Politècnica de València"
+        ]
+      },
+      {
+        "name": "José Huanuqueño-Murillo",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Lía Ramos-Fernández",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Luis Ángel Ruiz",
+        "institutions": [
+          "Universitat Politècnica de València"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/agriengineering8080316",
+    "url": "https://doi.org/10.3390/agriengineering8080316",
+    "open_url": "https://doi.org/10.3390/agriengineering8080316"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Ferreñafe, el clima durante una etapa avanzada del arroz ayudó a estimar la cosecha.",
+      "explanation": "La humedad, la lluvia y la evaporación durante esa etapa aportaron información útil para estimar el rendimiento.",
+      "quote": "Overall, these results indicate that yield prediction was mainly associated with phenological descriptors of the post-peak phase and with climatic conditions during the Max–Offset window, particularly relative humidity, precipitation, and evapotranspiration.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "valle Chancay-Lambayeque, Ferreñafe",
+      "period": "2022–2023",
+      "interest": 3
+    },
+    {
+      "message": "Con El Niño costero, hubo menos imágenes de un satélite y empeoró la estimación de la cosecha de arroz en Ferreñafe.",
+      "explanation": "Entre las campañas de 2022 y 2023, la disponibilidad de imágenes de un satélite cayó un 36 % y bajó el desempeño de las estimaciones.",
+      "quote": "The 2023 Coastal El Niño, a localized warm-pool anomaly that increases cloud cover during the rice cropping window [57], left a simultaneous signature across our results: S2 density fell by 36%, S2–PS rRMSE rose from 21.81% to 33.21%, and ML performance dropped to R2cv = 0.30.",
+      "figure": {
+        "value": "36 %",
+        "meaning": "caída de imágenes disponibles"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "el-nino",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "valle Chancay-Lambayeque, Ferreñafe",
+      "period": "2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio solo evaluó 72 parcelas en un valle costero y usó una estación meteorológica. Sus resultados todavía deben comprobarse en otros valles, más años y otros eventos de El Niño."
+}

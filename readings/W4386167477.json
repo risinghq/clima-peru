@@ -1,0 +1,110 @@
+{
+  "study": {
+    "id": "W4386167477",
+    "title": "Convection-Permitting Simulations of Precipitation over the Peruvian Central Andes: Strong Sensitivity to Planetary Boundary Layer Parameterization",
+    "year": 2023,
+    "kind": "article",
+    "source": "Journal of Hydrometeorology",
+    "authors": [
+      {
+        "name": "Yongjie Huang",
+        "institutions": [
+          "University of Oklahoma"
+        ]
+      },
+      {
+        "name": "Ming Xue",
+        "institutions": [
+          "University of Oklahoma"
+        ]
+      },
+      {
+        "name": "Xiao‐Ming Hu",
+        "institutions": [
+          "University of Oklahoma"
+        ]
+      },
+      {
+        "name": "Elinor R. Martin",
+        "institutions": [
+          "South Central Climate Adaptation Science Center",
+          "University of Oklahoma"
+        ]
+      },
+      {
+        "name": "Héctor Mayol Novoa",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Renee A. McPherson",
+        "institutions": [
+          "South Central Climate Adaptation Science Center",
+          "University of Oklahoma"
+        ]
+      },
+      {
+        "name": "Andres Vitaliano Perez",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Isaac Yanqui Morales",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      }
+    ],
+    "citations": 13,
+    "doi": "10.1175/jhm-d-22-0173.1",
+    "url": "https://doi.org/10.1175/jhm-d-22-0173.1",
+    "open_url": null
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la ladera oriental de los Andes centrales peruanos aparecen cuatro zonas de lluvia intensa ligadas al viento y al relieve.",
+      "explanation": "Doce simulaciones de lluvia reprodujeron cuatro focos que también aparecen en los registros y mapas comparados. El relieve y los vientos ayudan a ubicar dónde se concentra la lluvia.",
+      "quote": "All simulations correctly capture four precipitation hotspots associated with prevailing winds and terrain features along the east slope of the Andes, though they generally overestimate the precipitation intensity.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "ladera oriental de los Andes centrales del Perú",
+      "period": "verano austral",
+      "interest": 3
+    },
+    {
+      "message": "En los Andes centrales peruanos llueve más por la tarde, mientras que en la ladera oriental el pico llega de madrugada.",
+      "explanation": "Las simulaciones reprodujeron el horario diario de mayor lluvia en los Andes centrales y en la ladera oriental. Esta diferencia importa para anticipar mejor cuándo se concentran las lluvias en cada zona.",
+      "quote": "All simulations successfully capture the diurnal precipitation peak time mainly in the afternoon over the Peruvian central Andes and in the early morning along the east slope.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Andes centrales del Perú y ladera oriental",
+      "period": "verano austral",
+      "interest": 3
+    }
+  ],
+  "limits": "Las simulaciones suelen sobreestimar la intensidad de la lluvia. El texto tampoco permite elegir una configuración válida para todas las zonas, porque hay diferencias importantes en la Amazonía occidental."
+}

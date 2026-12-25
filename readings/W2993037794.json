@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "W2993037794",
+    "title": "RealTime Wireless Monitoring System of CO2 and CH4 in Juliaca-Perú",
+    "year": 2019,
+    "kind": "conference-paper",
+    "source": "IEEE International Conference on Intelligent Data Acquisition and Advanced Computing Systems: Technology and Applications (IDAACS)",
+    "authors": [
+      {
+        "name": "Jorge Javier Mendoza Montoya",
+        "institutions": [
+          "Universidad Andina Néstor Cáceres Velásquez"
+        ]
+      },
+      {
+        "name": "José Chilo",
+        "institutions": [
+          "University of Gävle"
+        ]
+      }
+    ],
+    "citations": 7,
+    "doi": "10.1109/idaacs.2019.8924332",
+    "url": "https://doi.org/10.1109/idaacs.2019.8924332",
+    "open_url": null
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En las zonas de Juliaca con más vehículos se registró más dióxido de carbono en el aire.",
+      "explanation": "El sistema midió gases en distintos puntos de la ciudad y encontró más dióxido de carbono donde circulaban muchos vehículos. Esto identifica zonas urbanas con mayor presencia de emisiones.",
+      "quote": "We could observe that the CO2 content in places with a large number of vehicles is high",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "ciudades",
+        "tiempo"
+      ],
+      "place": "Juliaca",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En los mercados y lugares con residuos orgánicos de Juliaca se registró más metano.",
+      "explanation": "Las mediciones en campo detectaron más metano cerca de residuos orgánicos, como los del mercado de productos frescos. Esto señala puntos de la ciudad con mayor presencia de metano.",
+      "quote": "places with organic waste, like fresch product market, the CH4 content is also high.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "residuos",
+        "ciudades"
+      ],
+      "place": "mercado de productos frescos de Juliaca",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El texto no da cantidades exactas ni permite saber cuánto aportan estas emisiones al total de Juliaca. Tampoco permite afirmar que los gases causen daños concretos a la salud."
+}

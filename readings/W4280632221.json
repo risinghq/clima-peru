@@ -1,0 +1,108 @@
+{
+  "study": {
+    "id": "W4280632221",
+    "title": "Wind Characteristics and Wind Energy Potential in Andean Towns in Northern Peru between 2016 and 2020: A Case Study of the City of Chachapoyas",
+    "year": 2022,
+    "kind": "article",
+    "source": "Sustainability",
+    "authors": [
+      {
+        "name": "Jesús Rascón",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Wildor Gosgot Ángeles",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Manuel Oliva",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Miguel Ángel Barrena Gurbillón",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      }
+    ],
+    "citations": 14,
+    "doi": "10.3390/su14105918",
+    "url": "https://doi.org/10.3390/su14105918",
+    "open_url": "https://www.mdpi.com/2071-1050/14/10/5918/pdf?version=1652431174"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Chachapoyas predominan los vientos débiles del este y noreste, con el este-noreste como dirección más frecuente.",
+      "explanation": "Midieron viento cada hora entre 2016 y 2020 en una estación de la ciudad. Esto orienta dónde y qué tipo de equipo pequeño podría instalarse.",
+      "quote": "For 2016–2020, the most predominant winds are from the East-Northeast (ENE) direction with 20% of the data, the Northeast (NE) direction with approximately 12.5% of the data. Weak winds are most common in wind speed, followed by moderate and strong winds (Figure 2).",
+      "figure": {
+        "value": "20 %",
+        "meaning": "Datos con viento del este-noreste"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "ciudad de Chachapoyas",
+      "period": "2016–2020",
+      "interest": 3
+    },
+    {
+      "message": "En Chachapoyas hay más viento en la época seca, sobre todo entre junio y agosto, que durante los meses de lluvia.",
+      "explanation": "Compararon la frecuencia del viento entre las épocas húmeda y seca y revisaron cada mes de 2016 a 2020. La diferencia importa para calcular cuándo produciría más energía.",
+      "quote": "During the wet season, the frequency of winds is lower than in the dry season. The months with the highest wind frequency are June, July and August, which are ideal for wind energy generation (Figure 4).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "ciudad de Chachapoyas",
+      "period": "2016–2020",
+      "interest": 3
+    },
+    {
+      "message": "En Chachapoyas podrían funcionar molinos pequeños de eje vertical, pero el viento no alcanza para un parque eólico.",
+      "explanation": "El análisis de velocidades y direcciones llevó a recomendar equipos verticales de baja potencia, como Savonius y Darreius. La energía serviría para consumos pequeños o para apoyar la red, no para un gran parque.",
+      "quote": "All in all, it can be affirmed that the city of Chachapoyas has potential for wind energy generation through the installation of low-power wind turbines. VAWTs of the Savonius and Darreius types are the most recommended. The energy generated can be used to supply activities that require small energy consumption or complement the electricity network, reducing the expenses of families or institutions. Nevertheless, wind speeds found in Chachapoyas do not support the establishment of a wind power park.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "ciudad de Chachapoyas",
+      "period": "2016–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "Las conclusiones se basan en una sola estación ubicada en el campus universitario, por lo que no representan necesariamente toda la ciudad ni otras localidades andinas. El estudio tampoco demuestra el rendimiento real o el costo de instalar los molinos."
+}

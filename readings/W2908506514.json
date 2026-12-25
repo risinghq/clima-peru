@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "W2908506514",
+    "title": "Analysis of the Performance of Various PV Module Technologies in Peru",
+    "year": 2019,
+    "kind": "article",
+    "source": "Energies",
+    "authors": [
+      {
+        "name": "Irene Romero-Fiances",
+        "institutions": [
+          "Universidad de Jaén"
+        ]
+      },
+      {
+        "name": "Emilio Muñoz",
+        "institutions": [
+          "Universidad de Jaén"
+        ]
+      },
+      {
+        "name": "Rafael Espinoza",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Gustavo Nofuentes",
+        "institutions": [
+          "Universidad de Jaén"
+        ]
+      },
+      {
+        "name": "Juan de la Casa",
+        "institutions": [
+          "Universidad de Jaén"
+        ]
+      }
+    ],
+    "citations": 75,
+    "doi": "10.3390/en12010186",
+    "url": "https://doi.org/10.3390/en12010186",
+    "open_url": "https://www.mdpi.com/1996-1073/12/1/186/pdf?version=1546928773"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Arequipa, los paneles solares produjeron entre 1 770 y 1 992 kilovatios-hora por cada kilovatio instalado al año.",
+      "explanation": "Se midió durante tres años el rendimiento de un sistema solar en Arequipa. La ciudad tuvo la mayor producción anual entre los lugares evaluados.",
+      "quote": "Arequipa showed the highest effective solar resource and the most relatively stable monthly effective irradiation profile. This resulted in values of Yf,annual for the sc-Si PV system located in this site that lay between 1770 and 1992 kWh·kW−1.",
+      "figure": {
+        "value": "1770–1992 kilovatios-hora por kilovatio",
+        "meaning": "Producción anual por capacidad instalada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "Arequipa",
+      "period": "agosto de 2015–julio de 2018",
+      "interest": 3
+    },
+    {
+      "message": "En Lima, dejar los paneles solares sin limpiar podría reducir la generación anual hasta en una quinta parte.",
+      "explanation": "Dos sensores separados por aproximadamente un kilómetro, uno limpiado cada semana y otro sin limpiar, permitieron estimar una pérdida de hasta 21 por ciento de la generación potencial por la suciedad.",
+      "quote": "Therefore, as much as 21% of potential PV generation is estimated to be lost due to leaving the PV field unclean, which is a far larger loss than those reported in more rainy and temperate climates [49].",
+      "figure": {
+        "value": "21 %",
+        "meaning": "Pérdida estimada por dejar sucios los paneles"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Lima",
+      "period": "agosto de 2017–julio de 2018",
+      "interest": 3
+    }
+  ],
+  "limits": "La comparación entre tecnologías en Lima no es completamente directa porque un sistema se limpió semanalmente y el otro no. Los autores también advierten que el resultado de los paneles de película delgada puede estar sobreestimado y que falta conocer su desgaste a largo plazo."
+}

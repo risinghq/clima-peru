@@ -1,0 +1,138 @@
+{
+  "study": {
+    "id": "W4402993161",
+    "title": "Future changes of precipitation types in the Peruvian Andes",
+    "year": 2024,
+    "kind": "article",
+    "source": "Scientific Reports",
+    "authors": [
+      {
+        "name": "Valeria Llactayo",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos",
+          "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña"
+        ]
+      },
+      {
+        "name": "Jairo M. Valdivia",
+        "institutions": [
+          "University of Colorado Boulder",
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Christian Yarlequé",
+        "institutions": [
+          "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña",
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Stephany Callañaupa",
+        "institutions": [
+          "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña"
+        ]
+      },
+      {
+        "name": "Elver Villalobos‐Puma",
+        "institutions": [
+          "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña"
+        ]
+      },
+      {
+        "name": "David Guizado",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Robert A. Alvarado-Lugo",
+        "institutions": [
+          "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña"
+        ]
+      }
+    ],
+    "citations": 20,
+    "doi": "10.1038/s41598-024-71840-2",
+    "url": "https://doi.org/10.1038/s41598-024-71840-2",
+    "open_url": "https://www.nature.com/articles/s41598-024-71840-2.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Con 2 °C más en Huaytapallana, la lluvia podría reemplazar casi toda la nieve y el granizo que alimentan al glaciar.",
+      "explanation": "El modelo combinó temperaturas observadas en Huaytapallana con escenarios futuros. Esto podría acelerar la pérdida de hielo y cambiar el agua disponible río abajo.",
+      "quote": "Our model indicates a significant shift from solid to liquid precipitation with just a 2 °C increase in temperature, transitioning from around 50% solid precipitation at present to less than 10% with the 2 °C increase.",
+      "figure": {
+        "value": "menos de 10 %",
+        "meaning": "precipitación sólida proyectada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "glaciares",
+        "agua",
+        "tiempo"
+      ],
+      "place": "glaciar Huaytapallana",
+      "period": "hacia 2090",
+      "interest": 4
+    },
+    {
+      "message": "En Huaytapallana, las nevadas podrían ser un 80 % menos frecuentes si la temperatura sube 2 °C.",
+      "explanation": "Durante 89 eventos medidos entre noviembre de 2022 y marzo de 2023, la nieve, el granizo y el granizo blando sumaron casi la mitad, pero el modelo proyectó una fuerte caída con más calor. Eso reduce el agua que queda almacenada temporalmente en el glaciar.",
+      "quote": "Similarly, our results indicate that snowfall frequency will be reduced by about 60% and 80% with air temperature rises of about 1 °C and 2 °C, respectively, compared to current times (Fig. 6).",
+      "figure": {
+        "value": "80 %",
+        "meaning": "reducción proyectada de nevadas"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "glaciar Huaytapallana",
+      "period": "hacia 2070",
+      "interest": 3
+    },
+    {
+      "message": "En Huaytapallana, la noche concentra más precipitación sólida que el día, mientras la lluvia domina durante las horas de sol.",
+      "explanation": "Los investigadores analizaron 89 eventos registrados entre noviembre de 2022 y marzo de 2023 y separaron las horas diurnas de las nocturnas. Esta diferencia ayuda a entender cuándo se acumula nieve y cuándo el agua escurre o se infiltra.",
+      "quote": "The pattern changes significantly at night, with the solid phase gaining prominence and accounting for 77.4% of total precipitation.",
+      "figure": {
+        "value": "77,4 %",
+        "meaning": "precipitación sólida nocturna"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "glaciares",
+        "tiempo"
+      ],
+      "place": "glaciar Huaytapallana",
+      "period": "noviembre de 2022–marzo de 2023",
+      "interest": 3
+    }
+  ],
+  "limits": "Las observaciones locales cubren solo un año de precipitación. El modelo no incorpora otros factores, como vientos, nubes, vapor de agua y aerosoles, y el equipo puede confundir granizo pequeño con granizo blando."
+}

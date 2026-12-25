@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "W7219265166",
+    "title": "Climatología de la clorofila-a frente a la costa peruana usando el sensor SeaWiFS (1997-2010",
+    "year": 2025,
+    "kind": "article",
+    "source": "Acta Oceanografica del Pacifico/Acta Oceanográfica del Pacífico",
+    "authors": [
+      {
+        "name": "Luis Escudero",
+        "institutions": []
+      },
+      {
+        "name": "Han Xu",
+        "institutions": []
+      },
+      {
+        "name": "Jesús Ledesma",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://actaoceanografica.inocar.mil.ec/index.php/raop/article/view/92",
+    "open_url": "https://actaoceanografica.inocar.mil.ec/index.php/raop/article/download/92/306"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Entre enero y abril, la franja costera peruana concentra mucha más vida microscópica que el mar abierto.",
+      "explanation": "Se midió la clorofila mensualmente entre 1998 y 2007 en la costa y mar abierto. La diferencia marca cuándo y dónde el mar sostiene más vida.",
+      "quote": "Las mayores concentraciones de Chl (>20 mg/m³) se registraron consistentemente en la plataforma continental y la zona del talud durante los meses de enero a abril, coincidiendo con el período de máxima productividad biológica en el sistema de afloramiento peruano.",
+      "figure": {
+        "value": ">20 mg/m³",
+        "meaning": "concentración en aguas costeras"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "oceano"
+      ],
+      "place": "plataforma continental peruana",
+      "period": "1998–2007",
+      "interest": 3
+    },
+    {
+      "message": "Frente a la costa peruana hubo menos vida microscópica durante El Niño de 1997-1998 y más durante La Niña de 2010.",
+      "explanation": "Al comparar las concentraciones de clorofila durante El Niño y La Niña entre 1997 y 2010, la respuesta del mar cambió según el evento, algo relevante para anticipar cambios en su productividad.",
+      "quote": "Durante los eventos de El Niño, se observaron respuestas contrastantes: mientras que el evento de 1997–1998 generó anomalías negativas ampliamente distribuidas (hasta –3 mg/m³ en la plataforma), el evento de 2007 se asoció a anomalías positivas (+1.5 mg/m³). Por otro lado, durante los eventos de La Niña (2007 y 2010), las anomalías fueron mayormente positivas, destacando especialmente en 2010 con valores máximos de +3.5 mg/m³.",
+      "figure": {
+        "value": "+3,5 mg/m³",
+        "meaning": "aumento máximo durante La Niña"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "oceano"
+      ],
+      "place": "plataforma continental peruana",
+      "period": "1997–2010",
+      "interest": 4
+    },
+    {
+      "message": "Entre Pisco y Pimentel, la vida microscópica del mar mostró una tendencia al aumento durante los años observados.",
+      "explanation": "Se analizaron las tendencias de clorofila en la plataforma continental entre 1997 y 2010. El aumento fue significativo en el tramo entre Pisco y Pimentel.",
+      "quote": "La tendencia espacial mostró un incremento significativo de Chl en la plataforma continental entre Pisco y Pimentel (+1.5 mg/m³ por década).",
+      "figure": {
+        "value": "+1,5 mg/m³ por década",
+        "meaning": "aumento de clorofila"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [
+        "ica",
+        "lima",
+        "ancash",
+        "la-libertad",
+        "lambayeque"
+      ],
+      "topics": [
+        "oceano"
+      ],
+      "place": "plataforma continental entre Pisco y Pimentel",
+      "period": "1997–2010",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio describe cambios observados hasta 2010, pero no permite proyectar cómo será la productividad marina en el futuro. Las cifras dependen de mediciones satelitales: SeaWiFS subestimó las concentraciones frente a MODIS."
+}

@@ -1,0 +1,130 @@
+{
+  "study": {
+    "id": "W7168255542",
+    "title": "Hydrological Vulnerability Assessment of the Pañe Reservoir Using Spatially Distributed Modeling in Google Earth Engine Under CMIP6 Climate Scenarios and Increasing Water Demand",
+    "year": 2026,
+    "kind": "article",
+    "source": "Environments",
+    "authors": [
+      {
+        "name": "Flor de Liz Alvarez Cabana",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Sebastián Adolfo Zúñiga Medina",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Sonia Lazarte Arredondo",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      },
+      {
+        "name": "Rosa María Morán-Silva",
+        "institutions": [
+          "Universidad Nacional del Santa"
+        ]
+      },
+      {
+        "name": "Jorge Polanco-Argüelles",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Ronny Ivan Gonzales Medina",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Juan Adriel Carlos Mendoza",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/environments13070398",
+    "url": "https://doi.org/10.3390/environments13070398",
+    "open_url": "https://doi.org/10.3390/environments13070398"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si la demanda de agua se duplica, el almacenamiento del reservorio Pañe podría caer cada década en Arequipa bajo un escenario de emisiones medias.",
+      "explanation": "El modelo proyectó el almacenamiento hasta 2100 con una demanda 100% mayor. Esto pondría más presión sobre la seguridad del agua en el sistema Pañe.",
+      "quote": "however, a 100% demand increase produces negative trends of up to −2.8 ×106 m3/decade under SSP2-4.5.",
+      "figure": {
+        "value": "−2,8 × 10⁶ m³/década",
+        "meaning": "Caída máxima del almacenamiento por década"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "reservorio Pañe",
+      "period": "hacia 2100",
+      "interest": 4
+    },
+    {
+      "message": "En Arequipa, más lluvia concentrada en la época húmeda no aseguraría agua en Pañe durante la época seca si aumenta la demanda.",
+      "explanation": "El modelo proyectó más agua de lluvia concentrada en la temporada húmeda bajo los dos escenarios climáticos. Esa concentración no garantiza reservas suficientes durante la época seca.",
+      "quote": "These trends suggest greater wet-season concentration of water inputs, but not necessarily improved dry-season security under rising demand.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "reservorio Pañe",
+      "period": "hacia 2100",
+      "interest": 4
+    },
+    {
+      "message": "Con emisiones altas, el reservorio Pañe, en Arequipa, podría calentarse y perder más agua por evaporación, con riesgo para su calidad.",
+      "explanation": "Las proyecciones estimaron un aumento de la temperatura del reservorio bajo el escenario de emisiones altas. El calentamiento podría aumentar las pérdidas por evaporación y crear condiciones favorables para el deterioro de la calidad del agua.",
+      "quote": "Reservoir warming reaches +0.60 °C/decade under SSP5-8.5, which may increase evaporative losses and could create conditions more favorable to water-quality deterioration.",
+      "figure": {
+        "value": "+0,60 °C/década",
+        "meaning": "Aumento de temperatura del reservorio"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "reservorio Pañe",
+      "period": "hacia 2100",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones dependen de los escenarios climáticos y de las trayectorias de demanda; no indican cuál futuro ocurrirá. El texto tampoco cuantifica cuánto empeoraría la calidad del agua."
+}

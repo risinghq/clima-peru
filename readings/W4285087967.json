@@ -1,0 +1,156 @@
+{
+  "study": {
+    "id": "W4285087967",
+    "title": "Enhanced Integration of Health, Climate, and Air Quality Management Planning at the Urban Scale",
+    "year": 2022,
+    "kind": "article",
+    "source": "Frontiers in Sustainable Cities",
+    "authors": [
+      {
+        "name": "Gary N. Kleiman",
+        "institutions": []
+      },
+      {
+        "name": "Susan Casper Anenberg",
+        "institutions": [
+          "George Washington University"
+        ]
+      },
+      {
+        "name": "Zoë A. Chafe",
+        "institutions": []
+      },
+      {
+        "name": "Desmond C. Appiah",
+        "institutions": []
+      },
+      {
+        "name": "Tibebu Assefa",
+        "institutions": []
+      },
+      {
+        "name": "Andrea Bizberg",
+        "institutions": []
+      },
+      {
+        "name": "Toby Coombes",
+        "institutions": []
+      },
+      {
+        "name": "Doroti Cuestas",
+        "institutions": []
+      },
+      {
+        "name": "Daven K. Henze",
+        "institutions": [
+          "University of Colorado Boulder"
+        ]
+      },
+      {
+        "name": "Alexander Kessler",
+        "institutions": [
+          "Middlebury College"
+        ]
+      },
+      {
+        "name": "Iyad Kheirbek",
+        "institutions": []
+      },
+      {
+        "name": "Patrick L. Kinney",
+        "institutions": [
+          "Boston University"
+        ]
+      },
+      {
+        "name": "Musa Mahlatji",
+        "institutions": []
+      },
+      {
+        "name": "Julian D. Marshall",
+        "institutions": [
+          "University of Washington"
+        ]
+      },
+      {
+        "name": "Seneca Naidoo",
+        "institutions": []
+      },
+      {
+        "name": "Nwabisa Potwana",
+        "institutions": []
+      },
+      {
+        "name": "Adriana Rodriguez",
+        "institutions": []
+      },
+      {
+        "name": "Christopher W. Tessum",
+        "institutions": [
+          "University of Illinois Urbana-Champaign"
+        ]
+      },
+      {
+        "name": "Culley Thomas",
+        "institutions": []
+      }
+    ],
+    "citations": 16,
+    "doi": "10.3389/frsc.2022.934672",
+    "url": "https://doi.org/10.3389/frsc.2022.934672",
+    "open_url": "https://www.frontiersin.org/articles/10.3389/frsc.2022.934672/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si Lima aplica su plan climático más ambicioso, podría reducir 59 % de sus emisiones para 2050.",
+      "explanation": "Compararon varios escenarios de acción climática para seis ciudades y calcularon sus emisiones futuras. En Lima, la reducción dependería de aplicar todas las medidas del escenario más ambicioso.",
+      "quote": "For example, implementing the “Ambitious” scenario yielded between 59% (Lima) and 91% (Buenos Aires) reductions in CO2e and between 1% (Johannesburg) and 72% (Buenos Aires) reductions in PM2.5 by 2050.",
+      "figure": {
+        "value": "59 %",
+        "meaning": "reducción de emisiones para 2050"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Lima",
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "En Lima, refinerías, cementeras y otras industrias aportan contaminación que podría faltar en el inventario climático.",
+      "explanation": "Al revisar datos locales, encontraron fuentes industriales que no aparecían en el inventario usado para planificar el clima. Algunas emisiones podrían estar incluidas en otras categorías del inventario.",
+      "quote": "Other industrial sources were not reflected in the GPC inventory, including zinc and copper refineries, cement production, fish flour and oil refineries. Together, these sources accounted for an additional 14.1 µg/m3 of ambient PM2.5 in the city, which was not initially reflected when using the GPC inventory alone.",
+      "figure": {
+        "value": "14,1 µg/m³",
+        "meaning": "contaminación industrial adicional"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "salud",
+        "ciudades"
+      ],
+      "place": "Lima",
+      "period": "2019",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis climático no permite afirmar que las emisiones realmente bajarán si las medidas no se ejecutan. Sus cálculos de contaminación son preliminares y dependen de datos locales que pueden ser inciertos."
+}

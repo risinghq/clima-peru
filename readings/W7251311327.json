@@ -1,0 +1,130 @@
+{
+  "study": {
+    "id": "W7251311327",
+    "title": "Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis",
+    "year": 2026,
+    "kind": "article",
+    "source": "International Journal of Applied Earth Observation and Geoinformation",
+    "authors": [
+      {
+        "name": "Bruno Kadafi Cárdenas Morales",
+        "institutions": [
+          "Universidad Nacional Autónoma de Huanta"
+        ]
+      },
+      {
+        "name": "Saríah Fanny Oré Gálvez",
+        "institutions": [
+          "Universidad Nacional Autónoma de Huanta"
+        ]
+      },
+      {
+        "name": "Walter Victor Castro Aponte",
+        "institutions": [
+          "Universidad Nacional Autónoma de Huanta"
+        ]
+      },
+      {
+        "name": "Rubén Ñaupari Molina",
+        "institutions": [
+          "Universidad Nacional Autónoma de Huanta"
+        ]
+      },
+      {
+        "name": "Solón Dante Carhuallanqui Ibarra",
+        "institutions": [
+          "Universidad Nacional Autónoma de Huanta"
+        ]
+      },
+      {
+        "name": "Crispin H. W. Barnes",
+        "institutions": [
+          "University of Cambridge"
+        ]
+      },
+      {
+        "name": "Juan Carlos Terres León",
+        "institutions": [
+          "Universidad Nacional José María Arguedas"
+        ]
+      },
+      {
+        "name": "Diego Fernando Ducart",
+        "institutions": [
+          "Universidade Estadual de Campinas (UNICAMP)"
+        ]
+      },
+      {
+        "name": "Henry Sanchez Cornejo",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      },
+      {
+        "name": "Luis De Los Santos Valladares",
+        "institutions": [
+          "L. N. Gumilyov Eurasian National University",
+          "Al-Farabi Kazakh National University",
+          "University of Cambridge"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1016/j.jag.2026.105719",
+    "url": "https://doi.org/10.1016/j.jag.2026.105719",
+    "open_url": "https://www.sciencedirect.com/science/article/pii/S1569843226006357/pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Entre 71 y 75 % de los parches de bosque seco estudiados en Huanta mostró señales de pérdida de verdor entre 2018 y 2024.",
+      "explanation": "Las imágenes de 152 parches apuntan a una pérdida de verdor extendida, aunque hay poca certeza sobre la tendencia de cada parche por separado.",
+      "quote": "Although individual Mann–Kendall tests provided little evidence of significant patch-level trends after multiple-testing correction, 71–75% of patches exhibited negative Sen slopes across indices, and population-level bootstrap inference supported a consistent directional shift toward decline.",
+      "figure": {
+        "value": "71–75 %",
+        "meaning": "parches con pérdida de verdor"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "bosques",
+        "tiempo"
+      ],
+      "place": "bosques secos andinos de Huanta",
+      "period": "2018–2024",
+      "interest": 3
+    },
+    {
+      "message": "La diferencia entre temporadas de verdor disminuyó en casi todos los parches de Huanta, pero el resultado depende mucho de lo ocurrido en 2023.",
+      "explanation": "Se compararon las imágenes de las dos temporadas de cada año en los 152 parches. Esto indica que el cambio estacional se está estrechando, aunque 2023 influye fuertemente en la señal.",
+      "quote": "The strongest signal involved seasonal dynamics: 92–96% of patches showed declining calendar-based semiannual vegetation contrasts, with negative mean and median trends remaining robust under 2-, 3-, and 4-km spatial-block resampling, although this pattern was strongly sensitive to the inclusion of 2023.",
+      "figure": {
+        "value": "92–96 %",
+        "meaning": "parches con menor contraste estacional"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "bosques",
+        "tiempo"
+      ],
+      "place": "bosques secos andinos de Huanta",
+      "period": "2018–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "Las pruebas por parche individual dieron poca evidencia de tendencias significativas. La relación entre lluvias y vegetación fue exploratoria y no permite afirmar que la lluvia causó los cambios."
+}

@@ -1,0 +1,78 @@
+{
+  "study": {
+    "id": "W7204877360",
+    "title": "GHI-based PV yield assessment in high-altitude Andean sites: workflow performance and systematic limitations of irradiance decomposition models",
+    "year": 2026,
+    "kind": "article",
+    "source": "Solar Energy Advances",
+    "authors": [
+      {
+        "name": "Miriam Manrique",
+        "institutions": [
+          "Consejo Nacional de Investigaciones Científicas y Técnicas",
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Rubén D. Ledesma",
+        "institutions": [
+          "National University of Salta",
+          "Consejo Nacional de Investigaciones Científicas y Técnicas"
+        ]
+      },
+      {
+        "name": "Nicolás Rivera-Lera",
+        "institutions": [
+          "National University of Salta",
+          "Consejo Nacional de Investigaciones Científicas y Técnicas"
+        ]
+      },
+      {
+        "name": "Manoel Henrique de Oliveira Pedrosa Filho",
+        "institutions": [
+          "Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco"
+        ]
+      },
+      {
+        "name": "Germán Ariel Salazar",
+        "institutions": [
+          "National University of Salta",
+          "Consejo Nacional de Investigaciones Científicas y Técnicas",
+          "Universidad Nacional de Ingeniería"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1016/j.seja.2026.100148",
+    "url": "https://doi.org/10.1016/j.seja.2026.100148",
+    "open_url": "https://www.sciencedirect.com/science/article/pii/S2667113126000215/pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Majes y Cota Cota, un panel solar bien orientado podría producir cerca de mil kilovatios-hora al año, con poca pérdida si se desvía un poco.",
+      "explanation": "Combinaron tres años de mediciones con datos climáticos para estimar 25 años de producción por hora. La orientación exacta tendría poca importancia si se mantiene cerca de la ideal.",
+      "quote": "optimal annual yields reached approximately 1042 kWh per panel at Majes and 1018 kWh at Cota Cota, with low sensitivity to small deviations from the ideal orientation.",
+      "figure": {
+        "value": "1042 kWh por panel",
+        "meaning": "Producción anual estimada en Majes"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "energia"
+      ],
+      "place": "Cota Cota y Pampas de Majes",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "No permite saber cuál de los dos cálculos de luz difusa se acerca a la realidad. Faltaron mediciones directas de sus componentes para validar o ajustar los modelos localmente."
+}

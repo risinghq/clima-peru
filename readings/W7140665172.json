@@ -1,0 +1,88 @@
+{
+  "study": {
+    "id": "W7140665172",
+    "title": "Soil organic carbon content mapping along the coast of northern Peru: an ensemble machine learning approach",
+    "year": 2026,
+    "kind": "article",
+    "source": "Frontiers in Soil Science",
+    "authors": [
+      {
+        "name": "Wilian Salazar",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Carlos Carbajal",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      },
+      {
+        "name": "Rodolfo Chuchon-Remon",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      }
+    ],
+    "citations": 3,
+    "doi": "10.3389/fsoil.2026.1745154",
+    "url": "https://doi.org/10.3389/fsoil.2026.1745154",
+    "open_url": "https://public-pages-files-2025.frontiersin.org/journals/soil-science/articles/10.3389/fsoil.2026.1745154/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca del río Motupe, los suelos guardan poco carbono orgánico: el promedio fue de apenas 0,65 %.",
+      "explanation": "Analizaron 109 muestras tomadas entre septiembre y diciembre de 2023 en la cuenca del Motupe. Los niveles bajos de carbono pueden reducir la capacidad del suelo para retener agua y nutrientes.",
+      "quote": "SOC values obtained in the laboratory ranged from 0.42 to 0.87%, with a mean of 0.65%.",
+      "figure": {
+        "value": "0,65 %",
+        "meaning": "carbono orgánico promedio del suelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "cuenca del río Motupe",
+      "period": "septiembre–diciembre de 2023",
+      "interest": 3
+    },
+    {
+      "message": "En la cuenca del río Motupe, cinco de seis cálculos situaron los suelos con más carbono en las zonas altas, por encima de 0,8 %.",
+      "explanation": "Los cálculos compararon el carbono del suelo entre las distintas partes de la cuenca. Cinco situaron las concentraciones más altas en las zonas altas; el otro mostró allí concentraciones menores.",
+      "quote": "The highest SOC values, exceeding 0.8%, were observed in the upper part of the watershed in five of the six evaluated models.",
+      "figure": {
+        "value": "> 0,8 %",
+        "meaning": "carbono orgánico en zonas altas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agricultura",
+        "bosques"
+      ],
+      "place": "parte alta de la cuenca del río Motupe",
+      "period": "2023",
+      "interest": 2
+    }
+  ],
+  "limits": "Las muestras fueron pocas y hubo menos puntos en zonas difíciles de acceder, por lo que el mapa puede perder cambios pequeños. Los resultados describen la cuenca del río Motupe y no permiten afirmar que toda la costa norte tenga los mismos niveles."
+}

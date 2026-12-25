@@ -1,0 +1,100 @@
+{
+  "study": {
+    "id": "W4382791003",
+    "title": "Moisture Sources and Rainfall δ18O Variability over the Central Andes of Peru—A Case Study from the Mantaro River Basin",
+    "year": 2023,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "James Apaéstegui",
+        "institutions": [
+          "Instituto Geofísico del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Carol Romero",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Mathias Vuille",
+        "institutions": [
+          "University at Albany, State University of New York"
+        ]
+      },
+      {
+        "name": "Juan Sulca",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Angela Ampuero",
+        "institutions": [
+          "Universidade de São Paulo"
+        ]
+      }
+    ],
+    "citations": 10,
+    "doi": "10.3390/w15101867",
+    "url": "https://doi.org/10.3390/w15101867",
+    "open_url": "https://www.mdpi.com/2073-4441/15/10/1867/pdf?version=1684133582"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el Mantaro, la mayor parte de la lluvia llega con humedad del este y noreste, fuera de la cuenca.",
+      "explanation": "Siguieron hacia atrás el recorrido del aire durante siete días en dos estaciones y agruparon sus rutas. Esto indica que lo que pase al este de los Andes puede influir en el agua de la cuenca.",
+      "quote": "Northeastern-/eastern-sourced air masses provided the dominant moisture contribution to the MRB. Clusters 1 and 2 accounted for 83% of the total precipitation amounts at the Huayao station",
+      "figure": {
+        "value": "83 %",
+        "meaning": "lluvia asociada a humedad del este"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "cuenca del río Mantaro",
+      "period": "2006–2018",
+      "interest": 4
+    },
+    {
+      "message": "En Marcapomacocha, la composición de la lluvia cambió durante la sequía amazónica de 2010, aunque no llovió mucho menos.",
+      "explanation": "Compararon la lluvia y su composición durante el verano de 2010 con los valores habituales, además de revisar la circulación del aire. El cambio podría reflejar condiciones ocurridas antes de que la humedad llegara a la cuenca.",
+      "quote": "The mean isotopic composition during the summer of 2010 at the Marcapomacocha station was −15.05‰, which is approximately 2.7‰ less negative than average summer values (−17.7‰). However, the local rainfall amount did not show a significant decrease related to the isotopic anomaly seen during this specific event",
+      "figure": {
+        "value": "2,7 ‰",
+        "meaning": "cambio en la composición de la lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "estación Marcapomacocha",
+      "period": "2010",
+      "interest": 3
+    }
+  ],
+  "limits": "Las trayectorias del viento no consideran por sí solas la condensación, la lluvia ni la evaporación durante el viaje, por lo que no prueban exactamente el origen de toda la humedad. El registro cubre ocho años y dos estaciones, así que no permite representar todas las variaciones del país."
+}

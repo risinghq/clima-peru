@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "W4210941296",
+    "title": "Application of a bioclimatic tool for the hygrothermal analysis of a historic building in Lima-Peru",
+    "year": 2022,
+    "kind": "conference-paper",
+    "source": "Journal of Physics: Conference Series",
+    "authors": [
+      {
+        "name": "Servando Álvarez Domínguez",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Gilles Lefèbvre",
+        "institutions": [
+          "Université Paris-Est Créteil",
+          "Centre d'Études et de Recherche en Thermique, Environnement et Systèmes"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.1088/1742-6596/2180/1/012013",
+    "url": "https://doi.org/10.1088/1742-6596/2180/1/012013",
+    "open_url": "https://iopscience.iop.org/article/10.1088/1742-6596/2180/1/012013/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima, el verano de 2017 fue más caluroso al mediodía que en el siglo XVIII, pero las mínimas de invierno fueron más bajas.",
+      "explanation": "Compararon registros de 1791, 1799 y 2017 tomados al mediodía. Esto sugiere cambios importantes para el confort de las viviendas, aunque 2017 fue un año excepcionalmente caliente.",
+      "quote": "Today, midday summer temperatures are 3.1 °C higher than those in the 18th century. In addition, temperature at 12:00 is not the highest of the day.",
+      "figure": {
+        "value": "3,1 °C",
+        "meaning": "Aumento de temperatura veraniega al mediodía"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades"
+      ],
+      "place": "Centro histórico de Lima",
+      "period": "1791–2017",
+      "interest": 3
+    },
+    {
+      "message": "En verano, el segundo patio de la Casa de Aliaga, en Lima, resulta más confortable que el primero gracias a la sombra, el árbol y la fuente.",
+      "explanation": "Midieron temperatura, humedad y viento en ambos patios durante cuatro días de verano. La configuración del segundo patio ayuda a reducir el calor para quienes lo usan.",
+      "quote": "Patio 2 has less floor area with solar exposure and its walls are protected by the galleries. It does not present air currents, but it gains less heat due to its spatial configuration. Some additional elements contribute to cool the space such as vegetation, a tree that provides shade and a fountain. It is a comfortable place in summer.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "ciudades"
+      ],
+      "place": "Casa de Aliaga",
+      "period": "2017",
+      "interest": 3
+    },
+    {
+      "message": "En los meses fríos, las habitaciones de la Casa de Aliaga, en Lima, son más cálidas que el exterior; las privadas conservan mejor el calor.",
+      "explanation": "Compararon las temperaturas de cuatro habitaciones con las mediciones exteriores durante cuatro días de invierno. Las habitaciones privadas mantienen más calor al final de la tarde, algo favorable para la noche.",
+      "quote": "In the cold months, Casa de Aliaga has a favorable performance, being located several hours of the day in the CZ. SENAHMI data are located in the IHGZ, but the data from the measurements made in the indoor spaces are located in the WCZ and in the CZ with indoor temperatures 3 °C above the outdoor temperature.",
+      "figure": {
+        "value": "3 °C",
+        "meaning": "Diferencia entre temperatura interior y exterior"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "ciudades"
+      ],
+      "place": "Casa de Aliaga",
+      "period": "2017",
+      "interest": 3
+    }
+  ],
+  "limits": "Las mediciones se hicieron solo tres veces al día durante cuatro días y la estación meteorológica estaba a 3,1 kilómetros del edificio. Los autores señalan que 2017 fue excepcionalmente caliente por El Niño, por lo que los resultados no representan todos los años."
+}

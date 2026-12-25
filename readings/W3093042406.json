@@ -1,0 +1,102 @@
+{
+  "study": {
+    "id": "W3093042406",
+    "title": "A data-mining approach towards damage modelling for El Niño events in Peru",
+    "year": 2020,
+    "kind": "article",
+    "source": "Geomatics, Natural Hazards and Risk",
+    "authors": [
+      {
+        "name": "Fabio Brill",
+        "institutions": [
+          "University of Potsdam",
+          "GFZ Helmholtz Centre for Geosciences"
+        ]
+      },
+      {
+        "name": "Silvia Passuni Pineda",
+        "institutions": []
+      },
+      {
+        "name": "Bruno Espichán Cuya",
+        "institutions": []
+      },
+      {
+        "name": "Heidi Kreibich",
+        "institutions": [
+          "GFZ Helmholtz Centre for Geosciences"
+        ]
+      }
+    ],
+    "citations": 14,
+    "doi": "10.1080/19475705.2020.1818636",
+    "url": "https://doi.org/10.1080/19475705.2020.1818636",
+    "open_url": "https://www.tandfonline.com/doi/pdf/10.1080/19475705.2020.1818636?needAccess=true"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En cañones y zonas rurales del Perú, las viviendas parecían más vulnerables que en ciudades con lluvias similares.",
+      "explanation": "Analizaron los daños de viviendas tras El Niño de 2017 y compararon zonas rurales, cañones y ciudades. Esto señala diferencias de vulnerabilidad entre lugares con lluvias similares.",
+      "quote": "These clusters exhibit different histograms of damage grades – most vulnerable appear to be the canyons and rural areas, while urban centres were less damaged at similar rainfall.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "el-nino",
+        "ciudades"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 4
+    },
+    {
+      "message": "En las zonas bajas del Perú, los lugares donde el agua suele acumularse ayudan a distinguir las viviendas con más daños durante El Niño.",
+      "explanation": "El modelo comparó daños de viviendas con la forma del terreno y la lluvia, usando datos de todo el país. La acumulación de agua resultó especialmente útil en áreas de baja altitud.",
+      "quote": "Besides the expected effect of precipitation, the classification algorithms select the topographic wetness index as most important feature, especially in low elevation areas.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 3
+    },
+    {
+      "message": "En el Perú, más lluvia se relacionó con mayores daños sin colapso; los derrumbes también aparecieron cerca de ríos rurales.",
+      "explanation": "El análisis vinculó la intensidad de la lluvia con daños leves, moderados e inhabitabilidad, y comparó los colapsos con la cercanía a cursos de agua. Esto indica que los colapsos no se explican solo por cuánto llovió.",
+      "quote": "We could further show that the models learn from observational data to predict damage grades D1-D3 as expected with increasing intensity of rainfall, but D4 (collapse) is driven by different factors like the location close to a stream in a rural environment (low HAND and GUF_density).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 4
+    }
+  ],
+  "limits": "El mapa presentado solo prueba que la técnica es posible y no debe usarse para gestionar riesgos. La resolución de los datos y el desempeño moderado del modelo limitan la precisión."
+}

@@ -1,0 +1,107 @@
+{
+  "study": {
+    "id": "W4415609714",
+    "title": "Characterization of the Optical Properties of Biomass-Burning Aerosols in Two High Andean Cities, Huancayo and La Paz, and Their Effect on Radiative Forcing",
+    "year": 2025,
+    "kind": "article",
+    "source": "Atmosphere",
+    "authors": [
+      {
+        "name": "Cesar Victoria-Barros",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      },
+      {
+        "name": "René Estevan",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.3390/atmos16111240",
+    "url": "https://doi.org/10.3390/atmos16111240",
+    "open_url": "https://www.mdpi.com/2073-4433/16/11/1240/pdf?version=1761615860"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En septiembre, el humo de quemas fue más de la mitad de los aerosoles medidos en Huancayo, en el valle del Mantaro.",
+      "explanation": "Midieron partículas con fotómetros entre 2015 y 2021 y separaron las de quemas de otros aerosoles. Ese mes, el humo fue dominante y puede afectar el aire que respira la población.",
+      "quote": "In Huancayo, the proportion of BB ranges from 1.263% to 53.646%, with the highest percentages recorded in August, September, and October.",
+      "figure": {
+        "value": "53,646 %",
+        "meaning": "Aerosoles de quemas en septiembre"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Huancayo, valle del Mantaro",
+      "period": "2015–2021",
+      "interest": 4
+    },
+    {
+      "message": "La Amazonía es la principal fuente de las masas de aire que llegan a Huancayo.",
+      "explanation": "Rastrearon durante cinco días el camino de las masas de aire que llegaron a la ciudad. La información ayuda a identificar posibles fuentes regionales de partículas.",
+      "quote": "Combined observations from Figure 2a,b identify the Amazon as the principal source of air masses reaching both Huancayo and La Paz.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [
+        "junin",
+        "loreto",
+        "ucayali",
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Huancayo y su zona de influencia",
+      "period": "2016–2018",
+      "interest": 3
+    },
+    {
+      "message": "En Huancayo, el humo de quemas pudo calentar el aire y reducir la radiación solar que llegó al suelo, sobre todo en noviembre.",
+      "explanation": "Calcularon con un modelo cómo las partículas cambiaban la radiación durante 2015–2021. El resultado apunta a un calentamiento del aire y a menos radiación solar en el suelo, sobre todo en noviembre.",
+      "quote": "Within the atmosphere (ATM), the highest ARF is also recorded in November (35.058 W·m−2). The solar radiation passing through the atmosphere is absorbed by BB, resulting in a warming effect within the atmospheric column.",
+      "figure": {
+        "value": "35,058 W/m²",
+        "meaning": "Energía atrapada en la atmósfera"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "energia",
+        "riesgos"
+      ],
+      "place": "Huancayo",
+      "period": "2015–2021",
+      "interest": 3
+    }
+  ],
+  "limits": "El efecto de la radiación solo se calculó cuando hubo datos suficientes sobre las partículas; en La Paz solo hubo datos para septiembre y 2020. El estudio no permite estimar directamente daños en la salud ni afirmar que las quemas causaron por sí solas cambios del clima."
+}

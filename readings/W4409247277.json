@@ -1,0 +1,139 @@
+{
+  "study": {
+    "id": "W4409247277",
+    "title": "Performance of Green Areas in Mitigating the Alteration of Land Surface Temperature in Urban Zones of Lima, Peru",
+    "year": 2025,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Deyvis Cano",
+        "institutions": [
+          "Universidade Federal do Rio Grande do Sul",
+          "Universidad de Huánuco"
+        ]
+      },
+      {
+        "name": "Carlos Cacciuttolo",
+        "institutions": [
+          "Universidad Católica de Temuco"
+        ]
+      },
+      {
+        "name": "Ciza Rosario",
+        "institutions": [
+          "Universidad de Huánuco"
+        ]
+      },
+      {
+        "name": "Renato Edu Barzola Gómez",
+        "institutions": [
+          "Universidad de Huánuco"
+        ]
+      },
+      {
+        "name": "Samuel Pizarro",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Dámaso W. Ramírez",
+        "institutions": [
+          "Universidad Científica del Sur"
+        ]
+      },
+      {
+        "name": "Marcos Wellausen Dias de Freitas",
+        "institutions": [
+          "Universidade Federal do Rio Grande do Sul"
+        ]
+      },
+      {
+        "name": "Ulisses Franz Bremer",
+        "institutions": [
+          "Universidade Federal do Rio Grande do Sul"
+        ]
+      }
+    ],
+    "citations": 12,
+    "doi": "10.3390/rs17081323",
+    "url": "https://doi.org/10.3390/rs17081323",
+    "open_url": "https://doi.org/10.3390/rs17081323"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima, el suelo de la ciudad se calentó más de seis grados entre 1990 y 2024.",
+      "explanation": "Los satélites compararon la temperatura del suelo urbano durante 34 años. El calentamiento fue general, aunque cambió según el distrito.",
+      "quote": "The increase in LST is undeniable, with an average variation of 6.43 ◦C from 1990 to 2024. This means that LST increased by 21.86% over this period.",
+      "figure": {
+        "value": "6,43 °C",
+        "meaning": "Aumento promedio de la temperatura del suelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades",
+        "riesgos"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "1990–2024",
+      "interest": 4
+    },
+    {
+      "message": "En Lima, las áreas verdes enfrían los lugares cercanos, pero no frenan el calentamiento de toda la ciudad.",
+      "explanation": "El análisis comparó vegetación y temperatura en los mismos lugares y a lo largo del tiempo. La vegetación ayuda localmente, pero el calor siguió aumentando en el conjunto urbano.",
+      "quote": "A negative correlation between FVC and LST was observed in the spatial analysis of individual years, indicating that green areas contribute locally to reducing temperature. However, the temporal analysis shows a sustained increase in LST over time, suggesting that, although green areas are effective locally, they are insufficient to curb overall urban warming.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "ciudades",
+        "riesgos"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "1986–2024",
+      "interest": 4
+    },
+    {
+      "message": "En Carabayllo, la cobertura verde cayó de casi la mitad a una décima parte entre 1986 y 2024.",
+      "explanation": "Las imágenes satelitales midieron el cambio de vegetación del distrito durante 38 años. La pérdida de áreas verdes acompañó la expansión urbana y dejó menos espacios que enfrían el suelo.",
+      "quote": "Carabayllo has gone from having 42% green areas to only 10%; San Martín de Porres has fallen from 42% to 11%; and Puente Piedra has reduced its proportion from 35% to 12%",
+      "figure": {
+        "value": "10 %",
+        "meaning": "Cobertura verde de Carabayllo en 2024"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "ciudades",
+        "bosques",
+        "riesgos"
+      ],
+      "place": "Carabayllo",
+      "period": "1986–2024",
+      "interest": 4
+    }
+  ],
+  "limits": "Las temperaturas son estimaciones de imágenes con píxeles de 30 metros y no siempre reflejan lo que ocurre en cada lugar. El estudio no analiza en profundidad factores sociales, económicos, el viento, la humedad ni la circulación del agua."
+}

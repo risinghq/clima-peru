@@ -1,0 +1,149 @@
+{
+  "study": {
+    "id": "W2983893943",
+    "title": "Groundwater Buffers Decreasing Glacier Melt in an Andean Watershed—But Not Forever",
+    "year": 2019,
+    "kind": "article",
+    "source": "Geophysical Research Letters",
+    "authors": [
+      {
+        "name": "Lauren Somers",
+        "institutions": [
+          "McGill University",
+          "Massachusetts Institute of Technology"
+        ]
+      },
+      {
+        "name": "Jeffrey M. McKenzie",
+        "institutions": [
+          "McGill University"
+        ]
+      },
+      {
+        "name": "Bryan Greenwood Mark",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Pablo Lagos",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "G. H. C. Ng",
+        "institutions": [
+          "University of Minnesota"
+        ]
+      },
+      {
+        "name": "Andrew D. Wickert",
+        "institutions": [
+          "University of Minnesota"
+        ]
+      },
+      {
+        "name": "Christian Yarlequé",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Michel Baraër",
+        "institutions": [
+          "École de Technologie Supérieure"
+        ]
+      },
+      {
+        "name": "Yamina Silva",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      }
+    ],
+    "citations": 147,
+    "doi": "10.1029/2019gl084730",
+    "url": "https://doi.org/10.1029/2019gl084730",
+    "open_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2019GL084730"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la época seca, el agua subterránea aporta casi tres cuartas partes del caudal del río Shullcas, que abastece a Huancayo.",
+      "explanation": "El modelo integrado, ajustado con mediciones de 1998 a 2018, calculó cuánto aporta cada fuente al río. Esto muestra la importancia del agua subterránea para el abastecimiento durante la época seca.",
+      "quote": "From 1998 to 2018, simulated historical groundwater discharge from the saturated zone to the stream contributes an average of 37% (ranging from −4.4 to 93%) of outlet streamflow annually and 72% during the dry season",
+      "figure": {
+        "value": "72 %",
+        "meaning": "Aporte del agua subterránea en época seca"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "ciudades"
+      ],
+      "place": "cuenca del río Shullcas",
+      "period": "1998–2018",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del Shullcas, muy poca del agua subterránea que llega al río proviene del deshielo de los glaciares.",
+      "explanation": "El modelo calculó que el 2,3 % del agua subterránea que desemboca en el Shullcas provenía de glaciares. Esto sugiere que la recarga del agua subterránea resistiría una reducción del deshielo.",
+      "quote": "Only a small amount (2.3%) of saturated zone groundwater discharge to the Shullcas River was originally sourced from glaciers that covered 2.4% of the watershed area in 2015.",
+      "figure": {
+        "value": "2,3 %",
+        "meaning": "Aporte glaciar al agua subterránea"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "cuenca del río Shullcas",
+      "period": "1998–2018",
+      "interest": 3
+    },
+    {
+      "message": "Si las emisiones siguen altas, el caudal del Shullcas podría caer a la mitad hacia fines de siglo por menos lluvia y más evaporación.",
+      "explanation": "El modelo proyectó el caudal y el agua subterránea hasta 2099 bajo distintos escenarios de emisiones. La caída comprometería el agua disponible incluso después de que el agua subterránea amortigüe por un tiempo la pérdida del deshielo.",
+      "quote": "RCP 4.5 (RCP 8.5) projects 20% (50%) lower streamflow and 18% (35%) lower groundwater discharge year round due to both lower precipitation and higher ET (Table S4 and Figure 4).",
+      "figure": {
+        "value": "50 %",
+        "meaning": "Reducción proyectada del caudal"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "cuenca del río Shullcas",
+      "period": "hacia 2099",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones no consideran el aumento de la evaporación causado por la vegetación que podría crecer en las zonas liberadas por los glaciares. Los resultados corresponden a la cuenca del Shullcas y no necesariamente se pueden extender a otras cuencas andinas."
+}

@@ -1,0 +1,83 @@
+{
+  "study": {
+    "id": "W7203722433",
+    "title": "Forecasting Coastal ENSO Warming in the Niño 1+2 Region Using ConvLSTM: Toward Improved Early Warning in Peru and Ecuador",
+    "year": 2026,
+    "kind": "article",
+    "source": "Water Resources Research",
+    "authors": [
+      {
+        "name": "Kennedy Richard Gomez-Tunque",
+        "institutions": [
+          "Universidad Nacional de Huancavelica",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Eusebio Ingol-Blanco",
+        "institutions": [
+          "New Mexico State University"
+        ]
+      },
+      {
+        "name": "Ronald R. Gutiérrez",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología",
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Jesús Abel Mejía Marcacuzco",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Eduardo Chávarri-Velarde",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Edwin Pino-Vargas",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1029/2025wr041877",
+    "url": "https://doi.org/10.1029/2025wr041877",
+    "open_url": "https://doi.org/10.1029/2025wr041877"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Un modelo podría anticipar hasta seis meses el calentamiento del mar frente a las costas de Perú y Ecuador durante grandes eventos de El Niño.",
+      "explanation": "El modelo se entrenó con temperaturas mensuales del mar y se evaluó con eventos de 1997–1998, 2015–2016 y 2023. Podría dar más tiempo para preparar alertas y manejar riesgos costeros.",
+      "quote": "This study develops a spatiotemporal Convolutional Long Short‐Term Memory (ConvLSTM) model to forecast sea surface temperature anomalies (SSTA) at lead times of up to 6 months over the tropical Pacific, with evaluation focused on Niño 1+2 and Niño 3.4.",
+      "figure": {
+        "value": "6 meses",
+        "meaning": "anticipación máxima del pronóstico"
+      },
+      "kind": "solucion",
+      "zones": [
+        "mar",
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "oceano",
+        "riesgos"
+      ],
+      "place": "región Niño 1+2",
+      "period": "1997–2025",
+      "interest": 4
+    }
+  ],
+  "limits": "El texto no demuestra que el modelo funcione mejor que los modelos operativos en todos los casos: solo dice que puede complementar su información. Tampoco permite afirmar cuánto se reducirán las inundaciones, los daños o los problemas de agua."
+}

@@ -1,0 +1,98 @@
+{
+  "study": {
+    "id": "W3184523264",
+    "title": "Mudflow Flooding Simulation and Solution Proposal in a Valley in the South of Peru",
+    "year": 2021,
+    "kind": "article",
+    "source": "International Journal of Environmental Impacts",
+    "authors": [
+      {
+        "name": "Andres Perez",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Reyna Huancara",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Flor Cutire",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Nataly Perez",
+        "institutions": [
+          "Duke University"
+        ]
+      },
+      {
+        "name": "Anai Perez",
+        "institutions": [
+          "Columbia University"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.2495/ei-v4-n3-262-275",
+    "url": "https://doi.org/10.2495/ei-v4-n3-262-275",
+    "open_url": "https://www.witpress.com/Secure/ejournals/papers/EI040305f.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Una crecida extrema podría cubrir los cultivos y unos 600 metros de la Panamericana Sur en el valle Los Pescadores, Arequipa.",
+      "explanation": "El modelo simuló una crecida con barro de un periodo de retorno de 200 años y calculó su profundidad en el valle. La carretera y las zonas cultivadas quedarían expuestas a inundación.",
+      "quote": "Hence, it is stated that, in the event of a maximum avenue with a designated flow, the Pescadores valley would be mostly flooded, affecting the crops areas and the Panamericana Sur highway would be flooded for a length of approximately 600 m [15].",
+      "figure": {
+        "value": "600 m",
+        "meaning": "carretera expuesta a inundación"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "valle Los Pescadores",
+      "period": "periodo de retorno de 200 años",
+      "interest": 4
+    },
+    {
+      "message": "Un dique y un puente podrían proteger los cultivos y mantener abierta la Panamericana Sur en el valle Los Pescadores.",
+      "explanation": "El modelo volvió a calcular la crecida después de añadir un dique y un puente en el cauce y la carretera. En esa simulación, el valle no se inundó y el tránsito continuó.",
+      "quote": "With the proposed solutions, the flood simulations were carried out again, from which it can be stated that the Pescadores valley will not be flooded again with flows of up to 241.70 m3/s, and moreover, the vehicular traffic on the Panamericana Sur highway would not be interrupted.",
+      "figure": {
+        "value": "241,70 metros cúbicos por segundo",
+        "meaning": "crecida máxima evaluada"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "valle Los Pescadores",
+      "period": "periodo de retorno de 200 años",
+      "interest": 3
+    }
+  ],
+  "limits": "El valle no tiene estaciones que midan directamente sus caudales máximos, por lo que estos se estimaron a partir de lluvias y simulaciones. La propuesta fue evaluada para un caudal de 241,70 metros cúbicos por segundo y no permite asegurar qué ocurrirá con crecidas mayores."
+}

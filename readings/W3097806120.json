@@ -1,0 +1,83 @@
+{
+  "study": {
+    "id": "W3097806120",
+    "title": "Investigación de la climatología de la humedad atmosférica y su relación con la sequía en la costa peruana utilizando imágenes de satélite del sensor MODIS/TERRA",
+    "year": 2015,
+    "kind": "dissertation",
+    "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+    "authors": [
+      {
+        "name": "Jhon Guerrero",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12390/122",
+    "open_url": "https://repositorio.concytec.gob.pe/server/api/core/bitstreams/28eb0b2b-c1ea-5635-0ffc-f9f4f3645349/content"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la costa peruana, el aire contiene menos humedad hacia el sur y también cuando el terreno sube.",
+      "explanation": "Se compararon imágenes satelitales de 2001 a 2013 desde el litoral hasta los 1 000 metros de altura. Esto permite distinguir zonas costeras más húmedas de otras más secas y elevadas.",
+      "quote": "El análisis detallado del PWV en la Costa Peruana muestra una disminución de PWV de norte a sur en función de la latitud geográfica y de la altitud sobre el nivel medio del mar.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "costa peruana",
+      "period": "2001–2013",
+      "interest": 3
+    },
+    {
+      "message": "La humedad de la costa peruana suele ser mayor en verano y menor en invierno, con cambios más fuertes hacia el sur.",
+      "explanation": "Las series satelitales de las tres zonas costeras registraron el ciclo anual de la humedad. La variación estacional fue menor en el norte y mayor en el sur.",
+      "quote": "Estas se caracterizan por estar dominadas por el ciclo estacional, con valores máximos durante el verano y mínimos en invierno. La amplitud de variación de las series depende de la ubicación geográfica, siendo menor en el norte y mayor en el sur.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "costa peruana",
+      "period": "2000–2013",
+      "interest": 3
+    },
+    {
+      "message": "Una sequía en la costa norte peruana entre 2003 y 2005 coincidió con niveles anormales de humedad en el aire.",
+      "explanation": "La humedad medida por satélite mostró valores máximos anormales en esos años, que coincidieron con cambios en el mar y la vegetación. En las zonas centro y sur no aparecieron anomalías apreciables en los valores extremos.",
+      "quote": "En la serie de tiempo de los máximos compuestos de PWV en la Costa Norte muestran una anomalía de máximos en los años 2003, 2004 y 2005 que correlaciona con la anomalía de TSM y NDVI en esos mismos años a consecuencia de una sequía en esa región.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "agricultura"
+      ],
+      "place": "costa norte del Perú",
+      "period": "2003–2005",
+      "interest": 3
+    }
+  ],
+  "limits": "La climatología se basa en 13 años, menos que los 30 años recomendados para definir una climatología. La humedad por sí sola no explica toda la sequía; los autores recomiendan incorporar otras variables atmosféricas y de superficie."
+}

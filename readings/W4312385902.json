@@ -1,0 +1,88 @@
+{
+  "study": {
+    "id": "W4312385902",
+    "title": "Spectral vegetation indices and Markov chain to evaluate the loss of forest cover in the Allpahuayo Mishana National Reserve, in the period 2002 - 2021",
+    "year": 2022,
+    "kind": "conference-paper",
+    "source": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)",
+    "authors": [
+      {
+        "name": "Tiffany Valeria Cruz Cespedes",
+        "institutions": []
+      },
+      {
+        "name": "Solange Margot Gamboa Alvarez",
+        "institutions": []
+      },
+      {
+        "name": "Jessica Marleny Luján Rojas",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      },
+      {
+        "name": "Grant Ilich Llaque Fernández",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.18687/laccei2022.1.1.290",
+    "url": "https://doi.org/10.18687/laccei2022.1.1.290",
+    "open_url": "https://laccei.org/LACCEI2022-BocaRaton/full_papers/FP290.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la Reserva Allpahuayo Mishana, el bosque denso cayó de casi una cuarta parte a cerca de 6% entre 2002 y 2021.",
+      "explanation": "Compararon imágenes satelitales de la reserva tomadas en 2002 y 2021 y clasificaron la cobertura del bosque. La pérdida de bosque denso deja una reserva con vegetación más rala.",
+      "quote": "los cambios significativos observados en el mapa de clasificación de cobertura forestal del año 2021 revelaron que la cobertura forestal densa, suelo desnudo, pastizal y agricultura disminuyeron del23.39% al 5.57%",
+      "figure": {
+        "value": "23,39 %",
+        "meaning": "Bosque denso en 2002"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad"
+      ],
+      "place": "Reserva Nacional Allpahuayo Mishana",
+      "period": "2002–2021",
+      "interest": 4
+    },
+    {
+      "message": "Si la tendencia continúa, hacia 2030 la Reserva Allpahuayo Mishana podría tener 92% de bosque ralo y menos bosque denso.",
+      "explanation": "Usaron los cambios observados entre 2002 y 2021 para proyectar la cobertura al 2030. La reserva podría tener una mayor proporción de bosque poco denso.",
+      "quote": "lo cual muestra un incremento de cobertura forestal poco densa de 68.90% en el año 2002, a 92.36% para el año 2030.",
+      "figure": {
+        "value": "92,36 %",
+        "meaning": "Bosque ralo proyectado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad"
+      ],
+      "place": "Reserva Nacional Allpahuayo Mishana",
+      "period": "hacia 2030",
+      "interest": 3
+    }
+  ],
+  "limits": "La proyección depende de que continúen las tendencias observadas y de las decisiones de manejo. El estudio no demuestra por sí solo cuánto aportaron la tala, la agricultura u otras actividades al cambio."
+}

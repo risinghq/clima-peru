@@ -1,0 +1,122 @@
+{
+  "study": {
+    "id": "W4407191240",
+    "title": "Modeling of Forest Fire Risk Areas of Amazonas Department, Peru: Comparative Evaluation of Three Machine Learning Methods",
+    "year": 2025,
+    "kind": "article",
+    "source": "Forests",
+    "authors": [
+      {
+        "name": "Alex J. Vergara",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Sivmny V. Valqui-Reina",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Dennis Cieza-Tarrillo",
+        "institutions": [
+          "Universidad Nacional Autónoma de Chota"
+        ]
+      },
+      {
+        "name": "Ysabela Gómez-Santillán",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Sandy Chapa-Gonza",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Candy Ocaña",
+        "institutions": [
+          "Universidad Nacional de Jaén"
+        ]
+      },
+      {
+        "name": "Erick Aldo Auquiñivin Silva",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Ilse S. Cayo-Colca",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Alexandre Rosa dos Santos",
+        "institutions": [
+          "Universidade Federal do Espírito Santo"
+        ]
+      }
+    ],
+    "citations": 15,
+    "doi": "10.3390/f16020273",
+    "url": "https://doi.org/10.3390/f16020273",
+    "open_url": "https://www.mdpi.com/1999-4907/16/2/273/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Más de una quinta parte de Amazonas aparece en un mapa con riesgo muy alto de incendios forestales.",
+      "explanation": "El mapa combina incendios detectados entre 2010 y 2022 con condiciones del clima, el terreno, la vegetación y la presencia humana. Puede ayudar a priorizar la vigilancia y la prevención.",
+      "quote": "In the fire risk map elaborated with the RF model, 38.8% of the Amazonas region possesses a very low risk of fire occurrence, and 21.8% represents very high-risk level zones.",
+      "figure": {
+        "value": "21,8 %",
+        "meaning": "Amazonas con riesgo muy alto"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "riesgos",
+        "bosques",
+        "tiempo"
+      ],
+      "place": "departamento de Amazonas",
+      "period": "2010–2022",
+      "interest": 4
+    },
+    {
+      "message": "En Amazonas, las zonas de mayor riesgo de incendio están al sur, mientras las de menor riesgo se ubican al norte.",
+      "explanation": "Los autores compararon tres mapas de riesgo construidos con incendios registrados y condiciones del territorio. La diferencia permite distinguir las áreas donde la amenaza es mayor o menor.",
+      "quote": "Figure 5 shows the forest fire risk maps classified into five classes, where it is shown that the areas with very high risk are located in the southern part of the department of Amazonas, and very low risk areas are located in the northern part.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "riesgos",
+        "bosques"
+      ],
+      "place": "departamento de Amazonas",
+      "period": "2010–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "El satélite detecta solo una parte de los incendios y su resolución espacial es baja, por lo que el mapa puede omitir algunos eventos o juntar varios focos. El estudio no demuestra que el clima sea la causa de cada incendio ni predice cuándo ocurrirá uno."
+}

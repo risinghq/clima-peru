@@ -1,0 +1,103 @@
+{
+  "study": {
+    "id": "W4404894724",
+    "title": "Trend analysis and change-point detection of temperature and rainfall in southern Peruvian Amazon and its relation to deforestation",
+    "year": 2024,
+    "kind": "article",
+    "source": "Journal of Agrometeorology",
+    "authors": [
+      {
+        "name": "Andrea Aucahuasi-Almidon",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      },
+      {
+        "name": "Carlos Cabrera-Carranza",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      },
+      {
+        "name": "Jorge Santiago Garate-Quispe",
+        "institutions": [
+          "Universidad Nacional Amazónica de Madre de Dios"
+        ]
+      }
+    ],
+    "citations": 13,
+    "doi": "10.54386/jam.v26i4.2687",
+    "url": "https://doi.org/10.54386/jam.v26i4.2687",
+    "open_url": "https://journal.agrimetassociation.org/index.php/jam/article/download/2687/1644"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Puerto Maldonado, las temperaturas media, máxima y mínima subieron de forma sostenida entre 1970 y 2023.",
+      "explanation": "Se analizaron registros mensuales de una estación meteorológica durante 53 años. El aumento fue significativo en todos los meses, estaciones y años, lo que eleva el calor habitual de la zona.",
+      "quote": "The annual mean temperature showed a significant increasing trend (0.036 °C year -1), and a change point was estimated in 2003 (Pettit’s test, p < 0.01).",
+      "figure": {
+        "value": "0,036 °C por año",
+        "meaning": "Aumento anual de la temperatura media"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Puerto Maldonado",
+      "period": "1970–2023",
+      "interest": 4
+    },
+    {
+      "message": "En Puerto Maldonado no se detectó un cambio sostenido en las lluvias mensuales, estacionales ni anuales entre 1970 y 2023.",
+      "explanation": "Se compararon las lluvias registradas cada mes, estación y año durante 53 años. La cantidad de lluvia no siguió una tendencia clara en ese periodo.",
+      "quote": "In contrast to the temperature variation trend, the monthly, seasonal and annual precipitation did not present a significant trend during 1970–2023.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Puerto Maldonado",
+      "period": "1970–2023",
+      "interest": 3
+    },
+    {
+      "message": "En Tambopata, donde aumentó la deforestación, también tendieron a subir las temperaturas, pero no apareció una relación clara con la lluvia.",
+      "explanation": "Los autores compararon la pérdida de bosque con las temperaturas y las lluvias. La relación encontrada no demuestra que la deforestación haya causado el calentamiento.",
+      "quote": "The result of this study shows a low to moderate positive correlation between deforestation and temperature. However, deforestation was not significantly associated with precipitation.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "tiempo",
+        "agua"
+      ],
+      "place": "Tambopata, Madre de Dios",
+      "period": "1985–2023",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio encuentra asociaciones, pero no permite afirmar que la deforestación haya causado el aumento de temperatura. Los resultados corresponden principalmente a la estación de Puerto Maldonado y no necesariamente representan toda la Amazonía peruana."
+}

@@ -1,0 +1,112 @@
+{
+  "study": {
+    "id": "W4389891837",
+    "title": "Hydrological Response Assessment of Land Cover Change in a Peruvian Amazonian Basin Impacted by Deforestation Using the SWAT Model",
+    "year": 2023,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Karla Paiva",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología"
+        ]
+      },
+      {
+        "name": "Pedro Rau",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología"
+        ]
+      },
+      {
+        "name": "Cristian Montesinos",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Luc Bourrel",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université Toulouse III - Paul Sabatier",
+          "Géosciences Environnement Toulouse",
+          "Institut de Recherche pour le Développement",
+          "Université de Toulouse"
+        ]
+      },
+      {
+        "name": "Frédéric Frappart",
+        "institutions": [
+          "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+          "École Nationale Supérieure des Sciences Agronomiques de Bordeaux-Aquitaine",
+          "Interaction Sol Plante Atmosphère"
+        ]
+      }
+    ],
+    "citations": 32,
+    "doi": "10.3390/rs15245774",
+    "url": "https://doi.org/10.3390/rs15245774",
+    "open_url": "https://www.mdpi.com/2072-4292/15/24/5774/pdf?version=1702890351"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si se reemplaza bosque por suelo desnudo en la cuenca del Madre de Dios, el agua que corre por la superficie podría subir 38% en promedio al mes.",
+      "explanation": "El modelo simuló sustituir 12% del bosque siempreverde por suelo desnudo en la cuenca. Esto elevaría el agua que corre por la superficie y el caudal, y podría contribuir a inundaciones.",
+      "quote": "replacing 12% of the evergreen broadleaf forest area with bare land resulted in a significant increase in surface runoff, by 38% monthly",
+      "figure": {
+        "value": "38 %",
+        "meaning": "aumento mensual del agua superficial"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "agua",
+        "bosques",
+        "riesgos"
+      ],
+      "place": "cuenca del río Madre de Dios",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Al reemplazar parte del bosque por suelo desnudo, el agua que corre por la superficie del Inambari podría casi triplicarse en promedio al año.",
+      "explanation": "El modelo encontró el mayor cambio en la subcuenca del río Inambari, un afluente importante del Madre de Dios. Ese aumento podría contribuir a inundaciones.",
+      "quote": "This area experiences an annual average surge of 187% in surface runoff generation while witnessing an annual average reduction of 8% in evapotranspiration.",
+      "figure": {
+        "value": "187 %",
+        "meaning": "aumento anual del agua superficial"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "agua",
+        "bosques",
+        "riesgos"
+      ],
+      "place": "subcuenca del río Inambari",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio modela un escenario de cambio de cobertura y no mide directamente una deforestación futura. Sus resultados no permiten atribuir por sí solos cada inundación a la deforestación."
+}

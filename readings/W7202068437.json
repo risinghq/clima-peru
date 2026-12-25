@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "W7202068437",
+    "title": "Comparison of Artificial Neural Networks and Random Forest for Reference Evapotranspiration Estimation and Its Application to the Water Balance of the Pucapuquio Irrigation System, Huancayo, Peru",
+    "year": 2026,
+    "kind": "article",
+    "source": "International Journal of Civil Engineering",
+    "authors": [
+      {
+        "name": "Yandira Clara Vasquez Martinez",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      },
+      {
+        "name": "Giovanni Joel Vila Romero",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      },
+      {
+        "name": "Erick Jonathan Yañac Terrel",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      },
+      {
+        "name": "Giancarlo Fernando Meza Terbullino",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.14445/23488352/ijce-v13i7p110",
+    "url": "https://doi.org/10.14445/23488352/ijce-v13i7p110",
+    "open_url": "https://www.internationaljournalssrg.org/../IJCE/2026/Volume13-Issue7/IJCE-V13I7P110.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En agosto, el sistema de riego Pucapuquio necesita más agua de la que recibe y el déficit puede vaciar su reservorio.",
+      "explanation": "Calcularon la demanda con datos meteorológicos recientes y la compararon con el agua disponible. La falta de agua compromete el riego durante el mes más crítico.",
+      "quote": "August represents the most critical case: the total volume demand is 24,150 m³ against an available month supply of only 13,856 m³. As a result, this month, evidence a negative month balance of -10,294 m³ and a daily deficit of -332.1 m³.",
+      "figure": {
+        "value": "24 150 m³",
+        "meaning": "demanda de agua en agosto"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "sistema de riego Pucapuquio, distrito de Pucará",
+      "period": "2017–2025",
+      "interest": 4
+    },
+    {
+      "message": "En Pucapuquio, reducir el área sembrada y mejorar el riego podría evitar el déficit de agua de agosto.",
+      "explanation": "Probaron una menor superficie cultivada junto con una mejora modesta en la eficiencia de los aspersores. Bajo ese escenario, el balance del reservorio dejó de ser negativo.",
+      "quote": "S3 which includes 𝐸𝑎 Improvement and an area reduction to 17 ha is the most equilibrated scenario to mitigate the increasing demand in recent years for the critical months. Specifically, in August the under the S3 configuration, the volume demand shifted from the original 24,150 m³ to 20,069 m³, as a consequence, the net daily reservoir balance changed from -108.6 m³ to 23.1 m³, which shows that the reservoir no longer operates at a deficit.",
+      "figure": {
+        "value": "23,1 m³",
+        "meaning": "balance diario neto del reservorio"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "sistema de riego Pucapuquio, distrito de Pucará",
+      "period": "2017–2025",
+      "interest": 3
+    }
+  ],
+  "limits": "La oferta de agua se mantuvo sin cambios y proviene de un modelo, no de mediciones recientes del caudal. El estudio no diseña nuevas obras ni evalúa otras alternativas de adaptación."
+}

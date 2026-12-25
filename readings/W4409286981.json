@@ -1,0 +1,146 @@
+{
+  "study": {
+    "id": "W4409286981",
+    "title": "Identifying acid lakes and associated rock exposure in glacial retreat zones in the Peruvian Andes using Landsat 8 imagery",
+    "year": 2025,
+    "kind": "article",
+    "source": "Environmental Monitoring and Assessment",
+    "authors": [
+      {
+        "name": "Jorge García",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      },
+      {
+        "name": "Yizet Eufemia Huaman Navarro",
+        "institutions": [
+          "Sorbonne Université",
+          "Institut Pierre-Simon Laplace",
+          "Laboratoire d'Océanographie et du Climat : Expérimentations et Approches Numériques",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Bram Leo Willems",
+        "institutions": []
+      },
+      {
+        "name": "Raúl A. Loayza‐Muro",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      },
+      {
+        "name": "Patricia Moreira‐Turcq",
+        "institutions": [
+          "Géosciences Environnement Toulouse",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Jemma Louise Wadham",
+        "institutions": [
+          "University of Bristol",
+          "Centre for Arctic Gas Hydrate, Environment and Climate",
+          "UiT The Arctic University of Norway"
+        ]
+      },
+      {
+        "name": "Moya L. Macdonald",
+        "institutions": [
+          "University of Bristol"
+        ]
+      },
+      {
+        "name": "Angel D. Bustamante",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      }
+    ],
+    "citations": 11,
+    "doi": "10.1007/s10661-025-14006-5",
+    "url": "https://doi.org/10.1007/s10661-025-14006-5",
+    "open_url": "https://www.researchsquare.com/article/rs-3059034/latest.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la Cordillera Blanca, casi una de cada cuatro lagunas analizadas fue clasificada como muy ácida.",
+      "explanation": "Los autores analizaron 267 lagunas con imágenes satelitales y estimaron su acidez. La alerta alcanza a fuentes de agua de las cabeceras andinas.",
+      "quote": "By applying Eq. 1 to 267 lakes in the Cordillera Blanca (with a minimum extension of 12 pixels), we found 60 highly acidic (22.5%) pH < 4 and 207 (77.5%) with pH > 4 (Fig. 6.).",
+      "figure": {
+        "value": "22,5 %",
+        "meaning": "lagunas clasificadas como muy ácidas"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares",
+        "riesgos"
+      ],
+      "place": "Cordillera Blanca",
+      "period": "2019",
+      "interest": 4
+    },
+    {
+      "message": "En la Cordillera Blanca, las lagunas rodeadas de más de 60 hectáreas de roca rica en metales tienden a ser ácidas.",
+      "explanation": "Compararon la roca expuesta alrededor de 28 lagunas con mediciones de acidez en el agua. La coincidencia sirve para ubicar zonas con posible riesgo para el agua.",
+      "quote": "This distribution also indicates a threshold range between 50 and 70 hectares (mean 60 hectares), above which the lakes shift to acidic conditions.",
+      "figure": {
+        "value": "60 ha",
+        "meaning": "roca expuesta asociada a acidez"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares",
+        "riesgos"
+      ],
+      "place": "Cordillera Blanca",
+      "period": "2013–2020",
+      "interest": 3
+    },
+    {
+      "message": "Si los glaciares siguen retrocediendo, más lagunas podrían acidificarse y poner en riesgo el agua de la Cordillera Blanca.",
+      "explanation": "El análisis relacionó el retroceso del hielo con una mayor exposición de rocas que pueden acidificar el agua. Esto podría afectar la seguridad hídrica de las poblaciones aguas abajo.",
+      "quote": "Although a multiplicity of factors likely related to upstream chemical processes and glacier change may be involved in lake acidification, our results suggest that further glacier retreat associated with an increase of Chicama metal-rich rock exposure may trigger lake acidification, thus jeopardising water security along the Cordillera Blanca.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares",
+        "riesgos"
+      ],
+      "place": "Cordillera Blanca",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "La clasificación satelital es una aproximación y no reemplaza las mediciones directas de acidez. La acidificación también depende de la geología local, el tiempo que permanece el agua y otros procesos, por lo que no demuestra una causa única."
+}

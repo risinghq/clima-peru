@@ -1,0 +1,150 @@
+{
+  "study": {
+    "id": "W3124995071",
+    "title": "Hydrologic Analysis of an Intensively Irrigated Area in Southern Peru Using a Crop-Field Scale Framework",
+    "year": 2021,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "Xiaolu Wei",
+        "institutions": [
+          "Colorado School of Mines"
+        ]
+      },
+      {
+        "name": "Pablo A. García-Chevesich",
+        "institutions": [
+          "UNESCO",
+          "Colorado School of Mines"
+        ]
+      },
+      {
+        "name": "Francisco Alejo",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Vilma García",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Gisella Martínez",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Fariborz Daneshvar",
+        "institutions": [
+          "Purdue University West Lafayette"
+        ]
+      },
+      {
+        "name": "Laura Christine Bowling",
+        "institutions": [
+          "Purdue University West Lafayette"
+        ]
+      },
+      {
+        "name": "Edgard Gonzáles",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Richard Krahenbuhl",
+        "institutions": [
+          "Colorado School of Mines"
+        ]
+      },
+      {
+        "name": "John E. McCray",
+        "institutions": [
+          "Colorado School of Mines"
+        ]
+      }
+    ],
+    "citations": 36,
+    "doi": "10.3390/w13030318",
+    "url": "https://doi.org/10.3390/w13030318",
+    "open_url": "https://www.mdpi.com/2073-4441/13/3/318/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Majes, se calcula que casi nueve de cada diez partes del agua que llega al río Siguas provienen del subsuelo.",
+      "explanation": "El modelo calculó el origen del agua del río Siguas durante 14 años. Esto vuelve clave cuidar el agua subterránea para sostener el caudal río abajo.",
+      "quote": "In general, most of the water entering the Siguas River comes from the aquifer (87%), followed by surface runoff (11%) and lateral flow (2%), which means that groundwater makes the main contribution to the streamflow downstream from Majes.",
+      "figure": {
+        "value": "87 %",
+        "meaning": "aporte del agua subterránea al río"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Majes y río Siguas",
+      "period": "2007–2020",
+      "interest": 4
+    },
+    {
+      "message": "En Majes, el riego hace que se filtre más agua al subsuelo y podría contribuir a la inestabilidad de los barrancos.",
+      "explanation": "Compararon el agua que se filtra y vuelve al río en zonas con y sin riego. La saturación del suelo puede debilitar las laderas del valle.",
+      "quote": "Moreover, average soil percolation and groundwater discharge values at Majes were 148.7 mm and 126.4 mm, respectively, significantly higher than the non-irrigated area due to the increased water volumes applied to the surface in the irrigated areas.",
+      "figure": {
+        "value": "148,7 mm",
+        "meaning": "agua que se filtra del suelo al año"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "Majes, junto al río Siguas",
+      "period": "2009–2020",
+      "interest": 3
+    },
+    {
+      "message": "En Majes, las variaciones del clima cambian más el agua que corre por la superficie que la que vuelve del subsuelo.",
+      "explanation": "El modelo comparó los cambios mensuales del agua superficial y subterránea durante 14 años. El agua del subsuelo fue más estable frente a la variación climática.",
+      "quote": "Irrigation is applied all-year-round and, therefore, the impact of climate variation on surface runoff is more substantial than on groundwater return flows.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Majes y río Siguas",
+      "period": "2007–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "No hubo un medidor en la salida de toda la cuenca, por lo que el comportamiento total del modelo tiene bastante incertidumbre. El modelo tampoco reprodujo bien los caudales máximos y faltan más observaciones de largo plazo."
+}

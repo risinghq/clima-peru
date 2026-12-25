@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "W4313441222",
+    "title": "Caracterización del potencial térmico RSU, para la generación de energía eléctrica, utilizando carbonización hidrotérmica",
+    "year": 2023,
+    "kind": "article",
+    "source": "Ingenius",
+    "authors": [
+      {
+        "name": "Anibal Salazar",
+        "institutions": [
+          "Universidad Nacional Pedro Ruiz Gallo"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.17163/ings.n29.2023.05",
+    "url": "https://doi.org/10.17163/ings.n29.2023.05",
+    "open_url": "https://ingenius.ups.edu.ec/index.php/ingenius/article/download/6546/6293"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Los residuos de Chiclayo podrían generar electricidad cada día si se convierten en biocarbón.",
+      "explanation": "El cálculo usó los residuos recolectados en el área metropolitana y su poder calorífico. Esto muestra un posible aporte local para generar energía con basura.",
+      "quote": "La disponibilidad energética, que la podemos resumir en el orden de los 16,23 GWh, por día de trabajo del sistema de recolección de residuos sólidos en el área metropolitana de la ciudad de Chiclayo.",
+      "figure": {
+        "value": "16,23 GWh por día",
+        "meaning": "electricidad potencial diaria"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "residuos",
+        "energia"
+      ],
+      "place": "Chiclayo metropolitano",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "El potencial energético de la basura analizada en Chiclayo varía según su procedencia.",
+      "explanation": "Los residuos sólidos urbanos de diferentes procedencias tienen distinto potencial energético, una diferencia que importa al calcular cuánta energía puede obtenerse.",
+      "quote": "El potencial energético no es igual para los residuos sólidos urbanos de diferentes procedencias.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "residuos",
+        "energia"
+      ],
+      "place": "Chiclayo metropolitano",
+      "period": "2016–2020",
+      "interest": 2
+    }
+  ],
+  "limits": "La generación eléctrica es una simulación y la carbonización se probó a nivel experimental, no en una planta industrial. Los autores señalan que aún debe analizarse la calidad ambiental de las cenizas y construirse una planta a escala industrial."
+}

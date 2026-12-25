@@ -1,0 +1,107 @@
+{
+  "study": {
+    "id": "W4283020606",
+    "title": "PISCOeo_pm, a reference evapotranspiration gridded database based on FAO Penman-Monteith in Peru",
+    "year": 2022,
+    "kind": "data-paper",
+    "source": "Scientific Data",
+    "authors": [
+      {
+        "name": "Adrian Huerta",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Vivien Bonnesoeur",
+        "institutions": [
+          "Consortium for Sustainable Development of the Andean Ecoregion"
+        ]
+      },
+      {
+        "name": "José Cuadros-Adriazola",
+        "institutions": [
+          "Consortium for Sustainable Development of the Andean Ecoregion",
+          "Imperial College London"
+        ]
+      },
+      {
+        "name": "Leonardo Flavio Gutierrez Lope",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "B. F. Ochoa‐Tocachi",
+        "institutions": [
+          "Forest Trends",
+          "Imperial College London"
+        ]
+      },
+      {
+        "name": "Francisco Román‐Dañobeytia",
+        "institutions": [
+          "Consortium for Sustainable Development of the Andean Ecoregion"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      }
+    ],
+    "citations": 32,
+    "doi": "10.1038/s41597-022-01373-8",
+    "url": "https://doi.org/10.1038/s41597-022-01373-8",
+    "open_url": "https://www.nature.com/articles/s41597-022-01373-8.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Perú cuenta con una base diaria de pérdida potencial de agua por evaporación y plantas, de 1 km, entre 1981 y 2016.",
+      "explanation": "Se reunieron temperatura, sol, humedad y viento de estaciones de todo el país para estimar la pérdida potencial de agua por evaporación y a través de las plantas. La información permite analizar con más detalle cómo cambia la demanda de agua en cultivos y cuencas.",
+      "quote": "Considering these limitations, the product PISCOeo_pm is a gridded database at a resolution of 1 km built from a process of preliminary elaboration of gridded meteorological subvariables necessary to apply the FPM formula at a daily rate during 1981–2016.",
+      "figure": {
+        "value": "1 km",
+        "meaning": "resolución de la base"
+      },
+      "kind": "solucion",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Perú continental",
+      "period": "1981–2016",
+      "interest": 3
+    },
+    {
+      "message": "La demanda climática de agua aumentó en los Andes y la Amazonía peruana entre 1981 y 2016; en la costa, el aumento no fue concluyente.",
+      "explanation": "Se analizaron los cambios anuales de la pérdida potencial de agua por evaporación y a través de las plantas en cinco regiones climáticas durante 36 años. El aumento puede importar para la disponibilidad de agua y la agricultura en las zonas interiores.",
+      "quote": "PISCOeo_pm shows significant positive trends in all regions except in the PC, but its signal tends to increase.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Andes y Amazonía del Perú",
+      "period": "1981–2016",
+      "interest": 4
+    }
+  ],
+  "limits": "La base estima evaporación de referencia, no la evaporación real de cada cultivo. Los autores recomiendan contrastar cualquier análisis de tendencias con datos de estaciones meteorológicas."
+}

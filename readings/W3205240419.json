@@ -1,0 +1,128 @@
+{
+  "study": {
+    "id": "W3205240419",
+    "title": "Deforestation risk in the Peruvian Amazon basin",
+    "year": 2021,
+    "kind": "article",
+    "source": "Environmental Conservation",
+    "authors": [
+      {
+        "name": "Eduardo Rojas",
+        "institutions": [
+          "Universitat de Barcelona"
+        ]
+      },
+      {
+        "name": "Brian R. Zutta",
+        "institutions": [
+          "University of California, Los Angeles"
+        ]
+      },
+      {
+        "name": "Yessenia K Velazco",
+        "institutions": []
+      },
+      {
+        "name": "Javier Gustavo Montoya-Zumaeta",
+        "institutions": [
+          "Australian National University"
+        ]
+      },
+      {
+        "name": "Montserrat Salvà Catarineu",
+        "institutions": [
+          "Universitat de Barcelona"
+        ]
+      }
+    ],
+    "citations": 44,
+    "doi": "10.1017/s0376892921000291",
+    "url": "https://doi.org/10.1017/s0376892921000291",
+    "open_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7E9B9CCB366713DAE8F123E6F5D0D62C/S0376892921000291a.pdf/div-class-title-deforestation-risk-in-the-peruvian-amazon-basin-div.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "La Amazonía peruana perdió unos 24 334 kilómetros cuadrados de bosque entre 2001 y 2019, y la pérdida anual promedio aumentó al final del periodo.",
+      "explanation": "Se comparó la pérdida anual de bosque registrada durante 19 años. La pérdida reciente fue mayor que la de los primeros años.",
+      "quote": "The Peruvian Amazon lost c. 24 334 km2 of forest from 2001 to 2019; this was c. 3.4% of the forest cover available in the year 2000, when there was more than 707 000 km2 of forest. The annual historical average during 2015–2019 was 1560 km2, compared to the years 2001–2014, which was 1181 km2.",
+      "figure": {
+        "value": "24 334 km²",
+        "meaning": "bosque perdido entre 2001 y 2019"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "madre-de-dios",
+        "san-martin",
+        "ucayali"
+      ],
+      "topics": [
+        "bosques",
+        "residuos"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2001–2019",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía peruana, las zonas de amortiguamiento perdieron 7,6 veces más bosque que las áreas protegidas entre 2001 y 2019.",
+      "explanation": "Se comparó la pérdida de bosque dentro de las áreas protegidas con la de sus zonas de amortiguamiento. La mayor presión está alrededor de las áreas protegidas.",
+      "quote": "The total forest cover at the end of 2019 was 101 137 km2, with a forest loss of 5318 km2, which is 7.6 times greater than within the protected areas (Table 3).",
+      "figure": {
+        "value": "7,6 veces",
+        "meaning": "más bosque perdido en zonas de amortiguamiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "madre-de-dios",
+        "san-martin",
+        "ucayali"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "zonas de amortiguamiento de áreas protegidas amazónicas",
+      "period": "2001–2019",
+      "interest": 4
+    },
+    {
+      "message": "La deforestación se concentra cerca de chacras y carreteras en la Amazonía peruana, según los datos reunidos entre 2001 y 2019.",
+      "explanation": "El modelo relacionó los lugares deforestados con su cercanía a tierras agrícolas y carreteras. Esa relación ayuda a ubicar dónde se acumula el riesgo.",
+      "quote": "The approach provided a clear, geospatially explicit correlation between deforestation and distance from agricultural land and roads.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "madre-de-dios",
+        "san-martin",
+        "ucayali"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2001–2019",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo no demuestra que las chacras o carreteras causen por sí solas la deforestación. Sus proyecciones pueden cambiar si cambian las prioridades del Gobierno, el clima o la calidad de las imágenes y los mapas."
+}

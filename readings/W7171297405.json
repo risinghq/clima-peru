@@ -1,0 +1,106 @@
+{
+  "study": {
+    "id": "W7171297405",
+    "title": "One-year performance and loss analysis of vertical east-west bifacial PV modules benchmarked against tilted configurations",
+    "year": 2026,
+    "kind": "article",
+    "source": "Solar Energy",
+    "authors": [
+      {
+        "name": "Michael A. García",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "José Rubén Angulo Abanto",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Jan Amaru Töfflinger",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.1016/j.solener.2026.114926",
+    "url": "https://doi.org/10.1016/j.solener.2026.114926",
+    "open_url": "https://doi.org/10.1016/j.solener.2026.114926"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima, el panel solar vertical produjo 20,8 % menos electricidad al año que el panel inclinado de una sola cara.",
+      "explanation": "Se compararon tres paneles durante todo 2022 en un techo de Lima. La orientación vertical dejó menos energía disponible para la red o el consumo.",
+      "quote": "In contrast, the vertical east–west bifacial module received a total incident reference yield comparable to that of the monofacial configu­ration but delivered an annual DC energy yield of 2.82 kWh/kW/day, corresponding to a 20.8% reduction.",
+      "figure": {
+        "value": "20,8 %",
+        "meaning": "reducción anual de electricidad"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "Lima",
+      "period": "2022",
+      "interest": 3
+    },
+    {
+      "message": "En Lima, un panel inclinado de dos caras produjo más electricidad que uno inclinado de una sola cara.",
+      "explanation": "Se midió la producción de ambos paneles durante un año. La ventaja del panel de dos caras fue moderada en el balance anual.",
+      "quote": "The tilted bifacial module achieved the highest annual DC energy yield, reaching 3.79 kWh/kW/day, which was 6.5% higher than that of the tilted monofacial module.",
+      "figure": {
+        "value": "6,5 %",
+        "meaning": "aumento anual de electricidad"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "Lima",
+      "period": "2022",
+      "interest": 3
+    },
+    {
+      "message": "En Lima, las sombras del marco y las cajas del panel vertical habrían recortado cerca de 4,5 % de su producción anual.",
+      "explanation": "La pérdida por sombras se estimó al comparar el panel vertical con los inclinados. Fue mayor en los meses de verano, con sol más directo.",
+      "quote": "Using a conservative baseline of approximately 2%, the excess SD-related loss of the vertical module can be estimated as: SDloss,Self− Shading ≈ 6.5% − 2% = 4.5%. Therefore, the annual self-shading contribution of the vertical bifacial module is estimated at approximately 4.5%.",
+      "figure": {
+        "value": "4,5 %",
+        "meaning": "pérdida anual por sombras propias"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "Lima",
+      "period": "2022",
+      "interest": 2
+    }
+  ],
+  "limits": "Se evaluó un solo panel de cada tipo, por lo que los resultados no representan a todos los paneles ni a todas las instalaciones. La ventaja por menor suciedad no se midió porque los paneles se limpiaron cada 7–10 días."
+}

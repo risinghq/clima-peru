@@ -1,0 +1,133 @@
+{
+  "study": {
+    "id": "W4313550100",
+    "title": "Mejoramiento de la envolvente para el comportamiento térmico de viviendas rurales. Valle del Colca, Perú",
+    "year": 2023,
+    "kind": "article",
+    "source": "ESTOA",
+    "authors": [
+      {
+        "name": "Carla Iruri-Ramos",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      },
+      {
+        "name": "Patricia Domínguez Gómez",
+        "institutions": [
+          "Universidad de Alcalá"
+        ]
+      },
+      {
+        "name": "Flavio Celis D’Amico",
+        "institutions": [
+          "Universidad de Alcalá"
+        ]
+      }
+    ],
+    "citations": 12,
+    "doi": "10.18537/est.v012.n023.a09",
+    "url": "https://doi.org/10.18537/est.v012.n023.a09",
+    "open_url": "https://publicaciones.ucuenca.edu.ec/ojs/index.php/estoa/article/download/4209/3457"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Sibayo y Cotacota, en el Valle del Colca, las noches de invierno llegaron en promedio a cinco grados bajo cero y hubo nevadas.",
+      "explanation": "Se midieron temperaturas y lluvias durante 2018 en Sibayo y Cotacota. El frío nocturno aumenta la necesidad de conservar el calor dentro de las viviendas.",
+      "quote": "Durante el invierno (junio a setiembre) la temperatura en la noche descendió en promedio hasta -5ºC y en el transcurso de la mañana alcanzó un máximo de 20ºC, presentando nevadas en las madrugadas.",
+      "figure": {
+        "value": "−5 °C",
+        "meaning": "Temperatura nocturna promedio en invierno"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "salud"
+      ],
+      "place": "Valle del Colca",
+      "period": "2018",
+      "interest": 3
+    },
+    {
+      "message": "En una vivienda rural del Colca, aislar el techo por dentro podría reducir casi una cuarta parte de la energía necesaria para calentarla.",
+      "explanation": "Una simulación comparó una vivienda habitual con distintas mejoras. El aislamiento interior del techo fue la mejora individual más efectiva para reducir la energía necesaria para calentarla.",
+      "quote": "La intervención aislada que mayor incidencia tuvo consistió en incorporar aislamiento interno al techo (E3). De esta manera se logró disminuir la demanda energética de 71.92 Kwh/m2año a 55.38 Kwh/m2año, lo que representa una mejora del 23% respecto al caso base.",
+      "figure": {
+        "value": "23 %",
+        "meaning": "Reducción de la demanda de energía"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Valle del Colca",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Cambiar la paja por calamina en el techo del Colca podría aumentar mucho la energía necesaria para calentar la vivienda.",
+      "explanation": "La simulación comparó el techo tradicional de paja con uno de calamina. El cambio aumentó la energía necesaria para calentar la vivienda.",
+      "quote": "Se evidenció que el incremento de la demanda de calefacción originada por la calamina (zinc) es 1.4 veces mayor que la cobertura de paja, incrementándose la demanda energética a 103.85 Kwh/m2año.",
+      "figure": {
+        "value": "1,4 veces",
+        "meaning": "Aumento de la demanda de calefacción"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "riesgos"
+      ],
+      "place": "Valle del Colca",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En el Colca, mejorar el techo del dormitorio costaría 115 dólares en materiales y transporte, sin contar la mano de obra.",
+      "explanation": "Se calcularon los precios de materiales y transporte para intervenir solo el dormitorio, sin incluir la mano de obra. Los autores señalan que aplicar las mejoras por etapas facilita su financiamiento.",
+      "quote": "Se revisaron los costos de las mejoras aplicadas solo para el dormitorio (Tabla 5) y se obtuvo que implementar el E3 costaría $115.00 y el E5, $373.00 dólares. Ambos precios serían financiables por las familias en un plazo de 2 y 4 meses respectivamente.",
+      "figure": {
+        "value": "115 dólares",
+        "meaning": "Costo de mejorar el techo del dormitorio"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": "Valle del Colca",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados de las mejoras provienen de simulaciones y no de viviendas intervenidas. Los autores advierten que el programa usado tiene limitaciones de precisión y recomiendan complementar la evaluación con otros programas."
+}

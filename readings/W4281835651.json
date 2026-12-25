@@ -1,0 +1,85 @@
+{
+  "study": {
+    "id": "W4281835651",
+    "title": "Socioeconomic Risks of Extreme El Niño Event-Related Road Damages in Peru",
+    "year": 2022,
+    "kind": "article",
+    "source": "Environmental Modeling & Assessment",
+    "authors": [
+      {
+        "name": "Jean-Marc Montaud",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université de Pau et des Pays de l'Adour",
+          "Transitions Energétiques et Environnementales"
+        ]
+      },
+      {
+        "name": "Jorge Dávalos",
+        "institutions": [
+          "Partnership for Economic Policy",
+          "Universidad del Pacífico"
+        ]
+      },
+      {
+        "name": "Nicolas Pécastaing",
+        "institutions": [
+          "Université de Pau et des Pays de l'Adour",
+          "Universidad del Pacífico"
+        ]
+      }
+    ],
+    "citations": 5,
+    "doi": "10.1007/s10666-022-09830-9",
+    "url": "https://doi.org/10.1007/s10666-022-09830-9",
+    "open_url": "https://doi.org/10.1007/s10666-022-09830-9"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si ocurre al menos un Niño extremo en diez años, el Perú podría crecer menos y tener más pobreza durante ese periodo.",
+      "explanation": "El modelo simuló cien mil posibles series de diez años usando registros históricos de temperatura del mar. El riesgo se prolonga más allá del año de la emergencia.",
+      "quote": "Results show that it leads to average annual deviations from the SCBAU trend over 10 years of −0.75% in GDP, +2.19% in prices, −0.75% in households income per capita along with +0.43% increases in the poverty rate.",
+      "figure": {
+        "value": "+0,43 %",
+        "meaning": "aumento promedio anual de la pobreza"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "el-nino",
+        "sociedad"
+      ],
+      "place": "Perú",
+      "period": "diez años",
+      "interest": 4
+    },
+    {
+      "message": "Reforzar rutas alternas en la Costa Norte y Lima podría reducir el golpe económico de los daños por lluvias del Niño.",
+      "explanation": "El modelo comparó distintas inversiones para hacer más resistente la red vial durante diez años. Reforzar rutas alternas en las zonas más golpeadas resultó la opción preferida.",
+      "quote": "Similarly, given its positive externality effects on activity productivity, extending the current primary road network by upgrading extant second-best roads should be preferred to upgrading the most fragile primary regional roads.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "el-nino",
+        "ciudades"
+      ],
+      "place": "Costa Norte y Lima",
+      "period": "diez años",
+      "interest": 4
+    }
+  ],
+  "limits": "El cálculo solo considera daños en carreteras y por eso probablemente subestima el riesgo real. Usa daños de 1997–98 y 2017 y mantiene constante la variabilidad histórica, sin considerar que el calentamiento podría cambiar la frecuencia o intensidad de El Niño."
+}

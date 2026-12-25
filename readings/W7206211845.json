@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "W7206211845",
+    "title": "Monitoring Post-Fire Carbon Dynamics in High-Andean Peatlands of Lake Titicaca (Peru): Good Practice Documentation",
+    "year": 2026,
+    "kind": "report",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      {
+        "name": "Franco Enmanuel Sanizo Quiroz",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "Alfredo Loza-Del Carpio",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5281/zenodo.22243077",
+    "url": "https://doi.org/10.5281/zenodo.22243077",
+    "open_url": "https://zenodo.org/records/22243078/files/PeatlandsMatter_GoodPractice_LakeTiticaca_2024.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En los totorales de la bahía de Chucuito, una parcela quemada un año antes tenía 16 % menos masa vegetal fresca que dos parcelas sin quemar.",
+      "explanation": "En 2024 compararon siete parcelas de un metro cuadrado, entre ellas una quemada un año antes y dos sin quemar en condiciones similares. La parcela quemada tenía menos masa vegetal fresca, una señal útil para vigilar la recuperación.",
+      "quote": "1 year post-fire\n(MT-9, Sep 2023 fire) 1.74 −16% Early recovery(biomass suppressed)",
+      "figure": {
+        "value": "−16 %",
+        "meaning": "Menor biomasa un año después del fuego"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "bahía de Chucuito, lago Titicaca",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "En la bahía de Chucuito, una parcela quemada tres años antes tenía 23 % más masa vegetal fresca que dos parcelas sin quemar.",
+      "explanation": "En 2024 midieron la masa vegetal en siete parcelas y compararon una quemada en 2021 con dos sin quemar en condiciones similares. La diferencia sugiere recuperación avanzada, pero no permite asegurar que todos los totorales se recuperen igual.",
+      "quote": "~3 years post-fire\n(MT-6, Dec 2021 fire) 2.55 +23% Advanced recovery(compensatory growth)",
+      "figure": {
+        "value": "+23 %",
+        "meaning": "Mayor biomasa frente a sitios sin fuego"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "bahía de Chucuito, lago Titicaca",
+      "period": "2024",
+      "interest": 3
+    }
+  ],
+  "limits": "Fue una prueba piloto con solo siete parcelas y un sitio por edad de incendio. No midió directamente el carbono almacenado ni las emisiones, y las relaciones con imágenes satelitales son preliminares."
+}

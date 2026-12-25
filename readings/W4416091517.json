@@ -1,0 +1,136 @@
+{
+  "study": {
+    "id": "W4416091517",
+    "title": "Performance loss rate and benchmarking of c-Si and thin-film PV modules considering thermal and spectral effects at a low-latitude site",
+    "year": 2025,
+    "kind": "article",
+    "source": "Renewable Energy",
+    "authors": [
+      {
+        "name": "Miguel Ángel Sevillano-Bendezú",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Institute of Micro and Nanotechnology",
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "L A Conde",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Michael Anthony García",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "J R Angulo",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Juan de la Casa",
+        "institutions": [
+          "Universidad de Jaén"
+        ]
+      },
+      {
+        "name": "Jose María Ripalda",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Institute of Micro and Nanotechnology"
+        ]
+      },
+      {
+        "name": "Jan Amaru Töfflinger",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      }
+    ],
+    "citations": 11,
+    "doi": "10.1016/j.renene.2025.124732",
+    "url": "https://doi.org/10.1016/j.renene.2025.124732",
+    "open_url": "https://doi.org/10.1016/j.renene.2025.124732"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima, el calor tendió a reducir más la producción de paneles de silicio cristalino, con pérdidas de hasta 4,3 %.",
+      "explanation": "Midieron ocho tipos de panel durante más de cinco años y separaron el efecto de la temperatura. Esto ayuda a comparar qué tecnología soporta mejor el calor local.",
+      "quote": "Among the c-Si PV modules, the PERT module exhibited the largest influence on ΔMPRtemperature of around − 4.3 %, while IBC exhibited a low − 2.7 %.",
+      "figure": {
+        "value": "− 4,3 %",
+        "meaning": "pérdida por temperatura en panel PERT"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "Lima",
+      "period": "2019–2024",
+      "interest": 3
+    },
+    {
+      "message": "En Lima, la composición de la luz solar favoreció a los paneles de silicio amorfo, que ganaron 5,7 % de rendimiento.",
+      "explanation": "Registraron la luz solar y la respuesta de ocho tecnologías durante más de cinco años. El resultado muestra que el cielo limeño puede beneficiar a ciertos paneles.",
+      "quote": "Spectral losses in c-Si modules ranged from − 0.7 % to − 1.5 %. Conversely, a-Si modules recorded spectral gains of 5.7 %.",
+      "figure": {
+        "value": "5,7 %",
+        "meaning": "ganancia por el espectro solar"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "Lima",
+      "period": "2019–2024",
+      "interest": 3
+    },
+    {
+      "message": "En Lima, los paneles de silicio cristalino perdieron hasta 1,61 % de rendimiento por año, más que la mediana mundial reportada.",
+      "explanation": "Calcularon la pérdida anual de potencia con mediciones de más de cinco años. La humedad y la radiación ultravioleta de Lima podrían estar acelerando el desgaste.",
+      "quote": "Our reported PLRs of up to − 1.61 %/year for c-Si slightly exceed reported global-median PLRs, suggesting detrimental effects of Lima’s high humidity and UV exposure.",
+      "figure": {
+        "value": "− 1,61 % por año",
+        "meaning": "pérdida anual máxima de rendimiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "Lima",
+      "period": "2019–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "La proyección a 25 años supone que la pérdida seguirá una línea recta, aunque los autores advierten que el desgaste real puede cambiar. Los resultados describen este sitio y no aseguran el mismo desempeño en todo el Perú."
+}

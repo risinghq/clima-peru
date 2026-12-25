@@ -1,0 +1,109 @@
+{
+  "study": {
+    "id": "W4414779872",
+    "title": "Comparative Analysis of Statistical, Machine Learning, and Deep Learning Approaches for Frost Prediction in the Peruvian Altiplano",
+    "year": 2025,
+    "kind": "article",
+    "source": "International Journal of Advanced Computer Science and Applications",
+    "authors": [
+      {
+        "name": "Fred Torres‐Cruz",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "Dina Maribel Yana Yucra",
+        "institutions": []
+      },
+      {
+        "name": "Richar Andre Vilca Solorzano",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      }
+    ],
+    "citations": 4,
+    "doi": "10.14569/ijacsa.2025.0160992",
+    "url": "https://doi.org/10.14569/ijacsa.2025.0160992",
+    "open_url": "https://thesai.org/Downloads/Volume16No9/Paper_92-Comparative_Analysis_of_Statistical_Machine_Learning_and_Deep_Learning.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el Altiplano de Puno, combinar modelos podría ayudar a detectar heladas y mantener pocas falsas alarmas.",
+      "explanation": "La estimación de alertas correctas no coincide con el porcentaje indicado. El sistema podría servir para alertas agrícolas, aunque aún debe probarse en campo.",
+      "quote": "A system based on our ensemble approach would generate approximately 1,630 correct frost alerts out of 2,036 actual frost events (89% recall), while maintaining high precision with only 198 false alarms out of 1,828 total alerts (91% precision).",
+      "figure": {
+        "value": "89 %",
+        "meaning": "heladas detectadas correctamente"
+      },
+      "kind": "solucion",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Altiplano de Puno",
+      "period": "2000–2025",
+      "interest": 4
+    },
+    {
+      "message": "En el Altiplano de Puno, los pronósticos de temperatura tienen menos error cerca del lago Titicaca que en zonas más altas.",
+      "explanation": "Compararon el error de los pronósticos entre estaciones con distintos paisajes y alturas. Las autoridades deben tener presente que una misma alerta no funciona igual en todo el territorio.",
+      "quote": "Stations proximate to Lake Titicaca (Puno, Juli, Yunguyo) demonstrate reduced prediction errors (RMSE 1.2-1.4°C) due to the lake’s thermal buffering effect. Conversely, high-elevation stations (Crucero Alto, Cojata) present greater forecasting challenges (RMSE 1.8-2.1°C) attributable to enhanced thermal variability and complex topographic influences (Fig. 5).",
+      "figure": {
+        "value": "2,1 °C",
+        "meaning": "mayor error de pronóstico"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Estaciones cercanas al lago Titicaca y zonas altas de Puno",
+      "period": "2024–2025",
+      "interest": 3
+    },
+    {
+      "message": "En el Altiplano de Puno, los pronósticos pierden precisión cuando la temperatura baja de 15 grados bajo cero.",
+      "explanation": "Los autores revisaron el desempeño del sistema en distintos rangos de temperatura. Esto limita la seguridad de las alertas justo en los episodios de frío más peligroso.",
+      "quote": "Extreme event prediction remains problematic, with all models exhibiting degraded accuracy for temperatures below -15°C.",
+      "figure": {
+        "value": "−15 °C",
+        "meaning": "umbral donde baja la precisión"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "Altiplano de Puno",
+      "period": "2024–2025",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio usa datos satelitales de resolución gruesa, que pueden no captar las diferencias de temperatura entre lugares cercanos. Además, los modelos podrían perder precisión si cambia el clima o si se aplican fuera de Puno."
+}

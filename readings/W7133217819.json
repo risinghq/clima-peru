@@ -1,0 +1,132 @@
+{
+  "study": {
+    "id": "W7133217819",
+    "title": "Impact of climate change on the magnitude and extent of riverine floods in a Peruvian Andean–Amazonian basin",
+    "year": 2026,
+    "kind": "article",
+    "source": "Frontiers in Water",
+    "authors": [
+      {
+        "name": "Danny Saavedra",
+        "institutions": [
+          "Universidad Tecnológica de Los Andes",
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Vinícius Alencar Siqueira",
+        "institutions": [
+          "Universidade Federal do Rio Grande do Sul"
+        ]
+      },
+      {
+        "name": "João Paulo Lyra Fialho Brêda",
+        "institutions": [
+          "Universidade Federal do Rio Grande do Sul"
+        ]
+      },
+      {
+        "name": "Carlos Millán",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología",
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Waldo Lavado",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.3389/frwa.2026.1709082",
+    "url": "https://doi.org/10.3389/frwa.2026.1709082",
+    "open_url": "https://public-pages-files-2025.frontiersin.org/journals/water/articles/10.3389/frwa.2026.1709082/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si el clima futuro es más húmedo, el área inundada por crecidas frecuentes podría crecer hasta la mitad en la cuenca del Huallaga.",
+      "explanation": "Compararon caudales y zonas inundadas de crecidas que ocurren, en promedio, cada dos años, con escenarios hasta 2099. El escenario húmedo anticipa una fuerte expansión de las áreas expuestas.",
+      "quote": "On average across all river sections, flood flow increases of up to 71% and flood area increases of up to 50% are projected, both corresponding to the Cold-wet model for period 2 of the SSP5-8.5 scenario.",
+      "figure": {
+        "value": "50 %",
+        "meaning": "aumento máximo del área inundada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "huanuco",
+        "san-martin",
+        "loreto"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "cuenca del río Huallaga",
+      "period": "2069–2099",
+      "interest": 4
+    },
+    {
+      "message": "Incluso con menos lluvia promedio, las crecidas frecuentes podrían crecer en la cuenca del Huallaga hacia fines de siglo.",
+      "explanation": "Probaron escenarios con menos lluvia anual y calcularon crecidas que ocurren, en promedio, cada dos años. Los aumentos se concentran en el norte o el noroeste de la cuenca, según el escenario.",
+      "quote": "The models associated with drier projections (Cold-dry and Warm-dry) result in moderate increases in both flood flows and inundated areas, despite indicating a decrease in average annual precipitation (see Figure 3). On average across all river sections, flood flow increases of up to 6% and flood area increases of up to 4% are projected, both corresponding to the Warm-dry model for period 2 of the SSP5-8.5 scenario.",
+      "figure": {
+        "value": "6 %",
+        "meaning": "aumento máximo del caudal de crecida"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "huanuco",
+        "san-martin",
+        "loreto"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "noroeste de la cuenca del río Huallaga",
+      "period": "2069–2099",
+      "interest": 4
+    },
+    {
+      "message": "En zonas de Huallaga, Rioja y Moyobamba podría crecer el área inundada: 7 u 8 de 8 modelos coinciden.",
+      "explanation": "Compararon ocho modelos para identificar dónde coincidían en prever más área inundada. La señal es más consistente en zonas de esas provincias que en otras.",
+      "quote": "In general, we found that the provinces located in the north and center-west of the HRB (mainly in the provinces of Huallaga, Rioja and Moyobamba) will present a greater agreement in the increase in flood area (between 7 and 8 models of a total of 8 models).",
+      "figure": {
+        "value": "7–8 de 8 modelos",
+        "meaning": "modelos que prevén más área inundada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "provincias de Huallaga, Rioja y Moyobamba",
+      "period": "2035–2099",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones varían mucho entre modelos y escenarios. El área inundada no pudo validarse directamente porque no hay observaciones sistemáticas de inundaciones habituales en la cuenca."
+}

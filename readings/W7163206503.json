@@ -1,0 +1,105 @@
+{
+  "study": {
+    "id": "W7163206503",
+    "title": "A New Class of Monthly Rainfall‐Runoff Models for Ungauged Basins—Application to the Peruvian Coastal Basins",
+    "year": 2026,
+    "kind": "article",
+    "source": "Hydrological Processes",
+    "authors": [
+      {
+        "name": "Saéz Marina",
+        "institutions": [
+          "Institut national de recherche en sciences et technologies du numérique",
+          "Université Fédérale de Toulouse Midi-Pyrénées",
+          "Centre d'Études Spatiales de la Biosphère",
+          "Centre Inria de l'université de Bordeaux"
+        ]
+      },
+      {
+        "name": "Sylvain Mangiarotti",
+        "institutions": [
+          "Université Fédérale de Toulouse Midi-Pyrénées",
+          "Centre d'Études Spatiales de la Biosphère"
+        ]
+      },
+      {
+        "name": "Pedro Rau",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología"
+        ]
+      },
+      {
+        "name": "Josué M. Polanco-Martínez",
+        "institutions": [
+          "Universidad de Salamanca"
+        ]
+      },
+      {
+        "name": "Lavado‐Casimiro Waldo",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Nicolas Brodu",
+        "institutions": [
+          "Institut national de recherche en sciences et technologies du numérique",
+          "Centre Inria de l'université de Bordeaux"
+        ]
+      },
+      {
+        "name": "Luc Bourrel",
+        "institutions": [
+          "Université Fédérale de Toulouse Midi-Pyrénées",
+          "Géosciences Environnement Toulouse"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1002/hyp.70582",
+    "url": "https://doi.org/10.1002/hyp.70582",
+    "open_url": "https://inria.hal.science/hal-05640920v1/file/Saez_et_al_Cuencas_R1.pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En simulaciones de cuencas de la costa peruana, la forma influye más que el tamaño en el caudal, sobre todo con lluvias extremas.",
+      "explanation": "Las simulaciones compararon el tamaño y la forma de 49 cuencas de la costa peruana. La forma importa más cuando llegan lluvias extremas.",
+      "quote": "Simulations reveal that elongation exerts a stronger influence on runoff dynamics than area, particularly under extreme rainfall (e.g., El Niño events).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "el-nino"
+      ],
+      "place": "cuencas de la costa peruana",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En la costa peruana se podría calcular el caudal de cuencas sin estaciones, usando solo su tamaño y su forma.",
+      "explanation": "El modelo fue construido y validado con cuencas de la vertiente del Pacífico peruano. Su diseño permite estimar el caudal donde faltan mediciones, con pocos datos de entrada.",
+      "quote": "Importantly, the proposed framework is transferable to ungauged basins, offering predictive capability with minimal parameterisation.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua"
+      ],
+      "place": "cuencas de la costa peruana",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El trabajo se probó en cuencas costeras del Perú, por lo que no demuestra que funcione igual en todo el país. La aplicación a otras regiones semiáridas solo queda sugerida, no comprobada."
+}

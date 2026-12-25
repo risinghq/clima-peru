@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "W7225203512",
+    "title": "Ecohydrological dynamics of water stress in an arid coastal system using multitemporal remote sensing indices and land surface temperature",
+    "year": 2026,
+    "kind": "article",
+    "source": "Revista de teledetección: Revista de la Asociación Española de Teledetección",
+    "authors": [
+      {
+        "name": "Freddy Ninaja Zegarra",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Karen Brenda Maquera-Loza",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.4995/raet.2027.26029",
+    "url": "https://doi.org/10.4995/raet.2027.26029",
+    "open_url": "https://polipapers.upv.es/index.php/raet/article/download/26029/18946"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Inclán, Tacna, hubo poca vegetación y humedad entre 2017 y 2024, y la superficie alcanzó altas temperaturas.",
+      "explanation": "Las imágenes satelitales mostraron señales bajas de vegetación y humedad, junto con temperaturas superficiales de 30 a 45 °C que variaron según la estación. Esto describe un paisaje costero con poca cobertura vegetal y poca humedad detectable.",
+      "quote": "The arid coastal system of the district of Inclán presents an ecohydrological dynamic characterized by low values of vegetation and moisture indices (NDVI, NDMI, NDWI, and SAVI; NDVI and SAVI are highly correlated and carry largely redundant information) and by marked seasonal land surface temperature (about 30–45 °C), which is consistent with water-limited conditions.",
+      "figure": {
+        "value": "30–45 °C",
+        "meaning": "Temperatura de la superficie"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "distrito de Inclán",
+      "period": "2017–2024",
+      "interest": 3
+    },
+    {
+      "message": "En Inclán, la mayor humedad y vegetación aparece en zonas bajas, canales de drenaje y parcelas con riego.",
+      "explanation": "Los mapas satelitales ubicaron las señales relativamente mayores de humedad y vegetación en esos sectores. El análisis no prueba qué factor explica el patrón.",
+      "quote": "At the spatial scale, the results show marked heterogeneity in the distribution of moisture and vegetation; on visual inspection, relatively higher values are observed in drainage channels, in low-lying areas, and in zones that correspond to irrigated fields.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "distrito de Inclán",
+      "period": "2017–2024",
+      "interest": 3
+    },
+    {
+      "message": "En Inclán, 2020 tuvo una señal temporal de más vegetación y menos calor, sin una causa única identificada.",
+      "explanation": "La serie satelital mostró vegetación por encima de lo habitual y la superficie más fría entre mayo y agosto de ese año. Los datos no permiten atribuir la anomalía a una sola causa.",
+      "quote": "The pronounced 2020 anomaly is driven by a persistent positive vegetation anomaly and by the coolest May–August composite of the series (the IEHV is built from these variables), and it cannot be attributed to a single driver with the data used.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "tiempo"
+      ],
+      "place": "distrito de Inclán",
+      "period": "2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no midió la humedad del suelo ni la vegetación directamente en campo, por lo que no confirma cuánta agua había ni el nivel exacto de estrés. Además, en un paisaje agrícola las señales pueden reflejar riego, fechas de siembra y cambios en el área cultivada, no solo el clima."
+}

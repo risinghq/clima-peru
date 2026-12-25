@@ -1,0 +1,102 @@
+{
+  "study": {
+    "id": "W4411234276",
+    "title": "Assessment of Run-of-River and Hydropower Plants in Peru: Current and Potential Sites, Historical Variability (1981–2020), and Climate Change Projections (2035–2100)",
+    "year": 2025,
+    "kind": "article",
+    "source": "Climate",
+    "authors": [
+      {
+        "name": "Leonardo Flavio Gutierrez Lope",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Adrian Huerta",
+        "institutions": [
+          "University of Bern",
+          "Oeschger Centre for Climate Change Research"
+        ]
+      },
+      {
+        "name": "Harold Llauca",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología",
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Luc Bourrel",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université Toulouse III - Paul Sabatier",
+          "Observatoire Midi-Pyrénées",
+          "Géosciences Environnement Toulouse",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      }
+    ],
+    "citations": 8,
+    "doi": "10.3390/cli13060125",
+    "url": "https://doi.org/10.3390/cli13060125",
+    "open_url": "https://www.mdpi.com/2225-1154/13/6/125/pdf?version=1749735296"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Hacia 2050, las hidroeléctricas potenciales del Perú podrían producir hasta 11% menos de energía garantizada en años secos.",
+      "explanation": "Se compararon promedios de caudales proyectados para 2036–2065 con los de 1981–2010 bajo tres escenarios de emisiones. Esto implica menos energía garantizada en años secos, aunque el resultado cambia según la zona y el escenario.",
+      "quote": "On the other hand, for potential RoR, their historical theoretical capacity of 29.1 GW decreases by −2.2 to −7.2%, while the energy production of 484.5 TWh/year changes by −1.1 to 2.9% and the firm energy of 172.7 TWh/year by −11.4 to −4.8%.",
+      "figure": {
+        "value": "−11,4 %",
+        "meaning": "máxima caída de energía segura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "puna",
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "energia",
+        "agua"
+      ],
+      "place": "Perú",
+      "period": "2036–2065",
+      "interest": 4
+    },
+    {
+      "message": "En el Atlántico central del Perú, la energía garantizada de las hidroeléctricas existentes y planeadas podría caer más hacia fines de siglo.",
+      "explanation": "En el Atlántico central se concentra el mayor número de hidroeléctricas con señales de reducción de su capacidad y energía garantizada. La caída proyectada se acentúa hacia fines de siglo y en escenarios de mayores emisiones.",
+      "quote": "It is relevant to mention that the Central Atlantic region, where the set of HPPs with the highest CR is located (52.7 and 59.2% of the total operational and planned, respectively), is the one that shows the greatest number of HPPs, with signs of reduction in CR and EF, which is accentuated from the 2050s to the 2080s and from the SSP1-2.6 to SSP5-8.5 scenarios.",
+      "figure": {
+        "value": "59,2 %",
+        "meaning": "parte de plantas operativas y planeadas"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "energia",
+        "agua"
+      ],
+      "place": "región Atlántica Central",
+      "period": "2036–2100",
+      "interest": 4
+    }
+  ],
+  "limits": "Los lugares identificados son una primera selección y necesitan verificación en campo. Las proyecciones dependen de los modelos climáticos, los escenarios de emisiones y los datos usados; no prueban cuánto costaría construir cada planta."
+}

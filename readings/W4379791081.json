@@ -1,0 +1,123 @@
+{
+  "study": {
+    "id": "W4379791081",
+    "title": "Disproportionate exposure to surface-urban heat islands across vulnerable populations in Lima city, Peru",
+    "year": 2023,
+    "kind": "article",
+    "source": "Environmental Research Letters",
+    "authors": [
+      {
+        "name": "Edson J Ascencio",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia",
+          "Instituto de Medicina Tropical Alexander von Humboldt"
+        ]
+      },
+      {
+        "name": "Antony Barja",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia",
+          "Instituto de Medicina Tropical Alexander von Humboldt"
+        ]
+      },
+      {
+        "name": "Tarik Benmarhnia",
+        "institutions": [
+          "Scripps Institution of Oceanography",
+          "University of California San Diego"
+        ]
+      },
+      {
+        "name": "Gabriel Carrasco‐Escobar",
+        "institutions": [
+          "Scripps Institution of Oceanography",
+          "Universidad Peruana Cayetano Heredia",
+          "University of California San Diego",
+          "Instituto de Medicina Tropical Alexander von Humboldt"
+        ]
+      }
+    ],
+    "citations": 30,
+    "doi": "10.1088/1748-9326/acdca9",
+    "url": "https://doi.org/10.1088/1748-9326/acdca9",
+    "open_url": "https://iopscience.iop.org/article/10.1088/1748-9326/acdca9/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima Metropolitana, la superficie de los bloques fue 6,44 grados más caliente, en promedio, que la del bloque más fresco entre 2017 y 2021.",
+      "explanation": "Se calcularon temperaturas de la superficie con imágenes satelitales en 69 618 bloques durante 2017–2021. La cifra compara la temperatura promedio de cada bloque con la del bloque más fresco.",
+      "quote": "In the Metropolitan Lima area, the mean SUHI estimation per block was 6.44 (SD = 1.44) Celsius degrees.",
+      "figure": {
+        "value": "6,44 °C",
+        "meaning": "Calor superficial promedio por bloque"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2017–2021",
+      "interest": 3
+    },
+    {
+      "message": "Los barrios con menos recursos de Lima soportan más calor en la superficie que los barrios con mejores condiciones económicas.",
+      "explanation": "Se compararon las condiciones económicas, educativas y de servicios de cada bloque con su temperatura superficial. La diferencia señala una exposición desigual al calor dentro de la misma ciudad.",
+      "quote": "Our study highlighted that populations with low SES are more likely to be exposed to higher levels of SUHI compared to those who have a higher SES",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades",
+        "sociedad"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2017–2021",
+      "interest": 4
+    },
+    {
+      "message": "En Lima, 12 407 bloques combinan bajos recursos y mayor calor superficial; la mayoría está en la periferia o en barrios nuevos.",
+      "explanation": "El mapa cruzó un índice de condiciones sociales con la temperatura de cada bloque. La mayoría de estos bloques está en zonas periféricas o barrios nuevos cerca de los límites de la ciudad.",
+      "quote": "most of the blocks with low SES (based on SI) and high SUHI exposure (12 407 blocks [17.82% of the total]) are located in peri-urban areas or new growing neighborhoods near the outer limits of the city.",
+      "figure": {
+        "value": "12 407 bloques",
+        "meaning": "Bloques periféricos con bajos recursos y más calor"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades",
+        "sociedad"
+      ],
+      "place": "Zonas periurbanas de Lima Metropolitana",
+      "period": "2017–2021",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio midió el calor de la superficie, que puede diferir de la temperatura del aire. Sus datos fueron transversales y solo reflejaron la exposición en casa, no los desplazamientos diarios."
+}

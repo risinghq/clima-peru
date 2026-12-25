@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "W7214224607",
+    "title": "Bounding the Biohydrogen Potential of Organic Market Waste: Fruit-Fraction-Dependent Acidogenesis, Non-Additive Mixture Response, and Overestimation of Avoided-Methane Credits",
+    "year": 2026,
+    "kind": "article",
+    "source": "Hydrogen",
+    "authors": [
+      {
+        "name": "Nicole Francisca Cabezas Alberto",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Aleli Hanampa Valdivia",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Yoisdel Castillo Álvarez",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Reinier Jiménez Borges",
+        "institutions": [
+          "Universidad de Cienfuegos"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/hydrogen7040139",
+    "url": "https://doi.org/10.3390/hydrogen7040139",
+    "open_url": "https://doi.org/10.3390/hydrogen7040139"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el mercado El Pino, quitar la fruta redujo 41,7 veces el gas producido durante la fermentación.",
+      "explanation": "Compararon cuatro mezclas de residuos del mercado durante 72 horas. Sin fruta, la generación de gas cayó con fuerza, aunque el mecanismo quedó sin resolver.",
+      "quote": "The suppression of the fruit-free mixture, a factor of 41.7 (95% bootstrap interval 40.2–43.4) relative to F + A, refers to total fermentative gas and does not depend on any assumption about gas composition.",
+      "figure": {
+        "value": "41,7 veces",
+        "meaning": "caída del gas sin fruta"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "residuos",
+        "energia"
+      ],
+      "place": "mercado El Pino, Carabayllo",
+      "period": "8–14 de septiembre de 2025",
+      "interest": 3
+    },
+    {
+      "message": "En El Pino, se estima que entre 95,7 % y 98,5 % del carbono de los carbohidratos quedó en el líquido residual de la fermentación.",
+      "explanation": "El balance siguió el carbono y la energía de la mezcla que produjo más gas. Esto indica que la fermentación funciona principalmente como una primera etapa y deja el residuo carbonado para otro tratamiento.",
+      "quote": "The carbon and energy balance shows that 95.7% to 98.5% of the carbohydrate carbon and more than 98% of the substrate energy leave the process in the effluent, so that dark fermentation of this substrate is an acidogenic first stage whose value lies in the effluent rather than in the gas.",
+      "figure": {
+        "value": "95,7–98,5 %",
+        "meaning": "carbono de carbohidratos en el efluente"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "residuos",
+        "energia"
+      ],
+      "place": "mercado El Pino, Carabayllo",
+      "period": "2026",
+      "interest": 2
+    }
+  ],
+  "limits": "El gas no fue analizado para medir cuánto hidrógeno contenía, por lo que los rendimientos de hidrógeno son estimaciones acotadas. El censo cubrió una sola semana y los rendimientos fueron brutos, sin descontar el gas producido naturalmente por los residuos."
+}

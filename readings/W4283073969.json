@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "W4283073969",
+    "title": "Spatiotemporal Analysis of Urban Heat Islands in Relation to Urban Development, in the Vicinity of the Atacama Desert",
+    "year": 2022,
+    "kind": "article",
+    "source": "Climate",
+    "authors": [
+      {
+        "name": "Jorge Espinoza-Molina",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Karina Acosta-Caipa",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Esther Chambe-Vega",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Germán Huayna",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Edwin Pino-Vargas",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Jorge D. Abad",
+        "institutions": []
+      }
+    ],
+    "citations": 32,
+    "doi": "10.3390/cli10060087",
+    "url": "https://doi.org/10.3390/cli10060087",
+    "open_url": "https://www.mdpi.com/2225-1154/10/6/87/pdf?version=1655392775"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Tacna, la superficie de las zonas construidas alcanzó temperaturas mucho más altas que la de las áreas con vegetación.",
+      "explanation": "Imágenes satelitales tomadas entre 1985 y 2020 midieron el calor de la superficie en zonas urbanas y vegetadas. La diferencia marca un fuerte contraste térmico dentro de la ciudad.",
+      "quote": "temperatures of 24.2 °C to 44.2 °C are observed in the built-up areas. In vegetated areas, the temperature remains below 24 °C",
+      "figure": {
+        "value": "44,2 °C",
+        "meaning": "Temperatura máxima en zonas construidas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "ciudades",
+        "tiempo"
+      ],
+      "place": "ciudad de Tacna",
+      "period": "1985–2020",
+      "interest": 4
+    },
+    {
+      "message": "La expansión urbana de Tacna se relacionó con una fuerte reducción de la vegetación.",
+      "explanation": "El análisis comparó imágenes de la ciudad y sus cambios urbanos y vegetales entre 1985 y 2020. La pérdida de vegetación acompaña el crecimiento de las superficies construidas.",
+      "quote": "negative and very high (−0.81) between NDBI and NDVI, as massive urbanization leads to the reduction in the vegetal surface.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "ciudades",
+        "tiempo"
+      ],
+      "place": "ciudad de Tacna",
+      "period": "1985–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "Las temperaturas son de la superficie, no necesariamente del aire que respiran las personas. El análisis encuentra asociaciones entre urbanización, vegetación y calor, pero no demuestra por sí solo que una cause la otra."
+}

@@ -1,0 +1,157 @@
+{
+  "study": {
+    "id": "W4407626280",
+    "title": "Suitability of the Amazonas region for beekeeping and its future distribution under climate change scenarios",
+    "year": 2025,
+    "kind": "article",
+    "source": "Ecological Informatics",
+    "authors": [
+      {
+        "name": "Darwin Gómez-Fernández",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      },
+      {
+        "name": "Ligia García",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Jhonsy O. Silva-López",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Jaris Veneros",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Eva Carrión",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Rolando Salas-Lopez",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Malluri Goñas",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      },
+      {
+        "name": "Nilton Atalaya-Marin",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      },
+      {
+        "name": "Manuel Oliva",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Niltón B. Rojas Briceño",
+        "institutions": [
+          "Universidad Nacional de Moquegua"
+        ]
+      }
+    ],
+    "citations": 6,
+    "doi": "10.1016/j.ecoinf.2025.103082",
+    "url": "https://doi.org/10.1016/j.ecoinf.2025.103082",
+    "open_url": "https://doi.org/10.1016/j.ecoinf.2025.103082"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Amazonas, casi ocho de cada diez kilómetros cuadrados tienen condiciones moderadas para criar abejas.",
+      "explanation": "El mapa evaluó clima, relieve y ambiente en toda la región. Esto indica que hay una amplia base territorial, aunque pocos lugares reúnen las mejores condiciones.",
+      "quote": "The results indicate that 3.4 % (1417.90 km2 ) of the territory is highly suitable for beekeeping, while 79.2 % (33,318.61 km2 ) is moderately suitable, 17.2 % (7230.26 km2) is marginally suitable, and 0.2 % (83.64 km2) is not suitable.",
+      "figure": {
+        "value": "79,2 %",
+        "meaning": "Territorio con condiciones moderadas"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "agricultura",
+        "biodiversidad"
+      ],
+      "place": "región Amazonas",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "Si las emisiones siguen altas, Amazonas podría calentarse unos 8 grados hacia mediados de siglo.",
+      "explanation": "El cálculo comparó el clima de 1970–2000 con el periodo 2041–2060. Un cambio así alteraría las condiciones para las abejas y sus flores.",
+      "quote": "On the other hand, SSP 5–8.5 scenario shows an average temperature increase of 8.11 ◦C for the base period, with variations ranging from 5.5 ◦C to 11.83 ◦C.",
+      "figure": {
+        "value": "8,11 °C",
+        "meaning": "Aumento medio de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "biodiversidad"
+      ],
+      "place": "región Amazonas",
+      "period": "2041–2060",
+      "interest": 4
+    },
+    {
+      "message": "En Amazonas, las zonas más aptas para criar abejas podrían recibir 94 milímetros menos de lluvia al año, en promedio.",
+      "explanation": "Con emisiones altas, la lluvia disminuiría en promedio en las zonas más aptas para criar abejas, aunque algunas podrían recibir más lluvia.",
+      "quote": "In SSP 5–8.5, average precipitation decreases of 94 mm/year are expected, with variations from − 311 to 230 mm/year; in this case, the most frequent precipitation decreases (25 %) will be from 57.4 to 74.3, affecting more than 350 km2.",
+      "figure": {
+        "value": "94 mm/año",
+        "meaning": "Disminución media de lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "áreas altamente aptas para la apicultura en Amazonas",
+      "period": "2041–2060",
+      "interest": 3
+    }
+  ],
+  "limits": "El mapa no incorpora bien cuándo florecen las plantas ni cuánta comida producen para las abejas. Las cifras futuras son proyecciones de un modelo climático, no mediciones del futuro."
+}

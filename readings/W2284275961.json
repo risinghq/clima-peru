@@ -1,0 +1,143 @@
+{
+  "study": {
+    "id": "W2284275961",
+    "title": "Impact of climate change on some grapevine varieties grown in Peru for Pisco production",
+    "year": 2015,
+    "kind": "article",
+    "source": "OENO One",
+    "authors": [
+      {
+        "name": "Wilfredo Yzarra",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Janeet Sanabria",
+        "institutions": [
+          "Université Fédérale de Toulouse Midi-Pyrénées",
+          "Géosciences Environnement Toulouse",
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Université de Toulouse"
+        ]
+      },
+      {
+        "name": "Hanna Cáceres Yparraguirre",
+        "institutions": [
+          "Instituto Técnico Agrícola",
+          "Centro de Investigación de Polímeros Avanzados",
+          "Instituto Tecnológico de Zitácuaro",
+          "Instituto Tecnológico de Nuevo Leon"
+        ]
+      },
+      {
+        "name": "Olimpio Solis",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Jean-Paul Lhomme",
+        "institutions": [
+          "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+          "Institut de Recherche pour le Développement",
+          "Laboratoire d'étude des Interactions Sol - Agrosystème - Hydrosystème"
+        ]
+      }
+    ],
+    "citations": 25,
+    "doi": "10.20870/oeno-one.2015.49.2.90",
+    "url": "https://doi.org/10.20870/oeno-one.2015.49.2.90",
+    "open_url": "https://oeno-one.eu/article/download/90/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Ica, las temperaturas máximas y medias subieron ligeramente entre 1960 y 2013, sobre todo desde 1995.",
+      "explanation": "Se analizaron 54 años de registros de una estación meteorológica en San Camilo, Ica. Esto confirma un calentamiento reciente en la zona vitícola.",
+      "quote": "There is a slight increasing trend over the entire period, statistically significant for maximum and mean temperatures, the increase being more marked from 1995 up to now.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "estación San Camilo, Ica",
+      "period": "1960–2013",
+      "interest": 3
+    },
+    {
+      "message": "Durante El Niño de 1997, las uvas de Ica brotaron en junio, antes de lo usual, y la cosecha fue temprana y de bajo rendimiento.",
+      "explanation": "Los autores compararon el desarrollo de las plantas con las temperaturas registradas durante ese evento. La alteración afectó directamente el momento y el resultado de la cosecha.",
+      "quote": "As a consequence, the green tip phase, which generally does not occur before August, occurred in June during El Niño 1997 and led to early harvest and low yields.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "el-nino",
+        "agricultura"
+      ],
+      "place": "Ica",
+      "period": "1997",
+      "interest": 4
+    },
+    {
+      "message": "Si el clima sigue el escenario estudiado, las uvas para pisco en Ica podrían madurar mucho antes hacia fines de siglo.",
+      "explanation": "Se proyectaron las temperaturas y el ciclo de cuatro variedades de uva para 2075–2099. La temporada más corta puede cambiar el momento de cosecha y la calidad de la uva.",
+      "quote": "The growing cycle length decreases from almost 220 days in the reference period to about 185 days in the distant future.",
+      "figure": {
+        "value": "185 días",
+        "meaning": "duración futura del ciclo de cultivo"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Ica",
+      "period": "2075–2099",
+      "interest": 4
+    },
+    {
+      "message": "Con más calor, los viñedos de Ica necesitarían más agua y riegos más frecuentes para producir uvas para pisco.",
+      "explanation": "El análisis relaciona el aumento de temperatura con una mayor pérdida de agua de los cultivos. En una zona donde todos los viñedos son irrigados, esto puede aumentar la presión sobre el agua disponible.",
+      "quote": "With higher temperatures, crop evapotranspiration will be enhanced. Consequently, crop water requirements and irrigation frequency will increase.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Ica",
+      "period": "siglo XXI",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones dependen de un solo escenario de emisiones y de un modelo climático que presenta sesgos de temperatura. El acortamiento del ciclo se calculó suponiendo una fecha fija de poda y no demuestra por sí solo cambios concretos en los rendimientos o la calidad."
+}

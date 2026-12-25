@@ -1,0 +1,114 @@
+{
+  "study": {
+    "id": "W7165140181",
+    "title": "Climate Change Impacts on Water Scarcity and Hydrological Dynamics in a High-Andean Basin: SWAT Modeling of the Coata River, Peru",
+    "year": 2026,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "Jhonatan Hinojosa Mamani",
+        "institutions": [
+          "Universidad Nacional de Juliaca"
+        ]
+      },
+      {
+        "name": "Benito Pepe Calsina Calsina",
+        "institutions": [
+          "Universidad Nacional de Juliaca"
+        ]
+      },
+      {
+        "name": "Yalmar Temistocles Ponce Atencio",
+        "institutions": [
+          "Universidad Nacional de Juliaca"
+        ]
+      },
+      {
+        "name": "Juan Manuel Tito Humpiri",
+        "institutions": [
+          "Universidad Nacional de Juliaca"
+        ]
+      },
+      {
+        "name": "Henry Pizarro Viveros",
+        "institutions": [
+          "Universidad Nacional de Juliaca"
+        ]
+      },
+      {
+        "name": "Edwerson William Pacori Paricahua",
+        "institutions": [
+          "Universidad Nacional de Juliaca"
+        ]
+      },
+      {
+        "name": "Jose Adrian Ramos Choque",
+        "institutions": [
+          "Universidad Nacional de Juliaca"
+        ]
+      },
+      {
+        "name": "Maximiliano Cornejo",
+        "institutions": [
+          "Universidad Privada de Trujillo"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.3390/w18121494",
+    "url": "https://doi.org/10.3390/w18121494",
+    "open_url": "https://www.mdpi.com/2073-4441/18/12/1494/pdf?version=1781760158"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Aunque algunos escenarios proyectan más escorrentía en el Coata, el agua podría llegar en golpes y faltar durante las épocas secas.",
+      "explanation": "Las proyecciones apuntan a una menor infiltración y almacenamiento de agua en el subsuelo. Así, un aumento del caudal superficial no asegura agua disponible todo el año.",
+      "quote": "Although some projections indicate increases in runoff, these do not represent improved water availability. Instead, they reflect a shift in flow partitioning, where reduced infiltration and groundwater storage lead to more irregular hydrological regimes, characterized by short periods of high flow followed by prolonged low-flow conditions.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Coata",
+      "period": "2025–2100",
+      "interest": 4
+    },
+    {
+      "message": "La cuenca del Coata seguiría bajo fuerte presión por el agua, incluso si las emisiones fueran intermedias o altas.",
+      "explanation": "El indicador de presión hídrica se mantuvo por encima del umbral crítico en casi todas las proyecciones. Esto señala una posible competencia persistente por el agua en la agricultura, los hogares y la naturaleza.",
+      "quote": "Under future climate scenarios, the WSI remains close to or above the critical stress threshold in most projections. The MPI-ESM-MR model estimates values of 62.22% under the RCP 4.5 scenario and 55.06% under RCP 8.5, while the ACCESS1-0 model projects values of 61.76% and 51.65%, respectively",
+      "figure": {
+        "value": "51,65 %",
+        "meaning": "menor presión hídrica proyectada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "sociedad",
+        "agricultura"
+      ],
+      "place": "cuenca del río Coata",
+      "period": "2025–2100",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no simula directamente la demanda, el reparto ni el uso del agua por sectores. Sus resultados son escenarios posibles, no predicciones exactas, y dependen de los modelos climáticos usados."
+}

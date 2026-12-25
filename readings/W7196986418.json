@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "W7196986418",
+    "title": "Daily Energy Production Variance Analysis and Statistical Distribution Modeling for Small-Scale Solar Photovoltaic Systems",
+    "year": 2026,
+    "kind": "conference-paper",
+    "source": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)",
+    "authors": [
+      {
+        "name": "Elmer Arellanos-Tafur",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.18687/laccei2026.1.1.1720",
+    "url": "https://doi.org/10.18687/laccei2026.1.1.1720",
+    "open_url": "https://laccei.org/LACCEI2026-Chile/full-papers/Contribution_1720_final_a.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Carhuaquero, los días de poca o mucha generación solar suelen encadenarse durante casi una semana.",
+      "explanation": "Las variaciones de generación asociadas al tiempo atmosférico persistían aproximadamente entre cinco y seis días.",
+      "quote": "The fitted exponential decay yields a characteristic time constant of τ = 5.51 days, indicating that weather-induced production anomalies persist approximately 5–6 days.",
+      "figure": {
+        "value": "5,51 días",
+        "meaning": "persistencia de anomalías de generación"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "planta solar de Carhuaquero",
+      "period": "mayo de 2024–mayo de 2025",
+      "interest": 3
+    },
+    {
+      "message": "En Carhuaquero, la generación solar diaria fue desde casi nada hasta 6,10 megavatios-hora durante el año medido.",
+      "explanation": "Registraron la producción de cada día durante un ciclo anual completo. La amplitud de los valores refleja cambios marcados entre días nublados y despejados.",
+      "quote": "Observed values span from 0.05 to 6.10 MWh/day (range: 6.05 MWh/day).",
+      "figure": {
+        "value": "6,10 MWh/día",
+        "meaning": "máxima producción diaria"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "planta solar de Carhuaquero",
+      "period": "mayo de 2024–mayo de 2025",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no identifica cuánto aporta cada variable meteorológica porque no incluyó radiación, temperatura ni lluvia. Como solo analiza un año y una planta, sus resultados no representan necesariamente otros años o lugares."
+}

@@ -1,0 +1,107 @@
+{
+  "study": {
+    "id": "W4220920138",
+    "title": "Multi-Decadal Glacier Area and Mass Balance Change in the Southern Peruvian Andes",
+    "year": 2022,
+    "kind": "article",
+    "source": "Frontiers in Earth Science",
+    "authors": [
+      {
+        "name": "Liam S. Taylor",
+        "institutions": [
+          "University of Leeds",
+          "Centre for Polar Observation and Modelling"
+        ]
+      },
+      {
+        "name": "Duncan J. Quincey",
+        "institutions": [
+          "University of Leeds"
+        ]
+      },
+      {
+        "name": "Mark William Smith",
+        "institutions": [
+          "University of Leeds"
+        ]
+      },
+      {
+        "name": "Emily Potter",
+        "institutions": [
+          "University of Leeds"
+        ]
+      },
+      {
+        "name": "Joshua Castro",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      },
+      {
+        "name": "Catriona Fyffe",
+        "institutions": [
+          "Northumbria University"
+        ]
+      }
+    ],
+    "citations": 42,
+    "doi": "10.3389/feart.2022.863933",
+    "url": "https://doi.org/10.3389/feart.2022.863933",
+    "open_url": "https://www.frontiersin.org/articles/10.3389/feart.2022.863933/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Los glaciares del sur del Perú perdieron más de la mitad de su superficie entre 1975 y 2020.",
+      "explanation": "Compararon imágenes satelitales de las tres cordilleras durante 45 años. Queda menos hielo para sostener el agua de las comunidades andinas.",
+      "quote": "Over the period from 1975 to 2020, glaciers in the Southern Peruvian Andes have receded by ~512 km2 and are now at less than half their original size.",
+      "figure": {
+        "value": "512 km²",
+        "meaning": "superficie de hielo perdida"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "Andes del sur del Perú",
+      "period": "1975–2020",
+      "interest": 5
+    },
+    {
+      "message": "El deshielo de Vilcanota entre 2000 y 2020 equivalió a unos 84 años de agua para Cusco.",
+      "explanation": "Calcularon cuánta agua perdió el hielo de Vilcanota y la compararon con el consumo de la ciudad. La pérdida compromete una reserva importante para los meses secos.",
+      "quote": "the loss of 3.44 km3 of water from the Cordillera Vilcanota represents ~84 years of water supply for the city of Cusco.",
+      "figure": {
+        "value": "84 años",
+        "meaning": "abastecimiento de agua para Cusco"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "glaciares",
+        "ciudades"
+      ],
+      "place": "Cordillera Vilcanota y ciudad de Cusco",
+      "period": "2000–2020",
+      "interest": 4
+    }
+  ],
+  "limits": "Las estimaciones de pérdida de masa para Vilcabamba y Urubamba tienen una incertidumbre demasiado alta para analizarlas con confianza. El estudio no pudo evaluar bien el papel de la humedad ni del fenómeno de El Niño."
+}

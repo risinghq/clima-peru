@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "W4414138013",
+    "title": "Empirical rainfall thresholds for mudflow events in an arid basin of the Peruvian coast",
+    "year": 2025,
+    "kind": "article",
+    "source": "Frontiers in Water",
+    "authors": [
+      {
+        "name": "Andrés Goyburo",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Leonardo Flavio Gutierrez Lope",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Pedro Rau",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      }
+    ],
+    "citations": 4,
+    "doi": "10.3389/frwa.2025.1637115",
+    "url": "https://doi.org/10.3389/frwa.2025.1637115",
+    "open_url": "https://doi.org/10.3389/frwa.2025.1637115"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Punta Hermosa, más de 10 mm de lluvia en un evento se asociaron de forma consistente con el inicio de huaicos.",
+      "explanation": "Analizaron lluvias y huaicos ocurridos en 2017 y 2023 mediante datos horarios y mapas de inundación. Esta cantidad sirve como señal de alerta para la zona.",
+      "quote": "The regression curve serves to describe the lower bound of rainfall conditions that historically led to mudflows, and supports the establishment of a practical threshold–where cumulative rainfall exceeding 10 mm is consistently associated with mudflow initiation in the study area.",
+      "figure": {
+        "value": "10 mm",
+        "meaning": "lluvia acumulada durante el evento"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Punta Hermosa",
+      "period": "2017 y 2023",
+      "interest": 4
+    },
+    {
+      "message": "En Punta Hermosa, lluvias de al menos cinco horas y 1,13 mm por hora en promedio se asociaron con el inicio de huaicos.",
+      "explanation": "Compararon la duración y la intensidad de las lluvias durante los eventos de 2017 y 2023. La combinación ayuda a reconocer condiciones peligrosas.",
+      "quote": "The analysis suggests that rainfall events with a minimum duration of 5 h and an average intensity of at least 1.13 mm/h are likely to initiate mudflows.",
+      "figure": {
+        "value": "1,13 mm/h",
+        "meaning": "intensidad mínima de lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Punta Hermosa",
+      "period": "2017 y 2023",
+      "interest": 4
+    }
+  ],
+  "limits": "Los umbrales se basan principalmente en dos eventos y en lluvias estimadas por una cuadrícula, no en mediciones horarias directas. No constituyen todavía un sistema operativo de pronóstico en tiempo real."
+}

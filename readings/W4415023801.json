@@ -1,0 +1,85 @@
+{
+  "study": {
+    "id": "W4415023801",
+    "title": "Monitoreo de glaciares por tamaño y su impacto en la disponibilidad hídrica en Los Andes del Perú",
+    "year": 2025,
+    "kind": "article",
+    "source": "Pirineos",
+    "authors": [
+      {
+        "name": "Arnaldo Tacsi",
+        "institutions": []
+      },
+      {
+        "name": "Thomas Condom",
+        "institutions": [
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Jesús Abel Mejía Marcacuzco",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "María Cárdenas-Gaudry",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3989/pirineos.2025.180.364",
+    "url": "https://doi.org/10.3989/pirineos.2025.180.364",
+    "open_url": "https://pirineos.revistas.csic.es/index.php/pirineos/article/download/364/602"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Entre 1962 y 2020, los glaciares de los Andes peruanos perdieron más de la mitad de su superficie.",
+      "explanation": "Se compararon imágenes y fotografías aéreas de las cordilleras peruanas. Esto reduce la reserva de agua congelada disponible para las cuencas.",
+      "quote": "Los resultados muestran que la superficie y volumen en año 1962 (2.349,20 km2 y 69.564 hm3) y en año 2020 (1.049 km2 y 31.686 hm3), ocupando mayor masa glaciar en los Andes Centrales y Andes del Norte. Y a la vez, presenta al año 2020 una evidencia de disminución significativa en superficie (55 %) y volumen (54 %)",
+      "figure": {
+        "value": "55 %",
+        "meaning": "disminución de la superficie glaciar"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "Andes peruanos",
+      "period": "1962–2020",
+      "interest": 5
+    },
+    {
+      "message": "En los distritos peruanos con glaciares, creció la población mientras cayó drásticamente la reserva de hielo estimada por persona.",
+      "explanation": "Al comparar los censos con el volumen estimado de hielo entre 1962 y 2020, había menos hielo por habitante en los distritos con glaciares.",
+      "quote": "Respecto a la población y la reserva hídrica hielo per cápita, aumentó de más 650.000 habitantes a 1.200.000 habitantes, y se reduce de 106,66 m3 por habitante a 24,85 m3 por habitante, respectivamente.",
+      "figure": {
+        "value": "24,85 m3 por habitante",
+        "meaning": "reserva de hielo por persona"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares",
+        "agua",
+        "sociedad"
+      ],
+      "place": "distritos con presencia de glaciares",
+      "period": "1962–2020",
+      "interest": 4
+    }
+  ],
+  "limits": "El cálculo del volumen glaciar se hizo con un modelo y no mide directamente el agua disponible en cada cuenca. La relación entre población y reserva por habitante no demuestra por sí sola que una cause la otra."
+}

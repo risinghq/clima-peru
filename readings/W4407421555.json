@@ -1,0 +1,102 @@
+{
+  "study": {
+    "id": "W4407421555",
+    "title": "Physically based modelling of glacier evolution under climate change in the tropical Andes",
+    "year": 2025,
+    "kind": "article",
+    "source": "The Cryosphere",
+    "authors": [
+      {
+        "name": "Jonathan D. Mackay",
+        "institutions": [
+          "British Geological Survey",
+          "University of Birmingham"
+        ]
+      },
+      {
+        "name": "Nicholas E. Barrand",
+        "institutions": [
+          "University of Birmingham"
+        ]
+      },
+      {
+        "name": "David M. Hannah",
+        "institutions": [
+          "University of Birmingham"
+        ]
+      },
+      {
+        "name": "Emily Potter",
+        "institutions": [
+          "University of Leeds",
+          "University of Sheffield"
+        ]
+      },
+      {
+        "name": "Nilton Montoya",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      },
+      {
+        "name": "Wouter Buytaert",
+        "institutions": [
+          "Imperial College London"
+        ]
+      }
+    ],
+    "citations": 14,
+    "doi": "10.5194/tc-19-685-2025",
+    "url": "https://doi.org/10.5194/tc-19-685-2025",
+    "open_url": "https://doi.org/10.5194/tc-19-685-2025"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca Vilcanota-Urubamba, el área de los glaciares podría reducirse a la mitad hacia 2043 si las emisiones siguen altas.",
+      "explanation": "La simulación comparó el área glaciar futura con la registrada en 2000. La reducción ocurriría antes bajo un escenario de mayores emisiones.",
+      "quote": "Relative to 2000, the glacier area is predicted to halve by 2047 (2043) under RCP4.5 (RCP8.5).",
+      "figure": {
+        "value": "2043",
+        "meaning": "Año en que el área se reduce a la mitad"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "cuenca Vilcanota-Urubamba",
+      "period": "2000–2100",
+      "interest": 4
+    },
+    {
+      "message": "En Vilcanota-Urubamba, los glaciares pequeños de baja altura retrocederían más rápido que los pequeños de mayor altura.",
+      "explanation": "Entre los glaciares pequeños de Vilcanota-Urubamba, los de baja altura retrocederían más rápido y los de mayor altura, más lentamente.",
+      "quote": "Specifically, the smallest glaciers at low- and high-elevation ranges represented the most and least rapidly retreating glaciers, respectively.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "cuenca Vilcanota-Urubamba",
+      "period": "2020–2100",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones mantienen fija la radiación futura y el modelo no reproduce bien el oscurecimiento estacional de la nieve. Además, el modelo sobrestimó la pérdida observada de hielo entre 2000 y 2018 en la cuenca."
+}

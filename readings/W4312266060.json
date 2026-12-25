@@ -1,0 +1,83 @@
+{
+  "study": {
+    "id": "W4312266060",
+    "title": "Case of Study: Off-Design Performance Simulation of a Combined Cycle Taking Account Environmental Conditions in Peru",
+    "year": 2022,
+    "kind": "conference-paper",
+    "source": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)",
+    "authors": [
+      {
+        "name": "Héctor J. Bravo",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Pascual Adriazola Corrales",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Gregorio E. Robles",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.18687/laccei2022.1.1.356",
+    "url": "https://doi.org/10.18687/laccei2022.1.1.356",
+    "open_url": "https://laccei.org/LACCEI2022-BocaRaton/full_papers/FP356.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "La electricidad de una planta igual costaría 6,59 % más en Majes que en La Joya, según las condiciones locales.",
+      "explanation": "El cálculo combinó la producción simulada con los costos de inversión, operación y gas. La ubicación cambiaría cuánto cuesta generar cada unidad de electricidad.",
+      "quote": "While the cost per unit of energy produced is 6.59% more expensive in Majes than in Joya, being 33.47 and $ 31.40 / MWh respectively.",
+      "figure": {
+        "value": "6,59 %",
+        "meaning": "mayor costo de la electricidad en Majes"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "Majes y La Joya",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "La planta generaría menos electricidad en verano y primavera, y rendiría mejor temprano y de noche en Arequipa.",
+      "explanation": "El modelo revisó el desempeño de la planta durante cada hora y mes del año. El calor reduce la generación, mientras las horas más frescas la favorecen.",
+      "quote": "In addition, a performance pattern of the thermoelectric plant was obtained, which is reduced in summer and spring months due to the increase in air temperature, while in winter and autumn months the opposite effect due to the decrease in this It also concludes that the hours of the morning and night are more productive than those of the day due to the change in temperature.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "La Joya y Majes",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Son simulaciones de una planta que aún no se ha construido, basadas en datos climáticos de años distintos para cada lugar. La rentabilidad depende además de supuestos estimados sobre costos, disponibilidad, precio de venta y vida útil."
+}

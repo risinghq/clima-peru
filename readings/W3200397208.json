@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "W3200397208",
+    "title": "Predicting adverse scenarios for a transboundary coastal aquifer system in the Atacama Desert (Peru/Chile)",
+    "year": 2021,
+    "kind": "article",
+    "source": "The Science of The Total Environment",
+    "authors": [
+      {
+        "name": "Christian Narvaez-Montoya",
+        "institutions": [
+          "Tecnológico de Monterrey"
+        ]
+      },
+      {
+        "name": "Juan Antonio Torres-Martínez",
+        "institutions": [
+          "Tecnológico de Monterrey"
+        ]
+      },
+      {
+        "name": "Edwin Pino-Vargas",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Fredy Cabrera-Olivera",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Frank J. Loge",
+        "institutions": [
+          "University of California, Davis"
+        ]
+      },
+      {
+        "name": "Jürgen Mahlknecht",
+        "institutions": [
+          "Tecnológico de Monterrey"
+        ]
+      }
+    ],
+    "citations": 44,
+    "doi": "10.1016/j.scitotenv.2021.150386",
+    "url": "https://doi.org/10.1016/j.scitotenv.2021.150386",
+    "open_url": "https://www.sciencedirect.com/science/article/pii/S0048969721054632/pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Entre 2002 y 2020, el nivel del agua subterránea bajó 7 metros en promedio y el agua de mar avanzó en el acuífero de Tacna.",
+      "explanation": "Los investigadores reconstruyeron el acuífero y compararon sus niveles y la entrada de agua de mar durante ese periodo. Esto evidencia una presión creciente sobre el agua para consumo y agricultura en La Yarada-Los Palos.",
+      "quote": "The results showed that between 2002 and 2020, the increase in the seawater wedge and the average groundwater level decline were 216 hm3/year and 7 m, respectively.",
+      "figure": {
+        "value": "7 m",
+        "meaning": "descenso promedio del agua subterránea"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "acuífero Caplina/Concordia",
+      "period": "2002–2020",
+      "interest": 4
+    },
+    {
+      "message": "Hasta 2040, el acuífero de Tacna podría seguir agotándose y el agua de mar podría avanzar bajo distintos escenarios de manejo y clima.",
+      "explanation": "El equipo simuló ocho escenarios de manejo del agua y posibles cambios del clima entre 2020 y 2040. Todos mantuvieron al acuífero en una situación insostenible, por lo que la respuesta requiere coordinación entre países.",
+      "quote": "The study concludes that the aquifer system will remain unsustainable for the next 20 years, regardless of the selected scenarios, and suggests that any mitigation measure requires the participation of stakeholders from Peru, Chile, and Bolivia.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "acuífero Caplina/Concordia",
+      "period": "2020–2040",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no permite afirmar que una medida específica resolverá el problema, porque todos los escenarios simulados mantuvieron la insostenibilidad. Tampoco separa cuánto del deterioro futuro se deberá al clima y cuánto a la extracción de agua."
+}

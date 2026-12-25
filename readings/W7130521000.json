@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "W7130521000",
+    "title": "Assessing the Spatiotemporal Impact of ENSO on Coastal Vegetation in Peru Using Random Forest and MODIS Data",
+    "year": 2026,
+    "kind": "article",
+    "source": "Geographies",
+    "authors": [
+      {
+        "name": "Rosmery Ramos Sandoval",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Ligia García",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Luis Huatay-Salcedo",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Denisse Chavez-Huaman",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Jonathan Alberto Campos Trigoso",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Meliza del Pilar Bustos Chavez",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/geographies6010022",
+    "url": "https://doi.org/10.3390/geographies6010022",
+    "open_url": "https://www.mdpi.com/2673-7086/6/1/22/pdf?version=1771490492"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Ayabaca y Huancabamba conservaron una vegetación más estable y dependieron menos de los cambios del mar que las zonas costeras de Piura.",
+      "explanation": "Las imágenes mensuales registraron valores altos de vegetación en ambas provincias andinas durante los cuatro años analizados. Esto señala una respuesta menos marcada a las variaciones del mar en las zonas altas.",
+      "quote": "In contrast, high Andean provinces (Ayabaca and Huancabamba) maintained consistently high NDVI values and a weaker dependence on SST variability, highlighting their relative ecological stability.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "el-nino"
+      ],
+      "place": "provincias de Ayabaca y Huancabamba",
+      "period": "2017–2024",
+      "interest": 3
+    },
+    {
+      "message": "En Piura, la señal satelital de vegetación bajó repetidamente en marzo, durante periodos de mar más cálido y lluvias intensas.",
+      "explanation": "La caída de la señal podría reflejar estrés de la vegetación por exceso de agua o nubes que dificultan la medición satelital.",
+      "quote": "The data also highlights a recurrent decline in NDVI in March, coinciding with periods of intense precipitation related to warm oceanic anomalies. This decline may be attributed to either water-induced vegetation stress or cloud contamination in satellite imagery.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "el-nino",
+        "agua",
+        "tiempo"
+      ],
+      "place": "departamento de Piura",
+      "period": "2017–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis cubrió solo 2017, 2018, 2023 y 2024, por lo que no representa toda la variabilidad de El Niño. La relación con la temperatura del mar no demuestra que esta sea la causa: faltaron datos de lluvia, temperatura del aire, humedad del suelo y uso de la tierra."
+}

@@ -1,0 +1,88 @@
+{
+  "study": {
+    "id": "W1941743008",
+    "title": "Transportation costs, agricultural expansion and tropical deforestation: Theory and evidence from Peru",
+    "year": 2015,
+    "kind": "article",
+    "source": "International Journal of Agriculture and Natural Resources",
+    "authors": [
+      {
+        "name": "Iván M Lucich",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Mauricio G. Villena",
+        "institutions": [
+          "Universidad Adolfo Ibáñez"
+        ]
+      },
+      {
+        "name": "María José Quinteros",
+        "institutions": [
+          "Universidad Adolfo Ibáñez"
+        ]
+      }
+    ],
+    "citations": 12,
+    "doi": "10.7764/s0718-16202015000200003",
+    "url": "https://doi.org/10.7764/s0718-16202015000200003",
+    "open_url": "https://ijanr.cl/index.php/ijanr/article/download/38391/29967"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si el transporte se abarata 20%, el valle del Apurímac-Ene podría perder 6% de su bosque a largo plazo.",
+      "explanation": "El modelo comparó escenarios de transporte para las plantaciones del valle y proyectó la pérdida de bosque. El resultado advierte que abaratar el acceso puede acelerar la expansión agrícola.",
+      "quote": "In this context, considering a value of 0.0065 for the transportation efficiency parameter q, which is a highly likely situation, a 20% decrease in transportation costs (i.e., for q to go from 0.0065 to 0.0052) is expected to cause a decrease of 6% in the forest stock in equilibrium; that is a loss of 18,000 ha.",
+      "figure": {
+        "value": "6 %",
+        "meaning": "pérdida proyectada del bosque"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "ayacucho",
+        "cusco"
+      ],
+      "topics": [
+        "bosques",
+        "agricultura"
+      ],
+      "place": "valle del río Apurímac-Ene",
+      "period": "hacia 2095",
+      "interest": 4
+    },
+    {
+      "message": "Si transportar la cosecha se encarece 38%, podrían abandonarse 28% de las plantaciones del valle del Apurímac-Ene.",
+      "explanation": "El modelo simuló qué ocurriría si aumentaran los costos para llevar la cosecha al mercado. En ese escenario, parte del área cultivada volvería a ser bosque secundario.",
+      "quote": "On the other hand, if the conditions for harvest transportation become more difficult, making q increase by 38% (i.e., for q to go from 0.0065 to 0.009), 28% of plantations would be abandoned and 14,000 ha would become secondary forest.",
+      "figure": {
+        "value": "28 %",
+        "meaning": "plantaciones que serían abandonadas"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "ayacucho",
+        "cusco"
+      ],
+      "topics": [
+        "bosques",
+        "agricultura"
+      ],
+      "place": "valle del río Apurímac-Ene",
+      "period": "hacia 2095",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo representa algunos sistemas agrícolas del valle y no incluye el crecimiento de la población, la erosión del suelo, la biomasa de los árboles ni la recuperación del bosque secundario. Por eso, sus cifras no permiten predecir la deforestación de toda la Amazonía peruana."
+}

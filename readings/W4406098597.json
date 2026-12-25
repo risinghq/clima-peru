@@ -1,0 +1,135 @@
+{
+  "study": {
+    "id": "W4406098597",
+    "title": "Impacts of Land Use on Soil Erosion: RUSLE Analysis in a Sub-Basin of the Peruvian Amazon (2016–2022)",
+    "year": 2025,
+    "kind": "article",
+    "source": "Geosciences",
+    "authors": [
+      {
+        "name": "Moises Ascencio-Sanchez",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria",
+          "Estacion Experimental Agraria Pucallpa - INIA",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "César Padilla-Castro",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria",
+          "Estacion Experimental Agraria Pucallpa - INIA"
+        ]
+      },
+      {
+        "name": "Christian Riveros-Lizana",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria",
+          "Estacion Experimental Agraria Pucallpa - INIA"
+        ]
+      },
+      {
+        "name": "Rosa María Hermoza-Espezúa",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Dayan Atalluz-Ganoza",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria",
+          "Estacion Experimental Agraria Pucallpa - INIA"
+        ]
+      },
+      {
+        "name": "Richard Andi Solorzano Acosta",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      }
+    ],
+    "citations": 20,
+    "doi": "10.3390/geosciences15010015",
+    "url": "https://doi.org/10.3390/geosciences15010015",
+    "open_url": "https://www.mdpi.com/2076-3263/15/1/15/pdf?version=1736173509"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la subcuenca del río Neshuya, la erosión promedio estimada subió 17,6 % entre 2016 y 2022.",
+      "explanation": "El equipo calculó la pérdida promedio de suelo para ambos años con lluvias, cobertura, suelos y pendientes. El aumento estimado indica un deterioro reciente del suelo en la subcuenca.",
+      "quote": "The study showed an increase in average erosion in the Neshuya sub-basin, from 3.87 t ha−1 year−1in 2016 to 4.55 t ha−1 year−1in 2022, which represents a change of 17.6% between both years.",
+      "figure": {
+        "value": "17,6 %",
+        "meaning": "aumento de la erosión promedio"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "ucayali"
+      ],
+      "topics": [
+        "riesgos",
+        "bosques",
+        "agricultura"
+      ],
+      "place": "subcuenca del río Neshuya",
+      "period": "2016–2022",
+      "interest": 3
+    },
+    {
+      "message": "En la subcuenca de Neshuya, 107,96 km² de bosque pasaron a otros usos entre 2016 y 2022.",
+      "explanation": "Compararon los mapas de cobertura del suelo de 2016 y 2022. En ese periodo aumentaron las áreas de palma y pastos, mientras disminuyó el área de bosque.",
+      "quote": "It was found that deforestation, defined as the change of forest (both non flooded and flooded) to another land use type except water, was 107.96 km2. This represents a loss rate of 17.99 km2 year−1",
+      "figure": {
+        "value": "107,96 km²",
+        "meaning": "bosque perdido"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "ucayali"
+      ],
+      "topics": [
+        "bosques",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "subcuenca del río Neshuya",
+      "period": "2016–2022",
+      "interest": 3
+    },
+    {
+      "message": "En la subcuenca de Neshuya, 74,52 km² superaron el límite tolerable de erosión.",
+      "explanation": "El cálculo ubicó las zonas donde la pérdida de suelo rebasó el límite usado para la subcuenca. Estas zonas guardan una relación espacial con la deforestación por tala y quema cerca de cursos de agua.",
+      "quote": "The tolerated erosion was over the limit in 74.52 km2. This is spatially related to slash-and-burn deforestation (107.96 km2) near waterways.",
+      "figure": {
+        "value": "74,52 km²",
+        "meaning": "área sobre el límite tolerable"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "ucayali"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "bosques"
+      ],
+      "place": "subcuenca del río Neshuya",
+      "period": "2022",
+      "interest": 3
+    }
+  ],
+  "limits": "La erosión fue estimada con un modelo, no medida directamente en cada parcela. Los resultados corresponden a una sola subcuenca y no permiten generalizar a toda la Amazonía peruana."
+}

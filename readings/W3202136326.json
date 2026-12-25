@@ -1,0 +1,113 @@
+{
+  "study": {
+    "id": "W3202136326",
+    "title": "Efecto de la temperatura y precipitacion sobre la agricultura en la cuenca Coata-Puno, Perú",
+    "year": 2021,
+    "kind": "article",
+    "source": "Revista Alfa",
+    "authors": [
+      {
+        "name": "C. M. Caira Mamani",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "Candida Lopez Loayza",
+        "institutions": [
+          "Universidad Nacional Micaela Bastidas de Apurímac"
+        ]
+      },
+      {
+        "name": "Yakov Felipe Carhuarupay-Molleda",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      }
+    ],
+    "citations": 16,
+    "doi": "10.33996/revistaalfa.v5i14.118",
+    "url": "https://doi.org/10.33996/revistaalfa.v5i14.118",
+    "open_url": "https://revistaalfa.org/index.php/revistaalfa/article/download/126/393"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca Coata, las temperaturas máximas mostraron una tendencia al alza durante 48 años, aumentando el calor para los cultivos.",
+      "explanation": "Se revisaron registros de nueve estaciones meteorológicas durante 48 años. El aumento fue claro en las temperaturas máximas de la cuenca.",
+      "quote": "La tendencia en temperaturas máximas presenta cambios significativos a nivel anual para los periodos analizados en cada estación de la cuenca Coata de 48 años con incremento promedio de 0.05ºC/año.",
+      "figure": {
+        "value": "0,05 °C/año",
+        "meaning": "Aumento anual de la temperatura máxima"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "cuenca del río Coata",
+      "period": "48 años",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca Coata, las lluvias no muestran una caída clara, aunque los registros bajaron muy poco cada año.",
+      "explanation": "Se analizaron las lluvias anuales de varias estaciones de la cuenca. Hubo periodos secos y húmedos, pero no una tendencia regional definida.",
+      "quote": "Las precipitaciones de la estación de Cabanillas en el mes de mayo y anualmente tienden a disminuir con un nivel de significancia de 0.10, es decir una disminución de las lluvias, y a nivel anual para las estaciones analizadas presenta un comportamiento estable, pero con una reducción de 0.17mm/año, o sea no presenta cambios significativos.",
+      "figure": {
+        "value": "0,17 mm/año",
+        "meaning": "Reducción anual registrada en lluvias"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca del río Coata",
+      "period": "1994–2014",
+      "interest": 3
+    },
+    {
+      "message": "En la cuenca Coata, el calor y la lluvia se asociaron con menor rendimiento de quinua, pero más días lluviosos con mayor rendimiento.",
+      "explanation": "Se compararon temperaturas, lluvias y rendimientos de quinua entre 1994 y 2014. La relación fue negativa para algunas variables y positiva para el número de días lluviosos.",
+      "quote": "La precipitación total, temperaturas máximas y mínimas generan impacto negativo en el rendimiento del cultivo de la quinua con pérdidas de 39.11kg/ha, pero los días de precipitación generan impactos significativos en el cultivo de la quinua, con incremento de 29.12kg/ha.",
+      "figure": {
+        "value": "39,11 kg/ha",
+        "meaning": "Pérdida asociada en el rendimiento de quinua"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Coata",
+      "period": "1994–2014",
+      "interest": 4
+    }
+  ],
+  "limits": "El análisis identifica relaciones entre clima y rendimiento, pero no demuestra que una variable climática sea la única causa de los cambios agrícolas. La tendencia regional de las lluvias no fue significativa."
+}

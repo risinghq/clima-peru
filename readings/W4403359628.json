@@ -1,0 +1,151 @@
+{
+  "study": {
+    "id": "W4403359628",
+    "title": "Cloud Computing Application for the Analysis of Land Use and Land Cover Changes in Dry Forests of Peru",
+    "year": 2024,
+    "kind": "article",
+    "source": "International Journal of Environmental Impacts",
+    "authors": [
+      {
+        "name": "Elgar Barboza",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+          "Universidad Tecnológica de Los Andes"
+        ]
+      },
+      {
+        "name": "Wilian Salazar",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      },
+      {
+        "name": "David Gálvez",
+        "institutions": []
+      },
+      {
+        "name": "Lamberto Valqui‐Valqui",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Leandro Valqui",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Luis H. Zagaceta",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Jhony Gonzales",
+        "institutions": [
+          "Universidad Nacional de Frontera"
+        ]
+      },
+      {
+        "name": "Héctor V. Vásquez",
+        "institutions": []
+      },
+      {
+        "name": "Carlos I. Arbizu",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      }
+    ],
+    "citations": 6,
+    "doi": "10.18280/ijei.070312",
+    "url": "https://doi.org/10.18280/ijei.070312",
+    "open_url": "https://library.acadlore.com/IJEI/2024/7/3/IJEI_07.03_12.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Entre 2017 y 2021, el bosque seco del norte perdió 852,89 km², sobre todo cerca de ciudades y cuerpos de agua.",
+      "explanation": "Compararon imágenes satelitales de ambos años y ubicaron dónde cambió la cobertura forestal. La pérdida se concentra en zonas con más presión humana.",
+      "quote": "Between 2017 and 2021, 852.89 km2(2.34%) of forest cover were lost, which changed to crops, urban areas and soils with or without vegetation.",
+      "figure": {
+        "value": "852,89 km²",
+        "meaning": "cobertura forestal perdida"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ancash",
+        "cajamarca",
+        "la-libertad",
+        "lambayeque",
+        "piura",
+        "tumbes"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "bosques secos del norte del Perú",
+      "period": "2017–2021",
+      "interest": 4
+    },
+    {
+      "message": "En las áreas protegidas del bosque seco del norte del Perú, se perdieron 110,83 km² de bosque entre 2017 y 2021.",
+      "explanation": "Las imágenes comparadas registraron cambios dentro de las áreas protegidas de cinco departamentos del norte. Esto indica que la protección no evitó toda la pérdida de bosque.",
+      "quote": "At the level of protected areas (PA), 4,494.81 km2 have been conserved so far in the entire dry forest for the regions of Cajamarca, Lambayeque, Tumbes, La Libertad and Piura. However, 110.83 km2(2.47%) lost forest cover (Figure 6b and Table 2).",
+      "figure": {
+        "value": "110,83 km²",
+        "meaning": "bosque perdido en áreas protegidas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "cajamarca",
+        "la-libertad",
+        "lambayeque",
+        "piura",
+        "tumbes"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "áreas protegidas del bosque seco",
+      "period": "2017–2021",
+      "interest": 3
+    },
+    {
+      "message": "En el bosque seco del norte, la superficie cultivada cayó de 9 % a 6 % entre 2017 y 2021, mientras aumentó el suelo desnudo.",
+      "explanation": "Las imágenes satelitales muestran una reducción de las áreas agrícolas y un aumento del suelo desnudo en la zona estudiada del bosque seco del norte del Perú.",
+      "quote": "The land area of BL has increased from 29% in 2017 to 31% in 2021 and is distributed in the desert areas of Sechura, Piura and Talara. The proportion of area of the AL class reports a reduction of area from 9% to 6% from 2017 to 2021.",
+      "figure": {
+        "value": "6 %",
+        "meaning": "superficie cultivada en 2021"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agricultura",
+        "bosques"
+      ],
+      "place": "Sechura, Piura y Talara",
+      "period": "2017–2021",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio compara solo 2017 y 2021, por lo que no permite describir una tendencia histórica larga ni predecir el futuro. Los autores señalan que se necesitan periodos más extensos y considerar aspectos sociales, económicos y ambientales."
+}

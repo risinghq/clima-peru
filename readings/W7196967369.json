@@ -1,0 +1,79 @@
+{
+  "study": {
+    "id": "W7196967369",
+    "title": "Validation Framework for Model Predictive Control in Residential Buildings: An EnergyPlus–Python Co-Simulation Approach",
+    "year": 2026,
+    "kind": "conference-paper",
+    "source": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)",
+    "authors": [
+      {
+        "name": "Maricielo Centeno Padilla",
+        "institutions": []
+      },
+      {
+        "name": "Andersson Chavez Ortiz",
+        "institutions": []
+      },
+      {
+        "name": "Alert Mendoza Acosta",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.18687/laccei2026.1.1.1945",
+    "url": "https://doi.org/10.18687/laccei2026.1.1.1945",
+    "open_url": "https://laccei.org/LACCEI2026-Chile/full-papers/Contribution_1945_final_a.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima, un control predictivo podría reducir en 21 % la electricidad del aire acondicionado de una vivienda.",
+      "explanation": "Compararon en simulación dos controles para la misma casa y el mismo clima de Lima. El ahorro orienta decisiones antes de instalar el sistema, pero aún no prueba ahorros reales.",
+      "quote": "De acuerdo con los resultados obtenidos, la estrategia MPC presenta una reducción del consumo energético acumulado del sistema HVAC del 21% en comparación con el controlador PI de referencia, bajo las mismas condiciones de operación y clima.",
+      "figure": {
+        "value": "21 %",
+        "meaning": "reducción del consumo eléctrico"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Lima Metropolitana",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En una simulación en Lima, el control predictivo estabilizó mejor la temperatura, pero dejó menos tiempo dentro del rango cómodo.",
+      "explanation": "La simulación comparó la variación de temperatura y las horas dentro del rango de 20 a 26 grados. La mejora en estabilidad viene con un menor cumplimiento del confort estricto frente al control convencional.",
+      "quote": "Si bien el esquema MPC reduce las oscilaciones de temperatura y mejora la estabilidad del sistema, el porcentaje de tiempo dentro de la banda estricta de confort resulta inferior al observado con el controlador PI de referencia.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Lima Metropolitana",
+      "period": null,
+      "interest": 2
+    }
+  ],
+  "limits": "El trabajo se basa únicamente en simulación y en una sola vivienda representativa de Lima; no incluye pruebas en campo ni variaciones reales de ocupantes. No permite asegurar el mismo ahorro, confort o recuperación de inversión en otros edificios."
+}

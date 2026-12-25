@@ -1,0 +1,104 @@
+{
+  "study": {
+    "id": "W4225162015",
+    "title": "Proyección climática para el periodo 2006-2075 para el valle de Jauja, simulada por la intercomparación de modelos acoplados CSIRO Mk 3.0, MIROC-ESM y CNRM de fase 5 (CMIP5)",
+    "year": 2022,
+    "kind": "article",
+    "source": "Ingeniería Industrial",
+    "authors": [
+      {
+        "name": "Yvan García López",
+        "institutions": [
+          "Universidad de Lima"
+        ]
+      },
+      {
+        "name": "Héctor Bedón",
+        "institutions": [
+          "Universidad de Lima"
+        ]
+      },
+      {
+        "name": "Moisés Durán Gómez",
+        "institutions": [
+          "Universidad de Lima"
+        ]
+      }
+    ],
+    "citations": 3,
+    "doi": "10.26439/ing.ind2022.n.5813",
+    "url": "https://doi.org/10.26439/ing.ind2022.n.5813",
+    "open_url": "https://revistas.ulima.edu.pe/index.php/Ingenieria_industrial/article/download/5813/5638"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "El valle de Jauja podría calentarse hasta 3,5 grados hacia 2075 si las emisiones siguen altas.",
+      "explanation": "Tres modelos proyectaron la temperatura del valle entre 2006 y 2075 bajo dos escenarios de emisiones. El calentamiento sería mayor si las emisiones permanecen elevadas.",
+      "quote": "Finalmente, los escenarios evaluados sugieren que con el incremento de concentración de CO2 en la atmósfera hasta niveles ponderados por el escenario RCP2.6 se producirán incrementos en la temperatura de hasta 2 °C hacia el año 2075, mas no se generarán significativas variaciones de precipitación acumulada anual. Sin embargo, de alcanzar los límites del escenario RCP8.5, es probable un incremento de hasta 3,5 °C en las temperaturas",
+      "figure": {
+        "value": "3,5 °C",
+        "meaning": "Aumento máximo de temperatura proyectado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "valle de Jauja",
+      "period": "2006–2075",
+      "interest": 4
+    },
+    {
+      "message": "En Jauja, si las emisiones siguen altas, llovería menos al año: más en enero y febrero y menos al final del año.",
+      "explanation": "Con emisiones altas, podría llover menos al año y cambiar la distribución de las lluvias durante el año.",
+      "quote": "Sin embargo, de alcanzar los límites del escenario RCP8.5, es probable un incremento de hasta 3,5 °C en las temperaturas y una posible reducción de la precipitación en los últimos meses del año y aumento en los meses de verano (enero y febrero); esto resulta en una reducción anual de la precipitación acumulada.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "valle de Jauja",
+      "period": "2006–2075",
+      "interest": 4
+    },
+    {
+      "message": "En el valle de Jauja, las lluvias más intensas podrían concentrarse en menos días y aumentar el riesgo de inundaciones graves.",
+      "explanation": "La conclusión combina las proyecciones diarias de lluvia con el análisis del cambio climático futuro en el valle. Esto apunta a un posible aumento del riesgo de inundaciones, aunque no calcula cuántas ocurrirían.",
+      "quote": "En escalas de tiempo diarias, es posible que aumenten las precipitaciones extremas al día en un número menor de días en el futuro, lo que eleva el riesgo de inundaciones graves en un clima cambiante.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "valle de Jauja",
+      "period": "hacia fines del siglo XXI",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones de lluvia difieren entre modelos y métodos de corrección. El estudio señala que se necesitan simulaciones de mayor resolución para representar mejor los eventos extremos."
+}

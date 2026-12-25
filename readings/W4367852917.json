@@ -1,0 +1,88 @@
+{
+  "study": {
+    "id": "W4367852917",
+    "title": "High-Resolution Bioclimatic Surfaces for Southern Peru: An Approach to Climate Reality for Biological Conservation",
+    "year": 2023,
+    "kind": "article",
+    "source": "Climate",
+    "authors": [
+      {
+        "name": "G. Anthony Pauca-Tanco",
+        "institutions": [
+          "Universidad Católica San Pablo"
+        ]
+      },
+      {
+        "name": "Joel Fernando Arias Enriquez",
+        "institutions": [
+          "Universidad Católica San Pablo"
+        ]
+      },
+      {
+        "name": "Johana del Pilar Quispe-Turpo",
+        "institutions": [
+          "Universidad Católica San Pablo"
+        ]
+      }
+    ],
+    "citations": 6,
+    "doi": "10.3390/cli11050096",
+    "url": "https://doi.org/10.3390/cli11050096",
+    "open_url": "https://www.mdpi.com/2225-1154/11/5/96/pdf?version=1682694423"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En los Andes del sur, por encima de 1500 metros, noviembre tiene la temperatura máxima promedio más alta.",
+      "explanation": "Se analizaron registros de 1964 a 2018 en Arequipa, Moquegua y Tacna. Esto cambia el momento de mayor calor esperado en las zonas altas.",
+      "quote": "As for the areas above 1500 m.a.s.l. (western slopes and altiplano), the warmer months are September, October and November, the warmest being November with an average of 20.1 °C",
+      "figure": {
+        "value": "20,1 °C",
+        "meaning": "temperatura máxima promedio en noviembre"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Andes del sur del Perú",
+      "period": "1964–2018",
+      "interest": 3
+    },
+    {
+      "message": "En la costa sur, la lluvia aumenta hacia el interior y luego disminuye hasta valores muy bajos.",
+      "explanation": "Las superficies se construyeron con estaciones y datos de vegetación para representar mejor la costa entre Arequipa y Tacna. Esto revela contrastes que los mapas generales pueden perder, sobre todo en las lomas.",
+      "quote": "Precipitation in the coastal area increases (almost matching rain values around 40 km inland) and then decreases to very low values.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "biodiversidad"
+      ],
+      "place": "lomas de la costa sur",
+      "period": "1964–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "La lluvia estimada en las lomas no pudo verificarse directamente porque solo había dos estaciones allí. Estas superficies describen el clima observado y no proyectan cómo cambiará en el futuro."
+}

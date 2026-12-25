@@ -1,0 +1,120 @@
+{
+  "study": {
+    "id": "W7202213070",
+    "title": "Recycled PET as a Modular System for Coastal Slope Stabilisation: A Preliminary Numerical Climate-Adaptation Approach in Chucuito, Callao",
+    "year": 2026,
+    "kind": "article",
+    "source": "Sustainability",
+    "authors": [
+      {
+        "name": "Tito Roberto Vílchez Vílchez",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Oswaldo VELÁSQUEZ-HIDALGO",
+        "institutions": [
+          "Universidad Ricardo Palma"
+        ]
+      },
+      {
+        "name": "Maria Chirinos-Flores",
+        "institutions": [
+          "Universidad Ricardo Palma"
+        ]
+      },
+      {
+        "name": "Guisela Yábar Torres",
+        "institutions": [
+          "Universidad Ricardo Palma"
+        ]
+      },
+      {
+        "name": "Manuel VILLENA-MAVILA",
+        "institutions": [
+          "Universidad Ricardo Palma"
+        ]
+      },
+      {
+        "name": "Dan Nelson Herrera Ayoque",
+        "institutions": []
+      },
+      {
+        "name": "Adler Deker Machado Huanca",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Hans Aaron Vilchez Chumpitaz",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Juan Carlos Gómez Avalos",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/su18168201",
+    "url": "https://doi.org/10.3390/su18168201",
+    "open_url": "https://www.mdpi.com/2071-1050/18/16/8201/pdf?version=1786436653"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Chucuito, el módulo hueco podría reducir casi seis de cada diez la velocidad del agua frente a rocas, con flujos de 3 y 5 metros por segundo.",
+      "explanation": "Compararon el módulo con rocas mediante simulaciones para una ladera de Chucuito. La ventaja fue menor con el escenario de 7 metros por segundo y no prueba que la defensa real funcione igual.",
+      "quote": "Under the site-referenced velocity scenarios (3, 5 and 7 m/s at θ = 53◦, anchored to the maximum flow velocity of 5 m/s from the site-specific Delft3D inundation model [21]), the corresponding midpoint reductions were approximately 57% at 3 and 5 m/s and approximately 25% at 7 m/s",
+      "figure": {
+        "value": "57 %",
+        "meaning": "reducción de la velocidad del agua"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "callao"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Chucuito, Callao",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "El módulo hueco podría reducir entre 42 % y 58 % las emisiones de fabricar un bloque macizo para la costa de Callao.",
+      "explanation": "Estimaron las emisiones desde la extracción de materiales hasta la fabricación y compararon el módulo con un bloque de concreto macizo. La mayor parte del ahorro proviene del espacio vacío, no del plástico reciclado.",
+      "quote": "A simplified cradle-to-gate estimate with sensitivity analysis suggests a 42–58% embodied-CO2 reduction (central case ≈ 50%) relative to the solid-concrete reference; this benefit is driven mainly by the hollow geometry",
+      "figure": {
+        "value": "42–58 %",
+        "meaning": "reducción estimada de emisiones"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "callao"
+      ],
+      "topics": [
+        "energia",
+        "residuos"
+      ],
+      "place": "Chucuito, Callao",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Son resultados de simulaciones, sin pruebas de laboratorio ni de campo. No permiten asegurar la resistencia, duración, costo ni ausencia de liberación de microplásticos en el mar."
+}

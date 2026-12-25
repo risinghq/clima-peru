@@ -1,0 +1,96 @@
+{
+  "study": {
+    "id": "W4320003980",
+    "title": "Caracterización de los jets costeros sobre el mar peruano usando el modelo regional WRF",
+    "year": 2022,
+    "kind": "article",
+    "source": "Boletin Instituto del Mar del Perú",
+    "authors": [
+      {
+        "name": "Adolfo Chamorro Gómez",
+        "institutions": [
+          "Instituto del Mar del Peru"
+        ]
+      },
+      {
+        "name": "François Colas",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Sorbonne Université",
+          "Institut Pierre-Simon Laplace",
+          "Laboratoire d'Océanographie et du Climat : Expérimentations et Approches Numériques",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Vincent Échevin",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Sorbonne Université",
+          "Institut Pierre-Simon Laplace",
+          "Laboratoire d'Océanographie et du Climat : Expérimentations et Approches Numériques",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Jorge Tam",
+        "institutions": [
+          "Instituto del Mar del Peru"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.53554/boletin.v37i2.372",
+    "url": "https://doi.org/10.53554/boletin.v37i2.372",
+    "open_url": "https://revistas.imarpe.gob.pe/index.php/boletin/article/download/372/366"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Frente a la costa peruana, los chorros de viento aparecen todo el año, pero son más comunes y cercanos a tierra en verano y otoño.",
+      "explanation": "Se analizaron simulaciones del viento cada seis horas entre 1994 y 2003. En verano y otoño pueden presentarse hasta en 55% de los casos, mientras que en invierno y primavera son menos frecuentes y se extienden más mar adentro.",
+      "quote": "Las ocurrencias mensuales de los jets costeros mostraron que, frente a la costa peruana, pueden ocurrir durante todos los meses del año, con mayor frecuencia de ocurrencia en verano y otoño (hasta de 55%), concentrándose cerca de la costa, comparado con invierno y primavera, cuando los jets ocurren con menor frecuencia (<35%) y se presentan con mayor extensión horizontal, principalmente frente a la costa centro sur.",
+      "figure": {
+        "value": "55 %",
+        "meaning": "Frecuencia máxima de ocurrencia"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "oceano"
+      ],
+      "place": "mar peruano",
+      "period": "1994–2003",
+      "interest": 3
+    },
+    {
+      "message": "Frente a la costa peruana, los chorros de viento son más bajos y algo menos fuertes en verano que en invierno.",
+      "explanation": "La simulación ubicó la altura y la fuerza de estos vientos durante diez años. En verano suelen estar entre 200 y 300 metros y alcanzar 8 a 10 metros por segundo; en invierno aparecen más altos y fuertes.",
+      "quote": "Los histogramas 2-D en la Fig. 9 muestran que, los jets predominantes en el verano tienen intensidad entre 8 y 10 m.s⁻¹ y se presentan entre 200 y 300 m s.n.m., mientras que, en invierno, con mayor dispersión, predominan los jets costeros con intensidad entre 9 y 11 m.s⁻¹ y a alturas entre 400 y 500 m s.n.m.",
+      "figure": {
+        "value": "8 a 10 m/s",
+        "meaning": "Fuerza típica en verano"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "oceano"
+      ],
+      "place": "mar peruano",
+      "period": "1994–2003",
+      "interest": 2
+    }
+  ],
+  "limits": "El estudio describe los chorros de viento, pero no mide sus efectos concretos sobre la pesca, la agricultura o la población. Tampoco permite saber cómo cambiarán con el calentamiento global; los autores dejan ese análisis para futuras investigaciones."
+}

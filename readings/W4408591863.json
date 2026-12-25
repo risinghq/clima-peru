@@ -1,0 +1,150 @@
+{
+  "study": {
+    "id": "W4408591863",
+    "title": "Epidemiological dynamics of dengue in Peru: Temporal and spatial drivers between 2000 and 2022",
+    "year": 2025,
+    "kind": "article",
+    "source": "PLoS ONE",
+    "authors": [
+      {
+        "name": "Katherine Susan Rufasto Goche",
+        "institutions": [
+          "Universidad Nacional Federico Villarreal"
+        ]
+      },
+      {
+        "name": "María Victoria Lizarbe Castro",
+        "institutions": [
+          "Universidad Nacional Federico Villarreal",
+          "Universidad Privada San Juan Bautista"
+        ]
+      },
+      {
+        "name": "Glenn Alberto Lozano Zanelly",
+        "institutions": [
+          "Universidad Nacional Federico Villarreal"
+        ]
+      },
+      {
+        "name": "Washington Melvin Lira Camargo",
+        "institutions": [
+          "Universidad Nacional Federico Villarreal"
+        ]
+      },
+      {
+        "name": "Elizabeth Yovana Ascayo Velasquez",
+        "institutions": [
+          "Universidad Nacional Federico Villarreal"
+        ]
+      },
+      {
+        "name": "Alexis Germán Murillo Carrasco",
+        "institutions": []
+      },
+      {
+        "name": "Daysi Zulema Diaz-Obregón",
+        "institutions": []
+      }
+    ],
+    "citations": 17,
+    "doi": "10.1371/journal.pone.0319708",
+    "url": "https://doi.org/10.1371/journal.pone.0319708",
+    "open_url": "https://doi.org/10.1371/journal.pone.0319708"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el Perú, los casos de dengue se concentran en la temporada de lluvias, sobre todo entre abril y junio.",
+      "explanation": "Se revisaron notificaciones semanales de dengue en Perú entre 2000 y 2022 y se compararon los picos del año. La concentración en lluvias ayuda a ubicar cuándo aumenta la presión sobre los servicios.",
+      "quote": "Epidemiological week analysis demonstrated a pronounced clustering of cases during the rainy season, with the highest number of reported cases between weeks 16 and 24 (Fig 1B).",
+      "figure": {
+        "value": "semanas 16–24",
+        "meaning": "Periodo con más casos reportados"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "salud"
+      ],
+      "place": "Perú",
+      "period": "2000–2022",
+      "interest": 4
+    },
+    {
+      "message": "En los años de epidemia, Loreto, Ucayali y Piura reunieron más de 60 % de los casos de dengue del país.",
+      "explanation": "Se analizaron 501 027 notificaciones nacionales y se comparó su distribución por departamentos durante los años epidémicos. La mayor carga se concentró en la Amazonía y la costa norte.",
+      "quote": "The Amazonian and coastal regions, particularly Loreto, Ucayali, and Piura, bore the highest burden, collectively accounting for more than 60% of cases during epidemic years.",
+      "figure": {
+        "value": "más de 60 %",
+        "meaning": "Casos concentrados en tres departamentos"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja",
+        "costa"
+      ],
+      "regions": [
+        "loreto",
+        "ucayali",
+        "piura"
+      ],
+      "topics": [
+        "salud",
+        "riesgos"
+      ],
+      "place": "Loreto, Ucayali y Piura",
+      "period": "2000–2022",
+      "interest": 4
+    },
+    {
+      "message": "El dengue se extendió a zonas antes de bajo riesgo, incluidos los altos Andes y áreas periurbanas, durante 2000–2022.",
+      "explanation": "El análisis espacial comparó los lugares donde se notificaron casos a lo largo de 23 años. La expansión hacia zonas de bajo riesgo complica la prevención local.",
+      "quote": "The analysis revealed progressive geographic expansion of dengue into previously low-risk areas, including Andean highlands and peri-urban zones, driven by climatic shifts and unregulated urbanization.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "ciudades",
+        "salud"
+      ],
+      "place": "Altos Andes y zonas periurbanas del Perú",
+      "period": "2000–2022",
+      "interest": 4
+    },
+    {
+      "message": "En Piura, Lambayeque e Ica, los brotes de dengue coincidieron con episodios de El Niño y mayores lluvias e inundaciones.",
+      "explanation": "Los brotes en estos departamentos coincidieron con episodios de El Niño, asociados a mayores lluvias e inundaciones. La comparación no demuestra que estos episodios agravaran los brotes.",
+      "quote": "Coastal regions, such as Piura, Lambayeque, and Ica, experienced periodic outbreaks, exacerbated by El Niño events that increased rainfall and flooding.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura",
+        "lambayeque",
+        "ica"
+      ],
+      "topics": [
+        "el-nino",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Piura, Lambayeque e Ica",
+      "period": "2000–2022",
+      "interest": 4
+    }
+  ],
+  "limits": "El uso de vigilancia pasiva puede haber dejado fuera casos, sobre todo en zonas rurales con poco acceso a servicios de salud. La falta de datos climáticos, sociales y de población expuesta impide calcular tasas de incidencia y separar con certeza el efecto de cada factor."
+}

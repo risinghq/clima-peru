@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "W4405805879",
+    "title": "Estimación de la huella carbono de la electromovilidad en el Perú",
+    "year": 2024,
+    "kind": "article",
+    "source": "Tecnia",
+    "authors": [
+      {
+        "name": "Yoner Sanchez-Agurto",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Alan Ayala",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Edward Santa María Dávila",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.21754/tecnia.v34i2.1928",
+    "url": "https://doi.org/10.21754/tecnia.v34i2.1928",
+    "open_url": "https://revistas.uni.edu.pe/index.php/tecnia/article/download/1928/3126"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Perú, un auto eléctrico con energía renovable emitiría 93% menos por persona y kilómetro que uno a gasolina.",
+      "explanation": "La comparación estima las emisiones por persona y kilómetro de un auto sedán con electricidad renovable y otro a gasolina.",
+      "quote": "La reducción de emisiones de CO2 eq. con la energía eléctrica renovable es del 93%, mientras que, con la energía eléctrica térmica se logra el 22%, en ambos casos, respecto a la fuente de energía actual: la gasolina.",
+      "figure": {
+        "value": "93 %",
+        "meaning": "reducción frente a la gasolina"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": null,
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En Perú, un auto eléctrico con la electricidad del país emitiría por persona y kilómetro cerca de la mitad que uno a gasolina.",
+      "explanation": "El cálculo compara las emisiones por persona y kilómetro de un auto sedán con electricidad del país y otro a gasolina, bajo ciertas condiciones.",
+      "quote": "La energía eléctrica es una excelente alternativa para impulsar el movimiento de los vehículos, dado que, aun considerando la energía eléctrica que circula en el país, sigue siendo sostenible respecto a la gasolina, porque se logra reducir las emisiones de CO2 eq. en un 50%",
+      "figure": {
+        "value": "50 %",
+        "meaning": "reducción frente a la gasolina"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": null,
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En Perú, compartir un auto a gasolina entre cuatro personas reduciría las emisiones por persona y kilómetro de 180 a 45 gramos.",
+      "explanation": "El cálculo compara un auto sedán a gasolina con una y cuatro personas a bordo. Las emisiones por persona y kilómetro bajan al compartir el viaje.",
+      "quote": "El auto sedán con un ocupante que se moviliza alimentado con gasolina emite 180 g CO2 eq/pas-km, mientras que, si se moviliza a toda su capacidad (cuatro ocupantes), su Factor de Emisión se reduce a 45 g CO2 eq/pas-km.",
+      "figure": {
+        "value": "45 g CO2 eq/pas-km",
+        "meaning": "emisiones con cuatro pasajeros"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": null,
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El cálculo usa un auto sedán de cuatro pasajeros y no incluye la fabricación del vehículo ni el abastecimiento de gasolina o electricidad. Por eso, no permite comparar todos los tipos de vehículos ni la huella completa de cada sistema."
+}

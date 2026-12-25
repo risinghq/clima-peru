@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "W2809931573",
+    "title": "A hybrid energy system based on renewable energy for the electrification of low-income rural communities",
+    "year": 2018,
+    "kind": "conference-paper",
+    "source": "IOP Conference Series: Earth and Environmental Science",
+    "authors": [
+      {
+        "name": "Lucero Gaslac",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Sebastian Willis",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Grimaldo Quispe",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Carlos Raymundo",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      }
+    ],
+    "citations": 12,
+    "doi": "10.1088/1755-1315/168/1/012005",
+    "url": "https://doi.org/10.1088/1755-1315/168/1/012005",
+    "open_url": "https://iopscience.iop.org/article/10.1088/1755-1315/168/1/012005/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En El Monte, Cajamarca, un sistema solar con baterías podría llevar electricidad a todas las casas a un costo similar al promedio regional.",
+      "explanation": "Compararon siete sistemas con datos locales de demanda, sol, viento y costos. La opción solar con baterías sería viable para hogares hoy aislados de la red.",
+      "quote": "The case 2 has photovoltaic panels supported by battery banks and meets the energy demand of the farm with the lowest cost per kW/h: 0.62 Soles kW/h.",
+      "figure": {
+        "value": "0,62 soles/kWh",
+        "meaning": "Costo estimado de la electricidad"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": "El Monte, distrito de Catache",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En El Monte, Cajamarca, un sistema solar con baterías podría reducir las emisiones durante los 25 años de vida previstos para el proyecto.",
+      "explanation": "El cálculo estimó una reducción de emisiones durante los 25 años de vida previstos para el sistema. El beneficio dependería de que el proyecto se implemente.",
+      "quote": "It is estimated that the amount of emissions will be reduced by 87,852 kgCO2-eq/KWh for the generation of 228,186 KWh in a period of 25 years.",
+      "figure": {
+        "value": "87 852 kg de CO₂ equivalente/kWh",
+        "meaning": "Emisiones estimadas que se reducirían"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "El Monte, distrito de Catache",
+      "period": "25 años",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados provienen de una simulación y de un solo poblado, por lo que no permiten asegurar los mismos costos o reducciones de emisiones en todas las comunidades rurales del Perú. El propio artículo señala que falta estudiar las condiciones ambientales futuras."
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "alerta-temprana",
+  "question": "¿Las alertas tempranas funcionan?",
+  "short": {
+    "text": "Sí, pueden dar tiempo para prepararse y mejorar la detección de peligros, pero estos estudios no demuestran cuánto reducen los daños.",
+    "findings": [
+      "W7135226598-cacf",
+      "W3132470335-cfd9",
+      "W4413356210-a8ae"
+    ]
+  },
+  "known": [
+    {
+      "text": "En Comas e Ica, radios locales dieron entre una y tres horas de aviso antes de una emergencia por inundación. Ese margen puede ayudar a familias y autoridades a reaccionar.",
+      "findings": [
+        "W7135226598-cacf"
+      ]
+    },
+    {
+      "text": "En Piura y Tumbes, la lluvia mensual se relacionó con la temperatura del mar y podría anticiparse con meses de antelación. Un modelo mejoró las predicciones, aunque el estudio no indica cuánto.",
+      "findings": [
+        "W2003085948-1479"
+      ]
+    },
+    {
+      "text": "En Candarave, la relación entre las lluvias y El Niño ayuda a estimar la probabilidad de sequías agrícolas, pero no asegura que ocurran.",
+      "findings": [
+        "W4317927353-c7b0"
+      ]
+    },
+    {
+      "text": "En Puno, El Niño se relacionó con menos heladas en verano y más en invierno. La relación anual no fue clara y el estudio no demuestra que El Niño sea la causa única de las heladas.",
+      "findings": [
+        "W2884851428-7d95"
+      ]
+    }
+  ],
+  "disputed": [],
+  "missing": [
+    {
+      "text": "Falta medir cuánto reducen las alertas las pérdidas o los daños. Los estudios revisados sobre el río Piura y la costa norte no lo demuestran.",
+      "findings": [
+        "W3132470335-cfd9",
+        "W4413356210-a8ae"
+      ]
+    },
+    {
+      "text": "Falta probar los modelos de heladas en campo en el Altiplano de Puno y medir si captan las diferencias de temperatura entre lugares cercanos.",
+      "findings": [
+        "W4414779872-538d"
+      ]
+    },
+    {
+      "text": "Falta evaluar si la mejora del pronóstico del río Vilcanota se mantiene en otros lugares y épocas. La prueba usó datos de la estación de Pisac durante febrero y marzo de 2022.",
+      "findings": [
+        "W4388639178-ad79"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "text": "En el río Piura, un pronóstico local habría activado preparativos correctamente 28 % más veces que las otras opciones en los años revisados.",
+      "findings": [
+        "W3132470335-cfd9"
+      ]
+    },
+    {
+      "text": "En la costa norte, un indicador que combina señales del océano detecta antes las señales de El Niño costero y da menos falsas alarmas. El resumen no indica cuánto antes ni cuánto las reduce.",
+      "findings": [
+        "W4413356210-a8ae"
+      ]
+    },
+    {
+      "text": "En la cuenca del Vilcanota, incorporar mediciones del río mejoró los pronósticos de caudal durante las primeras 6 a 8 horas.",
+      "findings": [
+        "W4388639178-ad79"
+      ]
+    },
+    {
+      "text": "En el Altiplano de Puno, combinar modelos podría ayudar a detectar heladas y mantener pocas falsas alarmas. La estimación de alertas correctas no coincide con el porcentaje indicado en el estudio.",
+      "findings": [
+        "W4414779872-538d"
+      ]
+    }
+  ],
+  "writer": "gpt-6.1-terra",
+  "date": "2026-12-25"
+}

@@ -1,0 +1,110 @@
+{
+  "study": {
+    "id": "W4401577911",
+    "title": "Correlation of climate variation and NDVI values using Landsat scenes in the Amazonian penillanura of Yurimaguas - Peru, 1984-2023.",
+    "year": 2024,
+    "kind": "conference-paper",
+    "source": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)",
+    "authors": [
+      {
+        "name": "Milagros Daniela Durand Poma",
+        "institutions": []
+      },
+      {
+        "name": "Jose Carlo Contreras Garces",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Danitza Mirella Farromeque Pacifico",
+        "institutions": []
+      },
+      {
+        "name": "Soto Lopez Alessandra",
+        "institutions": []
+      },
+      {
+        "name": "Ulises Francisco Giraldo Malca",
+        "institutions": []
+      }
+    ],
+    "citations": 1,
+    "doi": "10.18687/laccei2024.1.1.1811",
+    "url": "https://doi.org/10.18687/laccei2024.1.1.1811",
+    "open_url": "https://laccei.org/LACCEI2024-CostaRica/full-papers/Contribution_1811_final_a.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En los distritos alrededor de Yurimaguas, los bosques primarios se redujeron una cuarta parte entre 2001 y 2021.",
+      "explanation": "Compararon la superficie de bosque registrada por el Ministerio del Ambiente durante 20 años.",
+      "quote": "Dentro del periodo de análisis, el área cubierta de bosques primarios presenta una tendencia decreciente (Fig. 4), disminuyendo gradualmente de 76,737 hectáreas en 2001, a 57,291 hectáreas en 2021, lo que representa una pérdida total de 19,801 hectáreas, reduciendo en al menos 25% su extensión en tan solo 20 años.",
+      "figure": {
+        "value": "25 %",
+        "meaning": "pérdida de bosque primario"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "bosques",
+        "agua"
+      ],
+      "place": "distritos alrededor de Yurimaguas",
+      "period": "2001–2021",
+      "interest": 4
+    },
+    {
+      "message": "En Yurimaguas, la temperatura media mostró una tendencia al alza de más de 1,2 °C entre 1984 y 2023.",
+      "explanation": "Los registros de la estación San Ramón muestran una tendencia al calentamiento, más pronunciada para la temperatura mínima.",
+      "quote": "En relación con las temperaturas media, máxima y mínima de la EM San Ramón, pese a tener un comportamiento fluctuante en el tiempo, se hace evidente una tendencia incremental en la temperatura media, de más de 1.2° C entre 1984 y 2023.",
+      "figure": {
+        "value": "1,2 °C",
+        "meaning": "aumento de la temperatura media"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "tiempo",
+        "bosques"
+      ],
+      "place": "estación meteorológica San Ramón",
+      "period": "1984–2023",
+      "interest": 4
+    },
+    {
+      "message": "En Shanusi, cerca de Yurimaguas, la lluvia anual tendió a bajar ligeramente entre 1984 y 2023; en San Ramón casi no cambió.",
+      "explanation": "Las dos estaciones muestran tendencias distintas en la lluvia anual durante el periodo estudiado.",
+      "quote": "Sin embargo, se aprecia una diferencia en las tendencias que muestran las precipitaciones en cada una de las EM, porque la EM San Ramón no tiene mayor variación a lo largo de los 39 años de estudio, mientras que la EM Shanusi muestra una ligera tendencia negativa para el mismo periodo.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "estaciones San Ramón y Shanusi",
+      "period": "1984–2023",
+      "interest": 3
+    }
+  ],
+  "limits": "Las correlaciones no prueban por sí solas que la deforestación haya causado el calentamiento o los cambios de lluvia. El valor de la vegetación también cambia por estaciones, clima del día, sombras y orientación del terreno."
+}

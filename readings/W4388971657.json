@@ -1,0 +1,155 @@
+{
+  "study": {
+    "id": "W4388971657",
+    "title": "Water Resources Evaluation and Sustainability Considering Climate Change and Future Anthropic Demands in the Arequipa Region of Southern Peru",
+    "year": 2023,
+    "kind": "article",
+    "source": "Sustainability",
+    "authors": [
+      {
+        "name": "Jonathan Quiroz",
+        "institutions": [
+          "Colorado School of Mines"
+        ]
+      },
+      {
+        "name": "Pablo A. García-Chevesich",
+        "institutions": [
+          "UNESCO",
+          "Colorado School of Mines"
+        ]
+      },
+      {
+        "name": "Gisella Martínez",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Kattia Martínez",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Teresa R. Tejada-Purizaca",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Kyle E. Murray",
+        "institutions": []
+      },
+      {
+        "name": "John E. McCray",
+        "institutions": [
+          "Colorado School of Mines"
+        ]
+      }
+    ],
+    "citations": 18,
+    "doi": "10.3390/su152316270",
+    "url": "https://doi.org/10.3390/su152316270",
+    "open_url": "https://www.mdpi.com/2071-1050/15/23/16270/pdf?version=1700819983"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Con emisiones muy altas, un caudal de Arequipa podría llegar a ser ocho veces mayor, aunque la proyección es muy incierta.",
+      "explanation": "El modelo combinó doce proyecciones climáticas para las cinco cuencas de la región. El mayor aumento podría deberse a errores en los datos climáticos y requiere más evaluación.",
+      "quote": "Regarding streamflows (see Table S5 in SI 7), the increase with respect to 2025 is 17–29, 20–59, 118–457, and 144–704% for SSPs 126, 245, 370, and 585, respectively.",
+      "figure": {
+        "value": "704 %",
+        "meaning": "Aumento máximo proyectado del caudal"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cinco cuencas principales de Arequipa",
+      "period": "hacia 2100",
+      "interest": 4
+    },
+    {
+      "message": "En Arequipa, el agua anual podría alcanzar si se conserva el almacenamiento, pero en lluvias parte podría escapar al mar.",
+      "explanation": "El análisis comparó los caudales proyectados con las demandas actuales y futuras, suponiendo que se conserva el almacenamiento. Los reservorios podrían no tener capacidad para guardar todo el caudal adicional de la temporada lluviosa.",
+      "quote": "Regarding yearly water availability and considering current and future demands for the watersheds under study, water deficits are not expected in the future if current reservoir storage can be maintained, though it is expected that reservoirs won’t be able to store predicted higher flows, so important volumes of water could be lost during the wet season to the ocean by natural drainage.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cinco cuencas principales de Arequipa",
+      "period": "futuro",
+      "interest": 4
+    },
+    {
+      "message": "En Camaná, usar riego más eficiente podría liberar más agua que la capacidad del reservorio Condoroma.",
+      "explanation": "El cálculo comparó el ahorro potencial de mejorar el riego con el almacenamiento del principal reservorio de la cuenca. El mayor uso de agua corresponde a la agricultura.",
+      "quote": "For the Camana watershed, the savings would account for storage greater than its Condoroma reservoir.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "cuenca de Camaná",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Con temperaturas más altas, la evaporación podría reducir el agua guardada y causar faltantes en la época seca de Arequipa.",
+      "explanation": "Las proyecciones elevaron la evaporación en los reservorios, mientras los caudales secos casi no cambiarían. Esa combinación podría reducir el agua disponible para la población y los cultivos.",
+      "quote": "Evaporation generally increases due to higher temperatures but there is significant uncertainty in the rates derived from the future climate data. The increase is directly proportional to the SSP level under consideration and has similar magnitudes for all months, which is a different behavior than that predicted for flows, and the resulting loss of stored water could trigger significant deficits during dry seasons if not managed correctly.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "cinco cuencas principales de Arequipa",
+      "period": "futuro",
+      "interest": 4
+    }
+  ],
+  "limits": "El análisis no incluyó el agua subterránea ni las necesidades ambientales de los ríos. Tampoco pudo representar con precisión algunas demandas ni las futuras reglas de operación de los reservorios."
+}

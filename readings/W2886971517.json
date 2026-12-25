@@ -1,0 +1,121 @@
+{
+  "study": {
+    "id": "W2886971517",
+    "title": "Producción mecanizada de maíz, camote y yuca en la Costa Desértica Peruana: Estimación de la huella de carbono y propuestas de mitigación",
+    "year": 2018,
+    "kind": "article",
+    "source": "Ecología Aplicada",
+    "authors": [
+      {
+        "name": "Rodrigo A. Morales A.",
+        "institutions": [
+          "International Potato Center",
+          "International Potato Center (Kenya)",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Percy Zorogastúa Cruz",
+        "institutions": [
+          "Ministerio de Desarrollo Agrario y Riego",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Felipe de Mendiburu",
+        "institutions": [
+          "International Potato Center",
+          "International Potato Center (Kenya)",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Roberto A. Quiroz",
+        "institutions": [
+          "International Potato Center",
+          "International Potato Center (Kenya)"
+        ]
+      }
+    ],
+    "citations": 10,
+    "doi": "10.21704/rea.v17i1.1169",
+    "url": "https://doi.org/10.21704/rea.v17i1.1169",
+    "open_url": "http://revistas.lamolina.edu.pe/index.php/eau/article/download/1169/1203"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Barranca y Cañete, los fertilizantes explican la mayor parte de las emisiones del maíz, camote y yuca.",
+      "explanation": "Se revisaron las labores y los insumos de 100 productores, y se calcularon sus emisiones. Esto señala a los fertilizantes como el principal foco de reducción en estos cultivos.",
+      "quote": "Las principales fuentes de emisión de gases de efecto invernadero (GEI) para los tres cultivos fueron la aplicación (49%) y la producción (38%) de fertilizantes, seguida del uso de plaguicidas (13%).",
+      "figure": {
+        "value": "49 %",
+        "meaning": "emisiones por aplicación de fertilizantes"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agricultura",
+        "energia"
+      ],
+      "place": "Barranca y Cañete",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En la costa de Lima, transportar la yuca elevó su huella de carbono en Barranca frente al cálculo sin transporte.",
+      "explanation": "Se comparó la huella de la producción con y sin las emisiones del transporte. El traslado puede cambiar de forma importante la carga climática atribuida a la yuca.",
+      "quote": "Cuando las emisiones de CO2 por transporte fueron incluidas en los análisis, las fincas que cultivaban yuca en Barranca generaron 267 kg CO2eq·t-1, que fue la mayor HC (132 kg CO2eq·t-1 adicionales).",
+      "figure": {
+        "value": "267 kg de CO₂ equivalente por tonelada",
+        "meaning": "huella de carbono de la yuca"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agricultura",
+        "energia"
+      ],
+      "place": "Barranca",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En la costa de Lima, cuatro medidas juntas podrían recortar en 42% las emisiones del maíz.",
+      "explanation": "La reducción se calculó mediante una simulación que combinó labranza mínima, residuos agrícolas, fertilizantes orgánicos procesados y sustancias que frenan la pérdida de nitrógeno. Sería mayor en el maíz que en el camote y la yuca.",
+      "quote": "Al incorporar las cuatro opciones de mitigación se estimaron reducciones de GEI en 42%, 22% y 26% para el maíz, camote y la yuca, respectivamente.",
+      "figure": {
+        "value": "42 %",
+        "meaning": "reducción estimada para el maíz"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agricultura",
+        "energia"
+      ],
+      "place": "Barranca y Cañete",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Las reducciones son estimaciones de simulación, no mediciones de campo después de aplicar las medidas. La encuesta cubrió 100 productores de Barranca y Cañete, por lo que los resultados no necesariamente representan toda la costa peruana."
+}

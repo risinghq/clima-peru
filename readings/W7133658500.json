@@ -1,0 +1,75 @@
+{
+  "study": {
+    "id": "W7133658500",
+    "title": "Solar tracking performance in residential photovoltaic systems to optimize efficiency and profitability",
+    "year": 2026,
+    "kind": "conference-paper",
+    "source": "AIP conference proceedings",
+    "authors": [
+      {
+        "name": "Eliseo Zarate-Perez",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      },
+      {
+        "name": "Josué Zarate-Perez",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1063/12.0042887",
+    "url": "https://doi.org/10.1063/12.0042887",
+    "open_url": null
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima, los paneles que siguen al sol podrían generar 43 % más electricidad al año que los paneles fijos.",
+      "explanation": "Se compararon hora por hora dos sistemas residenciales usando datos reales del clima y la demanda de Lima. Esto indica una mayor producción eléctrica, aunque se trata de una simulación.",
+      "quote": "The results show that the incorporation of solar tracking increased annual production by 43% compared to the fixed system (10,349 vs. 7,220 kWh/year), improving the LCOE to 0.076 USD/kWh.",
+      "figure": {
+        "value": "43 %",
+        "meaning": "más electricidad generada al año"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "Lima",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Lima, seguir al sol no asegura una mejor ganancia, porque la inversión mayor y el bajo pago por excedentes reducen la ventaja económica.",
+      "explanation": "El análisis comparó la rentabilidad de ambos sistemas considerando su inversión y el pago por la electricidad sobrante. Por eso, producir más no se traduce necesariamente en una ganancia mucho mayor.",
+      "quote": "However, improvements in NPV and IRR were marginal due to the higher investment cost and low valuation of surpluses.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "Lima",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis corresponde a un kit residencial comercial de 5,67 kilovatios instalado en Lima. Sus resultados no necesariamente se aplican a otras ciudades, tamaños de sistema o tarifas."
+}

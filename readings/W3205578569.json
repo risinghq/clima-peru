@@ -1,0 +1,76 @@
+{
+  "study": {
+    "id": "W3205578569",
+    "title": "Multi-temporal analysis by GIS of drought and deforestation in the Tumbes-Peru National Reserve, 1986 -2019",
+    "year": 2021,
+    "kind": "article",
+    "source": "Manglar",
+    "authors": [
+      {
+        "name": "Jalmer Fidel Campaña-Olaya",
+        "institutions": [
+          "Universidad Nacional de Tumbes"
+        ]
+      },
+      {
+        "name": "Eber Gines",
+        "institutions": [
+          "Universidad Nacional de Tumbes"
+        ]
+      }
+    ],
+    "citations": 5,
+    "doi": "10.17268/manglar.2021.035",
+    "url": "https://doi.org/10.17268/manglar.2021.035",
+    "open_url": "https://erp.untumbes.edu.pe/revistas/index.php/manglar/article/download/265/381"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "La vegetación alta de la Reserva Nacional de Tumbes cayó hasta 2010 y luego se recuperó parcialmente en 2019.",
+      "explanation": "Compararon imágenes satelitales tomadas entre 1986 y 2019 para medir la vegetación. En 2019 había más vegetación que en 2010, pero menos que en 1986.",
+      "quote": "la Vegetación alta(VA), fue mayor el año 1986 alcanzando 19 142,28 ha, y los valores más bajos fueron en el año 2005 y 2010, donde el área fue de 15 401,25 y 15 094,53 ha, respectivamente; el año 2019 el área fue de18 219,51ha, la cual se ha recuperado en los últimos diez (10) años.",
+      "figure": {
+        "value": "15 094,53 ha",
+        "meaning": "vegetación alta en 2010"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "bosques"
+      ],
+      "place": "Reserva Nacional de Tumbes",
+      "period": "1986–2019",
+      "interest": 3
+    },
+    {
+      "message": "En la mayor parte de la Reserva Nacional de Tumbes, las imágenes mostraron zonas con poca sequía y otras con baja humedad.",
+      "explanation": "Usaron imágenes de distintos años entre 1986 y 2019 para medir la humedad del área. El resultado describe las condiciones de la reserva, sin explicar por qué ocurrieron.",
+      "quote": "Con respecto a la sequía el NDWI, la mayor área de la RNT, tuvo valores entre 0,2-0,4 y >0,4, clasificándose el área con poca sequía y bajo contenido de humedad, respectivamente;",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "Reserva Nacional de Tumbes",
+      "period": "1986–2019",
+      "interest": 2
+    }
+  ],
+  "limits": "El estudio no permite afirmar que la sequía haya causado la pérdida o recuperación de vegetación. Además, analiza imágenes de años seleccionados, no una medición continua de cada año."
+}

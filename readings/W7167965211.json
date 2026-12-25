@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "W7167965211",
+    "title": "CAMELS-PE: Hydrometeorological time series and catchment attributes for 136 catchments in Peru",
+    "year": 2026,
+    "kind": "preprint",
+    "source": "Earth System Science Data Discussions",
+    "authors": [
+      {
+        "name": "Harold Llauca",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Cristian Montesinos",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Max Gutierrez-Reynaga",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 4,
+    "doi": "10.5194/essd-2026-386",
+    "url": "https://doi.org/10.5194/essd-2026-386",
+    "open_url": "https://essd.copernicus.org/preprints/essd-2026-386/essd-2026-386.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la costa y el altiplano, hay cuencas con más de 200 días al año casi sin lluvia.",
+      "explanation": "Contaron los días con menos de un milímetro de lluvia en las cuencas entre 1981 y 2016. Esto revela temporadas secas prolongadas en esas zonas.",
+      "quote": "In contrast, dry-day frequency and duration are considerably larger in the Pacific and Titicaca regions, where dry conditions commonly exceed 200 days yr⁻¹ in several catchments",
+      "figure": {
+        "value": "200 días/año",
+        "meaning": "días secos en varias cuencas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "vertiente del Pacífico y región del Titicaca",
+      "period": "1981–2016",
+      "interest": 4
+    },
+    {
+      "message": "En cuencas amazónicas y andinas húmedas del Perú, caudales simulados se mantienen altos más de 20 días seguidos.",
+      "explanation": "Al simular caudales diarios entre 1981 y 2016, los periodos de caudal alto duraron más de 20 días seguidos en algunas cuencas húmedas.",
+      "quote": "High-flow frequency, duration, and Q95 values are generally larger in humid Andean and Amazonian catchments, where Q95 values locally exceed 30 mm d⁻¹ and high-flow events may persist for more than 20 consecutive days (Figure 5g–i).",
+      "figure": {
+        "value": "20 días",
+        "meaning": "duración de algunas crecidas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "Andes húmedos y cabeceras amazónicas",
+      "period": "1981–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "Las cifras de caudal extremo se calcularon con simulaciones, no solo con mediciones directas. Las cuencas tienen registros de distinta duración y varias están conectadas entre sí, por lo que no son muestras totalmente independientes."
+}

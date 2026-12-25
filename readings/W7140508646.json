@@ -1,0 +1,103 @@
+{
+  "study": {
+    "id": "W7140508646",
+    "title": "Assessment of Flood-Prone Areas in the Lacramarca River Basin in the Santa Clemencia and Pampadura Region, Peru, Under Climate Change Effects",
+    "year": 2026,
+    "kind": "article",
+    "source": "Hydrology",
+    "authors": [
+      {
+        "name": "Giovene Pérez Campomanes",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      },
+      {
+        "name": "Karla Karina Romero-Valdez",
+        "institutions": [
+          "Universidad Autónoma de Sinaloa"
+        ]
+      },
+      {
+        "name": "Victor Manuel Martínez García",
+        "institutions": [
+          "Universidad Autónoma de Sinaloa"
+        ]
+      },
+      {
+        "name": "Carlos Cacciuttolo",
+        "institutions": [
+          "University of Castilla-La Mancha"
+        ]
+      },
+      {
+        "name": "Jesús Manuel Bernal-Camacho",
+        "institutions": [
+          "Universidad Autónoma de Sinaloa"
+        ]
+      },
+      {
+        "name": "Carlos Carbajal",
+        "institutions": [
+          "Instituto Nacional de Innovación Agraria"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.3390/hydrology13040103",
+    "url": "https://doi.org/10.3390/hydrology13040103",
+    "open_url": "https://www.mdpi.com/2306-5338/13/4/103/pdf?version=1774517005"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si se cumple la proyección a 2050, el área inundable entre Santa Clemencia y Pampadura podría casi duplicarse.",
+      "explanation": "Los investigadores compararon simulaciones históricas y proyectadas para crecidas de 100 y 140 años. Esto señala una mayor exposición de terrenos agrícolas y poblados cercanos al río.",
+      "quote": "These results indicate that the variation in flood-prone areas, when comparing the two evaluated scenarios, shows increases of 62.42% and 87.79%, respectively",
+      "figure": {
+        "value": "87,79 %",
+        "meaning": "Aumento del área inundable a 140 años"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "agricultura"
+      ],
+      "place": "río Lacramarca, entre Santa Clemencia y Pampadura",
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "En Pampadura, las crecidas extremas simuladas desbordarían la defensa del río y anegarían sobre todo las zonas arroceras.",
+      "explanation": "El modelo calculó el nivel del agua para crecidas con períodos de 100 y 140 años. El desborde amenaza directamente a la agricultura que está junto al río.",
+      "quote": "Regarding the estimation of water levels for return periods of 100 and 140 years, the simulation shows that the discharge will overtop the riverbank protection structure, resulting in flooding of agricultural areas, primarily affecting rice production (Figure 12).",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura",
+        "agua"
+      ],
+      "place": "Pampadura",
+      "period": "100–140 años",
+      "interest": 4
+    }
+  ],
+  "limits": "La cuenca tiene pocos registros hidrometeorológicos propios y el modelo se calibró con datos de una estación de otra cuenca. Tampoco se incluyeron los aportes del canal Carlos Leight, considerados poco influyentes por el Ministerio de Agricultura."
+}

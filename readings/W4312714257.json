@@ -1,0 +1,109 @@
+{
+  "study": {
+    "id": "W4312714257",
+    "title": "Passive Comfort Strategies for Typical Peruvian Meso-Andean Houses",
+    "year": 2021,
+    "kind": "conference-paper",
+    "source": "IOP Conference Series: Earth and Environmental Science",
+    "authors": [
+      {
+        "name": "David Resano Resano",
+        "institutions": [
+          "Universidad de Piura"
+        ]
+      },
+      {
+        "name": "Rodolfo Rodríguez",
+        "institutions": [
+          "Universidad de Piura"
+        ]
+      },
+      {
+        "name": "Oscar Guillen",
+        "institutions": [
+          "Universidad de Piura"
+        ]
+      }
+    ],
+    "citations": 6,
+    "doi": "10.1088/1755-1315/943/1/012029",
+    "url": "https://doi.org/10.1088/1755-1315/943/1/012029",
+    "open_url": "https://iopscience.iop.org/article/10.1088/1755-1315/943/1/012029/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En una casa de Alto de Poclús, la temperatura mínima interior sigue a la de afuera, con apenas 3 °C de diferencia.",
+      "explanation": "Midieron las temperaturas dentro y fuera de una vivienda durante febrero de 2021. La envolvente protege poco frente al frío nocturno.",
+      "quote": "The minimum inside temperature curve is almost parallel to the outside, with a difference of 3ºC.",
+      "figure": {
+        "value": "3 °C",
+        "meaning": "Diferencia entre temperaturas mínimas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "Alto de Poclús",
+      "period": "febrero de 2021",
+      "interest": 3
+    },
+    {
+      "message": "En Cuzco, el clima queda dentro de la zona de confort térmico apenas 2,6 % del tiempo del año.",
+      "explanation": "Analizaron las condiciones climáticas de Cuzco durante todo el año y las compararon con una zona de confort. Esto indica que el frío exige soluciones de calefacción o diseño pasivo casi siempre.",
+      "quote": "The indoor comfort climate chart for Cuzco (according to the ASHRAE 2005 technical standard [6]) shows that the comfort zone is only 2.6% of the time (Figure 7).",
+      "figure": {
+        "value": "2,6 %",
+        "meaning": "Tiempo dentro de la zona confortable"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "Cuzco",
+      "period": "2021",
+      "interest": 4
+    },
+    {
+      "message": "En Cuzco, captar el sol podría dar confort dentro de las casas durante 40,5 % del año; guardar el calor ampliaría ese periodo.",
+      "explanation": "El clima de Cuzco sirvió para estimar cuánto podría mejorar el confort en las viviendas al captar radiación solar y conservar el calor. Son estimaciones, no resultados de una intervención en las casas.",
+      "quote": "This would lead to achieving adequate inner during 40.5% (9) of a year time, which could be increased 11.9% taking advantage of the thermal inertia effect (11).",
+      "figure": {
+        "value": "40,5 %",
+        "meaning": "Año con confort usando calor solar"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Cuzco",
+      "period": "2021",
+      "interest": 4
+    }
+  ],
+  "limits": "El monitoreo interior se hizo en una sola vivienda de Alto de Poclús y durante febrero de 2021. Las estrategias se proponen principalmente a partir del clima de Cuzco y no demuestran que funcionen igual en todas las casas mesoandinas."
+}

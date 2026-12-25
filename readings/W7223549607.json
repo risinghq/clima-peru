@@ -1,0 +1,136 @@
+{
+  "study": {
+    "id": "W7223549607",
+    "title": "Geothermal Energy as Firm Power for Copper Mining in Southern Peru: A Probabilistic Techno-Economic and Multi-Criteria Assessment",
+    "year": 2026,
+    "kind": "article",
+    "source": "Applied Sciences",
+    "authors": [
+      {
+        "name": "Edgard Gonzáles",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Steve Gonzales",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/app162311821",
+    "url": "https://doi.org/10.3390/app162311821",
+    "open_url": "https://www.mdpi.com/2076-3417/16/23/11821/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En 2040, la geotermia podría cubrir la nueva demanda minera prevista en el sur en tres de cada cuatro escenarios de capacidad.",
+      "explanation": "Se simularon ocho campos geotérmicos y el crecimiento de la demanda minera hasta 2040. La capacidad instalada no garantiza suministro continuo y todavía haría falta respaldo de la red.",
+      "quote": "Installable capacity is zero before 2033 and reaches a median of 673 MW in 2040, covering base-case demand with 76% probability (56–62% with schedule delays).",
+      "figure": {
+        "value": "76 %",
+        "meaning": "probabilidad de cubrir toda la demanda"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "energia",
+        "riesgos"
+      ],
+      "place": "corredor minero Arequipa–Moquegua–Tacna",
+      "period": "2026–2040",
+      "interest": 3
+    },
+    {
+      "message": "En el sur del Perú, la geotermia cubriría continuamente la nueva demanda minera en 14% de los casos si coinciden cortes y menor producción.",
+      "explanation": "El cálculo incorporó cortes relacionados entre plantas y una menor producción de los reservorios. La seguridad del suministro sería menor de lo que aparenta la capacidad instalada.",
+      "quote": "With firm capacity at 99% hourly reliability, this probability falls to 42%, and to 14% with correlated outages and reduced reservoir productivity.",
+      "figure": {
+        "value": "14 %",
+        "meaning": "probabilidad bajo fallas y menor producción"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "energia",
+        "riesgos"
+      ],
+      "place": "corredor minero Arequipa–Moquegua–Tacna",
+      "period": "hacia 2040",
+      "interest": 3
+    },
+    {
+      "message": "Para las minas del sur peruano, un campo geotérmico sería más barato que el sol y el viento con almacenamiento en 81% de los casos.",
+      "explanation": "Se compararon los costos de una planta geotérmica conectada a las minas con varias alternativas de suministro continuo. Su costo sería mayor que el del gas y el de la red, y depende de los supuestos de inversión y operación.",
+      "quote": "The median LCOE of the reference field, 105 USD/MWh, is lower than diesel backup and, in 81% of cases, than solar–wind with storage, but higher than natural gas and the grid.",
+      "figure": {
+        "value": "81 %",
+        "meaning": "casos más baratos que solar y viento"
+      },
+      "kind": "solucion",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "corredor minero Arequipa–Moquegua–Tacna",
+      "period": "desde 2033",
+      "interest": 3
+    },
+    {
+      "message": "Para las minas del sur peruano, un campo geotérmico sería más barato que el sol y el viento con almacenamiento en 81% de los casos.",
+      "explanation": "Se compararon los costos de una planta geotérmica conectada a las minas con varias alternativas de suministro continuo. Su costo sería mayor que el del gas y el de la red, y depende de los supuestos de inversión y operación.",
+      "quote": "The median LCOE of the reference field, 105 USD/MWh, is lower than diesel backup and, in 81% of cases, than solar–wind with storage, but higher than natural gas and the grid.",
+      "figure": {
+        "value": "81 %",
+        "meaning": "casos más baratos que solar y viento"
+      },
+      "kind": "solucion",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "corredor minero Arequipa–Moquegua–Tacna",
+      "period": "desde 2033",
+      "interest": 3
+    }
+  ],
+  "limits": "Las probabilidades dependen de supuestos sobre exploración, retrasos, demanda y fallas, porque los campos aún no tienen perforación profunda confirmatoria. La comparación de costos vale para minas cercanas y desde 2033; no incluye el costo del gasoducto."
+}

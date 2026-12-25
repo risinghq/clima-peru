@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "W7221510714",
+    "title": "Moisture Sources and Convective Processes Driving Extreme Rainfall in Arequipa, Peru, on 19 and 22 February 2026",
+    "year": 2026,
+    "kind": "article",
+    "source": "Earth",
+    "authors": [
+      {
+        "name": "Edgard Gonzáles",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      },
+      {
+        "name": "Steve Gonzales",
+        "institutions": [
+          "Universidad Nacional de San Agustín de Arequipa"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/earth7060181",
+    "url": "https://doi.org/10.3390/earth7060181",
+    "open_url": "https://www.mdpi.com/2673-4834/7/6/181/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "El 22 de febrero, las tormentas sobre Arequipa tuvieron nubes más frías y extensas, señal de una convección más desarrollada.",
+      "explanation": "Compararon imágenes satelitales de las nubes y la hora de mayor lluvia en ambos episodios. La segunda tormenta alcanzó mayor desarrollo vertical durante la tarde.",
+      "quote": "Convection on 22 February consequently reached colder and more extensive cloud tops (−74.2 vs. −55.2 °C), with the whole window below −40 °C in three consecutive hourly scenes.",
+      "figure": {
+        "value": "−74,2 °C",
+        "meaning": "temperatura mínima de las nubes"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "ladera sur del volcán Chachani",
+      "period": "19 y 22 de febrero de 2026",
+      "interest": 2
+    },
+    {
+      "message": "En la cuenca del Chullo, cerca de Arequipa, llovió más en los siete días previos al 22 de febrero que antes de la otra tormenta.",
+      "explanation": "Tres estimaciones de lluvia coincidieron en que la acumulación durante los siete días previos fue mayor antes de la tormenta del 22 de febrero.",
+      "quote": "In sat, this accumulation increases from 102.47 to 199.97 mm between the two episodes; in rnl, from 144.73 to 170.21 mm; and in IMERG Late, from 27.24 to 66.75 mm.",
+      "figure": {
+        "value": "199,97 mm",
+        "meaning": "lluvia acumulada en siete días"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del canal Chullo",
+      "period": "febrero de 2026",
+      "interest": 3
+    }
+  ],
+  "limits": "La lluvia del día exacto cambia según el producto y las estaciones están fuera de la cuenca. El estudio no midió directamente la humedad del suelo, el caudal ni el volumen de los lahares."
+}

@@ -1,0 +1,134 @@
+{
+  "study": {
+    "id": "W4386493564",
+    "title": "El Niño–Southern Oscillation (ENSO)-driven hypersedimentation in the Poechos Reservoir, northern Peru",
+    "year": 2023,
+    "kind": "article",
+    "source": "Hydrology and earth system sciences",
+    "authors": [
+      {
+        "name": "Anthony Foucher",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université de Versailles Saint-Quentin-en-Yvelines",
+          "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+          "Université Paris-Saclay",
+          "Laboratoire des Sciences du Climat et de l'Environnement"
+        ]
+      },
+      {
+        "name": "Sergio Morera",
+        "institutions": [
+          "Instituto Geofísico del Perú",
+          "Universidad Nacional Autónoma de Huanta",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Michael Sanchez",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Jhon Orrillo",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Olivier Evrard",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université de Versailles Saint-Quentin-en-Yvelines",
+          "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+          "Université Paris-Saclay",
+          "Laboratoire des Sciences du Climat et de l'Environnement"
+        ]
+      }
+    ],
+    "citations": 15,
+    "doi": "10.5194/hess-27-3191-2023",
+    "url": "https://doi.org/10.5194/hess-27-3191-2023",
+    "open_url": "https://hess.copernicus.org/articles/27/3191/2023/hess-27-3191-2023.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "El reservorio de Poechos perdió casi tres quintas partes de su capacidad útil entre 1976 y 2017, poniendo en riesgo el agua para la agricultura local.",
+      "explanation": "Una comparación de mediciones del fondo del reservorio calculó cuánto espacio ocupó el sedimento desde su construcción. Esto reduce el agua que Poechos puede almacenar para la población y el riego.",
+      "quote": "A bathymetric study showed that the storage loss in the active volume of the reservoir between 1976 and 1998 was 37.9 %, and between 1976 and 2017 the storage loss reached 58.4 % (Marin, 2020).",
+      "figure": {
+        "value": "58,4 %",
+        "meaning": "capacidad perdida del reservorio"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "reservorio de Poechos",
+      "period": "1976–2017",
+      "interest": 4
+    },
+    {
+      "message": "En una muestra del fondo de Poechos, el sedimento se acumuló 140 % más rápido entre 1997 y 2019 que en el periodo anterior.",
+      "explanation": "Los investigadores fecharon una muestra de sedimentos del reservorio y compararon la acumulación antes y después de 1997. El cambio indica una acumulación mucho más veloz en las últimas décadas observadas.",
+      "quote": "An average SR of 5.7 cm yr−1(SD 2.5 cm yr−1) was observed for the 1978–1996 period, whereas a higher mean SR of 13.7 cm yr−1 (SD 9 cm yr−1) was found between 1997 and 2019, corresponding to a 140 % increase after 1997.",
+      "figure": {
+        "value": "140 %",
+        "meaning": "aumento de la acumulación de sedimentos"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "reservorio de Poechos",
+      "period": "1978–2019",
+      "interest": 3
+    },
+    {
+      "message": "Durante el Niño costero de 2016–2017, cerca de nueve décimas partes del sedimento de Poechos provinieron del bosque seco de las tierras bajas.",
+      "explanation": "El equipo comparó las huellas químicas del sedimento con muestras de suelos de dos zonas de la cuenca. El resultado señala al bosque seco como la principal fuente de tierra arrastrada durante ese evento.",
+      "quote": "The contribution of the dry-forest sources during the EENEs 1982–1983 and 1997–1998 and the CENE 2016–2017 reached 94 % (SD 4 %), 65 % (SD 25 %) and 90 % (SD 9 %), respectively.",
+      "figure": {
+        "value": "90 %",
+        "meaning": "sedimento proveniente del bosque seco"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "el-nino",
+        "bosques",
+        "riesgos"
+      ],
+      "place": "reservorio de Poechos",
+      "period": "2016–2017",
+      "interest": 3
+    }
+  ],
+  "limits": "La edad del núcleo se calculó comparando sus capas con un indicador de El Niño, porque los métodos radiactivos no permitieron validarla. El estudio no separa con precisión cuánto del aumento de sedimentos se debe al clima y cuánto a los cambios de uso del suelo."
+}

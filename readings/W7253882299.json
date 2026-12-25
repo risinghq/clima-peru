@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "W7253882299",
+    "title": "Spatial Conservation Prioritization of High Andean Wetlands Using Multitemporal Remote Sensing, Fuzzy Membership and Best–Worst Method",
+    "year": 2026,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Jhonsy O. Silva-López",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Luis Ángel Ruiz",
+        "institutions": [
+          "Universitat Politècnica de València",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Efraín Y. Turpo Cayo",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Niltón B. Rojas Briceño",
+        "institutions": [
+          "Universidad Nacional de Moquegua"
+        ]
+      },
+      {
+        "name": "Lía Ramos-Fernández",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/rs18244413",
+    "url": "https://doi.org/10.3390/rs18244413",
+    "open_url": "https://www.mdpi.com/2072-4292/18/24/4413/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca alta del Utcubamba, el mapa señaló 17,8 km² como posibles bofedales prioritarios; 85 % está fuera de áreas de conservación.",
+      "explanation": "Con un enfoque preventivo, el mapa identificó esas zonas como prioritarias para conservarlas. Una muestra independiente encontró que solo cerca de una cuarta parte de los puntos señalados como bofedales en las zonas prioritarias más estables eran realmente humedales, por lo que necesitan verificación en campo.",
+      "quote": "Under the preventive orientation, the high and very high classes held 17.8 km2 of mapped wetland, 85% of it outside conservation areas, and the urgency orientation selected a largely different set of threatened wetlands.",
+      "figure": {
+        "value": "17,8 km²",
+        "meaning": "bofedales en prioridad alta o muy alta"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "cuenca alta del río Utcubamba",
+      "period": "2017–2025",
+      "interest": 3
+    },
+    {
+      "message": "En zonas prioritarias de la cuenca alta del Utcubamba, solo 27 % de los puntos marcados como humedales lo eran en una muestra independiente.",
+      "explanation": "Una muestra independiente comparó el mapa con la cobertura observada en las zonas que mantuvieron su prioridad en distintos escenarios. Esas zonas sirven para comenzar la verificación en campo, no para protegerlas automáticamente.",
+      "quote": "In the second sample, user’s accuracy was 27% in these cells against 68% in the lower classes, and pixels mapped as wetland in error lay where modelled livestock density was lower, which the preventive index rewards.",
+      "figure": {
+        "value": "27 %",
+        "meaning": "aciertos del mapa en celdas prioritarias"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca alta del río Utcubamba",
+      "period": "2017–2025",
+      "interest": 3
+    }
+  ],
+  "limits": "El índice solo ordena los humedales detectados por el mapa y no confirma cuáles deben protegerse. Los autores señalan que hace falta verificación en campo antes de tomar decisiones por sitio o aplicarlo en otras cuencas."
+}

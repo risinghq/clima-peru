@@ -1,0 +1,127 @@
+{
+  "study": {
+    "id": "W7214635909",
+    "title": "AquaCrop–DNDC Modeling of Rice Yield and Greenhouse Gas Emissions Under Alternate Wetting–Drying and Climate Change in Coastal Peru",
+    "year": 2026,
+    "kind": "article",
+    "source": "Agronomy",
+    "authors": [
+      {
+        "name": "Alexander Tapia-Nicodemus",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Julio-Alexander López-García",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Melanie Beatriz Espada-Angeles",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "José Huanuqueño-Murillo",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Lisveth V. Flores del Pino",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Javier Quille-Mamani",
+        "institutions": [
+          "Universitat Politècnica de València"
+        ]
+      },
+      {
+        "name": "David Junior Quispe-Tito",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Lena Cruz-Villacorta",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Lía Ramos-Fernández",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.3390/agronomy16191895",
+    "url": "https://doi.org/10.3390/agronomy16191895",
+    "open_url": "https://doi.org/10.3390/agronomy16191895"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la costa peruana, alternar riego y secado ahorró 27,5 % del agua y redujo 76 % el potencial de calentamiento de las emisiones, con 7,9 % menos arroz.",
+      "explanation": "En 2023, alternar riego y secado en arroz de la costa peruana ahorró 27,5 % del agua de riego y redujo 76 % el potencial de calentamiento de las emisiones, pero produjo 7,9 % menos arroz.",
+      "quote": "AWD20 saved 27.5% of the irrigation water for 7.9% less grain (+27% water productivity) and cut the global warming potential by 76% as measured in 2023",
+      "figure": {
+        "value": "27,5 %",
+        "meaning": "agua de riego ahorrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [],
+      "place": "costa árida del Perú",
+      "period": "2023",
+      "interest": 4
+    },
+    {
+      "message": "Si el dióxido de carbono sigue aumentando, el arroz de la costa peruana podría mantener su rendimiento hasta 2100.",
+      "explanation": "El modelo proyectó el rendimiento del arroz bajo tres futuros climáticos hasta 2100. Ese resultado depende de cómo el modelo representa el efecto del dióxido de carbono en el cultivo.",
+      "quote": "Carbon fertilization sustained the yield to 2100 in every scenario; the late-century downturn under SSP5-8.5 proved specific to the CO2 formulation of the crop model",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [],
+      "place": "costa árida del Perú",
+      "period": "hacia 2100",
+      "interest": 3
+    },
+    {
+      "message": "En la costa peruana, alternar riego y secado y ajustar la siembra podría elevar 14 % la cosecha de arroz y conservar 86 % del beneficio climático.",
+      "explanation": "En simulaciones para la costa peruana, alternar riego y secado y ajustar la fecha de siembra elevó 14 % la cosecha de arroz y conservó 86 % de la reducción del potencial de calentamiento de las emisiones.",
+      "quote": "pairing AWD20 with a rescheduled planting window increased the yield by 14% and preserved 86% of the mitigation",
+      "figure": {
+        "value": "14 %",
+        "meaning": "aumento del rendimiento"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [],
+      "place": "costa árida del Perú",
+      "period": "hacia 2100",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones dependen de una sola serie climática corregida y de cómo el modelo representa el efecto del dióxido de carbono. El acoplamiento transmite las emisiones solo como un total estacional, por lo que no permite asegurar su evolución dentro de la campaña."
+}

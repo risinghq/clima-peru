@@ -1,0 +1,125 @@
+{
+  "study": {
+    "id": "W4384526082",
+    "title": "Possible link between temperatures in the seashore and open ocean waters of Peru identified by using new seashore water data",
+    "year": 2023,
+    "kind": "article",
+    "source": "Progress in Earth and Planetary Science",
+    "authors": [
+      {
+        "name": "Shuhei Masuda",
+        "institutions": [
+          "Japan Agency for Marine-Earth Science and Technology"
+        ]
+      },
+      {
+        "name": "Masato Kobayashi",
+        "institutions": [
+          "Yokohama College of Commerce"
+        ]
+      },
+      {
+        "name": "Luis Alfredo Icochea Salas",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Gandy Maria Rosales Quintana",
+        "institutions": [
+          "Tokyo University of Marine Science and Technology",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 12,
+    "doi": "10.1186/s40645-023-00571-1",
+    "url": "https://doi.org/10.1186/s40645-023-00571-1",
+    "open_url": "https://link.springer.com/content/pdf/10.1186/s40645-023-00571-1.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En cinco de seis puntos de la costa peruana, los cambios mensuales de temperatura siguieron de cerca los del océano abierto.",
+      "explanation": "Compararon registros costeros tomados entre 2017 y 2020 con datos del océano abierto. En cinco puntos, las variaciones estuvieron estrechamente relacionadas.",
+      "quote": "High significant correlation coefficient is obtained for 5 out of 6 locations, that ranged from 0.80 to 0.92 (< 99% confidence level).",
+      "figure": {
+        "value": "5 de 6 puntos",
+        "meaning": "puntos con cambios relacionados"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "piura",
+        "la-libertad",
+        "callao"
+      ],
+      "topics": [
+        "oceano",
+        "el-nino",
+        "tiempo"
+      ],
+      "place": "costa peruana",
+      "period": "2017–2020",
+      "interest": 3
+    },
+    {
+      "message": "En la costa peruana, los cambios de temperatura del agua llegaron al sur cerca de un mes después que al norte.",
+      "explanation": "Entre 2017 y 2020, los registros costeros mostraron una demora entre el norte y el sur, posiblemente asociada al avance de ondas marinas.",
+      "quote": "The surface water temperature anomalies at the southern coast lags about one month behind those at the northern coast.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "piura",
+        "la-libertad",
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "oceano",
+        "el-nino",
+        "tiempo"
+      ],
+      "place": "costa peruana",
+      "period": "2017–2020",
+      "interest": 3
+    },
+    {
+      "message": "En la costa norte del Perú, el agua mostró variaciones de temperatura de 80 y 120 días que no se distinguieron claramente al sur.",
+      "explanation": "Analizaron los cambios diarios de temperatura registrados en seis puntos de la costa. Las variaciones de esos periodos se distinguieron con claridad solo en el norte.",
+      "quote": "On shorter timescales, the logger-derived temperature changes show spectral peaks at 80 and 120 days north of 5°S, suggesting the coastal monitoring can capture the sub-seasonal dynamical aspects of equatorial Kelvin waves.",
+      "figure": {
+        "value": "80 y 120 días",
+        "meaning": "periodos de variación del agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "piura",
+        "la-libertad"
+      ],
+      "topics": [
+        "oceano",
+        "el-nino",
+        "tiempo"
+      ],
+      "place": "costa norte del Perú",
+      "period": "2017–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El periodo observado fue corto, de solo tres años, y predominó la fase fría de El Niño, por lo que los resultados no se pueden generalizar a todas las condiciones. La coincidencia entre temperatura y pesca no demuestra una relación de causa y efecto."
+}

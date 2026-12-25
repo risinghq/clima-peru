@@ -1,0 +1,149 @@
+{
+  "study": {
+    "id": "W4416999059",
+    "title": "Surface Heat Island and Its Link to Urban Morphology: Multitemporal Analysis with Landsat Images in an Andean City in Peru",
+    "year": 2025,
+    "kind": "article",
+    "source": "Urban Science",
+    "authors": [
+      {
+        "name": "José De-La-Cruz",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Walter Mario Solano Reynoso",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Wilmer Moncada",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Renato Soca Flores",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Carlos Carrasco-Badajoz",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Carolina Rayme-Chalco",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Hemerson Lizarbe Alarcón",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Edward León-Palacios",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Diego Omar Tenorio-Huarancca",
+        "institutions": [
+          "Universidad Nacional de San Cristóbal de Huamanga"
+        ]
+      },
+      {
+        "name": "Jorge Armando Gómez Lozano",
+        "institutions": [
+          "Universidad Nacional Autónoma de Huanta"
+        ]
+      }
+    ],
+    "citations": 3,
+    "doi": "10.3390/urbansci9120507",
+    "url": "https://doi.org/10.3390/urbansci9120507",
+    "open_url": "https://doi.org/10.3390/urbansci9120507"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Ayacucho, la superficie urbana fue en promedio 5,82 °C más caliente que la rural durante la noche.",
+      "explanation": "Las imágenes tomadas entre 1986 y 2016 muestran una diferencia promedio de 5,82 °C entre la superficie urbana y la rural durante la noche.",
+      "quote": "This change is characterized by the appearance of persistent thermal hotspots, with a temperature difference between urban and rural areas reaching an average of 4.31 ◦C (during the day) and 5.82 ◦C (during the night), a trend strongly correlated with the increase in impervious surfaces and loss of vegetation.",
+      "figure": {
+        "value": "5,82 °C",
+        "meaning": "Diferencia nocturna entre ciudad y campo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "ciudades",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "ciudad de Ayacucho",
+      "period": "1986–2016",
+      "interest": 4
+    },
+    {
+      "message": "En las zonas más densas e irregulares de Ayacucho, la superficie llegó a estar 3,53 °C más caliente durante la noche que en las menos densas.",
+      "explanation": "Las zonas de Ayacucho con alta densidad de edificios y trazado irregular tuvieron temperaturas mínimas nocturnas de superficie hasta 3,53 °C mayores que las zonas menos densas.",
+      "quote": "It was demonstrated that urban morphology plays a decisive role as the main determinant of thermal variation, with districts characterized by high building density, irregular layout, and low sky visibility factor presenting significantly higher LST, with minimum nighttime temperatures up to 3.53 ◦C warmer than less dense areas.",
+      "figure": {
+        "value": "3,53 °C",
+        "meaning": "Diferencia de temperatura mínima nocturna"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "ciudades",
+        "riesgos"
+      ],
+      "place": "ciudad de Ayacucho",
+      "period": "1986–2016",
+      "interest": 3
+    },
+    {
+      "message": "En Ayacucho, la pérdida de vegetación y el sellado del suelo coincidieron con más calor en la superficie entre 1986 y 2016.",
+      "explanation": "Entre 1986 y 2016, las zonas con menos vegetación tendieron a tener temperaturas de superficie más altas. La pérdida de áreas verdes y la expansión urbana coincidieron con un aumento del calor.",
+      "quote": "The strong negative correlation between LST and vegetation indices (SAVI, MNDWI) in the period 1986 to 2016 confirms that the reduction in vegetation cover and soil sealing associated with urban growth contributes directly to the increase in LST.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "ciudades",
+        "riesgos"
+      ],
+      "place": "ciudad de Ayacucho",
+      "period": "1986–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "Las imágenes de 30 metros no permiten ver diferencias de calor en patios individuales ni calles angostas. La topografía andina y la falta de datos sobre contaminación del aire también pueden afectar las estimaciones."
+}

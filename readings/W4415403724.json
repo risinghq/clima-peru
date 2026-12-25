@@ -1,0 +1,143 @@
+{
+  "study": {
+    "id": "W4415403724",
+    "title": "Modeling the impacts of climate trends and lake formation on the retreat of a tropical Andean glacier (1962–2020)",
+    "year": 2025,
+    "kind": "article",
+    "source": "The Cryosphere",
+    "authors": [
+      {
+        "name": "Tal Y. Shutkin",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Bryan Greenwood Mark",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Nathan D. Stansell",
+        "institutions": [
+          "Northern Illinois University"
+        ]
+      },
+      {
+        "name": "Rolando Cruz Encarnación",
+        "institutions": []
+      },
+      {
+        "name": "Henry H. Brecher",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Zhengyu Liu",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Bidhyananda Yadav",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Forrest Schoessow",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      }
+    ],
+    "citations": 4,
+    "doi": "10.5194/tc-19-4835-2025",
+    "url": "https://doi.org/10.5194/tc-19-4835-2025",
+    "open_url": "https://tc.copernicus.org/articles/19/4835/2025/tc-19-4835-2025.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En el glaciar Queshque, en la Cordillera Blanca, el hielo habría perdido 26 % de su volumen entre 2008 y 2020.",
+      "explanation": "Los autores simularon el volumen usando las condiciones mensuales de temperatura y lluvia de esos años. La pérdida resume el retroceso reciente del glaciar.",
+      "quote": "Forced by the real-time monthly conditions recorded over the study period in the PISCO dataset, the ensemble mean glacier volume reduces by 26 ± 6 % between 2008 and 2020.",
+      "figure": {
+        "value": "26 %",
+        "meaning": "pérdida de volumen del glaciar"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "tiempo"
+      ],
+      "place": "glaciar Queshque, Cordillera Blanca",
+      "period": "2008–2020",
+      "interest": 4
+    },
+    {
+      "message": "En Queshque, las simulaciones indican que el lago aumentó la pérdida de hielo y redujo las diferencias entre los resultados.",
+      "explanation": "Las simulaciones compararon la pérdida de hielo con y sin desprendimiento hacia el lago. El lago añadió una presión propia al clima y redujo las diferencias entre los resultados posibles.",
+      "quote": "This caused ice acceleration at the glacier front, an average mass loss increase of 4 %, and a significant narrowing of the model ensemble mass loss spread.",
+      "figure": {
+        "value": "4 %",
+        "meaning": "aumento promedio de pérdida de hielo"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "glaciar Queshque, Cordillera Blanca",
+      "period": "2010–2020",
+      "interest": 3
+    },
+    {
+      "message": "En Queshque, la temperatura subió unos 0,15 °C por década entre 1962 y 2020, junto con un descenso del balance de masa del glaciar.",
+      "explanation": "Los autores reconstruyeron la temperatura anual y la compararon con el balance de hielo del glaciar. El calentamiento fue más constante durante la época seca.",
+      "quote": "Over the course of the mass balance simulation period (1962–2020), mean annual temperature (MAT) rose by approximately 0.15 °C per decade based on a simple linear regression, with dry-season temperatures rising faster and more consistently than during the wet-season (Fig. S12a).",
+      "figure": {
+        "value": "0,15 °C por década",
+        "meaning": "aumento de la temperatura anual"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo",
+        "glaciares"
+      ],
+      "place": "glaciar Queshque, Cordillera Blanca",
+      "period": "1962–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El trabajo estudia un solo glaciar, por lo que no permite afirmar que los mismos cambios ocurran igual en toda la Cordillera Blanca o el Perú. Los autores también advierten que el modelo puede sobreestimar la profundidad del lago y el desprendimiento de hielo."
+}

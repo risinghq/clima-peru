@@ -1,0 +1,117 @@
+{
+  "study": {
+    "id": "W4297224639",
+    "title": "Reliably mapping low-intensity forest disturbance using satellite radar data",
+    "year": 2022,
+    "kind": "article",
+    "source": "Frontiers in Forests and Global Change",
+    "authors": [
+      {
+        "name": "Chiara Aquino",
+        "institutions": [
+          "University of Edinburgh"
+        ]
+      },
+      {
+        "name": "Edward T. A. Mitchard",
+        "institutions": [
+          "University of Edinburgh"
+        ]
+      },
+      {
+        "name": "Iain M. McNicol",
+        "institutions": [
+          "University of Edinburgh"
+        ]
+      },
+      {
+        "name": "Harry Carstairs",
+        "institutions": [
+          "University of Edinburgh"
+        ]
+      },
+      {
+        "name": "Andrew Burt",
+        "institutions": [
+          "University College London"
+        ]
+      },
+      {
+        "name": "Beisit Luz Puma Vilca",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      },
+      {
+        "name": "Médard Obiang Ebanéga",
+        "institutions": [
+          "Omar Bongo University"
+        ]
+      },
+      {
+        "name": "Anaick Modinga Dikongo",
+        "institutions": []
+      },
+      {
+        "name": "Creck Dassi",
+        "institutions": []
+      },
+      {
+        "name": "Sylvia Mayta",
+        "institutions": []
+      },
+      {
+        "name": "Mario Tamayo",
+        "institutions": []
+      },
+      {
+        "name": "Pedro Grijalba",
+        "institutions": []
+      },
+      {
+        "name": "Fernando Pellon de Miranda",
+        "institutions": []
+      },
+      {
+        "name": "Mathias I. Disney",
+        "institutions": [
+          "National Centre for Earth Observation",
+          "University College London"
+        ]
+      }
+    ],
+    "citations": 34,
+    "doi": "10.3389/ffgc.2022.1018762",
+    "url": "https://doi.org/10.3389/ffgc.2022.1018762",
+    "open_url": "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2022.1018762/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En una zona de la Amazonía peruana, el radar detectó 504 hectáreas de alteración del bosque en 2020, frente a 348 de otro mapa.",
+      "explanation": "Los dos mapas estimaron áreas de alteración del bosque. La diferencia no demuestra por sí sola que el radar haya encontrado pérdidas que el otro mapa no detectó.",
+      "quote": "In Peru, where forest cut is more widespread, the GFW TCL map estimated a total disturbance area of 348 ha (0.9% of the total area) as compared to 504 ha (1.3% of the total area) from the CuSum-derived biomass map.",
+      "figure": {
+        "value": "504 ha",
+        "meaning": "pérdida de bosque detectada por radar"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques"
+      ],
+      "place": "Amazonía sudoriental del Perú",
+      "period": "2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El método no identifica por sí solo si la pérdida se debe a tala, agricultura, muerte natural de árboles u otra causa. Los mapas de pérdida de biomasa no fueron validados ampliamente en campo fuera de las zonas de prueba."
+}

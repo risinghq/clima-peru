@@ -1,0 +1,67 @@
+{
+  "study": {
+    "id": "W4388639178",
+    "title": "Constraining Flood Forecasting Uncertainties through Streamflow Data Assimilation in the Tropical Andes of Peru: Case of the Vilcanota River Basin",
+    "year": 2023,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "Harold Llauca",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología",
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Miguel Arestegui",
+        "institutions": [
+          "Practical Action",
+          "Practical Action"
+        ]
+      },
+      {
+        "name": "Waldo Sven Lavado-Casimiro",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú",
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 9,
+    "doi": "10.3390/w15223944",
+    "url": "https://doi.org/10.3390/w15223944",
+    "open_url": "https://www.mdpi.com/2073-4441/15/22/3944/pdf?version=1699867769"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca del Vilcanota, incorporar mediciones del río mejoró los pronósticos de caudal durante las primeras 6 a 8 horas.",
+      "explanation": "Con datos horarios del río de febrero y marzo de 2022, la mejora fue más clara al inicio del pronóstico.",
+      "quote": "The ensemble forecasting framework from 1 to 24 h proposed here shows that the updating of model states using EnKF and PF improves the accuracy of streamflow prediction at least during the first 6–8 h on average.",
+      "figure": {
+        "value": "6–8 horas",
+        "meaning": "periodo promedio de mejora del pronóstico"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "cuenca del río Vilcanota",
+      "period": "febrero–marzo de 2022",
+      "interest": 4
+    }
+  ],
+  "limits": "Los resultados se probaron solo en febrero y marzo de 2022 y en la estación de Pisac. Los autores señalan que todavía no se puede asegurar que funcionen igual en toda la diversidad de los Andes peruanos."
+}

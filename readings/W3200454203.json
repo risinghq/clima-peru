@@ -1,0 +1,145 @@
+{
+  "study": {
+    "id": "W3200454203",
+    "title": "Assessing the carbon capture potential of a reforestation project",
+    "year": 2021,
+    "kind": "article",
+    "source": "Scientific Reports",
+    "authors": [
+      {
+        "name": "David Lefebvre",
+        "institutions": [
+          "Cranfield University"
+        ]
+      },
+      {
+        "name": "Adrian G. Williams",
+        "institutions": [
+          "Cranfield University"
+        ]
+      },
+      {
+        "name": "Guy J. D. Kirk",
+        "institutions": [
+          "Cranfield University"
+        ]
+      },
+      {
+        "name": "Paul",
+        "institutions": [
+          "Cranfield University"
+        ]
+      },
+      {
+        "name": "Paul John Burgess",
+        "institutions": [
+          "Cranfield University"
+        ]
+      },
+      {
+        "name": "Jeroen Meersmans",
+        "institutions": [
+          "University of Liège",
+          "Gembloux Agro-Bio Tech"
+        ]
+      },
+      {
+        "name": "Miles R. Silman",
+        "institutions": [
+          "Wake Forest University"
+        ]
+      },
+      {
+        "name": "Francisco Román‐Dañobeytia",
+        "institutions": [
+          "Wake Forest University"
+        ]
+      },
+      {
+        "name": "Jhon Farfan",
+        "institutions": []
+      },
+      {
+        "name": "Pete Smith",
+        "institutions": [
+          "University of Aberdeen"
+        ]
+      }
+    ],
+    "citations": 103,
+    "doi": "10.1038/s41598-021-99395-6",
+    "url": "https://doi.org/10.1038/s41598-021-99395-6",
+    "open_url": "https://www.nature.com/articles/s41598-021-99395-6.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la Amazonía de Madre de Dios, un árbol reforestado tardaría 4,1 años en alcanzar la captura prometida.",
+      "explanation": "El modelo sumó el carbono de árboles, raíces y suelo en una parcela con 1 111 plantas por hectárea. Por eso, vender esa captura como inmediata adelanta el beneficio climático.",
+      "quote": "We calculate it would take 4.1 years after transplanting to capture 100 kg CO2 per tree planted in our case study plot (including all C pools—Fig. 7), which is a typical reforestation platform target.",
+      "figure": {
+        "value": "4,1 años",
+        "meaning": "Tiempo para alcanzar la captura prometida"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "energia"
+      ],
+      "place": "parcela reforestada de CINCIA en Madre de Dios",
+      "period": "2021",
+      "interest": 3
+    },
+    {
+      "message": "En Madre de Dios, una hectárea reforestada logró en su primer año un balance de captura de 1,87 toneladas de dióxido de carbono equivalente.",
+      "explanation": "Se contaron las emisiones de plantar y mantener la parcela, junto con el carbono retenido durante el primer año. El balance positivo dependió en gran medida del biocarbón hecho con cáscaras de castaña.",
+      "quote": "The LCA shows that using biochar as a reforestation amendment delivered a net capture of 1.87 ± 0.66 t CO2e ha−1 (0.51 ± 0.18 t C ha−1) within the first year after planting (Fig. 6), but the biochar opportunity was site specific.",
+      "figure": {
+        "value": "1,87 toneladas de CO₂e por hectárea",
+        "meaning": "Captura neta durante el primer año"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "energia"
+      ],
+      "place": "parcela reforestada de CINCIA en Madre de Dios",
+      "period": "primer año después de plantar",
+      "interest": 3
+    },
+    {
+      "message": "En la Amazonía peruana, prometer carbono por cada árbol puede inflar el total porque el bosque no sostiene indefinidamente todos los árboles plantados.",
+      "explanation": "El análisis relacionó la cantidad de plantas con el crecimiento y el espacio que puede sostener el bosque. Así, más árboles no significa automáticamente la misma captura por hectárea.",
+      "quote": "Nevertheless, no matter what the original planting density was, the maximum number of thriving individual trees per hectare is limited by environmental parameters54.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "bosques tropicales reforestados de la Amazonía peruana",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El cálculo de crecimiento representa un bosque tropical húmedo de baja altitud y no todos los proyectos de reforestación. No permite asegurar que la captura futura sea permanente, porque incendios, sequías, enfermedades, muerte o cosecha pueden reducirla."
+}

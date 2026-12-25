@@ -1,0 +1,107 @@
+{
+  "study": {
+    "id": "W7172350509",
+    "title": "Circular Recovery of Organic Waste from Mining Canteens for the Production of Biofertilizers: Life Cycle Assessment and Circularity Indicators in High-Andean Regions",
+    "year": 2026,
+    "kind": "article",
+    "source": "Fermentation",
+    "authors": [
+      {
+        "name": "Angel Benjamin Fernandez Canchos",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "José Antonio Reyes Rodríguez",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Ricardo Giancarlo Gamarra Condori",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Giovanni Martín Champin Luy",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Berlan Rodríguez Pérez",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Reinier Jiménez Borges",
+        "institutions": [
+          "Universidad de Cienfuegos"
+        ]
+      },
+      {
+        "name": "Yoisdel Castillo Álvarez",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.3390/fermentation12080362",
+    "url": "https://doi.org/10.3390/fermentation12080362",
+    "open_url": "https://www.mdpi.com/2311-5637/12/8/362/pdf?version=1785768457"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Hualgáyoc, el proceso solo podría reducir emisiones si el metano fugitivo se mantiene por debajo de 0,32 kg por tonelada.",
+      "explanation": "El cálculo comparó las emisiones del proceso con el fertilizante que dejaría de producirse, pero no midió directamente el metano. Por eso, el beneficio climático depende de confirmar que las fugas son muy pequeñas.",
+      "quote": "The avoided mineral fertilizer credit renders the system a potential net GHG benefit only as long as fugitive methane remains below a threshold equilibrium of 0.32 kg CH4 per ton.",
+      "figure": {
+        "value": "0,32 kg de metano por tonelada",
+        "meaning": "límite para mantener un beneficio climático"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "residuos"
+      ],
+      "place": "Hualgáyoc, Cajamarca",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "En la planta minera de Hualgáyoc, los envases de plástico y la electricidad pesan más que la fermentación en varios impactos ambientales.",
+      "explanation": "El análisis de los insumos encontró que los recipientes y la electricidad explican la mayor parte de varios daños ambientales. La fermentación biológica aporta muy poco en esas categorías.",
+      "quote": "Rather than a single category, five categories are shown as panels (a)–(e), which promotes to the main text the multi-category profile previously provided as Supplementary Material.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "energia",
+        "residuos"
+      ],
+      "place": "Hualgáyoc, Cajamarca",
+      "period": "2024",
+      "interest": 2
+    }
+  ],
+  "limits": "El metano no se midió directamente, y la equivalencia del abono con fertilizante mineral se supuso en el mejor caso. La aplicación en el terreno y sus efectos completos quedaron fuera del análisis."
+}

@@ -1,0 +1,91 @@
+{
+  "study": {
+    "id": "W7164898128",
+    "title": "From Environmental Liabilities to Negative Carbon Assets: Life Cycle Assessment and Circular Valorization of Tbm Spoils in Mountain Tunnels — Global Lessons and Application to Andean Infrastructure in Peru",
+    "year": 2026,
+    "kind": "preprint",
+    "source": "Research Square",
+    "authors": [
+      {
+        "name": "Paul Ricardo Prudencio Galvez",
+        "institutions": [
+          "Universidad Autónoma del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.21203/rs.3.rs-10021596/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-10021596/v1",
+    "open_url": "https://www.researchsquare.com/article/rs-10021596/latest.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Olmos y Punta Olímpica, se reaprovecha menos de un tercio del material excavado y parte se desecha.",
+      "explanation": "La comparación de ambos túneles peruanos registró una reutilización menor al 30 %. Esto deja material útil fuera de la construcción y aumenta los residuos.",
+      "quote": "Peru Olmos Trasandino, Punta Olímpica ~5.0 <30% Partial disposal, no systematic valorization",
+      "figure": {
+        "value": "<30 %",
+        "meaning": "material excavado reutilizado"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash",
+        "lambayeque"
+      ],
+      "topics": [
+        "residuos",
+        "energia"
+      ],
+      "place": "túneles Olmos Trasandino y Punta Olímpica",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En túneles andinos, reutilizar escombros con cemento alternativo y biocarbón podría lograr un balance climático negativo.",
+      "explanation": "El cálculo comparó el vertido con una opción que reutiliza el material, cambia parte del cemento y añade 5 % de biocarbón. En el modelo, esa combinación compensa más emisiones de las que genera por tonelada.",
+      "quote": "Scenario 3, integrating TBM recycled aggregates with geopolymers (Portland cement substitution) and 5% biochar addition, achieves a carbon-negative footprint of −32.6 kg CO₂ eq. per tonne.",
+      "figure": {
+        "value": "−32,6 kg de CO₂ equivalente",
+        "meaning": "balance climático por tonelada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "residuos",
+        "energia"
+      ],
+      "place": "túneles andinos del Perú",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En escenarios para túneles andinos, la distancia de transporte pesa más en el balance climático de algunas opciones de reutilización.",
+      "explanation": "El análisis de sensibilidad comparó distintos recorridos y formas de reutilización. Para las opciones sin captura de carbono, transportar lejos puede cambiar decisivamente el resultado climático.",
+      "quote": "Sensitivity analysis reveals that transport distance is the dominant variable influencing net carbon balance for Scenarios 1 and 2, while materials substitution rates become dominant in Scenarios 3 and 4.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "energia",
+        "residuos"
+      ],
+      "place": "túneles andinos del Perú",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los cálculos usan datos genéricos de Europa, no mediciones específicas del Perú. La captura de carbono se basa en ensayos europeos y podría cambiar por la altura y la temperatura andinas."
+}

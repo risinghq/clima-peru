@@ -1,0 +1,139 @@
+{
+  "study": {
+    "id": "W7161952506",
+    "title": "Integrated Assessment of Photovoltaic Systems in Multi-Family Buildings as a Strategy for Climate Change Mitigation and Urban Energy Sustainability",
+    "year": 2026,
+    "kind": "article",
+    "source": "Resources",
+    "authors": [
+      {
+        "name": "Cesar Yahir Canales Barrientos",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Fredy Alberto Aliaga Yupanqui",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Yoisdel Castillo Álvarez",
+        "institutions": [
+          "Universidad Tecnológica del Perú"
+        ]
+      },
+      {
+        "name": "Reinier Jiménez Borges",
+        "institutions": [
+          "Universidad de Cienfuegos"
+        ]
+      },
+      {
+        "name": "Luis Angel Iturralde Carrera",
+        "institutions": [
+          "Autonomous University of Queretaro"
+        ]
+      },
+      {
+        "name": "Berlan Rodríguez Pérez",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "José Manuel Álvarez-Alvarado",
+        "institutions": [
+          "Autonomous University of Queretaro"
+        ]
+      },
+      {
+        "name": "Juvenal Rodríguez‐Reséndiz",
+        "institutions": [
+          "Autonomous University of Queretaro"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.3390/resources15050070",
+    "url": "https://doi.org/10.3390/resources15050070",
+    "open_url": "https://www.mdpi.com/2079-9276/15/5/70/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Si se instala el sistema propuesto en Chorrillos, los paneles cubrirían toda la demanda eléctrica del edificio durante el día.",
+      "explanation": "El cálculo comparó la demanda de 9:00 a 17:00 con la generación solar prevista para el edificio. La red tendría menos carga durante esas horas.",
+      "quote": "The daytime demand eligible for direct self-consumption was 13.184 kWh·day−1, rounded to 13.2 kWh·day−1. Consequently, the PV system fully covers the daytime load",
+      "figure": {
+        "value": "13,184 kWh/día",
+        "meaning": "Demanda eléctrica diurna cubierta"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Chorrillos, Lima",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Lima, el sistema solar podría recuperar su inversión en poco más de seis años bajo las condiciones financieras evaluadas.",
+      "explanation": "La evaluación financiera consideró la inversión, los ingresos y el costo de la electricidad del caso estudiado. El resultado sugiere viabilidad económica para ese edificio.",
+      "quote": "The economic indicators (NPV = USD 285 120; IRR = 19.8%; discounted payback = 6.10 years; B/C = 1.94; LCOE = 0.065 USD/kWh) confirm project feasibility",
+      "figure": {
+        "value": "6,10 años",
+        "meaning": "Tiempo para recuperar la inversión"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Chorrillos, Lima",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Chorrillos, la electricidad solar reduciría a casi la mitad el impacto climático frente a la red, aunque fabricar paneles genera otros daños.",
+      "explanation": "La comparación por cada unidad de electricidad incluyó todo el ciclo de vida de los paneles y la electricidad de la red peruana. El beneficio climático viene acompañado de mayores impactos en algunas categorías de contaminación.",
+      "quote": "The economic indicators (NPV = USD 285 120; IRR = 19.8%; discounted payback = 6.10 years; B/C = 1.94; LCOE = 0.065 USD/kWh) confirm project feasibility, while the environmental assessment indicates a 51% reduction in climate-related impacts despite trade-offs in toxicity categories associated with module manufacturing.",
+      "figure": {
+        "value": "51 %",
+        "meaning": "Reducción del impacto climático"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "energia",
+        "residuos"
+      ],
+      "place": "Chorrillos, Lima",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis representa un solo edificio y usa patrones promedio de consumo, sin captar cambios horarios ni el comportamiento de los usuarios. Tampoco incorpora explícitamente los efectos futuros del cambio climático ni los problemas locales de la red eléctrica."
+}

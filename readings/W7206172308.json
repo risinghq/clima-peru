@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "W7206172308",
+    "title": "Causal inference in conservation policy: Evaluating the effects of Protected Areas on deforestation and well-being in the Peruvian Amazon",
+    "year": 2026,
+    "kind": "article",
+    "source": "PLoS ONE",
+    "authors": [
+      {
+        "name": "Teresa L. Paredes Quiroz",
+        "institutions": [
+          "Universidad Antonio Ruiz de Montoya"
+        ]
+      },
+      {
+        "name": "Karen I. Eckhardt",
+        "institutions": [
+          "Universidad Antonio Ruiz de Montoya"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1371/journal.pone.0337468",
+    "url": "https://doi.org/10.1371/journal.pone.0337468",
+    "open_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0337468&type=printable"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la Amazonía peruana, las áreas protegidas redujeron la pérdida de bosque hasta 2,8 hectáreas por kilómetro cuadrado en el largo plazo.",
+      "explanation": "Se midió la pérdida de bosque entre 2001 y 2023 cerca de los límites de áreas protegidas creadas antes de 2001. La protección acumulada sí contuvo la deforestación.",
+      "quote": "Results indicate that PAs significantly reduce long-term deforestation by 1.3 to 2.8 ha/km2, while BZs mitigate forest loss by 1.1 to 1.5 ha/km2.",
+      "figure": {
+        "value": "2,8 hectáreas por km²",
+        "meaning": "reducción máxima de pérdida de bosque"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2001–2023",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía peruana, las zonas de amortiguamiento junto a áreas de protección estricta se asocian con menores ingresos y gastos por persona.",
+      "explanation": "Se compararon ingresos y gastos por persona de hogares dentro y fuera de zonas de amortiguamiento entre 2007 y 2023. Las diferencias fueron más marcadas junto a áreas con reglas más estrictas.",
+      "quote": "The negative effect is more pronounced in BZs adjacent to indirect-use PAs, where monthly per capita income and expenditure fall by up to 1.2 and 0.6 times the poverty line, respectively, compared with 0.4 and 0.3 times the poverty line in BZs surrounding direct-use areas (Table 6).",
+      "figure": {
+        "value": "1,2 veces la línea de pobreza",
+        "meaning": "caída máxima del ingreso mensual por persona"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "sociedad"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2007–2023",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía peruana, las áreas protegidas creadas recientemente no frenaron claramente la deforestación durante sus primeros años.",
+      "explanation": "Se siguió la deforestación anual en áreas creadas entre 2006 y 2018 y se la comparó con zonas aún no protegidas. No apareció una reducción clara poco después de su creación.",
+      "quote": "For PAs, no statistically significant reductions in deforestation are observed across the event-time, event-calendar, or cohort estimators (Fig 4).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2006–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no mide bien el bienestar dentro de las áreas protegidas porque hay pocos hogares encuestados allí. Los resultados sobre áreas de conservación regional son exploratorios y no permiten conclusiones firmes."
+}

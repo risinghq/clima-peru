@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "W3093584854",
+    "title": "ENSO diversity driving low-frequency change in mesoscale activity off Peru and Chile",
+    "year": 2020,
+    "kind": "article",
+    "source": "Scientific Reports",
+    "authors": [
+      {
+        "name": "Carlos Conejero",
+        "institutions": [
+          "Laboratoire d’Études en Géophysique et Océanographie Spatiales"
+        ]
+      },
+      {
+        "name": "Boris Dewitte",
+        "institutions": [
+          "Universidad Católica del Norte",
+          "Laboratoire d’Études en Géophysique et Océanographie Spatiales"
+        ]
+      },
+      {
+        "name": "Veronique C. Garcon",
+        "institutions": [
+          "Laboratoire d’Études en Géophysique et Océanographie Spatiales"
+        ]
+      },
+      {
+        "name": "Joël Sudre",
+        "institutions": [
+          "Laboratoire d’Études en Géophysique et Océanographie Spatiales"
+        ]
+      },
+      {
+        "name": "Ivonne Montès",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      }
+    ],
+    "citations": 27,
+    "doi": "10.1038/s41598-020-74762-x",
+    "url": "https://doi.org/10.1038/s41598-020-74762-x",
+    "open_url": "https://www.nature.com/articles/s41598-020-74762-x.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Los grandes El Niño del Pacífico oriental se asocian con más actividad de remolinos frente a Perú y menos frente al centro de Chile.",
+      "explanation": "Analizaron 26 años de mediciones satelitales y simulaciones del mar frente a Perú y Chile. La actividad del mar cambia de forma opuesta a ambos lados, algo relevante para el transporte de calor y nutrientes.",
+      "quote": "We show that EKE tends to increase during strong Eastern Pacific (EP) El Niño events along the Peruvian coast up to northern Chile and decreases off central Chile",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa"
+      ],
+      "regions": [
+        "ancash",
+        "la-libertad",
+        "lambayeque",
+        "piura"
+      ],
+      "topics": [
+        "el-nino",
+        "oceano"
+      ],
+      "place": "costa de Perú y Chile",
+      "period": "1993–2018",
+      "interest": 4
+    },
+    {
+      "message": "Los grandes El Niño del Pacífico oriental dejaron una tendencia de menor actividad de remolinos frente a Perú y mayor frente al centro de Chile.",
+      "explanation": "El modelo extendió el análisis a cinco décadas y encontró que los episodios fuertes también modificaron la actividad del mar entre décadas. El resultado describe una tendencia regional, no un cambio igual durante todos los años.",
+      "quote": "This produces decadal changes in EKE, with a similar pattern than that of strong EP El Niño events, resulting in a significant negative (positive) long-term trend off Peru (central Chile).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa"
+      ],
+      "regions": [
+        "ancash",
+        "la-libertad",
+        "lambayeque",
+        "piura"
+      ],
+      "topics": [
+        "el-nino",
+        "oceano"
+      ],
+      "place": "frente a Perú y Chile central",
+      "period": "1958–2008",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio mide principalmente la actividad de remolinos en la superficie; sus efectos sobre oxígeno, pesca o productividad no se cuantifican directamente. Las tendencias de varias décadas provienen en buena parte de simulaciones y pueden estar afectadas por limitaciones del forzamiento atmosférico."
+}

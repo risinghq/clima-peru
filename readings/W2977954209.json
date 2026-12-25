@@ -1,0 +1,131 @@
+{
+  "study": {
+    "id": "W2977954209",
+    "title": "Vulnerability Index Elaboration for Climate Change Adaptation in Peru",
+    "year": 2019,
+    "kind": "article",
+    "source": "European Journal of Sustainable Development",
+    "authors": [
+      {
+        "name": "Marta Tostes",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Alfredo Villavicencio Vieira",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Claudia Motta Villa García",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      }
+    ],
+    "citations": 14,
+    "doi": "10.14207/ejsd.2019.v8n5p102",
+    "url": "https://doi.org/10.14207/ejsd.2019.v8n5p102",
+    "open_url": "https://ecsdev.org/ojs/index.php/ejsd/article/download/923/918"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Apurímac, los distritos estuvieron expuestos en promedio a más fenómenos climáticos que en la costa, como Callao y Lambayeque.",
+      "explanation": "Apurímac aparece entre los departamentos con mayor exposición promedio por distrito, mientras Callao y Lambayeque están entre los menores.",
+      "quote": "The dispersion by department is alarming, being that the department of Apurímac is (in a district average) exposed to 7.51 climatic phenomena, Madre de Dios to 7.0, and Cusco to 6.9. On the other hand, the department of Callao has an average climate exposure of 1.83, Lambayeque of 2.02, and Lima of 2.55.",
+      "figure": {
+        "value": "7,51 fenómenos",
+        "meaning": "Promedio de fenómenos por distrito"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "apurimac",
+        "callao",
+        "lambayeque"
+      ],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 3
+    },
+    {
+      "message": "Las lluvias intensas fueron el peligro más extendido: dos de cada tres distritos del Perú estaban expuestos a ellas.",
+      "explanation": "Entre los distritos analizados, la exposición a lluvias intensas fue más frecuente que la exposición a sequías, vientos fuertes y heladas.",
+      "quote": "The natural disaster to which the districts are most exposed (illustrated by Table 2) in heavy rains (1163 districts, 66.99%), droughts (880 districts, 50.69%) , strong winds (801 districts, 46.14%), frost (739 districts, 42.57%) and landslides (684 districts, 39.4%).",
+      "figure": {
+        "value": "66,99 %",
+        "meaning": "Distritos expuestos a lluvias intensas"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 4
+    },
+    {
+      "message": "Madre de Dios concentró la mayor vulnerabilidad total del país, seguida por Ucayali, según el índice aplicado a sus distritos.",
+      "explanation": "El índice reunió señales de exposición climática, pobreza, ecosistemas, servicios municipales, actividades económicas e infraestructura. La mayor suma departamental se ubicó en la selva.",
+      "quote": "Finally, Madre de Dios is the department with the highest total of vulnerabilities, reaching 6.57. Other departments with large values of this variable were Ucayali with a 5.27, and six departments (Apurímac, Ayacucho, Loreto, Pasco, Piura and Puno) with values between 4.5 and 4.7.",
+      "figure": {
+        "value": "6,57",
+        "meaning": "Vulnerabilidad total de Madre de Dios"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios",
+        "ucayali"
+      ],
+      "topics": [
+        "riesgos",
+        "sociedad"
+      ],
+      "place": null,
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "San Martín concentró 16 de los 17 distritos con mayor tasa de deforestación acumulada del Perú.",
+      "explanation": "Entre los distritos con las mayores tasas de deforestación acumulada, 16 estaban en San Martín.",
+      "quote": "It should be noted that 16 of the 17 districts with the highest rate of accumulated deforestation are in the department of San Martín.",
+      "figure": {
+        "value": "16 de 17 distritos",
+        "meaning": "Distritos con mayor deforestación"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad"
+      ],
+      "place": null,
+      "period": "2001–2014",
+      "interest": 4
+    }
+  ],
+  "limits": "La exposición a desastres se midió sin incluir la frecuencia ni la magnitud de cada impacto. Las correlaciones señaladas no fueron verificadas con regresiones y el estudio no ofrece escenarios climáticos precisos para el Perú."
+}

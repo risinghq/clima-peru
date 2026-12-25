@@ -1,0 +1,145 @@
+{
+  "study": {
+    "id": "W4283731535",
+    "title": "The effect of weather and climate on dengue outbreak risk in Peru, 2000-2018: A time-series analysis",
+    "year": 2022,
+    "kind": "article",
+    "source": "PLoS neglected tropical diseases",
+    "authors": [
+      {
+        "name": "Tia K.H. Dostal",
+        "institutions": [
+          "University of Washington"
+        ]
+      },
+      {
+        "name": "Julianne Meisner",
+        "institutions": [
+          "University of Washington"
+        ]
+      },
+      {
+        "name": "César V. Munayco",
+        "institutions": [
+          "Ministry of Health"
+        ]
+      },
+      {
+        "name": "Patricia Jannet Garcia",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      },
+      {
+        "name": "César Cárcamo",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      },
+      {
+        "name": "José E. Pérez‐Lu",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      },
+      {
+        "name": "Cory W. Morin",
+        "institutions": [
+          "University of Washington"
+        ]
+      },
+      {
+        "name": "Lauren A. Frisbie",
+        "institutions": [
+          "University of Washington"
+        ]
+      },
+      {
+        "name": "Peter MacGarr Rabinowitz",
+        "institutions": [
+          "University of Washington"
+        ]
+      }
+    ],
+    "citations": 75,
+    "doi": "10.1371/journal.pntd.0010479",
+    "url": "https://doi.org/10.1371/journal.pntd.0010479",
+    "open_url": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0010479&type=printable"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Cada grado más de temperatura se relacionó con 14 % más semanas de brotes de dengue en los distritos peruanos estudiados.",
+      "explanation": "Se analizaron brotes y temperatura por distrito y mes entre 2000 y 2018. El calor se vinculó con más semanas de brotes.",
+      "quote": "Effect estimates were also statistically significant for temperature, with a one degree Celsius increase in temperature associated with a 14% higher rate of dengue outbreaks (95% CI 1.13, 1.15).",
+      "figure": {
+        "value": "14 %",
+        "meaning": "Más brotes por cada grado adicional"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "salud"
+      ],
+      "place": "distritos del Perú por debajo de 2 500 metros",
+      "period": "2000–2018",
+      "interest": 4
+    },
+    {
+      "message": "En el Perú, El Niño costero se relacionó con más brotes de dengue en la costa y la selva alta, pero con menos en la selva baja.",
+      "explanation": "Se compararon los brotes mensuales con los eventos de El Niño en cuatro regiones naturales del Perú. La relación cambió según la región, algo clave para las alertas.",
+      "quote": "ENSO events were associated with a lower risk of dengue outbreaks in Selva Baja, but a higher risk of outbreaks in Selva Alta and Costa, and this result was consistent across both ENSO indices (remote and local).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "selva-alta",
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "riesgos",
+        "salud"
+      ],
+      "place": "Costa, Selva Alta, Selva Baja y Sierra",
+      "period": "2000–2018",
+      "interest": 4
+    },
+    {
+      "message": "En el Perú, El Niño costero se relacionó con más brotes de dengue en verano e invierno, con una relación mayor en verano.",
+      "explanation": "El análisis separó los meses de diciembre a abril de los demás meses y comparó ambos tipos de temporada. Las alertas tendrían que considerar cuándo ocurre el evento.",
+      "quote": "All stratified effects were statistically significant; the effect of the ONI index was positive in the summer and negative in the winter, versus positive for both using the ICEN index, but stronger for summer (Table 2).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "selva-alta",
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "riesgos",
+        "salud"
+      ],
+      "place": "Perú",
+      "period": "2000–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "No permite afirmar que el clima cause cada brote ni estimar el riesgo de una persona, porque analiza asociaciones por distrito y mes. Los datos pueden subestimar casos y no incluyen las medidas de prevención."
+}

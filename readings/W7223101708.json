@@ -1,0 +1,108 @@
+{
+  "study": {
+    "id": "W7223101708",
+    "title": "Desarrollo de un programa computacional interactivo para evaluar la viabilidad técnica y económica de la integración de energía fotovoltaica en instalaciones del sector Oil & Gas en el Perú",
+    "year": 2026,
+    "kind": "conference-paper",
+    "source": "Encuentro Internacional de Educación en Ingeniería",
+    "authors": [
+      {
+        "name": "César Augusto Tenorio Huaman",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      },
+      {
+        "name": "Ximena Zambrano Salas",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      },
+      {
+        "name": "Eder C. Vicuña Galindo",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.26507/paper.4991",
+    "url": "https://doi.org/10.26507/paper.4991",
+    "open_url": "https://acofipapers.org/index.php/eiei/article/download/4991/3051"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la refinería La Pampilla, los paneles solares podrían cubrir más de la mitad de la electricidad consumida.",
+      "explanation": "El modelo combinó el consumo de la refinería con la radiación solar de Lima y el área disponible. Esto indica que una instalación solar podría aportar una parte importante de la electricidad industrial.",
+      "quote": "Bajo estas condiciones de operación, el sistema fotovoltaico alcanzó una generación eléctrica estimada de 290.6 MWh durante el primer año de funcionamiento, logrando un porcentaje de integración solar efectiva de 55.51%.",
+      "figure": {
+        "value": "55,51 %",
+        "meaning": "electricidad cubierta por energía solar"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "callao"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "refinería La Pampilla, Ventanilla",
+      "period": "primer año de funcionamiento",
+      "interest": 3
+    },
+    {
+      "message": "En La Pampilla, la inversión solar podría recuperarse en poco más de tres años y dar beneficios en diez años.",
+      "explanation": "El cálculo proyectó los ahorros y costos del sistema durante diez años. En ese plazo, los beneficios superarían los costos de implementación.",
+      "quote": "De manera complementaria, el sistema presentó un ROI simple de 240.40%, un periodo de recuperación simple de 3.3 años y un payback descontado de 4.0 años, según la Fig. 3, indicando que los beneficios económicos proyectados superan significativamente los costos de implementación del sistema fotovoltaico dentro del horizonte de evaluación de 10 años.",
+      "figure": {
+        "value": "3,3 años",
+        "meaning": "tiempo simple para recuperar la inversión"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "callao"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "refinería La Pampilla, Ventanilla",
+      "period": "10 años",
+      "interest": 3
+    },
+    {
+      "message": "En Lima, la radiación solar varía poco de un año a otro, lo que facilita calcular la energía de futuros paneles solares.",
+      "explanation": "Se revisaron registros de radiación entre 2005 y 2025 y se compararon sus acumulados anuales. La poca variación reduce la incertidumbre al calcular cuánta electricidad solar se puede obtener.",
+      "quote": "De acuerdo a la Fig. 2 se verificó que la irradiancia anual presenta una variabilidad relativamente baja alrededor de un promedio histórico de 1 831 kWh/m²·año, evidenciando una disponibilidad solar estable para aplicaciones fotovoltaicas.",
+      "figure": {
+        "value": "1 831 kWh/m²·año",
+        "meaning": "radiación solar anual promedio"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "Lima",
+      "period": "2005–2025",
+      "interest": 2
+    }
+  ],
+  "limits": "Los resultados económicos son proyecciones basadas en supuestos sobre tarifas, costos, consumo y radiación. El caso corresponde a una sola refinería y no permite afirmar que la misma rentabilidad se repita en todas las instalaciones del Perú."
+}

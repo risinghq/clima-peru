@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "W4410416890",
+    "title": "Dynamics and patterns of land cover change in the Piura River Basin (Peruvian Pacific slope and coast) in the last two decades",
+    "year": 2025,
+    "kind": "article",
+    "source": "Frontiers in Remote Sensing",
+    "authors": [
+      {
+        "name": "Fiorela Castillón",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología",
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Pedro Rau",
+        "institutions": [
+          "Universidad de Ingeniería y Tecnología"
+        ]
+      },
+      {
+        "name": "Luc Bourrel",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Géosciences Environnement Toulouse",
+          "Institut de Recherche pour le Développement",
+          "Université de Toulouse"
+        ]
+      },
+      {
+        "name": "Frédéric Frappart",
+        "institutions": [
+          "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+          "École Nationale Supérieure des Sciences Agronomiques de Bordeaux-Aquitaine"
+        ]
+      }
+    ],
+    "citations": 8,
+    "doi": "10.3389/frsen.2025.1529044",
+    "url": "https://doi.org/10.3389/frsen.2025.1529044",
+    "open_url": "https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2025.1529044/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca del río Piura disminuyeron las tierras de cultivo y aumentó el suelo desnudo, señal de degradación agrícola.",
+      "explanation": "Compararon mapas de cobertura del suelo de 2001 a 2022 con dos fuentes satelitales. El cambio apunta a una mayor degradación y riesgo de desertificación.",
+      "quote": "Both datasets consistently indicated a decline in cropland areas and an increase in bare soil, suggesting agricultural degradation and potential desertification processes.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "cuenca del río Piura",
+      "period": "2001–2022",
+      "interest": 4
+    },
+    {
+      "message": "En la parte baja de la cuenca del río Piura, los periodos cálidos fuertes coincidieron con más suelo desnudo y menos tierras de cultivo.",
+      "explanation": "Relacionaron los mapas de 2001–2022 con lluvias, temperaturas y eventos de El Niño. La cobertura del suelo fue especialmente sensible en la parte baja de la cuenca.",
+      "quote": "These climatic fluctuations influenced the expansion of Bare Soil and the reduction of Cropland during strong warm phases, particularly in the lower basin, highlighting the sensitivity of land use dynamics to ENSO-driven hydroclimatic variability.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "el-nino",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "parte baja de la cuenca del río Piura",
+      "period": "2001–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "Los mapas satelitales no distinguen con certeza cuánto del cambio fue permanente y cuánto fue una variación temporal. Las relaciones con El Niño, la lluvia y la temperatura no prueban por sí solas que esas variables hayan causado cada cambio."
+}

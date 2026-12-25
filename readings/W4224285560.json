@@ -1,0 +1,83 @@
+{
+  "study": {
+    "id": "W4224285560",
+    "title": "The Impact of climate change on electricity demand in the city of Huancayo",
+    "year": 2022,
+    "kind": "conference-paper",
+    "source": "IOP Conference Series: Earth and Environmental Science",
+    "authors": [
+      {
+        "name": "Jennifer Condori",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      },
+      {
+        "name": "G A Lora",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      },
+      {
+        "name": "S D Camargo",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      }
+    ],
+    "citations": 3,
+    "doi": "10.1088/1755-1315/1008/1/012001",
+    "url": "https://doi.org/10.1088/1755-1315/1008/1/012001",
+    "open_url": "https://iopscience.iop.org/article/10.1088/1755-1315/1008/1/012001/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Huancayo, los años más fríos coincidieron con una mayor demanda de electricidad entre 2001 y 2021.",
+      "explanation": "Compararon temperaturas y demanda eléctrica durante 18 años en Huancayo y encontraron una relación inversa entre ambas.",
+      "quote": "The Spearman's Rho coefficient was -0.647, which indicates a high inverse correlation, meaning that the higher demand for electricity is due to lower temperatures.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "Huancayo",
+      "period": "2001–2021",
+      "interest": 3
+    },
+    {
+      "message": "Si se mantiene la tendencia observada, la demanda eléctrica de Huancayo podría llegar a 67 megavatios hacia 2040.",
+      "explanation": "Proyectaron el consumo eléctrico de Huancayo hasta 2040 usando los datos históricos disponibles. La red eléctrica podría enfrentar una demanda mayor en los próximos años.",
+      "quote": "According to the graph, it could be seen that the demand for electricity would have an increasing trend towards the year 2040 reaching 67.17 MW",
+      "figure": {
+        "value": "67,17 MW",
+        "meaning": "Demanda eléctrica proyectada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "Huancayo",
+      "period": "hacia 2040",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no demuestra que las temperaturas causen por sí solas el aumento de la demanda. Faltaron datos de 2014 a 2016 y los resultados corresponden a Huancayo, por lo que no pueden generalizarse a todo el Perú."
+}

@@ -1,0 +1,111 @@
+{
+  "study": {
+    "id": "W7250261227",
+    "title": "Vulnerabilidad ambiental y capacidad operativa de establecimientos públicos de salud ante riesgos climáticos: estudio transversal en Tumbes (Perú)",
+    "year": 2026,
+    "kind": "article",
+    "source": "Revista Española de Salud Pública",
+    "authors": [
+      {
+        "name": "Francisco Martín Marcelo Yarleque",
+        "institutions": [
+          "Universidad Nacional de Tumbes"
+        ]
+      },
+      {
+        "name": "Carlos Alberto Lamadrid Vela",
+        "institutions": [
+          "Universidad Nacional de Tumbes"
+        ]
+      },
+      {
+        "name": "Luis Fernando Cordero Pincay",
+        "institutions": [
+          "Universidad Nacional de Tumbes"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.67113/resp.v100i1.1699",
+    "url": "https://doi.org/10.67113/resp.v100i1.1699",
+    "open_url": "https://ojs.sanidad.gob.es/index.php/resp/article/download/1699/2984"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "La red pública de salud de Tumbes es muy vulnerable, sobre todo por sus fallas en energía y manejo de residuos.",
+      "explanation": "Se evaluaron los 43 establecimientos públicos de Tumbes y la red obtuvo una vulnerabilidad mediana de 0,67. Esto señala carencias que pueden dificultar la atención durante una inundación.",
+      "quote": "Los cuarenta y tres establecimientos presentaron una mediana del IVA de 0,67 (IU 95%: 0,63-0,71), lo que clasificó a la red como altamente vulnerable",
+      "figure": {
+        "value": "0,67",
+        "meaning": "vulnerabilidad ambiental de la red"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "riesgos",
+        "energia",
+        "residuos"
+      ],
+      "place": "red pública de salud de Tumbes",
+      "period": "2024",
+      "interest": 4
+    },
+    {
+      "message": "Una inundación extrema podría dejar inoperativo al 37 % de los establecimientos públicos de salud de Tumbes.",
+      "explanation": "En una simulación de inundación extrema, 37 % de los establecimientos públicos de salud de Tumbes perdería toda su capacidad de atención.",
+      "quote": "Bajo el escenario modelado de una inundación con periodo de retorno de cien años (profundidad de 0,8-1,4 m), dieciséis establecimientos (37%) perderían totalmente su operatividad y doce (28%) presentarían pérdida parcial de operatividad",
+      "figure": {
+        "value": "37 %",
+        "meaning": "establecimientos con pérdida total"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "sociedad"
+      ],
+      "place": "red pública de salud de Tumbes",
+      "period": "escenario de inundación de cien años",
+      "interest": 4
+    },
+    {
+      "message": "Los puestos de salud más pequeños de Tumbes presentan mayor vulnerabilidad ambiental que el hospital evaluado.",
+      "explanation": "Los puestos de salud más pequeños de Tumbes obtuvieron un índice de vulnerabilidad ambiental de 0,74, frente a 0,58 en el hospital evaluado.",
+      "quote": "El hospital de nivel II-2 registró el IVA más bajo (0,58), mientras que los puestos de salud de nivel I-1 presentaron los valores más altos (0,74).",
+      "figure": {
+        "value": "0,74",
+        "meaning": "vulnerabilidad de puestos I-1"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "puestos de salud de nivel I-1 de Tumbes",
+      "period": "2024",
+      "interest": 3
+    }
+  ],
+  "limits": "Las pérdidas son escenarios modelados, no interrupciones observadas durante una inundación real. El estudio no permite establecer causalidad ni cuantificar cuánto se interrumpiría el acceso de la población a los servicios."
+}

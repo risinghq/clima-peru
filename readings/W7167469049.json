@@ -1,0 +1,53 @@
+{
+  "study": {
+    "id": "W7167469049",
+    "title": "Adaptive Insulation Fault Detection in Residential DC/AC Microgrids under Cryogenic Stress: A Transferable Dielectric Degradation Framework from Nordic Field Data to Andean and Amazonian Peru",
+    "year": 2026,
+    "kind": "preprint",
+    "source": "Research Square",
+    "authors": [
+      {
+        "name": "Paul Ricardo Prudencio Galvez",
+        "institutions": [
+          "Universidad Autónoma del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.21203/rs.3.rs-10234159/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-10234159/v1",
+    "open_url": "https://www.researchsquare.com/article/rs-10234159/latest.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "Una protección adaptable redujo las falsas alarmas de 7,3% a 4,3% en simulaciones que incluyeron Cusco e Iquitos.",
+      "explanation": "El autor comparó una protección fija con otra que cambia sus límites según la temperatura y la humedad, usando fallas simuladas en varias instalaciones. La mejora podría ayudar a evitar cortes innecesarios, pero aún debe probarse en viviendas peruanas.",
+      "quote": "The simulated nuisance-tripping rate decreases from 7.3% under a fixed-threshold scheme to 4.3% under the proposed adaptive scheme — a 41% relative reduction, statistically significant at p < 0.001 (Fig. 4).",
+      "figure": {
+        "value": "41 %",
+        "meaning": "reducción relativa de falsas alarmas"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles",
+        "selva-baja"
+      ],
+      "regions": [
+        "cusco",
+        "loreto"
+      ],
+      "topics": [
+        "energia",
+        "riesgos"
+      ],
+      "place": "Cusco e Iquitos",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados son estimaciones de simulación comparadas con estudios previos, no mediciones de campo en Perú. El modelo de degradación a bajas temperaturas todavía no ha sido validado con muestras peruanas y el relé no se ha instalado en un piloto regulatorio."
+}

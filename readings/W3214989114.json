@@ -1,0 +1,103 @@
+{
+  "study": {
+    "id": "W3214989114",
+    "title": "Sentinel-1 data to support monitoring deforestation in tropical humid forests",
+    "year": 2021,
+    "kind": "article",
+    "source": "Open Science Journal",
+    "authors": [
+      {
+        "name": "Christian Vargas",
+        "institutions": [
+          "Japan International Cooperation Agency"
+        ]
+      },
+      {
+        "name": "Takuya Itoh",
+        "institutions": [
+          "Remote Sensing Technology Center of Japan"
+        ]
+      },
+      {
+        "name": "Takahiro Koide",
+        "institutions": [
+          "Kokusai Kogyo Co., Ltd. (Japan)"
+        ]
+      },
+      {
+        "name": "Kazuyo Hirose",
+        "institutions": [
+          "Japan Space Systems"
+        ]
+      },
+      {
+        "name": "Fernando Regal",
+        "institutions": []
+      },
+      {
+        "name": "Michinori Yoshino",
+        "institutions": [
+          "Nippon Koei (Japan)"
+        ]
+      },
+      {
+        "name": "Hiroaki Okonogi",
+        "institutions": [
+          "Japan International Cooperation Agency"
+        ]
+      },
+      {
+        "name": "Kelly Salcedo Padilla",
+        "institutions": []
+      },
+      {
+        "name": "Nataly Valencia Vento",
+        "institutions": []
+      },
+      {
+        "name": "Corina Navarrete Macedo",
+        "institutions": []
+      },
+      {
+        "name": "Elvira Gómez Rivero",
+        "institutions": []
+      }
+    ],
+    "citations": 4,
+    "doi": "10.23954/osj.v6i4.2825",
+    "url": "https://doi.org/10.23954/osj.v6i4.2825",
+    "open_url": "http://www.osjournal.org/ojs/index.php/OSJ/article/download/2825/393"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En tres zonas piloto de bosques húmedos del Perú, un tercio de la tala detectada por radar no apareció en las alertas ópticas.",
+      "explanation": "Compararon la tala detectada por radar con las alertas basadas en imágenes ópticas en tres zonas piloto. Esto ayuda a ubicar pérdidas de bosque cuando las nubes impiden ver el suelo.",
+      "quote": "which showed that until the end of the study period 33.26% of the deforestation we detected was not detected by the early warning alerts that use Landsat data.",
+      "figure": {
+        "value": "33,26 %",
+        "meaning": "Tala no detectada por alertas ópticas"
+      },
+      "kind": "solucion",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "san-martin",
+        "ucayali",
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "tiempo"
+      ],
+      "place": "tres zonas piloto de bosques tropicales húmedos del Perú",
+      "period": "2018",
+      "interest": 4
+    }
+  ],
+  "limits": "El método no fue diseñado para calcular toda la superficie deforestada. Puede omitir parcelas menores de una hectárea y áreas cubiertas por troncos, ramas o arbustos."
+}

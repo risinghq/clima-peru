@@ -1,0 +1,147 @@
+{
+  "study": {
+    "id": "W4406972170",
+    "title": "Identifying current trends in the environmental impacts linked to fishmeal and fish oil production in Peru",
+    "year": 2025,
+    "kind": "article",
+    "source": "Aquaculture",
+    "authors": [
+      {
+        "name": "Alejandro Deville",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Ian Vázquez‐Rowe",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      },
+      {
+        "name": "Ángel Avadí",
+        "institutions": [
+          "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+          "Recyclage et risque"
+        ]
+      },
+      {
+        "name": "Fernando Miranda",
+        "institutions": [
+          "Norwegian Institute of Marine Research"
+        ]
+      },
+      {
+        "name": "Ramzy F. Kahhat",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      }
+    ],
+    "citations": 19,
+    "doi": "10.1016/j.aquaculture.2025.742239",
+    "url": "https://doi.org/10.1016/j.aquaculture.2025.742239",
+    "open_url": "https://doi.org/10.1016/j.aquaculture.2025.742239"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Perú, producir una tonelada de harina de anchoveta emitió el equivalente a 320 kilos de dióxido de carbono en una empresa.",
+      "explanation": "El promedio incluye la pesca y el procesamiento en cuatro plantas durante 2019 y 2021. La cifra ayuda a comparar el impacto climático de este alimento para animales.",
+      "quote": "In terms of greenhouse gas emissions, it was found that, on average, approximately 320 kg CO2eq and 4430 kg CO2eq are emitted due to the production of 1 t of fishmeal and 1 t of fish oil, respectively, when an energy allocation is followed.",
+      "figure": {
+        "value": "320 kg de CO₂ equivalente",
+        "meaning": "Emisiones por tonelada de harina"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "ancash",
+        "ica",
+        "lima",
+        "moquegua"
+      ],
+      "topics": [
+        "energia",
+        "oceano"
+      ],
+      "place": "cuatro plantas de harina y aceite de pescado",
+      "period": "2019–2021",
+      "interest": 3
+    },
+    {
+      "message": "Enviar harina de anchoveta de Perú a China puede aportar hasta el 42 % de las emisiones de su producción y transporte.",
+      "explanation": "El cálculo incluye las emisiones de la pesca, las plantas y el transporte hasta China. El traslado marítimo y terrestre pesa especialmente para la harina.",
+      "quote": "In terms of GHG emissions, the fishmeal transport to China produces an average emission of 239 kg CO2eq per t, contributing up to 42 % of the total (production and transport) when considering an energy allocation (36 % sea freight and 6 % road transport).",
+      "figure": {
+        "value": "42 %",
+        "meaning": "Parte de las emisiones totales"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "callao"
+      ],
+      "topics": [
+        "energia",
+        "oceano"
+      ],
+      "place": "ruta de exportación desde el puerto del Callao hacia China",
+      "period": "2019–2021",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, un mar más cálido y más fenómenos de El Niño podrían reducir la disponibilidad de anchoveta y aumentar el combustible para pescarla.",
+      "explanation": "Aguas más cálidas y fenómenos de El Niño más frecuentes podrían reducir la disponibilidad de anchoveta. Eso podría elevar el gasto de combustible y reducir el rendimiento de la industria.",
+      "quote": "Moreover, warmer waters due to climate change and more frequent El Nino events may negatively affect the availability of the stock, resulting in greater fuel consumption and lowering yield.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "el-nino",
+        "oceano"
+      ],
+      "place": "zona económica exclusiva del Perú",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Llevar toda la harina de anchoveta de una empresa peruana en barcos de carga podría reducir 12 % las emisiones de su traslado.",
+      "explanation": "El cálculo plantea transportar toda la producción de la empresa en barcos de carga a granel. El cambio podría reducir las emisiones del traslado de la harina exportada.",
+      "quote": "In the case of fishmeal, if 100 % of the company’s production is transported using bulk carriers, all the impact categories will present a reduction ranging from 2 % (marine eutrophication) to 25 % (ozone formation). Furthermore, in terms of GHG emissions, a reduction of 12 % is estimated.",
+      "figure": {
+        "value": "12 %",
+        "meaning": "Reducción de emisiones del transporte"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "callao"
+      ],
+      "topics": [
+        "energia",
+        "oceano"
+      ],
+      "place": "transporte de harina desde Perú hacia sus destinos",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no representa por completo el daño de los plásticos en el mar ni la dinámica de los ecosistemas marinos. Además, los datos provienen de una sola empresa y de 2019 y 2021, por lo que no describen necesariamente a toda la flota peruana."
+}

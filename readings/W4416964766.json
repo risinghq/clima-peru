@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "W4416964766",
+    "title": "Quantitative Climate Vulnerability Assessment of Solar Energy Infrastructure Under Extreme Weather Events",
+    "year": 2025,
+    "kind": "conference-paper",
+    "source": "International Conference on Electromechanical and Energy Systems (SIELMEN)",
+    "authors": [
+      {
+        "name": "Elmer Arellanos-Tafur",
+        "institutions": [
+          "Universidad Continental"
+        ]
+      },
+      {
+        "name": "Marcelo Damas-Niño",
+        "institutions": [
+          "Universidad Nacional del Callao"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1109/sielmen67352.2025.11260671",
+    "url": "https://doi.org/10.1109/sielmen67352.2025.11260671",
+    "open_url": null
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "La planta solar de Tacna registró 36 eventos anómalos en un año, casi uno de cada diez días de operación.",
+      "explanation": "Se analizaron 365 días de datos de radiación solar y se identificaron eventos según umbrales estadísticos. Estos episodios deben considerarse al planificar la operación solar.",
+      "quote": "This methodology identified 36 anomalous events, 16 severe and 20 moderate, representing 9.9% of annual operation.",
+      "figure": {
+        "value": "36 eventos",
+        "meaning": "eventos anómalos detectados"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "energia",
+        "riesgos"
+      ],
+      "place": "planta solar de Tacna",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En la planta solar de Tacna, los eventos más graves dejaron déficits de generación mayores al 96 %.",
+      "explanation": "El análisis comparó la generación durante episodios extremos con los niveles habituales de la planta. Estas caídas reducen la electricidad disponible y pueden prolongar la recuperación.",
+      "quote": "Severe episodes showed generation deficits surpassing 96 %.",
+      "figure": {
+        "value": "96 %",
+        "meaning": "déficit de generación en eventos graves"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "energia",
+        "riesgos"
+      ],
+      "place": "planta solar de Tacna",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "La pérdida económica se calculó con una tarifa de 50 dólares por megavatio-hora, que los autores dicen que debe validarse con datos regulatorios oficiales. Los resultados provienen de una sola planta y de 365 días, por lo que no permiten estimar la vulnerabilidad de toda la energía solar del Perú."
+}

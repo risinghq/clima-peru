@@ -1,0 +1,137 @@
+{
+  "study": {
+    "id": "W4411162255",
+    "title": "Extreme Droughts in the Peruvian Amazon Region (2000–2024)",
+    "year": 2025,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "Daniel Martínez-Castro",
+        "institutions": [
+          "Instituto Geofísico del Perú",
+          "Observatoire des Sciences de l'Univers de Grenoble"
+        ]
+      },
+      {
+        "name": "Ken I. Takahashi",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Jhan Carlo Espinoza",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Institut des Géosciences de l'Environnement",
+          "Institut de Recherche pour le Développement",
+          "Pontificia Universidad Católica del Perú",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Alejandro Vichot‐Llano",
+        "institutions": [
+          "CMCC Foundation - Euro-Mediterranean Center on Climate Change",
+          "Instituto de Meteorología"
+        ]
+      },
+      {
+        "name": "Miguel Octavio Andrade",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Yamina Silva",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      }
+    ],
+    "citations": 14,
+    "doi": "10.3390/w17121744",
+    "url": "https://doi.org/10.3390/w17121744",
+    "open_url": "https://www.mdpi.com/2073-4441/17/12/1744/pdf?version=1749532297"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "La Amazonía peruana tuvo cuatro sequías extremas en los años hidrológicos entre 2004 y 2024.",
+      "explanation": "Al combinar distintas fuentes de datos sobre lluvia y evaporación, se identificaron cuatro años hidrológicos de sequía extrema entre 2004 y 2024.",
+      "quote": "Differences were found in the extreme drought hydrologic years identified with the three datasets, so the statistical distribution of the average values of MCWD across the datasets was considered to conclude that the hydrologic years of 2004-05, 2009-10, 2022-23, and 2023-24 were classified as extreme droughts",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "ucayali",
+        "madre-de-dios",
+        "san-martin"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "bosques"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2000–2024",
+      "interest": 4
+    },
+    {
+      "message": "En las zonas estudiadas de Ucayali y Madre de Dios, la falta de agua fue generalmente mayor que en el norte de la Amazonía peruana.",
+      "explanation": "Entre las zonas estudiadas, Ucayali y Madre de Dios concentraron los mayores déficits de agua. El norte de la Amazonía peruana estuvo menos afectado, salvo durante la sequía más reciente.",
+      "quote": "In general, all the databases showed similar drought patterns, with most of the water deficit concentrated between June and August, focusing on the higher values of MCWD in the Ucayali and Madre de Dios regions, but they differed in the degree of extension of severe drought conditions to the Andes–Amazon transition region east of the Andes.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "ucayali",
+        "madre-de-dios",
+        "loreto"
+      ],
+      "topics": [
+        "agua",
+        "bosques",
+        "riesgos"
+      ],
+      "place": "Ucayali y Madre de Dios",
+      "period": "2000–2024",
+      "interest": 4
+    },
+    {
+      "message": "Una falta de agua de menor intensidad abarcó cerca del 80 % de la Amazonía peruana, según dos estimaciones.",
+      "explanation": "Dos fuentes de datos indicaron que cerca del 80 % del territorio superó el umbral más bajo de falta acumulada de agua. La extensión calculada varió según la fuente utilizada.",
+      "quote": "Using the estimations of the ERA5 and CHIRPS, the lower threshold (MCWD ≥ 30mm) attained around 80% of the area of the region, and the higher threshold (MCWD ≥ 200 mm) reached around 20%.",
+      "figure": {
+        "value": "80 %",
+        "meaning": "Amazonía con falta de agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "ucayali",
+        "madre-de-dios",
+        "san-martin"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2004–2024",
+      "interest": 4
+    }
+  ],
+  "limits": "Las fuentes de lluvia dieron resultados distintos sobre la extensión y el año más severo. El indicador no considera cuánta lluvia cayó en los meses previos para recargar el suelo, y el efecto sobre los árboles también depende del tipo de suelo y de la especie."
+}

@@ -1,0 +1,147 @@
+{
+  "study": {
+    "id": "W4408660185",
+    "title": "Glacier, Wetland, and Lagoon Dynamics in the Barroso Mountain Range, Atacama Desert: Past Trends and Future Projections Using CA-Markov",
+    "year": 2025,
+    "kind": "article",
+    "source": "Hydrology",
+    "authors": [
+      {
+        "name": "Germán Huayna",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Edwin Pino-Vargas",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Jorge Espinoza-Molina",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Carolina Cruz-Rodríguez",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Fredy Cabrera-Olivera",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Lía Ramos-Fernández",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Bertha Silvana Vera Barrios",
+        "institutions": [
+          "Universidad Nacional de Moquegua"
+        ]
+      },
+      {
+        "name": "Karina Acosta-Caipa",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Eusebio Ingol-Blanco",
+        "institutions": [
+          "New Mexico State University"
+        ]
+      }
+    ],
+    "citations": 4,
+    "doi": "10.3390/hydrology12030064",
+    "url": "https://doi.org/10.3390/hydrology12030064",
+    "open_url": "https://www.mdpi.com/2306-5338/12/3/64/pdf?version=1742468510"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cordillera del Barroso, los glaciares perdieron más de cuatro quintas partes de su superficie entre 1986 y 2022.",
+      "explanation": "Imágenes satelitales midieron la cobertura glaciar en la cordillera durante 36 años. La pérdida reduce una reserva importante de agua para Tacna.",
+      "quote": "Historical analysis revealed a dramatic glacier reduction from 44.7 km2in 1986 to 7.4 km2in 2022.",
+      "figure": {
+        "value": "7,4 km²",
+        "meaning": "superficie glaciar en 2022"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "cordillera del Barroso",
+      "period": "1986–2022",
+      "interest": 4
+    },
+    {
+      "message": "En la cordillera del Barroso, los bofedales más que duplicaron su extensión entre 1986 y 2022, mientras se reducía el hielo.",
+      "explanation": "Las imágenes satelitales compararon glaciares y bofedales durante el periodo. La expansión de los humedales podría estar relacionada con el agua del deshielo.",
+      "quote": "In contrast, wetlands expanded substantially from 5.70 km2to 12.14 km2, indicating ecosystem shifts potentially driven by glacier meltwater availability.",
+      "figure": {
+        "value": "12,14 km²",
+        "meaning": "superficie de bofedales en 2022"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "glaciares",
+        "agua",
+        "biodiversidad"
+      ],
+      "place": "cordillera del Barroso",
+      "period": "1986–2022",
+      "interest": 3
+    },
+    {
+      "message": "Si la tendencia pasada continúa, la superficie glaciar del Barroso podría bajar a poco más de 3 km² hacia 2042.",
+      "explanation": "Un modelo de cambios del territorio proyectó la cobertura glaciar usando las tendencias observadas hasta 2022. Menos hielo podría reducir el aporte de agua al río Caplina durante la época seca.",
+      "quote": "The estimate of future changes in the surface of the glaciers indicates that by 2032, it will be 4.03 km2, while by 2042, it will decrease to 3.07 km2, which represents a total reduction of 0.96 km2.",
+      "figure": {
+        "value": "3,07 km²",
+        "meaning": "superficie glaciar proyectada para 2042"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "cordillera del Barroso y río Caplina",
+      "period": "hacia 2042",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones suponen que las tendencias históricas continúan y no incorporan de forma explícita cambios del clima, fenómenos extremos ni nuevas actividades humanas. El estudio tampoco demuestra que el retroceso glaciar sea la única causa de la expansión de los bofedales."
+}

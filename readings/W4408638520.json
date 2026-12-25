@@ -1,0 +1,121 @@
+{
+  "study": {
+    "id": "W4408638520",
+    "title": "Modeling Surface Runoff Under Climate Change Scenarios: An Integrated SCS-CN and GIS Techniques in a High Andean Basin of Puno, Peru",
+    "year": 2025,
+    "kind": "article",
+    "source": "International Journal of Geoinformatics",
+    "authors": [
+      {
+        "name": "Elmer Calizaya",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "J. Aráoz",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "S. Sardón",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "Fanny Calizaya",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "Wilber Laqui",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.52939/ijg.v21i3.3987",
+    "url": "https://doi.org/10.52939/ijg.v21i3.3987",
+    "open_url": "https://journals.sfu.ca/ijg/index.php/journal/article/download/3987/2103"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca del río Huancané, el escurrimiento fuerte podría abarcar 1 488,8 km² en un escenario climático futuro.",
+      "explanation": "Una proyección climática apunta a una mayor extensión de zonas con escurrimiento fuerte, lo que podría aumentar los riesgos de inundación y erosión.",
+      "quote": "The MPI-ESM1-2-HR projects a similar reduction in low and moderate runoff areas to 749.5 km² and 1321.8 km², respectively, and an increase in high runoff areas to 1488.8 km².",
+      "figure": {
+        "value": "1 488,8 km²",
+        "meaning": "Área con escurrimiento fuerte"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Huancané",
+      "period": "2021–2040",
+      "interest": 4
+    },
+    {
+      "message": "En la parte baja de la cuenca del Huancané se encuentra la mayor zona de alto riesgo de escurrimiento del agua.",
+      "explanation": "El mapa combinó cobertura del suelo, permeabilidad y pendiente en toda la cuenca. La concentración indica dónde la lluvia puede convertirse más fácilmente en agua que corre por la superficie.",
+      "quote": "most of the basin is in the high-risk category (CN between 53-80), covering 2101.1 km² in the lower part of the basin.",
+      "figure": {
+        "value": "2 101,1 km²",
+        "meaning": "Área de alto riesgo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "parte baja de la cuenca del río Huancané",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Ananea, la lluvia anual podría llegar a 931 milímetros en un escenario de emisiones altas.",
+      "explanation": "Una proyección climática apunta a un aumento de la lluvia en Ananea. Más lluvia puede aumentar el escurrimiento, las inundaciones y la erosión en la cuenca.",
+      "quote": "For example, under the ssp585 scenario, the Ananea station, with an average precipitation of 621.7 mm, is projected to rise to 931 mm.",
+      "figure": {
+        "value": "931 mm",
+        "meaning": "Lluvia anual proyectada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "estación de Ananea",
+      "period": "2021–2040",
+      "interest": 4
+    }
+  ],
+  "limits": "Son proyecciones de modelos para 2021–2040, no mediciones futuras. Los autores reconocen que estimar la escorrentía con precisión en cuencas grandes es difícil."
+}

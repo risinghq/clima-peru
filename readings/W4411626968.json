@@ -1,0 +1,66 @@
+{
+  "study": {
+    "id": "W4411626968",
+    "title": "Obtención de precipitación para diversos periodosde retorno utilizando los conjuntos de datosCHIRPS, ERA5-Land y RAIN4PE en lacuenca hidrográfica Ocoña",
+    "year": 2025,
+    "kind": "article",
+    "source": "Aibi revista de investigación administración e ingeniería",
+    "authors": [
+      {
+        "name": "Flavio Jossepith Tejada-Diaz",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      },
+      {
+        "name": "Jani Kaori Nacira Rojas-Bicerra",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      },
+      {
+        "name": "Abel Carmona Arteaga",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.15649/2346030x.4443",
+    "url": "https://doi.org/10.15649/2346030x.4443",
+    "open_url": "https://revistas.udes.edu.co/aibi/article/download/4443/3432"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En la cuenca del Ocoña, las estimaciones sitúan las lluvias más intensas en distintos lugares.",
+      "explanation": "CHIRPS situó su máximo en la llanura costera, mientras ERA5-Land y RAIN4PE lo ubicaron en la cordillera y el altiplano del norte de Arequipa.",
+      "quote": "las precipitaciones máximas ocurren en la cordillera occidental, en la región de Arequipa, alcanzando un valor máximo de 54.02mm/día",
+      "figure": {
+        "value": "54,02 milímetros por día",
+        "meaning": "Máximo estimado por ERA5-Land"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "arequipa",
+        "apurimac"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca hidrográfica Ocoña",
+      "period": "periodo de retorno de 10 años",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio estima lluvias, pero no calcula directamente caudales, inundaciones ni daños. Sus autores advierten que el conjunto de datos más adecuado puede cambiar según la zona estudiada."
+}

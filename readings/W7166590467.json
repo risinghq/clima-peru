@@ -1,0 +1,75 @@
+{
+  "study": {
+    "id": "W7166590467",
+    "title": "Circular Economy in High-Seismicity Andean Zones: A Circular Seismic Design Framework for Reusable Steel Moment Connections with Demountable Shear Tabs — Life Cycle Assessment and Normative Adaptation for Peru",
+    "year": 2026,
+    "kind": "preprint",
+    "source": "Research Square",
+    "authors": [
+      {
+        "name": "Paul Ricardo Prudencio Galvez",
+        "institutions": [
+          "Universidad Autónoma del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.21203/rs.3.rs-10159590/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-10159590/v1",
+    "open_url": "https://www.researchsquare.com/article/rs-10159590/latest.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En Lima, las conexiones de acero desmontables emitirían 62 % menos que las soldadas permanentes al reutilizarse tres veces.",
+      "explanation": "El cálculo comparó una conexión desmontable con una soldada durante tres reutilizaciones. La mayor reducción provino de evitar fabricar acero nuevo.",
+      "quote": "Over three reuse cycles, DST connections achieved a total LCA GWP of 410 kg CO₂ eq, 62% lower than welded permanent connections (1,080 kg CO₂ eq)",
+      "figure": {
+        "value": "62 %",
+        "meaning": "menores emisiones durante tres reutilizaciones"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "residuos",
+        "ciudades"
+      ],
+      "place": "Lima",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Lima, estas conexiones en viviendas nuevas de acero podrían evitar hasta 61 000 toneladas de emisiones de acero de reemplazo tras un gran terremoto.",
+      "explanation": "El estudio estimó el efecto de adoptar estas conexiones en toda la construcción residencial nueva de Lima con estructura de acero. La cifra depende de que ocurra un terremoto similar al de 1974 y de que la adopción sea universal.",
+      "quote": "Universal adoption of DST connections in new residential steel construction could reduce this waste stream by an estimated 72%, generating economic savings of USD 120–180 million and avoiding 48,000–61,000 tonnes of CO₂ eq in replacement steel production.",
+      "figure": {
+        "value": "48 000–61 000 toneladas de CO₂ equivalente",
+        "meaning": "emisiones evitadas en acero de reemplazo"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "residuos",
+        "ciudades",
+        "riesgos"
+      ],
+      "place": "Lima",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El análisis solo cubrió edificios de hasta cinco pisos. Las emisiones podrían variar hasta ±15 % porque se usaron datos europeos sobre la producción de acero, y la pérdida de capacidad tras tres desmontajes aún no se probó físicamente."
+}

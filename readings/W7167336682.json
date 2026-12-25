@@ -1,0 +1,147 @@
+{
+  "study": {
+    "id": "W7167336682",
+    "title": "Individual Trees Respond to 40 Years of Climate Change Through Leaf Functional Trait Acclimation",
+    "year": 2026,
+    "kind": "article",
+    "source": "Global Change Biology",
+    "authors": [
+      {
+        "name": "Riley P. Fortier",
+        "institutions": [
+          "University of Miami",
+          "Missouri Botanical Garden"
+        ]
+      },
+      {
+        "name": "Rodolfo Vásquez Martínez",
+        "institutions": []
+      },
+      {
+        "name": "Rocío del Pilar Rojas Gonzáles",
+        "institutions": []
+      },
+      {
+        "name": "Rachel J. Collins",
+        "institutions": [
+          "University of Miami"
+        ]
+      },
+      {
+        "name": "Luis Valenzuela Gamarra",
+        "institutions": []
+      },
+      {
+        "name": "Abel Lorenzo Monteagudo Mendoza",
+        "institutions": []
+      },
+      {
+        "name": "Oliver Lawrence Phillips",
+        "institutions": [
+          "University of Leeds"
+        ]
+      },
+      {
+        "name": "Timothy R. Baker",
+        "institutions": [
+          "University of Leeds"
+        ]
+      },
+      {
+        "name": "J. Sebastián Tello",
+        "institutions": [
+          "Missouri Botanical Garden"
+        ]
+      },
+      {
+        "name": "Ken Feeley",
+        "institutions": [
+          "University of Miami",
+          "Fairchild Tropical Botanic Garden"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.1111/gcb.70978",
+    "url": "https://doi.org/10.1111/gcb.70978",
+    "open_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13332420/pdf/GCB-32-e70978.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "La estación seca se volvió más intensa en la Amazonía sur de Madre de Dios entre 1983 y 2023.",
+      "explanation": "Los autores calcularon el déficit acumulado de agua de cada año durante ese periodo. Esto confirma una presión creciente sobre los árboles de Tambopata.",
+      "quote": "We found a significant decrease in MCWD at a rate of −4.3 mm per year (p‐value < 0.001, r 2 = 0.31), indicating a significant intensification of the dry season in our study region, corroborating previous studies",
+      "figure": {
+        "value": "−4,3 mm por año",
+        "meaning": "cambio anual de la sequedad máxima"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "bosques"
+      ],
+      "place": "Reserva Nacional Tambopata",
+      "period": "1983–2023",
+      "interest": 4
+    },
+    {
+      "message": "En Tambopata, la temperatura estimada de las hojas subió más rápido que la del aire y su capacidad de enfriarse disminuyó.",
+      "explanation": "Compararon hojas de los mismos árboles recolectadas desde 1984 hasta 2023 y estimaron su temperatura máxima. Los cambios en las hojas podrían ayudar a conservar agua, pero reducirían su capacidad de enfriarse.",
+      "quote": "Modeled leaf temperatures significantly increased through time (p‐value < 0.001, r 2 = 0.89, Figure 3, Table S6) at a rate exceeding average air temperature changes (leaf temperature slope = 0.046°C year−1, air temperature slope = 0.036°C year−1).",
+      "figure": {
+        "value": "0,046 °C por año",
+        "meaning": "aumento anual de temperatura de la hoja"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "agua",
+        "tiempo"
+      ],
+      "place": "Reserva Nacional Tambopata",
+      "period": "1984–2023",
+      "interest": 3
+    },
+    {
+      "message": "En Tambopata, la temperatura máxima estimada de las hojas promedió 37,5 °C en 2023, cerca del límite de su buen funcionamiento.",
+      "explanation": "El cálculo combinó la temperatura del aire, la humedad y las características medidas de las hojas. Los autores señalan que la fotosíntesis empieza a caer rápidamente alrededor de ese nivel.",
+      "quote": "We estimated that maximum leaf temperatures in 2023 were, on average, 37.5°C (Figure 3), so it is possible that many trees in the RNTMB are now operating near the limits of their optimal temperatures and are approaching their critical thermal thresholds (Doughty et al. 2023).",
+      "figure": {
+        "value": "37,5 °C",
+        "meaning": "temperatura máxima media de las hojas"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "tiempo"
+      ],
+      "place": "Reserva Nacional Tambopata",
+      "period": "2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio calcula temperaturas máximas teóricas y reconoce incertidumbre en las mediciones de hojas conservadas. No demuestra que estos cambios ocurran igual en todos los bosques tropicales ni que la sequía sea la única causa."
+}

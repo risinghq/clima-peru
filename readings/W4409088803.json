@@ -1,0 +1,107 @@
+{
+  "study": {
+    "id": "W4409088803",
+    "title": "Improving Urban Flood Resilience: Urban Flood Risk Mitigation Assessment Using a Geospatial Model in the Urban Section of a River Corridor",
+    "year": 2025,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "Karla Vilca-Campana",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      },
+      {
+        "name": "Lorenzo Carrasco-Valencia",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      },
+      {
+        "name": "Carla Iruri-Ramos",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      },
+      {
+        "name": "Berly Cárdenas-Pillco",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      },
+      {
+        "name": "Adrián Escudero",
+        "institutions": [
+          "Universidad Rey Juan Carlos",
+          "Instituto de Investigación en Cambio Global"
+        ]
+      },
+      {
+        "name": "Andrea Chanove-Manrique",
+        "institutions": [
+          "Universidad Católica de Santa María"
+        ]
+      }
+    ],
+    "citations": 13,
+    "doi": "10.3390/w17071047",
+    "url": "https://doi.org/10.3390/w17071047",
+    "open_url": "https://www.mdpi.com/2073-4441/17/7/1047/pdf?version=1743587450"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-25",
+  "findings": [
+    {
+      "message": "En algunas áreas del tramo periurbano norte del río Chili, la retención de agua cayó de siete de cada diez a tres de cada diez entre 1984 y 2022.",
+      "explanation": "Los mapas de 1984 a 2022 muestran que algunas áreas del tramo norte del río Chili perdieron capacidad para retener el agua de lluvia.",
+      "quote": "There is a significant reduction observed here, where areas decreased their runoff retention capacity from 70–80% to 30–20%.",
+      "figure": {
+        "value": "70–80 % a 30–20 %",
+        "meaning": "capacidad de retener agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "ciudades"
+      ],
+      "place": "tramo periurbano norte del río Chili",
+      "period": "1984–2022",
+      "interest": 3
+    },
+    {
+      "message": "En la ribera urbana del río Chili, el área urbana aumentó 52% entre 1984 y 2022, mientras disminuyeron las áreas con vegetación.",
+      "explanation": "En la ribera urbana del río Chili, el área urbana creció y la cobertura vegetal disminuyó entre 1984 y 2022.",
+      "quote": "Figure 5 shows a 52% progressive increase in the urban area (UF) and a decrease in vegetation covers in SSSSthe study period.",
+      "figure": {
+        "value": "52 %",
+        "meaning": "aumento del área urbana"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "ciudades",
+        "agua",
+        "riesgos"
+      ],
+      "place": "sección urbana del río Chili",
+      "period": "1984–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo usó una sola lluvia promedio para comparar los años y simplificó varios procesos del agua. Por eso, no permite calcular con precisión la inundación de cada lluvia ni proyectar por sí solo el riesgo futuro."
+}
