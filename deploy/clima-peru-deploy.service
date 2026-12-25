@@ -1,0 +1,7 @@
+[Unit]
+Description=clima-peru: bring this host to master and to this month's studies
+
+[Service]
+Type=oneshot
+ExecStart=%h/deploy/clima-peru/deploy/deploy.sh
+TimeoutStartSec=30min

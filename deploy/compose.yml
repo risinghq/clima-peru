@@ -1,0 +1,22 @@
+# The public site. No port is published: the tunnel reaches the app on the
+# compose network.
+name: clima-peru
+
+services:
+  app:
+    build:
+      context: ..
+      args:
+        CORPUS_MONTH: ${CORPUS_MONTH:-none}
+    restart: unless-stopped
+    mem_limit: 2g
+
+  tunnel:
+    image: cloudflare/cloudflared:2026.12.2
+    restart: unless-stopped
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:?set TUNNEL_TOKEN in the env file}
+    depends_on:
+      app:
+        condition: service_healthy
