@@ -1,7 +1,7 @@
 import { For } from "solid-js";
 
 import type { Counts } from "../api.ts";
-import { Scene } from "./scene.tsx";
+import { SkyZones } from "./sky.tsx";
 import { ZoneName } from "./zone-name.tsx";
 import { ZONES } from "./zones.ts";
 
@@ -19,7 +19,7 @@ export function ZonePicker(props: {
     );
 
   return (
-    <Scene label="Zonas del país">
+    <SkyZones label="Zonas del país">
       <For each={ZONES}>
         {(zone) => (
           <button
@@ -32,6 +32,6 @@ export function ZonePicker(props: {
           </button>
         )}
       </For>
-    </Scene>
+    </SkyZones>
   );
 }

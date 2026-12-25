@@ -1,6 +1,7 @@
 import "./country.css";
 import { createEffect, createSignal, For, type ParentProps } from "solid-js";
 
+import { CountryBeyond } from "./country-beyond.tsx";
 import boxes from "./scene/boxes.json";
 import { WIDTH } from "./zones.ts";
 
@@ -87,6 +88,7 @@ export function Country(props: ParentProps) {
       <img class="country-land" src={fileOf("front")} alt="" />
       <For each={BEFORE_LAND}>{(part) => <Piece part={part} />}</For>
       <div class="country-light" />
+      <CountryBeyond />
       {props.children}
     </div>
   );

@@ -23,6 +23,12 @@ export function shortList(names: string[]) {
   return names.slice(0, SHOWN_NAMES).join(", ") + (others > 0 ? ` y ${others} más` : "");
 }
 
+/** The start of a long text, cut between two words. A text that fits stays whole. */
+export const shorten = (text: string, limit: number) =>
+  text.length <= limit
+    ? text
+    : `${text.slice(0, text.lastIndexOf(" ", limit)).replace(/[\s\p{P}]+$/u, "")}…`;
+
 const date = new Intl.DateTimeFormat("es-PE", { dateStyle: "long", timeZone: "UTC" });
 
 /** `2026-12-25` as «25 de diciembre de 2026». */

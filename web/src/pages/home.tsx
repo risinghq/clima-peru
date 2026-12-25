@@ -6,11 +6,13 @@ import { readEvidence, readOverview, type Evidence, type Overview } from "../api
 import { CoverageMap } from "../evidence/coverage-map.tsx";
 import { studies } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
+import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { ThemeTabs } from "../questions/theme-tabs.tsx";
 import { findingsHref } from "../search/query.ts";
 import { SearchBox } from "../search/search-box.tsx";
-import { Scene } from "../section/scene.tsx";
+import { useView } from "../section/camera.ts";
+import { SkyZones } from "../section/sky.tsx";
 import { ZoneName } from "../section/zone-name.tsx";
 import { ZONES } from "../section/zones.ts";
 
@@ -27,12 +29,12 @@ function ZoneLinks(props: { overview: Overview | undefined }) {
 }
 
 /** The first screen does not wait for the data: only its counts arrive later. */
-function Hero(props: { overview: Overview }) {
+function Welcome(props: { overview: Overview }) {
   const navigate = useNavigate();
 
   return (
-    <section class="hero" data-ground="sky">
-      <div class="hero-words">
+    <>
+      <section class="home-words" data-ground="sky">
         <h1>
           Qué sabe la ciencia <br />
           del clima del Perú
@@ -46,15 +48,15 @@ function Hero(props: { overview: Overview }) {
           </Errored>{" "}
           y contamos en español lo que encontraron. <a href="/metodo">Cómo lo hicimos</a>
         </p>
-      </div>
-      <Scene label="El Perú, del mar a la selva">
+      </section>
+      <SkyZones label="El Perú, del mar a la selva">
         <Errored fallback={<ZoneLinks overview={undefined} />}>
           <Loading fallback={<ZoneLinks overview={undefined} />}>
             <ZoneLinks overview={props.overview} />
           </Loading>
         </Errored>
-      </Scene>
-    </section>
+      </SkyZones>
+    </>
   );
 }
 
@@ -75,17 +77,20 @@ function Sections(props: { overview: Overview; evidence: Evidence }) {
 
 export function HomePage() {
   usePageTitle(() => "Qué sabe la ciencia del clima del Perú");
+  useView(() => "home");
   const overview = createMemo(() => readOverview());
   const evidence = createMemo(() => readEvidence());
 
   return (
     <>
-      <Hero overview={overview()} />
-      <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
-        <Loading fallback={<div class="home-questions" aria-busy="true" />}>
-          <Sections overview={overview()} evidence={evidence()} />
-        </Loading>
-      </Errored>
+      <Welcome overview={overview()} />
+      <Sheet>
+        <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
+          <Loading fallback={<div class="home-questions" aria-busy="true" />}>
+            <Sections overview={overview()} evidence={evidence()} />
+          </Loading>
+        </Errored>
+      </Sheet>
     </>
   );
 }

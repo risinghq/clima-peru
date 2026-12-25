@@ -18,16 +18,14 @@ function ThemePanel(props: { theme: Theme; questions: QuestionLink[] }) {
       <ThemePicture theme={props.theme} ratio={1.15} />
       <div class="theme-words">
         <a class="theme-lead" href={`/preguntas/${lead().slug}`}>
-          <h3 data-moving-title>{lead().question}</h3>
+          <h3>{lead().question}</h3>
           <p>{lead().short}</p>
         </a>
         <ul>
           <For each={props.questions.slice(1, 1 + LISTED)}>
             {(question) => (
               <li>
-                <a href={`/preguntas/${question.slug}`} data-moving-title>
-                  {question.question}
-                </a>
+                <a href={`/preguntas/${question.slug}`}>{question.question}</a>
               </li>
             )}
           </For>

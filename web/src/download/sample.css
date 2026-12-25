@@ -1,0 +1,60 @@
+.sample {
+  margin: 0;
+  background: var(--surface-raised);
+  font-size: var(--text-base);
+  line-height: 1.45;
+
+  & > figcaption {
+    padding: var(--space-4) var(--space-6);
+    background: var(--ink);
+    color: var(--bone);
+    font-weight: 600;
+  }
+
+  & dl {
+    margin: 0;
+    padding: var(--space-2) var(--space-6);
+  }
+
+  & dl > div {
+    display: grid;
+    grid-template-columns: 12.5rem minmax(0, 1fr);
+    gap: var(--space-1) var(--space-5);
+    padding-block: var(--space-2);
+
+    & + div {
+      border-top: 1px solid var(--border);
+    }
+  }
+
+  & dt {
+    color: var(--accent);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  & dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  & pre {
+    margin: 0;
+    padding: var(--space-6);
+    font-family: var(--font-mono);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+}
+
+.sample-empty {
+  color: var(--fg-muted);
+  font-style: italic;
+}
+
+@media (max-width: 39.99rem) {
+  .sample dl > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

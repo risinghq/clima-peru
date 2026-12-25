@@ -22,7 +22,7 @@ export const THEMES: Theme[] = [
     slug: "clima",
     name: "Lluvia, calor y desastres",
     view: { x: 1330, y: 122, height: 150 },
-    place: PLACES.tormenta,
+    place: PLACES.puna,
   },
   {
     slug: "campo",
@@ -52,7 +52,7 @@ export const THEMES: Theme[] = [
     slug: "energia",
     name: "Energía y emisiones",
     view: { x: 386, y: 210, height: 92 },
-    place: PLACES.turbinas,
+    place: PLACES.costa,
   },
 ];
 

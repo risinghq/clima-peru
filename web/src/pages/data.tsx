@@ -1,107 +1,71 @@
 import "./data.css";
-import { For } from "solid-js";
+import { createMemo, Errored, Loading } from "solid-js";
 
+import { readOverview, type Overview } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
-import { PageHero } from "../layout/page-hero.tsx";
+import { DownloadBuilder } from "../download/download-builder.tsx";
+import { findings, studies } from "../format.ts";
+import { PageHero, PageTitle } from "../layout/page-hero.tsx";
+import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
-import { exportHref } from "../search/query.ts";
+import { useView } from "../section/camera.ts";
+import { PLACES } from "../section/places.ts";
 
-const FILES = [
-  {
-    format: "csv",
-    name: "CSV",
-    about: "Un hallazgo por fila, con su cita textual, la cifra, el lugar, el periodo y el DOI.",
-  },
-  {
-    format: "bib",
-    name: "BibTeX",
-    about: "La referencia de cada estudio, para LaTeX o JabRef.",
-  },
-  {
-    format: "ris",
-    name: "RIS",
-    about: "Las mismas referencias, para Zotero, Mendeley o EndNote.",
-  },
-] as const;
+const CITATION =
+  "rising.sh (2026). Qué sabe la ciencia del clima del Perú [conjunto de datos]. " +
+  "https://clima.rising.sh/datos. Licencia CC BY 4.0.";
 
-const example = () =>
-  `curl "${location.origin}/api/findings?topic=glaciares&region=ancash&since=2015"`;
-
-function Files() {
+function Size(props: { overview: Overview }) {
   return (
-    <section>
-      <h2>Descargar todo</h2>
+    <>
+      {findings(props.overview.findings)} de {studies(props.overview.studies)}
+    </>
+  );
+}
+
+function Citing() {
+  return (
+    <section class="data-citing">
+      <h2>Cómo citarlos</h2>
       <div>
-        <ul class="data-files">
-          <For each={FILES}>
-            {(file) => (
-              <li>
-                <a href={exportHref(file.format)} target="_self" download>
-                  <strong>{file.name}</strong>
-                  <span>{file.about}</span>
-                </a>
-              </li>
-            )}
-          </For>
-        </ul>
+        <blockquote>{CITATION}</blockquote>
+        <CopyButton text={CITATION} label="Copiar la cita" />
         <p>
-          ¿Solo necesitas una parte? Filtra los <a href="/hallazgos">hallazgos</a> y descarga esa
-          búsqueda.
+          Si usas un hallazgo, cita también su estudio: cada fila trae sus autores y su DOI. La
+          licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a> te
+          deja copiarlos, cambiarlos y publicarlos. El código y cada lectura están en{" "}
+          <a href="https://github.com/risinghq/clima-peru">GitHub</a>.
         </p>
       </div>
     </section>
   );
 }
 
-function Api() {
-  return (
-    <section>
-      <h2>Consultar la API</h2>
-      <div>
-        <p>
-          Responde sin clave. Este ejemplo pide los hallazgos sobre glaciares de Áncash desde 2015:
-        </p>
-        <pre tabindex="0">
-          <code>{example()}</code>
-        </pre>
-        <CopyButton text={example()} label="Copiar el ejemplo" />
-        <p>
-          <a href="/api/docs" target="_self">
-            Ver toda la API
-          </a>
-        </p>
-      </div>
-    </section>
-  );
-}
-
-/** The ways to take the data away: files, the API and the repository. */
+/** Where a researcher takes the data: chooses a part, sees it, and downloads or queries it. */
 export function DataPage() {
   usePageTitle(() => "Datos abiertos");
+  useView(() => PLACES.valles);
+  const overview = createMemo(() => readOverview());
 
   return (
     <>
-      <PageHero title="Datos abiertos">
-        <p>
-          Descarga los hallazgos y sus fuentes. Puedes usarlos y publicarlos con la licencia{" "}
-          <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, si dices de
-          dónde salen.
-        </p>
+      <PageHero>
+        <PageTitle text="Datos abiertos" />
       </PageHero>
-      <div class="page data">
-        <Files />
-        <Api />
-        <section>
-          <h2>Ver el código</h2>
-          <div>
-            <p>
-              Cada lectura es un archivo de texto en{" "}
-              <a href="https://github.com/risinghq/clima-peru">GitHub</a>, junto al programa que la
-              escribió y la comprobó.
-            </p>
-          </div>
-        </section>
-      </div>
+      <Sheet>
+        <div class="page data">
+          <p class="lead">
+            <Errored fallback="Todos los hallazgos y sus estudios">
+              <Loading fallback="Todos los hallazgos y sus estudios">
+                <Size overview={overview()} />
+              </Loading>
+            </Errored>
+            , para tu hoja de cálculo, tu bibliografía o tu programa.
+          </p>
+          <DownloadBuilder />
+          <Citing />
+        </div>
+      </Sheet>
     </>
   );
 }

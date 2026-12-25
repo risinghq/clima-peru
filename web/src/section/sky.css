@@ -1,0 +1,127 @@
+/* The sky is always as tall as the screen, and each page covers its lower part with
+   its own sheet. So only the drawing and the sheet move from one page to the next. */
+.sky {
+  --sky-height: var(--sky-page);
+
+  position: absolute;
+  inset: 0 0 auto;
+  height: max(var(--sky-home), var(--sky-page));
+  overflow: clip;
+  background: var(--daylight);
+  container-type: inline-size;
+
+  /* The same colours, ended where the shorter sky ends. */
+  &::before {
+    position: absolute;
+    inset: 0;
+    background: var(--daylight) top / 100% var(--sky-page) no-repeat var(--sky-low);
+    content: "";
+    transition: opacity var(--move-time) var(--move-ease);
+  }
+
+  &[data-view="home"] {
+    --sky-height: var(--sky-home);
+
+    &::before {
+      opacity: 0;
+    }
+  }
+
+  /* Not displayed, so that the first view of a visit is simply there and fades nothing. */
+  &:not([data-view])::before,
+  &:not([data-view]) .country {
+    display: none;
+  }
+
+  & .country {
+    --country-width: max(100cqw, 84rem);
+
+    position: absolute;
+    top: calc(var(--sky-height) - var(--country-width) * 326 / 1440);
+    left: 0;
+    width: var(--country-width);
+  }
+}
+
+/* The country scrolls sideways where the screen is too narrow for its seven zones. */
+.sky-window {
+  position: absolute;
+  inset: 0;
+  overflow: auto hidden;
+  scrollbar-width: none;
+}
+
+/* A close-up. The height of the land sets the scale, so a phone sees the same place
+   with less around it. */
+.sky[data-view="place"] {
+  --land-height: max(11rem, 19vw);
+  --unit: calc(var(--land-height) / var(--place-height));
+
+  & .sky-window {
+    overflow: hidden;
+  }
+
+  & .country {
+    --country-width: calc(1440 * var(--unit));
+
+    top: calc(var(--sky-height) - var(--land-height) - var(--place-top) * var(--unit));
+    /* The place in the middle, or as near as the ends of the drawing let it. */
+    left: clamp(
+      100cqw - var(--country-width) * var(--full-reach),
+      50cqw - var(--place-x) * var(--unit),
+      0px
+    );
+  }
+
+  /* The birds, the clouds and the rain would pass behind the words, and the full glow would
+     wash them out. A filter, because the rain already animates its opacity. */
+  &
+    :is(
+      [data-part="flock"],
+      [data-part="condor"],
+      [data-part$="cloud"],
+      [data-part="cloud-bank"],
+      [data-part^="rain"]
+    ) {
+    filter: opacity(0);
+  }
+
+  & .country-glow {
+    scale: 0.46;
+  }
+}
+
+.sky-zones > [role="group"] {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: var(--zone-columns);
+}
+
+.sky
+  :is(
+    [data-part="flock"],
+    [data-part="condor"],
+    [data-part$="cloud"],
+    [data-part="cloud-bank"],
+    [data-part^="rain"]
+  ) {
+  transition: filter var(--move-time) var(--move-ease);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sky .country-glow {
+    transition: scale var(--move-time) var(--move-ease);
+  }
+
+  .sky .country {
+    transform-origin: 0 0;
+    transition: transform var(--move-time) var(--move-ease);
+  }
+}
+
+@media print {
+  .sky {
+    display: none;
+  }
+}

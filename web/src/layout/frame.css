@@ -1,15 +1,22 @@
-.frame-header {
-  --header-height: 4.25rem;
+.frame {
+  position: relative;
 
+  /* The sky lies behind the words, and its zones are pressed through the gaps in them. */
+  & > main {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+  }
+}
+
+.frame-header {
+  position: relative;
+  z-index: 2;
+  height: var(--header-height);
   padding-inline: var(--page-margin);
   border-bottom: 0;
-  background: var(--surface);
+  background: none;
   backdrop-filter: none;
-
-  /* The colour at the top of --daylight. */
-  &[data-daylight] {
-    --surface: var(--ember);
-  }
 
   & .site-links {
     margin-inline-start: auto;

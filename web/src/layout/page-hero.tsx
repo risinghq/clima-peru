@@ -1,36 +1,36 @@
 import "./page-hero.css";
-import { Show, type ParentProps } from "solid-js";
+import type { ParentProps } from "solid-js";
 
-import type { Place } from "../section/places.ts";
-import { Stage } from "../section/stage.tsx";
+/** Three lines of a wide screen. Half of the studies have a longer title. */
+const LONG_TITLE = 110;
 
-type PageHeroProps = ParentProps<{
-  title: string;
+type PageTitleProps = {
+  text: string;
   /** The title is a study's own: long, and set smaller. */
   isPaper?: boolean;
-  place?: Place;
-}>;
+};
 
-/** One study in five has a longer title, some in two languages. */
-const LONG_TITLE = 140;
+export function PageTitle(props: PageTitleProps) {
+  const size = () => {
+    if (!props.isPaper) return undefined;
+    return props.text.length > LONG_TITLE ? "long" : "paper";
+  };
 
-/** The dusk every inner page opens with: its title, a few words, and a place of the country. */
-export function PageHero(props: PageHeroProps) {
   return (
-    <header
-      class="page-hero"
-      data-ground="dusk"
-      data-staged={props.place ? "" : undefined}
-      data-paper={props.isPaper ? "" : undefined}
-      data-long-title={props.title.length > LONG_TITLE ? "" : undefined}
-    >
-      <div class="page">
-        <div class="page-hero-words">
-          <h1>{props.title}</h1>
-          {props.children}
-        </div>
-      </div>
-      <Show when={props.place}>{(place) => <Stage place={place()} />}</Show>
+    <h1 class="page-title" data-size={size()}>
+      {props.text}
+    </h1>
+  );
+}
+
+/**
+ * The title of an inner page, in the open sky above the drawing. It is as tall on every page,
+ * so what a page has to explain goes on its sheet.
+ */
+export function PageHero(props: ParentProps) {
+  return (
+    <header class="page-hero" data-ground="sky">
+      <div class="page">{props.children}</div>
     </header>
   );
 }

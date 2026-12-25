@@ -1,32 +1,46 @@
 import "./study.css";
 import { LinkButton } from "@risinghq/ui/solid/button";
-import { Skeleton } from "@risinghq/ui/solid/elements";
 import { useParams } from "@solidjs/router";
-import { createMemo, Errored, For, Loading, Show } from "solid-js";
+import { createMemo, For, Show } from "solid-js";
 
 import { readStudy, type QuestionLink, type StudyDetail } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { FindingRow } from "../findings/finding-row.tsx";
 import { Quote } from "../findings/quote.tsx";
-import { longDate, sentences, shortList } from "../format.ts";
+import { longDate, sentences, shorten, shortList } from "../format.ts";
 import { FINDING_KINDS, STUDY_KINDS } from "../labels.ts";
-import { Unavailable } from "../layout/failure.tsx";
-import { PageHero } from "../layout/page-hero.tsx";
+import { PageTitle } from "../layout/page-hero.tsx";
+import { RecordPage } from "../layout/record-page.tsx";
 import { usePageTitle } from "../page-title.ts";
-import { placeOfZone } from "../section/places.ts";
+import { useView } from "../section/camera.ts";
+import { placeOfZone, PLACES } from "../section/places.ts";
 import { labelsOf, StudyReference } from "./study-reference.tsx";
 
 const authorNames = (detail: StudyDetail) =>
   shortList(detail.study.authors.map((author) => author.name));
 
-/** The study itself: its own title, who wrote it and the way to read it. */
+/** What fits above the drawing at every width. One title in a hundred is longer. */
+const TITLE_ROOM = 200;
+
+/** The study's own title, over the first zone it speaks of. */
+function Titled(props: { detail: StudyDetail }) {
+  const zone = () => labelsOf(props.detail, "zones")[0] ?? "";
+  usePageTitle(() => props.detail.study.title);
+  useView(() => placeOfZone(zone()) ?? PLACES.puna);
+
+  return <PageTitle text={shorten(props.detail.study.title, TITLE_ROOM)} isPaper />;
+}
+
+/** Who wrote it, where it was published and the way to read it. */
 function Head(props: { detail: StudyDetail }) {
   const study = () => props.detail.study;
-  const zone = () => labelsOf(props.detail, "zones")[0] ?? "";
 
   return (
-    <PageHero title={study().title} isPaper place={placeOfZone(zone())}>
-      <p>{authorNames(props.detail)}</p>
+    <div class="study-head">
+      <Show when={study().title.length > TITLE_ROOM}>
+        <p class="study-whole-title">{study().title}</p>
+      </Show>
+      <p class="lead">{authorNames(props.detail)}</p>
       <p>
         {STUDY_KINDS[study().kind] ?? "Documento"}, {study().year}
         <Show when={study().source}>. {study().source}</Show>
@@ -34,7 +48,7 @@ function Head(props: { detail: StudyDetail }) {
       <LinkButton variant="primary" size="lg" href={study().open_url ?? study().url}>
         {study().open_url ? "Leer el estudio completo" : "Ver el estudio en su fuente"}
       </LinkButton>
-    </PageHero>
+    </div>
   );
 }
 
@@ -47,9 +61,7 @@ function AnsweredBy(props: { questions: QuestionLink[] }) {
           <For each={props.questions}>
             {(question) => (
               <li>
-                <a href={`/preguntas/${question.slug}`} data-moving-title>
-                  {question.question}
-                </a>
+                <a href={`/preguntas/${question.slug}`}>{question.question}</a>
               </li>
             )}
           </For>
@@ -118,34 +130,30 @@ function Limits(props: { detail: StudyDetail }) {
 }
 
 function StudyRead(props: { detail: StudyDetail }) {
-  usePageTitle(() => props.detail.study.title);
-
   return (
-    <article>
+    <div class="page study">
       <Head detail={props.detail} />
-      <div class="page study">
-        <StudyReference detail={props.detail} />
-        <For
-          each={props.detail.findings}
-          fallback={
-            <p class="study-finding">
-              Este estudio no dejó ningún hallazgo que pudiéramos comprobar.
-            </p>
-          }
-        >
-          {(each) => <Finding each={each} detail={props.detail} />}
-        </For>
-        <Limits detail={props.detail} />
-        <Show when={props.detail.related.length}>
-          <section class="study-related">
-            <h2>Otros estudios sobre lo mismo</h2>
-            <ul class="finding-list">
-              <For each={props.detail.related}>{(card) => <FindingRow card={card} />}</For>
-            </ul>
-          </section>
-        </Show>
-      </div>
-    </article>
+      <StudyReference detail={props.detail} />
+      <For
+        each={props.detail.findings}
+        fallback={
+          <p class="study-finding">
+            Este estudio no dejó ningún hallazgo que pudiéramos comprobar.
+          </p>
+        }
+      >
+        {(each) => <Finding each={each} detail={props.detail} />}
+      </For>
+      <Limits detail={props.detail} />
+      <Show when={props.detail.related.length}>
+        <section class="study-related">
+          <h2>Otros estudios sobre lo mismo</h2>
+          <ul class="finding-list">
+            <For each={props.detail.related}>{(card) => <FindingRow card={card} />}</For>
+          </ul>
+        </section>
+      </Show>
+    </div>
   );
 }
 
@@ -155,20 +163,8 @@ export function StudyPage() {
   const detail = createMemo(() => readStudy(id()));
 
   return (
-    <Errored
-      fallback={(error, retry) => (
-        <Unavailable error={error()} missing="No tenemos este estudio" onRetry={retry} />
-      )}
-    >
-      <Loading
-        fallback={
-          <div class="page section" aria-busy="true" aria-label="Cargando el estudio">
-            <Skeleton style={{ height: "24rem" }} />
-          </div>
-        }
-      >
-        <StudyRead detail={detail()} />
-      </Loading>
-    </Errored>
+    <RecordPage title={<Titled detail={detail()} />} missing="No tenemos este estudio">
+      <StudyRead detail={detail()} />
+    </RecordPage>
   );
 }

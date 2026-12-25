@@ -71,6 +71,13 @@ def test_a_search_downloads_whole_as_a_table(client: Client) -> None:
     assert rows[1]["cifra"] == "20 %"
 
 
+def test_a_download_can_stop_after_its_first_findings(client: Client) -> None:
+    text = client.get("/api/findings/export?topic=agua&limit=1").text
+    rows = list(csv.DictReader(io.StringIO(text.removeprefix("\ufeff"))))
+
+    assert [each["id"] for each in rows] == [GLACIER_ID]
+
+
 def test_a_study_is_cited_once_in_each_format(client: Client) -> None:
     whole = client.get("/api/findings/export?format=ris&zone=puna&zone=valles").text
     one = client.get("/api/studies/W3/cite?format=bib").text

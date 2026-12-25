@@ -1,22 +1,20 @@
-/* The first screen: the words in the open sky, and the country along its foot. */
-.hero {
-  display: flex;
-  flex-direction: column;
-  min-height: calc(100svh - 4.25rem);
-  background: var(--daylight);
-}
+/* The first screen: the words in the open sky, with room at the foot for the country. */
+.home-words {
+  --country-height: max(22.64vw, 19rem);
 
-.hero-words {
-  position: relative;
-  z-index: 1;
   display: grid;
-  flex: 1;
   grid-template-columns: minmax(0, 1fr);
   align-content: center;
   justify-items: center;
   gap: clamp(1.25rem, 3svh, 2rem);
-  padding: var(--space-6) var(--page-margin) clamp(2rem, 6svh, 5rem);
+  height: calc(var(--sky-home) - var(--header-height));
+  padding: var(--space-4) var(--page-margin) calc(var(--country-height) + clamp(1.5rem, 6svh, 5rem));
+  background: none;
   text-align: center;
+
+  & > * {
+    pointer-events: auto;
+  }
 
   & h1 {
     font-size: clamp(2.25rem, min(6.4vw, 12svh), 6.5rem);

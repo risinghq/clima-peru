@@ -1,21 +1,9 @@
 .findings-search {
-  padding-top: var(--space-6);
-  background: var(--daylight);
-
-  & .page {
-    position: relative;
-    z-index: 1;
-    padding-bottom: var(--space-12);
-    display: grid;
-    grid-template-columns: auto minmax(0, 38rem);
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-4) var(--space-12);
-  }
-
-  & h1 {
-    font-size: var(--display-page);
-  }
+  display: grid;
+  grid-template-columns: auto minmax(0, 38rem);
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-12);
 }
 
 .findings {
@@ -71,7 +59,7 @@
 }
 
 @media (max-width: 63.99rem) {
-  .findings-search .page {
+  .findings-search {
     grid-template-columns: minmax(0, 1fr);
   }
 

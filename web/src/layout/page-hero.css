@@ -1,71 +1,36 @@
-/* The sky after sunset: dark over the words, and still burning behind the land. */
 .page-hero {
-  --stage-height: clamp(10rem, 19vw, 19rem);
+  height: calc(var(--sky-page) - var(--header-height));
+  padding-top: clamp(1rem, 2.25vw, 2rem);
+  background: none;
 
-  overflow: clip;
-  background: linear-gradient(var(--dusk), var(--ember));
-
-  &[data-staged] {
-    background: linear-gradient(
-      var(--dusk),
-      var(--ember) calc(100% - var(--stage-height)),
-      var(--sky) calc(100% - var(--stage-height) * 0.5),
-      var(--sky-low)
-    );
+  /* The zones of the drawing can be pressed around the words. */
+  & > .page > * {
+    pointer-events: auto;
   }
 }
 
-.page-hero-words {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  justify-items: start;
-  gap: var(--space-5);
-  max-width: 48rem;
-  padding-block: var(--space-8) var(--space-12);
+.page-title {
+  max-width: 50rem;
+  font-size: var(--display-page);
+  overflow-wrap: anywhere;
+  /* A title may choose its own line break. */
+  white-space: pre-line;
 
-  & > h1 {
-    font-size: var(--display-page);
-    overflow-wrap: anywhere;
-    /* A title may choose its own line break. */
-    white-space: pre-line;
-  }
-
-  & > p {
-    max-width: 38rem;
-    font-size: var(--text-xl);
-    line-height: 1.4;
-  }
-}
-
-.page-hero[data-paper] .page-hero-words {
-  & > h1 {
+  &[data-size="paper"] {
     font-size: var(--display-paper);
     line-height: 1.18;
   }
 
-  & > p {
-    max-width: 42rem;
-    font-size: var(--text-lg);
-    line-height: 1.45;
-  }
-}
-
-.page-hero[data-long-title] .page-hero-words > h1 {
-  max-width: 42rem;
-  font-size: var(--display-long);
-  line-height: 1.25;
-}
-
-/* Where the drawing fills the width, its peaks stand under the words. */
-@media (width < 64rem) {
-  .page-hero[data-staged] .page-hero-words {
-    padding-bottom: var(--space-16);
+  &[data-size="long"] {
+    max-width: 54rem;
+    font-size: var(--display-long);
+    line-height: 1.25;
   }
 }
 
 @media print {
-  .page-hero .stage {
-    display: none;
+  .page-hero {
+    height: auto;
+    color: var(--ink);
   }
 }

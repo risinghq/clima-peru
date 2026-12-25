@@ -8,9 +8,12 @@ import { OpenPoints } from "../evidence/open-points.tsx";
 import { count } from "../format.ts";
 import { REGIONS, TOPICS } from "../labels.ts";
 import { Failure } from "../layout/failure.tsx";
-import { PageHero } from "../layout/page-hero.tsx";
+import { PageHero, PageTitle } from "../layout/page-hero.tsx";
+import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { THEMES } from "../questions/themes.ts";
+import { useView } from "../section/camera.ts";
+import { PLACES } from "../section/places.ts";
 
 const PAIRS = Object.keys(REGIONS).length * Object.keys(TOPICS).length;
 
@@ -64,18 +67,23 @@ function Gaps(props: { evidence: Evidence }) {
 
 export function GapsPage() {
   usePageTitle(() => "Lo que falta investigar");
+  useView(() => PLACES["selva-baja"]);
   const evidence = createMemo(() => readEvidence());
 
   return (
     <>
-      <PageHero title="Lo que falta investigar" />
-      <div class="page gaps">
-        <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
-          <Loading fallback={<Skeleton style={{ height: "60rem" }} />}>
-            <Gaps evidence={evidence()} />
-          </Loading>
-        </Errored>
-      </div>
+      <PageHero>
+        <PageTitle text="Lo que falta investigar" />
+      </PageHero>
+      <Sheet>
+        <div class="page gaps">
+          <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
+            <Loading fallback={<Skeleton style={{ height: "60rem" }} />}>
+              <Gaps evidence={evidence()} />
+            </Loading>
+          </Errored>
+        </div>
+      </Sheet>
     </>
   );
 }

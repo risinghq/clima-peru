@@ -1,0 +1,77 @@
+.download {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-10) var(--space-16);
+  padding-top: var(--space-10);
+  border-top: 2px solid var(--ink);
+}
+
+.download-choice {
+  display: grid;
+  gap: var(--space-5);
+
+  & h2 {
+    font-size: var(--display-small);
+    line-height: 1.2;
+  }
+
+  & [role="status"] {
+    color: var(--fg-muted);
+    font-size: var(--text-base);
+    line-height: 1.45;
+  }
+}
+
+.download-result {
+  display: grid;
+  gap: var(--space-8);
+
+  &[data-pending] .sample {
+    opacity: 0.6;
+  }
+}
+
+.download-program {
+  display: grid;
+  gap: var(--space-3);
+
+  & h3 {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  & code {
+    font-family: var(--font-mono);
+    font-size: var(--text-base);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  & > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-5);
+  }
+
+  & a {
+    padding-block: var(--space-2);
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+@media (min-width: 64rem) {
+  .download {
+    grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
+  }
+
+  /* The choice stays in reach beside a long sample. */
+  .download-choice {
+    position: sticky;
+    top: var(--space-6);
+  }
+}

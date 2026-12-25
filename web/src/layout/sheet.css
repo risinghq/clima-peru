@@ -1,0 +1,21 @@
+.sheet {
+  /* It covers the part of the sky that only the home page shows. */
+  min-height: calc(max(var(--sky-home), var(--sky-page)) - var(--sky-page) + 1px);
+  background: var(--surface);
+  pointer-events: auto;
+}
+
+/* The first words of a page, where its title is not enough. */
+.lead {
+  max-width: 48rem;
+  font-size: clamp(1.375rem, 1.9vw, 1.625rem);
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sheet {
+    transform-origin: 0 0;
+    transition: transform var(--move-time) var(--move-ease);
+  }
+}

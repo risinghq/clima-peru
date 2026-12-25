@@ -1,6 +1,7 @@
 import { createRouter } from "@solidjs/router";
 import { Errored } from "solid-js";
 
+import { listFindings, readEvidence, readOverview, readQuestion, readStudy } from "./api.ts";
 import { Failure } from "./layout/failure.tsx";
 import { Frame } from "./layout/frame.tsx";
 import { DataPage } from "./pages/data.tsx";
@@ -12,17 +13,36 @@ import { MissingPage } from "./pages/missing.tsx";
 import { QuestionPage } from "./pages/question.tsx";
 import { QuestionsPage } from "./pages/questions.tsx";
 import { StudyPage } from "./pages/study.tsx";
+import { apiSearch, parseQuery } from "./search/query.ts";
 
+// Each route reads its data when a link to it is pointed at or pressed, so the page has its
+// words when it opens.
 const Router = createRouter({
   routes: [
-    { path: "/", component: HomePage },
-    { path: "/hallazgos", component: FindingsPage },
-    { path: "/preguntas", component: QuestionsPage },
-    { path: "/preguntas/:slug", component: QuestionPage },
-    { path: "/estudios/:id", component: StudyPage },
-    { path: "/vacios", component: GapsPage },
-    { path: "/datos", component: DataPage },
-    { path: "/metodo", component: MethodPage },
+    {
+      path: "/",
+      component: HomePage,
+      preload: () => void Promise.allSettled([readOverview(), readEvidence()]),
+    },
+    {
+      path: "/hallazgos",
+      component: FindingsPage,
+      preload: ({ location }) => void listFindings(apiSearch(parseQuery(location.query))),
+    },
+    { path: "/preguntas", component: QuestionsPage, preload: () => void readOverview() },
+    {
+      path: "/preguntas/:slug",
+      component: QuestionPage,
+      preload: ({ params }) => void readQuestion(params.slug ?? ""),
+    },
+    {
+      path: "/estudios/:id",
+      component: StudyPage,
+      preload: ({ params }) => void readStudy(params.id ?? ""),
+    },
+    { path: "/vacios", component: GapsPage, preload: () => void readEvidence() },
+    { path: "/datos", component: DataPage, preload: () => void readOverview() },
+    { path: "/metodo", component: MethodPage, preload: () => void readOverview() },
     { path: "*rest", component: MissingPage },
   ],
 });

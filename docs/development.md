@@ -56,10 +56,13 @@ the land, and one file for each part that moves. `country.tsx` stacks the layers
 and `country.css` moves them. A visitor who asks for less motion sees them
 still.
 
-Two components show the country. `Scene` shows all of it, with its seven zones.
-`Stage` shows one place, at the foot of a page's title. `places.ts` says where
-each place is in the drawing. When you move a part of the drawing, check its
-place there too.
+`sky.tsx` shows the drawing on every page, whole or close up. `places.ts` says
+where each close-up is. When you move a part of the drawing, check its place
+there too. Look at 390, 768, 1440 and 1920 pixels: no peak or cloud may stand
+behind a title.
+
+The `beyond` layer is more forest past the right edge. Only close-ups show it,
+so the last zone can stand in the middle of a wide screen.
 
 ## Change the printed page
 

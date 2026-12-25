@@ -10,6 +10,8 @@ import { FindingRow } from "../findings/finding-row.tsx";
 import { PagesNav } from "../findings/pages-nav.tsx";
 import { findings } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
+import { PageHero, PageTitle } from "../layout/page-hero.tsx";
+import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { Filters } from "../search/filters.tsx";
 import {
@@ -24,6 +26,7 @@ import {
   type Sort,
 } from "../search/query.ts";
 import { SearchBox } from "../search/search-box.tsx";
+import { useView } from "../section/camera.ts";
 import { ZonePicker } from "../section/zone-picker.tsx";
 
 const SORTS: { value: Sort; label: string }[] = [
@@ -61,6 +64,7 @@ export function FindingsPage() {
   const results = createMemo(() => listFindings(new URLSearchParams(search())));
 
   usePageTitle(() => query().text || "Hallazgos");
+  useView(() => "country");
 
   const clear = () => change({ ...EMPTY, text: query().text, sort: query().sort });
   // Without a question nothing is closer than anything else: the API puts the most important first.
@@ -70,89 +74,91 @@ export function FindingsPage() {
 
   return (
     <>
-      <section class="findings-search" data-ground="sky">
-        <div class="page">
-          <h1>Hallazgos</h1>
+      <PageHero>
+        <div class="findings-search">
+          <PageTitle text="Hallazgos" />
           <SearchBox text={query().text} onSearch={(text) => change({ text, sort: "relevance" })} />
         </div>
-        <Errored fallback={<ZonePicker counts={undefined} chosen={[]} onChange={() => {}} />}>
-          <Loading fallback={<ZonePicker counts={undefined} chosen={[]} onChange={() => {}} />}>
-            <ZonePicker
-              counts={results().facets.zones}
-              chosen={query().zones}
-              onChange={(zones) => change({ zones })}
-            />
-          </Loading>
-        </Errored>
-      </section>
-
-      <Errored
-        fallback={(_, retry) => (
-          <div class="page section">
-            <Failure onRetry={retry} />
-          </div>
-        )}
-      >
-        <Loading
-          fallback={
-            <div class="page section" aria-busy="true" aria-label="Cargando hallazgos">
-              <Skeleton style={{ height: "40rem" }} />
-            </div>
-          }
-        >
-          <div class="page findings" data-pending={isPending(() => results()) || undefined}>
-            <aside class="findings-filters" aria-label="Filtros">
-              {filters()}
-            </aside>
-
-            <section aria-label="Resultados">
-              <div class="findings-bar">
-                <p role="status">{findings(results().total)}</p>
-                <Show when={countFilters(query())}>
-                  <Button variant="ghost" size="sm" onClick={clear}>
-                    Quitar filtros
-                  </Button>
-                </Show>
-                <div class="findings-drawer">
-                  <Drawer title="Filtros" trigger="Filtros">
-                    {filters()}
-                  </Drawer>
-                </div>
-                <Select
-                  class="findings-sort"
-                  aria-label="Orden"
-                  options={sorts()}
-                  value={sort()}
-                  onValueChange={(value) => change({ sort: value as Sort })}
-                />
-              </div>
-
-              <Show
-                when={results().total}
-                fallback={
-                  <EmptyState
-                    title="Ningún hallazgo coincide"
-                    description="Prueba con otras palabras o quita algún filtro."
-                    actions={<Button onClick={() => change(EMPTY)}>Empezar de nuevo</Button>}
-                  />
-                }
-              >
-                <Downloads query={query()} />
-                <ul class="finding-list">
-                  <For each={results().findings}>{(card) => <FindingRow card={card} />}</For>
-                </ul>
-                <Show when={results().pages > 1}>
-                  <PagesNav
-                    pages={results().pages}
-                    page={results().page}
-                    hrefOf={(page) => findingsHref({ ...query(), page })}
-                  />
-                </Show>
-              </Show>
-            </section>
-          </div>
+      </PageHero>
+      <Errored fallback={<ZonePicker counts={undefined} chosen={[]} onChange={() => {}} />}>
+        <Loading fallback={<ZonePicker counts={undefined} chosen={[]} onChange={() => {}} />}>
+          <ZonePicker
+            counts={results().facets.zones}
+            chosen={query().zones}
+            onChange={(zones) => change({ zones })}
+          />
         </Loading>
       </Errored>
+
+      <Sheet>
+        <Errored
+          fallback={(_, retry) => (
+            <div class="page section">
+              <Failure onRetry={retry} />
+            </div>
+          )}
+        >
+          <Loading
+            fallback={
+              <div class="page section" aria-busy="true" aria-label="Cargando hallazgos">
+                <Skeleton style={{ height: "40rem" }} />
+              </div>
+            }
+          >
+            <div class="page findings" data-pending={isPending(() => results()) || undefined}>
+              <aside class="findings-filters" aria-label="Filtros">
+                {filters()}
+              </aside>
+
+              <section aria-label="Resultados">
+                <div class="findings-bar">
+                  <p role="status">{findings(results().total)}</p>
+                  <Show when={countFilters(query())}>
+                    <Button variant="ghost" size="sm" onClick={clear}>
+                      Quitar filtros
+                    </Button>
+                  </Show>
+                  <div class="findings-drawer">
+                    <Drawer title="Filtros" trigger="Filtros">
+                      {filters()}
+                    </Drawer>
+                  </div>
+                  <Select
+                    class="findings-sort"
+                    aria-label="Orden"
+                    options={sorts()}
+                    value={sort()}
+                    onValueChange={(value) => change({ sort: value as Sort })}
+                  />
+                </div>
+
+                <Show
+                  when={results().total}
+                  fallback={
+                    <EmptyState
+                      title="Ningún hallazgo coincide"
+                      description="Prueba con otras palabras o quita algún filtro."
+                      actions={<Button onClick={() => change(EMPTY)}>Empezar de nuevo</Button>}
+                    />
+                  }
+                >
+                  <Downloads query={query()} />
+                  <ul class="finding-list">
+                    <For each={results().findings}>{(card) => <FindingRow card={card} />}</For>
+                  </ul>
+                  <Show when={results().pages > 1}>
+                    <PagesNav
+                      pages={results().pages}
+                      page={results().page}
+                      hrefOf={(page) => findingsHref({ ...query(), page })}
+                    />
+                  </Show>
+                </Show>
+              </section>
+            </div>
+          </Loading>
+        </Errored>
+      </Sheet>
     </>
   );
 }

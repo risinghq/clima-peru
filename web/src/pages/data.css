@@ -1,91 +1,45 @@
 .data {
-  padding-block: var(--space-4) var(--space-16);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-12);
+  padding-block: var(--space-12) var(--space-24);
+}
 
-  & > section {
-    display: grid;
-    gap: var(--space-5);
-    padding-block: var(--space-10) var(--space-12);
-    line-height: 1.5;
-
-    & > div {
-      display: grid;
-      justify-items: start;
-      gap: var(--space-5);
-    }
-
-    & + section {
-      border-top: 2px solid var(--ink);
-    }
-  }
+.data-citing {
+  display: grid;
+  gap: var(--space-5) var(--space-16);
+  padding-top: var(--space-10);
+  border-top: 2px solid var(--ink);
 
   & h2 {
     font-size: var(--display-small);
     line-height: 1.2;
   }
 
-  & p {
-    max-width: 42rem;
+  & > div {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-5);
+    max-width: 44rem;
+    line-height: 1.5;
   }
 
-  & p a {
+  & blockquote {
+    margin: 0;
+    font-size: var(--text-xl);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  & a {
     color: var(--accent);
     text-decoration: underline;
     text-underline-offset: 0.2em;
   }
-
-  & pre {
-    max-width: 100%;
-    margin: 0;
-    padding: var(--space-5) var(--space-6);
-    background: var(--ink);
-    color: var(--bone);
-    font-size: 1rem;
-    line-height: 1.5;
-    overflow-wrap: anywhere;
-    white-space: pre-wrap;
-  }
-}
-
-.data-files {
-  display: grid;
-  gap: var(--space-4);
-  width: 100%;
-
-  & a {
-    display: grid;
-    align-content: start;
-    gap: var(--space-2);
-    height: 100%;
-    padding: var(--space-6);
-    background: var(--ember);
-    color: var(--bone);
-    line-height: 1.45;
-    text-decoration: none;
-  }
-
-  & strong {
-    font-family: var(--font-display);
-    font-size: var(--display-section);
-    font-weight: 400;
-    line-height: 1.2;
-  }
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .data-files a:hover {
-    background: var(--dusk);
-  }
-}
-
-@media (min-width: 48rem) {
-  .data-files {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 }
 
 @media (min-width: 64rem) {
-  .data > section {
-    grid-template-columns: minmax(0, 18rem) minmax(0, 1fr);
-    column-gap: var(--space-16);
+  .data-citing {
+    grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
   }
 }

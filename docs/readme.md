@@ -5,5 +5,7 @@
 3. [Findings](findings.md): how findings and answers are written, checked and
    corrected.
 4. [Search](search.md): how findings are ranked.
-5. [Development](development.md): run, check and change the project.
-6. [Deploy](deploy.md): put the site on a host.
+5. [Design](design.md): the one drawing, the two heights and what each motion is
+   for.
+6. [Development](development.md): run, check and change the project.
+7. [Deploy](deploy.md): put the site on a host.

@@ -224,12 +224,14 @@ def export_findings(
     library: NamedDependency[Library],
     results: NamedDependency[Results],
     file_format: Annotated[ExportFormat, QueryParameter(name="format")] = "csv",
+    limit: Annotated[int | None, QueryParameter(ge=1)] = None,
 ) -> Response[str]:
     """Todos los hallazgos de una búsqueda en CSV, o sus estudios en BibTeX o RIS. Lee los
-    mismos filtros que la búsqueda."""
-    readings = [library.readings[each.study_id] for each in results.findings]
+    mismos filtros que la búsqueda. Con `limit`, solo los primeros hallazgos."""
+    findings = results.findings[:limit]
+    readings = [library.readings[each.study_id] for each in findings]
     if file_format == "csv":
-        text = as_csv(zip(results.findings, readings, strict=True))
+        text = as_csv(zip(findings, readings, strict=True))
         return _download(text, "clima-peru", file_format)
 
     # A study with several findings is one reference.

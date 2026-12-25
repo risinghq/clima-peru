@@ -3,8 +3,9 @@ import { Site, SiteHeader, SkipLink } from "@risinghq/ui/solid/shell";
 import { useLocation } from "@solidjs/router";
 import { For, type ParentProps } from "solid-js";
 
+import { Sky } from "../section/sky.tsx";
 import { Brand } from "./brand.tsx";
-import { usePageTransition } from "./page-transition.ts";
+import { usePageChange } from "./page-change.ts";
 
 const PAGES = [
   { href: "/preguntas", name: "Preguntas" },
@@ -13,9 +14,6 @@ const PAGES = [
   { href: "/datos", name: "Datos" },
   { href: "/metodo", name: "Cómo se hizo" },
 ];
-
-/** The pages under the vermilion sky of the whole drawing. The others open at dusk. */
-const DAYLIGHT = ["/", "/hallazgos"];
 
 function PageLinks() {
   const location = useLocation();
@@ -33,23 +31,28 @@ function PageLinks() {
   );
 }
 
-/** What every page sits in. The home shows the brand alone: its own sections lead on. */
+/**
+ * What every page sits in: one sky with the country under it, which stays from page to page.
+ * The home shows the brand alone, because its own sections lead on.
+ */
 export function Frame(props: ParentProps) {
   const location = useLocation();
-  usePageTransition();
+  usePageChange();
 
   return (
     <Site>
       <SkipLink>Ir al contenido</SkipLink>
-      <SiteHeader
-        class="frame-header"
-        data-ground="dusk"
-        data-daylight={DAYLIGHT.includes(location.pathname) ? "" : undefined}
-        position="static"
-        logo={<Brand />}
-        links={location.pathname === "/" ? undefined : <PageLinks />}
-      />
-      <main id="main">{props.children}</main>
+      <div class="frame">
+        <Sky />
+        <SiteHeader
+          class="frame-header"
+          data-ground="sky"
+          position="static"
+          logo={<Brand />}
+          links={location.pathname === "/" ? undefined : <PageLinks />}
+        />
+        <main id="main">{props.children}</main>
+      </div>
     </Site>
   );
 }

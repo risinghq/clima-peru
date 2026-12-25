@@ -83,8 +83,10 @@ export function findingsHref(query: Partial<Query>) {
 
 /** What the list and its download both ask the API for. */
 function apiFilters(query: Query) {
-  const search = new URLSearchParams({ sort: query.sort });
+  const search = new URLSearchParams();
 
+  // The API sorts by relevance unless it is told otherwise.
+  if (query.sort !== EMPTY.sort) search.set("sort", query.sort);
   if (query.text) search.set("q", query.text);
   if (query.since) search.set("since", String(query.since));
   if (query.until) search.set("until", String(query.until));
@@ -102,12 +104,21 @@ export function apiSearch(query: Query) {
   return search;
 }
 
-/** The file with every finding of a search, or with its studies as references. */
-export function exportHref(format: ExportFormat, query: Partial<Query> = {}) {
-  const search = apiFilters({ ...EMPTY, ...query });
-  search.set("format", format);
-  return `/api/findings/export?${search}`;
+/** The first page of a search in the API, as a program would ask for it. */
+export function apiHref(query: Query) {
+  const search = apiFilters(query);
+  return search.size ? `/api/findings?${search}` : "/api/findings";
 }
+
+export function exportSearch(format: ExportFormat, query: Query) {
+  const search = apiFilters(query);
+  search.set("format", format);
+  return search;
+}
+
+/** The file with every finding of a search, or with its studies as references. */
+export const exportHref = (format: ExportFormat, query: Query) =>
+  `/api/findings/export?${exportSearch(format, query)}`;
 
 export const countFilters = (query: Query) =>
   FACET_NAMES.reduce((total, name) => total + query[name].length, 0) +

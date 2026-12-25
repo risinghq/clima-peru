@@ -26,7 +26,7 @@
     --font-mono: ui-monospace, "SF Mono", Consolas, monospace;
     --heading-weight: 400;
     --tracking-tight: -0.02em;
-    --display-page: clamp(2.375rem, 4.6vw, 4rem);
+    --display-page: clamp(2.25rem, 4vw, 3.5rem);
     --display-section: clamp(1.875rem, 3vw, 2.625rem);
     --display-paper: clamp(1.625rem, 2.7vw, 2.375rem);
     --display-long: clamp(1.25rem, 1.9vw, 1.625rem);
@@ -49,6 +49,25 @@
 
     --page-width: 76rem;
     --page-margin: clamp(1rem, 2.25vw, 3rem);
+    --header-height: 4.25rem;
+
+    /* The two heights of the sky, from the top of the page to the ground line. The
+       country is 22.64% as tall as it is wide, and the words stand above it. */
+    --sky-page: max(30rem, 22.64vw + 9.6rem);
+    --sky-home: max(100svh, max(22.64vw, 19rem) + 26rem);
+
+    /* A change of page. The camera and the sheet share one clock. */
+    --move-time: 700ms;
+    --move-ease: var(--ease-in-out);
+    --fade-out: 120ms;
+    --fade-in: 240ms;
+  }
+
+  /* The search box stands under its title here, and the summit under both. */
+  @media (max-width: 63.99rem) {
+    :root {
+      --sky-page: 32rem;
+    }
   }
 
   [data-ground="sky"] {

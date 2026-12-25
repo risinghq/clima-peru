@@ -1,0 +1,31 @@
+/* It is there in a close-up and until the camera has left it. While the whole country
+   shows it is gone, or a phone could scroll past the end of the seven zones. */
+.country-beyond {
+  position: absolute;
+  inset-block: 0;
+  display: none;
+  pointer-events: none;
+  transition: display var(--move-time) step-end allow-discrete;
+
+  .sky[data-view="place"] & {
+    display: block;
+    transition: none;
+  }
+
+  & > img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  /* The evening of country-light, where it ends. */
+  &::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 82%, rgb(16 22 26 / 0.5) 92%), rgb(38 12 15 / 0.2);
+    mask-image: linear-gradient(transparent, black 55%);
+    content: "";
+  }
+}

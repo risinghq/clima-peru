@@ -83,9 +83,13 @@ magnifier) and `pages`. `api.ts` holds every request and its types.
 `search/query.ts` reads and writes the search in the address, so a link
 reproduces a search. `brand.css` holds the palette and the type sizes.
 
-`layout/page-transition.ts` moves from one page to the next with a view
-transition. A link whose title carries `data-moving-title` takes that title to
-the top of the page it opens. A browser without view transitions, or a visitor
-who asks for less motion, gets the new page at once. So does the back button.
+`layout/frame.tsx` holds what stays from page to page: the header and one
+drawing of the country, `section/sky.tsx`. A page says with `useView` which part
+of the drawing it is about, and writes its content on a `Sheet` that covers the
+rest. `layout/page-change.ts` runs the change from one page to the next.
+[Design](design.md) explains both.
+
+`download` is the part of `/datos` that builds a file. It asks the export for
+one finding with `limit=1`, so the sample is the start of the real file.
 
 The API returns slugs such as `el-nino`. `labels.ts` gives them Spanish names.

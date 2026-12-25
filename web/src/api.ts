@@ -128,16 +128,40 @@ export type Evidence = {
 
 export class NotFound extends Error {}
 
-async function read<Answer>(path: string): Promise<Answer> {
+async function fetchText(path: string): Promise<string> {
   const response = await fetch(`/api${path}`);
   if (response.status === 404) throw new NotFound(path);
   if (!response.ok) throw new Error(`The API answered ${response.status} to ${path}`);
+  return response.text();
+}
 
-  const body = await response.text();
-  return JSON.parse(body, (key, value) =>
+async function fetchAnswer<Answer>(path: string): Promise<Answer> {
+  return JSON.parse(await fetchText(path), (key, value) =>
     typeof value === "string" && !VERBATIM.has(key) ? joinUnits(value) : value,
   );
 }
+
+/** Every answer of this visit. The data only changes when the site is deployed. */
+const answers = new Map<string, Promise<unknown>>();
+const unfinished = new Set<Promise<unknown>>();
+
+/** Reads a path once, so a page can be asked for before it is opened. */
+function read<Answer>(
+  path: string,
+  load: (path: string) => Promise<Answer> = fetchAnswer<Answer>,
+): Promise<Answer> {
+  const known = answers.get(path);
+  if (known) return known as Promise<Answer>;
+
+  const answer = load(path);
+  answers.set(path, answer);
+  unfinished.add(answer);
+  answer.catch(() => answers.delete(path)).finally(() => unfinished.delete(answer));
+  return answer;
+}
+
+/** Waits for what is being read now, whether it arrives or fails. */
+export const settled = () => Promise.allSettled(unfinished);
 
 // The studies' own words stay as they are.
 const VERBATIM = new Set(["quote", "title"]);
@@ -156,3 +180,6 @@ export const readStudy = (id: string) => read<StudyDetail>(`/studies/${encodeURI
 export const readQuestion = (slug: string) =>
   read<AnswerDetail>(`/questions/${encodeURIComponent(slug)}`);
 export const listFindings = (search: URLSearchParams) => read<FindingPage>(`/findings?${search}`);
+/** The start of a download: the file as it is, with its first finding alone. */
+export const readSample = (search: URLSearchParams) =>
+  read(`/findings/export?${search}&limit=1`, fetchText);

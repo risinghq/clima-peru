@@ -3,10 +3,12 @@ import { createMemo, Errored, For, Loading } from "solid-js";
 
 import { readOverview, type Overview } from "../api.ts";
 import { count, findings, studies } from "../format.ts";
-import { PageHero } from "../layout/page-hero.tsx";
+import { PageHero, PageTitle } from "../layout/page-hero.tsx";
+import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
-import { PLACES } from "../section/places.ts";
 import { CheckedExample } from "../paper/checked-example.tsx";
+import { useView } from "../section/camera.ts";
+import { PLACES } from "../section/places.ts";
 
 const LIMITS = [
   {
@@ -67,61 +69,71 @@ function Limits() {
   );
 }
 
+function Notes() {
+  return (
+    <div class="page method-notes">
+      <section>
+        <h2>De dónde salen los estudios</h2>
+        <p>
+          De <a href="https://openalex.org">OpenAlex</a>, un catálogo abierto de la investigación
+          mundial. Entran los trabajos que tratan del clima, nombran al Perú y tienen al menos un
+          autor de una institución peruana. Quedan fuera los retractados.
+        </p>
+      </section>
+      <section>
+        <h2>Cómo se responde una pregunta</h2>
+        <p>
+          Nosotros elegimos las preguntas. Un modelo las responde solo con los hallazgos publicados
+          y pone al lado de cada frase los que la sostienen. Otro modelo revisa cada frase, y lo que
+          no se sostiene se quita.
+        </p>
+      </section>
+      <section>
+        <h2>Cómo corregir un error</h2>
+        <p>
+          Si algo está mal,{" "}
+          <a href="https://github.com/risinghq/clima-peru/issues">avísanos en GitHub</a>. Cada
+          lectura es un archivo público, y ahí queda qué se corrigió y cuándo. También puedes{" "}
+          <a href="/datos">descargar los datos</a>.
+        </p>
+      </section>
+      <section>
+        <h2>De dónde viene la idea</h2>
+        <p>
+          De <a href="https://cienciaclimatica.igp.gob.pe/">Ciencia Climática</a>, del Instituto
+          Geofísico del Perú, donde especialistas escriben y firman sus interpretaciones. Si buscas
+          la lectura de un experto, ve allí. Este proyecto no tiene relación con el IGP ni copia sus
+          textos.
+        </p>
+      </section>
+    </div>
+  );
+}
+
 export function MethodPage() {
   usePageTitle(() => "Cómo se hizo");
+  useView(() => PLACES.nieve);
   const overview = createMemo(() => readOverview());
 
   return (
     <article>
-      <PageHero title={"Una máquina lee.\nTú puedes comprobarlo."} place={PLACES.sierra}>
-        <p>
-          <Errored fallback={READING}>
-            <Loading fallback={READING}>
-              <Read overview={overview()} />
-            </Loading>
-          </Errored>
-        </p>
+      <PageHero>
+        <PageTitle text={"Una máquina lee.\nTú puedes comprobarlo."} />
       </PageHero>
-
-      <CheckedExample />
-      <Limits />
-
-      <div class="page method-notes">
-        <section>
-          <h2>De dónde salen los estudios</h2>
-          <p>
-            De <a href="https://openalex.org">OpenAlex</a>, un catálogo abierto de la investigación
-            mundial. Entran los trabajos que tratan del clima, nombran al Perú y tienen al menos un
-            autor de una institución peruana. Quedan fuera los retractados.
+      <Sheet>
+        <div class="page method-reading">
+          <p class="lead">
+            <Errored fallback={READING}>
+              <Loading fallback={READING}>
+                <Read overview={overview()} />
+              </Loading>
+            </Errored>
           </p>
-        </section>
-        <section>
-          <h2>Cómo se responde una pregunta</h2>
-          <p>
-            Nosotros elegimos las preguntas. Un modelo las responde solo con los hallazgos
-            publicados y pone al lado de cada frase los que la sostienen. Otro modelo revisa cada
-            frase, y lo que no se sostiene se quita.
-          </p>
-        </section>
-        <section>
-          <h2>Cómo corregir un error</h2>
-          <p>
-            Si algo está mal,{" "}
-            <a href="https://github.com/risinghq/clima-peru/issues">avísanos en GitHub</a>. Cada
-            lectura es un archivo público, y ahí queda qué se corrigió y cuándo. También puedes{" "}
-            <a href="/datos">descargar los datos</a>.
-          </p>
-        </section>
-        <section>
-          <h2>De dónde viene la idea</h2>
-          <p>
-            De <a href="https://cienciaclimatica.igp.gob.pe/">Ciencia Climática</a>, del Instituto
-            Geofísico del Perú, donde especialistas escriben y firman sus interpretaciones. Si
-            buscas la lectura de un experto, ve allí. Este proyecto no tiene relación con el IGP ni
-            copia sus textos.
-          </p>
-        </section>
-      </div>
+        </div>
+        <CheckedExample />
+        <Limits />
+        <Notes />
+      </Sheet>
     </article>
   );
 }

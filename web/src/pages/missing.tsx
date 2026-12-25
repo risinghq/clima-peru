@@ -1,12 +1,19 @@
-import { Missing } from "../layout/failure.tsx";
+import { PageHero, PageTitle } from "../layout/page-hero.tsx";
+import { Nowhere } from "../layout/record-page.tsx";
+import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
 
 export function MissingPage() {
   usePageTitle(() => "Página no encontrada");
 
   return (
-    <div class="page section">
-      <Missing title="Esta página no existe" description="Puede que la dirección haya cambiado." />
-    </div>
+    <>
+      <PageHero>
+        <PageTitle text="Esta página no existe" />
+      </PageHero>
+      <Sheet>
+        <Nowhere reason="Puede que la dirección haya cambiado." />
+      </Sheet>
+    </>
   );
 }

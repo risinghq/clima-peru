@@ -1,5 +1,23 @@
 .study {
-  padding-bottom: var(--space-24);
+  padding-block: var(--space-12) var(--space-24);
+}
+
+.study-head {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+  padding-bottom: var(--space-8);
+
+  & > .lead + p {
+    color: var(--fg-muted);
+  }
+}
+
+.study-whole-title {
+  max-width: 48rem;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
 }
 
 .study-finding {
@@ -118,7 +136,7 @@
 @media print {
   .study-related,
   .study-finding [data-slot="button"],
-  .page-hero [data-slot="button"] {
+  .study-head [data-slot="button"] {
     display: none;
   }
 }

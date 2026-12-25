@@ -1,18 +1,18 @@
 import "./question.css";
-import { Skeleton } from "@risinghq/ui/solid/elements";
 import { useParams } from "@solidjs/router";
-import { createMemo, Errored, For, Loading, Show } from "solid-js";
+import { createMemo, For, Show } from "solid-js";
 
 import { readQuestion, type AnswerDetail, type QuestionLink } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { Quote } from "../findings/quote.tsx";
 import { citation, longDate } from "../format.ts";
-import { Unavailable } from "../layout/failure.tsx";
-import { PageHero } from "../layout/page-hero.tsx";
+import { PageTitle } from "../layout/page-hero.tsx";
+import { RecordPage } from "../layout/record-page.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { QuestionList } from "../questions/question-list.tsx";
 import { Citations, Statements } from "../questions/statements.tsx";
 import { themeNamed, type Theme } from "../questions/themes.ts";
+import { useView } from "../section/camera.ts";
 
 /** The findings in the order the answer first cites them. */
 function citedIn({ answer }: AnswerDetail) {
@@ -77,24 +77,27 @@ function Related(props: { theme: Theme; questions: QuestionLink[] }) {
   );
 }
 
-function Answered(props: { detail: AnswerDetail }) {
+/** The question, over the part of the country its theme is about. */
+function Asked(props: { detail: AnswerDetail }) {
   usePageTitle(() => props.detail.answer.question);
+  useView(() => themeNamed(props.detail.theme)!.place);
 
+  return <PageTitle text={props.detail.answer.question} />;
+}
+
+function Answered(props: { detail: AnswerDetail }) {
   const answer = () => props.detail.answer;
   const cited = createMemo(() => citedIn(props.detail));
   const numberOf = (id: string) => cited().indexOf(id) + 1;
   const theme = () => themeNamed(props.detail.theme)!;
 
   return (
-    <article>
-      <PageHero title={answer().question} place={theme().place}>
-        <p>
+    <>
+      <div class="page question-body">
+        <p class="lead">
           {answer().short.text}
           <Citations findings={answer().short.findings} numberOf={numberOf} />
         </p>
-      </PageHero>
-
-      <div class="page question-body">
         <Statements title="Lo que se sabe" items={answer().known} numberOf={numberOf} />
         <Statements title="Donde no coinciden" items={answer().disputed} numberOf={numberOf} />
         <Statements title="Lo que se probó" items={answer().actions} numberOf={numberOf} />
@@ -109,7 +112,7 @@ function Answered(props: { detail: AnswerDetail }) {
       </div>
       <Proofs detail={props.detail} cited={cited()} />
       <Related theme={theme()} questions={props.detail.related} />
-    </article>
+    </>
   );
 }
 
@@ -119,20 +122,8 @@ export function QuestionPage() {
   const detail = createMemo(() => readQuestion(slug()));
 
   return (
-    <Errored
-      fallback={(error, retry) => (
-        <Unavailable error={error()} missing="No tenemos esta pregunta" onRetry={retry} />
-      )}
-    >
-      <Loading
-        fallback={
-          <div class="page section" aria-busy="true" aria-label="Cargando la respuesta">
-            <Skeleton style={{ height: "24rem" }} />
-          </div>
-        }
-      >
-        <Answered detail={detail()} />
-      </Loading>
-    </Errored>
+    <RecordPage title={<Asked detail={detail()} />} missing="No tenemos esta pregunta">
+      <Answered detail={detail()} />
+    </RecordPage>
   );
 }

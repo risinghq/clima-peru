@@ -41,6 +41,10 @@ const rainforest = jungle.rainforest();
 const condor = sky.condor();
 const flock = sky.flock();
 
+/** How much forest a close-up may see past the end of the drawing. */
+const BEYOND = 330;
+const beyond = jungle.beyond(BEYOND);
+
 const whole = [
   ...sun,
   ...ranges,
@@ -75,6 +79,7 @@ const layers: Record<string, { box: Box; marks: Marks }> = {
     box: page,
     marks: [...country, ...upwelling, ...coastLife, ...highLife, ...cloudForest, ...rainforest],
   },
+  beyond: { box: [WIDTH, 0, BEYOND, HEIGHT], marks: beyond },
   // The glow around the disc is a gradient of country.css.
   sun: { box: [14, 168, 156, 156], marks: sun.slice(1) },
   fog: { box: [SHORE - 48, SEA_LEVEL - 68, 180, 36], marks: fog },

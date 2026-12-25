@@ -14,7 +14,8 @@ import {
   stroke,
   WATER,
 } from "./ink.ts";
-import { between, ground, heightAt, SEA_LEVEL, zoneOf, type Point } from "./land.ts";
+import { between, ground, HEIGHT, heightAt, SEA_LEVEL, zoneOf, type Point } from "./land.ts";
+import { WIDTH } from "../zones.ts";
 
 /** A clump of leaves: flat below, uneven above, lit from the left. */
 function clump(
@@ -214,6 +215,39 @@ export function rainforest() {
   const canoe = fill(`M${river[0] + 15} ${bank - 2}q9 4 21 -1q-3 5 -10 5t-11 -4z`, EARTH.shade);
 
   return [...backdrop, lupuna(left + 62, 86), ...palms, ...front, ...water, canoe, ...undergrowth];
+}
+
+/** The same flat forest past the end of the drawing, `reach` wide. Only a close-up shows it. */
+export function beyond(reach: number) {
+  const level = ground(WIDTH);
+  const floor = fill(`M${WIDTH} ${round(level)}h${reach}V${HEIGHT}H${WIDTH}z`, EARTH.shade);
+
+  const backdrop = [
+    [14, 34, 5],
+    [47, 24, -3],
+    [66, 38, 6],
+    [98, 28, -5],
+    [139, 35, 4],
+    [212, 40, -6],
+    [236, 27, 4],
+    [268, 33, -3],
+    [301, 39, 5],
+  ].map(([from, height, lean]) => tree(WIDTH + from!, height!, lean!, height! * 0.72, true));
+  const front = [
+    [33, 25, 4, 21],
+    [118, 22, -4, 19],
+    [252, 26, 5, 23],
+    [318, 23, -4, 20],
+  ].map(([from, height, lean, spread]) => tree(WIDTH + from!, height!, lean!, spread!, false));
+  const palms = [palm(WIDTH + 82, 45, 8), palm(WIDTH + 226, 41, -10), palm(WIDTH + 289, 30, 9)];
+
+  const undergrowth: string[] = [];
+  for (let x = WIDTH + 1; x < WIDTH + reach; x += random(5, 11))
+    undergrowth.push(
+      clump(x, level + 4, random(9, 19), "mid", random(0, 1) < 0.4 ? "sun" : "light"),
+    );
+
+  return [floor, ...backdrop, lupuna(WIDTH + 176, 72), ...palms, ...front, ...undergrowth];
 }
 
 /** A storm leaning west: a heavy base, and rain that falls in one slant. */

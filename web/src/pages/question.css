@@ -1,9 +1,8 @@
 .question-body {
   padding-block: var(--space-12) var(--space-10);
 
-  & > .statements:first-child {
-    padding-top: 0;
-    border-top: 0;
+  & > .lead {
+    padding-bottom: var(--space-12);
   }
 }
 
