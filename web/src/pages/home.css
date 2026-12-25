@@ -1,0 +1,153 @@
+.hero {
+  --hero-height: max(38rem, 100svh - var(--header-height));
+
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-16);
+  min-height: var(--hero-height);
+  padding: 0 max(var(--page-margin), (100% - var(--page-width)) / 2 + var(--page-margin))
+    var(--space-8);
+
+  & .region-map {
+    height: calc(var(--hero-height) - var(--space-8));
+  }
+}
+
+.hero-words {
+  display: grid;
+  align-content: end;
+  gap: var(--space-6);
+  padding-bottom: var(--space-8);
+
+  & h1 {
+    font-size: clamp(3rem, 7.4vw, 7rem);
+    letter-spacing: -0.035em;
+    line-height: 0.92;
+
+    & span {
+      display: block;
+    }
+  }
+
+  & p {
+    max-width: 32rem;
+    font-size: var(--text-lg);
+  }
+}
+
+.statement {
+  display: grid;
+  gap: var(--space-12);
+  padding-block: var(--space-24);
+
+  & h2 {
+    font-size: clamp(2.25rem, 4.6vw, 4.25rem);
+    letter-spacing: var(--tracking-tight);
+    line-height: 1.02;
+  }
+}
+
+.questions {
+  display: grid;
+  gap: var(--space-4);
+
+  & h3 {
+    font-family: var(--font-sans);
+    font-size: var(--text-lg);
+  }
+
+  & > p {
+    color: var(--fg-muted);
+  }
+}
+
+.question-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  column-gap: var(--space-12);
+
+  & a {
+    display: block;
+    padding-block: var(--space-4);
+    border-top: 1px solid var(--border-strong);
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+    }
+  }
+}
+
+.topics {
+  display: grid;
+  gap: var(--space-10);
+  padding-block: var(--space-24);
+
+  & h2 {
+    font-size: var(--text-3xl);
+    letter-spacing: var(--tracking-tight);
+  }
+}
+
+.topic-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  gap: var(--space-6) var(--space-12);
+
+  & a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding-bottom: var(--space-2);
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    text-decoration: none;
+
+    /* The rule under a topic is as long as its share of the largest one. */
+    background: linear-gradient(var(--brick), var(--brick)) left bottom / calc(var(--share) * 100%)
+      4px no-repeat;
+
+    &:hover {
+      color: var(--accent);
+    }
+  }
+}
+
+.topic-count {
+  color: var(--fg-muted);
+  font-size: var(--text-xl);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+@media (max-width: 63.99rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+    padding-top: var(--space-8);
+
+    & .region-map {
+      width: 100%;
+      max-width: 34rem;
+      height: auto;
+    }
+  }
+
+  .hero-words {
+    order: -1;
+    padding-bottom: 0;
+
+    & h1 {
+      font-size: clamp(3.25rem, 15vw, 6rem);
+    }
+  }
+
+  .statement,
+  .topics {
+    padding-block: var(--space-16);
+  }
+}

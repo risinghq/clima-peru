@@ -1,0 +1,14 @@
+.region-locator {
+  width: 100%;
+  max-width: 14rem;
+
+  & path {
+    fill: var(--neutral-5);
+    stroke: var(--surface);
+    stroke-width: 4;
+
+    &[data-named] {
+      fill: var(--brick);
+    }
+  }
+}

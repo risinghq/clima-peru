@@ -1,0 +1,59 @@
+.search-box {
+  display: flex;
+  gap: var(--space-1);
+  max-width: 40rem;
+  padding: var(--space-1);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  color: var(--ink);
+
+  &:focus-within {
+    outline: 3px solid var(--maize);
+    outline-offset: 2px;
+  }
+
+  & input {
+    flex: 1;
+    min-width: 0;
+    height: 3rem;
+    padding-inline: var(--space-4);
+    border: 0;
+    background: none;
+    font-size: var(--text-lg);
+    outline: none;
+
+    &::placeholder {
+      color: oklch(0.5 0.02 35);
+      opacity: 1;
+    }
+
+    /* Chrome draws the clear mark in blue. */
+    &::-webkit-search-cancel-button {
+      filter: grayscale(1) brightness(0.5);
+    }
+  }
+
+  & [data-slot="button"] {
+    height: 3rem;
+    padding-inline: var(--space-6);
+    border-color: transparent;
+    background: var(--ink);
+    color: #fff;
+    font-size: var(--text-base);
+
+    &:hover {
+      background: oklch(0.32 0.05 32);
+    }
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .search-box input {
+    padding-inline: var(--space-3);
+    font-size: var(--text-base);
+  }
+
+  .search-box [data-slot="button"] {
+    padding-inline: var(--space-4);
+  }
+}

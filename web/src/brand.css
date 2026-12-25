@@ -1,0 +1,58 @@
+/* The palette: brick for the ground, maize for what it holds, and a warm ink.
+   The heat steps shade a region by its number of studies. */
+@layer rising-brand {
+  :root,
+  [data-context] {
+    color-scheme: light;
+
+    --brick: oklch(0.47 0.145 35);
+    --brick-deep: oklch(0.4 0.125 34);
+    --maize: oklch(0.9 0.105 92);
+    --ink: oklch(0.22 0.035 32);
+
+    --heat-1: oklch(0.4 0.125 34);
+    --heat-2: oklch(0.6 0.165 42);
+    --heat-3: oklch(0.72 0.155 58);
+    --heat-4: oklch(0.82 0.14 77);
+    --heat-5: oklch(0.93 0.1 95);
+
+    --hue: 35;
+    --accent-hue: 35;
+    --tint: 0.6;
+    --font-display: "Petrona Variable", ui-serif, Georgia, serif;
+    --heading-weight: 560;
+    --tracking-tight: -0.025em;
+    --radius-scale: 0.35;
+
+    --surface: oklch(0.985 0.004 35);
+    --surface-raised: #fff;
+    --fg: var(--ink);
+    --accent: var(--brick);
+    --accent-fill: var(--brick);
+    --accent-fill-hover: var(--brick-deep);
+    --on-accent: #fff;
+    --focus: var(--brick);
+    --shadow-1: 0 0 #0000;
+
+    --page-width: 84rem;
+  }
+
+  [data-ground="brick"] {
+    --surface: var(--brick);
+    --fg: oklch(0.98 0.012 80);
+    --fg-muted: oklch(0.94 0.025 75);
+    --border: oklch(0.62 0.12 38);
+    --accent: var(--maize);
+    --focus: var(--maize);
+    background: var(--surface);
+    color: var(--fg);
+  }
+
+  [data-ground="maize"] {
+    --surface: var(--maize);
+    --fg-muted: oklch(0.36 0.05 45);
+    --border: oklch(0.78 0.1 88);
+    background: var(--surface);
+    color: var(--fg);
+  }
+}

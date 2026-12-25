@@ -1,0 +1,7 @@
+{
+  "$schema": "./web/node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "proseWrap": "always",
+  "ignorePatterns": ["**/bun.lock", "**/uv.lock", "**/*.toml", "web/src/map/regions.json"],
+  "overrides": [{ "files": ["**/*.md"], "options": { "printWidth": 80 } }]
+}
