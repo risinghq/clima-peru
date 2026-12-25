@@ -40,14 +40,6 @@ updates:
           - minor
           - patch
 
-  - package-ecosystem: docker-compose
-    directories:
-      - /deploy
-    schedule:
-      interval: weekly
-    cooldown:
-      default-days: 7
-
   - package-ecosystem: github-actions
     directories:
       - /
