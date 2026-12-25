@@ -10,6 +10,9 @@ import { ZONE_COLUMNS } from "./zones.ts";
 
 const [zones, setZones] = createSignal<HTMLElement>();
 
+/** A view that ends above this height, in units of the drawing, cuts the turbines to loose blades. */
+const TURBINE_FOOT = 240;
+
 /** Where the drawing stands in each view. The sums are in sky.css. */
 function frame(sky: HTMLElement, next: View) {
   const wasWhole = sky.dataset.view === "home" || sky.dataset.view === "country";
@@ -21,6 +24,7 @@ function frame(sky: HTMLElement, next: View) {
     sky.style.setProperty("--place-x", String(next.x));
     sky.style.setProperty("--place-top", String(next.top));
     sky.style.setProperty("--place-height", String(next.height));
+    sky.toggleAttribute("data-inland", next.top + next.height < TURBINE_FOOT);
     scroller.scrollLeft = 0;
     return;
   }

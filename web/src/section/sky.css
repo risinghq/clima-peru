@@ -86,6 +86,10 @@
     filter: opacity(0);
   }
 
+  &[data-inland] [data-part^="rotor"] {
+    filter: opacity(0);
+  }
+
   & .country-glow {
     scale: 0.46;
   }
@@ -104,7 +108,8 @@
     [data-part="condor"],
     [data-part$="cloud"],
     [data-part="cloud-bank"],
-    [data-part^="rain"]
+    [data-part^="rain"],
+    [data-part^="rotor"]
   ) {
   transition: filter var(--move-time) var(--move-ease);
 }
