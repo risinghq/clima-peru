@@ -1,6 +1,7 @@
 /* The palette of the drawing: a vermilion sky, the yellow of the sun, an ink earth,
-   bone for snow and paper, and the teal of the sea. section/draw.ts uses the same
-   colours. The sky has five: from dusk at the top to its low end by the sun. */
+   and bone for snow and paper. section/draw.ts uses the same colours. The sky has
+   five: from dusk at the top to its low end by the sun. The teal of the sea stays in
+   the drawing. */
 @layer rising-brand {
   :root,
   [data-context] {
@@ -14,8 +15,8 @@
     --sun: #ffb45e;
     --ink: #260c0f;
     --bone: #f8ecd6;
-    --water: #167772;
-    --water-deep: #0c514f;
+    /* The sky of the whole drawing. Bone words are readable down to its second stop. */
+    --daylight: linear-gradient(var(--ember), var(--sky-high) 52%, var(--sky) 74%, var(--sky-low));
 
     --hue: 35;
     --accent-hue: 35;
@@ -51,12 +52,11 @@
   }
 
   [data-ground="sky"] {
-    --surface: var(--sky);
-    --fg: var(--ink);
-    --fg-muted: var(--ink);
-    --border: oklch(0.5 0.16 35);
-    --border-strong: oklch(0.42 0.13 32);
-    --accent: var(--ink);
+    --surface: var(--sky-high);
+    --fg: var(--bone);
+    --fg-muted: var(--bone);
+    --accent: var(--bone);
+    --focus: var(--bone);
     background: var(--surface);
     color: var(--fg);
   }
@@ -70,16 +70,6 @@
     --accent-fill: var(--bone);
     --accent-fill-hover: #fff;
     --on-accent: var(--ink);
-    --focus: var(--bone);
-    background: var(--surface);
-    color: var(--fg);
-  }
-
-  [data-ground="water"] {
-    --surface: var(--water);
-    --fg: var(--bone);
-    --fg-muted: var(--bone);
-    --accent: var(--bone);
     --focus: var(--bone);
     background: var(--surface);
     color: var(--fg);

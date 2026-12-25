@@ -4,6 +4,7 @@ import { useLocation } from "@solidjs/router";
 import { For, type ParentProps } from "solid-js";
 
 import { Brand } from "./brand.tsx";
+import { usePageTransition } from "./page-transition.ts";
 
 const PAGES = [
   { href: "/preguntas", name: "Preguntas" },
@@ -35,6 +36,7 @@ function PageLinks() {
 /** What every page sits in. The home shows the brand alone: its own sections lead on. */
 export function Frame(props: ParentProps) {
   const location = useLocation();
+  usePageTransition();
 
   return (
     <Site>

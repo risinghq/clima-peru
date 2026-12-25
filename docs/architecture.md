@@ -78,8 +78,14 @@ gets the site's own not-found screen with status 404.
 `web` is a Solid 2 app built with Vite and `@risinghq/ui`. The folders of
 `web/src` follow the parts of the screen: `layout`, `section` (the drawing of
 the country), `map`, `search`, `findings`, `questions`, `evidence` (how much was
-studied, and what is open) and `pages`. `api.ts` holds every request and its
-types. `search/query.ts` reads and writes the search in the address, so a link
+studied, and what is open), `paper` (the printed page of a study under a
+magnifier) and `pages`. `api.ts` holds every request and its types.
+`search/query.ts` reads and writes the search in the address, so a link
 reproduces a search. `brand.css` holds the palette and the type sizes.
+
+`layout/page-transition.ts` moves from one page to the next with a view
+transition. A link whose title carries `data-moving-title` takes that title to
+the top of the page it opens. A browser without view transitions, or a visitor
+who asks for less motion, gets the new page at once. So does the back button.
 
 The API returns slugs such as `el-nino`. `labels.ts` gives them Spanish names.

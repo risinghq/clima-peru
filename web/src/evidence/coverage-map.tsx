@@ -27,7 +27,7 @@ export function CoverageMap(props: { overview: Overview; evidence: Evidence }) {
   const empty = () => ranked().filter((topic) => !counts()[topic]);
 
   return (
-    <section class="coverage-map" data-ground="water">
+    <section class="coverage-map" data-ground="dusk">
       <h2>La ciencia no ha mirado igual a todo el país</h2>
       <FindingsMap counts={props.overview.regions} chosen={place()} onChoose={setPlace} />
       <div class="coverage-map-words">

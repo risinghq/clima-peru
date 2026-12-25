@@ -38,7 +38,7 @@ function asText(detail: AnswerDetail) {
 
 function Proofs(props: { detail: AnswerDetail; cited: string[] }) {
   return (
-    <section class="proofs" data-ground="water">
+    <section class="proofs" data-ground="ink">
       <div class="page">
         <h2>Lo que dicen los estudios</h2>
         <ol>

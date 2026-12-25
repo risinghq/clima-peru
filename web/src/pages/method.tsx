@@ -6,7 +6,7 @@ import { count, findings, studies } from "../format.ts";
 import { PageHero } from "../layout/page-hero.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { PLACES } from "../section/places.ts";
-import { CheckedExample } from "./checked-example.tsx";
+import { CheckedExample } from "../paper/checked-example.tsx";
 
 const LIMITS = [
   {
@@ -73,7 +73,7 @@ export function MethodPage() {
 
   return (
     <article>
-      <PageHero title={"Una máquina lee.\nTú puedes comprobarlo."} place={PLACES.puna}>
+      <PageHero title={"Una máquina lee.\nTú puedes comprobarlo."} place={PLACES.sierra}>
         <p>
           <Errored fallback={READING}>
             <Loading fallback={READING}>

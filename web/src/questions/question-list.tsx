@@ -11,7 +11,7 @@ export function QuestionList(props: { questions: QuestionLink[] }) {
         {(each) => (
           <li>
             <a href={`/preguntas/${each.slug}`}>
-              <strong>{each.question}</strong>
+              <strong data-moving-title>{each.question}</strong>
               <span>{each.short}</span>
             </a>
           </li>

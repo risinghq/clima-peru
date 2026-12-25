@@ -42,6 +42,8 @@ development and deployment.
 The code is under the [MIT license](LICENSE). The findings and answers in
 `readings` and `answers` are under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The quotes belong to
-the authors of each study. OpenAlex records are CC0. The outlines of the regions
-come from [geoBoundaries](https://www.geoboundaries.org) and are in the public
-domain.
+the authors of each study. The page in `web/src/paper/page.webp` is from
+[Seehaus et al., 2019](https://doi.org/10.5194/tc-13-2537-2019), under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenAlex records are
+CC0. The outlines of the regions come from
+[geoBoundaries](https://www.geoboundaries.org) and are in the public domain.

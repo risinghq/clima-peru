@@ -1,30 +1,32 @@
 import "./checked-example.css";
 import { For } from "solid-js";
 
-/** A piece of a sentence. A `pair` joins a number to the same number in the other language. */
-type Piece = string | { pair: 1 | 2 | 3; text: string };
+import { PrintedPage } from "./printed-page.tsx";
+
+/** A piece of a sentence. A figure is marked in both languages, so they can be compared. */
+type Piece = string | { figure: string };
 
 /** The first finding of this study, as it was published. */
-const STUDY = "/estudios/W1625325239";
+const STUDY = "/estudios/W2915556275";
 
 const PRINTED: Piece[] = [
-  "The analysis shows that SEDAPAL can achieve the very same degree of water reliability more efficiently by implementing only ",
-  { pair: 1, text: "ten" },
-  " of the ",
-  { pair: 2, text: "fourteen" },
-  " projects. This results in a ",
-  { pair: 3, text: "25%" },
-  " cost savings.",
+  "We observed a dramatic recession of the glaciers throughout Peru of ",
+  { figure: "−29\u00a0%" },
+  " (−548.5 ± 65.7 km²; −1.8\u00a0% a⁻¹) between ",
+  { figure: "2000" },
+  " and ",
+  { figure: "2016" },
+  ".",
 ];
 
 const PUBLISHED: Piece[] = [
-  "Lima podría lograr la misma seguridad de agua con ",
-  { pair: 1, text: "diez" },
-  " de ",
-  { pair: 2, text: "catorce" },
-  " obras y ahorrar ",
-  { pair: 3, text: "25\u00a0%" },
-  " del costo del plan.",
+  "Los glaciares del Perú perdieron ",
+  { figure: "casi un tercio" },
+  " de su superficie entre ",
+  { figure: "2000" },
+  " y ",
+  { figure: "2016" },
+  ".",
 ];
 
 const CHECKS = [
@@ -46,20 +48,33 @@ const CHECKS = [
 function Sentence(props: { pieces: Piece[] }) {
   return (
     <For each={props.pieces}>
-      {(piece) =>
-        typeof piece === "string" ? piece : <mark data-pair={piece.pair}>{piece.text}</mark>
-      }
+      {(piece) => (typeof piece === "string" ? piece : <mark>{piece.figure}</mark>)}
     </For>
   );
 }
 
-/** One published finding, taken back to the sentence it came from. */
+/** One published finding, taken back to the printed page it came from. */
 export function CheckedExample() {
   return (
-    <section class="checked" data-ground="water">
+    <section class="checked" data-ground="ink">
       <div class="page">
-        <h2>Así se comprueba un hallazgo</h2>
-        <div class="checked-texts">
+        <figure class="checked-page">
+          <PrintedPage alt="Página 2545 del estudio, con un mapa de los glaciares y la frase marcada" />
+          <figcaption>
+            Página 2545 de{" "}
+            <a href="https://doi.org/10.5194/tc-13-2537-2019">
+              <cite lang="en">
+                Changes of the tropical glaciers throughout Peru between 2000 and 2016
+              </cite>
+            </a>
+            , de Thorsten Seehaus y otros. The Cryosphere, 2019.{" "}
+            <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. La marca es
+            nuestra.
+          </figcaption>
+        </figure>
+
+        <div class="checked-words">
+          <h2>Así se comprueba un hallazgo</h2>
           <figure class="checked-printed">
             <figcaption>El estudio dice</figcaption>
             <blockquote lang="en">
@@ -74,6 +89,7 @@ export function CheckedExample() {
             <a href={STUDY}>Ver este estudio</a>
           </figure>
         </div>
+
         <ol class="checked-steps">
           <For each={CHECKS}>
             {(check, place) => (

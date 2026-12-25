@@ -61,6 +61,14 @@ Two components show the country. `Scene` shows all of it, with its seven zones.
 each place is in the drawing. When you move a part of the drawing, check its
 place there too.
 
+## Change the printed page
+
+`/metodo` shows a real page of a study in `web/src/paper/page.webp`, 1600 pixels
+wide. Only use a paper whose licence allows it, and name its authors and licence
+under the picture. `printed-page.tsx` holds where the marked sentence is on the
+page. Measure it again when you change the picture, and change the quote in
+`checked-example.tsx` with it.
+
 ## Redraw the map
 
 Download the ADM1 boundaries of Peru from

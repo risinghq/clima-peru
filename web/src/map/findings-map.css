@@ -1,11 +1,13 @@
+/* The country cut from the ink of the hero's land, in front of the hero's sun. */
 .findings-map {
   display: block;
   width: 100%;
+  overflow: visible;
 
   & path {
-    fill: var(--water-deep);
-    stroke: var(--water);
-    stroke-width: 2.5;
+    fill: var(--ink);
+    stroke: var(--ember);
+    stroke-width: 2;
     transition: fill 160ms ease-out;
   }
 
@@ -30,5 +32,22 @@
 
   & a:focus-visible path {
     stroke: var(--bone);
+  }
+}
+
+/* The edge of the paper that faces the sun. */
+.findings-map-land {
+  filter: drop-shadow(-4px -3px 0 var(--sky-low));
+}
+
+.findings-map .findings-map-sun {
+  fill: var(--sun);
+
+  &[data-ring="far"] {
+    fill: var(--sky-high);
+  }
+
+  &[data-ring="halo"] {
+    fill: var(--sky);
   }
 }

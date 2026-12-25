@@ -50,16 +50,16 @@
     }
 
     &[data-level="2"] {
-      background: oklch(0.86 0.045 185);
+      background: oklch(0.83 0.06 75);
     }
 
     &[data-level="3"] {
-      background: var(--water);
+      background: oklch(0.47 0.07 35);
       color: var(--bone);
     }
 
     &[data-level="4"] {
-      background: var(--water-deep);
+      background: var(--dusk);
       color: var(--bone);
     }
   }

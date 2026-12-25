@@ -47,7 +47,9 @@ function AnsweredBy(props: { questions: QuestionLink[] }) {
           <For each={props.questions}>
             {(question) => (
               <li>
-                <a href={`/preguntas/${question.slug}`}>{question.question}</a>
+                <a href={`/preguntas/${question.slug}`} data-moving-title>
+                  {question.question}
+                </a>
               </li>
             )}
           </For>

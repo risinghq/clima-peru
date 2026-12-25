@@ -1,8 +1,14 @@
 .checked {
-  padding-block: var(--space-16);
+  padding-block: var(--space-16) var(--space-24);
+  overflow: clip;
+
+  & > .page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-12);
+  }
 
   & h2 {
-    margin-bottom: var(--space-8);
     font-size: var(--display-section);
   }
 
@@ -11,44 +17,46 @@
     margin: 0;
   }
 
+  & a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  & mark {
+    padding-inline: 0.12em;
+    background: var(--sun);
+    color: var(--ink);
+  }
+}
+
+.checked-page {
+  max-width: 36rem;
+
+  & > figcaption {
+    margin-top: var(--space-16);
+    color: var(--fg-muted);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+}
+
+.checked-words {
+  display: grid;
+  align-content: center;
+  gap: var(--space-10);
+
   & figcaption {
-    margin-bottom: var(--space-3);
+    margin-bottom: var(--space-2);
+    color: var(--sun);
     font-weight: 600;
   }
-
-  /* The same colour is the same number, in both languages. */
-  & mark {
-    padding-inline: 0.14em;
-    color: var(--ink);
-
-    &[data-pair="1"] {
-      background: var(--sun);
-    }
-
-    &[data-pair="2"] {
-      background: #a9dcd4;
-    }
-
-    &[data-pair="3"] {
-      background: var(--sky-low);
-    }
-  }
 }
 
-.checked-texts {
-  display: grid;
-  gap: var(--space-8) var(--space-12);
-}
-
-.checked-printed {
-  align-self: start;
-  padding: var(--space-6);
-  background: #fff;
-  color: var(--ink);
-
-  & blockquote {
-    line-height: 1.6;
-  }
+.checked-printed blockquote {
+  max-width: 34rem;
+  font-size: var(--text-xl);
+  line-height: 1.5;
 }
 
 .checked-published {
@@ -63,16 +71,12 @@
   & a {
     display: inline-block;
     padding-block: var(--space-4);
-    color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
   }
 }
 
 .checked-steps {
   display: grid;
   gap: var(--space-8) var(--space-12);
-  margin-top: var(--space-10);
 
   & li {
     display: grid;
@@ -83,6 +87,7 @@
   }
 
   & span {
+    color: var(--sun);
     font-family: var(--font-display);
     font-size: var(--display-small);
     font-variant-numeric: lining-nums;
@@ -102,16 +107,25 @@
 }
 
 .checked-end {
-  margin-top: var(--space-8);
   font-weight: 600;
 }
 
 @media (min-width: 64rem) {
-  .checked-texts {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  .checked > .page {
+    grid-template-columns: minmax(0, 34rem) minmax(0, 1fr);
+    gap: var(--space-16) clamp(var(--space-12), 6vw, var(--space-24));
+  }
+
+  .checked-steps,
+  .checked-end {
+    grid-column: 1 / -1;
   }
 
   .checked-steps {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .checked-end {
+    margin-top: calc(-1 * var(--space-6));
   }
 }

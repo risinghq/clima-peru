@@ -6,9 +6,9 @@
   background: var(--surface);
   backdrop-filter: none;
 
-  /* The top of the sky is deep enough for the bone of the logo. */
+  /* The colour at the top of --daylight. */
   &[data-daylight] {
-    --surface: var(--sky-high);
+    --surface: var(--ember);
   }
 
   & .site-links {

@@ -21,6 +21,8 @@ export const PLACES = {
   "selva-alta": { x: 1080, top: 118, height: 116, fromNorth: true },
   "selva-baja": { x: 1230, top: 144, height: 126, fromNorth: true },
   tormenta: { x: 1330, top: 74, height: 134 },
+  /** The whole range down to its rock, for a page that goes on in the dark ground. */
+  sierra: { x: 800, top: 52, height: 200, fromNorth: true },
 } satisfies Record<string, Place>;
 
 /** The view of one of the `ZONES`. */
