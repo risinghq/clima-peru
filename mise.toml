@@ -44,10 +44,20 @@ run = "uv run basedpyright"
 description = "Tests of the corpus rules, the search and the API"
 run = "uv run pytest -q"
 
-[tasks."check:web"]
-description = "Lint, types and bundle of the site"
+[tasks."check:web-lint"]
+description = "Lint of the site, with the Solid rules"
 dir = "web"
-run = ["bun run lint", "bun run typecheck", "bun run build"]
+run = "node_modules/.bin/oxlint --deny-warnings"
+
+[tasks."check:web-types"]
+description = "Types of the site"
+dir = "web"
+run = "node_modules/.bin/tsc --noEmit"
+
+[tasks."check:web-build"]
+description = "Bundle of the site"
+dir = "web"
+run = "node_modules/.bin/vite build"
 
 [tasks."check:format"]
 description = "Format of the web source, Markdown, YAML and JSON"
