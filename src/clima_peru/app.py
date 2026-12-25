@@ -10,7 +10,7 @@ from typing import Annotated, Any
 
 import msgspec
 
-from litestar import Litestar, Request, Response, Router, get
+from litestar import Litestar, Request, Response, Router, get, route
 from litestar.datastructures import CacheControlHeader, State
 from litestar.di import NamedDependency, Provide
 from litestar.exceptions import NotFoundException
@@ -166,7 +166,8 @@ def _not_found_handler(
 
 
 def _site_handlers(site: Path) -> list[ControllerRouterHandler]:
-    @get(SITE_PATHS, include_in_schema=False, sync_to_thread=False)
+    # Link checkers and uptime monitors ask with HEAD.
+    @route(SITE_PATHS, http_method=["GET", "HEAD"], include_in_schema=False, sync_to_thread=False)
     def read_site() -> File:
         return File(site / "index.html", media_type="text/html", content_disposition_type="inline")
 

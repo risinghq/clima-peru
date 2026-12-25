@@ -100,5 +100,12 @@ def test_site_addresses_open_the_page_and_others_do_not(client: Client) -> None:
     assert "immutable" in client.get("/assets/app.js").headers["cache-control"]
 
 
+def test_a_site_page_answers_head_without_a_body(client: Client) -> None:
+    answer = client.head("/estudios")
+
+    assert answer.status_code == 200
+    assert answer.content == b""
+
+
 def test_the_overview_counts_papers_by_year(client: Client) -> None:
     assert client.get("/api/overview").json()["years"] == {"2019": 1, "2021": 1, "2023": 1}
