@@ -1,5 +1,6 @@
 import "./method.css";
 import { usePageTitle } from "../page-title.ts";
+import { DataTools } from "../reuse/data-tools.tsx";
 
 export function MethodPage() {
   usePageTitle(() => "Cómo se hizo");
@@ -84,8 +85,13 @@ export function MethodPage() {
         </div>
       </section>
 
+      <section id="datos">
+        <h2>Usar los datos</h2>
+        <DataTools />
+      </section>
+
       <section>
-        <h2>Corregir y reutilizar</h2>
+        <h2>Corregir y saber más</h2>
         <div>
           <p>
             Cada lectura es un archivo público en{" "}

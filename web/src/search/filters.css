@@ -38,6 +38,29 @@
   font-variant-numeric: tabular-nums;
 }
 
+.facet-years {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+
+  & label {
+    display: grid;
+    gap: var(--space-1);
+    font-size: var(--text-base);
+  }
+
+  & input {
+    width: 100%;
+    height: 2.75rem;
+    padding-inline: var(--space-3);
+    border: 1px solid var(--border-strong);
+    border-radius: 0;
+    background: #fff;
+    color: var(--ink);
+    font-size: var(--text-base);
+  }
+}
+
 .facet-more {
   justify-self: start;
   min-height: 2rem;

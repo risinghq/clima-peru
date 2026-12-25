@@ -39,11 +39,20 @@ export type FindingCard = {
   title: string;
   year: number;
   authors: string;
+  /** The kind of publication, one of `STUDY_KINDS`. */
+  publication: string;
+  venue: string | null;
   source: TextSource;
 };
 
 export type Counts = Record<string, number>;
-export type Facets = { zones: Counts; topics: Counts; regions: Counts; kinds: Counts };
+export type Facets = {
+  zones: Counts;
+  topics: Counts;
+  regions: Counts;
+  kinds: Counts;
+  publications: Counts;
+};
 
 export type FindingPage = {
   total: number;
@@ -53,7 +62,19 @@ export type FindingPage = {
   facets: Facets;
 };
 
-export type QuestionLink = { slug: string; question: string; short: string; studies: number };
+export type QuestionLink = {
+  slug: string;
+  /** One of `THEMES`. */
+  theme: string;
+  question: string;
+  short: string;
+  studies: number;
+  full_texts: number;
+  first_year: number;
+  last_year: number;
+  /** How many points the studies disagree on. */
+  disputed: number;
+};
 
 export type StudyDetail = {
   study: Study;
@@ -93,6 +114,17 @@ export type Overview = {
   questions: QuestionLink[];
 };
 
+/** Something the studies of one question leave unsettled. */
+export type OpenPoint = { slug: string; theme: string; question: string; text: string };
+
+export type Evidence = {
+  topics: Counts;
+  /** The findings on each topic in each region. */
+  regions: Record<string, Counts>;
+  missing: OpenPoint[];
+  disputed: OpenPoint[];
+};
+
 export class NotFound extends Error {}
 
 async function read<Answer>(path: string): Promise<Answer> {
@@ -118,6 +150,7 @@ const joinUnits = (text: string) =>
     .replace(/\b(\d{1,3}) (?=\d{3}\b)/g, "$1\u00a0");
 
 export const readOverview = () => read<Overview>("/overview");
+export const readEvidence = () => read<Evidence>("/evidence");
 export const readStudy = (id: string) => read<StudyDetail>(`/studies/${encodeURIComponent(id)}`);
 export const readQuestion = (slug: string) =>
   read<AnswerDetail>(`/questions/${encodeURIComponent(slug)}`);

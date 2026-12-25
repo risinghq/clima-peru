@@ -10,8 +10,8 @@ import { scatter } from "./scatter.ts";
 
 const PATHS = Object.entries(regions.paths);
 
-/** Peru with one dot per finding, inside the region it speaks of. */
-export function FindingsMap(props: { counts: Counts }) {
+/** Peru with one dot per finding, inside the region it speaks of. `topics` goes into its links. */
+export function FindingsMap(props: { counts: Counts; topics?: string[] }) {
   const countOf = (slug: string) => props.counts[slug] ?? 0;
 
   return (
@@ -26,7 +26,7 @@ export function FindingsMap(props: { counts: Counts }) {
           // Solid reads a template that starts with <a> as HTML. The <g> makes it SVG.
           <g>
             <a
-              href={findingsHref({ regions: [slug] })}
+              href={findingsHref({ regions: [slug], topics: props.topics ?? [] })}
               aria-label={`${REGIONS[slug]}: ${findings(countOf(slug))}`}
             >
               <title>{`${REGIONS[slug]}: ${findings(countOf(slug))}`}</title>

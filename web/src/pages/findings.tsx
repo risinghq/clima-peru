@@ -14,9 +14,12 @@ import { usePageTitle } from "../page-title.ts";
 import { Filters } from "../search/filters.tsx";
 import {
   apiSearch,
+  countFilters,
   EMPTY,
+  exportHref,
   findingsHref,
   useQuery,
+  type ExportFormat,
   type Query,
   type Sort,
 } from "../search/query.ts";
@@ -29,8 +32,27 @@ const SORTS: { value: Sort; label: string }[] = [
   { value: "newest", label: "Más recientes" },
 ];
 
-const countFilters = (query: Query) =>
-  query.zones.length + query.topics.length + query.regions.length + query.kinds.length;
+const FORMATS: { format: ExportFormat; name: string }[] = [
+  { format: "csv", name: "CSV" },
+  { format: "bib", name: "BibTeX" },
+  { format: "ris", name: "RIS" },
+];
+
+/** The whole search as a file: its findings, or the references of its studies. */
+function Downloads(props: { query: Query }) {
+  return (
+    <p class="findings-downloads">
+      Descargar en{" "}
+      <For each={FORMATS}>
+        {(each) => (
+          <a href={exportHref(each.format, props.query)} target="_self" download>
+            {each.name}
+          </a>
+        )}
+      </For>
+    </p>
+  );
+}
 
 export function FindingsPage() {
   const [query, change] = useQuery();
@@ -115,6 +137,7 @@ export function FindingsPage() {
                   />
                 }
               >
+                <Downloads query={query()} />
                 <ul class="finding-list">
                   <For each={results().findings}>{(card) => <FindingRow card={card} />}</For>
                 </ul>

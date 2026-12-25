@@ -1,33 +1,65 @@
+/* The bar runs the whole width, so the logo stands over the headline. */
 .frame-header {
+  --header-height: 4.25rem;
+  --nav-size: var(--text-lg);
+  --nav-height: 2.75rem;
+  --nav-radius: 0;
+  --nav-hover-bg: oklch(0.6 0.19 36);
+  --nav-panel-bg: var(--bone);
+  --nav-panel-border: 0;
+  --nav-panel-radius: 0;
+  --nav-panel-padding: var(--space-4);
+  --nav-panel-width: 23rem;
+  --nav-link-size: var(--text-lg);
+  --nav-link-weight: 600;
+  --nav-link-radius: 0;
+  --nav-link-hover-bg: oklch(0.89 0.045 75);
+  --nav-link-icon-size: 3.5rem;
+  --nav-link-gap: var(--space-4);
+  --nav-description-size: 1rem;
+  --nav-description-color: oklch(0.42 0.045 30);
+
+  padding-inline: var(--page-margin);
   border-bottom: 0;
   background: var(--surface);
   backdrop-filter: none;
 
-  & .site-menu {
+  & .site-actions {
     margin-inline-start: auto;
   }
 
   & .site-links a {
     color: var(--fg);
     font-size: var(--text-lg);
-
-    &:hover,
-    &[data-active] {
-      text-decoration: underline;
-      text-decoration-thickness: 2px;
-      text-underline-offset: 0.2em;
-    }
   }
+}
+
+.frame-data {
+  color: inherit;
+  font-size: var(--text-lg);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+/* The seven themes stand in two columns. */
+[data-slot="navigation-menu-content"] > ul:has(.theme-picture) {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 46rem;
 }
 
 .site-logo {
   font-family: var(--font-display);
-  font-size: 1.75rem;
+  font-size: 2.125rem;
   font-weight: 400;
 }
 
 .frame-footer {
+  padding-inline: var(--page-margin);
   border-top: 0;
+  font-size: var(--text-base);
 
   & h2,
   & h3 {
@@ -40,5 +72,16 @@
     max-width: 24rem;
     margin-top: var(--space-3);
     color: var(--fg-muted);
+  }
+}
+
+@media (max-width: 47.99rem) {
+  /* The folded list has the search page one press away. */
+  .frame-header .site-actions {
+    display: none;
+  }
+
+  .frame-header .site-menu {
+    margin-inline-start: auto;
   }
 }

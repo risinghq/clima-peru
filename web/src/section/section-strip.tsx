@@ -30,14 +30,17 @@ export function SectionStrip(props: { zones: ZoneSummary[] }) {
         <img
           src={section}
           width="1440"
-          height="710"
+          height="760"
           alt="Corte del Perú del mar a la selva, que pasa por el Huascarán"
         />
         <div class="section-strip-zones" style={{ "--zone-columns": ZONE_COLUMNS }}>
           <For each={ZONES}>
             {(zone) => (
               <a class="section-zone" href={findingsHref({ zones: [zone.slug] })}>
-                <Show when={summaryOf(zone.slug)?.findings[0]?.finding} fallback={<span />}>
+                <span class="section-zone-name">
+                  {zone.name} <span>{count(summaryOf(zone.slug)?.total ?? 0)}</span>
+                </span>
+                <Show when={summaryOf(zone.slug)?.findings[0]?.finding}>
                   {(finding) => (
                     <>
                       <span class="section-zone-figure">{finding().figure?.value}</span>
@@ -45,9 +48,6 @@ export function SectionStrip(props: { zones: ZoneSummary[] }) {
                     </>
                   )}
                 </Show>
-                <span class="section-zone-name">
-                  {zone.name} <span>{count(summaryOf(zone.slug)?.total ?? 0)}</span>
-                </span>
               </a>
             )}
           </For>

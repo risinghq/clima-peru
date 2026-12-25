@@ -33,6 +33,31 @@
   }
 }
 
+.study-reference {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-2) var(--space-6);
+  margin: 0;
+  font-size: var(--text-base);
+
+  & dt {
+    font-weight: 600;
+  }
+
+  & dd {
+    margin: 0;
+    color: var(--fg-muted);
+    overflow-wrap: anywhere;
+  }
+
+  & a {
+    margin-inline-end: var(--space-3);
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
 .study-finding {
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);

@@ -7,29 +7,41 @@
 .section-strip-scene {
   position: relative;
   min-width: 78rem;
+  overflow: hidden;
+  /* The rock goes on below the drawing when the words need more room. */
+  background: linear-gradient(transparent 70%, var(--ink) 70%);
   container-type: inline-size;
 
+  /* The words set the height, so the drawing keeps its scale and stays at the top. */
   & > img {
-    display: block;
+    position: absolute;
+    inset: 0 0 auto;
     width: 100%;
+    height: auto;
   }
 }
 
 .section-strip-zones {
-  position: absolute;
-  inset: 0;
+  position: relative;
   display: grid;
   grid-template-columns: var(--zone-columns);
   color: var(--bone);
 }
 
 .section-zone {
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  height: 100%;
-  padding: 27.8cqi 1.1cqi 1.1cqi;
+  position: relative;
+  padding: 21.8cqi 1.1cqi 2cqi;
   color: inherit;
   text-decoration: none;
+
+  /* A line in the rock parts two zones, below the land they share. */
+  &:not(:first-child)::before {
+    position: absolute;
+    inset: 22cqi auto 0 0;
+    width: 2px;
+    background: #4c1a19;
+    content: "";
+  }
 
   &:hover .section-zone-name,
   &:focus-visible .section-zone-name {
@@ -45,6 +57,8 @@
 }
 
 .section-zone-figure {
+  display: block;
+  margin-top: 0.08em;
   font-family: var(--font-display);
   font-size: 4.3cqi;
   line-height: 1;
@@ -52,16 +66,17 @@
 }
 
 .section-zone-message {
+  display: block;
   margin-top: 0.3em;
-  font-size: max(0.9375rem, 1.08cqi);
+  font-size: max(0.9375rem, 1.02cqi);
   line-height: 1.28;
   text-wrap: pretty;
   overflow-wrap: anywhere;
 }
 
 .section-zone-name {
-  grid-row: 3;
-  font-size: max(0.9375rem, 1.08cqi);
+  display: block;
+  font-size: max(0.9375rem, 1.02cqi);
   font-weight: 650;
 
   & span {

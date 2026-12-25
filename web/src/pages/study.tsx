@@ -4,7 +4,13 @@ import { Skeleton } from "@risinghq/ui/solid/elements";
 import { useParams } from "@solidjs/router";
 import { createMemo, Errored, For, Loading, Show } from "solid-js";
 
-import { readStudy, type Finding, type QuestionLink, type StudyDetail } from "../api.ts";
+import {
+  readStudy,
+  type Finding,
+  type QuestionLink,
+  type Study,
+  type StudyDetail,
+} from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { FindingRow } from "../findings/finding-row.tsx";
 import { Quote } from "../findings/quote.tsx";
@@ -16,12 +22,52 @@ import { usePageTitle } from "../page-title.ts";
 import { findingsHref } from "../search/query.ts";
 import { ZONES } from "../section/zones.ts";
 
-const SHOWN_AUTHORS = 6;
+const SHOWN_NAMES = 6;
 
-function authorNames(detail: StudyDetail) {
-  const names = detail.study.authors.map((author) => author.name);
-  const others = names.length - SHOWN_AUTHORS;
-  return names.slice(0, SHOWN_AUTHORS).join(", ") + (others > 0 ? ` y ${others} más` : "");
+/** The first names of a list, and how many are left out. */
+function shortList(names: string[]) {
+  const others = names.length - SHOWN_NAMES;
+  return names.slice(0, SHOWN_NAMES).join(", ") + (others > 0 ? ` y ${others} más` : "");
+}
+
+const authorNames = (detail: StudyDetail) =>
+  shortList(detail.study.authors.map((author) => author.name));
+
+/** What a researcher needs to cite the study. */
+function Reference(props: { study: Study }) {
+  const institutions = () => [
+    ...new Set(props.study.authors.flatMap((author) => author.institutions)),
+  ];
+  const citeHref = (format: "bib" | "ris") =>
+    `/api/studies/${encodeURIComponent(props.study.id)}/cite?format=${format}`;
+
+  return (
+    <dl class="study-reference">
+      <Show when={institutions().length}>
+        <dt>Instituciones</dt>
+        <dd>{shortList(institutions())}</dd>
+      </Show>
+      <Show when={props.study.doi}>
+        {(doi) => (
+          <>
+            <dt>DOI</dt>
+            <dd>
+              <a href={doi()}>{doi().replace("https://doi.org/", "")}</a>
+            </dd>
+          </>
+        )}
+      </Show>
+      <dt>Citar</dt>
+      <dd>
+        <a href={citeHref("bib")} target="_self" download>
+          BibTeX
+        </a>{" "}
+        <a href={citeHref("ris")} target="_self" download>
+          RIS
+        </a>
+      </dd>
+    </dl>
+  );
 }
 
 function Head(props: { detail: StudyDetail }) {
@@ -40,6 +86,7 @@ function Head(props: { detail: StudyDetail }) {
         <LinkButton variant="primary" size="lg" href={address()}>
           {study().open_url ? "Leer el estudio completo" : "Ver el estudio en su fuente"}
         </LinkButton>
+        <Reference study={study()} />
         <Labels detail={props.detail} />
       </div>
       <Show when={labelsOf(props.detail, "regions").size}>

@@ -1,19 +1,25 @@
 import "./home.css";
 import { useNavigate } from "@solidjs/router";
-import { createMemo, Errored, For, Loading, Show } from "solid-js";
+import { createMemo, Errored, Loading, Show } from "solid-js";
 
-import { readOverview, type Counts, type FindingCard, type Overview } from "../api.ts";
+import {
+  readEvidence,
+  readOverview,
+  type Evidence,
+  type FindingCard,
+  type Overview,
+} from "../api.ts";
+import { CoverageMap } from "../evidence/coverage-map.tsx";
+import { OpenPoints } from "../evidence/open-points.tsx";
 import { numbersIn, Quote } from "../findings/quote.tsx";
-import { count, findings, studies } from "../format.ts";
-import { REGIONS } from "../labels.ts";
+import { findings, studies } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
-import { FindingsMap } from "../map/findings-map.tsx";
 import { usePageTitle } from "../page-title.ts";
+import { ThemeTabs } from "../questions/theme-tabs.tsx";
+import { DataTools } from "../reuse/data-tools.tsx";
 import { findingsHref } from "../search/query.ts";
 import { SearchBox } from "../search/search-box.tsx";
 import { SectionStrip } from "../section/section-strip.tsx";
-
-const FEATURED = "agua-de-los-glaciares";
 
 function Hero(props: { overview: Overview }) {
   const navigate = useNavigate();
@@ -30,83 +36,22 @@ function Hero(props: { overview: Overview }) {
   );
 }
 
-function Questions(props: { questions: Overview["questions"] }) {
-  const featured = () =>
-    props.questions.find((each) => each.slug === FEATURED) ?? props.questions[0];
-  const others = () => props.questions.filter((each) => each !== featured());
+const SHOWN_DISAGREEMENTS = 3;
 
-  return (
-    <section class="home-questions">
-      <Show when={featured()}>
-        {(question) => (
-          <a class="home-featured" href={`/preguntas/${question().slug}`}>
-            <h2>{question().question}</h2>
-            <p>{question().short}</p>
-            <span>Leer la respuesta, con {studies(question().studies)}</span>
-          </a>
-        )}
-      </Show>
-      <ul class="home-question-list">
-        <For each={others()}>
-          {(question) => (
-            <li>
-              <a href={`/preguntas/${question.slug}`}>{question.question}</a>
-            </li>
-          )}
-        </For>
-      </ul>
-    </section>
+/** The first disagreement of each question, so one question does not fill the section. */
+const onePerQuestion = ({ disputed }: Evidence) =>
+  disputed.filter(
+    (point, index) => disputed.findIndex((other) => other.slug === point.slug) === index,
   );
-}
 
-function WhereScienceLooked(props: { regions: Counts }) {
-  const ranked = () =>
-    Object.keys(REGIONS)
-      .map((slug) => ({ slug, total: props.regions[slug] ?? 0 }))
-      .toSorted((a, b) => b.total - a.total);
-  const most = () => ranked()[0]!;
-  const least = () => ranked().slice(-5).toReversed();
-
+function Disagreements(props: { evidence: Evidence }) {
   return (
-    <section class="home-map" data-ground="water">
-      <div class="home-map-words">
-        <h2>La ciencia no ha mirado igual a todo el país</h2>
-        <p>
-          Cada punto es un hallazgo. {REGIONS[most().slug]} reúne {count(most().total)}. Estas son
-          las regiones de las que menos se sabe:
-        </p>
-        <ul>
-          <For each={least()}>
-            {(region) => (
-              <li>
-                <a href={findingsHref({ regions: [region.slug] })}>
-                  <span>{REGIONS[region.slug]}</span>
-                  <span>{count(region.total)}</span>
-                </a>
-              </li>
-            )}
-          </For>
-        </ul>
-      </div>
-      <FindingsMap counts={props.regions} />
-    </section>
-  );
-}
-
-function Figures(props: { cards: FindingCard[] }) {
-  return (
-    <section class="home-figures">
-      <For each={props.cards}>
-        {(card) => (
-          <a href={`/estudios/${card.study_id}#${card.id}`}>
-            <span class="home-figure">{card.finding.figure?.value}</span>
-            <p>{card.finding.message}</p>
-            <small>
-              {card.authors}, {card.year}
-            </small>
-          </a>
-        )}
-      </For>
+    <section class="home-section">
+      <h2>Donde los estudios no coinciden</h2>
+      <OpenPoints points={onePerQuestion(props.evidence).slice(0, SHOWN_DISAGREEMENTS)} />
+      <a class="home-more" href="/vacios">
+        Ver todo lo que falta investigar
+      </a>
     </section>
   );
 }
@@ -133,37 +78,32 @@ function Trace(props: { card: FindingCard; overview: Overview }) {
   );
 }
 
-const FIGURES = 5;
-
-/** The longest figure that fits its column at the size of a poster. */
-const POSTER_LENGTH = 5;
-
 /** With more numbers than this, a quote does not show at a glance which one was used. */
 const PROOF_NUMBERS = 2;
 
-function Home(props: { overview: Overview }) {
-  // The first finding of each zone is in the drawing. The rest go further down,
-  // and the first of them prints its figure at the size of a poster.
-  const others = createMemo(() => {
+function Home(props: { overview: Overview; evidence: Evidence }) {
+  // The first finding of each zone is already in the drawing.
+  const proof = createMemo(() => {
     const cards = props.overview.zones
       .flatMap((zone) => zone.findings.slice(1))
       .toSorted((a, b) => b.finding.interest - a.finding.interest);
-    const poster = cards.find((card) => card.finding.figure!.value.length <= POSTER_LENGTH);
-    return poster ? [poster, ...cards.filter((card) => card !== poster)] : cards;
+    return cards.find((card) => numbersIn(card.finding.quote) <= PROOF_NUMBERS) ?? cards[0];
   });
-
-  const proof = () => {
-    const rest = others().slice(FIGURES);
-    return rest.find((card) => numbersIn(card.finding.quote) <= PROOF_NUMBERS) ?? rest[0];
-  };
 
   return (
     <>
       <Hero overview={props.overview} />
-      <Questions questions={props.overview.questions} />
-      <WhereScienceLooked regions={props.overview.regions} />
-      <Figures cards={others().slice(0, FIGURES)} />
+      <section class="home-section">
+        <h2>Lo que la gente pregunta, respondido con estudios</h2>
+        <ThemeTabs questions={props.overview.questions} />
+      </section>
+      <CoverageMap regions={props.overview.regions} evidence={props.evidence} />
+      <Disagreements evidence={props.evidence} />
       <Show when={proof()}>{(card) => <Trace card={card()} overview={props.overview} />}</Show>
+      <section class="home-section">
+        <h2>Lleva los datos a tu investigación</h2>
+        <DataTools />
+      </section>
     </>
   );
 }
@@ -171,11 +111,12 @@ function Home(props: { overview: Overview }) {
 export function HomePage() {
   usePageTitle(() => "Clima Perú");
   const overview = createMemo(() => readOverview());
+  const evidence = createMemo(() => readEvidence());
 
   return (
     <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
       <Loading fallback={<div class="hero" data-ground="sky" aria-busy="true" />}>
-        <Home overview={overview()} />
+        <Home overview={overview()} evidence={evidence()} />
       </Loading>
     </Errored>
   );

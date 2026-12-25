@@ -3,10 +3,14 @@
 import { useNavigate, useSearchParams } from "@solidjs/router";
 
 export type Sort = "relevance" | "interest" | "newest";
-export type Facet = "zones" | "topics" | "regions" | "kinds";
+export type Facet = "zones" | "topics" | "regions" | "kinds" | "publications";
+export type ExportFormat = "csv" | "bib" | "ris";
 
 export type Query = Record<Facet, string[]> & {
   text: string;
+  /** The years of the studies, both included. Null leaves that side open. */
+  since: number | null;
+  until: number | null;
   sort: Sort;
   page: number;
 };
@@ -17,9 +21,22 @@ export const EMPTY: Query = {
   topics: [],
   regions: [],
   kinds: [],
+  publications: [],
+  since: null,
+  until: null,
   sort: "relevance",
   page: 1,
 };
+
+/** Each facet's name in the address, and in the API. */
+const FACETS: Record<Facet, { address: string; api: string }> = {
+  zones: { address: "zona", api: "zone" },
+  topics: { address: "tema", api: "topic" },
+  regions: { address: "region", api: "region" },
+  kinds: { address: "tipo", api: "kind" },
+  publications: { address: "publicacion", api: "publication" },
+};
+const FACET_NAMES = Object.keys(FACETS) as Facet[];
 
 const SORTS: Record<string, Sort> = { interes: "interest", recientes: "newest" };
 
@@ -27,16 +44,22 @@ const sortName = (sort: Sort) => Object.keys(SORTS).find((name) => SORTS[name] =
 
 type Params = Record<string, string | string[] | undefined>;
 
+/** Four digits as a year. Anything else is no limit. */
+export const yearIn = (text: string) => (/^\d{4}$/.test(text) ? Number(text) : null);
+
 export function parseQuery(params: Params): Query {
   const one = (name: string) => [params[name]].flat()[0] ?? "";
-  const list = (name: string) => one(name).split(",").filter(Boolean);
+  const list = (facet: Facet) => one(FACETS[facet].address).split(",").filter(Boolean);
 
   return {
     text: one("q").slice(0, 300),
-    zones: list("zona"),
-    topics: list("tema"),
-    regions: list("region"),
-    kinds: list("tipo"),
+    zones: list("zones"),
+    topics: list("topics"),
+    regions: list("regions"),
+    kinds: list("kinds"),
+    publications: list("publications"),
+    since: yearIn(one("desde")),
+    until: yearIn(one("hasta")),
     sort: SORTS[one("orden")] ?? "relevance",
     page: Math.max(1, Math.trunc(Number(one("pagina"))) || 1),
   };
@@ -44,33 +67,52 @@ export function parseQuery(params: Params): Query {
 
 /** The address of the findings that `query` asks for. */
 export function findingsHref(query: Partial<Query>) {
-  const { text, zones, topics, regions, kinds, sort, page } = { ...EMPTY, ...query };
+  const full = { ...EMPTY, ...query };
   const values = {
-    q: text.trim(),
-    zona: zones.join(","),
-    tema: topics.join(","),
-    region: regions.join(","),
-    tipo: kinds.join(","),
-    orden: sortName(sort) ?? "",
-    pagina: page > 1 ? String(page) : "",
+    q: full.text.trim(),
+    ...Object.fromEntries(FACET_NAMES.map((name) => [FACETS[name].address, full[name].join(",")])),
+    desde: String(full.since ?? ""),
+    hasta: String(full.until ?? ""),
+    orden: sortName(full.sort) ?? "",
+    pagina: full.page > 1 ? String(full.page) : "",
   };
   const search = new URLSearchParams(Object.entries(values).filter(([, value]) => value));
 
   return search.size ? `/hallazgos?${search.toString().replaceAll("%2C", ",")}` : "/hallazgos";
 }
 
-export function apiSearch(query: Query) {
-  const search = new URLSearchParams({ sort: query.sort, page: String(query.page) });
+/** What the list and its download both ask the API for. */
+function apiFilters(query: Query) {
+  const search = new URLSearchParams({ sort: query.sort });
 
   if (query.text) search.set("q", query.text);
+  if (query.since) search.set("since", String(query.since));
+  if (query.until) search.set("until", String(query.until));
 
-  for (const zone of query.zones) search.append("zone", zone);
-  for (const topic of query.topics) search.append("topic", topic);
-  for (const region of query.regions) search.append("region", region);
-  for (const kind of query.kinds) search.append("kind", kind);
+  for (const name of FACET_NAMES) {
+    for (const value of query[name]) search.append(FACETS[name].api, value);
+  }
 
   return search;
 }
+
+export function apiSearch(query: Query) {
+  const search = apiFilters(query);
+  search.set("page", String(query.page));
+  return search;
+}
+
+/** The file with every finding of a search, or with its studies as references. */
+export function exportHref(format: ExportFormat, query: Partial<Query> = {}) {
+  const search = apiFilters({ ...EMPTY, ...query });
+  search.set("format", format);
+  return `/api/findings/export?${search}`;
+}
+
+export const countFilters = (query: Query) =>
+  FACET_NAMES.reduce((total, name) => total + query[name].length, 0) +
+  Number(query.since !== null) +
+  Number(query.until !== null);
 
 /** The query in the address, and a way to change part of it. */
 export function useQuery() {

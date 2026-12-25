@@ -4,6 +4,7 @@ import { Errored } from "solid-js";
 import { Failure } from "./layout/failure.tsx";
 import { Frame } from "./layout/frame.tsx";
 import { FindingsPage } from "./pages/findings.tsx";
+import { GapsPage } from "./pages/gaps.tsx";
 import { HomePage } from "./pages/home.tsx";
 import { MethodPage } from "./pages/method.tsx";
 import { MissingPage } from "./pages/missing.tsx";
@@ -18,6 +19,7 @@ const Router = createRouter({
     { path: "/preguntas", component: QuestionsPage },
     { path: "/preguntas/:slug", component: QuestionPage },
     { path: "/estudios/:id", component: StudyPage },
+    { path: "/vacios", component: GapsPage },
     { path: "/metodo", component: MethodPage },
     { path: "*rest", component: MissingPage },
   ],

@@ -21,21 +21,21 @@
     line-height: 0.95;
   }
 
-  & div {
+  & section > div {
     display: grid;
     gap: var(--space-4);
     max-width: 44rem;
     line-height: 1.55;
   }
 
-  & ul {
+  & section > div > ul:not([class]) {
     display: grid;
     gap: var(--space-2);
     padding-inline-start: 1.2em;
     list-style: disc;
   }
 
-  & a {
+  & p a {
     color: var(--accent);
     text-decoration: underline;
     text-underline-offset: 0.2em;
