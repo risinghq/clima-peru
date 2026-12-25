@@ -89,3 +89,14 @@
     width: 7.5rem;
   }
 }
+
+/* Fourteen topics need more room than the text of the page. */
+@media (min-width: 80rem) {
+  .coverage {
+    --coverage-width: min(100vw - 2 * var(--page-margin), 96rem);
+
+    width: var(--coverage-width);
+    max-width: none;
+    margin-inline: calc(50% - var(--coverage-width) / 2);
+  }
+}

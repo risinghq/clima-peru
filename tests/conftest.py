@@ -1,5 +1,4 @@
 from collections.abc import Iterator, Sequence
-from pathlib import Path
 
 import msgspec
 import numpy as np
@@ -134,16 +133,18 @@ WATER = Answer(
 )
 
 
-@pytest.fixture
-def client(tmp_path: Path) -> Iterator[TestClient[Litestar]]:
+# The API only reads, so every test can ask the same one.
+@pytest.fixture(scope="session")
+def client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient[Litestar]]:
+    folder = tmp_path_factory.mktemp("clima")
     embedder = SubjectEmbedder()
     findings = [finding for each in READINGS for finding in each.findings]
     vectors = embedder.embed([f"{each.message} {each.explanation}" for each in findings])
 
-    corpus = tmp_path / "corpus.sqlite"
+    corpus = folder / "corpus.sqlite"
     write_store(corpus, READINGS, [WATER], [vector.tobytes() for vector in vectors])
 
-    site = tmp_path / "site"
+    site = folder / "site"
     (site / "assets").mkdir(parents=True)
     (site / "index.html").write_text("<title>Clima Perú</title>")
     (site / "assets" / "app.js").write_text("export {}")

@@ -6,7 +6,6 @@ import { readOverview, type QuestionLink } from "../api.ts";
 import { Failure } from "../layout/failure.tsx";
 import { useHashScroll } from "../layout/hash-scroll.ts";
 import { usePageTitle } from "../page-title.ts";
-import { EvidenceLine } from "../questions/evidence-line.tsx";
 import { ThemePicture } from "../questions/theme-picture.tsx";
 import { THEMES } from "../questions/themes.ts";
 
@@ -28,7 +27,6 @@ function Themes(props: { questions: QuestionLink[] }) {
                   <a href={`/preguntas/${each.slug}`}>
                     <strong>{each.question}</strong>
                     <span>{each.short}</span>
-                    <EvidenceLine question={each} />
                   </a>
                 </li>
               )}

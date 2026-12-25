@@ -3,8 +3,7 @@
 
   & h1 {
     margin-bottom: var(--space-12);
-    font-size: clamp(3.5rem, 9vw, 8.5rem);
-    line-height: 0.9;
+    font-size: var(--display-page);
   }
 
   & section {
@@ -17,8 +16,8 @@
 
   & h2 {
     max-width: 14ch;
-    font-size: clamp(2.5rem, 4vw, 3.75rem);
-    line-height: 0.95;
+    font-size: var(--display-small);
+    line-height: 1.2;
   }
 
   & section > div {

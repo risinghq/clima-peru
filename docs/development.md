@@ -43,11 +43,17 @@ slugs, so a new one reaches old findings only when their studies are read again.
 ## Redraw the country
 
 The drawing on the home page is a cut through Huascarán, made from the heights
-in `web/src/section/profile.json`. To write `section.svg` again, run in `web`:
+in `web/src/section/profile.json`. Change a file in `web/src/section/drawing`,
+then run in `web`:
 
 ```sh
 bun src/section/draw.ts
 ```
+
+It writes the whole drawing to `section.svg`, which the themes crop. It also
+writes the layers of the moving scene to `scene/`: what stands behind the land,
+the land, and one file for each part that moves. `scene.tsx` stacks the layers
+and `scene.css` moves them. A visitor who asks for less motion sees them still.
 
 ## Redraw the map
 

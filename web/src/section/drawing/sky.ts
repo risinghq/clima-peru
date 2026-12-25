@@ -52,11 +52,18 @@ export function ranges() {
   ];
 }
 
-/** A condor over the puna and a line of guano birds over the sea, all bound for the summit. */
-export function birds() {
-  const condor =
+/** A condor over the puna, bound for the summit. */
+export function condor() {
+  const outline =
     "M-31 -5q9 -7 17 -5q8 1 12 6l3 -1q4 -8 13 -11q9 -2 16 3l-6 0l3 3l-6 -1l2 4l-6 -2q-5 1 -8 7q-3 6 -9 6l-6 5l1 -6q-7 -5 -14 -5l-5 3l1 -4l-6 2l2 -4z";
-  const flock = range(0, 7, 1).map((i) => {
+  return [
+    `<path d="${outline}" transform="translate(892 38) rotate(8) scale(.92)" fill="#260c0f"/>`,
+  ];
+}
+
+/** A line of guano birds over the sea, on the same way. */
+export function flock() {
+  return range(0, 7, 1).map((i) => {
     const [x, y] = [176 + i * 17 + (i % 3) * 3, 150 - i * 8 + (i % 2) * 5];
     const wing = 7 - i * 0.55;
     return stroke(
@@ -65,8 +72,4 @@ export function birds() {
       1.8,
     );
   });
-  return [
-    `<path d="${condor}" transform="translate(892 38) rotate(8) scale(.92)" fill="#260c0f"/>`,
-    ...flock,
-  ];
 }

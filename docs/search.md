@@ -31,13 +31,6 @@ findings it would show under the other filters.
 A download takes the same filters, so the file holds what the page shows. It
 holds every result and not only the current page.
 
-## What the home page shows
-
-Each zone shows its most interesting findings. A finding qualifies when its
-message states its figure, so no large number stands unexplained. A study speaks
-once in the whole country. A fact is told once too: a finding is left out when
-its cosine to one already chosen is 0.75 or more.
-
 ## Limits
 
 The model is small and general. A short question about one crop can rank broad

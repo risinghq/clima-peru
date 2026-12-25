@@ -236,5 +236,5 @@ export function storm() {
       1.3,
     );
   });
-  return [...rain, ...cloud];
+  return { rain, cloud };
 }

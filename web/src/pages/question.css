@@ -7,13 +7,12 @@
   }
 
   & h1 {
-    font-size: clamp(3.5rem, 9vw, 8.5rem);
-    line-height: 0.92;
+    font-size: var(--display-page);
   }
 
   & p {
     max-width: 44rem;
-    font-size: clamp(1.25rem, 2vw, 1.625rem);
+    font-size: var(--text-xl);
     font-weight: 500;
     line-height: 1.35;
   }
@@ -44,8 +43,7 @@
 
   & > h2 {
     margin-bottom: var(--space-6);
-    font-size: 2.75rem;
-    line-height: 0.95;
+    font-size: var(--display-section);
   }
 
   & ol {
@@ -75,7 +73,8 @@
 
   & > span {
     font-family: var(--font-display);
-    font-size: 2rem;
+    font-size: var(--display-small);
+    font-variant-numeric: lining-nums;
     font-weight: 400;
     line-height: 1;
   }

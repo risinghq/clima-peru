@@ -103,8 +103,6 @@ WORDS_WEIGHT = 0.35
 # What one step of interest adds, so of two equal matches the telling one is first.
 INTEREST_WEIGHT = 0.03
 RELATED = 4
-# From this cosine on, two findings tell a reader the same fact.
-SAME_FACT = 0.75
 
 
 class Embeds(Protocol):
@@ -181,11 +179,6 @@ class Library:
         """The findings whose meaning is closest to a vector, best first."""
         rows = np.argsort(-(self._vectors @ vector))[:limit]
         return [self.findings[self._ids[row]] for row in rows]
-
-    def repeats(self, record: FindingRecord, told: Iterable[FindingRecord]) -> bool:
-        """Whether one of the findings already told says the same."""
-        vector = self._vector_of(record)
-        return any(float(self._vector_of(each) @ vector) >= SAME_FACT for each in told)
 
     def answers_citing(self, finding_id: str) -> list[str]:
         return self._answers_citing.get(finding_id, [])

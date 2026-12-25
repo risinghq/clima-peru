@@ -1,5 +1,6 @@
 import csv
 import io
+import re
 
 import pytest
 
@@ -117,18 +118,24 @@ def test_an_unknown_name_is_a_404(client: Client, address: str) -> None:
     assert client.get(f"/api/{address}").status_code == 404
 
 
-def test_the_overview_shows_what_there_is_in_each_zone(client: Client) -> None:
+def test_the_overview_counts_the_collection(client: Client) -> None:
     body = client.get("/api/overview").json()
-    zones = {each["zone"]: each for each in body["zones"]}
 
     assert (body["studies"], body["full_texts"], body["findings"]) == (3, 1, 3)
     assert (body["first_year"], body["last_year"]) == (2019, 2023)
+    assert body["zones"] == {"costa": 1, "nieve": 1, "puna": 1, "valles": 1}
     assert [each["studies"] for each in body["questions"]] == [2]
-    assert [each["id"] for each in zones["puna"]["findings"]] == [POTATO_ID]
-    # Its only finding has no number to set large.
-    assert (zones["costa"]["total"], zones["costa"]["findings"]) == (1, [])
-    # Its message says «casi la mitad», which does not explain a large «48 %».
-    assert (zones["nieve"]["total"], zones["nieve"]["findings"]) == (1, [])
+
+
+def test_the_api_documents_itself_with_a_pinned_reference(client: Client) -> None:
+    page = client.get("/api/docs")
+    schema = client.get("/api/docs/openapi.json").json()
+
+    assert page.status_code == 200
+    # An unpinned script left this page blank when its publisher changed the format.
+    assert re.search(r'src="https://[^"]+@\d+\.\d+\.\d+"', page.text)
+    assert "/api/findings" in schema["paths"]
+    assert all(each["get"]["description"] for each in schema["paths"].values())
 
 
 def test_the_evidence_counts_topics_by_region_and_names_what_is_missing(client: Client) -> None:

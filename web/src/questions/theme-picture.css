@@ -1,6 +1,15 @@
 .theme-picture {
+  position: relative;
   display: block;
   width: 100%;
   background-color: var(--sky);
   background-repeat: no-repeat;
+
+  /* The same low sun as in the scene, from the side of the sea. */
+  &::after {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(120% 110% at 0% 85%, rgb(255 190 105 / 0.42), transparent 75%);
+    content: "";
+  }
 }

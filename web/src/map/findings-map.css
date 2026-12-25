@@ -6,6 +6,7 @@
     fill: var(--water-deep);
     stroke: var(--water);
     stroke-width: 2.5;
+    transition: fill 160ms ease-out;
   }
 
   & circle {
@@ -13,12 +14,20 @@
     pointer-events: none;
   }
 
-  & a:hover path,
-  & a:focus-visible path {
+  & [data-chosen] path {
     fill: var(--ink);
   }
 
-  & a:focus-visible {
+  /* The small regions of the coast are all dots, so the dots change too. */
+  & [data-chosen] circle {
+    fill: #ffb45e;
+  }
+
+  & a:focus {
     outline: none;
+  }
+
+  & a:focus-visible path {
+    stroke: var(--bone);
   }
 }

@@ -1,12 +1,12 @@
 .open-points {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(24rem, 100%), 1fr));
-  gap: var(--space-10) var(--space-12);
+  gap: var(--space-8);
+  max-width: 44rem;
 
   & li {
     display: grid;
     align-content: start;
-    gap: var(--space-3);
+    gap: var(--space-2);
   }
 
   & p {

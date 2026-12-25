@@ -1,61 +1,54 @@
 import "./coverage-map.css";
-import { createSignal, For } from "solid-js";
+import { NumberRoll } from "@risinghq/ui/solid/motifs";
+import { createSignal } from "solid-js";
 
-import type { Counts, Evidence } from "../api.ts";
-import { count, findings } from "../format.ts";
+import type { Counts, Evidence, Overview } from "../api.ts";
 import { REGIONS, TOPICS } from "../labels.ts";
 import { FindingsMap } from "../map/findings-map.tsx";
 import { findingsHref } from "../search/query.ts";
+import { Reel } from "./reel.tsx";
 
-const LISTED = 5;
+const COUNTRY = "";
+const PLACES = [COUNTRY, ...Object.keys(REGIONS)];
+const NAMES = ["Todo el Perú", ...Object.values(REGIONS)];
 
-/** Where the findings are, on every topic or on the one the reader picks. */
-export function CoverageMap(props: { regions: Counts; evidence: Evidence }) {
-  const [topic, setTopic] = createSignal("");
-  const topics = () => (topic() ? [topic()] : []);
+const NAMED_TOPICS = 3;
 
-  const totalOf = (region: string) =>
-    (topic() ? props.evidence.regions[region]?.[topic()] : props.regions[region]) ?? 0;
-  const counts = () =>
-    Object.fromEntries(Object.keys(REGIONS).map((region) => [region, totalOf(region)]));
-  const ranked = () => Object.keys(REGIONS).toSorted((a, b) => totalOf(b) - totalOf(a));
-  const empty = () => ranked().filter((region) => !totalOf(region));
+const topicNames = (topics: string[]) => topics.map((topic) => TOPICS[topic]).join(", ");
+
+/** Where the findings are. The words follow the region the reader points at. */
+export function CoverageMap(props: { overview: Overview; evidence: Evidence }) {
+  const [place, setPlace] = createSignal(COUNTRY);
+
+  const total = () => props.overview.regions[place()] ?? props.overview.findings;
+  const counts = (): Counts => props.evidence.regions[place()] ?? props.evidence.topics;
+  const ranked = () =>
+    Object.keys(TOPICS).toSorted((a, b) => (counts()[b] ?? 0) - (counts()[a] ?? 0));
+  const empty = () => ranked().filter((topic) => !counts()[topic]);
 
   return (
     <section class="coverage-map" data-ground="water">
+      <h2>La ciencia no ha mirado igual a todo el país</h2>
+      <FindingsMap counts={props.overview.regions} chosen={place()} onChoose={setPlace} />
       <div class="coverage-map-words">
-        <h2>La ciencia no ha mirado igual a todo el país</h2>
-        <label>
-          <span>Cada punto es un hallazgo sobre</span>
-          <select value={topic()} onChange={(event) => setTopic(event.currentTarget.value)}>
-            <option value="">todos los temas</option>
-            <For each={Object.entries(TOPICS)}>
-              {([slug, name]) => <option value={slug}>{name}</option>}
-            </For>
-          </select>
-        </label>
-        <ul>
-          <For each={ranked().slice(0, LISTED)}>
-            {(region) => (
-              <li>
-                <a href={findingsHref({ regions: [region], topics: topics() })}>
-                  <span>{REGIONS[region]}</span>
-                  <span>{count(totalOf(region))}</span>
-                </a>
-              </li>
-            )}
-          </For>
-        </ul>
-        <p aria-live="polite">
-          {empty().length
-            ? `Sin ningún hallazgo: ${empty()
-                .map((region) => REGIONS[region])
-                .join(", ")}.`
-            : `La que menos tiene es ${REGIONS[ranked().at(-1)!]}, con ${findings(totalOf(ranked().at(-1)!))}.`}{" "}
-          <a href="/vacios">Ver todas las regiones y temas</a>
-        </p>
+        <div class="coverage-map-place">
+          <Reel words={NAMES} chosen={PLACES.indexOf(place())} />
+          <p>
+            {/* French groups thousands with a space, as the findings do. */}
+            <NumberRoll value={total()} locale="fr" /> hallazgos
+          </p>
+        </div>
+        <div class="coverage-map-links">
+          <a href={findingsHref({ regions: place() ? [place()] : [] })}>Leer estos hallazgos</a>
+          <a href="/vacios">Ver lo que falta investigar</a>
+        </div>
+        <dl>
+          <dt>Lo más estudiado</dt>
+          <dd>{topicNames(ranked().slice(0, NAMED_TOPICS))}</dd>
+          <dt>{empty().length ? "Sin ningún hallazgo" : "Lo menos estudiado"}</dt>
+          <dd>{topicNames(empty().length ? empty() : ranked().slice(-NAMED_TOPICS))}</dd>
+        </dl>
       </div>
-      <FindingsMap counts={counts()} topics={topics()} />
     </section>
   );
 }

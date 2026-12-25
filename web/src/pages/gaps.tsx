@@ -49,7 +49,7 @@ function Gaps(props: { evidence: Evidence }) {
         </p>
         <CoverageTable evidence={props.evidence} />
       </section>
-      <section class="gaps-section">
+      <section class="gaps-section" data-split>
         <h2>Donde los estudios no coinciden</h2>
         <OpenPoints points={props.evidence.disputed} />
       </section>

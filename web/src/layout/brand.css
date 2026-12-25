@@ -1,0 +1,25 @@
+.brand {
+  display: flex;
+  font-size: var(--text-lg);
+  font-weight: 600;
+
+  & a {
+    display: flex;
+    align-items: center;
+    gap: 0.35em;
+    min-height: 2.75rem;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  /* The space belongs to the second link, so there is no dead strip between them. */
+  & a + a {
+    padding-inline: 0.35em;
+    font-weight: 450;
+  }
+
+  & svg {
+    width: 1.35em;
+    height: 1.35em;
+  }
+}

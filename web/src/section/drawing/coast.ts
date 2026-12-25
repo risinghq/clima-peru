@@ -2,7 +2,7 @@
 // where a river comes down, an adobe pyramid beside it and wind on the high sand.
 
 import { box, EARTH, fill, LEAF, random, range, round, SAND, SNOW, streak, stroke } from "./ink.ts";
-import { ground, SEA_LEVEL, SHORE, zoneOf } from "./land.ts";
+import { ground, SEA_LEVEL, SHORE, zoneOf, type Point } from "./land.ts";
 
 export function fog() {
   return [
@@ -64,7 +64,7 @@ export function valley() {
   return [...steps, ...rows];
 }
 
-/** Turbines that turn in the wind of the dunes, each at its own size. */
+/** Turbines in the wind of the dunes, each at its own size. A rotor turns around its hub. */
 export function turbines() {
   return [
     [108, 25, 12],
@@ -78,10 +78,12 @@ export function turbines() {
       const angle = ((turn! + each) * Math.PI) / 180;
       return `M${round(x)} ${round(hub)}l${round(Math.cos(angle) * blade)} ${round(Math.sin(angle) * blade)}`;
     });
-    return (
-      stroke(`M${round(x)} ${round(hub)}V${round(ground(x) + 2)}`, SNOW.lit, 1.5) +
-      stroke(blades.join(""), SNOW.lit, 1.7)
-    );
+    return {
+      tower: stroke(`M${round(x)} ${round(hub)}V${round(ground(x) + 2)}`, SNOW.lit, 1.5),
+      rotor: stroke(blades.join(""), SNOW.lit, 1.7),
+      hub: [x, hub] as Point,
+      reach: blade + 1,
+    };
   });
 }
 

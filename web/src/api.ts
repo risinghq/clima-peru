@@ -101,15 +101,13 @@ export type AnswerDetail = {
   findings: Record<string, FindingCard>;
 };
 
-export type ZoneSummary = { zone: string; total: number; findings: FindingCard[] };
-
 export type Overview = {
   studies: number;
   full_texts: number;
   findings: number;
   first_year: number;
   last_year: number;
-  zones: ZoneSummary[];
+  zones: Counts;
   regions: Counts;
   questions: QuestionLink[];
 };

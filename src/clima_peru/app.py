@@ -1,7 +1,6 @@
 """The HTTP API, and the built site beside it."""
 
 import os
-import re
 
 from collections import Counter
 from collections.abc import AsyncGenerator, Callable
@@ -16,6 +15,7 @@ from litestar.datastructures import CacheControlHeader, State
 from litestar.di import NamedDependency, Provide
 from litestar.exceptions import NotFoundException
 from litestar.openapi import OpenAPIConfig
+from litestar.openapi.plugins import ScalarRenderPlugin
 from litestar.params import FromPath, FromQuery, QueryParameter
 from litestar.response import File
 from litestar.static_files import (
@@ -44,12 +44,27 @@ MEDIA_TYPES: dict[ExportFormat, str] = {
     "ris": "application/x-research-info-systems; charset=utf-8",
 }
 
+API_DESCRIPTION = """\
+Lo que los estudios encontraron sobre el clima del Perú, cada hallazgo con la cita que lo prueba.
+
+Se usa sin clave. Los datos tienen la licencia CC BY 4.0."""
+
+# A pinned version: the page breaks when the CDN's latest build changes its format.
+SCALAR = "https://cdn.jsdelivr.net/npm/@scalar/api-reference@1.89.0"
+API_REFERENCE = ScalarRenderPlugin(
+    js_url=SCALAR,
+    css_url=f"{SCALAR}/dist/style.css",
+    path="/",
+    favicon='<link rel="icon" href="data:,">',
+    options={
+        "agent": {"disabled": True},
+        "hideClientButton": True,
+        "hideModels": True,
+        "showDeveloperTools": "never",
+    },
+)
+
 PAGE_SIZE = 18
-# The findings the home page shows for each zone.
-ZONE_FINDINGS = 4
-# A longer figure does not fit the drawing of its zone.
-FIGURE_LENGTH = 9
-NUMBER = re.compile(r"\d+(?:,\d+)?")
 # The site's own addresses. Any other path is a real 404.
 SITE_PATHS = [
     "/",
@@ -122,20 +137,14 @@ class AnswerDetail(msgspec.Struct, frozen=True):
     findings: dict[str, FindingCard]
 
 
-class ZoneSummary(msgspec.Struct, frozen=True):
-    zone: str
-    total: int
-    findings: list[FindingCard]
-
-
 class Overview(msgspec.Struct, frozen=True):
     studies: int
     full_texts: int
     findings: int
     first_year: int
     last_year: int
-    zones: list[ZoneSummary]
-    # How many findings speak of each region.
+    # How many findings speak of each zone, and of each region.
+    zones: dict[str, int]
     regions: dict[str, int]
     questions: list[QuestionLink]
 
@@ -187,13 +196,14 @@ def results_of(
     return library.search(q, filters, sort)
 
 
-@get("/findings", sync_to_thread=True)
+@get("/findings", summary="Buscar hallazgos", sync_to_thread=True)
 def list_findings(
     library: NamedDependency[Library],
     results: NamedDependency[Results],
     page: Annotated[int, QueryParameter(ge=1)] = 1,
 ) -> FindingPage:
-    """Search the findings. Repeat a filter, such as `zone`, to widen the search."""
+    """Busca por palabras y por significado. Un filtro repetido, como `zone`, amplía la
+    búsqueda; dos filtros distintos la reducen."""
     start = (page - 1) * PAGE_SIZE
 
     return FindingPage(
@@ -205,13 +215,14 @@ def list_findings(
     )
 
 
-@get("/findings/export", sync_to_thread=True)
+@get("/findings/export", summary="Descargar hallazgos", sync_to_thread=True)
 def export_findings(
     library: NamedDependency[Library],
     results: NamedDependency[Results],
     file_format: Annotated[ExportFormat, QueryParameter(name="format")] = "csv",
 ) -> Response[str]:
-    """Every finding of a search as CSV, or its studies as BibTeX or RIS."""
+    """Todos los hallazgos de una búsqueda en CSV, o sus estudios en BibTeX o RIS. Lee los
+    mismos filtros que la búsqueda."""
     readings = [library.readings[each.study_id] for each in results.findings]
     if file_format == "csv":
         text = as_csv(zip(results.findings, readings, strict=True))
@@ -222,9 +233,9 @@ def export_findings(
     return _cite(list(studies.values()), "clima-peru", file_format)
 
 
-@get("/evidence", sync_to_thread=False)
+@get("/evidence", summary="Ver qué se estudió y qué falta", sync_to_thread=False)
 def read_evidence(library: NamedDependency[Library]) -> Evidence:
-    """How much there is on each topic in each region, and what stays unsettled."""
+    """Cuántos hallazgos hay de cada tema en cada región, y qué queda sin resolver."""
     topics: Counter[str] = Counter()
     regions: dict[str, Counter[str]] = {}
     for record in library.findings.values():
@@ -241,8 +252,10 @@ def read_evidence(library: NamedDependency[Library]) -> Evidence:
     )
 
 
-@get("/studies/{study_id:str}", sync_to_thread=False)
+@get("/studies/{study_id:str}", summary="Leer un estudio", sync_to_thread=False)
 def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> StudyDetail:
+    """Un estudio con sus hallazgos, las citas que los prueban y las preguntas que ayuda a
+    responder. El identificador es el de OpenAlex, como `W2039871205`."""
     reading = _reading_named(library, study_id)
     records = records_of(reading)
     return StudyDetail(
@@ -265,18 +278,20 @@ def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> St
     )
 
 
-@get("/studies/{study_id:str}/cite", sync_to_thread=False)
+@get("/studies/{study_id:str}/cite", summary="Citar un estudio", sync_to_thread=False)
 def cite_study(
     library: NamedDependency[Library],
     study_id: FromPath[str],
     file_format: Annotated[CitationFormat, QueryParameter(name="format")] = "bib",
 ) -> Response[str]:
-    """The reference of one study, for a reference manager."""
+    """La referencia de un estudio, para un gestor como Zotero o Mendeley."""
     return _cite([_reading_named(library, study_id).study], study_id, file_format)
 
 
-@get("/questions/{slug:str}", sync_to_thread=False)
+@get("/questions/{slug:str}", summary="Leer una respuesta", sync_to_thread=False)
 def read_question(library: NamedDependency[Library], slug: FromPath[str]) -> AnswerDetail:
+    """La respuesta a una pregunta, con cada hallazgo que cita. Los nombres de las preguntas
+    están en `/api/overview`."""
     answer = library.answers.get(slug)
     if answer is None:
         raise NotFoundException(detail=f"No question has the name {slug}")
@@ -288,8 +303,9 @@ def read_question(library: NamedDependency[Library], slug: FromPath[str]) -> Ans
     )
 
 
-@get("/overview", sync_to_thread=False)
+@get("/overview", summary="Ver el resumen", sync_to_thread=False)
 def read_overview(library: NamedDependency[Library]) -> Overview:
+    """Cuántos estudios y hallazgos hay, por zona y por región, y todas las preguntas."""
     years = [each.study.year for each in library.readings.values()]
     findings = [each.finding for each in library.findings.values()]
     zones = Counter(zone for each in findings for zone in each.zones)
@@ -301,13 +317,13 @@ def read_overview(library: NamedDependency[Library]) -> Overview:
         findings=len(library.findings),
         first_year=min(years),
         last_year=max(years),
-        zones=_zone_summaries(library, zones),
+        zones=zones,
         regions=regions,
         questions=[_question_link(library, each) for each in _answers_by_theme(library)],
     )
 
 
-@get("/health", sync_to_thread=False)
+@get("/health", include_in_schema=False, sync_to_thread=False)
 def read_health(library: NamedDependency[Library]) -> dict[str, int]:
     return {"findings": len(library.findings)}
 
@@ -364,39 +380,6 @@ def _short_authors(study: Study) -> str:
     return " y ".join(names)
 
 
-def _zone_summaries(library: Library, totals: Counter[str]) -> list[ZoneSummary]:
-    """Choose what each zone shows. One study speaks once in the whole country, and so
-    does one fact."""
-    summaries: list[ZoneSummary] = []
-    told: list[FindingRecord] = []
-
-    # A zone with few findings chooses first, because it has less to choose from.
-    for zone, total in sorted(totals.items(), key=lambda each: each[1]):
-        chosen: list[FindingRecord] = []
-        for each in library.search("", Filters(zones=frozenset([zone])), "interest").findings:
-            if not _explains_its_figure(each.finding):
-                continue
-            if any(each.study_id == other.study_id for other in told):
-                continue
-            if library.repeats(each, told):
-                continue
-
-            told.append(each)
-            chosen.append(each)
-            if len(chosen) == ZONE_FINDINGS:
-                break
-        summaries.append(ZoneSummary(zone, total, [_card(library, each) for each in chosen]))
-    return summaries
-
-
-def _explains_its_figure(finding: CheckedFinding) -> bool:
-    """Whether a short figure can stand over the message, because the message says it."""
-    figure = finding.figure
-    if figure is None or len(figure.value) > FIGURE_LENGTH:
-        return False
-    return all(number in finding.message for number in NUMBER.findall(figure.value))
-
-
 def _question_link(library: Library, answer: Answer) -> QuestionLink:
     cited = {each for statement in answer.statements() for each in statement.findings}
     readings = [library.readings[each] for each in {library.findings[id].study_id for id in cited}]
@@ -446,7 +429,14 @@ def create_app(corpus: Path, site: Path | None = None, embedder: Embeds | None =
         route_handlers=[api, *(_site_handlers(site) if site else ())],
         exception_handlers={NotFoundException: _not_found_handler(site)} if site else {},
         lifespan=[open_library],
-        openapi_config=OpenAPIConfig(title="Clima Perú", version="2", path="/api/docs"),
+        openapi_config=OpenAPIConfig(
+            title="Clima Perú",
+            version="2",
+            description=API_DESCRIPTION,
+            path="/api/docs",
+            render_plugins=[API_REFERENCE],
+            use_handler_docstrings=True,
+        ),
     )
 
 

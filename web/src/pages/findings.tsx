@@ -75,8 +75,8 @@ export function FindingsPage() {
           <h1>Hallazgos</h1>
           <SearchBox text={query().text} onSearch={(text) => change({ text, sort: "relevance" })} />
         </div>
-        <Errored fallback={<ZonePicker counts={{}} chosen={[]} onChange={() => {}} />}>
-          <Loading fallback={<ZonePicker counts={{}} chosen={[]} onChange={() => {}} />}>
+        <Errored fallback={<ZonePicker counts={undefined} chosen={[]} onChange={() => {}} />}>
+          <Loading fallback={<ZonePicker counts={undefined} chosen={[]} onChange={() => {}} />}>
             <ZonePicker
               counts={results().facets.zones}
               chosen={query().zones}
