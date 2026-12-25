@@ -66,26 +66,3 @@ def test_keeps_the_most_cited_of_two_copies() -> None:
     ]
 
     assert [paper.citations for paper in select_papers(copies)] == [9]
-
-
-def test_a_subject_needs_the_title_or_two_mentions() -> None:
-    once = record("Clima del Perú", "se menciona el dengue y nada más")
-    twice = record("Clima del Perú", "el dengue sube y luego la malaria baja")
-
-    assert "salud" not in only(once).topics
-    assert "salud" in only(twice).topics
-
-
-@pytest.mark.parametrize(
-    ("words", "regions"),
-    [
-        ("física del clima", []),
-        ("valles de Ica", ["ica"]),
-        ("la cuenca del río Amazonas", []),
-        ("la región Amazonas", ["amazonas"]),
-        ("lima beans", []),
-        ("nevados de la Cordillera Blanca y Cusco", ["ancash", "cusco"]),
-    ],
-)
-def test_regions_come_from_place_names(words: str, regions: list[str]) -> None:
-    assert only(record("Clima del Perú", words)).regions == regions

@@ -1,63 +1,67 @@
-import "./studies.css";
+import "./findings.css";
 import { Button } from "@risinghq/ui/solid/button";
 import { EmptyState, Skeleton } from "@risinghq/ui/solid/elements";
 import { Drawer } from "@risinghq/ui/solid/overlay";
 import { Select } from "@risinghq/ui/solid/select";
 import { createMemo, Errored, For, isPending, Loading, Show } from "solid-js";
 
-import { listPapers } from "../api.ts";
-import { studies } from "../format.ts";
+import { listFindings } from "../api.ts";
+import { FindingRow } from "../findings/finding-row.tsx";
+import { PagesNav } from "../findings/pages-nav.tsx";
+import { findings } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { Filters } from "../search/filters.tsx";
-import { apiSearch, EMPTY, studiesHref, useQuery, type Query, type Sort } from "../search/query.ts";
+import {
+  apiSearch,
+  EMPTY,
+  findingsHref,
+  useQuery,
+  type Query,
+  type Sort,
+} from "../search/query.ts";
 import { SearchBox } from "../search/search-box.tsx";
-import { PagesNav } from "../studies/pages-nav.tsx";
-import { StudyRow } from "../studies/study-row.tsx";
+import { ZonePicker } from "../section/zone-picker.tsx";
 
 const SORTS: { value: Sort; label: string }[] = [
   { value: "relevance", label: "Más cercanos a la búsqueda" },
+  { value: "interest", label: "Más importantes" },
   { value: "newest", label: "Más recientes" },
-  { value: "oldest", label: "Más antiguos" },
-  { value: "cited", label: "Más citados" },
 ];
 
 const countFilters = (query: Query) =>
-  query.topics.length +
-  query.regions.length +
-  query.approaches.length +
-  Number(Boolean(query.yearFrom || query.yearTo)) +
-  Number(query.openOnly);
+  query.zones.length + query.topics.length + query.regions.length + query.kinds.length;
 
-function Waiting() {
-  return (
-    <div class="studies-waiting" aria-busy="true" aria-label="Cargando estudios">
-      <For each={[1, 2, 3, 4]}>{() => <Skeleton />}</For>
-    </div>
-  );
-}
-
-export function StudiesPage() {
+export function FindingsPage() {
   const [query, change] = useQuery();
   // One string per search, so an equal address does not read again.
   const search = createMemo(() => apiSearch(query()).toString());
-  const results = createMemo(() => listPapers(new URLSearchParams(search())));
+  const results = createMemo(() => listFindings(new URLSearchParams(search())));
 
-  usePageTitle(() => query().text || "Estudios");
+  usePageTitle(() => query().text || "Hallazgos");
 
   const clear = () => change({ ...EMPTY, text: query().text, sort: query().sort });
-  // Without a question nothing is closer than anything else: the API lists the newest first.
+  // Without a question nothing is closer than anything else: the API puts the most important first.
   const sorts = () => (query().text ? SORTS : SORTS.slice(1));
-  const sort = () => (!query().text && query().sort === "relevance" ? "newest" : query().sort);
+  const sort = () => (!query().text && query().sort === "relevance" ? "interest" : query().sort);
   const filters = () => <Filters query={query()} facets={results().facets} onChange={change} />;
 
   return (
     <>
-      <section class="studies-search" data-ground="brick">
+      <section class="findings-search" data-ground="sky">
         <div class="page">
-          <h1>Estudios</h1>
+          <h1>Hallazgos</h1>
           <SearchBox text={query().text} onSearch={(text) => change({ text, sort: "relevance" })} />
         </div>
+        <Errored fallback={<ZonePicker counts={{}} chosen={[]} onChange={() => {}} />}>
+          <Loading fallback={<ZonePicker counts={{}} chosen={[]} onChange={() => {}} />}>
+            <ZonePicker
+              counts={results().facets.zones}
+              chosen={query().zones}
+              onChange={(zones) => change({ zones })}
+            />
+          </Loading>
+        </Errored>
       </section>
 
       <Errored
@@ -69,36 +73,31 @@ export function StudiesPage() {
       >
         <Loading
           fallback={
-            <div class="page">
-              <Waiting />
+            <div class="page section" aria-busy="true" aria-label="Cargando hallazgos">
+              <Skeleton style={{ height: "40rem" }} />
             </div>
           }
         >
-          <div class="page studies" data-pending={isPending(() => results()) || undefined}>
-            <aside class="studies-filters" aria-label="Filtros">
+          <div class="page findings" data-pending={isPending(() => results()) || undefined}>
+            <aside class="findings-filters" aria-label="Filtros">
               {filters()}
             </aside>
 
             <section aria-label="Resultados">
-              <div class="studies-bar">
-                <p role="status">{studies(results().total)}</p>
+              <div class="findings-bar">
+                <p role="status">{findings(results().total)}</p>
                 <Show when={countFilters(query())}>
                   <Button variant="ghost" size="sm" onClick={clear}>
                     Quitar filtros
                   </Button>
                 </Show>
-                <div class="studies-drawer">
-                  <Drawer
-                    title="Filtros"
-                    trigger={
-                      countFilters(query()) ? `Filtros (${countFilters(query())})` : "Filtros"
-                    }
-                  >
+                <div class="findings-drawer">
+                  <Drawer title="Filtros" trigger="Filtros">
                     {filters()}
                   </Drawer>
                 </div>
                 <Select
-                  class="studies-sort"
+                  class="findings-sort"
                   aria-label="Orden"
                   options={sorts()}
                   value={sort()}
@@ -110,20 +109,20 @@ export function StudiesPage() {
                 when={results().total}
                 fallback={
                   <EmptyState
-                    title="Ningún estudio coincide"
+                    title="Ningún hallazgo coincide"
                     description="Prueba con otras palabras o quita algún filtro."
                     actions={<Button onClick={() => change(EMPTY)}>Empezar de nuevo</Button>}
                   />
                 }
               >
-                <ul class="study-list">
-                  <For each={results().papers}>{(paper) => <StudyRow paper={paper} />}</For>
+                <ul class="finding-list">
+                  <For each={results().findings}>{(card) => <FindingRow card={card} />}</For>
                 </ul>
                 <Show when={results().pages > 1}>
                   <PagesNav
                     pages={results().pages}
                     page={results().page}
-                    hrefOf={(page) => studiesHref({ ...query(), page })}
+                    hrefOf={(page) => findingsHref({ ...query(), page })}
                   />
                 </Show>
               </Show>

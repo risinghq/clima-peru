@@ -4,7 +4,7 @@ import { createSignal, For, Show } from "solid-js";
 
 import type { Counts, Facets } from "../api.ts";
 import { count } from "../format.ts";
-import { APPROACHES, REGIONS, TOPICS } from "../labels.ts";
+import { FINDING_KINDS, REGIONS, TOPICS } from "../labels.ts";
 import type { Facet, Query } from "./query.ts";
 
 type FilterProps = {
@@ -15,7 +15,7 @@ type FilterProps = {
 
 const SHOWN = 8;
 
-/** One facet's values, the most studied first. */
+/** One facet's values, the ones with most findings first. */
 function FacetList(props: {
   title: string;
   names: Record<string, string>;
@@ -59,23 +59,6 @@ function FacetList(props: {
   );
 }
 
-function YearField(props: { label: string; year: string; onChange: (year: string) => void }) {
-  return (
-    <label>
-      {props.label}
-      <input
-        data-slot="input"
-        type="text"
-        inputmode="numeric"
-        maxlength="4"
-        placeholder="Año"
-        value={props.year}
-        onChange={(event) => props.onChange(event.currentTarget.value.trim())}
-      />
-    </label>
-  );
-}
-
 export function Filters(props: FilterProps) {
   const facet = (name: Facet, title: string, names: Record<string, string>) => (
     <FacetList
@@ -89,29 +72,9 @@ export function Filters(props: FilterProps) {
 
   return (
     <div class="filters">
-      <Checkbox
-        class="facet-value"
-        checked={props.query.openOnly}
-        onCheckedChange={() => props.onChange({ openOnly: !props.query.openOnly })}
-      >
-        <span>Solo los que se leen gratis</span>
-      </Checkbox>
+      {facet("kinds", "Qué se hizo", FINDING_KINDS)}
       {facet("topics", "Tema", TOPICS)}
       {facet("regions", "Región", REGIONS)}
-      {facet("approaches", "Enfoque", APPROACHES)}
-      <fieldset class="facet years">
-        <legend>Años</legend>
-        <YearField
-          label="Desde"
-          year={props.query.yearFrom}
-          onChange={(yearFrom) => props.onChange({ yearFrom })}
-        />
-        <YearField
-          label="Hasta"
-          year={props.query.yearTo}
-          onChange={(yearTo) => props.onChange({ yearTo })}
-        />
-      </fieldset>
     </div>
   );
 }

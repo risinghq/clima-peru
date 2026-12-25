@@ -1,4 +1,4 @@
-"""Keeps the vector of each paper, since embedding is the slow step of a build."""
+"""Keeps the vector of each finding, since embedding is the slow step of a build."""
 
 import hashlib
 import sqlite3

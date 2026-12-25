@@ -1,0 +1,47 @@
+.statements {
+  display: grid;
+  grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
+  gap: var(--space-4) var(--space-16);
+  padding-block: var(--space-10);
+  border-top: 2px solid var(--ink);
+
+  & h2 {
+    font-size: 2.75rem;
+    line-height: 0.95;
+  }
+
+  & ul {
+    display: grid;
+    gap: var(--space-6);
+    max-width: 44rem;
+    font-size: var(--text-xl);
+    line-height: 1.45;
+  }
+}
+
+.citations {
+  white-space: nowrap;
+
+  & a {
+    display: inline-block;
+    min-width: 1.6em;
+    margin-inline-start: 0.25em;
+    padding-inline: 0.35em;
+    background: var(--ink);
+    color: var(--bone);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    text-align: center;
+    text-decoration: none;
+
+    &:hover {
+      background: var(--accent);
+    }
+  }
+}
+
+@media (max-width: 63.99rem) {
+  .statements {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

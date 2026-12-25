@@ -1,0 +1,29 @@
+/* A slip of the paper: what the study prints, with its figures marked. */
+.quote-slip {
+  margin: 0;
+  padding: var(--space-6);
+  background: #fff;
+  color: var(--ink);
+  box-shadow:
+    0 1px 0 oklch(0.8 0.03 60),
+    0 10px 24px -18px oklch(0.25 0.06 25 / 0.5);
+
+  & blockquote {
+    margin: 0;
+    font-size: var(--text-lg);
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+  }
+
+  & mark {
+    padding-inline: 0.12em;
+    background: oklch(0.86 0.13 62);
+    color: inherit;
+  }
+
+  & figcaption {
+    margin-top: var(--space-4);
+    color: var(--fg-muted);
+    font-size: var(--text-sm);
+  }
+}

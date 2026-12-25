@@ -1,12 +1,24 @@
 # Clima Perú
 
-Clima Perú finds the published research on climate change in Peru. It holds the
-studies [OpenAlex](https://openalex.org) records with at least one author at a
-Peruvian institution, lets a visitor search them in Spanish or English, and
-links each one to its source. The site is in Spanish.
+Clima Perú tells what open research found about the climate of Peru, in plain
+Spanish. Models read the studies that [OpenAlex](https://openalex.org) records
+with an author at a Peruvian institution, and write each finding beside the
+sentence that proves it. It is live at <https://clima.rising.sh>.
 
-Install the pinned tools with [mise](https://mise.jdx.dev), then build the
-corpus and start the site:
+- **Findings**: one message each, with its number, its place and its quote.
+- **Questions** people ask, answered only from those findings, with what is
+  known, what is disputed and what nobody has measured.
+- **Search** by meaning, zone, topic and region.
+- **Open data**: every reading is a JSON file in [`readings`](readings), and a
+  correction is a pull request.
+- **A public API**, with its reference at `/api/docs`.
+
+A program checks that each quote is in its study and that the numbers match. A
+second model checks the meaning. No person has reviewed every finding, so read
+the study before you cite one.
+
+Install the pinned tools with [mise](https://mise.jdx.dev), then build and start
+the site:
 
 ```sh
 mise install
@@ -16,16 +28,17 @@ bun run --cwd web build
 mise run serve
 ```
 
-Open <http://localhost:8000>. The first corpus takes a few minutes, because it
-downloads the records and the language model.
+Open <http://localhost:8000>. This needs no account and no API key. The first
+build takes a few minutes, because it downloads a small language model.
 
-- Search by meaning: a question in Spanish also finds papers in English.
-- Filter by topic, region, approach, year and open access.
-- A map of the regions and a chart of the years, each a way into the list.
-- A public API with its reference at `/api/docs`.
-- No account, no API key and no hosted model.
+The [manual](docs/readme.md) covers how findings are written, the search,
+development and deployment.
 
-The [manual](docs/readme.md) covers the corpus, the search, development and
-deployment. The code is under the [MIT license](LICENSE). OpenAlex records are
-CC0. The outlines of the regions come from
-[geoBoundaries](https://www.geoboundaries.org) and are in the public domain.
+## Licences
+
+The code is under the [MIT license](LICENSE). The findings and answers in
+`readings` and `answers` are under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The quotes belong to
+the authors of each study. OpenAlex records are CC0. The outlines of the regions
+come from [geoBoundaries](https://www.geoboundaries.org) and are in the public
+domain.

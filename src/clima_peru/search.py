@@ -1,9 +1,9 @@
-"""Finds papers by their words and by their meaning, then filters and counts them."""
+"""Finds findings by their words and by their meaning, then filters and counts them."""
 
 import re
 
-from collections import Counter
-from collections.abc import Callable, Iterable, Sequence
+from collections import Counter, defaultdict
+from collections.abc import Iterable, Sequence
 from typing import Literal, Protocol
 from unicodedata import combining, normalize
 
@@ -11,11 +11,12 @@ import msgspec
 import numpy as np
 
 from clima_peru.embedder import Vectors
-from clima_peru.paper import Paper
+from clima_peru.finding_record import FindingRecord, records_of
 from clima_peru.store import Store
 
 
-Sort = Literal["relevance", "newest", "oldest", "cited"]
+Sort = Literal["relevance", "interest", "newest"]
+FACETS = ("zones", "topics", "regions", "kinds")
 
 WORD = re.compile(r"\w+")
 STOPWORDS = frozenset(
@@ -37,6 +38,9 @@ STOPWORDS = frozenset(
         "es",
         "esta",
         "este",
+        "ha",
+        "han",
+        "hay",
         "la",
         "las",
         "lo",
@@ -47,11 +51,14 @@ STOPWORDS = frozenset(
         "no",
         "o",
         "para",
+        "pasa",
+        "pasara",
         "por",
         "que",
         "quien",
         "se",
         "ser",
+        "sera",
         "si",
         "sin",
         "sobre",
@@ -84,16 +91,20 @@ STOPWORDS = frozenset(
         "with",
     ]
 )
-# Nearly every paper has these, so they tell none apart.
+# Nearly every finding has these, so they tell none apart.
 CORPUS_WORDS = frozenset(
-    ["cambio", "climatico", "climate", "change", "peru", "peruano", "peruana", "peruvian"]
+    ["cambio", "climatico", "climate", "change", "clima", "peru", "peruano", "peruana", "peruvian"]
 )
 
-# Below this cosine a paper is about something else, unless it has the words.
+# Below this cosine a finding is about something else, unless it has the words.
 MIN_SIMILARITY = 0.5
-# What holding every word of the question adds to a paper's cosine.
+# What holding every word of the question adds to a finding's cosine.
 WORDS_WEIGHT = 0.35
+# What one step of interest adds, so of two equal matches the telling one is first.
+INTEREST_WEIGHT = 0.03
 RELATED = 4
+# From this cosine on, two findings tell a reader the same fact.
+SAME_FACT = 0.75
 
 
 class Embeds(Protocol):
@@ -103,75 +114,104 @@ class Embeds(Protocol):
 class Filters(msgspec.Struct, frozen=True):
     """Values of one facet widen the results; different facets narrow them."""
 
+    zones: frozenset[str] = frozenset()
     topics: frozenset[str] = frozenset()
     regions: frozenset[str] = frozenset()
-    approaches: frozenset[str] = frozenset()
-    year_from: int | None = None
-    year_to: int | None = None
-    open_only: bool = False
+    kinds: frozenset[str] = frozenset()
 
 
 class Facets(msgspec.Struct, frozen=True):
-    """How many papers each value would show, given the other facets."""
+    """How many findings each value would show, given the other facets."""
 
+    zones: dict[str, int]
     topics: dict[str, int]
     regions: dict[str, int]
-    approaches: dict[str, int]
+    kinds: dict[str, int]
 
 
 class Results(msgspec.Struct, frozen=True):
-    papers: list[Paper]
+    findings: list[FindingRecord]
     facets: Facets
 
 
 class Library:
-    """The whole corpus in memory; about two thousand papers take a few megabytes."""
+    """Everything published, in memory."""
 
     def __init__(self, store: Store, embedder: Embeds) -> None:
         self._store = store
         self._embedder = embedder
 
-        papers, self._vectors = store.papers()
-        self.papers = {paper.id: paper for paper in papers}
-        self._ids = list(self.papers)
+        self.readings = {each.study.id: each for each in store.readings()}
+        self.answers = {each.slug: each for each in store.answers()}
+
+        records = [record for each in self.readings.values() for record in records_of(each)]
+        self.findings = {record.id: record for record in records}
+        self._ids, self._vectors = store.vectors()
+        self._rows = {finding_id: row for row, finding_id in enumerate(self._ids)}
+
+        self._answers_citing: defaultdict[str, list[str]] = defaultdict(list)
+        for answer in self.answers.values():
+            cited = {each for statement in answer.statements() for each in statement.findings}
+            for finding_id in cited:
+                self._answers_citing[finding_id].append(answer.slug)
 
     def search(self, question: str, filters: Filters, sort: Sort) -> Results:
-        found = self._rank(question) if question.strip() else list(self.papers.values())
-        matching = [paper for paper in found if _passes(paper, filters)]
+        asked = bool(question.strip())
+        found = self._rank(question) if asked else list(self.findings.values())
 
-        facets = Facets(
-            topics=_count(found, filters, "topics"),
-            regions=_count(found, filters, "regions"),
-            approaches=_count(found, filters, "approaches"),
-        )
-        return Results(papers=_order(matching, sort, asked=bool(question.strip())), facets=facets)
+        matching = [each for each in found if _passes(each, filters)]
+        if sort == "newest":
+            matching.sort(key=self._year_of, reverse=True)
+        elif sort == "interest" or not asked:
+            matching.sort(key=lambda each: (_interest_of(each), self._year_of(each)), reverse=True)
 
-    def related(self, paper: Paper) -> list[Paper]:
-        near = self._nearest(self._vectors[self._ids.index(paper.id)])
-        return [self.papers[each] for each, _ in near if each != paper.id][:RELATED]
+        return Results(matching, Facets(**{each: _count(found, filters, each) for each in FACETS}))
 
-    def _rank(self, question: str) -> list[Paper]:
+    def related(self, record: FindingRecord) -> list[FindingRecord]:
+        """Findings of other studies that say something close."""
+        near = self.nearest(self._vector_of(record), RELATED * 4)
+        return [each for each in near if each.study_id != record.study_id][:RELATED]
+
+    def nearest(self, vector: Vectors, limit: int) -> list[FindingRecord]:
+        """The findings whose meaning is closest to a vector, best first."""
+        rows = np.argsort(-(self._vectors @ vector))[:limit]
+        return [self.findings[self._ids[row]] for row in rows]
+
+    def repeats(self, record: FindingRecord, told: Iterable[FindingRecord]) -> bool:
+        """Whether one of the findings already told says the same."""
+        vector = self._vector_of(record)
+        return any(float(self._vector_of(each) @ vector) >= SAME_FACT for each in told)
+
+    def answers_citing(self, finding_id: str) -> list[str]:
+        return self._answers_citing.get(finding_id, [])
+
+    def _rank(self, question: str) -> list[FindingRecord]:
         words = _telling_words(question)
-        held = Counter(each for word in words for each in self._store.papers_with(word))
+        held = Counter(each for word in words for each in self._store.findings_with(word))
+        similarities = self._vectors @ self._embedder.embed([question])[0]
 
         scores: dict[str, float] = {}
-        for paper_id, similarity in self._nearest(self._embedder.embed([question])[0]):
-            has_every_word = bool(words) and held[paper_id] == len(words)
+        for finding_id, similarity in zip(self._ids, similarities.tolist(), strict=True):
+            has_every_word = bool(words) and held[finding_id] == len(words)
+            if not has_every_word and similarity < MIN_SIMILARITY:
+                continue
 
-            if has_every_word or similarity >= MIN_SIMILARITY:
-                share = held[paper_id] / len(words) if words else 0
-                scores[paper_id] = similarity + WORDS_WEIGHT * share
+            share = held[finding_id] / len(words) if words else 0
+            interest = _interest_of(self.findings[finding_id])
+            scores[finding_id] = similarity + WORDS_WEIGHT * share + INTEREST_WEIGHT * interest
 
-        return [self.papers[each] for each in sorted(scores, key=scores.__getitem__, reverse=True)]
+        ordered = sorted(scores, key=scores.__getitem__, reverse=True)
+        return [self.findings[each] for each in ordered]
 
-    def _nearest(self, vector: Vectors) -> list[tuple[str, float]]:
-        """Every paper with its score, nearest first."""
-        scores = self._vectors @ vector
-        return [(self._ids[row], float(scores[row])) for row in np.argsort(-scores)]
+    def _vector_of(self, record: FindingRecord) -> Vectors:
+        return self._vectors[self._rows[record.id]]
+
+    def _year_of(self, record: FindingRecord) -> int:
+        return self.readings[record.study_id].study.year
 
 
 def _telling_words(question: str) -> set[str]:
-    """The words that tell papers apart; all of them when the question has no others."""
+    """The words that tell findings apart; all of them when the question has no others."""
     # Accents go, as they do in the word index.
     plain = "".join(
         letter for letter in normalize("NFD", question.lower()) if not combining(letter)
@@ -180,36 +220,25 @@ def _telling_words(question: str) -> set[str]:
     return words - CORPUS_WORDS or words
 
 
-def _passes(paper: Paper, filters: Filters, *, skip: str = "") -> bool:
-    for facet in ("topics", "regions", "approaches"):
+def _values(record: FindingRecord, facet: str) -> list[str]:
+    if facet == "kinds":
+        return [record.finding.kind]
+    values: list[str] = getattr(record.finding, facet)
+    return values
+
+
+def _passes(record: FindingRecord, filters: Filters, *, skip: str = "") -> bool:
+    for facet in FACETS:
         wanted: frozenset[str] = getattr(filters, facet)
-        if facet != skip and wanted and wanted.isdisjoint(getattr(paper, facet)):
+        if facet != skip and wanted and wanted.isdisjoint(_values(record, facet)):
             return False
-
-    if filters.year_from is not None and paper.year < filters.year_from:
-        return False
-    if filters.year_to is not None and paper.year > filters.year_to:
-        return False
-    return paper.open_url is not None or not filters.open_only
+    return True
 
 
-def _count(papers: Iterable[Paper], filters: Filters, facet: str) -> dict[str, int]:
-    values: Counter[str] = Counter()
-    for paper in papers:
-        if _passes(paper, filters, skip=facet):
-            values.update(getattr(paper, facet))
-    return dict(values)
+def _count(records: Iterable[FindingRecord], filters: Filters, facet: str) -> dict[str, int]:
+    passing = (each for each in records if _passes(each, filters, skip=facet))
+    return dict(Counter(value for each in passing for value in _values(each, facet)))
 
 
-def _order(papers: list[Paper], sort: Sort, *, asked: bool) -> list[Paper]:
-    # With no question there is no relevance, so the newest come first.
-    if sort == "relevance" and asked:
-        return papers
-
-    orders: dict[Sort, Callable[[Paper], tuple[int, int]]] = {
-        "relevance": lambda paper: (-paper.year, -paper.citations),
-        "newest": lambda paper: (-paper.year, -paper.citations),
-        "oldest": lambda paper: (paper.year, -paper.citations),
-        "cited": lambda paper: (-paper.citations, -paper.year),
-    }
-    return sorted(papers, key=orders[sort])
+def _interest_of(record: FindingRecord) -> int:
+    return record.finding.interest

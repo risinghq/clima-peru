@@ -1,5 +1,25 @@
-const number = new Intl.NumberFormat("es-PE");
+import type { FindingCard } from "./api.ts";
 
-export const count = (value: number) => number.format(value);
+/** `1076` as «1 076», grouped as the numbers inside the findings are. */
+export const count = (value: number) => String(value).replace(/\B(?=(\d{3})+$)/g, "\u00a0");
 
 export const studies = (value: number) => `${count(value)} ${value === 1 ? "estudio" : "estudios"}`;
+
+export const findings = (value: number) =>
+  `${count(value)} ${value === 1 ? "hallazgo" : "hallazgos"}`;
+
+/** `["Se midió", "distrito de Taraco"]` as «Se midió. Distrito de Taraco.», without the empty ones. */
+export const sentences = (parts: (string | null | undefined)[]) =>
+  parts
+    .filter((part) => !!part)
+    .map((part) => `${part!.charAt(0).toUpperCase()}${part!.slice(1)}.`)
+    .join(" ");
+
+const date = new Intl.DateTimeFormat("es-PE", { dateStyle: "long", timeZone: "UTC" });
+
+/** `2026-12-25` as «25 de diciembre de 2026». */
+export const longDate = (day: string) => date.format(new Date(day));
+
+/** A finding ready to paste elsewhere: what it says, who says it and where to check. */
+export const citation = (card: Pick<FindingCard, "authors" | "year" | "title" | "study_id">) =>
+  `${card.authors} (${card.year}). ${card.title}. ${location.origin}/estudios/${card.study_id}`;

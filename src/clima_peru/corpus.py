@@ -1,11 +1,11 @@
-"""Turns OpenAlex records into the papers the site shows."""
+"""Turns OpenAlex records into the papers to read."""
 
 import html
 import re
 
 from collections.abc import Iterable
 
-from clima_peru.labels import approaches_of, is_about_peru_climate, regions_of, topics_of
+from clima_peru.labels import is_about_peru_climate
 from clima_peru.openalex import Authorship, Work
 from clima_peru.paper import Author, Paper
 
@@ -63,7 +63,6 @@ def _read_paper(work: Work) -> Paper | None:
         title=title,
         abstract=abstract,
         year=work.publication_year,
-        language=work.language or "",
         kind=work.type,
         source=source.display_name if source else None,
         authors=[_read_author(each) for each in work.authorships],
@@ -71,9 +70,6 @@ def _read_paper(work: Work) -> Paper | None:
         doi=work.doi and work.doi.removeprefix("https://doi.org/"),
         url=work.doi or (location and location.landing_page_url) or work.id,
         open_url=work.open_access.oa_url,
-        topics=topics_of(title, abstract),
-        approaches=approaches_of(title, abstract),
-        regions=regions_of(text),
     )
 
 

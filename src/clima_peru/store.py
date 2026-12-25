@@ -1,7 +1,7 @@
-"""Writes and reads the one SQLite file that holds the corpus.
+"""Writes and reads the one SQLite file that the API serves.
 
-The file is a build product: `clima build` makes it again from the candidates,
-so it has no migrations. The API opens it read-only.
+The file is a build product: `clima build` makes it again from `readings/` and
+`answers/`, so it has no migrations. The API opens it read-only.
 """
 
 import sqlite3
@@ -12,20 +12,33 @@ from pathlib import Path
 import msgspec
 import numpy as np
 
+from clima_peru.answering.answer import Answer
 from clima_peru.embedder import Vectors
-from clima_peru.paper import Paper
+from clima_peru.finding_record import FindingRecord, records_of
+from clima_peru.reading.finding import Reading
 
 
 SCHEMA = """
-CREATE TABLE papers (id TEXT PRIMARY KEY, body TEXT NOT NULL, vector BLOB NOT NULL) STRICT;
+CREATE TABLE readings (study_id TEXT PRIMARY KEY, body TEXT NOT NULL) STRICT;
+CREATE TABLE answers (slug TEXT PRIMARY KEY, body TEXT NOT NULL) STRICT;
+CREATE TABLE vectors (finding_id TEXT PRIMARY KEY, vector BLOB NOT NULL) STRICT;
 CREATE VIRTUAL TABLE words USING fts5(
-    paper_id UNINDEXED, title, abstract, authors, tokenize = "unicode61 remove_diacritics 2"
+    finding_id UNINDEXED, message, explanation, labels, study,
+    tokenize = "unicode61 remove_diacritics 2"
 );
 """
 
 
-def write_store(path: Path, papers: Sequence[Paper], vectors: Sequence[bytes]) -> None:
-    """Replace the file whole, so a reader never sees half a corpus."""
+def write_store(
+    path: Path,
+    readings: Sequence[Reading],
+    answers: Sequence[Answer],
+    vectors: Sequence[bytes],
+) -> None:
+    """Replace the file whole, so a reader never sees half of it.
+
+    The vectors are those of every finding, in the order `records_of` gives them.
+    """
     draft = path.with_suffix(".tmp")
     draft.unlink(missing_ok=True)
 
@@ -33,21 +46,50 @@ def write_store(path: Path, papers: Sequence[Paper], vectors: Sequence[bytes]) -
     try:
         with connection:
             connection.executescript(SCHEMA)
-            connection.executemany(
-                "INSERT INTO papers VALUES (?, ?, ?)",
-                (
-                    (paper.id, msgspec.json.encode(paper).decode(), vector)
-                    for paper, vector in zip(papers, vectors, strict=True)
-                ),
-            )
-            connection.executemany(
-                "INSERT INTO words VALUES (?, ?, ?, ?)",
-                ((paper.id, paper.title, paper.abstract, _author_names(paper)) for paper in papers),
-            )
+            _write_rows(connection, readings, answers, vectors)
     finally:
         connection.close()
 
     draft.replace(path)
+
+
+def _write_rows(
+    connection: sqlite3.Connection,
+    readings: Sequence[Reading],
+    answers: Sequence[Answer],
+    vectors: Sequence[bytes],
+) -> None:
+    connection.executemany(
+        "INSERT INTO readings VALUES (?, ?)",
+        ((each.study.id, msgspec.json.encode(each).decode()) for each in readings),
+    )
+    connection.executemany(
+        "INSERT INTO answers VALUES (?, ?)",
+        ((each.slug, msgspec.json.encode(each).decode()) for each in answers),
+    )
+
+    records = [record for reading in readings for record in records_of(reading)]
+    connection.executemany(
+        "INSERT INTO vectors VALUES (?, ?)",
+        zip((record.id for record in records), vectors, strict=True),
+    )
+    connection.executemany(
+        "INSERT INTO words VALUES (?, ?, ?, ?, ?)",
+        (_words_of(record, reading) for reading in readings for record in records_of(reading)),
+    )
+
+
+def _words_of(record: FindingRecord, reading: Reading) -> tuple[str, str, str, str, str]:
+    finding = record.finding
+    labels = [*finding.zones, *finding.regions, *finding.topics, finding.place or ""]
+    names = [author.name for author in reading.study.authors]
+    return (
+        record.id,
+        finding.message,
+        finding.explanation,
+        " ".join(labels),
+        " ".join([reading.study.title, *names]),
+    )
 
 
 class Store:
@@ -60,22 +102,25 @@ class Store:
     def close(self) -> None:
         self._connection.close()
 
-    def papers(self) -> tuple[list[Paper], Vectors]:
-        """Every paper, and their vectors as rows in the same order."""
-        rows = self._connection.execute("SELECT body, vector FROM papers").fetchall()
-        papers = [msgspec.json.decode(body, type=Paper) for body, _ in rows]
+    def readings(self) -> list[Reading]:
+        rows = self._connection.execute("SELECT body FROM readings ORDER BY rowid")
+        return [msgspec.json.decode(body, type=Reading) for (body,) in rows]
+
+    def answers(self) -> list[Answer]:
+        rows = self._connection.execute("SELECT body FROM answers ORDER BY rowid")
+        return [msgspec.json.decode(body, type=Answer) for (body,) in rows]
+
+    def vectors(self) -> tuple[list[str], Vectors]:
+        """The id of every finding, and their vectors as rows in the same order."""
+        rows = self._connection.execute("SELECT finding_id, vector FROM vectors").fetchall()
         vectors = np.frombuffer(b"".join(vector for _, vector in rows), dtype=np.float32)
-        return papers, vectors.reshape(len(rows), -1)
+        return [finding_id for finding_id, _ in rows], vectors.reshape(len(rows), -1)
 
-    def papers_with(self, word: str) -> set[str]:
-        """Papers that hold the word, in singular or plural."""
+    def findings_with(self, word: str) -> set[str]:
+        """Findings that hold the word, in singular or plural."""
         forms = {word, f"{word}s", f"{word}es", word.removesuffix("s"), word.removesuffix("es")}
+        query = " OR ".join(f'"{form}"' for form in sorted(forms) if form)
         rows = self._connection.execute(
-            "SELECT paper_id FROM words WHERE words MATCH ?",
-            (" OR ".join(f'"{form}"' for form in sorted(forms) if form),),
+            "SELECT finding_id FROM words WHERE words MATCH ?", (query,)
         )
-        return {paper_id for (paper_id,) in rows}
-
-
-def _author_names(paper: Paper) -> str:
-    return ", ".join(author.name for author in paper.authors)
+        return {finding_id for (finding_id,) in rows}

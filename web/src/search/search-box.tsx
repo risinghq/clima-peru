@@ -12,14 +12,14 @@ export function SearchBox(props: { text?: string; onSearch: (text: string) => vo
   };
 
   return (
-    <form class="search-box" role="search" action="/estudios" onSubmit={submit}>
+    <form class="search-box" role="search" action="/hallazgos" onSubmit={submit}>
       <input
         type="search"
         name="q"
         value={text()}
         onInput={(event) => setText(event.currentTarget.value)}
-        placeholder="¿Qué quieres saber del clima?"
-        aria-label="Buscar estudios"
+        placeholder="Heladas en Puno, dengue, sequía…"
+        aria-label="Buscar en los hallazgos"
         maxlength="300"
         autocomplete="off"
       />

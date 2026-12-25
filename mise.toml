@@ -12,8 +12,8 @@ description = "Install the Python and web dependencies from the lockfiles"
 run = ["uv sync --locked", "bun install --cwd web --frozen-lockfile"]
 
 [tasks.corpus]
-description = "Download the studies and build the corpus file"
-run = ["uv run clima fetch", "uv run clima build"]
+description = "Build the file the API serves from readings/ and answers/"
+run = "uv run clima build"
 
 [tasks.serve]
 description = "Serve the API and the built site on port 8000"
@@ -41,7 +41,7 @@ description = "Types of the Python code"
 run = "uv run basedpyright"
 
 [tasks."check:test"]
-description = "Tests of the corpus rules, the search and the API"
+description = "Tests of the proofs, the search, the API and the published data"
 run = "uv run pytest -q"
 
 [tasks."check:web-lint"]

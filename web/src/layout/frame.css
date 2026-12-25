@@ -8,28 +8,37 @@
   }
 
   & .site-links a {
-    font-size: var(--text-base);
+    color: var(--fg);
+    font-size: var(--text-lg);
 
     &:hover,
     &[data-active] {
-      color: var(--fg);
       text-decoration: underline;
       text-decoration-thickness: 2px;
+      text-underline-offset: 0.2em;
     }
   }
 }
 
 .site-logo {
   font-family: var(--font-display);
-  font-size: var(--text-xl);
-
-  & .mark {
-    fill: var(--accent);
-  }
+  font-size: 1.75rem;
+  font-weight: 400;
 }
 
-.frame-footer p {
-  max-width: 24rem;
-  margin-top: var(--space-3);
-  color: var(--fg-muted);
+.frame-footer {
+  border-top: 0;
+
+  & h2,
+  & h3 {
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    font-weight: 650;
+  }
+
+  & p {
+    max-width: 24rem;
+    margin-top: var(--space-3);
+    color: var(--fg-muted);
+  }
 }

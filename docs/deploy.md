@@ -1,18 +1,15 @@
 # Deploy
 
-One image holds the site, the API, the corpus and the language model. Building
-it downloads the corpus:
+One image holds the site, the API, the findings and the language model that
+ranks a search:
 
 ```sh
 docker build -t clima-peru .
 docker run --rm -p 8000:8000 clima-peru
 ```
 
-To download the studies again, pass a new value of `CORPUS_MONTH`:
-
-```sh
-docker build -t clima-peru --build-arg CORPUS_MONTH=2027-01 .
-```
+The build reads `readings/` and `answers/` from the repository. It downloads the
+packages and the ranking model, and no study.
 
 ## Run it behind a Cloudflare tunnel
 
@@ -26,8 +23,8 @@ docker build -t clima-peru --build-arg CORPUS_MONTH=2027-01 .
    `systemctl --user enable --now clima-peru-deploy.timer`.
 
 The timer runs `deploy/deploy.sh` every five minutes. It rebuilds when `master`
-has a new commit and at the start of each month, which brings in new studies.
-The running site stays up when a build fails. To see why one failed:
+has a new commit. The running site stays up when a build fails. To see why one
+failed:
 
 ```sh
 journalctl --user -u clima-peru-deploy -n 50

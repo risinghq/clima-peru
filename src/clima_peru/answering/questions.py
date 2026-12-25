@@ -1,0 +1,219 @@
+"""The questions the site answers, in the words people use for them."""
+
+import msgspec
+
+
+class Question(msgspec.Struct, frozen=True):
+    slug: str
+    text: str
+    # What to look for in the findings, besides the question itself.
+    looks_for: tuple[str, ...]
+
+
+QUESTIONS = (
+    Question(
+        "agua-de-los-glaciares",
+        "¿Qué pasará con el agua cuando se acaben los glaciares?",
+        ("caudal de los ríos por deshielo", "agua en época seca glaciares", "pico del agua"),
+    ),
+    Question(
+        "cuanto-hielo-se-perdio",
+        "¿Cuánto hielo han perdido los nevados del Perú?",
+        ("reducción del área glaciar", "retroceso de glaciares Cordillera Blanca", "Quelccaya"),
+    ),
+    Question(
+        "lagunas-peligrosas",
+        "¿Qué lagunas de montaña pueden desbordarse?",
+        ("aluvión por desborde de laguna glaciar", "nuevas lagunas glaciares", "Palcacocha"),
+    ),
+    Question(
+        "agua-de-lima",
+        "¿Le faltará agua a Lima?",
+        ("cuenca del río Rímac agua", "abastecimiento de agua de Lima", "sequía en Lima"),
+    ),
+    Question(
+        "siembra-del-agua",
+        "¿Sirve sembrar agua con amunas, qochas y bosques?",
+        ("amunas infiltración", "humedales y bofedales retienen agua", "restaurar pastos y suelo"),
+    ),
+    Question(
+        "bofedales",
+        "¿Por qué importan los bofedales y las turberas?",
+        ("bofedales pérdida", "turberas carbono", "humedales altoandinos"),
+    ),
+    Question(
+        "sequias-en-los-andes",
+        "¿Habrá más sequías en la sierra?",
+        ("sequías en los Andes", "proyección de lluvia en la sierra", "Altiplano sequía"),
+    ),
+    Question(
+        "cuanto-subio-la-temperatura",
+        "¿Cuánto ha subido la temperatura en el Perú?",
+        ("aumento de la temperatura por década", "calentamiento en los Andes", "días cálidos"),
+    ),
+    Question(
+        "lluvias-del-futuro",
+        "¿Lloverá más o menos en el Perú?",
+        ("proyección de precipitación", "cambio de las lluvias", "lluvias extremas futuras"),
+    ),
+    Question(
+        "el-nino-mas-fuerte",
+        "¿El Niño será más fuerte?",
+        ("El Niño y calentamiento global", "El Niño costero 2017", "frecuencia de El Niño"),
+    ),
+    Question(
+        "danos-de-el-nino",
+        "¿Qué daños causa El Niño en la costa?",
+        ("inundaciones de El Niño en Piura", "pérdidas por El Niño", "salud y El Niño"),
+    ),
+    Question(
+        "huaicos-e-inundaciones",
+        "¿Qué zonas pueden sufrir huaicos e inundaciones?",
+        ("huaicos lluvia intensa", "riesgo de inundación", "deslizamientos"),
+    ),
+    Question(
+        "alerta-temprana",
+        "¿Las alertas tempranas funcionan?",
+        ("sistema de alerta temprana", "pronóstico de inundaciones", "predecir sequía o helada"),
+    ),
+    Question(
+        "heladas",
+        "¿Qué se puede hacer contra las heladas?",
+        ("heladas en el Altiplano", "frío y alpacas", "proteger cultivos de la helada"),
+    ),
+    Question(
+        "papa",
+        "¿Qué le hace el clima a la papa?",
+        ("rendimiento de la papa", "papas nativas y calor", "plagas de la papa"),
+    ),
+    Question(
+        "cafe-y-cacao",
+        "¿Qué pasará con el café y el cacao?",
+        ("café aptitud climática", "roya del café", "cacao zonas aptas"),
+    ),
+    Question(
+        "cultivos-de-la-costa",
+        "¿Cómo golpea el clima a los cultivos de la costa?",
+        ("arroz temperatura", "mango limón uva calor", "riego en la costa"),
+    ),
+    Question(
+        "quinua-y-maiz",
+        "¿Cómo responden la quinua y el maíz al clima?",
+        ("quinua sequía calor", "maíz rendimiento temperatura", "semillas resistentes"),
+    ),
+    Question(
+        "que-hacen-los-agricultores",
+        "¿Cómo se adaptan ya los agricultores?",
+        ("agricultores adaptación prácticas", "riego tecnificado", "conocimiento tradicional"),
+    ),
+    Question(
+        "alpacas-y-ganado",
+        "¿Qué pasará con las alpacas y el ganado?",
+        ("alpacas pastizales", "ganado calor", "pastoreo en la puna"),
+    ),
+    Question(
+        "anchoveta",
+        "¿Se irá la anchoveta?",
+        ("anchoveta calentamiento del mar", "pesca futura en el mar peruano", "Humboldt"),
+    ),
+    Question(
+        "mar-peruano",
+        "¿Qué le está pasando al mar peruano?",
+        ("temperatura del mar", "oxígeno en el mar", "afloramiento", "olas de calor marinas"),
+    ),
+    Question(
+        "nivel-del-mar",
+        "¿Subirá el mar en nuestras costas?",
+        ("nivel del mar costa", "erosión de playas", "manglares de Tumbes"),
+    ),
+    Question(
+        "sequia-en-la-amazonia",
+        "¿Se está secando la Amazonía?",
+        ("sequía en la Amazonía", "caudal del Amazonas", "estación seca más larga"),
+    ),
+    Question(
+        "deforestacion",
+        "¿Quién y qué está tumbando el bosque?",
+        ("causas de la deforestación", "minería de oro bosque", "palma aceitera carretera"),
+    ),
+    Question(
+        "carbono-del-bosque",
+        "¿Cuánto carbono guardan nuestros bosques?",
+        ("carbono en el bosque amazónico", "carbono aguajales turberas", "biomasa bosque"),
+    ),
+    Question(
+        "proteger-el-bosque",
+        "¿Qué frena la deforestación?",
+        ("áreas protegidas deforestación", "tierras indígenas bosque", "pagos por conservar"),
+    ),
+    Question(
+        "incendios",
+        "¿Por qué hay más incendios forestales?",
+        ("incendios forestales clima", "quema de pastos", "incendios en los Andes y la Amazonía"),
+    ),
+    Question(
+        "animales-y-plantas",
+        "¿Qué animales y plantas podrían desaparecer?",
+        ("especies pierden hábitat", "especies suben de altura", "anfibios aves extinción"),
+    ),
+    Question(
+        "dengue",
+        "¿El calor trae más dengue?",
+        ("dengue temperatura", "dengue El Niño lluvia", "mosquito Aedes altura"),
+    ),
+    Question(
+        "malaria-y-otras-enfermedades",
+        "¿Qué otras enfermedades cambian con el clima?",
+        ("malaria clima Loreto", "diarrea temperatura", "leishmaniasis bartonelosis"),
+    ),
+    Question(
+        "ninos-y-nutricion",
+        "¿Cómo afecta el clima a los niños?",
+        ("lluvia y peso al nacer", "desnutrición y clima", "niños temperatura salud"),
+    ),
+    Question(
+        "calor-en-las-ciudades",
+        "¿Las ciudades se están calentando más?",
+        ("isla de calor urbana", "áreas verdes temperatura", "viviendas calor frío"),
+    ),
+    Question(
+        "sol-y-viento",
+        "¿Podría el Perú vivir del sol y del viento?",
+        ("energía solar potencial", "energía eólica costa", "electricidad renovable"),
+    ),
+    Question(
+        "hidroelectricas",
+        "¿Habrá agua para las hidroeléctricas?",
+        ("hidroeléctrica caudal futuro", "generación hidroeléctrica clima", "represas"),
+    ),
+    Question(
+        "de-donde-salen-las-emisiones",
+        "¿De dónde salen las emisiones del Perú?",
+        ("emisiones de gases de efecto invernadero", "huella de carbono", "metano residuos"),
+    ),
+    Question(
+        "basura",
+        "¿Qué tiene que ver la basura con el clima?",
+        ("residuos sólidos emisiones", "relleno sanitario metano", "compost reciclaje"),
+    ),
+    Question(
+        "saber-indigena",
+        "¿Qué cambios ven las comunidades en su clima?",
+        ("conocimiento indígena clima", "comunidades perciben cambios", "señas del clima"),
+    ),
+    Question(
+        "migracion",
+        "¿El clima hace que la gente migre?",
+        ("migración por clima", "dejar el campo por sequía", "ingresos y lluvia"),
+    ),
+    Question(
+        "a-quien-golpea-mas",
+        "¿A quién golpea más el cambio climático?",
+        ("pobreza y clima", "mujeres y cambio climático", "vulnerabilidad comunidades rurales"),
+    ),
+    Question(
+        "que-hace-el-estado",
+        "¿Qué falta en las políticas del Perú?",
+        ("política climática gobierno", "gobiernos regionales adaptación", "gestión del agua ley"),
+    ),
+)

@@ -1,58 +1,88 @@
-/* The palette: brick for the ground, maize for what it holds, and a warm ink.
-   The heat steps shade a region by its number of studies. */
+/* The palette of the drawing: a vermilion sky, an ink earth, bone for snow and
+   paper, and the teal of the sea. section/draw.ts uses the same colours. */
 @layer rising-brand {
   :root,
   [data-context] {
     color-scheme: light;
 
-    --brick: oklch(0.47 0.145 35);
-    --brick-deep: oklch(0.4 0.125 34);
-    --maize: oklch(0.9 0.105 92);
-    --ink: oklch(0.22 0.035 32);
-
-    --heat-1: oklch(0.4 0.125 34);
-    --heat-2: oklch(0.6 0.165 42);
-    --heat-3: oklch(0.72 0.155 58);
-    --heat-4: oklch(0.82 0.14 77);
-    --heat-5: oklch(0.93 0.1 95);
+    --sky: #ec5323;
+    --ink: #260c0f;
+    --bone: #f8ecd6;
+    --water: #167772;
+    --water-deep: #0c514f;
 
     --hue: 35;
     --accent-hue: 35;
     --tint: 0.6;
-    --font-display: "Petrona Variable", ui-serif, Georgia, serif;
-    --heading-weight: 560;
-    --tracking-tight: -0.025em;
-    --radius-scale: 0.35;
+    --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "League Gothic", "Arial Narrow", Impact, sans-serif;
+    --heading-weight: 400;
+    --tracking-tight: 0;
+    --radius-scale: 0;
 
-    --surface: oklch(0.985 0.004 35);
+    --surface: #fdf7ec;
     --surface-raised: #fff;
     --fg: var(--ink);
-    --accent: var(--brick);
-    --accent-fill: var(--brick);
-    --accent-fill-hover: var(--brick-deep);
-    --on-accent: #fff;
-    --focus: var(--brick);
+    --fg-muted: oklch(0.42 0.045 30);
+    --border: oklch(0.86 0.035 70);
+    --border-strong: oklch(0.72 0.05 55);
+    --accent: oklch(0.5 0.17 35);
+    --accent-fill: var(--ink);
+    --accent-fill-hover: oklch(0.32 0.07 25);
+    --on-accent: var(--bone);
+    --focus: var(--ink);
     --shadow-1: 0 0 #0000;
 
-    --page-width: 84rem;
+    --page-width: 100rem;
+    --page-margin: clamp(1rem, 2.25vw, 3rem);
   }
 
-  [data-ground="brick"] {
-    --surface: var(--brick);
-    --fg: oklch(0.98 0.012 80);
-    --fg-muted: oklch(0.94 0.025 75);
-    --border: oklch(0.62 0.12 38);
-    --accent: var(--maize);
-    --focus: var(--maize);
+  [data-ground="sky"] {
+    --surface: var(--sky);
+    --fg: var(--ink);
+    --fg-muted: var(--ink);
+    --border: oklch(0.5 0.16 35);
+    --border-strong: oklch(0.42 0.13 32);
+    --accent: var(--ink);
     background: var(--surface);
     color: var(--fg);
   }
 
-  [data-ground="maize"] {
-    --surface: var(--maize);
-    --fg-muted: oklch(0.36 0.05 45);
-    --border: oklch(0.78 0.1 88);
+  [data-ground="water"] {
+    --surface: var(--water);
+    --fg: var(--bone);
+    --fg-muted: var(--bone);
+    --accent: var(--bone);
+    --focus: var(--bone);
     background: var(--surface);
     color: var(--fg);
+  }
+
+  [data-ground="ink"] {
+    --surface: var(--ink);
+    --fg: var(--bone);
+    --fg-muted: oklch(0.84 0.03 70);
+    --border: oklch(0.38 0.06 25);
+    --accent: var(--bone);
+    --focus: var(--bone);
+    background: var(--surface);
+    color: var(--fg);
+  }
+
+  body {
+    font-size: 1.125rem;
+  }
+
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    text-wrap: balance;
   }
 }

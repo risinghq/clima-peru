@@ -1,7 +1,7 @@
 import "@risinghq/ui/theme.css";
 import "@risinghq/ui/theme/components.css";
-import "@risinghq/ui/theme/fonts.css";
-import "@fontsource-variable/petrona";
+import "@fontsource/league-gothic/400.css";
+import "@fontsource-variable/instrument-sans";
 import "./brand.css";
 import { render } from "@solidjs/web";
 

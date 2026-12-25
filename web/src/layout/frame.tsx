@@ -7,21 +7,24 @@ import {
   SiteLogo,
   SkipLink,
 } from "@risinghq/ui/solid/shell";
-import type { ParentProps } from "solid-js";
+import { For, type ParentProps } from "solid-js";
 
-function Mark() {
-  return (
-    <svg class="mark" viewBox="0 0 22 22" aria-hidden="true">
-      <path d="M0 16h4v6H0zM6 12h4v10H6zM12 7h4v15h-4zM18 0h4v22h-4z" />
-    </svg>
-  );
-}
+const PAGES = [
+  { href: "/preguntas", name: "Preguntas" },
+  { href: "/hallazgos", name: "Hallazgos" },
+  { href: "/metodo", name: "Cómo se hizo" },
+];
 
-const Logo = () => (
-  <SiteLogo href="/">
-    <Mark />
-    Clima Perú
-  </SiteLogo>
+const Logo = () => <SiteLogo href="/">Clima Perú</SiteLogo>;
+
+const PageLinks = () => (
+  <For each={PAGES}>
+    {(page) => (
+      <li>
+        <a href={page.href}>{page.name}</a>
+      </li>
+    )}
+  </For>
 );
 
 /** The header and footer every page sits between. */
@@ -31,24 +34,16 @@ export function Frame(props: ParentProps) {
       <SkipLink>Ir al contenido</SkipLink>
       <SiteHeader
         class="frame-header"
-        data-ground="brick"
+        data-ground="sky"
         position="static"
         align="end"
         logo={<Logo />}
-        links={
-          <>
-            <li>
-              <a href="/estudios">Estudios</a>
-            </li>
-            <li>
-              <a href="/metodo">Cómo se hizo</a>
-            </li>
-          </>
-        }
+        links={<PageLinks />}
       />
       <main id="main">{props.children}</main>
       <SiteFooter
         class="frame-footer"
+        data-ground="ink"
         brand={
           <>
             <Logo />
@@ -60,16 +55,11 @@ export function Frame(props: ParentProps) {
         }
       >
         <FooterSection title="El sitio">
-          <li>
-            <a href="/estudios">Todos los estudios</a>
-          </li>
-          <li>
-            <a href="/metodo">Cómo se hizo</a>
-          </li>
+          <PageLinks />
         </FooterSection>
         <FooterSection title="Para reutilizar">
           <li>
-            <a href="https://github.com/risinghq/clima-peru">Código en GitHub</a>
+            <a href="https://github.com/risinghq/clima-peru">Código y datos en GitHub</a>
           </li>
           <li>
             <a href="/api/docs" target="_self">

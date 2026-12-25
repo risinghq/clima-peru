@@ -4,33 +4,73 @@ import { Skeleton } from "@risinghq/ui/solid/elements";
 import { useParams } from "@solidjs/router";
 import { createMemo, Errored, For, Loading, Show } from "solid-js";
 
-import { NotFound, readPaper, type Paper } from "../api.ts";
-import { count } from "../format.ts";
-import { APPROACHES, KINDS, LANGUAGES, REGIONS, TOPICS } from "../labels.ts";
-import { Failure, Missing } from "../layout/failure.tsx";
+import { readStudy, type Finding, type QuestionLink, type StudyDetail } from "../api.ts";
+import { CopyButton } from "../copy-button.tsx";
+import { FindingRow } from "../findings/finding-row.tsx";
+import { Quote } from "../findings/quote.tsx";
+import { longDate, sentences } from "../format.ts";
+import { FINDING_KINDS, REGIONS, STUDY_KINDS, TOPICS } from "../labels.ts";
+import { Unavailable } from "../layout/failure.tsx";
 import { RegionLocator } from "../map/region-locator.tsx";
 import { usePageTitle } from "../page-title.ts";
-import { studiesHref } from "../search/query.ts";
-import { StudyRow } from "../studies/study-row.tsx";
+import { findingsHref } from "../search/query.ts";
+import { ZONES } from "../section/zones.ts";
 
-function Labels(props: { paper: Paper }) {
+const SHOWN_AUTHORS = 6;
+
+function authorNames(detail: StudyDetail) {
+  const names = detail.study.authors.map((author) => author.name);
+  const others = names.length - SHOWN_AUTHORS;
+  return names.slice(0, SHOWN_AUTHORS).join(", ") + (others > 0 ? ` y ${others} más` : "");
+}
+
+function Head(props: { detail: StudyDetail }) {
+  const study = () => props.detail.study;
+  const address = () => study().open_url ?? study().url;
+
+  return (
+    <header class="study-head">
+      <h1>{study().title}</h1>
+      <div>
+        <p>{authorNames(props.detail)}</p>
+        <p>
+          {STUDY_KINDS[study().kind] ?? "Documento"}, {study().year}
+          <Show when={study().source}>. {study().source}</Show>
+        </p>
+        <LinkButton variant="primary" size="lg" href={address()}>
+          {study().open_url ? "Leer el estudio completo" : "Ver el estudio en su fuente"}
+        </LinkButton>
+        <Labels detail={props.detail} />
+      </div>
+      <Show when={labelsOf(props.detail, "regions").size}>
+        <RegionLocator regions={[...labelsOf(props.detail, "regions")]} />
+      </Show>
+    </header>
+  );
+}
+
+const labelsOf = (detail: StudyDetail, group: "zones" | "topics" | "regions") =>
+  new Set(detail.findings.flatMap((each) => each.finding[group]));
+
+/** Where the study's findings lead: their zones, topics and regions, each one once. */
+function Labels(props: { detail: StudyDetail }) {
   const links = () => [
-    ...props.paper.topics.map((slug) => ({
+    ...[...labelsOf(props.detail, "zones")].map((slug) => ({
+      name: ZONES.find((zone) => zone.slug === slug)?.name,
+      href: findingsHref({ zones: [slug] }),
+    })),
+    ...[...labelsOf(props.detail, "topics")].map((slug) => ({
       name: TOPICS[slug],
-      href: studiesHref({ topics: [slug] }),
+      href: findingsHref({ topics: [slug] }),
     })),
-    ...props.paper.approaches.map((slug) => ({
-      name: APPROACHES[slug],
-      href: studiesHref({ approaches: [slug] }),
-    })),
-    ...props.paper.regions.map((slug) => ({
+    ...[...labelsOf(props.detail, "regions")].map((slug) => ({
       name: REGIONS[slug],
-      href: studiesHref({ regions: [slug] }),
+      href: findingsHref({ regions: [slug] }),
     })),
   ];
 
   return (
-    <ul class="study-labels" aria-label="Etiquetas">
+    <ul class="study-labels" aria-label="Ver más hallazgos de">
       <For each={links()}>
         {(link) => (
           <li>
@@ -42,149 +82,125 @@ function Labels(props: { paper: Paper }) {
   );
 }
 
-function Facts(props: { paper: Paper }) {
+function AnsweredBy(props: { questions: QuestionLink[] }) {
   return (
-    <dl class="study-card">
-      <dt>Año</dt>
-      <dd>{props.paper.year}</dd>
-      <dt>Tipo</dt>
-      <dd>{KINDS[props.paper.kind] ?? "Documento"}</dd>
-      <Show when={props.paper.source}>
-        <dt>Publicado en</dt>
-        <dd>{props.paper.source}</dd>
-      </Show>
-      <dt>Idioma</dt>
-      <dd>{LANGUAGES[props.paper.language] ?? "Otro"}</dd>
-      <dt>Citas</dt>
-      <dd>{count(props.paper.citations)}</dd>
-    </dl>
-  );
-}
-
-const SHOWN_AUTHORS = 12;
-
-function Authors(props: { paper: Paper }) {
-  const others = () => props.paper.authors.length - SHOWN_AUTHORS;
-
-  return (
-    <ul class="study-people">
-      <For each={props.paper.authors.slice(0, SHOWN_AUTHORS)}>
-        {(author) => (
-          <li>
-            {author.name}
-            {/* An institution can sign as the author. */}
-            <Show when={author.institutions.some((name) => name !== author.name)}>
-              <span>{author.institutions.join("; ")}</span>
-            </Show>
-          </li>
-        )}
-      </For>
-      <Show when={others() > 0}>
-        <li>y {others()} más</li>
-      </Show>
-    </ul>
-  );
-}
-
-function Study(props: { paper: Paper }) {
-  return (
-    <article class="page study">
-      <header>
-        <Labels paper={props.paper} />
-        <h1 lang={props.paper.language}>{props.paper.title}</h1>
-        <div class="study-actions">
-          <Show
-            when={props.paper.open_url}
-            fallback={
-              <LinkButton variant="primary" size="lg" href={props.paper.url}>
-                Ver en la fuente
-              </LinkButton>
-            }
-          >
-            {(address) => (
-              <LinkButton variant="primary" size="lg" href={address()}>
-                Leer el estudio completo
-              </LinkButton>
+    <Show when={props.questions.length}>
+      <div>
+        <p>Ayuda a responder:</p>
+        <ul class="study-questions">
+          <For each={props.questions}>
+            {(question) => (
+              <li>
+                <a href={`/preguntas/${question.slug}`}>{question.question}</a>
+              </li>
             )}
-          </Show>
-          <Show when={props.paper.open_url !== props.paper.url && props.paper.open_url}>
-            <a href={props.paper.url}>Ver la ficha en la fuente</a>
-          </Show>
-        </div>
-      </header>
-
-      <div class="study-body">
-        <section>
-          <h2>Resumen de los autores</h2>
-          <Show
-            when={props.paper.abstract}
-            fallback={<p>La fuente no publica un resumen de este estudio.</p>}
-          >
-            <p class="study-text" lang={props.paper.language}>
-              {props.paper.abstract}
-            </p>
-          </Show>
-          <h2>Quiénes lo hicieron</h2>
-          <Authors paper={props.paper} />
-        </section>
-
-        <aside aria-label="Ficha">
-          <Show when={props.paper.regions.length}>
-            <RegionLocator regions={props.paper.regions} />
-          </Show>
-          <Facts paper={props.paper} />
-        </aside>
+          </For>
+        </ul>
       </div>
-    </article>
+    </Show>
   );
 }
 
-function Related(props: { papers: Paper[] }) {
+function Finding(props: { each: StudyDetail["findings"][number]; detail: StudyDetail }) {
+  const finding = () => props.each.finding;
+  const copied = () =>
+    [
+      finding().message,
+      `«${finding().quote}»`,
+      `${authorNames(props.detail)} (${props.detail.study.year}). ${props.detail.study.title}.`,
+      props.detail.study.doi ?? props.detail.study.url,
+      `${location.origin}/estudios/${props.detail.study.id}#${props.each.id}`,
+    ].join("\n");
+
   return (
-    <section class="page study-related">
-      <h2>Estudios parecidos</h2>
-      <ul class="study-list">
-        <For each={props.papers}>{(paper) => <StudyRow paper={paper} brief />}</For>
-      </ul>
+    <section class="study-finding" id={props.each.id}>
+      <div class="study-finding-words">
+        <Show when={finding().figure}>
+          {(figure) => (
+            <p class="study-figure">
+              <span>{figure().value}</span> {figure().meaning}
+            </p>
+          )}
+        </Show>
+        <h2>{finding().message}</h2>
+        <p>{finding().explanation}</p>
+        <p class="study-finding-when">
+          {sentences([FINDING_KINDS[finding().kind], finding().place, finding().period])}
+        </p>
+        <AnsweredBy questions={props.each.questions} />
+      </div>
+      <div class="study-finding-proof">
+        <Quote text={finding().quote}>
+          Así lo dice {props.detail.source === "full" ? "el estudio" : "el resumen del estudio"}.
+        </Quote>
+        <CopyButton text={copied()} label="Copiar con su cita" />{" "}
+      </div>
     </section>
   );
 }
 
-function Unavailable(props: { error: unknown; onRetry: () => void }) {
-  return (
-    <div class="page section">
-      <Show when={props.error instanceof NotFound} fallback={<Failure onRetry={props.onRetry} />}>
-        <Missing
-          title="No tenemos este estudio"
-          description="Puede que ya no esté en la colección o que la dirección tenga un error."
-        />
-      </Show>
-    </div>
-  );
-}
+function StudyRead(props: { detail: StudyDetail }) {
+  usePageTitle(() => props.detail.study.title);
 
-function PaperTitle(props: { paper: Paper }) {
-  usePageTitle(() => props.paper.title);
-  return null;
+  return (
+    <article class="page study">
+      <Head detail={props.detail} />
+      <Show
+        when={props.detail.findings.length}
+        fallback={
+          <p class="study-limits">Este estudio no dejó ningún hallazgo que pudiéramos comprobar.</p>
+        }
+      >
+        <For each={props.detail.findings}>
+          {(each) => <Finding each={each} detail={props.detail} />}
+        </For>
+      </Show>
+      <section class="study-limits">
+        <h2>Lo que este estudio no permite saber</h2>
+        <div>
+          <Show when={props.detail.limits}>
+            <p>{props.detail.limits}</p>
+          </Show>
+          <p>
+            Lo leyó una máquina el {longDate(props.detail.date)},{" "}
+            {props.detail.source === "full"
+              ? "del texto completo"
+              : "solo del resumen, porque el texto completo no es abierto"}
+            . <a href="https://github.com/risinghq/clima-peru/issues">Avisa si algo está mal</a>.
+          </p>
+        </div>
+      </section>
+      <Show when={props.detail.related.length}>
+        <section class="study-related">
+          <h2>Otros estudios sobre lo mismo</h2>
+          <ul class="finding-list">
+            <For each={props.detail.related}>{(card) => <FindingRow card={card} />}</For>
+          </ul>
+        </section>
+      </Show>
+    </article>
+  );
 }
 
 export function StudyPage() {
   const params = useParams();
   const id = () => params.id ?? "";
-  const detail = createMemo(() => readPaper(id()));
+  const detail = createMemo(() => readStudy(id()));
 
   return (
-    <Errored fallback={(error, retry) => <Unavailable error={error()} onRetry={retry} />}>
+    <Errored
+      fallback={(error, retry) => (
+        <Unavailable error={error()} missing="No tenemos este estudio" onRetry={retry} />
+      )}
+    >
       <Loading
         fallback={
           <div class="page section" aria-busy="true" aria-label="Cargando el estudio">
-            <Skeleton style={{ height: "20rem" }} />
+            <Skeleton style={{ height: "24rem" }} />
           </div>
         }
       >
-        <PaperTitle paper={detail().paper} />
-        <Study paper={detail().paper} />
-        <Related papers={detail().related} />
+        <StudyRead detail={detail()} />
       </Loading>
     </Errored>
   );

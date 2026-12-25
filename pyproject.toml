@@ -1,7 +1,7 @@
 [project]
 name = "clima-peru"
 version = "0.1.0"
-description = "Search open research on climate change in Peru"
+description = "What open research found about Peru's climate, in plain Spanish"
 requires-python = ">=3.13"
 dependencies = [
   "fastembed>=0.10.0",
@@ -9,6 +9,7 @@ dependencies = [
   "litestar>=2.25.0",
   "msgspec>=0.23.0",
   "numpy>=2.3.0",
+  "pypdfium2>=5.16.0",
   "uvicorn>=0.58.0",
 ]
 

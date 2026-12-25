@@ -1,6 +1,7 @@
 """The HTTP API, and the built site beside it."""
 
 import os
+import re
 
 from collections import Counter
 from collections.abc import AsyncGenerator, Callable
@@ -22,38 +23,97 @@ from litestar.static_files import (
 )
 from litestar.types import ControllerRouterHandler
 
+from clima_peru.answering.answer import Answer
 from clima_peru.embedder import Embedder
-from clima_peru.paper import Paper
+from clima_peru.finding_record import FindingRecord, records_of
+from clima_peru.paper import Study
+from clima_peru.reading.finding import CheckedFinding, Source
 from clima_peru.search import Embeds, Facets, Filters, Library, Sort
 from clima_peru.store import Store
 
 
-PAGE_SIZE = 12
+PAGE_SIZE = 18
+# The findings the home page shows for each zone.
+ZONE_FINDINGS = 4
+# A longer figure does not fit the drawing of its zone.
+FIGURE_LENGTH = 9
+NUMBER = re.compile(r"\d+(?:,\d+)?")
 # The site's own addresses. Any other path is a real 404.
-SITE_PATHS = ["/", "/estudios", "/estudios/{paper_id:str}", "/metodo"]
+SITE_PATHS = [
+    "/",
+    "/hallazgos",
+    "/preguntas",
+    "/preguntas/{slug:str}",
+    "/estudios/{study_id:str}",
+    "/metodo",
+]
 
 
-class PaperPage(msgspec.Struct, frozen=True):
+class FindingCard(msgspec.Struct, frozen=True):
+    """A finding with what a reader needs to know of its study."""
+
+    id: str
+    finding: CheckedFinding
+    study_id: str
+    title: str
+    year: int
+    authors: str
+    source: Source
+
+
+class FindingPage(msgspec.Struct, frozen=True):
     total: int
     page: int
     pages: int
-    papers: list[Paper]
+    findings: list[FindingCard]
     facets: Facets
 
 
-class PaperDetail(msgspec.Struct, frozen=True):
-    paper: Paper
-    related: list[Paper]
+class QuestionLink(msgspec.Struct, frozen=True):
+    slug: str
+    question: str
+    short: str
+    # The studies behind the answer.
+    studies: int
+
+
+class StudyFinding(msgspec.Struct, frozen=True):
+    id: str
+    finding: CheckedFinding
+    questions: list[QuestionLink]
+
+
+class StudyDetail(msgspec.Struct, frozen=True):
+    study: Study
+    source: Source
+    date: str
+    limits: str | None
+    findings: list[StudyFinding]
+    related: list[FindingCard]
+
+
+class AnswerDetail(msgspec.Struct, frozen=True):
+    answer: Answer
+    # Every finding the answer cites, by its id.
+    findings: dict[str, FindingCard]
+
+
+class ZoneSummary(msgspec.Struct, frozen=True):
+    zone: str
+    total: int
+    findings: list[FindingCard]
 
 
 class Overview(msgspec.Struct, frozen=True):
-    papers: int
-    open_papers: int
-    institutions: int
+    studies: int
+    full_texts: int
+    findings: int
     first_year: int
     last_year: int
-    years: dict[int, int]
-    facets: Facets
+    zones: list[ZoneSummary]
+    # How many findings speak of each region.
+    regions: dict[str, int]
+    questions: list[QuestionLink]
 
 
 def library_of(state: State) -> Library:
@@ -61,71 +121,158 @@ def library_of(state: State) -> Library:
     return library
 
 
-@get("/papers", sync_to_thread=True)
-def list_papers(
+@get("/findings", sync_to_thread=True)
+def list_findings(
     library: NamedDependency[Library],
     q: Annotated[str, QueryParameter(max_length=300)] = "",
+    zone: FromQuery[list[str] | None] = None,
     topic: FromQuery[list[str] | None] = None,
     region: FromQuery[list[str] | None] = None,
-    approach: FromQuery[list[str] | None] = None,
-    year_from: FromQuery[int | None] = None,
-    year_to: FromQuery[int | None] = None,
-    open_only: FromQuery[bool] = False,
+    kind: FromQuery[list[str] | None] = None,
     sort: FromQuery[Sort] = "relevance",
     page: Annotated[int, QueryParameter(ge=1)] = 1,
-) -> PaperPage:
-    """Search the corpus. Repeat `topic`, `region` or `approach` to widen it."""
+) -> FindingPage:
+    """Search the findings. Repeat `zone`, `topic`, `region` or `kind` to widen it."""
     filters = Filters(
+        zones=frozenset(zone or ()),
         topics=frozenset(topic or ()),
         regions=frozenset(region or ()),
-        approaches=frozenset(approach or ()),
-        year_from=year_from,
-        year_to=year_to,
-        open_only=open_only,
+        kinds=frozenset(kind or ()),
     )
     results = library.search(q, filters, sort)
     start = (page - 1) * PAGE_SIZE
 
-    return PaperPage(
-        total=len(results.papers),
+    return FindingPage(
+        total=len(results.findings),
         page=page,
-        pages=-(-len(results.papers) // PAGE_SIZE),
-        papers=results.papers[start : start + PAGE_SIZE],
+        pages=-(-len(results.findings) // PAGE_SIZE),
+        findings=[_card(library, each) for each in results.findings[start : start + PAGE_SIZE]],
         facets=results.facets,
     )
 
 
-@get("/papers/{paper_id:str}", sync_to_thread=False)
-def read_paper(library: NamedDependency[Library], paper_id: FromPath[str]) -> PaperDetail:
-    paper = library.papers.get(paper_id)
-    if paper is None:
-        raise NotFoundException(detail=f"No paper has the id {paper_id}")
+@get("/studies/{study_id:str}", sync_to_thread=False)
+def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> StudyDetail:
+    reading = library.readings.get(study_id)
+    if reading is None:
+        raise NotFoundException(detail=f"No study has the id {study_id}")
 
-    return PaperDetail(paper=paper, related=library.related(paper))
+    records = records_of(reading)
+    return StudyDetail(
+        study=reading.study,
+        source=reading.source,
+        date=reading.date,
+        limits=reading.limits,
+        findings=[
+            StudyFinding(
+                id=each.id,
+                finding=each.finding,
+                questions=[
+                    _question_link(library, library.answers[slug])
+                    for slug in library.answers_citing(each.id)
+                ],
+            )
+            for each in records
+        ],
+        related=[_card(library, each) for each in library.related(records[0])] if records else [],
+    )
+
+
+@get("/questions/{slug:str}", sync_to_thread=False)
+def read_question(library: NamedDependency[Library], slug: FromPath[str]) -> AnswerDetail:
+    answer = library.answers.get(slug)
+    if answer is None:
+        raise NotFoundException(detail=f"No question has the name {slug}")
+
+    cited = {each for statement in answer.statements() for each in statement.findings}
+    return AnswerDetail(
+        answer=answer,
+        findings={each: _card(library, library.findings[each]) for each in sorted(cited)},
+    )
 
 
 @get("/overview", sync_to_thread=False)
 def read_overview(library: NamedDependency[Library]) -> Overview:
-    papers = library.papers.values()
-    years = Counter(paper.year for paper in papers)
-    institutions = {
-        name for paper in papers for author in paper.authors for name in author.institutions
-    }
+    years = [each.study.year for each in library.readings.values()]
+    findings = [each.finding for each in library.findings.values()]
+    zones = Counter(zone for each in findings for zone in each.zones)
+    regions = Counter(region for each in findings for region in each.regions)
 
     return Overview(
-        papers=len(papers),
-        open_papers=sum(paper.open_url is not None for paper in papers),
-        institutions=len(institutions),
+        studies=len(library.readings),
+        full_texts=sum(each.source == "full" for each in library.readings.values()),
+        findings=len(library.findings),
         first_year=min(years),
         last_year=max(years),
-        years=dict(sorted(years.items())),
-        facets=library.search("", Filters(), "newest").facets,
+        zones=_zone_summaries(library, zones),
+        regions=regions,
+        questions=[_question_link(library, each) for each in library.answers.values()],
     )
 
 
 @get("/health", sync_to_thread=False)
 def read_health(library: NamedDependency[Library]) -> dict[str, int]:
-    return {"papers": len(library.papers)}
+    return {"findings": len(library.findings)}
+
+
+def _card(library: Library, record: FindingRecord) -> FindingCard:
+    reading = library.readings[record.study_id]
+    return FindingCard(
+        id=record.id,
+        finding=record.finding,
+        study_id=record.study_id,
+        title=reading.study.title,
+        year=reading.study.year,
+        authors=_short_authors(reading.study),
+        source=reading.source,
+    )
+
+
+def _short_authors(study: Study) -> str:
+    """The first author as a citation names them."""
+    names = [each.name for each in study.authors if each.name]
+    if len(names) > 2:
+        return f"{names[0]} y otros"
+    return " y ".join(names)
+
+
+def _zone_summaries(library: Library, totals: Counter[str]) -> list[ZoneSummary]:
+    """Choose what each zone shows. One study speaks once in the whole country, and so
+    does one fact."""
+    summaries: list[ZoneSummary] = []
+    told: list[FindingRecord] = []
+
+    # A zone with few findings chooses first, because it has less to choose from.
+    for zone, total in sorted(totals.items(), key=lambda each: each[1]):
+        chosen: list[FindingRecord] = []
+        for each in library.search("", Filters(zones=frozenset([zone])), "interest").findings:
+            if not _explains_its_figure(each.finding):
+                continue
+            if any(each.study_id == other.study_id for other in told):
+                continue
+            if library.repeats(each, told):
+                continue
+
+            told.append(each)
+            chosen.append(each)
+            if len(chosen) == ZONE_FINDINGS:
+                break
+        summaries.append(ZoneSummary(zone, total, [_card(library, each) for each in chosen]))
+    return summaries
+
+
+def _explains_its_figure(finding: CheckedFinding) -> bool:
+    """Whether a short figure can stand over the message, because the message says it."""
+    figure = finding.figure
+    if figure is None or len(figure.value) > FIGURE_LENGTH:
+        return False
+    return all(number in finding.message for number in NUMBER.findall(figure.value))
+
+
+def _question_link(library: Library, answer: Answer) -> QuestionLink:
+    cited = {each for statement in answer.statements() for each in statement.findings}
+    studies = {library.findings[each].study_id for each in cited}
+    return QuestionLink(answer.slug, answer.question, answer.short.text, len(studies))
 
 
 def create_app(corpus: Path, site: Path | None = None, embedder: Embeds | None = None) -> Litestar:
@@ -140,14 +287,14 @@ def create_app(corpus: Path, site: Path | None = None, embedder: Embeds | None =
 
     api = Router(
         "/api",
-        route_handlers=[list_papers, read_paper, read_overview, read_health],
+        route_handlers=[list_findings, read_study, read_question, read_overview, read_health],
         dependencies={"library": Provide(library_of, sync_to_thread=False)},
     )
     return Litestar(
         route_handlers=[api, *(_site_handlers(site) if site else ())],
         exception_handlers={NotFoundException: _not_found_handler(site)} if site else {},
         lifespan=[open_library],
-        openapi_config=OpenAPIConfig(title="Clima Perú", version="1", path="/api/docs"),
+        openapi_config=OpenAPIConfig(title="Clima Perú", version="2", path="/api/docs"),
     )
 
 

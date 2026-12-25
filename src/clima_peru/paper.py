@@ -1,4 +1,4 @@
-"""The shapes the corpus stores and the API returns."""
+"""A study, and the paper it is read from."""
 
 import msgspec
 
@@ -8,12 +8,13 @@ class Author(msgspec.Struct, frozen=True):
     institutions: list[str]
 
 
-class Paper(msgspec.Struct, frozen=True):
+class Study(msgspec.Struct, frozen=True):
+    """What the site says about a study. A reading keeps it, so a build needs no download."""
+
     id: str
     title: str
-    abstract: str
     year: int
-    language: str
+    # As OpenAlex names it: an article, a thesis, a preprint.
     kind: str
     source: str | None
     authors: list[Author]
@@ -21,6 +22,13 @@ class Paper(msgspec.Struct, frozen=True):
     doi: str | None
     url: str
     open_url: str | None
-    topics: list[str]
-    approaches: list[str]
-    regions: list[str]
+
+
+class Paper(Study, frozen=True):
+    """A study with the abstract, which only the reader of the paper needs."""
+
+    abstract: str
+
+
+def study_of(paper: Paper) -> Study:
+    return msgspec.convert(paper, Study, from_attributes=True)

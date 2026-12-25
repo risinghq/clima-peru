@@ -10,9 +10,10 @@ mise run check
 
 ## Work on the site
 
-The API needs the built site to start, so build it once:
+The API needs the corpus file and the built site to start, so build both once:
 
 ```sh
+mise run corpus
 bun run --cwd web build
 ```
 
@@ -34,10 +35,19 @@ The API reads two variables:
 
 ## Change a label
 
-The patterns are in [`labels.py`](../src/clima_peru/labels.py) and the Spanish
-names in [`labels.ts`](../web/src/labels.ts). After a change, run
-`uv run clima build`. It reuses the downloaded records and the vectors of the
-texts it has seen.
+The slugs of topics and regions are in
+[`labels.py`](../src/clima_peru/labels.py) and their Spanish names in
+[`labels.ts`](../web/src/labels.ts). The model that reads a study picks from the
+slugs, so a new one reaches old findings only when their studies are read again.
+
+## Redraw the country
+
+The drawing on the home page is a cut through Huascarán, made from the heights
+in `web/src/section/profile.json`. To write `section.svg` again, run in `web`:
+
+```sh
+bun src/section/draw.ts
+```
 
 ## Redraw the map
 

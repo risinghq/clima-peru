@@ -1,0 +1,50 @@
+"""What a reading holds. Each study has one file in `readings/`, open to correction."""
+
+from typing import Annotated, Literal
+
+import msgspec
+
+from clima_peru.paper import Study
+
+
+Kind = Literal["observado", "proyectado", "solucion"]
+Zone = Literal["mar", "costa", "valles", "puna", "nieve", "selva-alta", "selva-baja"]
+Source = Literal["full", "abstract"]
+# 5 would open the news, 1 is for specialists.
+Interest = Literal[1, 2, 3, 4, 5]
+
+
+class Figure(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+    """The one number of a finding, set large on the site."""
+
+    value: Annotated[str, msgspec.Meta(description="The number with its unit, such as '−38 %'")]
+    meaning: Annotated[str, msgspec.Meta(description="What it measures, in under 12 words")]
+
+
+class Finding(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+    message: str
+    explanation: str
+    quote: str
+    figure: Figure | None
+    kind: Kind
+    zones: list[Zone]
+    regions: list[str]
+    topics: list[str]
+    place: str | None
+    period: str | None
+
+
+class CheckedFinding(Finding, frozen=True, forbid_unknown_fields=True):
+    """A finding whose quote is proven and that the judge let through."""
+
+    interest: Interest
+
+
+class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+    study: Study
+    source: Source
+    reader: str
+    judge: str
+    date: str
+    findings: list[CheckedFinding]
+    limits: str | None

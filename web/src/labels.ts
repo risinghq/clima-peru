@@ -1,4 +1,6 @@
-// The Spanish names of the slugs the API uses.
+// The Spanish names of the slugs the API uses. The zones are in section/zones.ts.
+
+import type { FindingKind } from "./api.ts";
 
 export const TOPICS: Record<string, string> = {
   tiempo: "Lluvia y temperatura",
@@ -17,9 +19,10 @@ export const TOPICS: Record<string, string> = {
   sociedad: "Sociedad y leyes",
 };
 
-export const APPROACHES: Record<string, string> = {
-  adaptacion: "Adaptación",
-  mitigacion: "Mitigación",
+export const FINDING_KINDS: Record<FindingKind, string> = {
+  observado: "Se midió",
+  proyectado: "Se proyecta",
+  solucion: "Se probó como solución",
 };
 
 export const REGIONS: Record<string, string> = {
@@ -50,7 +53,7 @@ export const REGIONS: Record<string, string> = {
   ucayali: "Ucayali",
 };
 
-export const KINDS: Record<string, string> = {
+export const STUDY_KINDS: Record<string, string> = {
   article: "Artículo",
   review: "Artículo de revisión",
   dissertation: "Tesis",
@@ -62,11 +65,4 @@ export const KINDS: Record<string, string> = {
   book: "Libro",
   editorial: "Editorial",
   "data-paper": "Artículo de datos",
-};
-
-export const LANGUAGES: Record<string, string> = {
-  es: "Español",
-  en: "Inglés",
-  pt: "Portugués",
-  fr: "Francés",
 };

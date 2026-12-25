@@ -5,73 +5,102 @@ export function MethodPage() {
   usePageTitle(() => "Cómo se hizo");
 
   return (
-    <>
-      <header class="method-head" data-ground="brick">
-        <h1 class="page">Cómo se hizo</h1>
-      </header>
-      <article class="page prose method">
-        <p class="lead">
-          Clima Perú reúne los estudios científicos sobre el clima del país y te lleva a su fuente.
-          Un programa arma la colección. Nadie revisa cada estudio a mano.
-        </p>
+    <article class="page method">
+      <h1>
+        Una máquina lee.
+        <br />
+        Tú puedes comprobarlo.
+      </h1>
 
+      <section>
         <h2>De dónde salen los estudios</h2>
-        <p>
-          De <a href="https://openalex.org">OpenAlex</a>, un catálogo abierto de la investigación
-          mundial con datos de dominio público (CC0). Tomamos los trabajos que tienen al menos un
-          autor de una institución peruana.
-        </p>
+        <div>
+          <p>
+            De <a href="https://openalex.org">OpenAlex</a>, un catálogo abierto de la investigación
+            mundial. Entran los trabajos que tratan del clima, nombran al Perú y tienen al menos un
+            autor de una institución peruana. Quedan fuera los retractados, las bases de datos y los
+            boletines.
+          </p>
+          <p>
+            Cuando el texto completo es abierto, leemos el texto completo. Cuando no lo es, leemos
+            solo el resumen, y la página del estudio lo dice.
+          </p>
+        </div>
+      </section>
 
-        <h2>Qué estudios entran</h2>
-        <ul>
-          <li>El catálogo lo marca como un trabajo sobre el clima.</li>
-          <li>El título o el resumen nombra al Perú y también un asunto del clima.</li>
-          <li>No está retractado.</li>
-          <li>No es una base de datos, una fe de erratas ni un boletín periódico.</li>
-          <li>Si hay varias copias del mismo trabajo, queda la más citada.</li>
-        </ul>
+      <section>
+        <h2>Cómo se escribe un hallazgo</h2>
+        <div>
+          <p>
+            Un modelo de inteligencia artificial lee el estudio y escribe lo que encontró en español
+            sencillo. Con cada hallazgo entrega la frase del estudio que lo prueba. Después vienen
+            tres comprobaciones:
+          </p>
+          <ul>
+            <li>Un programa busca la frase en el texto. Tiene que estar tal cual.</li>
+            <li>
+              El programa revisa que cada número del hallazgo aparezca en esa frase. Solo las fechas
+              pueden venir de otra parte del estudio.
+            </li>
+            <li>Otro modelo compara la frase con el hallazgo y dice si significan lo mismo.</li>
+          </ul>
+          <p>El hallazgo que falla una de ellas no se publica.</p>
+        </div>
+      </section>
 
-        <h2>Cómo se ponen las etiquetas</h2>
-        <p>
-          Los temas, los enfoques y las regiones salen de las palabras del título y del resumen. Que
-          un estudio lleve la etiqueta «Piura» quiere decir que nombra Piura o un lugar de esa
-          región. No quiere decir que todo el estudio trate de ella. Cerca de la mitad de los
-          estudios no nombra ninguna región.
-        </p>
+      <section>
+        <h2>Cómo se responde una pregunta</h2>
+        <div>
+          <p>
+            Nosotros elegimos las preguntas. Un modelo las responde usando solo los hallazgos
+            publicados, y pone al lado de cada frase los que la sostienen. Otro modelo revisa cada
+            frase contra esas pruebas. Lo que no se sostiene se quita.
+          </p>
+          <p>
+            La respuesta también dice en qué no coinciden los estudios y qué falta saber. Una
+            respuesta no conoce los estudios que no están aquí.
+          </p>
+        </div>
+      </section>
 
-        <h2>Cómo funciona la búsqueda</h2>
-        <p>
-          Un modelo de lenguaje abierto compara el sentido de tu pregunta con el de cada estudio, en
-          español y en inglés. También cuenta si el estudio contiene tus palabras. El modelo solo
-          ordena resultados: no escribe respuestas ni resúmenes.
-        </p>
-
+      <section>
         <h2>Lo que puede fallar</h2>
-        <ul>
-          <li>Faltan estudios sobre el Perú hechos solo por instituciones de otros países.</li>
-          <li>Faltan los que OpenAlex no registra, como muchos informes técnicos.</li>
-          <li>Una etiqueta puede sobrar o faltar, porque se basa en palabras.</li>
-          <li>
-            Más estudios sobre una región no quiere decir que su clima cambie más, sino que se
-            investigó más.
-          </li>
-        </ul>
+        <div>
+          <ul>
+            <li>
+              Ninguna persona revisó cada hallazgo. Las comprobaciones atrapan muchos errores, no
+              todos.
+            </li>
+            <li>Un hallazgo cuenta una parte del estudio. Antes de citarlo, lee el original.</li>
+            <li>Que un estudio diga algo no quiere decir que esté demostrado para siempre.</li>
+            <li>
+              Faltan los estudios hechos solo desde otros países y los que OpenAlex no registra.
+            </li>
+            <li>
+              Más hallazgos en una región quiere decir que se investigó más, no que su clima cambie
+              más.
+            </li>
+          </ul>
+        </div>
+      </section>
 
-        <h2>De dónde viene la idea</h2>
-        <p>
-          Del observatorio <a href="https://cienciaclimatica.igp.gob.pe/">Ciencia Climática</a> del
-          Instituto Geofísico del Perú, donde especialistas escriben y firman interpretaciones de
-          cada publicación. Si buscas la lectura de un experto, ve allí. Clima Perú es un proyecto
-          aparte: no tiene relación con el IGP ni copia sus textos.
-        </p>
-
-        <h2>Reutilizar y corregir</h2>
-        <p>
-          El código es abierto y está en <a href="https://github.com/risinghq/clima-peru">GitHub</a>
-          . Si encuentras un error,{" "}
-          <a href="https://github.com/risinghq/clima-peru/issues">cuéntanos allí</a>.
-        </p>
-      </article>
-    </>
+      <section>
+        <h2>Corregir y reutilizar</h2>
+        <div>
+          <p>
+            Cada lectura es un archivo público en{" "}
+            <a href="https://github.com/risinghq/clima-peru">GitHub</a>. Si algo está mal,{" "}
+            <a href="https://github.com/risinghq/clima-peru/issues">avísanos</a> o propón el cambio.
+            Queda a la vista qué se corrigió y cuándo.
+          </p>
+          <p>
+            La idea viene de <a href="https://cienciaclimatica.igp.gob.pe/">Ciencia Climática</a>,
+            del Instituto Geofísico del Perú, donde especialistas escriben y firman sus
+            interpretaciones. Si buscas la lectura de un experto, ve allí. Este proyecto no tiene
+            relación con el IGP ni copia sus textos.
+          </p>
+        </div>
+      </section>
+    </article>
   );
 }

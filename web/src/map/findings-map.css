@@ -1,0 +1,24 @@
+.findings-map {
+  display: block;
+  width: 100%;
+
+  & path {
+    fill: var(--water-deep);
+    stroke: var(--water);
+    stroke-width: 2.5;
+  }
+
+  & circle {
+    fill: var(--bone);
+    pointer-events: none;
+  }
+
+  & a:hover path,
+  & a:focus-visible path {
+    fill: var(--ink);
+  }
+
+  & a:focus-visible {
+    outline: none;
+  }
+}

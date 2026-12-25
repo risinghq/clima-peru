@@ -1,0 +1,70 @@
+/* The drawing scrolls sideways where the screen is too narrow for its seven zones. */
+.section-strip {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.section-strip-scene {
+  position: relative;
+  min-width: 78rem;
+  container-type: inline-size;
+
+  & > img {
+    display: block;
+    width: 100%;
+  }
+}
+
+.section-strip-zones {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: var(--zone-columns);
+  color: var(--bone);
+}
+
+.section-zone {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100%;
+  padding: 27.8cqi 1.1cqi 1.1cqi;
+  color: inherit;
+  text-decoration: none;
+
+  &:hover .section-zone-name,
+  &:focus-visible .section-zone-name {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--bone);
+    outline-offset: -6px;
+  }
+}
+
+.section-zone-figure {
+  font-family: var(--font-display);
+  font-size: 4.3cqi;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.section-zone-message {
+  margin-top: 0.3em;
+  font-size: max(0.9375rem, 1.08cqi);
+  line-height: 1.28;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+
+.section-zone-name {
+  grid-row: 3;
+  font-size: max(0.9375rem, 1.08cqi);
+  font-weight: 650;
+
+  & span {
+    font-weight: 400;
+  }
+}

@@ -3,16 +3,20 @@ import { Errored } from "solid-js";
 
 import { Failure } from "./layout/failure.tsx";
 import { Frame } from "./layout/frame.tsx";
+import { FindingsPage } from "./pages/findings.tsx";
 import { HomePage } from "./pages/home.tsx";
 import { MethodPage } from "./pages/method.tsx";
 import { MissingPage } from "./pages/missing.tsx";
-import { StudiesPage } from "./pages/studies.tsx";
+import { QuestionPage } from "./pages/question.tsx";
+import { QuestionsPage } from "./pages/questions.tsx";
 import { StudyPage } from "./pages/study.tsx";
 
 const Router = createRouter({
   routes: [
     { path: "/", component: HomePage },
-    { path: "/estudios", component: StudiesPage },
+    { path: "/hallazgos", component: FindingsPage },
+    { path: "/preguntas", component: QuestionsPage },
+    { path: "/preguntas/:slug", component: QuestionPage },
     { path: "/estudios/:id", component: StudyPage },
     { path: "/metodo", component: MethodPage },
     { path: "*rest", component: MissingPage },

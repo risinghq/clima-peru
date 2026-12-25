@@ -4,10 +4,7 @@ name: clima-peru
 
 services:
   app:
-    build:
-      context: ..
-      args:
-        CORPUS_MONTH: ${CORPUS_MONTH:-none}
+    build: ..
     restart: unless-stopped
     mem_limit: 2g
 

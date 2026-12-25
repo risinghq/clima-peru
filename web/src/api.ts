@@ -1,13 +1,11 @@
-// The API's answers, as api/src/clima_peru/app.py shapes them.
+// The API's answers, as src/clima_peru/app.py shapes them.
 
 export type Author = { name: string; institutions: string[] };
 
-export type Paper = {
+export type Study = {
   id: string;
   title: string;
-  abstract: string;
   year: number;
-  language: string;
   kind: string;
   source: string | null;
   authors: Author[];
@@ -15,32 +13,84 @@ export type Paper = {
   doi: string | null;
   url: string;
   open_url: string | null;
-  topics: string[];
-  approaches: string[];
+};
+
+export type FindingKind = "observado" | "proyectado" | "solucion";
+export type TextSource = "full" | "abstract";
+
+export type Finding = {
+  message: string;
+  explanation: string;
+  quote: string;
+  figure: { value: string; meaning: string } | null;
+  kind: FindingKind;
+  zones: string[];
   regions: string[];
+  topics: string[];
+  place: string;
+  period: string;
+  interest: number;
+};
+
+export type FindingCard = {
+  id: string;
+  finding: Finding;
+  study_id: string;
+  title: string;
+  year: number;
+  authors: string;
+  source: TextSource;
 };
 
 export type Counts = Record<string, number>;
-export type Facets = { topics: Counts; regions: Counts; approaches: Counts };
+export type Facets = { zones: Counts; topics: Counts; regions: Counts; kinds: Counts };
 
-export type PaperPage = {
+export type FindingPage = {
   total: number;
   page: number;
   pages: number;
-  papers: Paper[];
+  findings: FindingCard[];
   facets: Facets;
 };
 
-export type PaperDetail = { paper: Paper; related: Paper[] };
+export type QuestionLink = { slug: string; question: string; short: string; studies: number };
+
+export type StudyDetail = {
+  study: Study;
+  source: TextSource;
+  date: string;
+  limits: string | null;
+  findings: { id: string; finding: Finding; questions: QuestionLink[] }[];
+  related: FindingCard[];
+};
+
+export type Statement = { text: string; findings: string[] };
+
+export type AnswerDetail = {
+  answer: {
+    slug: string;
+    question: string;
+    short: Statement;
+    known: Statement[];
+    disputed: Statement[];
+    missing: Statement[];
+    actions: Statement[];
+    date: string;
+  };
+  findings: Record<string, FindingCard>;
+};
+
+export type ZoneSummary = { zone: string; total: number; findings: FindingCard[] };
 
 export type Overview = {
-  papers: number;
-  open_papers: number;
-  institutions: number;
+  studies: number;
+  full_texts: number;
+  findings: number;
   first_year: number;
   last_year: number;
-  years: Counts;
-  facets: Facets;
+  zones: ZoneSummary[];
+  regions: Counts;
+  questions: QuestionLink[];
 };
 
 export class NotFound extends Error {}
@@ -49,9 +99,26 @@ async function read<Answer>(path: string): Promise<Answer> {
   const response = await fetch(`/api${path}`);
   if (response.status === 404) throw new NotFound(path);
   if (!response.ok) throw new Error(`The API answered ${response.status} to ${path}`);
-  return response.json();
+
+  const body = await response.text();
+  return JSON.parse(body, (key, value) =>
+    typeof value === "string" && !VERBATIM.has(key) ? joinUnits(value) : value,
+  );
 }
 
+// The studies' own words stay as they are.
+const VERBATIM = new Set(["quote", "title"]);
+
+// The models write both 58% and 58 %. The site writes the second. No line breaks inside it,
+// nor inside 39 511.
+const joinUnits = (text: string) =>
+  text
+    .replace(/(\d)\s?%/g, "$1\u00a0%")
+    .replace(/(\d) °/g, "$1\u00a0°")
+    .replace(/\b(\d{1,3}) (?=\d{3}\b)/g, "$1\u00a0");
+
 export const readOverview = () => read<Overview>("/overview");
-export const readPaper = (id: string) => read<PaperDetail>(`/papers/${encodeURIComponent(id)}`);
-export const listPapers = (search: URLSearchParams) => read<PaperPage>(`/papers?${search}`);
+export const readStudy = (id: string) => read<StudyDetail>(`/studies/${encodeURIComponent(id)}`);
+export const readQuestion = (slug: string) =>
+  read<AnswerDetail>(`/questions/${encodeURIComponent(slug)}`);
+export const listFindings = (search: URLSearchParams) => read<FindingPage>(`/findings?${search}`);

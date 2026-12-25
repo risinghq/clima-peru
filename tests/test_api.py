@@ -3,97 +3,111 @@ import pytest
 from litestar import Litestar
 from litestar.testing import TestClient
 
+from .conftest import DENGUE_ID, GLACIER_ID, POTATO_ID
+
 
 Client = TestClient[Litestar]
 
 
-def ids(client: Client, address: str) -> list[str]:
-    response = client.get(f"/api/papers{address}")
+def studies(client: Client, address: str) -> list[str]:
+    """The studies whose findings an address lists, in order."""
+    response = client.get(f"/api/findings{address}")
     assert response.status_code == 200, response.text
-    return [paper["id"] for paper in response.json()["papers"]]
+    return [each["study_id"] for each in response.json()["findings"]]
 
 
-def test_no_question_lists_every_paper_newest_first(client: Client) -> None:
-    assert ids(client, "") == ["W2", "W3", "W1"]
+def test_no_question_lists_every_finding_most_telling_first(client: Client) -> None:
+    assert studies(client, "") == ["W1", "W3", "W2"]
+    assert studies(client, "?sort=newest") == ["W2", "W3", "W1"]
 
 
-def test_a_spanish_question_finds_an_english_paper_by_meaning(client: Client) -> None:
-    assert ids(client, "?q=papa") == ["W3"]
+@pytest.mark.parametrize(
+    ("question", "expected"),
+    [
+        ("potato", "W3"),
+        ("Quíspe", "W1"),
+        ("puno", "W3"),
+        ("Piura", "W2"),
+        ("¿Qué pasará con los glaciares del Perú?", "W1"),
+    ],
+)
+def test_a_question_finds_by_meaning_by_word_and_by_place(
+    client: Client, question: str, expected: str
+) -> None:
+    assert expected in studies(client, f"?q={question}")
 
 
-@pytest.mark.parametrize("question", ["ana quispe", "Quíspe", "puno"])
-def test_words_find_what_meaning_misses(client: Client, question: str) -> None:
-    assert "W3" in ids(client, f"?q={question}")
-
-
-def test_a_word_does_not_match_a_longer_word(client: Client) -> None:
-    assert ids(client, "?q=pun") == []
-
-
-@pytest.mark.parametrize("question", ["fútbol", '"', "NEAR(", "a* OR b", "¿?"])
+@pytest.mark.parametrize("question", ["pun", "fútbol", '"', "NEAR(", "a* OR b", "¿?"])
 def test_a_question_with_no_answer_is_empty_not_an_error(client: Client, question: str) -> None:
-    response = client.get("/api/papers", params={"q": question})
+    response = client.get("/api/findings", params={"q": question})
 
     assert response.status_code == 200
     assert response.json()["total"] == 0
 
 
 def test_values_of_one_facet_widen_and_facets_narrow(client: Client) -> None:
-    assert ids(client, "?topic=salud&topic=agua") == ["W2", "W3", "W1"]
-    assert ids(client, "?topic=agua&approach=adaptacion") == ["W3"]
+    assert studies(client, "?zone=costa&zone=nieve") == ["W1", "W2"]
+    assert studies(client, "?topic=agua&kind=proyectado") == ["W3"]
 
 
 def test_a_facet_counts_what_choosing_another_value_would_show(client: Client) -> None:
-    facets = client.get("/api/papers?topic=salud").json()["facets"]
+    facets = client.get("/api/findings?zone=costa").json()["facets"]
 
-    assert facets["topics"] == {"salud": 1, "agua": 2, "glaciares": 1, "agricultura": 1}
+    assert facets["zones"] == {"costa": 1, "nieve": 1, "puna": 1, "valles": 1}
     assert facets["regions"] == {"piura": 1}
 
 
-def test_years_and_open_access_filter(client: Client) -> None:
-    assert ids(client, "?year_from=2020&year_to=2022") == ["W3"]
-    assert ids(client, "?open_only=true") == ["W3", "W1"]
-
-
-@pytest.mark.parametrize(
-    ("sort", "expected"),
-    [("oldest", ["W1", "W3", "W2"]), ("cited", ["W3", "W1", "W2"])],
-)
-def test_sorts(client: Client, sort: str, expected: list[str]) -> None:
-    assert ids(client, f"?sort={sort}") == expected
-
-
-@pytest.mark.parametrize("address", ["?page=0", "?sort=random", "?year_from=abc"])
+@pytest.mark.parametrize("address", ["?page=0", "?sort=random"])
 def test_a_wrong_value_is_refused(client: Client, address: str) -> None:
-    assert client.get(f"/api/papers{address}").status_code == 400
+    assert client.get(f"/api/findings{address}").status_code == 400
 
 
 def test_a_page_past_the_end_is_empty(client: Client) -> None:
-    body = client.get("/api/papers?page=9").json()
+    body = client.get("/api/findings?page=9").json()
 
-    assert (body["total"], body["pages"], body["papers"]) == (3, 1, [])
-
-
-def test_a_paper_comes_with_others_near_it(client: Client) -> None:
-    body = client.get("/api/papers/W1").json()
-
-    assert body["paper"]["authors"] == [{"name": "Ana Quispe", "institutions": ["INAIGEM"]}]
-    assert {paper["id"] for paper in body["related"]} == {"W2", "W3"}
+    assert (body["total"], body["pages"], body["findings"]) == (3, 1, [])
 
 
-def test_an_unknown_paper_is_a_404(client: Client) -> None:
-    assert client.get("/api/papers/W999").status_code == 404
+def test_a_study_comes_with_its_findings_limits_and_the_answers_that_cite_it(
+    client: Client,
+) -> None:
+    body = client.get("/api/studies/W1").json()
+
+    assert body["study"]["authors"] == [{"name": "Ana Quispe", "institutions": ["INAIGEM"]}]
+    assert body["limits"] == "No midieron el espesor del hielo."
+    assert [each["id"] for each in body["findings"]] == [GLACIER_ID]
+    assert [each["slug"] for each in body["findings"][0]["questions"]] == ["agua"]
+    assert {each["id"] for each in body["related"]} == {DENGUE_ID, POTATO_ID}
 
 
-def test_the_overview_counts_the_corpus(client: Client) -> None:
+def test_an_answer_comes_with_every_finding_it_cites(client: Client) -> None:
+    body = client.get("/api/questions/agua").json()
+
+    assert body["answer"]["short"]["findings"] == [GLACIER_ID, POTATO_ID]
+    assert set(body["findings"]) == {GLACIER_ID, POTATO_ID}
+
+
+@pytest.mark.parametrize("address", ["studies/W999", "questions/nada"])
+def test_an_unknown_name_is_a_404(client: Client, address: str) -> None:
+    assert client.get(f"/api/{address}").status_code == 404
+
+
+def test_the_overview_shows_what_there_is_in_each_zone(client: Client) -> None:
     body = client.get("/api/overview").json()
+    zones = {each["zone"]: each for each in body["zones"]}
 
-    assert (body["papers"], body["open_papers"], body["institutions"]) == (3, 2, 3)
+    assert (body["studies"], body["full_texts"], body["findings"]) == (3, 1, 3)
     assert (body["first_year"], body["last_year"]) == (2019, 2023)
+    assert [each["studies"] for each in body["questions"]] == [2]
+    assert [each["id"] for each in zones["puna"]["findings"]] == [POTATO_ID]
+    # Its only finding has no number to set large.
+    assert (zones["costa"]["total"], zones["costa"]["findings"]) == (1, [])
+    # Its message says «casi la mitad», which does not explain a large «48 %».
+    assert (zones["nieve"]["total"], zones["nieve"]["findings"]) == (1, [])
 
 
 def test_site_addresses_open_the_page_and_others_do_not(client: Client) -> None:
-    for address in ("/", "/estudios", "/estudios/W1", "/metodo"):
+    for address in ("/", "/hallazgos", "/preguntas/agua", "/estudios/W1", "/metodo"):
         assert "Clima Perú" in client.get(address).text
 
     assert client.get("/nada").status_code == 404
@@ -101,11 +115,7 @@ def test_site_addresses_open_the_page_and_others_do_not(client: Client) -> None:
 
 
 def test_a_site_page_answers_head_without_a_body(client: Client) -> None:
-    answer = client.head("/estudios")
+    answer = client.head("/hallazgos")
 
     assert answer.status_code == 200
     assert answer.content == b""
-
-
-def test_the_overview_counts_papers_by_year(client: Client) -> None:
-    assert client.get("/api/overview").json()["years"] == {"2019": 1, "2021": 1, "2023": 1}

@@ -13,15 +13,14 @@ RUN uv sync --locked --no-dev --no-install-project
 COPY src src
 RUN uv sync --locked --no-dev
 
-# A new value of CORPUS_MONTH downloads the studies again. The cache keeps the
-# vectors of earlier builds, so only new studies are embedded. Loading the model
-# at the end stores it in /models even when the cache held every vector.
+# The cache keeps the vectors of earlier builds, so only new findings are
+# embedded. Loading the model at the end stores it in /models even when the cache
+# held every vector.
 FROM api AS corpus
-ARG CORPUS_MONTH=none
+COPY readings readings
+COPY answers answers
 RUN --mount=type=cache,target=/app/data \
-    echo "corpus of $CORPUS_MONTH" \
-    && clima fetch \
-    && clima build \
+    clima build \
     && cp data/corpus.sqlite /corpus.sqlite \
     && python -c "from clima_peru.embedder import Embedder; Embedder()"
 
