@@ -1,0 +1,77 @@
+[tools]
+python = "3.13"
+uv = "0.13.15"
+bun = "1.4.5"
+
+[env]
+# uv prefers the Python that mise installs over one of its own.
+UV_PYTHON_PREFERENCE = "system"
+
+[tasks.install]
+description = "Install the API and web dependencies from the lockfiles"
+run = ["uv sync --project api --locked", "bun install --cwd web --frozen-lockfile"]
+
+[tasks.lint]
+description = "Check style and formatting without writing"
+depends = ["lint:*"]
+
+[tasks."lint:api"]
+description = "Ruff lint and format check"
+dir = "api"
+run = ["uv run ruff check --no-fix .", "uv run ruff format --check ."]
+
+[tasks."lint:web"]
+description = "Oxlint, with the Solid rules"
+dir = "web"
+run = "bun run lint"
+
+[tasks."lint:format"]
+description = "Oxfmt check of the web source, Markdown, YAML and JSON"
+run = "web/node_modules/.bin/oxfmt --check ."
+
+[tasks.fix]
+description = "Apply safe lint fixes and format every file"
+run = [
+  "uv run --project api ruff check --fix api",
+  "uv run --project api ruff format api",
+  "web/node_modules/.bin/oxfmt .",
+]
+
+[tasks.typecheck]
+description = "Typecheck the API and the web app"
+depends = ["typecheck:*"]
+
+[tasks."typecheck:api"]
+description = "Basedpyright in strict mode"
+dir = "api"
+run = "uv run basedpyright"
+
+[tasks."typecheck:web"]
+description = "TypeScript"
+dir = "web"
+run = "bun run typecheck"
+
+[tasks.test]
+description = "Test the corpus rules, the search and the API"
+dir = "api"
+run = "uv run pytest -q"
+
+[tasks.build]
+description = "Bundle the web app"
+dir = "web"
+run = "bun run build"
+
+[tasks.corpus]
+description = "Download the studies and build the corpus file"
+dir = "api"
+run = ["uv run clima fetch", "uv run clima build"]
+
+[tasks.serve]
+description = "Serve the API and the built site on port 8000"
+dir = "api"
+env = { CLIMA_SITE = "../web/dist" }
+run = "uv run uvicorn --factory clima_peru.app:from_environment"
+
+[tasks.check]
+description = "Run every check without writing files"
+depends = ["lint", "typecheck", "test", "build"]
