@@ -21,50 +21,7 @@
   "source": "abstract",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [
-    {
-      "message": "Casi la mitad de las alertas fallidas apareció en playas de ríos de la Amazonía peruana.",
-      "explanation": "El análisis clasificó los errores de las alertas según el tipo de lugar. Esto señala dónde conviene revisar o filtrar las alertas antes de reportarlas.",
-      "quote": "El 48% de errores frecuentes se dieron en playas de ríos, el 38% en bosques y el 14% en zonas urbanas.",
-      "figure": {
-        "value": "48 %",
-        "meaning": "errores ocurridos en playas de ríos"
-      },
-      "kind": "observado",
-      "zones": [
-        "selva-baja"
-      ],
-      "regions": [],
-      "topics": [
-        "bosques",
-        "riesgos"
-      ],
-      "place": "Amazonía peruana",
-      "period": "2000–2015",
-      "interest": 3
-    },
-    {
-      "message": "En la Amazonía peruana, los focos de calor detectaron áreas quemadas de apenas media hectárea.",
-      "explanation": "La validación comparó los focos de calor con imágenes satelitales de la superficie quemada. Esto muestra que las alertas pueden señalar incendios pequeños.",
-      "quote": "Otras observaciones indicaron que áreas de 0.5ha fueron detectadas por los focos de calor de ambos sensores y que la probabilidad de detección de eventos aumenta cuando se usan los cuatro satélites en simultáneo.",
-      "figure": {
-        "value": "0,5 ha",
-        "meaning": "área mínima detectada"
-      },
-      "kind": "observado",
-      "zones": [
-        "selva-baja"
-      ],
-      "regions": [],
-      "topics": [
-        "bosques",
-        "riesgos"
-      ],
-      "place": "Amazonía peruana",
-      "period": "2015",
-      "interest": 3
-    }
-  ],
+  "date": "2026-12-26",
+  "findings": [],
   "limits": "El estudio valida alertas de focos de calor, pero no demuestra que cada alerta sea deforestación ni cuantifica las emisiones. Las validaciones corresponden a zonas, fechas y sensores seleccionados, por lo que no permiten generalizar el desempeño a todos los casos."
 }

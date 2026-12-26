@@ -93,32 +93,8 @@
   "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
-    {
-      "message": "Los nuevos lagos no compensarían el agua que se pierde cuando retroceden los glaciares de la cuenca del Vilcanota.",
-      "explanation": "El estudio calculó cuánto crecerían los lagos frente al volumen de hielo perdido. Su aumento sería pequeño, por lo que no reemplazaría la reserva que sostiene el agua en épocas secas.",
-      "quote": "In the Vilcanota-Urumbamba basin, the projected lake volume increase is only 3.72% of the estimated water equivalent of glacier volume loss (Drenkhan et al., 2019).",
-      "figure": {
-        "value": "3,72 %",
-        "meaning": "aumento previsto del volumen lacustre"
-      },
-      "kind": "proyectado",
-      "zones": [
-        "nieve",
-        "valles"
-      ],
-      "regions": [
-        "cusco"
-      ],
-      "topics": [
-        "agua",
-        "glaciares"
-      ],
-      "place": "cuenca Vilcanota-Urubamba",
-      "period": "hacia 2050",
-      "interest": 4
-    },
     {
       "message": "En la cordillera Vilcanota, casi tres cuartas partes de la superficie de los bofedales podrían resistir mejor la pérdida de hielo.",
       "explanation": "Esos bofedales no reciben directamente agua del deshielo por ríos, aunque algunos podrían recibirla a través de aguas subterráneas. También dependen de la lluvia y de otras fuentes de agua.",
@@ -142,7 +118,7 @@
       ],
       "place": "meseta de Sibinacocha",
       "period": null,
-      "interest": 4
+      "interest": 3
     }
   ],
   "limits": "El estudio no mide directamente cuánta agua aporta cada fuente a cada bofedal. Además, el inventario de bofedales tuvo validación limitada y podría sobreestimar su superficie."

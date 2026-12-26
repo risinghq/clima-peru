@@ -34,53 +34,8 @@
   "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
-    {
-      "message": "En Callao y La Molina, un pronóstico con datos locales y del ambiente acertó mejor la temperatura del día siguiente que el usual.",
-      "explanation": "Al comparar las temperaturas máximas y mínimas medidas con varios pronósticos, el calculado con datos locales y del ambiente tuvo mejores resultados.",
-      "quote": "The results of the empirical model have better results with the highest Pearson correlations and the lowest RMSE values for all predictands: Tmax-Callao, Tmin-Callao, Tmax-La Molina, and Tmin-La Molina (EMP and EMPq), showing a correct selection of both atmospheric and local predictors.",
-      "figure": null,
-      "kind": "solucion",
-      "zones": [
-        "costa"
-      ],
-      "regions": [
-        "lima",
-        "callao"
-      ],
-      "topics": [
-        "tiempo",
-        "ciudades"
-      ],
-      "place": "ciudad de Lima",
-      "period": "2014–2019",
-      "interest": 3
-    },
-    {
-      "message": "En Lima, añadir la humedad a un pronóstico de temperatura mejoró su desempeño, especialmente en invierno.",
-      "explanation": "Al añadir la humedad, el pronóstico calculado mejoró un 5 % frente al mismo cálculo sin ese dato y un 47 % frente al pronóstico usual.",
-      "quote": "As a result of this, the performance of the empirical model improved substantially in all seasons and especially in austral winter. We observed that the empirical forecast, on average for the 10 forecast points, considering the specific humidity as a predictor, improves by 47% compared to the operational forecast of SENAMHI, and by 5%, compared to the empirical forecast without considering the specific humidity.",
-      "figure": {
-        "value": "47 %",
-        "meaning": "mejora frente al pronóstico usual"
-      },
-      "kind": "solucion",
-      "zones": [
-        "costa"
-      ],
-      "regions": [
-        "lima",
-        "callao"
-      ],
-      "topics": [
-        "tiempo",
-        "ciudades"
-      ],
-      "place": "ciudad de Lima",
-      "period": "2014–2019",
-      "interest": 3
-    },
     {
       "message": "En la costa central, un remolino de vientos bajos apareció en un tercio de los días en que ambos pronósticos fallaron por más de tres grados.",
       "explanation": "Revisaron los días en que el pronóstico usual y el calculado tuvieron errores grandes en la costa de Lima. El remolino de vientos bajos fue una señal frecuente en esos fallos, aunque no explicó todos.",
@@ -102,7 +57,7 @@
       ],
       "place": "costa central del Perú",
       "period": "2014–2019",
-      "interest": 2
+      "interest": 3
     }
   ],
   "limits": "El modelo se probó con datos de diez puntos de la costa central y no permite afirmar que funcionará igual en otras ciudades del Perú. Además, su acierto disminuye cuando se pronostican dos o tres días adelante."

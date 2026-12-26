@@ -33,11 +33,11 @@
   "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En Perú, casi 55% de las emisiones del transporte provino del diésel en 2017.",
-      "explanation": "Los autores calcularon las emisiones de cada combustible con datos nacionales de 2017. El diésel concentra la mayor parte de las emisiones del transporte.",
+      "message": "En Perú, casi 55% de las emisiones del transporte por combustibles fósiles proviene del diésel.",
+      "explanation": "Los autores calcularon las emisiones de cada combustible. El diésel concentra la mayor parte de las emisiones del transporte por combustibles fósiles.",
       "quote": "A total of 26’666,537 tCO2/yr are emitted due to the use of fossil fuels in the transportation sector. Nearly 55% of those comes from the use of diesel oil.",
       "figure": {
         "value": "55 %",
@@ -55,7 +55,7 @@
       "interest": 3
     },
     {
-      "message": "En Perú, si los vehículos eléctricos alcanzaran 15% del mercado, las emisiones de carbono bajarían 0,78%.",
+      "message": "En Perú, con 15% de vehículos eléctricos, las emisiones de carbono podrían bajar 0,78% bajo ciertas condiciones.",
       "explanation": "El cálculo supone reemplazar parte de los autos que usan gas natural, gasolina y gas licuado. Para el total de emisiones del país, el efecto sería pequeño bajo esas condiciones.",
       "quote": "This means that a 15% penetration of electric vehicles would lead to a reduction of 59.70% when compared to the use of CNG, LPG, Gasoline Motor, and Gasoline/Ethanol, but only a reduction of 0.78% if compared to total current carbon emissions.",
       "figure": {
@@ -71,7 +71,7 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 4
     }
   ],
   "limits": "El escenario es ilustrativo y solo reemplaza parte de vehículos que usan gas natural, gasolina y gas licuado. No estima el efecto de sustituir vehículos diésel ni las emisiones de fabricar los vehículos y sus baterías."

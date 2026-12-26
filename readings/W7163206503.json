@@ -63,10 +63,10 @@
   "source": "abstract",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En simulaciones de cuencas de la costa peruana, la forma influye más que el tamaño en el caudal, sobre todo con lluvias extremas.",
+      "message": "En la costa peruana, la forma de una cuenca influye más que su tamaño en cómo varía el caudal, sobre todo con lluvias extremas.",
       "explanation": "Las simulaciones compararon el tamaño y la forma de 49 cuencas de la costa peruana. La forma importa más cuando llegan lluvias extremas.",
       "quote": "Simulations reveal that elongation exerts a stronger influence on runoff dynamics than area, particularly under extreme rainfall (e.g., El Niño events).",
       "figure": null,
@@ -84,7 +84,7 @@
       "interest": 3
     },
     {
-      "message": "En la costa peruana se podría calcular el caudal de cuencas sin estaciones, usando solo su tamaño y su forma.",
+      "message": "En la costa peruana se podría estimar el caudal de cuencas sin estaciones, con pocos datos de entrada.",
       "explanation": "El modelo fue construido y validado con cuencas de la vertiente del Pacífico peruano. Su diseño permite estimar el caudal donde faltan mediciones, con pocos datos de entrada.",
       "quote": "Importantly, the proposed framework is transferable to ungauged basins, offering predictive capability with minimal parameterisation.",
       "figure": null,

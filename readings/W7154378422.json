@@ -40,10 +40,10 @@
   "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En los Andes, una quinta parte de los incendios ocurrió en apenas 5 a 10 % del territorio con peligro extremo.",
+      "message": "En los Andes del Perú, una quinta parte de los incendios ocurrió en el 5 al 10 % del territorio con peligro extremo durante las sequías.",
       "explanation": "Compararon incendios registrados entre 2019 y 2024 con las zonas de peligro calculadas durante sequías. Esto concentra la alerta en áreas pequeñas de los Andes.",
       "quote": "For example, approximately 20% of wildfire events recorded between 2019 and 2024 correspond to about 5–10% of the Andean region affected by extreme wildfire hazard (level 5) during drought periods (Fig. 3d–f).",
       "figure": {
@@ -62,7 +62,7 @@
       ],
       "place": "regiones andinas del Perú",
       "period": "2019–2024",
-      "interest": 3
+      "interest": 4
     },
     {
       "message": "En la Amazonía peruana, entre el 10 % y el 60 % de los incendios coincidieron con zonas de peligro alto a extremo en las temporadas de mayor actividad.",
@@ -85,7 +85,7 @@
       ],
       "place": "regiones amazónicas del Perú",
       "period": "2019–2024",
-      "interest": 3
+      "interest": 4
     }
   ],
   "limits": "El modelo no representa bien la costa y en la Amazonía funciona mejor al juntar los niveles muy alto y extremo. Los registros oficiales son aproximados y pueden omitir incendios remotos o de gran altura."

@@ -51,30 +51,7 @@
   "source": "abstract",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [
-    {
-      "message": "Paneles solares flotantes en la laguna Ñapique producirían unos 76,28 megavatios-hora al año, por debajo de lo que necesita Castilla, Piura.",
-      "explanation": "La simulación calculó la producción anual de paneles solares flotantes en la laguna y la comparó con la demanda de Castilla. Esa generación no alcanzaría para cubrir toda la electricidad que requiere el distrito.",
-      "quote": "The results show that 1GWh is necessary to cover the electricity demand and that with the FPV around 76.28 MWh is produced, less than what is necessary per year",
-      "figure": {
-        "value": "76,28 megavatios-hora",
-        "meaning": "electricidad producida al año"
-      },
-      "kind": "proyectado",
-      "zones": [
-        "costa"
-      ],
-      "regions": [
-        "piura"
-      ],
-      "topics": [
-        "energia"
-      ],
-      "place": "laguna Ñapique",
-      "period": null,
-      "interest": 3
-    }
-  ],
+  "date": "2026-12-26",
+  "findings": [],
   "limits": "Es una simulación, no una medición de una planta instalada. El texto también presenta cifras que no parecen compatibles: afirma que esa generación cubre 92,37 % de la demanda, aunque antes indica que es menor que la demanda anual."
 }

@@ -33,11 +33,11 @@
   "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En Olmos, una chimenea ensanchada abajo podría generar más del doble de energía que una chimenea recta.",
-      "explanation": "Se compararon cuatro formas de chimenea con la misma estructura colectora bajo condiciones solares de Olmos. El diseño ensanchado abajo fue el que más energía produjo en la simulación.",
+      "message": "En Olmos, una chimenea ensanchada abajo podría producir electricidad a más del doble de potencia que una recta.",
+      "explanation": "Se compararon cuatro formas de chimenea con la misma estructura colectora bajo condiciones solares de Olmos. El diseño ensanchado abajo fue el que más potencia produjo en la simulación.",
       "quote": "Among the analyzed configurations, the Divergent-to-Vertical geometry achieved the highest power output (88.96 kW), slightly exceeding the fully divergent configuration (85.54 kW) and substantially outperforming the conventional vertical chimney (36.64 kW).",
       "figure": {
         "value": "88,96 kW",
@@ -56,28 +56,6 @@
       "place": "Olmos",
       "period": null,
       "interest": 3
-    },
-    {
-      "message": "En Olmos, una chimenea ensanchada abajo concentraría el aire más rápido cerca del suelo y podría facilitar el acceso a la turbina.",
-      "explanation": "El modelo ubicó la mayor velocidad del aire a poca altura en la chimenea ensanchada abajo, pero solo en condiciones estables y soleadas. Esto podría facilitar el acceso a la turbina frente a una chimenea recta.",
-      "quote": "Divergent geometries modify the preferred turbine placement location by concentrating the maximum airflow velocities (29.3 m/s) at an altitude of 10–15 m, while the maximum velocity is only reached at the exit of the chimney (200 m) by the vertical design.",
-      "figure": {
-        "value": "29,3 m/s",
-        "meaning": "velocidad máxima del aire"
-      },
-      "kind": "proyectado",
-      "zones": [
-        "costa"
-      ],
-      "regions": [
-        "lambayeque"
-      ],
-      "topics": [
-        "energia"
-      ],
-      "place": "Olmos",
-      "period": null,
-      "interest": 2
     }
   ],
   "limits": "Son resultados de una simulación estable para un solo lugar y una condición solar; no representan cambios horarios ni vientos reales. No se modelaron una turbina detallada, los costos ni la resistencia de la estructura."

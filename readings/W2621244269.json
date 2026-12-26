@@ -70,30 +70,8 @@
   "source": "abstract",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
-    {
-      "message": "Durante El Niño, cada 2 a 7 años, cae con fuerza el alimento microscópico del mar frente al Perú y se altera la cadena marina.",
-      "explanation": "El modelo analizó los eventos más fuertes entre 1958 y 2008 y reprodujo observaciones del mar. Esto señala cambios importantes para los animales que dependen del plancton.",
-      "quote": "Every 2–7 years, El Niño events trigger a strong decrease in phytoplankton productivity off Peru, which profoundly alters the environmental landscape and trophic chain of the marine ecosystem.",
-      "figure": {
-        "value": "2–7 años",
-        "meaning": "Intervalo entre eventos de El Niño"
-      },
-      "kind": "observado",
-      "zones": [
-        "mar"
-      ],
-      "regions": [],
-      "topics": [
-        "oceano",
-        "el-nino",
-        "biodiversidad"
-      ],
-      "place": "sistema de afloramiento frente al Perú",
-      "period": "1958–2008",
-      "interest": 4
-    },
     {
       "message": "Aunque el viento favorable aumente durante El Niño, el agua que sube frente al Perú trae muchos menos nutrientes para el plancton.",
       "explanation": "El modelo encontró que el agua que asciende conserva su profundidad, pero pierde nutrientes, mientras aumenta la capa superficial mezclada. Eso reduce el crecimiento del plancton marino.",
@@ -110,7 +88,7 @@
       ],
       "place": "sistema de afloramiento frente al Perú",
       "period": "1958–2008",
-      "interest": 3
+      "interest": 4
     }
   ],
   "limits": "El estudio modela la productividad del plancton y no cuantifica directamente cuánto disminuyen las poblaciones de peces. La importancia de la pérdida de nutrientes mar adentro se presenta como potencial, no como una certeza."
