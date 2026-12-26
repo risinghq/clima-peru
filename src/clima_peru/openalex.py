@@ -23,9 +23,32 @@ PARALLEL_REQUESTS = 5
 ATTEMPTS = 4
 TOO_MANY_REQUESTS = 429
 
-CANDIDATE_FILTERS = (
-    "authorships.countries:PE,sustainable_development_goals.id:13",
-    "authorships.countries:PE,keywords.id:climate-change",
+# Subjects whose studies often leave out the words "climate change".
+SUBJECTS = "|".join(
+    (
+        "air-pollution",
+        "biodiversity",
+        "carbon-sequestration",
+        "deforestation",
+        "drought",
+        "el-nino-southern-oscillation",
+        "flood",
+        "glacier",
+        "greenhouse-gas",
+        "precipitation",
+        "upwelling",
+        "water-resources",
+    )
+)
+# By an author in Peru, or about Peru by anyone.
+CANDIDATE_FILTERS = tuple(
+    f"{country},{subject}"
+    for country in ("authorships.countries:PE", "keywords.id:peru")
+    for subject in (
+        "sustainable_development_goals.id:13",
+        "keywords.id:climate-change",
+        f"keywords.id:{SUBJECTS}",
+    )
 )
 
 

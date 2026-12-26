@@ -1,9 +1,9 @@
 # Clima Perú
 
 Clima Perú tells what open research found about the climate of Peru, in plain
-Spanish. Models read the studies that [OpenAlex](https://openalex.org) records
-with an author at a Peruvian institution, and write each finding beside the
-sentence that proves it. It is live at <https://clima.rising.sh>.
+Spanish. Models read the studies of Peru that [OpenAlex](https://openalex.org)
+records, and write each finding beside the sentence that proves it. It is live
+at <https://clima.rising.sh>.
 
 - **Findings**: one message each, with its number, its place and its quote.
 - **Questions** people ask, answered only from those findings, with what is

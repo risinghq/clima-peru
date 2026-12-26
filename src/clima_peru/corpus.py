@@ -24,8 +24,11 @@ EXCLUDED_KINDS = {
     "peer-review",
     "reference-entry",
     "software",
+    "study-registration",
     "supplementary-materials",
 }
+# News for investors, which OpenAlex keeps as reports.
+EXCLUDED_SOURCES = {"Emerald expert briefings"}
 # Issues of a serial forecast, not studies.
 BULLETIN = re.compile(
     r"^(?:bolet[ií]n|monitoreo y umbrales|pron[oó]stico|condici[oó]n(?:es)? t[eé]rmicas?"
@@ -57,6 +60,8 @@ def _read_paper(work: Work) -> Paper | None:
 
     location = work.primary_location
     source = location and location.source
+    if source and source.display_name in EXCLUDED_SOURCES:
+        return None
 
     return Paper(
         id=work.id.rsplit("/", 1)[-1],

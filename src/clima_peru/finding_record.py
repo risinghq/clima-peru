@@ -1,4 +1,4 @@
-"""A finding as it is published: with its id and the study it comes from."""
+"""A finding as it is published: with its id, its study and the units people use."""
 
 import hashlib
 
@@ -7,6 +7,7 @@ from collections import Counter
 import msgspec
 
 from clima_peru.reading.finding import CheckedFinding, Reading
+from clima_peru.units import in_plain_units
 
 
 class FindingRecord(msgspec.Struct, frozen=True):
@@ -30,8 +31,22 @@ def records_of(reading: Reading) -> list[FindingRecord]:
         key = hashlib.sha256(finding.quote.encode()).hexdigest()[:4]
         seen[key] += 1
         repeat = f"-{seen[key]}" if seen[key] > 1 else ""
+        finding_id = f"{study.id}-{key}{repeat}"
         records.append(
-            FindingRecord(f"{study.id}-{key}{repeat}", study.id, study.year, study.kind, finding)
+            FindingRecord(finding_id, study.id, study.year, study.kind, _in_plain_units(finding))
         )
 
     return records
+
+
+def _in_plain_units(finding: CheckedFinding) -> CheckedFinding:
+    figure = finding.figure
+    if figure:
+        figure = msgspec.structs.replace(figure, value=in_plain_units(figure.value))
+
+    return msgspec.structs.replace(
+        finding,
+        message=in_plain_units(finding.message),
+        explanation=in_plain_units(finding.explanation),
+        figure=figure,
+    )

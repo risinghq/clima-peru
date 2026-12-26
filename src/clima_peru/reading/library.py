@@ -28,7 +28,7 @@ def download_texts(papers: Sequence[Paper], texts: Path) -> None:
     missing = [each for each in papers if each.open_url and not _text_file(texts, each).exists()]
     copies = fetch_open_copies([each.id for each in missing])
 
-    with httpx2.Client(timeout=30) as client:
+    with httpx2.Client(timeout=httpx2.Timeout(30, connect=10)) as client:
 
         def download(paper: Paper) -> str:
             text = fetch_text(client, paper.title, copies.get(paper.id, [])) or ""
@@ -39,7 +39,7 @@ def download_texts(papers: Sequence[Paper], texts: Path) -> None:
 
 
 def read_papers(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
-    """Write one reading for each paper that has none."""
+    """Write one reading for each paper that has none from the best text there is."""
     readings.mkdir(parents=True, exist_ok=True)
 
     def read(paper: Paper) -> str:
@@ -50,8 +50,14 @@ def read_papers(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
         notes = "".join(f"\n    {message}\n      {reason}" for message, reason in result.notes)
         return f"{len(result.reading.findings)} findings from the {source} text{notes}"
 
-    waiting = [each for each in papers if not _reading_file(readings, each.id).exists()]
-    _run_all([each for each in waiting if _best_text(each, texts)[0]], read, READERS)
+    read_from = {each.study.id: each.source for each in load_readings(readings)}
+
+    def is_waiting(paper: Paper) -> bool:
+        text, source = _best_text(paper, texts)
+        # A study read from its abstract is read again once its full text arrives.
+        return bool(text) and read_from.get(paper.id) not in {source, "full"}
+
+    _run_all([each for each in papers if is_waiting(each)], read, READERS)
 
 
 def write_reading(readings: Path, reading: Reading) -> None:
@@ -68,7 +74,8 @@ def _best_text(paper: Paper, texts: Path) -> tuple[str, Source]:
     file = _text_file(texts, paper)
     text = file.read_text() if file.exists() else ""
     if text:
-        return text, "full"
+        # A file may lack the abstract, which is where a study states its main results.
+        return f"{paper.abstract}\n\n{text}", "full"
 
     return (paper.abstract if len(paper.abstract) >= MIN_ABSTRACT else ""), "abstract"
 

@@ -11,7 +11,9 @@ resumen del estudio. Busca en todo el texto: lo más útil suele faltar en el re
 Escribe de 1 a 4 hallazgos, y solo los que pasan esta prueba: ¿se lo contarías a un vecino, o lo
 usaría una autoridad para decidir? Pocos y buenos. Cada uno dice algo distinto. Quedan fuera los
 detalles de método, los coeficientes, la calidad de un modelo o de un mapa, y lo que ya era sabido
-antes del estudio. Devuelve la lista vacía si el estudio no trata del Perú, si no tiene relación
+antes del estudio. También los datos de contexto que el estudio toma de otros para presentar su
+tema: cuenta solo lo que él mismo midió, calculó, comparó, revisó o recogió de la gente. Devuelve
+la lista vacía si el estudio no trata del Perú o apenas lo menciona, si no tiene relación
 con el clima, sus efectos, las emisiones o la adaptación, o si no deja un resultado propio.
 
 message: una oración de 60 a 170 caracteres que se entiende sola, como la diría un buen periodista
@@ -51,7 +53,8 @@ escribió a partir de un estudio. Los leerán una alcaldesa, un agricultor o una
 cada hallazgo, en el mismo orden, da un veredicto.
 
 decision: «publicar» si la cita y su pasaje sostienen el mensaje, o si lo sostienen después de tu
-corrección. «descartar» si el pasaje dice otra cosa, si el hallazgo no enseña nada a una persona
+corrección. «descartar» si el pasaje dice otra cosa, si es un dato de contexto que el estudio toma
+de otros para presentar su tema y no un resultado suyo, si el hallazgo no enseña nada a una persona
 común (un detalle de método, la calidad de un modelo, algo sabido por todos), si no trata del Perú,
 si no tiene relación clara con el clima, sus efectos, las emisiones o la adaptación, o si es una
 propuesta sin ninguna prueba presentada como resultado.

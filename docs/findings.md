@@ -8,16 +8,22 @@ each one, and the site says so.
 
 `clima read` handles each paper in `src/clima_peru/reading`:
 
-1. `interpret.py` gives the text to a model. It uses the open full text when
-   there is one, and otherwise an abstract of at least 500 characters.
+1. `interpret.py` gives the text to a model. It uses the abstract and the open
+   full text when there is one, and otherwise an abstract of at least 500
+   characters.
 2. `proof.py` drops a finding whose quote is not in the text, or whose numbers
    are not in the quote. A date may come from elsewhere in the paper. It also
    drops one whose explanation only repeats the message.
-3. `judge.py` asks a second model whether the quote supports the message. It can
-   pass the finding, correct it or drop it. A corrected finding is proven again.
+3. `judge.py` asks a second model whether the quote supports the message and is
+   a result of the study itself. It can pass the finding, correct it or drop it.
+   A corrected finding is proven again.
 
 The result is `readings/<study id>.json`. A study with no finding worth telling
-keeps a file with an empty list, so it is not read again.
+keeps a file with an empty list, so it is not read again. A study read from its
+abstract is read again when `clima texts` brings its full text.
+
+A reading keeps the unit of the study. `src/clima_peru/units.py` shows megagrams
+and larger units as tonnes when a finding is published.
 
 ## Answer the questions
 

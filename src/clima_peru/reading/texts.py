@@ -9,7 +9,10 @@ from typing import Any
 from xml.etree import ElementTree
 
 import httpx2
+import msgspec
 import pypdfium2 as pdfium  # pyright: ignore[reportMissingTypeStubs]
+
+from clima_peru.reading.dspace import file_addresses, files_address
 
 
 EUROPE_PMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
@@ -37,6 +40,12 @@ REFERENCES = re.compile(
 _pdfium = threading.Lock()
 
 
+class _Download(msgspec.Struct, frozen=True):
+    # Where the redirects ended.
+    url: str
+    body: bytes
+
+
 def fetch_text(client: httpx2.Client, title: str, copies: Sequence[str]) -> str | None:
     """The body of the first readable copy, without its references."""
     for text in _texts(client, copies):
@@ -54,22 +63,37 @@ def _texts(client: httpx2.Client, copies: Sequence[str]) -> Iterator[str]:
             yield _xml_text(body)
 
     for url in copies:
-        body = None if PMC_PAGE.search(url) else _download_pdf(client, url)
-        if body:
+        if not PMC_PAGE.search(url):
+            yield from _texts_at(client, url)
+
+
+def _texts_at(client: httpx2.Client, url: str) -> Iterator[str]:
+    """The text at an address, or those of the files its page leads to."""
+    found = _open(client, url)
+    if found is None:
+        return
+    if _is_pdf(found.body):
+        yield _pdf_text(found.body)
+        return
+
+    for address in _addresses_in(client, found):
+        body = _download(client, address)
+        if body and _is_pdf(body):
             yield _pdf_text(body)
+        elif body and address.endswith("/content"):
+            yield body.decode(errors="replace")
 
 
-def _download_pdf(client: httpx2.Client, url: str) -> bytes | None:
-    """The PDF at an address, or the one its page names for search engines."""
-    body = _download(client, url)
-    if body is None or _is_pdf(body):
-        return body
+def _addresses_in(client: httpx2.Client, page: _Download) -> Iterator[str]:
+    """The PDF a page names for search engines, then the files its repository lists."""
+    named = PDF_ADDRESS.search(page.body) or PDF_ADDRESS_REVERSED.search(page.body)
+    if named:
+        yield html.unescape(named[1].decode(errors="replace"))
 
-    named = PDF_ADDRESS.search(body) or PDF_ADDRESS_REVERSED.search(body)
-    if named is None:
-        return None
-    pdf = _download(client, html.unescape(named[1].decode(errors="replace")))
-    return pdf if pdf and _is_pdf(pdf) else None
+    listed = files_address(page.url)
+    listing = _download(client, listed) if listed else None
+    if listing:
+        yield from file_addresses(listing, MAX_BYTES)
 
 
 def _is_pdf(body: bytes) -> bool:
@@ -77,6 +101,11 @@ def _is_pdf(body: bytes) -> bool:
 
 
 def _download(client: httpx2.Client, url: str) -> bytes | None:
+    found = _open(client, url)
+    return found and found.body
+
+
+def _open(client: httpx2.Client, url: str) -> _Download | None:
     try:
         with client.stream("GET", url, headers=AGENT, follow_redirects=True) as response:
             if response.status_code != OK:
@@ -87,7 +116,7 @@ def _download(client: httpx2.Client, url: str) -> bytes | None:
                 body += chunk
                 if len(body) > MAX_BYTES:
                     return None
-            return bytes(body)
+            return _Download(str(response.url), bytes(body))
     except (httpx2.HTTPError, httpx2.InvalidURL, ValueError):
         # A server may redirect to something that is no address, which is a ValueError.
         return None

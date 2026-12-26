@@ -4,7 +4,7 @@ import { createMemo, Errored, Loading } from "solid-js";
 import { readOverview, type Overview } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { DownloadBuilder } from "../download/download-builder.tsx";
-import { findings, studies } from "../format.ts";
+import { findings } from "../format.ts";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
@@ -16,11 +16,7 @@ const CITATION =
   "https://clima.rising.sh/datos. Licencia CC BY 4.0.";
 
 function Size(props: { overview: Overview }) {
-  return (
-    <>
-      {findings(props.overview.findings)} de {studies(props.overview.studies)}
-    </>
-  );
+  return <>{findings(props.overview.findings)} y sus estudios</>;
 }
 
 function Citing() {
