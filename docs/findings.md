@@ -20,7 +20,8 @@ each one, and the site says so.
 
 The result is `readings/<study id>.json`. A study with no finding worth telling
 keeps a file with an empty list, so it is not read again. A study read from its
-abstract is read again when `clima texts` brings its full text.
+abstract is read again when `clima texts` brings its full text. If the second
+reading has no finding, the study keeps the ones it had.
 
 When the rules of the judge in `instructions.py` change, judge the older
 findings again. This drops or corrects findings and keeps the quotes, so the ids

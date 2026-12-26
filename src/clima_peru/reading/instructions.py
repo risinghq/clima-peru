@@ -15,6 +15,8 @@ antes del estudio. También los datos de contexto que el estudio toma de otros p
 tema: cuenta solo lo que él mismo midió, calculó, comparó, revisó o recogió de la gente. Devuelve
 la lista vacía si el estudio no trata del Perú o apenas lo menciona, si no tiene relación
 con el clima, sus efectos, las emisiones o la adaptación, o si no deja un resultado propio.
+De una encuesta cuenta qué vio, hizo o cree la gente. Que dos puntajes del cuestionario se
+relacionen, o que la mayoría marque «nivel medio» o «casi siempre», no es un hallazgo.
 
 message: una oración de 60 a 170 caracteres que se entiende sola, como la diría un buen periodista
 peruano. Dice qué pasa y dónde. Palabras de todos los días; ninguna sigla, unidad rara, nombre
@@ -33,7 +35,8 @@ puntos suspensivos. Tiene que bastar por sí sola para sostener el mensaje.
 figure: la cifra exacta que hace memorable el hallazgo. value es corto, con unidad en español y
 coma decimal («42 %», «1,5 °C», «3 200 familias»), y sus dígitos están en la cita sin redondear ni
 convertir. meaning dice qué mide, en menos de 10 palabras y sin jerga. Null si ninguna cifra
-ayuda a una persona común: coeficientes, potencias de diez e índices no ayudan.
+ayuda a una persona común: coeficientes, potencias de diez e índices no ayudan. En los estudios
+peruanos «293.193» puede ser 293 mil o 293 con decimales: si el texto no lo aclara, no uses la cifra.
 kind: «observado» si ya se midió, «proyectado» si es un cálculo del futuro, «solucion» si
 prueba o evalúa algo que se puede hacer.
 zones: dónde ocurre: mar; costa (desierto y valles bajos); valles (sierra habitada y cultivada,

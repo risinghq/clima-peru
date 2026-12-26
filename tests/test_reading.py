@@ -103,6 +103,27 @@ def test_a_study_is_read_once_from_the_best_text_there_is(
     assert asked == expected
 
 
+def test_a_second_reading_without_findings_keeps_the_ones_there_were(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    paper = glacier_paper()
+    (tmp_path / f"{paper.id}.txt").write_text(BODY)
+    readings = tmp_path / "readings"
+    readings.mkdir()
+    library.write_reading(readings, msgspec.structs.replace(GLACIER, source="abstract"))
+
+    def interpret(_paper: Paper, _text: str, source: Source) -> Interpretation:
+        reading: Reading = msgspec.structs.replace(GLACIER, source=source, findings=[])
+        return Interpretation(reading, [])
+
+    monkeypatch.setattr(library, "interpret", interpret)
+    library.read_papers([paper], tmp_path, readings)
+
+    (kept,) = library.load_readings(readings)
+    assert kept.source == "full"
+    assert kept.findings == GLACIER.findings
+
+
 def test_judging_again_keeps_what_passes_and_its_quote(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:

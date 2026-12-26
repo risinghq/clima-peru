@@ -49,15 +49,21 @@ def read_papers(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
     def read(paper: Paper) -> str:
         text, source = _best_text(paper, texts)
         result = interpret(paper, text, source)
-        write_reading(readings, result.reading)
-        return f"{len(result.reading.findings)} findings from the {source} text{_notes(result)}"
+        reading = result.reading
+        if paper.id in earlier and not reading.findings:
+            # Its findings passed every check. A new try with other quotes does not refute them.
+            reading = msgspec.structs.replace(reading, findings=earlier[paper.id].findings)
 
-    read_from = {each.study.id: each.source for each in load_readings(readings)}
+        write_reading(readings, reading)
+        return f"{len(reading.findings)} findings from the {source} text{_notes(result)}"
+
+    earlier = {each.study.id: each for each in load_readings(readings)}
 
     def is_waiting(paper: Paper) -> bool:
         text, source = _best_text(paper, texts)
         # A study read from its abstract is read again once its full text arrives.
-        return bool(text) and read_from.get(paper.id) not in {source, "full"}
+        read_from = earlier[paper.id].source if paper.id in earlier else None
+        return bool(text) and read_from not in {source, "full"}
 
     _run_all([each for each in papers if is_waiting(each)], read, READERS)
 
