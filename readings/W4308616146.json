@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "W4308616146",
+    "title": "Peru Country Climate and Development Report",
+    "year": 2022,
+    "kind": "book",
+    "source": "World Bank, Washington, DC eBooks",
+    "authors": [
+      {
+        "name": "World Bank Group",
+        "institutions": []
+      }
+    ],
+    "citations": 14,
+    "doi": "10.1596/38251",
+    "url": "https://doi.org/10.1596/38251",
+    "open_url": "https://elibrary.worldbank.org/doi/epdf/10.1596/38251"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En los distritos amazónicos, la agricultura informal se asocia con la pérdida anual de más de seis millones de metros cuadrados de bosque.",
+      "explanation": "El análisis relacionó datos de empleo informal y cobertura forestal distrital. Esto señala una presión concreta sobre los bosques amazónicos.",
+      "quote": "In the Amazon districts, this translates into 6.24 million square meters of forest cover lost each year.",
+      "figure": {
+        "value": "6,24 millones de metros cuadrados",
+        "meaning": "Bosque perdido cada año"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "san-martin",
+        "huanuco",
+        "ucayali",
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "distritos amazónicos",
+      "period": "2011–2020",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, si el calentamiento sigue, el ingreso por persona podría caer 9 % hacia 2050.",
+      "explanation": "El informe proyectó el efecto de las temperaturas futuras sobre el ingreso por persona. El resultado advierte un menor margen para el desarrollo económico.",
+      "quote": "Extrapolating to 2050, the increase in temperature would reduce per capita income by 9 percent, and by 22 percent as of 2100.",
+      "figure": {
+        "value": "9 %",
+        "meaning": "Caída proyectada del ingreso por persona"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "oceano"
+      ],
+      "place": "Perú",
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, pasar a vehículos sin emisiones podría dejar un beneficio neto anual de 0,6 % del producto en el mediano plazo.",
+      "explanation": "El informe calculó inversiones, costos de operación y mantenimiento para reemplazar vehículos contaminantes. El ahorro operativo superaría la inversión adicional en ese periodo.",
+      "quote": "These are compensated by reduced operation and maintenance costs for ZEVs (+1.1 percent of GDP), which result in a yearly average midterm net benefit of +0.6 percent of GDP.",
+      "figure": {
+        "value": "0,6 % del producto",
+        "meaning": "Beneficio neto anual del cambio"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "transporte por carretera",
+      "period": "mediano plazo",
+      "interest": 3
+    }
+  ],
+  "limits": "Varias proyecciones dependen de supuestos sobre el clima, la economía y las políticas futuras. Las asociaciones entre informalidad y pérdida de bosque no prueban por sí solas una causa única."
+}

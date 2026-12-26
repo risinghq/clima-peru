@@ -60,10 +60,55 @@
     "url": "https://doi.org/10.3390/cleantechnol8020037",
     "open_url": "https://doi.org/10.3390/cleantechnol8020037"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": "Es una propuesta de diseño y no demuestra que el centro ya genere esa energía, capte esa cantidad de agua o mejore la conservación. Tampoco compara su desempeño con un centro construido y operando."
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Manu, el centro propuesto podría generar casi toda la electricidad que necesita con paneles solares, según el diseño.",
+      "explanation": "El diseño calculó que los paneles producirían 15 571,8 kilovatios-hora al año, entre el 100 % y el 116 % de la demanda anual estimada, si el centro se construye y funciona como fue planteado.",
+      "quote": "The photovoltaic generation system contributes up to 100–116% of the annual energy requirements, producing approximately 15,571.8 kWh per year through 62 photovoltaic modules.",
+      "figure": {
+        "value": "15 571,8 kWh/año",
+        "meaning": "Electricidad solar anual estimada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "Parque Nacional del Manu",
+      "period": "hacia 2026",
+      "interest": 3
+    },
+    {
+      "message": "En Manu, el sistema diseñado podría recoger unos 70 675 litros de lluvia al año para usos que no requieren agua potable.",
+      "explanation": "El cálculo usó la lluvia anual y el área de captación del anfiteatro propuesto. Esa cantidad cubriría una parte importante del agua para baños, limpieza y riego del lugar.",
+      "quote": "In the specific case of the amphitheater’s experimental harvesting device, with a circular collection area of 28.27 m2 and an average annual rainfall of 2500 mm, the theoretical volume of water that can be recovered is approximately 70,675 L per year.",
+      "figure": {
+        "value": "70 675 litros/año",
+        "meaning": "Lluvia recogida por el sistema"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": "anfiteatro del centro propuesto",
+      "period": "hacia 2026",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados son estimaciones de un diseño no construido y pueden cambiar cuando el centro opere. El estudio analiza un solo sitio y no permite trasladar directamente sus cifras a otros parques."
 }

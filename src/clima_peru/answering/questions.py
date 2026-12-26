@@ -49,7 +49,12 @@ QUESTIONS = (
     Question(
         "cuanto-subio-la-temperatura",
         "¿Cuánto ha subido la temperatura en el Perú?",
-        ("aumento de la temperatura por década", "calentamiento en los Andes", "días cálidos"),
+        (
+            "aumento de la temperatura por década",
+            "temperatura promedio de todo el Perú",
+            "calentamiento en los Andes",
+            "días cálidos",
+        ),
     ),
     Question(
         "lluvias-del-futuro",
@@ -134,7 +139,12 @@ QUESTIONS = (
     Question(
         "deforestacion",
         "¿Quién y qué está tumbando el bosque?",
-        ("causas de la deforestación", "minería de oro bosque", "palma aceitera carretera"),
+        (
+            "causas de la deforestación",
+            "pérdida de bosque por la agricultura en el Perú",
+            "minería de oro bosque",
+            "palma aceitera carretera",
+        ),
     ),
     Question(
         "carbono-del-bosque",
@@ -163,7 +173,7 @@ QUESTIONS = (
     ),
     Question(
         "malaria-y-otras-enfermedades",
-        "¿Qué otras enfermedades cambian con el clima?",
+        "Además del dengue, ¿qué enfermedades cambian con el clima?",
         ("malaria clima Loreto", "diarrea temperatura", "leishmaniasis bartonelosis"),
     ),
     Question(
@@ -215,5 +225,84 @@ QUESTIONS = (
         "que-hace-el-estado",
         "¿Qué falta en las políticas del Perú?",
         ("política climática gobierno", "gobiernos regionales adaptación", "gestión del agua ley"),
+    ),
+    Question(
+        "lago-titicaca",
+        "¿Qué pasará con el lago Titicaca?",
+        ("nivel del lago Titicaca", "ríos Ramis Ilave caudal", "calidad del agua Titicaca"),
+    ),
+    Question(
+        "agua-acida-del-deshielo",
+        "¿El deshielo contamina los ríos?",
+        ("drenaje ácido de roca glaciar", "metales en ríos cordillera Blanca", "tratar agua ácida"),
+    ),
+    Question(
+        "agua-de-niebla",
+        "¿Se puede sacar agua de la niebla?",
+        ("captar agua de niebla con redes", "malla atrapó agua de niebla", "oasis de niebla"),
+    ),
+    Question(
+        "clima-antiguo",
+        "¿Cómo era el clima del Perú en el pasado?",
+        (
+            "clima hace miles de años",
+            "última glaciación",
+            "El Niño antiguo en la costa",
+            "época prehispánica clima",
+            "siglo XVII y XVIII",
+        ),
+    ),
+    Question(
+        "conchas-y-pesca-artesanal",
+        "¿Qué pasará con las conchas de abanico y la pesca artesanal?",
+        ("concha de abanico Sechura", "pescadores artesanales", "langostinos acuicultura clima"),
+    ),
+    Question(
+        "mineria-de-oro",
+        "¿Cuánto bosque se lleva la minería de oro?",
+        (
+            "minería aurífera Madre de Dios",
+            "minería ilegal bosque",
+            "recuperar bosque tras minería",
+        ),
+    ),
+    Question(
+        "comunidades-y-bosque",
+        "¿Las comunidades nativas cuidan mejor el bosque?",
+        (
+            "titulación comunidades nativas",
+            "territorio indígena bosque",
+            "créditos de carbono comunidad",
+        ),
+    ),
+    Question(
+        "bosques-secos-y-manglares",
+        "¿Qué les pasa a los bosques secos y los manglares del norte?",
+        ("bosque seco Piura Lambayeque", "algarrobo", "manglares de Tumbes"),
+    ),
+    Question(
+        "plantar-arboles",
+        "¿Sirve plantar árboles?",
+        ("reforestación resultados", "restaurar bosque degradado", "plantaciones forestales agua"),
+    ),
+    Question(
+        "salud-mental",
+        "¿El clima afecta la salud mental?",
+        ("salud mental inundaciones", "ansiedad climática", "estrés postraumático El Niño"),
+    ),
+    Question(
+        "casas-para-el-frio-y-el-calor",
+        "¿Cómo hacer casas que aguanten el frío y el calor?",
+        ("vivienda bioclimática", "vivienda altoandina frío", "muros y techos aislantes"),
+    ),
+    Question(
+        "huacas-y-ruinas",
+        "¿El clima daña las huacas y las ruinas?",
+        ("sitio arqueológico erosión lluvia", "Chan Chan Pachacamac", "Machu Picchu riesgo"),
+    ),
+    Question(
+        "cuanto-cuesta",
+        "¿Cuánto le cuesta el cambio climático al Perú?",
+        ("PBI pérdida por el clima", "costo económico de El Niño", "ingreso por habitante"),
     ),
 )

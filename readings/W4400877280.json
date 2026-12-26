@@ -64,55 +64,54 @@
     "url": "https://doi.org/10.3390/fire7070259",
     "open_url": "https://www.mdpi.com/2571-6255/7/7/259/pdf?version=1721550502"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "Tras un incendio, algunos nutrientes del suelo aumentan al empezar las lluvias en pastizales de Cusco y luego disminuyen.",
-      "explanation": "En dos comunidades ganaderas de Cusco, algunos nutrientes del suelo aumentaron ligeramente al inicio de las lluvias y luego disminuyeron. El agua de lluvia y la escorrentía podrían haberlos arrastrado.",
-      "quote": "Post-fire changes in soil properties indicate slight increases in pH, electrical conductivity, organic matter, nitrogen, phosphorus, and potassium during the onset of the rainy season; thereafter, a gradual reduction in these values was observed.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "puna"
-      ],
-      "regions": [
-        "cusco"
-      ],
-      "topics": [
-        "agua",
-        "riesgos",
-        "agricultura"
-      ],
-      "place": "pastizales altoandinos de Cusco",
-      "period": "2024",
-      "interest": 3
-    },
-    {
-      "message": "Un año después de un incendio, los pastizales de Cusco aún tienen menos de la mitad de la vegetación que las zonas sin quemar.",
-      "explanation": "Compararon la vegetación de áreas quemadas y no quemadas un año después del incendio. Esto indica una recuperación lenta de los pastizales usados por el ganado.",
-      "quote": "Our findings indicate that one-year post-fire, the biomass in burned areas is reduced to 30–46% of the biomass in unburned areas.",
+      "message": "En Macay y Salloc, un año después del incendio había entre un tercio y casi la mitad del pasto de las zonas sin quemar.",
+      "explanation": "Compararon la biomasa seca de pastizales quemados y no quemados un año después de dos incendios en Cusco. Esto implica menos forraje disponible para el ganado durante la recuperación.",
+      "quote": "On average, the biomass in burned areas is reduced to 30.1% of the biomass in unburned areas in Macay (an approximate reduction of the fuel load of around 206 g/m2). A similar pattern is observed in Salloc, where the biomass over burned areas is reduced to 46% of the biomass in unburned areas between 2022 and 2023",
       "figure": {
-        "value": "30–46 %",
-        "meaning": "biomasa que queda tras un año"
+        "value": "30,1 %",
+        "meaning": "Biomasa restante en Macay"
       },
       "kind": "observado",
       "zones": [
-        "puna"
+        "valles"
       ],
       "regions": [
         "cusco"
       ],
       "topics": [
-        "riesgos",
-        "agricultura"
+        "agricultura",
+        "riesgos"
       ],
-      "place": "pastizales altoandinos de Cusco",
-      "period": "un año después del incendio",
+      "place": "comunidades de Macay y Salloc",
+      "period": "2022–2023",
+      "interest": 4
+    },
+    {
+      "message": "En Macay y Salloc, el fuego no dejó una mejora duradera y clara en la fertilidad del suelo durante el año siguiente.",
+      "explanation": "Midieron nutrientes y otras propiedades del suelo hasta diez centímetros de profundidad en cinco momentos posteriores a los incendios. Los cambios fueron estacionales y no demostraron una mejora prolongada de la fertilidad.",
+      "quote": "Despite some temporal variations in soil properties at the most superficial level (0–3 cm) and the documented objective of burning by peasant communities to improve soil fertility (as stated in interviews), seasonal changes in the physical and chemical properties of soils do not suggest that grassland burning makes a substantial positive and prolonged contribution to soil fertility in our study area.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "comunidades de Macay y Salloc",
+      "period": "2022–2023",
       "interest": 4
     }
   ],
-  "limits": "La regeneración completa en hasta cuatro años es una posibilidad, no una certeza, y también se basa en la percepción de la población entrevistada. El estudio no permite afirmar que todos los pastizales del Perú se recuperen al mismo ritmo."
+  "limits": "El estudio solo examinó dos incendios y dos comunidades de Cusco, por lo que sus resultados no representan todos los pastizales andinos. El seguimiento directo del suelo y la biomasa fue principalmente de un año; la recuperación a cuatro años se apoya también en entrevistas y en una comparación puntual."
 }

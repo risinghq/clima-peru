@@ -1,0 +1,115 @@
+{
+  "study": {
+    "id": "W2989736827",
+    "title": "Monitoring tropical forest carbon stocks and emissions using Planet satellite data",
+    "year": 2019,
+    "kind": "article",
+    "source": "Scientific Reports",
+    "authors": [
+      {
+        "name": "Ovidiu Csillik",
+        "institutions": [
+          "Arizona State University"
+        ]
+      },
+      {
+        "name": "Pramukta Kumar",
+        "institutions": [
+          "Arizona State University"
+        ]
+      },
+      {
+        "name": "Joseph Mascaro",
+        "institutions": [
+          "Planet Labs PBC (United States)"
+        ]
+      },
+      {
+        "name": "Tara O’Shea",
+        "institutions": [
+          "Planet Labs PBC (United States)"
+        ]
+      },
+      {
+        "name": "Gregory P. Asner",
+        "institutions": [
+          "Arizona State University"
+        ]
+      }
+    ],
+    "citations": 172,
+    "doi": "10.1038/s41598-019-54386-6",
+    "url": "https://doi.org/10.1038/s41598-019-54386-6",
+    "open_url": "https://www.nature.com/articles/s41598-019-54386-6.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Los bosques del Perú almacenan unos 7 mil millones de toneladas de carbono sobre el suelo, con más concentración en la Amazonía.",
+      "explanation": "El equipo calculó el carbono de los bosques de todo el país con imágenes satelitales y mediciones aéreas. La cifra sirve como línea base para vigilar pérdidas y recuperación forestal.",
+      "quote": "The total aboveground carbon stock estimated for Peru is 6.928 Pg with a country-scale uncertainty <1%, a value similar to the one obtained by Asner et al.8 for Peru, of 6.922 Pg.",
+      "figure": {
+        "value": "7 mil millones de toneladas",
+        "meaning": "Carbono almacenado sobre el suelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "energia"
+      ],
+      "place": "Perú",
+      "period": "2017",
+      "interest": 4
+    },
+    {
+      "message": "Las áreas protegidas y sus zonas de amortiguamiento contienen menos de la mitad del carbono sobre el suelo del Perú.",
+      "explanation": "El cálculo ubicó 2,9 mil millones de toneladas de carbono dentro de cinco tipos de áreas protegidas y sus zonas de amortiguamiento. El resto queda fuera de esas áreas y zonas.",
+      "quote": "From the total aboveground carbon stock of 6.928 Pg C estimated for Peru, 2.90 Pg C were found in five types of protected areas, private and regional conservation areas, national protected areas, reserved areas, and buffer zones (Fig. 4, Table 1).",
+      "figure": {
+        "value": "2,9 mil millones de toneladas",
+        "meaning": "Carbono dentro de áreas protegidas"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "sociedad"
+      ],
+      "place": "Perú",
+      "period": "2017",
+      "interest": 4
+    },
+    {
+      "message": "Entre 2012 y 2017, el Perú perdió unos 0,1 mil millones de toneladas de carbono sobre el suelo, aunque también hubo ganancias.",
+      "explanation": "El equipo comparó mapas de carbono de 2012 y 2017 y separó los cambios mayores que su margen de error. La estimación identifica pérdidas y ganancias en el país, aunque no permite atribuir cada cambio a una causa concreta.",
+      "quote": "Using this value as a threshold, our present map of carbon changes estimated 0.08 Pg C as a carbon sink and 0.096 Pg C as carbon emissions between 2012 and 2017, while 0.02 Pg C fall between −41.81 and 41.84 Mg C ha−1 (Fig. 6).",
+      "figure": {
+        "value": "0,1 mil millones de toneladas",
+        "meaning": "Carbono emitido entre 2012 y 2017"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "residuos"
+      ],
+      "place": "Perú",
+      "period": "2012–2017",
+      "interest": 3
+    }
+  ],
+  "limits": "Los autores advierten que los dos mapas fueron elaborados de manera independiente y que no se deben interpretar como valores absolutos de emisiones. La comparación deja 0,02 Pg C dentro del margen de incertidumbre."
+}

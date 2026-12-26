@@ -1,0 +1,87 @@
+{
+  "study": {
+    "id": "W7251649083",
+    "title": "Relaciones dinámicas entre el crecimiento económico, el gasto público y la deforestación en el Perú: 2000–2023",
+    "year": 2027,
+    "kind": "article",
+    "source": "Semestre Económico",
+    "authors": [
+      {
+        "name": "Lenin Torres Acosta",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.26867/se.2027.v16.346",
+    "url": "https://doi.org/10.26867/se.2027.v16.346",
+    "open_url": "https://semestreeconomico.unap.edu.pe/index.php/revista/article/download/346/414"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Entre 2000 y 2023, la Amazonía peruana perdió en promedio 133,46 mil hectáreas de bosque al año.",
+      "explanation": "Se revisaron los registros anuales de deforestación amazónica del Perú. La pérdida fue persistente y alcanzó su máximo en 2020.",
+      "quote": "Este desempeño económico coincidió con niveles persistentes de deforestación amazónica, con un promedio anual de 133,46 mil hectáreas y un máximo de 203,27 mil hectáreas en 2020.",
+      "figure": {
+        "value": "133,46 mil hectáreas",
+        "meaning": "Pérdida anual promedio de bosque"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2000–2023",
+      "interest": 4
+    },
+    {
+      "message": "En el Perú, el gasto público por habitante dio señales para anticipar la deforestación amazónica entre 2000 y 2023.",
+      "explanation": "El modelo comparó anualmente la economía, el gasto público y la pérdida de bosque. Los cambios en el gasto público por habitante precedieron estadísticamente a la deforestación, pero eso no prueba que la causaran.",
+      "quote": "Las pruebas de causalidad en el sentido de Granger muestran precedencia predictiva desde el PBI per cápita y el gasto público per cápita hacia la deforestación.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "sociedad"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2000–2023",
+      "interest": 3
+    },
+    {
+      "message": "A diez años, el gasto público representa la mayor proporción de la variación prevista de la deforestación amazónica peruana.",
+      "explanation": "La descomposición de la variación del modelo separó el peso de los cambios propios y de los cambios económicos. El gasto público concentró la mayor proporción asociada, aunque no representa una causa directa.",
+      "quote": "Al horizonte de 10 años, aproximadamente el 38 % de la variabilidad de la deforestación corresponde a innovaciones propias, mientras que cerca del 44 % se asocia con el gasto público per cápita y el 18 % con el PBI per cápita.",
+      "figure": {
+        "value": "44 %",
+        "meaning": "Variación asociada al gasto público"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "sociedad"
+      ],
+      "place": "Amazonía peruana",
+      "period": "hacia 2033",
+      "interest": 2
+    }
+  ],
+  "limits": "El análisis nacional no identifica qué actividades o departamentos explican directamente la pérdida de bosque. Las relaciones encontradas son predictivas y no prueban causalidad estructural."
+}

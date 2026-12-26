@@ -36,54 +36,54 @@
     "url": "https://doi.org/10.3390/su16041589",
     "open_url": "https://www.mdpi.com/2071-1050/16/4/1589/pdf?version=1708679107"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "Perú ya tiene siete parques eólicos que suman 668 megavatios de capacidad instalada.",
-      "explanation": "El artículo reúne datos de siete parques eólicos ya existentes en el país y suma su capacidad instalada. Esto confirma que la energía del viento ya forma parte de la electricidad peruana.",
-      "quote": "the characterization of seven existing wind power plants, considering a total installed capacity of 668 MW;",
+      "message": "Los parques eólicos del Perú habrían evitado 4,62 millones de toneladas de gases de efecto invernadero entre 2014 y 2022.",
+      "explanation": "El artículo sumó la energía producida por los proyectos eólicos entre 2014 y 2022 y calculó la reducción de emisiones. Es una contribución concreta, aunque todavía pequeña frente a las emisiones nacionales.",
+      "quote": "Since 2014, wind power projects have produced 11,640 GWh of clean energy in the Peruvian electricity market, mitigating 4.62 Mt of CO2eq.",
       "figure": {
-        "value": "668 MW",
-        "meaning": "capacidad eólica instalada"
+        "value": "4,62 millones de toneladas",
+        "meaning": "Emisiones evitadas desde 2014"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": "Perú",
+      "period": "2014–2022",
+      "interest": 4
+    },
+    {
+      "message": "Más de 80 % de los parques eólicos del Perú está en la costa desértica, donde hay viento durante buena parte del día.",
+      "explanation": "Los autores revisaron la ubicación de los parques eólicos que estaban operativos. La mayoría se concentra en zonas costeras de paisaje desértico.",
+      "quote": "More than 80% of the on-shore wind farms that are currently in operation in Peru are located on the coastal edge, in areas with a desert landscape.",
+      "figure": {
+        "value": "más de 80 %",
+        "meaning": "Parques ubicados en la costa desértica"
       },
       "kind": "observado",
       "zones": [
         "costa"
       ],
-      "regions": [],
+      "regions": [
+        "ica",
+        "la-libertad",
+        "piura"
+      ],
       "topics": [
-        "energia",
-        "tiempo"
+        "energia"
       ],
       "place": "costa peruana",
-      "period": "2024",
-      "interest": 3
-    },
-    {
-      "message": "Si se concretan 31 proyectos eólicos, Perú podría sumar 7429 megavatios de capacidad instalada.",
-      "explanation": "El artículo identifica una cartera futura de 31 proyectos eólicos y calcula su capacidad total. Esto plantea una expansión importante de la generación eléctrica con viento.",
-      "quote": "the implementation of future wind power plants considering a portfolio of 31 projects for 7429 MW of total installed capacity projected.",
-      "figure": {
-        "value": "7 429 MW",
-        "meaning": "capacidad eólica futura proyectada"
-      },
-      "kind": "proyectado",
-      "zones": [
-        "costa",
-        "mar"
-      ],
-      "regions": [],
-      "topics": [
-        "energia",
-        "tiempo"
-      ],
-      "place": "norte y centro del Perú",
-      "period": null,
+      "period": "2023",
       "interest": 3
     }
   ],
-  "limits": "El texto no calcula cuántas emisiones se reducirían ni cuándo entrarían en operación los proyectos futuros. Tampoco precisa los departamentos donde se ubican las plantas."
+  "limits": "La cartera futura no garantiza que los parques se construyan, porque varios siguen en estudios técnicos o ambientales. El potencial eólico se estimó con mapas y datos que, especialmente en el mar, no tienen suficientes registros históricos."
 }

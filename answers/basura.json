@@ -2,74 +2,75 @@
   "slug": "basura",
   "question": "¿Qué tiene que ver la basura con el clima?",
   "short": {
-    "text": "La basura tiene relación con el clima porque puede generar gases que calientan el planeta. Su manejo también influye: en una comparación para Lima, compostar residuos orgánicos tuvo menor impacto climático que llevarlos a un relleno sanitario.",
+    "text": "La basura tiene que ver con el clima porque puede liberar metano, un gas que calienta el planeta. En el Perú, los rellenos sanitarios serían la principal fuente de metano de las actividades humanas.",
     "findings": [
-      "W4285401301-4623",
-      "W4409220712-a1eb"
+      "W4406668832-c79b",
+      "W2954350075-37af"
     ]
   },
   "known": [
     {
-      "text": "En 24 botaderos críticos del Perú, se calculó que los residuos biodegradables habrían generado gases equivalentes a 704 mil toneladas de dióxido de carbono en 2018.",
+      "text": "En el Perú, se calculó que los residuos biodegradables de 24 botaderos críticos habrían emitido gases equivalentes a 704 mil toneladas de dióxido de carbono en 2018.",
       "findings": [
         "W4285401301-4623"
       ]
     },
     {
-      "text": "En Juliaca se registró más metano cerca de mercados y otros lugares con residuos orgánicos. El metano es un gas que calienta el planeta.",
-      "findings": [
-        "W2993037794-948e",
-        "W2954350075-37af"
-      ]
-    },
-    {
-      "text": "En los rellenos sanitarios de Chilca, Huancayo y El Tambo se estimó la concentración de metano con una imagen satelital. Chilca presentó la mayor concentración el día observado.",
-      "findings": [
-        "W4381950353-6571"
-      ]
-    },
-    {
-      "text": "En Lima Metropolitana, el mejor escenario calculado para el manejo de basura reduciría 87% las emisiones por gasolina del transporte de residuos. Es una proyección, no una reducción medida después de aplicar mejoras.",
-      "findings": [
-        "W7224972314-3ad6"
-      ]
-    }
-  ],
-  "disputed": [],
-  "missing": [
-    {
-      "text": "No se sabe cuánto aportan los residuos orgánicos al total de emisiones de Juliaca. Haría falta medir esas emisiones y compararlas con el total de la ciudad.",
+      "text": "En Juliaca se registró más metano cerca de lugares con residuos orgánicos, como el mercado de productos frescos. No se calculó cuánto aportan esos lugares al total de la ciudad.",
       "findings": [
         "W2993037794-948e"
       ]
     },
     {
-      "text": "Una sola imagen no permite saber cómo cambia el metano durante el año en los rellenos de Chilca, Huancayo y El Tambo. Harían falta mediciones en distintas fechas.",
+      "text": "La recolección también tiene un impacto climático: en Lima Metropolitana, un escenario de manejo de basura reduciría las emisiones por gasolina usadas en el transporte de residuos.",
       "findings": [
-        "W4381950353-6571"
+        "W7224972314-3ad6"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "text": "Para el Perú, una estimación basada en datos satelitales calculó que las emisiones de metano de los residuos serían 150 % mayores que las del inventario oficial. La diferencia puede depender del método: hay pocos datos satelitales sobre los Andes y el cálculo por sector usa información previa sobre dónde se producen las emisiones.",
+      "findings": [
+        "W4406668832-dcfd"
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "text": "Faltan más mediciones sobre los Andes para precisar cuánto metano emiten los residuos en el Perú y de dónde proviene.",
+      "findings": [
+        "W4406668832-c79b",
+        "W4406668832-dcfd"
+      ]
+    },
+    {
+      "text": "En Lima, habría que medir los resultados de tratar residuos orgánicos a escala de toda la ciudad y con distintos sistemas de recolección y tratamiento.",
+      "findings": [
+        "W4409220712-a1eb"
       ]
     }
   ],
   "actions": [
     {
-      "text": "Para Lima, se comparó el compostaje de residuos orgánicos con su envío a un relleno sanitario. El compostaje generó 40 % menos impacto climático en el caso de prueba; el resultado no asegura que ocurra lo mismo con cualquier sistema de manejo.",
+      "text": "En una comparación para Lima, convertir residuos orgánicos en compost generó 40 % menos impacto climático que llevarlos a un relleno sanitario. Fue un caso de prueba para una tonelada de residuos.",
       "findings": [
         "W4409220712-a1eb"
       ]
     },
     {
-      "text": "En Arequipa, se probaron en laboratorio mezclas de residuos orgánicos de mercados con otros materiales. Estas podrían aumentar la producción de metano para generar energía, aunque falta evaluar su viabilidad económica y técnica.",
+      "text": "En Lima, convertir residuos verdes en biocarbón tendría una huella climática menor que hacer compost o llevarlos a un relleno. La comparación tampoco demuestra el resultado de aplicarlo a gran escala.",
       "findings": [
-        "W2772571433-b87d"
+        "W4313552527-9aa6"
       ]
     },
     {
-      "text": "En el relleno Portillo Grande, en Lurín, una revisión evaluó el aprovechamiento del gas de la basura para generar energía. No midió cuánto gas ni cuánta energía se podría obtener.",
+      "text": "Para los botaderos críticos del Perú, se evaluaron distintas tecnologías de cierre que podrían evitar emisiones. El cálculo no comprobó reducciones logradas en botaderos ya cerrados.",
       "findings": [
-        "W4385268106-6b17"
+        "W4285401301-bceb"
       ]
     }
   ],
   "writer": "gpt-6.1-terra",
-  "date": "2026-12-25"
+  "date": "2026-12-26"
 }

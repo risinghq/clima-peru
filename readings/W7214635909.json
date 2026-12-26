@@ -66,62 +66,57 @@
     "url": "https://doi.org/10.3390/agronomy16191895",
     "open_url": "https://doi.org/10.3390/agronomy16191895"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En la costa peruana, alternar riego y secado ahorró 27,5 % del agua y redujo 76 % el potencial de calentamiento de las emisiones, con 7,9 % menos arroz.",
-      "explanation": "En 2023, alternar riego y secado en arroz de la costa peruana ahorró 27,5 % del agua de riego y redujo 76 % el potencial de calentamiento de las emisiones, pero produjo 7,9 % menos arroz.",
-      "quote": "AWD20 saved 27.5% of the irrigation water for 7.9% less grain (+27% water productivity) and cut the global warming potential by 76% as measured in 2023",
+      "message": "En Lambayeque, dejar secar el arroz entre riegos ahorró agua y redujo poco la cosecha, pero produjo más grano por cada unidad de agua.",
+      "explanation": "Compararon inundación continua y secado hasta 20 centímetros en parcelas de Lambayeque durante 2023. El secado redujo el agua usada y la cosecha bajó poco, mientras cada unidad de agua rindió más grano.",
+      "quote": "AWD20 saved 27.5% of the irrigation water for 7.9% less grain (+27% water productivity)",
       "figure": {
         "value": "27,5 %",
-        "meaning": "agua de riego ahorrada"
+        "meaning": "ahorro de agua de riego"
       },
       "kind": "observado",
       "zones": [
         "costa"
       ],
-      "regions": [],
-      "topics": [],
-      "place": "costa árida del Perú",
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "INIA Vista Florida, Picsi, Lambayeque",
       "period": "2023",
       "interest": 4
     },
     {
-      "message": "Si el dióxido de carbono sigue aumentando, el arroz de la costa peruana podría mantener su rendimiento hasta 2100.",
-      "explanation": "El modelo proyectó el rendimiento del arroz bajo tres futuros climáticos hasta 2100. Ese resultado depende de cómo el modelo representa el efecto del dióxido de carbono en el cultivo.",
-      "quote": "Carbon fertilization sustained the yield to 2100 in every scenario; the late-century downturn under SSP5-8.5 proved specific to the CO2 formulation of the crop model",
-      "figure": null,
-      "kind": "proyectado",
-      "zones": [
-        "costa"
-      ],
-      "regions": [],
-      "topics": [],
-      "place": "costa árida del Perú",
-      "period": "hacia 2100",
-      "interest": 3
-    },
-    {
-      "message": "En la costa peruana, alternar riego y secado y ajustar la siembra podría elevar 14 % la cosecha de arroz y conservar 86 % del beneficio climático.",
-      "explanation": "En simulaciones para la costa peruana, alternar riego y secado y ajustar la fecha de siembra elevó 14 % la cosecha de arroz y conservó 86 % de la reducción del potencial de calentamiento de las emisiones.",
-      "quote": "pairing AWD20 with a rescheduled planting window increased the yield by 14% and preserved 86% of the mitigation",
+      "message": "Hacia 2080, mover la fecha de siembra podría dar más arroz en Lambayeque y mantener gran parte de la reducción de emisiones del riego intermitente.",
+      "explanation": "Probaron doce fechas de trasplante y combinaron la mejor con el riego intermitente en las proyecciones. El cambio de calendario aumentó la cosecha y conservó buena parte de la reducción de emisiones.",
+      "quote": "The combined package yields 14.5% more grain than AWD20 alone and leaves an emission intensity of 0.067 kg CO2-eq per kg of grain—a tenth of the 0.670 for continuous flooding on the baseline calendar.",
       "figure": {
-        "value": "14 %",
-        "meaning": "aumento del rendimiento"
+        "value": "14,5 %",
+        "meaning": "aumento de grano frente a AWD20"
       },
       "kind": "solucion",
       "zones": [
         "costa"
       ],
-      "regions": [],
-      "topics": [],
-      "place": "costa árida del Perú",
-      "period": "hacia 2100",
-      "interest": 4
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "costa norte de Lambayeque",
+      "period": "2081–2100",
+      "interest": 3
     }
   ],
-  "limits": "Las proyecciones dependen de una sola serie climática corregida y de cómo el modelo representa el efecto del dióxido de carbono. El acoplamiento transmite las emisiones solo como un total estacional, por lo que no permite asegurar su evolución dentro de la campaña."
+  "limits": "Las proyecciones comparan escenarios y manejos, pero no aseguran valores exactos para fines de siglo. Se basan en una sola campaña, un solo sitio y un modelo de emisiones que no representa todos los cambios diarios del carbono del cultivo."
 }

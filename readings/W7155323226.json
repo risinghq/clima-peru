@@ -18,77 +18,68 @@
     "url": "https://hdl.handle.net/20.500.12748/649",
     "open_url": "https://hdl.handle.net/20.500.12748/649"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En los Andes peruanos ya hay 317 lagunas glaciares en formación, sobre todo donde el hielo se está retirando.",
-      "explanation": "Se identificaron lagunas en formación mediante imágenes satelitales y mapas en todo el país. Esto cambia el paisaje glaciar y crea nuevas reservas de agua, pero también riesgos.",
-      "quote": "A nivel nacional, se identificaron 317 lagunas en proceso de formación con una superficie total de más de 6,5 millones de m², siendo la cordillera Vilcanota la más representativa con 100 lagunas, seguida de la Cordillera Blanca con 57.",
+      "message": "En 18 cordilleras peruanas ya se cuentan 317 lagunas de origen glaciar en formación.",
+      "explanation": "Revisaron imágenes satelitales y ubicaron estas lagunas en las cordilleras peruanas.",
+      "quote": "Las lagunas de origen glaciar en formación se encuentran actualmente en 18 de las 20 cordilleras glaciares del Perú. A nivel nacional, se han identificado 317 lagunas en formación, con una superficie total de 6 529 667 m2.",
       "figure": {
         "value": "317 lagunas",
-        "meaning": "Lagunas glaciares en formación"
+        "meaning": "Lagunas en formación identificadas"
       },
       "kind": "observado",
       "zones": [
+        "puna",
         "nieve"
       ],
-      "regions": [],
+      "regions": [
+        "cusco",
+        "ancash"
+      ],
       "topics": [
         "glaciares",
-        "agua",
-        "riesgos"
+        "agua"
       ],
-      "place": null,
-      "period": "2025",
+      "place": "Andes peruanos",
+      "period": "hasta 2020",
       "interest": 4
     },
     {
-      "message": "Entre 2016 y 2020 aparecieron 112 lagunas nuevas en los glaciares peruanos, en su mayoría delante del hielo.",
-      "explanation": "El registro comparó la aparición de lagunas durante esos cinco años y halló que predominaban las que se forman frente a los glaciares. El cambio exige vigilar zonas donde el agua puede acumularse rápidamente.",
-      "quote": "Entre 2016 y 2020 se registraron 112 nuevas lagunas, mayoritariamente proglaciares.",
+      "message": "Entre 2016 y 2020 aparecieron 112 lagunas nuevas en los Andes peruanos, 69 junto a glaciares y 43 sobre ellos.",
+      "explanation": "Compararon imágenes satelitales de 2016 y 2020 para seguir el inicio de nuevas lagunas. El cambio fue mayor en la cordillera Vilcanota y en Cusco.",
+      "quote": "se identificó un total de 112 lagunas nuevas que iniciaron su formación y desarrollo en este período, con una superficie total de 329 680 m2. De las cuales, 69 son proglaciares y 43 supraglaciares.",
       "figure": {
         "value": "112 lagunas",
-        "meaning": "Lagunas nuevas registradas"
+        "meaning": "Lagunas nuevas entre 2016 y 2020"
       },
       "kind": "observado",
       "zones": [
+        "puna",
         "nieve"
       ],
-      "regions": [],
+      "regions": [
+        "cusco",
+        "ancash",
+        "puno",
+        "arequipa",
+        "huancavelica",
+        "pasco",
+        "huanuco",
+        "junin",
+        "lima"
+      ],
       "topics": [
         "glaciares",
-        "agua",
-        "riesgos"
+        "agua"
       ],
-      "place": null,
+      "place": "Andes peruanos",
       "period": "2016–2020",
-      "interest": 3
-    },
-    {
-      "message": "Si el retroceso de los glaciares continúa, podrían formarse más de 200 lagunas nuevas en Perú durante este siglo.",
-      "explanation": "El libro proyecta la formación de lagunas a lo largo del siglo a partir del retroceso glaciar asociado al cambio climático. Eso anticipa más cambios en el paisaje y nuevos retos para manejar el agua y los desbordes.",
-      "quote": "El estudio también proyecta la formación de más de 200 lagunas durante este siglo, lo cual evidencia la magnitud del cambio en el paisaje glaciar peruano.",
-      "figure": {
-        "value": "más de 200 lagunas",
-        "meaning": "Lagunas proyectadas durante este siglo"
-      },
-      "kind": "proyectado",
-      "zones": [
-        "nieve"
-      ],
-      "regions": [],
-      "topics": [
-        "glaciares",
-        "agua",
-        "riesgos"
-      ],
-      "place": null,
-      "period": "durante este siglo",
       "interest": 4
     }
   ],
-  "limits": "El texto no indica en qué lugares exactos aparecerán las lagunas proyectadas ni cuándo se formará cada una. Tampoco cuantifica cuántas podrían causar desbordes o aluviones."
+  "limits": "El inventario usa principalmente imágenes de 2020 y solo detecta lagunas de al menos 900 m². No incluye las lagunas bajo o dentro del hielo, que requieren otras técnicas."
 }

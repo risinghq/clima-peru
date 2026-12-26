@@ -1,0 +1,162 @@
+{
+  "study": {
+    "id": "W3026452615",
+    "title": "Monitoring Water-Related Ecosystems with Earth Observation Data in Support of Sustainable Development Goal (SDG) 6 Reporting",
+    "year": 2020,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Raha Hakimdavar",
+        "institutions": [
+          "Goddard Space Flight Center",
+          "US Forest Service"
+        ]
+      },
+      {
+        "name": "Alfred Hubbard",
+        "institutions": [
+          "Goddard Space Flight Center",
+          "Science Systems and Applications (United States)"
+        ]
+      },
+      {
+        "name": "Frederick S. Policelli",
+        "institutions": [
+          "Goddard Space Flight Center"
+        ]
+      },
+      {
+        "name": "Amy Pickens",
+        "institutions": [
+          "University of Maryland, College Park"
+        ]
+      },
+      {
+        "name": "Matthew C. Hansen",
+        "institutions": [
+          "University of Maryland, College Park"
+        ]
+      },
+      {
+        "name": "Temilola Fatoyinbo",
+        "institutions": [
+          "Goddard Space Flight Center"
+        ]
+      },
+      {
+        "name": "David Lagomasino",
+        "institutions": [
+          "East Carolina University"
+        ]
+      },
+      {
+        "name": "Nima Pahlevan",
+        "institutions": [
+          "Goddard Space Flight Center",
+          "Science Systems and Applications (United States)"
+        ]
+      },
+      {
+        "name": "Sushel Unninayar",
+        "institutions": [
+          "Goddard Space Flight Center",
+          "Morgan State University"
+        ]
+      },
+      {
+        "name": "Argyro Kavvada",
+        "institutions": [
+          "Booz Allen Hamilton (United States)",
+          "National Aeronautics and Space Administration"
+        ]
+      },
+      {
+        "name": "Mark L. Carroll",
+        "institutions": [
+          "Goddard Space Flight Center"
+        ]
+      },
+      {
+        "name": "Brandon Smith",
+        "institutions": [
+          "Goddard Space Flight Center",
+          "Science Systems and Applications (United States)"
+        ]
+      },
+      {
+        "name": "Margaret M. Hurwitz",
+        "institutions": [
+          "NOAA National Weather Service"
+        ]
+      },
+      {
+        "name": "Danielle R. Wood",
+        "institutions": [
+          "Massachusetts Institute of Technology"
+        ]
+      },
+      {
+        "name": "Stephanie Schollaert Uz",
+        "institutions": [
+          "Goddard Space Flight Center"
+        ]
+      }
+    ],
+    "citations": 92,
+    "doi": "10.3390/rs12101634",
+    "url": "https://doi.org/10.3390/rs12101634",
+    "open_url": "https://www.mdpi.com/2072-4292/12/10/1634/pdf?version=1590497725"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Los manglares del Perú aumentaron 4,5 % entre 2000 y 2016, aunque también se perdieron algunas áreas.",
+      "explanation": "Imágenes satelitales compararon la cobertura de manglares peruana entre 2000 y 2016. El cambio neto fue positivo, pero hubo pérdidas y ganancias en distintas zonas.",
+      "quote": "Peru 2.4 ± 0.5 4.5 ± 0.8 49.2 ± 2.7 4.5%",
+      "figure": {
+        "value": "4,5 %",
+        "meaning": "Aumento neto de manglares"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "biodiversidad"
+      ],
+      "place": null,
+      "period": "2000–2016",
+      "interest": 3
+    },
+    {
+      "message": "En el lago Titicaca, la clorofila llegó en agosto de 2017 a casi 25 veces su concentración promedio entre 2013 y 2017.",
+      "explanation": "Imágenes satelitales siguieron la calidad del agua del lago entre 2013 y 2017. La clorofila es un pigmento presente en las algas. El pico señala un cambio excepcional en su concentración observada, pero no explica su causa.",
+      "quote": "Sentinel-2 data also captured a major peak in August 2017 where Chl was nearly 25 times higher than the time-averaged concentration (2013–2017).",
+      "figure": {
+        "value": "25 veces",
+        "meaning": "Aumento de clorofila"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "biodiversidad"
+      ],
+      "place": "lago Titicaca",
+      "period": "2013–2017",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no identifica las causas de los cambios en los manglares. Sus mediciones de calidad del agua no fueron validadas aquí por precisión y exactitud, y no reemplazan el monitoreo en campo."
+}

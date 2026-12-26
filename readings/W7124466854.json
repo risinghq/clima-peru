@@ -1,0 +1,115 @@
+{
+  "study": {
+    "id": "W7124466854",
+    "title": "A Machine Learning‐Based Dynamic SST Index for Long‐Lead Malaria Prediction in the Peruvian Amazon",
+    "year": 2026,
+    "kind": "article",
+    "source": "GeoHealth",
+    "authors": [
+      {
+        "name": "Mengxin Pan",
+        "institutions": [
+          "Duke University",
+          "Simon Fraser University"
+        ]
+      },
+      {
+        "name": "Shineng Hu",
+        "institutions": [
+          "Duke University"
+        ]
+      },
+      {
+        "name": "Mark M. Janko",
+        "institutions": [
+          "Duke University"
+        ]
+      },
+      {
+        "name": "Benjamin F. Zaitchik",
+        "institutions": [
+          "Johns Hopkins University"
+        ]
+      },
+      {
+        "name": "Ken Takahashi",
+        "institutions": [
+          "Instituto Geofísico del Perú"
+        ]
+      },
+      {
+        "name": "Andrés G. Lescano",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      },
+      {
+        "name": "César V. Munayco",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia",
+          "Ministry of Health"
+        ]
+      },
+      {
+        "name": "William Pan",
+        "institutions": [
+          "Duke University"
+        ]
+      }
+    ],
+    "citations": 5,
+    "doi": "10.1029/2025gh001529",
+    "url": "https://doi.org/10.1029/2025gh001529",
+    "open_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025GH001529"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Loreto, un indicador del océano predijo mejor la malaria que El Niño con más de tres meses de anticipación.",
+      "explanation": "Compararon ambos indicadores en modelos probados con datos de Loreto entre 2000 y 2022. El indicador que cambia de zona según la temporada tuvo mejor desempeño para anticipar los casos.",
+      "quote": "The dynamic SST index provides better performance (higher correlation coefficients and lower root mean square errors) in the generalized linear model, compared to the traditional El Niño–Southern Oscillation (ENSO) index, with lead times exceeding 3 months.",
+      "figure": {
+        "value": "más de 3 meses",
+        "meaning": "anticipación de la predicción"
+      },
+      "kind": "solucion",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "salud",
+        "tiempo"
+      ],
+      "place": "región Loreto",
+      "period": "2000–2022",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía de Loreto, el calentamiento del Pacífico se asoció con un ambiente más cálido y húmedo, favorable para los mosquitos.",
+      "explanation": "Relacionaron el indicador del océano con la temperatura y la humedad del aire, y estas condiciones con los casos de malaria entre 2000 y 2022. La señal climática ayuda a entender cuándo el ambiente podría favorecer la transmisión.",
+      "quote": "In summary, the warmer SST over the Pacific (positive dynamic SST index) leads to warmer and moister conditions over Amazon, which plausibly promote malaria transmission over the Peruvian Amazon.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "salud",
+        "tiempo"
+      ],
+      "place": "Amazonía peruana, con datos de Loreto",
+      "period": "2000–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "El indicador por sí solo no explica bien los brotes, las campañas de control de 2006–2010 ni la pandemia de COVID-19. Los autores advierten que las intervenciones, la migración y otros factores sociales pueden confundirse con la señal climática."
+}

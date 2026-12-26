@@ -25,40 +25,59 @@
     "url": "https://doi.org/10.3390/atmos17060544",
     "open_url": "https://www.mdpi.com/2073-4433/17/6/544/pdf"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En las tierras altas del sureste del Perú, cítricos, algodón, frutas y caña rinden mejor con La Niña.",
-      "explanation": "Compararon los cambios anuales de los cultivos con las variaciones del clima entre 1961 y 2024. Esto señala qué cultivos podrían beneficiarse de años con La Niña.",
-      "quote": "Crops favoring La Nina include citrus, cotton, fruit, and sugar-cane.",
+      "message": "En el Perú, la caña, los cítricos, las frutas y el algodón favorecieron a La Niña; la señal destacó en los Andes del sureste.",
+      "explanation": "Se analizaron los cambios anuales de cultivos del Perú entre 1961 y 2024. Esto identifica qué producciones son más sensibles a los cambios de temperatura y lluvia.",
+      "quote": "The crops most favoring La Niña over El Niño included citrus, cotton, fruit, and sugar-cane. The southeastern highlands of Peru 7–15◦ S, 70–77◦ W ‘carried’ the yield signal.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "puna",
-        "valles"
+        "valles",
+        "puna"
       ],
       "regions": [],
       "topics": [
         "agricultura",
-        "el-nino",
-        "tiempo"
+        "el-nino"
       ],
-      "place": "tierras altas del sureste del Perú",
+      "place": "Andes del sureste del Perú",
       "period": "1961–2024",
       "interest": 4
     },
     {
-      "message": "Durante El Niño, las tierras altas del sureste del Perú pueden ser más cálidas y tener menor humedad.",
-      "explanation": "El análisis relacionó los años de El Niño con cambios en los vientos y el movimiento del aire sobre las tierras altas del sureste del Perú, junto con mayores temperaturas y menor humedad.",
-      "quote": "during El Niño, the subtropical jet subsides over the Peruvian highlands, raising temperatures and lowering humidity",
+      "message": "En el Altiplano peruano, las caídas de cosechas coincidieron con aire cálido y seco y menor humedad del suelo.",
+      "explanation": "El estudio comparó diez años de caída y diez de aumento de cosechas con las condiciones de enero a marzo. Para las autoridades, el riesgo agrícola se concentra en los años cálidos y secos.",
+      "quote": "Subsidence prevails over the Andes, leading to dry, warm downslope winds that deplete soil moisture and inhibit crop growth across the Altiplano.",
       "figure": null,
       "kind": "observado",
       "zones": [
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "agua",
+        "el-nino"
+      ],
+      "place": "Altiplano peruano",
+      "period": "1961–2023",
+      "interest": 4
+    },
+    {
+      "message": "En el Perú, señales del Pacífico se asociaron con aumentos de cosechas hasta seis meses después.",
+      "explanation": "Se compararon las condiciones del mar y la atmósfera de octubre a diciembre con los cambios de cosecha del año siguiente. Estas señales podrían apoyar alertas previas para agricultores y servicios públicos.",
+      "quote": "Temporal lag-correlation analysis between the CYR and Pacific SST/atmospheric indices (Figure 3c) shows that cool SSTs in the Niño3 region and positive Southern Oscillation Index (SOI) values correlate significantly with up-turns in crop yield six months in advance.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
         "puna",
-        "valles"
+        "mar"
       ],
       "regions": [],
       "topics": [
@@ -66,49 +85,35 @@
         "el-nino",
         "tiempo"
       ],
-      "place": "tierras altas del Perú",
-      "period": "1961–2024",
-      "interest": 3
+      "place": "Tierras altas del Perú",
+      "period": "1961–2023",
+      "interest": 4
     },
     {
-      "message": "Con La Niña, las tierras altas del sureste del Perú pueden tener temperaturas más bajas y lluvias favorables.",
-      "explanation": "Los investigadores relacionaron La Niña con aire ascendente, temperaturas menores y lluvias beneficiosas. Esas condiciones ayudan a explicar las variaciones anuales del rendimiento agrícola.",
-      "quote": "during La Niña, cooler temperatures conspire with rising motion and beneficial rains",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "puna",
-        "valles"
-      ],
-      "regions": [],
-      "topics": [
-        "agricultura",
-        "el-nino",
-        "tiempo"
-      ],
-      "place": "tierras altas del Perú",
-      "period": "1961–2024",
-      "interest": 3
-    },
-    {
-      "message": "En el sureste del Perú, cambios en el rendimiento agrícola se asocian con el 26 % de la variación económica.",
-      "explanation": "Los cambios en el rendimiento agrícola del sureste del Perú se relacionaron con el 26 % de la variación económica, unos 66 mil millones de dólares a valor actual. La relación no prueba por sí sola una causa.",
-      "quote": "CYR fluctuations account for 26% of macro-economic variance, ~$66 B at the current value.",
+      "message": "En el Perú, los cambios de las cosechas se asociaron con el 26 % de las variaciones de la economía.",
+      "explanation": "El estudio comparó los cambios de producción agrícola con el crecimiento económico entre 1970 y 2023. Esto muestra que los golpes climáticos del campo también podrían sentirse en las ciudades y los mercados.",
+      "quote": "fluctuations in Peru crop yield cover 26% of the economic variance (Figure 6f), ~$66B at the current value. Thus, indirect effects are extensive and spread from the Altiplano to coastal cities such as Lima.",
       "figure": {
         "value": "26 %",
-        "meaning": "variación económica asociada a las cosechas"
+        "meaning": "variación económica explicada por las cosechas"
       },
       "kind": "observado",
-      "zones": [],
-      "regions": [],
+      "zones": [
+        "puna",
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
       "topics": [
         "agricultura",
-        "sociedad"
+        "sociedad",
+        "riesgos"
       ],
-      "place": "Perú",
-      "period": "1961–2024",
-      "interest": 3
+      "place": "Del Altiplano a Lima",
+      "period": "1970–2023",
+      "interest": 4
     }
   ],
-  "limits": "El análisis estadístico identifica relaciones y señales de alerta, pero no demuestra que un fenómeno climático cause por sí solo los cambios económicos o agrícolas. El texto no cuantifica cuánto mejorarían las cosechas con las medidas de adaptación sugeridas."
+  "limits": "Los datos nacionales y el indicador conjunto no permiten saber con precisión cómo responde cada cultivo o zona. Además, los autores advierten que los pronósticos numéricos de lluvia para el verano tuvieron poca utilidad y que los reportes nacionales son inestables."
 }

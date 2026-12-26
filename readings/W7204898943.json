@@ -28,14 +28,54 @@
     "url": "https://doi.org/10.3390/su18178822",
     "open_url": "https://www.mdpi.com/2071-1050/18/17/8822/pdf?version=1787899793"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En la puna de Puno, adoptar prácticas nuevas y prepararse mejor se relaciona con un peor desempeño ganadero, señal de respuestas todavía defensivas.",
-      "explanation": "El análisis vinculó las prácticas regenerativas y la capacidad de adaptación con el deterioro del desempeño de los rebaños. Esto podría indicar respuestas orientadas a contener el daño, aunque la asociación no demuestra que lo consigan.",
+      "message": "En Puno, los criadores que perciben impactos climáticos más fuertes también reportan más adaptación y prácticas regenerativas.",
+      "explanation": "Se encuestó a 91 productores de camélidos entre 2024 y 2025 y se compararon sus respuestas sobre clima, adaptación y manejo. La relación observada no demuestra que la presión climática cause cambios en el manejo de los rebaños.",
+      "quote": "Climate impacts emerge as the strongest antecedent of adaptive resilience (β = 0.718) and regenerative adoption (β = 0.604)",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "Puno",
+      "period": "2024–2025",
+      "interest": 3
+    },
+    {
+      "message": "En Puno, una mayor capacidad de adaptación no se relacionó claramente con más prácticas regenerativas para criar camélidos.",
+      "explanation": "El modelo relacionó las respuestas de adaptación con la adopción de prácticas regenerativas en productores de camélidos. La falta de conexión podría estar relacionada con barreras de apoyo, tecnología y conocimientos.",
+      "quote": "However, resilience does not significantly predict adoption (β = 0.075; p = 0.619), revealing institutional, technological, and knowledge-related barriers that disconnect adaptive capacity from ecological transformation.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "Puno",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Puno, más adaptación y prácticas regenerativas aparecen junto con mayor deterioro del desempeño de los rebaños.",
+      "explanation": "Los productores reportaron al mismo tiempo sus respuestas de adaptación, sus prácticas regenerativas y el deterioro productivo. Esto puede indicar que actúan cuando la situación ya empeoró, no que esas prácticas causen el deterioro.",
       "quote": "Both adoption (β = 0.327; p = 0.002) and resilience (β = 0.335; p = 0.003) are positively associated with performance deterioration, suggesting reactive containment rather than consolidated restoration.",
       "figure": null,
       "kind": "observado",
@@ -49,10 +89,10 @@
         "agricultura",
         "riesgos"
       ],
-      "place": "puna de Puno",
-      "period": null,
+      "place": "Puno",
+      "period": "2024–2025",
       "interest": 3
     }
   ],
-  "limits": "La encuesta recoge asociaciones entre respuestas, adaptación y desempeño, pero no permite afirmar que una cause la otra. Sus resultados corresponden a 91 productores de camélidos de Puno y no necesariamente representan a toda la ganadería andina."
+  "limits": "El estudio recoge percepciones en un solo momento y no permite afirmar que la adaptación o las prácticas regenerativas causen el deterioro. La muestra no probabilística de 91 productores de Puno y el uso de respuestas declaradas limitan la generalización y no prueban una recuperación ecológica real."
 }

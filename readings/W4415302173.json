@@ -1,0 +1,72 @@
+{
+  "study": {
+    "id": "W4415302173",
+    "title": "Sensitivity of Peru’s Economic Growth Rate to Regional Climate Variability",
+    "year": 2025,
+    "kind": "article",
+    "source": "Climate",
+    "authors": [
+      {
+        "name": "Mark R. Jury",
+        "institutions": [
+          "University of Zululand",
+          "University of Puerto Rico-Mayaguez"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.3390/cli13100216",
+    "url": "https://doi.org/10.3390/cli13100216",
+    "open_url": "https://www.mdpi.com/2225-1154/13/10/216/pdf?version=1760674632"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En veranos asociados con La Niña, los Andes reciben más lluvia y la costa permanece seca, un patrón ligado a mejores cosechas y transporte.",
+      "explanation": "El análisis comparó los ocho años de mayor crecimiento con los ocho de menor crecimiento entre 1971 y 2024. El patrón favorece la agricultura andina y mantiene transitables las zonas costeras.",
+      "quote": "During the austral summer with southerly winds from Peru to Panama and easterly winds over the central Pacific, sea temperatures cool by 2.5 ◦C. Ocean conditions favoring economic growth involve an overturning circulation that drives an upwelling plume northwestward toward the Galapagos Islands. This causes a negative heat flux and atmospheric subsidence, which draws humid air from the Amazon toward the Peruvian Andes, improving rainfall > 30 mm/month and crop production.",
+      "figure": {
+        "value": "30 mm/mes",
+        "meaning": "Lluvia adicional mensual en los Andes"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "agua",
+        "tiempo"
+      ],
+      "place": "Andes peruanos y costa del Perú",
+      "period": "1980–2024",
+      "interest": 4
+    },
+    {
+      "message": "Durante El Niño, las lluvias pueden inundar la costa y disminuir en el centro y sur del Perú, afectando infraestructura, cultivos y la actividad económica.",
+      "explanation": "El estudio relacionó los años de menor crecimiento con lluvias costeras y sequedad en las zonas agrícolas del interior. Esto señala impactos distintos según la región del país.",
+      "quote": "Negative impacts occur via coastal floods that cripple infrastructure, and reduced rainfall over the central and southeastern parts of the country, where most crops are grown.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "costa y centro-sureste del Perú",
+      "period": "1971–2024",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no permite atribuir al clima todo el crecimiento económico ni detalla los efectos en sectores individuales. También excluye la intervención del Gobierno, las fuerzas del mercado y los umbrales de impacto."
+}

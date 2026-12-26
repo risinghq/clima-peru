@@ -1,0 +1,100 @@
+{
+  "study": {
+    "id": "W4404182927",
+    "title": "Identifying gene-level mechanisms of successful dispersal of Vibrio parahaemolyticus during El Niño events",
+    "year": 2024,
+    "kind": "article",
+    "source": "Microbial Genomics",
+    "authors": [
+      {
+        "name": "Amy Marie Campbell",
+        "institutions": [
+          "Centre for Environment, Fisheries and Aquaculture Science",
+          "National Oceanography Centre",
+          "University of Southampton"
+        ]
+      },
+      {
+        "name": "Ronnie G. Gavilán",
+        "institutions": [
+          "Universitat Autònoma de Barcelona",
+          "Instituto Nacional de Salud"
+        ]
+      },
+      {
+        "name": "Chris Hauton",
+        "institutions": [
+          "National Oceanography Centre",
+          "University of Southampton"
+        ]
+      },
+      {
+        "name": "Ronny van Aerle",
+        "institutions": [
+          "Centre for Environment, Fisheries and Aquaculture Science"
+        ]
+      },
+      {
+        "name": "Jaime Martínez-Urtaza",
+        "institutions": [
+          "Universitat Autònoma de Barcelona",
+          "Centre for Environment, Fisheries and Aquaculture Science"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1099/mgen.0.001317",
+    "url": "https://doi.org/10.1099/mgen.0.001317",
+    "open_url": "https://doi.org/10.1099/mgen.0.001317"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Perú, un aumento de 0,1 en el índice de El Niño se asoció con un riesgo relativo de hallar Vibrio 18 % mayor tres meses después.",
+      "explanation": "Analizaron 639 aislamientos registrados en Perú entre 1994 y 2017 y compararon su frecuencia con El Niño. La asociación señala un posible aumento de casos detectados meses después.",
+      "quote": "Specifically, after an El Niño index increase of 0.1, we observed an 18.0% increase in relative risk (95% confidence interval: 0.8–37.9%) 3months after and a 17.2% increase in relative risk (95% confidence interval: 1.1–35.9%) 4months after (Fig. 1a).",
+      "figure": {
+        "value": "18,0 %",
+        "meaning": "Aumento del riesgo tres meses después"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "riesgos",
+        "salud"
+      ],
+      "place": "Perú",
+      "period": "1994–2017",
+      "interest": 4
+    },
+    {
+      "message": "En cepas de Vibrio de Perú y otros países sudamericanos, un modelo vinculó un gen que ayuda a pegarse al plancton con El Niño.",
+      "explanation": "Compararon 66 genomas de cepas recogidas en Perú, Chile y Colombia entre 1997 y 2019 con datos ambientales. El gen podría favorecer la supervivencia y el transporte sobre el plancton, pero aún no está probado.",
+      "quote": "We found that the model predictions of vopZ presence were positively correlated with the El Niño index (Fig. 2a), with the interquartile prediction range for vopZ presence existing entirely in the positive El Niño index range (Fig. 2b).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "oceano",
+        "riesgos"
+      ],
+      "place": "costa occidental de Sudamérica",
+      "period": "1997–2019",
+      "interest": 3
+    }
+  ],
+  "limits": "Los aislamientos clínicos subestiman las infecciones porque muchos casos son leves y no buscan atención. La relación del gen con el transporte sobre el plancton es exploratoria: hacen falta más genomas, muestras directas y estudios de expresión para confirmar el mecanismo."
+}

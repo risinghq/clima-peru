@@ -55,18 +55,41 @@
     "url": "https://doi.org/10.3390/su162310363",
     "open_url": "https://www.mdpi.com/2071-1050/16/23/10363/pdf?version=1732693942"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En Cajamarca, el dióxido de carbono podría llevar aguas mineras muy alcalinas al rango permitido en minutos.",
-      "explanation": "Probaron dióxido de carbono en muestras de una operación minera de Cajamarca y midieron el pH hasta alcanzar el límite legal. Cada metro cúbico retuvo en promedio 130 gramos de dióxido de carbono durante el tratamiento.",
-      "quote": "The results suggest that by adding CO2 (0.5 L/min) to the solution, the pH was successfully decreased from 10–10.5 to 6.5–7.5 (which falls within the legal limits) in a matter of minutes. An average of 130 g of CO2 was sequestrated per m3 of solution",
+      "message": "En Cajamarca, el dióxido de carbono bajó la alcalinidad del agua minera a niveles permitidos en 5 a 10 minutos.",
+      "explanation": "Probaron cuatro muestras de una operación minera de Cajamarca y midieron el pH antes y después de inyectar dióxido de carbono. El pH del agua quedó dentro del límite legal para su descarga.",
+      "quote": "By adding CO2 (0.5 L/min) to the solution, the pH was successfully decreased from 10–10.5 to 6.5–7.5 (which falls within the legal limits) in 5–10 min.",
       "figure": {
-        "value": "130 g por m³",
-        "meaning": "dióxido de carbono retenido por metro cúbico"
+        "value": "5–10 minutos",
+        "meaning": "Tiempo para alcanzar el límite legal"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "unidad minera Shahuindo, Cajamarca",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "En una planta minera peruana proyectada, el dióxido de carbono sería 12 % más barato que el ácido sulfúrico con un crédito por carbono.",
+      "explanation": "Compararon los costos de una planta proyectada de 300 metros cúbicos por hora, usando precios de ácidos y un crédito por capturar carbono. Con ese crédito, la alternativa sería más conveniente que el ácido sulfúrico.",
+      "quote": "However, when taking into account a CO2 credit of USD 100/ton, CO2 neutralization is 12% less expensive than using sulfuric acid and only 6% more expensive than using hydrochloric acid.",
+      "figure": {
+        "value": "12 %",
+        "meaning": "Ahorro frente al ácido sulfúrico"
       },
       "kind": "solucion",
       "zones": [
@@ -77,12 +100,32 @@
       ],
       "topics": [
         "agua",
-        "residuos"
+        "energia"
       ],
-      "place": "operación minera de Pan American Silver en Cajamarca",
+      "place": "planta de tratamiento de Shahuindo",
       "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Cajamarca, tratar el agua minera con dióxido de carbono evitaría agregar cloruros y sulfatos y mejoraría su calidad.",
+      "explanation": "En las pruebas, calcularon qué sales se dejan de añadir al reemplazar los ácidos fuertes por dióxido de carbono. Eso puede reducir sustancias que afectan el agua tratada y las tuberías río abajo.",
+      "quote": "For this AMD, the addition of 0.08–0.10 g/m3 of chlorides and 0.11–0.14 g/m3 of sulfates can be avoided, which improves water quality [44].",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "operación minera Shahuindo",
+      "period": "2024",
       "interest": 3
     }
   ],
-  "limits": "La prueba se hizo en recipientes de 20 litros y el costo se estimó para una planta de 300 m³/h. No demuestra todavía el desempeño a largo plazo."
+  "limits": "Los resultados provienen de cuatro pruebas en recipientes de 20 litros y de una sola operación minera; los autores piden repetirlas en otros lugares. La ventaja económica depende de los precios usados y de que exista un crédito de 100 dólares por tonelada de carbono capturado."
 }

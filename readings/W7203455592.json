@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "W7203455592",
+    "title": "Ecoregion-specific dengue risk prediction in Peru using remote sensing, machine learning, and spatiotemporal modeling",
+    "year": 2026,
+    "kind": "article",
+    "source": "Science of Remote Sensing",
+    "authors": [
+      {
+        "name": "Shubham K. Singh",
+        "institutions": [
+          "Tufts University"
+        ]
+      },
+      {
+        "name": "Peilei Fan",
+        "institutions": [
+          "Tufts University"
+        ]
+      },
+      {
+        "name": "Jiquan Chen",
+        "institutions": [
+          "Michigan State University"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.1016/j.srs.2026.100490",
+    "url": "https://doi.org/10.1016/j.srs.2026.100490",
+    "open_url": "https://www.sciencedirect.com/science/article/pii/S2666017226001288/pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el Perú, la temperatura y la lluvia de zonas cercanas ayudan a anticipar dónde hay condiciones favorables para el dengue.",
+      "explanation": "El modelo relacionó datos de clima, terreno y población con casos registrados entre 2003 y 2022, en celdas de un kilómetro. Esto permite distinguir mejor el riesgo entre zonas cercanas.",
+      "quote": "Land surface temperature and precipitation showed strong neighborhood effects on dengue suitability.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "salud",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Amazon moist forest y transitional Yungas",
+      "period": "2003–2022",
+      "interest": 4
+    },
+    {
+      "message": "En la puna alta y los manglares costeros del Perú, el modelo tuvo dificultades para anticipar el riesgo de dengue.",
+      "explanation": "Las predicciones se compararon con los casos en 14 ecorregiones y fueron especialmente débiles en esas zonas. Allí también podrían pesar los viajes de personas y los casos llegados de otros lugares.",
+      "quote": "high-altitude Andean Puna and coastal mangrove zones had poor predictive accuracy, performing worse than the mean prediction, suggesting non-climatic factors such as human mobility and imported transmission also play a role in dengue infection and transmissions.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "salud",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Andean Puna y coastal mangrove zones",
+      "period": "2003–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo predice la aptitud o el riesgo, pero no demuestra que la temperatura o la lluvia causen los casos. En la puna y los manglares no permite saber qué factor explica por sí solo la transmisión."
+}

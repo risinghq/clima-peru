@@ -1,0 +1,77 @@
+{
+  "study": {
+    "id": "W3037917870",
+    "title": "Monitoring Agricultural Fields Using Sentinel-1 and Temperature Data in Peru: Case Study of Asparagus (Asparagus officinalis L.)",
+    "year": 2020,
+    "kind": "article",
+    "source": "Remote Sensing",
+    "authors": [
+      {
+        "name": "Cristian Silva-Perez",
+        "institutions": [
+          "University of Stirling"
+        ]
+      },
+      {
+        "name": "Armando Marino",
+        "institutions": [
+          "University of Stirling"
+        ]
+      },
+      {
+        "name": "Iain D. Cameron",
+        "institutions": []
+      }
+    ],
+    "citations": 7,
+    "doi": "10.3390/rs12121993",
+    "url": "https://doi.org/10.3390/rs12121993",
+    "open_url": "https://www.mdpi.com/2072-4292/12/12/1993/pdf?version=1592742190"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En un campo de espárragos de la costa norte del Perú, el follaje creció más rápido en verano, pero fue menos abundante que en invierno.",
+      "explanation": "Compararon cuatro campañas con imágenes del radar y conteos de tallos en un mismo campo. La velocidad de crecimiento y el volumen de la planta variaron entre estaciones.",
+      "quote": "Figure 8 shows how the VH polarisation is used for crop monitoring in order to visualise the canopy growth rate, revealing that it is faster in summer than in winter, but with less canopy volume (biomass).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "campos de espárrago del norte del Perú",
+      "period": "2018–2019",
+      "interest": 3
+    },
+    {
+      "message": "En un campo de espárragos de la costa norte del Perú, las campañas iniciadas en enero acumulan unos 600 grados más de calor que las iniciadas en julio.",
+      "explanation": "Calcularon el calor acumulado durante 442 campañas. La duración de la campaña y el calor acumulado varían según el mes de inicio.",
+      "quote": "As an example, if a campaign starts in January it normally accumulates around 600 degrees more than a campaign that starts in July.",
+      "figure": {
+        "value": "600 grados",
+        "meaning": "calor acumulado entre campañas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "campos de espárrago del norte del Perú",
+      "period": "2019",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados corresponden a campos de espárrago de una zona costera y no permiten generalizar a otros cultivos o regiones. El cálculo puede perder precisión si ocurren enfermedades, plagas, eventos extremos o cambios en el manejo."
+}

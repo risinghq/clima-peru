@@ -18,54 +18,85 @@
     "url": "http://repositorio.unsch.edu.pe/handle/UNSCH/3643",
     "open_url": "http://repositorio.unsch.edu.pe/handle/UNSCH/3643"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En la cuenca del Mantaro, las tres señales coincidieron al detectar sequías durante 2015, 2016 y 2017.",
-      "explanation": "Compararon la lluvia con imágenes de la vegetación y la humedad en la cuenca entre 2015 y 2018. Esto da una señal más consistente para vigilar sequías.",
+      "message": "En la cuenca del Mantaro, las tres señales de sequía coincidieron durante 2015, 2016 y 2017.",
+      "explanation": "Se compararon la lluvia, la vegetación y la humedad en la cuenca durante esos cuatro años. La coincidencia permitió reconocer mejor los años secos en la zona.",
       "quote": "Como principal resultado de la evaluación se tiene que los tres índices coinciden en la determinación de la condición de sequías para los años 2015, 2016 y 2017.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "pasco",
+        "ayacucho",
+        "huancavelica",
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "cuenca del río Mantaro",
+      "period": "2015–2017",
+      "interest": 3
+    },
+    {
+      "message": "En 2018, la lluvia y el estado de la vegetación dieron señales distintas de sequía en la cuenca del Mantaro.",
+      "explanation": "La comparación de las tres señales encontró desacuerdo solo en 2018. Para las alertas regionales, una sola señal no bastó ese año.",
+      "quote": "Mientras que para el año 2018 se tiene que el SPI no coincide con el VCI y el NDMI en la determinación de la condición de sequía.",
       "figure": {
-        "value": "2015–2017",
-        "meaning": "Periodo de coincidencia de las tres señales"
+        "value": "2018",
+        "meaning": "Año de señales distintas"
       },
       "kind": "observado",
       "zones": [
         "valles"
       ],
       "regions": [
+        "pasco",
+        "ayacucho",
+        "huancavelica",
         "junin"
       ],
       "topics": [
-        "riesgos",
-        "tiempo"
+        "agua",
+        "riesgos"
       ],
-      "place": "cuenca del Mantaro",
-      "period": "2015–2017",
+      "place": "cuenca del río Mantaro",
+      "period": "2018",
       "interest": 3
     },
     {
-      "message": "En la cuenca del Mantaro, combinar lluvias y señales de la vegetación puede mejorar las alertas regionales de sequía.",
-      "explanation": "Evaluaron la detección usando varias señales y la compararon con una sola medida de lluvia. La combinación ofrece una mejora para los sistemas regionales de alerta.",
-      "quote": "La evaluación integrada de diversos índices demuestra cierta mejora en la detección de sequías, respecto al uso de un solo índice.",
+      "message": "En la cuenca del Mantaro, combinar señales de lluvia, vegetación y humedad mejoró algo la detección de sequías.",
+      "explanation": "La investigación evaluó juntas tres señales entre 2015 y 2018 y comparó sus resultados. La combinación ofreció una detección algo mejor que usar una sola señal.",
+      "quote": "La evaluación integrada de diversos índices demuestra cierta mejora en la detección de sequías, Respecto al uso de un solo índice.",
       "figure": null,
       "kind": "solucion",
       "zones": [
         "valles"
       ],
       "regions": [
+        "pasco",
+        "ayacucho",
+        "huancavelica",
         "junin"
       ],
       "topics": [
-        "riesgos",
-        "tiempo"
+        "agua",
+        "agricultura",
+        "riesgos"
       ],
-      "place": "cuenca del Mantaro",
-      "period": "2018",
-      "interest": 4
+      "place": "cuenca del río Mantaro",
+      "period": "2015–2018",
+      "interest": 3
     }
   ],
-  "limits": "El estudio no permite estimar cuánto duraron las sequías ni qué daños causaron. Tampoco demuestra que la combinación funcione igual en todas las regiones del Perú."
+  "limits": "El estudio solo revisó los años 2015–2018 y usó tres señales. Sus resultados no permiten generalizar la detección a todo el Perú ni a otros periodos."
 }

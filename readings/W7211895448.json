@@ -73,31 +73,86 @@
     "url": "https://doi.org/10.3390/hydrology13090237",
     "open_url": "https://doi.org/10.3390/hydrology13090237"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En los Andes del sur del Perú, la sequía del suelo puede durar más que la falta de lluvias y la vegetación responde lentamente.",
-      "explanation": "Compararon durante varios años la lluvia, la humedad del suelo, la vegetación y el calor de la superficie con datos satelitales y de análisis climático. Esto ayuda a reconocer sequías que persisten aunque cambie la lluvia reciente.",
-      "quote": "Persistent thermal anomalies and reduced vegetation activity co-evolve with soil moisture depletion, indicating that land-surface responses adjust more slowly than atmospheric forcing.",
-      "figure": null,
+      "message": "En Ayacucho, la humedad del suelo y el calor de la superficie persisten más que las variaciones mensuales de lluvia.",
+      "explanation": "Compararon datos mensuales de lluvia, humedad del suelo y temperatura superficial entre 2000 y 2025. La sequía puede mantenerse en la superficie aunque la lluvia cambie rápidamente.",
+      "quote": "Monthly precipitation anomalies and SPI-1 showed weak lag-1 dependence (ACF1 = 0.116 and 0.115, respectively), whereas soil moisture and LST retained stronger temporal dependence (ACF1 = 0.385 and 0.654).",
+      "figure": {
+        "value": "0,654",
+        "meaning": "Persistencia mensual del calor superficial"
+      },
       "kind": "observado",
       "zones": [
         "valles",
         "puna"
       ],
-      "regions": [],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "región andina semiárida de Ayacucho",
+      "period": "2000–2025",
+      "interest": 3
+    },
+    {
+      "message": "En los Andes de Ayacucho, la tierra puede seguir seca después de que la lluvia vuelva a acercarse a lo normal.",
+      "explanation": "Analizaron la relación mensual entre la lluvia y la humedad del suelo. La recuperación de la lluvia no significó una recuperación inmediata del agua almacenada en la tierra.",
+      "quote": "In the present study, soil-moisture dependence on meteorological forcing remained statistically robust for approximately 1–2 subsequent months, placing the regional response within the broad short-term memory range reported elsewhere [6,7].",
+      "figure": {
+        "value": "1–2 meses",
+        "meaning": "Persistencia de la respuesta del suelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
       "topics": [
         "agua",
-        "agricultura",
-        "riesgos"
+        "riesgos",
+        "agricultura"
       ],
-      "place": "Andes del sur del Perú",
-      "period": null,
+      "place": "región andina semiárida de Ayacucho",
+      "period": "2000–2025",
+      "interest": 4
+    },
+    {
+      "message": "En Ayacucho, la humedad del suelo guarda una relación débil con el verdor de la vegetación tres a cuatro meses después.",
+      "explanation": "Compararon mensualmente la humedad del suelo con el verdor de la vegetación entre 2000 y 2025. El vínculo más claro apareció después de varios meses, lo que ayuda a entender por qué los cambios en la vegetación pueden verse tarde.",
+      "quote": "The contemporaneous soil-moisture–NDVI association was weak (r = 0.024), whereas statistically robust positive associations emerged at lags +3 and +4 months (r = 0.178 and r = 0.177, respectively) after correction for serial dependence and multiple testing.",
+      "figure": {
+        "value": "3–4 meses",
+        "meaning": "Retraso de la respuesta de la vegetación"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "agricultura",
+        "biodiversidad",
+        "agua"
+      ],
+      "place": "región andina semiárida de Ayacucho",
+      "period": "2000–2025",
       "interest": 3
     }
   ],
-  "limits": "El estudio no indica cuánto durará cada sequía ni predice cuándo se recuperará el suelo. Tampoco demuestra que una sola variable cause los cambios observados."
+  "limits": "Los resultados son promedios de toda la zona estudiada, no describen por igual a cada comunidad o parcela de Ayacucho. El indicador integrado sirve para diagnóstico y no demuestra una causa única ni reemplaza un sistema operativo de alerta."
 }

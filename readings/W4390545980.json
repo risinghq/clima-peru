@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "W4390545980",
+    "title": "Carbon footprint and employment generation produced by ICT networks for Internet deployment: A multi-regional input-output analysis",
+    "year": 2024,
+    "kind": "article",
+    "source": "The Science of The Total Environment",
+    "authors": [
+      {
+        "name": "Guillermo San Miguel",
+        "institutions": [
+          "Universidad Politécnica de Madrid"
+        ]
+      },
+      {
+        "name": "B. Bañales",
+        "institutions": [
+          "Universidad Politécnica de Madrid"
+        ]
+      },
+      {
+        "name": "Diego Ruiz",
+        "institutions": [
+          "Universidad Politécnica de Madrid"
+        ]
+      },
+      {
+        "name": "Sergio Álvarez",
+        "institutions": [
+          "Universidad Politécnica de Madrid"
+        ]
+      },
+      {
+        "name": "Jorge Emiliano Pérez Martínez",
+        "institutions": [
+          "Universidad Politécnica de Madrid"
+        ]
+      },
+      {
+        "name": "María Teresa Arredondo",
+        "institutions": [
+          "Universidad Politécnica de Madrid"
+        ]
+      }
+    ],
+    "citations": 26,
+    "doi": "10.1016/j.scitotenv.2023.169776",
+    "url": "https://doi.org/10.1016/j.scitotenv.2023.169776",
+    "open_url": "https://www.sciencedirect.com/science/article/pii/S0048969723084061/pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En redes grandes para zonas urbanas y suburbanas del Perú, fabricar los aparatos de los usuarios genera la mayor huella de carbono.",
+      "explanation": "El análisis calculó las emisiones de redes grandes destinadas a áreas urbanas y suburbanas. Para quienes deciden cómo ampliar internet, la fabricación de los aparatos pesa más que otros componentes.",
+      "quote": "The results showed that most of the carbon emissions (289-340 kg CO2 eq./subs./yr.) and employment (7-8 jobs/subs./yr.) associated with larger ICT networks intended for urban and suburban areas was attributable to the manufacturing of end-user devices.",
+      "figure": {
+        "value": "289–340 kg de CO2 equivalente por abonado al año",
+        "meaning": "Emisiones de redes grandes"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "energia",
+        "residuos"
+      ],
+      "place": "Perú",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En redes pequeñas para zonas rurales del Perú, construir infraestructura compartida pesa más que la energía en su sostenibilidad.",
+      "explanation": "El estudio comparó redes pequeñas para áreas rurales y encontró que la infraestructura compartida, sobre todo equipos de cuarta generación, era el principal aporte. El consumo de energía tuvo un peso limitado.",
+      "quote": "The sustainability of smaller ICT networks for rural areas was dominated by the construction of shared infrastructures (mainly 4G LTE equipment), while the contribution of the energy consumed was in all cases limited.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja",
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": "Perú",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los impactos se calcularon para redes desplegadas en Perú, pero el estudio supuso que los componentes electrónicos se fabrican en China. Por eso, no permite atribuir la mayor parte de las emisiones directamente a actividades dentro del país."
+}

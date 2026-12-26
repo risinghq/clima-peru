@@ -30,38 +30,15 @@
     "url": "https://doi.org/10.3390/cli12100164",
     "open_url": "https://www.mdpi.com/2225-1154/12/10/164/pdf?version=1729066667"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En Cusco, la adaptación se relaciona más con que una medida parezca posible y conveniente que con el riesgo climático esperado.",
-      "explanation": "Una encuesta de hasta 542 personas en 2016 comparó sus acciones e intenciones con sus opiniones sobre las medidas y el cambio climático. La facilidad, las normas sociales y los costos explicaron gran parte de las diferencias, algo útil para diseñar políticas públicas.",
-      "quote": "Behavior-specific evaluations—particularly perceived feasibility (β = 0.355), descriptive norms (β = 0.267), and cost-benefit evaluations (β = 0.235)—can explain most of the variance (44% with a total R2 = 61%).",
-      "figure": {
-        "value": "44 %",
-        "meaning": "variación explicada por las evaluaciones"
-      },
-      "kind": "observado",
-      "zones": [
-        "valles"
-      ],
-      "regions": [
-        "cusco"
-      ],
-      "topics": [
-        "riesgos",
-        "sociedad"
-      ],
-      "place": "región de Cusco",
-      "period": "2016",
-      "interest": 3
-    },
-    {
-      "message": "En Cusco, la preocupación por los efectos del cambio climático se relaciona con la adaptación; vivirlos o esperarlos, mucho menos.",
-      "explanation": "La encuesta preguntó por experiencias, expectativas y preocupaciones ante consecuencias del cambio climático, además de acciones e intenciones de adaptación. Las preocupaciones se relacionaron con la adaptación, mientras que las experiencias y expectativas tuvieron poca relación.",
-      "quote": "Experiences with and expectations of CC consequences are mostly unrelated to adaptation. However, worries about such events are correlated with adaptation (r between 0.097 and 0.360).",
+      "message": "En Cusco, la confianza se relacionó más con el apoyo a proyectos comunitarios y políticas que con cambios cotidianos.",
+      "explanation": "La encuesta comparó la confianza en fuentes concretas y la confianza general con acciones privadas y públicas. La confianza en fuentes concretas tuvo una relación mayor con el apoyo a políticas que con los cambios cotidianos; la confianza general solo mostró una relación significativa con los proyectos comunitarios.",
+      "quote": "For trust, we find that, for individual behaviors (B = 0.024, for changing daily behaviors), trust in specific sources is less important, whereas its effects increase for public behaviors, such as policy support (B = 0.305), with general trust being significant only for community projects (B = 0.155).",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -75,9 +52,29 @@
         "sociedad"
       ],
       "place": "región de Cusco",
-      "period": "2016",
+      "period": "2016–2017",
+      "interest": 3
+    },
+    {
+      "message": "En Cusco, percibir un gran riesgo climático no se relacionó directamente con más acciones o planes para prepararse.",
+      "explanation": "El análisis comparó la percepción del riesgo con acciones e intenciones de adaptación, junto con otros factores. Al considerar esos factores, la percepción del riesgo no mostró una relación estadísticamente significativa con las acciones e intenciones de adaptación.",
+      "quote": "Surprisingly—and contrary to our hypothesis—neither risk perception (B = 0.016) nor perceived adaptation efficacy (B = −0.047) have any effect on adaptation.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "región de Cusco",
+      "period": "2016–2017",
       "interest": 3
     }
   ],
-  "limits": "La encuesta fue transversal y se realizó en la región de Cusco en 2016, por lo que muestra asociaciones y no permite afirmar qué causa la adaptación ni generalizar a todo el Perú."
+  "limits": "La encuesta fue transversal y se basó principalmente en respuestas de los propios participantes, por lo que no permite afirmar que una valoración cause una conducta. Algunos análisis tuvieron pocas respuestas y los autores piden replicar los resultados."
 }

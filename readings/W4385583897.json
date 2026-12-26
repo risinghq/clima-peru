@@ -59,18 +59,18 @@
     "url": "https://doi.org/10.1002/hyp.14940",
     "open_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hyp.14940"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En dos cabeceras del Vilcanota-Urubamba, los bofedales ocupaban más terreno al terminar las lluvias que al final de la época seca.",
-      "explanation": "Las imágenes de dos cabeceras muestran que la superficie de los bofedales varió entre el final de la época seca de 2020 y el final de la lluviosa de 2021.",
-      "quote": "We identified high seasonal variability in bofedal area with a total of 3.5% and 10.6% of each catchment area, respectively, at the end of the dry season (2020), which increased to 15.1% and 16.9%, respectively, at the end of the following wet season (2021).",
+      "message": "En Sibina Sallma, la proporción de bofedales detectada tras las lluvias fue más de cuatro veces la de la época seca.",
+      "explanation": "Compararon mapas de la época seca de 2020 y la lluviosa de 2021 en dos cuencas. En Sibina Sallma, la proporción detectada cambió mucho más que en Halairipampa.",
+      "quote": "Our results show a higher area fraction of bofedales in the glacier fed Halairipampa catchment, but a less pronounced seasonal variation (a wet/dry season ratio of 1.6) compared to the Sibina Sallma catchment (ratio: 4.4).",
       "figure": {
-        "value": "15,1 %",
-        "meaning": "Área al final de la época lluviosa"
+        "value": "4,4 veces",
+        "meaning": "Relación entre señal húmeda y seca"
       },
       "kind": "observado",
       "zones": [
@@ -80,20 +80,19 @@
         "cusco"
       ],
       "topics": [
-        "agua",
-        "riesgos"
+        "agua"
       ],
-      "place": "cuenca Vilcanota-Urubamba",
+      "place": "cuencas de Sibina Sallma y Halairipampa",
       "period": "2020–2021",
       "interest": 3
     },
     {
-      "message": "En cabeceras del Vilcanota-Urubamba, los bofedales aportarían cerca de tres cuartas partes del caudal durante la época seca.",
-      "explanation": "Con mediciones y mapas de los bofedales, se calculó su posible aporte al caudal durante la época seca. Su agua ayudaría a mantener el flujo cuando llueve poco.",
-      "quote": "Estimated lag times between 1 and 32 days indicate a prolonged bofedal flow contribution throughout the dry season (about 74% of total flow).",
+      "message": "En Halairipampa, el agua que sale bajo tierra de bofedales y laderas sostuvo casi tres cuartas partes del río en los meses secos.",
+      "explanation": "Usaron lluvias, niveles de agua y descarga para estimar de dónde viene el caudal. El cálculo agrupó el aporte de bofedales y laderas, clave para el agua durante la época seca.",
+      "quote": "This means that streamflow during the dry season is dominated by non-glacier subsurface flow, which constitutes 74% of the total flow during the core dry season (June–August), 57% of the total flow during the core wet season (December–March) and 59% over the entire modelling period.",
       "figure": {
         "value": "74 %",
-        "meaning": "Aporte al caudal durante la época seca"
+        "meaning": "Parte del caudal en época seca"
       },
       "kind": "observado",
       "zones": [
@@ -103,13 +102,34 @@
         "cusco"
       ],
       "topics": [
-        "agua",
-        "sociedad"
+        "agua"
       ],
-      "place": "cuenca Vilcanota-Urubamba",
-      "period": "finales de 2019–inicios de 2021",
+      "place": "cuenca de Halairipampa",
+      "period": "2019–2021",
       "interest": 4
+    },
+    {
+      "message": "En las cabeceras del Vilcanota, el agua permaneció bajo distintos bofedales entre uno y 30 días, según estimaciones.",
+      "explanation": "Midieron los niveles de agua en cuatro bofedales y los compararon con la lluvia. La respuesta lenta o rápida muestra que no todos almacenan y entregan agua de la misma manera.",
+      "quote": "The large differences in the residence time of these unit hydrographs (1–30 days) suggest a strong heterogeneity in subsurface storage and release behaviour between bofedales, which we attribute to hydrological connectivity and upslope contributing area.",
+      "figure": {
+        "value": "1–30 días",
+        "meaning": "Tiempo de permanencia del agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": "cabeceras del Vilcanota-Urubamba",
+      "period": "2019–2021",
+      "interest": 3
     }
   ],
-  "limits": "El estudio se centra en dos cabeceras de la cuenca Vilcanota-Urubamba y no permite generalizar sus cifras a todos los bofedales del Perú. La contribución al caudal fue estimada con un modelo conceptual, no medida directamente en toda la cuenca."
+  "limits": "El estudio cubrió una sola época seca y una lluviosa, por lo que no permite afirmar que el patrón se repita todos los años. El modelo no separa cuánto del flujo subterráneo proviene de los bofedales y cuánto de las laderas."
 }

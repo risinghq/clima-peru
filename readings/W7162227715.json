@@ -1,0 +1,51 @@
+{
+  "study": {
+    "id": "W7162227715",
+    "title": "Segmentation Model for Identifying Roads Driving Deforestation in the Peruvian Amazon Using Satellite Imagery",
+    "year": 2026,
+    "kind": "dissertation",
+    "source": "Repositorio Académico UPC (Universidad Peruana de Ciencias Aplicadas)",
+    "authors": [
+      {
+        "name": "Mesias Raul Panduro Chavez",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/10757/689449",
+    "open_url": "https://hdl.handle.net/10757/689449"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la Amazonía peruana, las imágenes permitieron encontrar tramos de camino que no figuraban en el registro oficial.",
+      "explanation": "El modelo comparó sus predicciones con las máscaras oficiales y también señaló segmentos visibles que allí no aparecían. Esto podría complementar la vigilancia ambiental y actualizar los mapas de caminos.",
+      "quote": "el modelo puede predecir segmentos de camino que no se encuentran mapeado en la máscara real.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "san-martin",
+        "ucayali",
+        "madre-de-dios"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "Amazonía peruana",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El trabajo no demuestra que cada camino detectado cause deforestación. La cantidad reducida de imágenes y los errores en las etiquetas limitan la precisión y no permiten asegurar que el modelo funcione igual en toda la Amazonía."
+}

@@ -48,10 +48,58 @@
     "url": "https://doi.org/10.3390/urbansci8030090",
     "open_url": "https://www.mdpi.com/2413-8851/8/3/90/pdf?version=1721373748"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": "El estudio propone medidas, pero no demuestra cuánto reducirían los deslizamientos en la práctica. Tampoco presenta resultados de una intervención ya ejecutada."
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Huaraz, las lluvias se concentran de enero a marzo y elevan el riesgo de huaicos en las laderas.",
+      "explanation": "El análisis climático revisó el patrón anual de lluvias y encontró el máximo en febrero. Ese periodo concentra la mayor presión sobre suelos y quebradas.",
+      "quote": "Rainfall is most intense and frequent from January to March, reaching its maximum in February with 143 mm.",
+      "figure": {
+        "value": "143 mm",
+        "meaning": "lluvia máxima de febrero"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Huaraz",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En el área estudiada de Huaraz, ocho de cada diez viviendas tienen vulnerabilidad muy alta ante desastres naturales.",
+      "explanation": "El análisis de vulnerabilidad clasificó las viviendas del área estudiada. La cifra revela una exposición habitacional especialmente grave ante huaicos e inundaciones.",
+      "quote": "The vulnerability analysis of the study area reveals that 81% of homes have very high vulnerability, 8% have high vulnerability and 11% have medium vulnerability",
+      "figure": {
+        "value": "81 %",
+        "meaning": "viviendas con vulnerabilidad muy alta"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "ciudades",
+        "sociedad"
+      ],
+      "place": "Huaraz",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio propone medidas, pero no las prueba en campo ni mide cuánto reducirían el riesgo. Su aplicación depende de la aceptación vecinal, el apoyo del gobierno y recursos técnicos."
 }

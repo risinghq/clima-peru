@@ -1,0 +1,76 @@
+{
+  "study": {
+    "id": "W7148369446",
+    "title": "Temperature Gradients on the Coast of Peru: Characteristics and Impacts",
+    "year": 2026,
+    "kind": "article",
+    "source": "Coasts",
+    "authors": [
+      {
+        "name": "Mark R. Jury",
+        "institutions": [
+          "University of Zululand",
+          "University of Puerto Rico-Mayaguez"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/coasts6020014",
+    "url": "https://doi.org/10.3390/coasts6020014",
+    "open_url": "https://doi.org/10.3390/coasts6020014"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Trujillo, la temperatura sube unos 5 grados en cada 10 kilómetros desde la playa hacia las llanuras interiores.",
+      "explanation": "Se compararon mediciones y datos satelitales de 2001 a 2024 a lo largo de una franja entre el mar y los Andes. La diferencia separa claramente el clima de la costa del de las zonas pobladas tierra adentro.",
+      "quote": "Statistical outcomes found a 5 ◦C/10 km increase from the cool beachfront to the warm plains below the Andes.",
+      "figure": {
+        "value": "5 °C/10 km",
+        "meaning": "Aumento de temperatura hacia el interior"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades"
+      ],
+      "place": "Trujillo y sus llanuras costeras",
+      "period": "2001–2024",
+      "interest": 4
+    },
+    {
+      "message": "En Trujillo, la temperatura máxima de la costa varía más entre años en invierno y la neblina dificulta los pronósticos.",
+      "explanation": "Se compararon temperaturas y nubosidad entre 2001 y 2024, y se revisaron episodios de niebla. La temperatura máxima de la costa varía más entre años en invierno, y los cambios en la entrada de neblina pueden provocar errores en los pronósticos.",
+      "quote": "This affects the inter-annual range of maximum temperature at the coast (79.0 W), which is greatest in winter (3 ◦C) and thus prone to forecast errors caused by the variable penetration of marine fog-stratus.",
+      "figure": {
+        "value": "3 °C",
+        "meaning": "Variación invernal de la temperatura máxima"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades"
+      ],
+      "place": "Trujillo",
+      "period": "2001–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio se concentra en la zona de Trujillo y no permite afirmar que los mismos cambios ocurran igual en toda la costa del Perú. La interpretación futura supone que las tendencias observadas continuarán."
+}

@@ -1,0 +1,108 @@
+{
+  "study": {
+    "id": "W4390611909",
+    "title": "High-resolution climate projection dataset based on CMIP6 for Peru and Ecuador: BASD-CMIP6-PE",
+    "year": 2024,
+    "kind": "data-paper",
+    "source": "Scientific Data",
+    "authors": [
+      {
+        "name": "Carlos Antonio Fernández-Palomino",
+        "institutions": [
+          "University of Potsdam",
+          "Leibniz Association",
+          "Potsdam Institute for Climate Impact Research"
+        ]
+      },
+      {
+        "name": "Fred Fokko Hattermann",
+        "institutions": [
+          "Leibniz Association",
+          "Potsdam Institute for Climate Impact Research"
+        ]
+      },
+      {
+        "name": "Valentina Krysanova",
+        "institutions": [
+          "Leibniz Association",
+          "Potsdam Institute for Climate Impact Research"
+        ]
+      },
+      {
+        "name": "Fiorella Vega-Jácome",
+        "institutions": [
+          "University of Potsdam"
+        ]
+      },
+      {
+        "name": "Christoph Menz",
+        "institutions": [
+          "Leibniz Association",
+          "Potsdam Institute for Climate Impact Research"
+        ]
+      },
+      {
+        "name": "Stephanie Gleixner",
+        "institutions": [
+          "Leibniz Association",
+          "Potsdam Institute for Climate Impact Research"
+        ]
+      },
+      {
+        "name": "Axel Bronstert",
+        "institutions": [
+          "University of Potsdam"
+        ]
+      }
+    ],
+    "citations": 38,
+    "doi": "10.1038/s41597-023-02863-z",
+    "url": "https://doi.org/10.1038/s41597-023-02863-z",
+    "open_url": "https://www.nature.com/articles/s41597-023-02863-z.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Si las emisiones siguen altas, la temperatura media del Perú podría subir 4,4 °C hacia fines de siglo.",
+      "explanation": "Compararon diez modelos para 2065–2095 con el periodo 1985–2015 bajo distintos escenarios de emisiones. El aumento sería mayor si continúa el uso intenso de combustibles fósiles.",
+      "quote": "For Peru, these values are 1.4 °C (SSP1-2.6), 3.6 °C (SSP3-7.0), and 4.4 °C (SSP5-8.5).",
+      "figure": {
+        "value": "4,4 °C",
+        "meaning": "Aumento de la temperatura media"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "2065–2095",
+      "interest": 5
+    },
+    {
+      "message": "Hacia fines de siglo, las lluvias del Perú podrían cambiar hasta 3% a escala nacional, con variaciones dentro del país.",
+      "explanation": "El análisis comparó las lluvias proyectadas al final del siglo con el periodo 1985–2015. El cambio varía dentro del país y entre escenarios, por lo que no sería igual en todas las zonas.",
+      "quote": "Projected multimodel median changes in precipitation can range up to 8% in Ecuador and 3% in Peru, with variations within these countries.",
+      "figure": {
+        "value": "3 %",
+        "meaning": "Cambio máximo proyectado de lluvias"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Perú",
+      "period": "2065–2095",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones no indican exactamente qué ocurrirá en cada localidad ni predicen un año específico. La evaluación hidrológica se hizo durante el periodo usado para ajustar el método, por lo que podría ser demasiado optimista."
+}

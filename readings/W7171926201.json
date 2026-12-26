@@ -1,0 +1,113 @@
+{
+  "study": {
+    "id": "W7171926201",
+    "title": "Dinámicas hidrológicas del río Chancay, Perú (1914–2024): tendencias, cambio estructural y gestión hídrica",
+    "year": 2026,
+    "kind": "article",
+    "source": "Ingeniería del agua",
+    "authors": [
+      {
+        "name": "José Wilson Gómez Cumpa",
+        "institutions": [
+          "Universidad Nacional Pedro Ruiz Gallo"
+        ]
+      },
+      {
+        "name": "José L. Urbina-Baigorria",
+        "institutions": [
+          "Universidad Nacional Pedro Ruiz Gallo"
+        ]
+      },
+      {
+        "name": "Eleazar Rufasto",
+        "institutions": [
+          "Universidad Nacional Pedro Ruiz Gallo"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.4995/ia.25983",
+    "url": "https://doi.org/10.4995/ia.25983",
+    "open_url": "https://polipapers.upv.es/index.php/IA/article/download/25983/18637"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "El río Chancay cambió de régimen en 1968, antes de los túneles, lo que apunta a una influencia climática independiente.",
+      "explanation": "Se analizaron caudales diarios de 1914 a 2024 y se ubicó el cambio en 1968. Esto indica que la infraestructura no explica por sí sola la transformación del río.",
+      "quote": "El punto de cambio en 1968 (Pettitt) antecede a los hitos de infraestructura. Esto sugiere que los forzantes climáticos han operado de forma independiente y acumulativa sobre el régimen hidrológico",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "cajamarca",
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cuenca del río Chancay-Lambayeque",
+      "period": "1914–2024",
+      "interest": 3
+    },
+    {
+      "message": "En 2017, el río Chancay llegó a 161,08 metros cúbicos por segundo y superó el caudal estimado para una crecida de 50 años.",
+      "explanation": "La serie histórica registró ese máximo en marzo de 2017 y lo comparó con una estimación estadística de crecidas. El resultado apunta a que el sistema está expuesto a caudales mayores que los previstos en sus diseños originales.",
+      "quote": "El evento de 2017 (El Niño Costero) registró 161.08 m³/s en marzo, el valor más alto del registro instrumental. Superó incluso el límite superior del intervalo de confianza al 90 % para el período de retorno de 50 años estimado por el ajuste GEV.",
+      "figure": {
+        "value": "161,08 m³/s",
+        "meaning": "Caudal máximo registrado en 2017"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": "río Chancay-Lambayeque",
+      "period": "2017",
+      "interest": 4
+    },
+    {
+      "message": "El túnel Chotano hizo más parejo el caudal del río Chancay, pero no evitó que los fenómenos de El Niño provocaran crecidas extremas.",
+      "explanation": "Al comparar los periodos de registro, la variación del caudal bajó de 120,22 % a 87,50 % tras la regulación. Aun así, las crecidas asociadas a El Niño siguieron superando la capacidad de diseño.",
+      "quote": "El sistema Tinajones redujo el coeficiente de variación del caudal (de 120.22% a 87.50% con el Túnel Chotano), validando la hipótesis. Sin embargo, los eventos ENSO extremos continuaron desbordando la capacidad de diseño",
+      "figure": {
+        "value": "87,50 %",
+        "meaning": "Variación del caudal tras el túnel"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "cuenca del río Chancay-Lambayeque",
+      "period": "1959–1982",
+      "interest": 4
+    }
+  ],
+  "limits": "Las brechas del siglo XX fueron reconstruidas y dejan incertidumbre, sobre todo en los extremos antiguos. El análisis usa una sola estación de aforo y no separa las subcuencas ni las tomas intermedias."
+}

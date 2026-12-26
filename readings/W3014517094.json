@@ -1,0 +1,115 @@
+{
+  "study": {
+    "id": "W3014517094",
+    "title": "Maximum and minimum air temperature lapse rates in the Andean region of Ecuador and Peru",
+    "year": 2020,
+    "kind": "article",
+    "source": "International Journal of Climatology",
+    "authors": [
+      {
+        "name": "F. Navarro‐Serrano",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Universidad de Zaragoza",
+          "Instituto Pirenaico de Ecología"
+        ]
+      },
+      {
+        "name": "Juan Ignacio López‐Moreno",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Instituto Pirenaico de Ecología"
+        ]
+      },
+      {
+        "name": "Fernando Domínguez‐Castro",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Universidad de Zaragoza",
+          "Fundacion Agencia Aragonesa para la Investigacion y el Desarrollo",
+          "Instituto Pirenaico de Ecología"
+        ]
+      },
+      {
+        "name": "Esteban Alonso‐González",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Instituto Pirenaico de Ecología"
+        ]
+      },
+      {
+        "name": "César Azorín-Molina",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Centre d'Investigacions sobre Desertificació",
+          "University of Gothenburg"
+        ]
+      },
+      {
+        "name": "Ahmed El Kenawy",
+        "institutions": [
+          "Mansoura University",
+          "Sultan Qaboos University"
+        ]
+      },
+      {
+        "name": "Sergio Martín Vicente-Serrano",
+        "institutions": [
+          "Consejo Superior de Investigaciones Científicas",
+          "Instituto Pirenaico de Ecología"
+        ]
+      }
+    ],
+    "citations": 30,
+    "doi": "10.1002/joc.6574",
+    "url": "https://doi.org/10.1002/joc.6574",
+    "open_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/joc.6574"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En los Andes peruanos, la caída de la temperatura con la altura cambia según la estación y la zona.",
+      "explanation": "Calcularon esta relación con datos de 115 estaciones meteorológicas entre 1994 y 2011. Usar un solo valor para toda la región puede dar cálculos equivocados.",
+      "quote": "Results show that LRs have large spatiotemporal variability, since references values of LR max range from −3.57 (South, dry season) to −4.77 (North, wet season), and LR min range from −3.78 (North, dry season) to −4.93°C·km −1 (South, dry season), in function of season and subregion.",
+      "figure": {
+        "value": "−4,93 °C por kilómetro",
+        "meaning": "mayor caída de temperatura registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Andes peruanos",
+      "period": "1994–2011",
+      "interest": 2
+    },
+    {
+      "message": "En una zona de los Andes del Perú, El Niño y La Niña se asocian con cambios en cómo baja la temperatura con la altura.",
+      "explanation": "Compararon las variaciones de esta relación durante distintas fases del fenómeno entre 1994 y 2011. La asociación fue importante en la zona sur estudiada, por lo que los cálculos de temperatura allí pueden variar según el año.",
+      "quote": "Results indicate that the ENSO phases contribute significantly to the variability of southern subregion LRs.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "tiempo"
+      ],
+      "place": "Andes peruanos del sur",
+      "period": "1994–2011",
+      "interest": 2
+    }
+  ],
+  "limits": "El análisis cubre 115 estaciones y el periodo 1994–2011; no permite afirmar que estos cambios sean iguales en todos los Andes ni fuera de ese periodo."
+}

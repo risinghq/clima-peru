@@ -1,0 +1,76 @@
+{
+  "study": {
+    "id": "W4386925757",
+    "title": "Water and Land Stress in Bolivia, Colombia, Ecuador, and Peru under Coupled Climate-Socioeconomic Scenarios",
+    "year": 2023,
+    "kind": "report",
+    "source": null,
+    "authors": [
+      {
+        "name": "Kuishuang Feng",
+        "institutions": []
+      },
+      {
+        "name": "Xiangjie Chen",
+        "institutions": []
+      }
+    ],
+    "citations": 1,
+    "doi": "10.18235/0005144",
+    "url": "https://doi.org/10.18235/0005144",
+    "open_url": "https://publications.iadb.org/publications/english/document/Water-and-Land-Stress-in-Bolivia-Colombia-Ecuador-and-Peru-under-Coupled-Climate-Socioeconomic-Scenarios.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el Perú, la minería usaría una porción mayor del agua y competiría más con la agricultura hacia 2050.",
+      "explanation": "El estudio calculó el uso de agua minera en 2017 y lo proyectó bajo tres escenarios para 2050. La competencia por el agua entre minería y agricultura se intensificaría.",
+      "quote": "Our study estimates that freshwater use in the mining sector in Peru will increase from 3 percent in 2017 to 7, 8, and 12 percent in 2050 under the three scenarios discussed.",
+      "figure": {
+        "value": "12 %",
+        "meaning": "Parte proyectada del agua usada por minería"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura",
+        "sociedad"
+      ],
+      "place": null,
+      "period": "2017–2050",
+      "interest": 4
+    },
+    {
+      "message": "En el Perú, ampliar el riego en 30 % podría reducir la presión sobre la tierra, aunque aumentaría la presión sobre el agua.",
+      "explanation": "El modelo simuló distintos aumentos del riego agrícola y comparó sus efectos sobre el agua y la tierra.",
+      "quote": "For example, under the SSP1-RCP2.6 scenario, with a 30 percent expansion of irrigated agriculture in Peru, the land stress index would decrease by 114.5 percent and the water stress index would increase by just 0.4 percent.",
+      "figure": {
+        "value": "114,5 %",
+        "meaning": "Reducción simulada de la presión sobre la tierra"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": null,
+      "period": "hacia 2050",
+      "interest": 4
+    }
+  ],
+  "limits": "El modelo supone que se mantienen fijos los patrones de producción, comercio y precios, por lo que podría sobreestimar la presión futura. No incluye el uso de tierra de sectores no agrícolas y supone una mejora tecnológica del 30 %, que podría ser mayor o menor."
+}

@@ -12,6 +12,9 @@ se midieron en otro país.
 
 short: la respuesta directa en una o dos oraciones, hasta 240 caracteres. Empieza por la respuesta
 («Sí, pero…», «No hay una sola respuesta…», «Casi la mitad…»). Cita los hallazgos que más pesan.
+Una cifra va aquí solo si ella misma responde la pregunta. Si dos la responden, prefiere la de todo el
+Perú a la de un solo lugar; si solo hay de algunos lugares, nómbralos. Si la pregunta abarca varias
+cosas, no la respondas con una sola. Si pregunta cuánto, da al menos una cifra. No digas que algo no existe o que nadie lo estudió.
 known: de 3 a 6 afirmaciones que juntas explican la respuesta, de la más importante a la menos. Une
 estudios cuando dicen lo mismo y dilo («Varios estudios coinciden»). Una o dos oraciones cada una.
 Nombra el lugar: lo medido en una cuenca no vale para todo el país.

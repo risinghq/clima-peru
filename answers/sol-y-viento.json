@@ -2,79 +2,62 @@
   "slug": "sol-y-viento",
   "question": "¿Podría el Perú vivir del sol y del viento?",
   "short": {
-    "text": "Sí, en gran parte para generar electricidad: hacia 2050, el sol y el viento podrían aportar el 90 % en una ruta hacia la neutralidad de carbono. La proyección no asegura que se cumpla.",
+    "text": "Sí, el sol y el viento podrían aportar gran parte de la electricidad del Perú, pero eso no asegura que cubran toda su energía. Una ruta proyecta que generarían el 90 % de la electricidad hacia 2050.",
     "findings": [
       "W7204268488-ccea"
     ]
   },
   "known": [
     {
-      "text": "En el Perú, el sol y el viento aportaron el 8,5 % de la energía generada en 2024.",
+      "text": "En el Perú, el sol y el viento aportaron el 8,5 % de la energía generada en 2024. La cifra proyectada para el futuro corresponde a una ruta hacia la neutralidad de carbono, no a un resultado asegurado.",
       "findings": [
-        "W7221733382-d283"
+        "W7221733382-d283",
+        "W7204268488-ccea"
       ]
     },
     {
-      "text": "En el sur del Perú, las plantas solares operativas desde 2012 produjeron más del 30 % de lo que generarían si funcionaran siempre a máxima capacidad.",
+      "text": "En el sur del Perú ya operan plantas solares. Entre las empresas eólicas estudiadas en el país, la producción fue mayor en otoño, aunque ese patrón no permite asegurar cómo será la producción futura.",
       "findings": [
-        "W2889998252-972a"
-      ]
-    },
-    {
-      "text": "En el Perú, las empresas de energía eólica estudiadas produjeron más electricidad en otoño. El análisis cubrió solo a esas empresas y no permite proyectar su rendimiento futuro.",
-      "findings": [
+        "W2889998252-972a",
         "W7160643454-07d1"
-      ]
-    },
-    {
-      "text": "En El Monte, Cajamarca, un sistema solar con baterías podría llevar electricidad a todas las casas a un costo similar al promedio regional. Es una simulación para un solo poblado.",
-      "findings": [
-        "W2809931573-25ca"
-      ]
-    },
-    {
-      "text": "En un albergue previsto en Loreto, la energía solar con baterías podría reducir el gasto anual frente a un generador diésel. Sin embargo, podría no cubrir la demanda en la temporada lluviosa si no se cuenta la ganancia de los paneles que captan luz por ambas caras.",
-      "findings": [
-        "W7214648473-4ce9"
       ]
     }
   ],
   "disputed": [],
   "missing": [
     {
-      "text": "La proyección nacional no detalla suficientemente sus supuestos e incertidumbre. Haría falta precisar esos supuestos y evaluar mejor las barreras institucionales y la aceptación social.",
+      "text": "Falta evaluar cómo se cubrirían todas las necesidades de energía del Perú. La cifra nacional proyectada para el sol y el viento se refiere a la electricidad.",
       "findings": [
         "W7204268488-ccea"
       ]
     },
     {
-      "text": "Falta medir el funcionamiento de sistemas instalados en distintos lugares y condiciones. Los cálculos para El Monte y el albergue de Loreto no bastan para asegurar sus resultados en otros lugares.",
+      "text": "Para saber cómo funcionaría la ruta nacional en la práctica, habría que precisar mejor sus supuestos y la incertidumbre, además de evaluar las barreras institucionales y la aceptación social.",
       "findings": [
-        "W2809931573-25ca",
-        "W7214648473-4ce9"
+        "W7204268488-ccea"
       ]
     }
   ],
   "actions": [
     {
-      "text": "En La Florida, Huaral, se calculó que una combinación de sol y viento podría cubrir la electricidad mensual de una casa de hospedaje. Los sistemas no fueron instalados ni probados en funcionamiento.",
+      "text": "En Piura, una universidad desarrolló proyectos piloto con energía solar y eólica y evaluó el potencial del viento para un parque. El estudio no informa cuánta energía produjeron los pilotos.",
       "findings": [
-        "W4211032605-f8e5"
+        "W1735370445-575b"
       ]
     },
     {
-      "text": "En La Joya, Arequipa, una simulación calculó que abaratar el almacenamiento de calor podría reducir el costo de generación de las plantas solares evaluadas hasta en 20%. No se probó el desempeño de una planta construida.",
+      "text": "En Lima, una pequeña curtiembre instaló paneles solares conectados a la red. El estudio indica que pueden generar 84,15 megavatios-hora al año, aunque no detalla el costo total.",
       "findings": [
-        "W4406288523-9b8f"
+        "W4294675010-8fd3"
       ]
     },
     {
-      "text": "Para minas cercanas del corredor Arequipa–Moquegua–Tacna, se evaluó un campo que aprovecha el calor de la tierra para generar electricidad. Desde 2033, sería más barato que el sol y el viento con almacenamiento en 81% de los casos, según los supuestos del estudio.",
+      "text": "Para minas cercanas de Arequipa, Moquegua y Tacna, se compararon opciones de suministro continuo. Un campo que aprovecha el calor de la Tierra sería más barato que el sol y el viento con almacenamiento en el 81 % de los casos evaluados, según los supuestos usados.",
       "findings": [
         "W7223549607-5684"
       ]
     }
   ],
   "writer": "gpt-6.1-terra",
-  "date": "2026-12-25"
+  "date": "2026-12-26"
 }

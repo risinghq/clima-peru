@@ -36,18 +36,18 @@
     "url": "https://doi.org/10.3390/hydrology12050117",
     "open_url": "https://doi.org/10.3390/hydrology12050117"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En la cuenca del río Cunas, las zonas que podrían inundarse crecerían 55,35 % por el cambio climático.",
-      "explanation": "Se simularon lluvias y crecidas futuras en la cuenca del río Cunas, en Junín, y se compararon las áreas inundables. Esto señala una mayor exposición para las comunidades de los valles andinos.",
-      "quote": "The results indicate a considerable increase in peak flows and flood-prone areas due to climate change. A 3.32% increase in peak flow, a 55.35% expansion in flood-prone areas, and a 34.12% rise in flood depth are observed.",
+      "message": "En el río Cunas, la zona inundable crecería más de un tercio con el cambio climático.",
+      "explanation": "El modelo comparó una inundación extrema de 139 años con y sin lluvias proyectadas. La crecida alcanzaría zonas hoy menos expuestas y complicaría la planificación en Chupaca.",
+      "quote": "The peak discharge rose to 210.90 m3/s, representing a 3.32% increase, while the flood-prone area expanded to 1,066,850 m2, a 35.63% increase.",
       "figure": {
-        "value": "55,35 %",
-        "meaning": "Aumento de las zonas inundables"
+        "value": "35,63 %",
+        "meaning": "Aumento del área inundable"
       },
       "kind": "proyectado",
       "zones": [
@@ -60,10 +60,57 @@
         "riesgos",
         "agua"
       ],
-      "place": "cuenca del río Cunas",
-      "period": null,
+      "place": "río Cunas, provincia de Chupaca",
+      "period": "2023–2100",
       "interest": 4
+    },
+    {
+      "message": "En La Perla y Yauyos, una inundación futura pondría en riesgo unas 462 viviendas y 147 parcelas agrícolas.",
+      "explanation": "La simulación ubicó las viviendas y parcelas dentro del área que quedaría bajo el agua en el escenario climático. El impacto alcanzaría hogares, cultivos y caminos de acceso a Chupaca.",
+      "quote": "The simulation identified approximately 462 households at risk, of which 105 households were classified as directly highly vulnerable and 357 as less vulnerable, primarily in Centro Poblado La Perla and Barrio Yauyos, located in the province of Chupaca. Additionally, 147 agricultural plots along both banks of the Cunas River would be impacted.",
+      "figure": {
+        "value": "462 viviendas",
+        "meaning": "Viviendas en riesgo de inundación"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "Centro Poblado La Perla y Barrio Yauyos, Chupaca",
+      "period": "hacia 2100",
+      "interest": 4
+    },
+    {
+      "message": "En un tramo crítico del Cunas, el agua llegaría a casi cinco metros sobre la ribera en el escenario climático.",
+      "explanation": "El modelo comparó la altura del agua en la sección crítica 5100.2 bajo condiciones actuales y futuras. Una mayor profundidad elevaría el peligro para las zonas cercanas al río.",
+      "quote": "Figure 12b, under the influence of climate change and with the same riverbank elevation (3236.72 masl), shows that flooding reached 3241.50 masl, corresponding to a water level rise of 4.78 m.",
+      "figure": {
+        "value": "4,78 m",
+        "meaning": "Altura proyectada del agua"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "sección crítica 5100.2 del río Cunas",
+      "period": "hacia 2100",
+      "interest": 3
     }
   ],
-  "limits": "El estudio no indica en qué año ocurrirían estos cambios ni cuántas personas o viviendas serían afectadas. Sus resultados dependen de simulaciones y no prueban por sí solos que las inundaciones ocurrirán exactamente así."
+  "limits": "El escenario usa una trayectoria de emisiones altas y no representa todos los futuros posibles. El modelo mantiene fijo el uso del suelo y no incorpora cambios del cauce, obstrucciones temporales ni todos los flujos laterales de la planicie."
 }

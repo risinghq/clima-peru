@@ -30,52 +30,82 @@
     "url": "https://doi.org/10.3390/su13052677",
     "open_url": "https://www.mdpi.com/2071-1050/13/5/2677/pdf?version=1615450607"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En los Andes peruanos, ocho de cada diez personas dijeron haber vivido eventos de tiempo extremo.",
-      "explanation": "Una encuesta cara a cara a 1 316 personas preguntó por sus experiencias con eventos extremos. Esto muestra que esos eventos forman parte de la percepción cotidiana de la población.",
-      "quote": "more respondents had personally experienced extreme weather events (80%)",
+      "message": "En Cusco, más de un tercio de los encuestados señaló la escasez de agua entre las principales amenazas futuras para el país.",
+      "explanation": "Entrevistaron a 1 316 personas y 37,2 % mencionó espontáneamente la escasez de agua como una de las principales amenazas futuras. Para las autoridades, el agua aparece como una preocupación importante de la población.",
+      "quote": "Not only did more than one-third (37.2%) of the sample spontaneously mention water scarcity as one of the most important future threats to their country, but many respondents had already personally experienced negative consequences arising from either water scarcity, droughts, or flooding.",
       "figure": {
-        "value": "80 %",
-        "meaning": "personas que vivieron eventos extremos"
+        "value": "37,2 %",
+        "meaning": "Mencionó la escasez de agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "sociedad"
+      ],
+      "place": "región del Cusco",
+      "period": "2016–2017",
+      "interest": 4
+    },
+    {
+      "message": "En Cusco, ocho de cada diez encuestados que respondieron esta pregunta vivieron un evento relacionado con el clima en los cinco años previos.",
+      "explanation": "La encuesta preguntó por sequías, lluvias destructivas, inundaciones, deslizamientos y nuevas plagas. La experiencia directa vuelve más cercana la necesidad de prepararse para estos impactos.",
+      "quote": "About 8 in 10 (79.8%; n = 277) of those asked about personal experiences with single climate-related events with potentially catastrophic effects (n = 347) had experienced at least 1 such event in the last 5 years.",
+      "figure": {
+        "value": "79,8 %",
+        "meaning": "Vivió al menos un evento extremo"
       },
       "kind": "observado",
       "zones": [
         "valles",
         "puna"
       ],
-      "regions": [],
+      "regions": [
+        "cusco"
+      ],
       "topics": [
         "riesgos",
-        "sociedad"
+        "tiempo"
       ],
-      "place": "Andes peruanos",
-      "period": null,
+      "place": "región del Cusco",
+      "period": "2011–2016",
       "interest": 4
     },
     {
-      "message": "En los Andes peruanos, las personas encuestadas de zonas rurales o con menos ingresos o estudios tendían a ver el cambio climático como más cercano y dañino.",
-      "explanation": "La encuesta comparó las respuestas según residencia, ingresos y nivel educativo. Las personas de grupos más vulnerables tendían a percibir el cambio climático como más grave y próximo.",
-      "quote": "more vulnerable groups (e.g., rural, low income and education levels) tended to perceive climate change as more consequential, closer, and as a more natural (vs. anthropogenic) phenomenon than those from less vulnerable groups.",
-      "figure": null,
+      "message": "En los Andes del Cusco, más de la mitad de los encuestados espera que el retroceso de los glaciares continúe sin freno.",
+      "explanation": "La encuesta preguntó cómo cambiarían los glaciares y otros aspectos del ambiente. Las respuestas muestran una expectativa pesimista sobre el futuro de los glaciares.",
+      "quote": "The largest expected change concerned glacial retreat, with about half of the respondents (52.9%) strongly expecting glacial retreat to continue unabated (i.e., the lowest answer option; Table 7).",
+      "figure": {
+        "value": "52,9 %",
+        "meaning": "Espera que continúe el retroceso glaciar"
+      },
       "kind": "observado",
       "zones": [
-        "valles",
+        "nieve",
         "puna"
       ],
-      "regions": [],
-      "topics": [
-        "sociedad",
-        "riesgos"
+      "regions": [
+        "cusco"
       ],
-      "place": "Andes peruanos",
-      "period": null,
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "Andes de la región del Cusco",
+      "period": "hacia el futuro",
       "interest": 3
     }
   ],
-  "limits": "Las respuestas reflejan percepciones y experiencias declaradas, no miden por sí mismas los cambios reales del clima. Tampoco permiten saber qué medidas de adaptación funcionan mejor."
+  "limits": "Los resultados no se pueden extender a todo el Perú: la muestra se concentró en cinco localidades de Cusco y estuvo sesgada hacia personas jóvenes y con más educación. El estudio tampoco comparó sistemáticamente las percepciones con registros instrumentales del clima."
 }

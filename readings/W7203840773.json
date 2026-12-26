@@ -72,18 +72,18 @@
     "url": "https://doi.org/10.3390/earth7040139",
     "open_url": "https://doi.org/10.3390/earth7040139"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En seis concesiones mineras de la cuenca del Inambari, el carbono estimado en los árboles varió de casi 59 a 118 toneladas por hectárea.",
-      "explanation": "Las diferencias en el carbono estimado de los árboles pueden ayudar a decidir dónde priorizar la restauración y la vigilancia ambiental.",
+      "message": "En el Inambari, Edmilot I conserva casi el doble de carbono en sus árboles que Yesica, una diferencia clave para priorizar la restauración.",
+      "explanation": "El equipo calculó el carbono de los árboles medidos en seis concesiones de Madre de Dios. Edmilot I presentó la mayor reserva estimada y Yesica la menor.",
       "quote": "Edmilot I showed the highest basal area per hectare, total biomass, and total tree carbon, reaching 118.34 Mg C ha−1, while Yesica recorded the lowest total tree carbon, with 58.54 Mg C ha−1.",
       "figure": {
-        "value": "118,34 toneladas de carbono por hectárea",
-        "meaning": "carbono total de los árboles"
+        "value": "118,34 Mg de carbono por hectárea",
+        "meaning": "Carbono total estimado en Edmilot I"
       },
       "kind": "observado",
       "zones": [
@@ -93,12 +93,13 @@
         "madre-de-dios"
       ],
       "topics": [
-        "bosques"
+        "bosques",
+        "riesgos"
       ],
-      "place": "cuenca del río Inambari",
+      "place": "concesiones Edmilot I y Yesica",
       "period": null,
       "interest": 3
     }
   ],
-  "limits": "El cálculo incluyó solo árboles con diámetro de al menos 10 centímetros y usó proporciones base para estimar raíces y carbono. No permite estimar el carbono de toda la vegetación ni atribuir las diferencias a una causa específica."
+  "limits": "El estudio describe una situación actual y no muestra cómo se recuperan los bosques con el tiempo. No permite comparar con un bosque primario ni medir todo el carbono perdido por la minería."
 }

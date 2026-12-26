@@ -24,18 +24,18 @@
     "url": "https://doi.org/10.3390/su182010500",
     "open_url": "https://doi.org/10.3390/su182010500"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En Villa María del Triunfo, el 96% de las horas podría aprovecharse el diseño del edificio para mantener una temperatura cómoda.",
-      "explanation": "El clima local ofrece potencial para usar recursos como la orientación y la acumulación de calor, pero el diseño de la escuela solo responde parcialmente a esas condiciones.",
-      "quote": "The results show a mild, very humid climate with no cooling demand, in which 96.2% of the hours have the potential to be addressed through passive strategies and the dominant challenge is to capture heat and manage humidity.",
+      "message": "En Villa María del Triunfo, casi todas las horas podrían atenderse con estrategias pasivas, sin enfriar el edificio.",
+      "explanation": "Se analizaron 8 760 horas del clima local entre 2005 y 2023. Esto indica que el diseño debe priorizar soluciones pasivas y no equipos de enfriamiento.",
+      "quote": "Overall, 96.2% of the hours have the potential to be addressed through passive strategies, so the challenge is not to dissipate heat, which is absent, but to capture and conserve it.",
       "figure": {
         "value": "96,2 %",
-        "meaning": "Horas con potencial de soluciones pasivas"
+        "meaning": "Horas atendibles con estrategias pasivas"
       },
       "kind": "observado",
       "zones": [
@@ -54,10 +54,13 @@
       "interest": 3
     },
     {
-      "message": "El diseño de la escuela en Villa María del Triunfo busca botar calor que el clima local no exige.",
-      "explanation": "Se revisaron las decisiones del proyecto frente a las condiciones climáticas del lugar. El edificio está bien orientado y acumula calor, pero también incluye medidas pensadas para disiparlo sin necesidad.",
-      "quote": "The design responds only partially, since it is well-resolved in orientation and thermal mass yet incorporates strategies conceived to dissipate nonexistent heat.",
-      "figure": null,
+      "message": "En el edificio proyectado, regar los muros verdes podría empeorar la humedad de las aulas en Villa María del Triunfo.",
+      "explanation": "El análisis comparó los muros verdes regados con la humedad del lugar. Como el ambiente ya es muy húmedo, esa estrategia podría añadir humedad sin aportar enfriamiento útil.",
+      "quote": "their possible risk is to add humidity to an environment that already exceeds 80% relative humidity during 72.6% of the hours.",
+      "figure": {
+        "value": "72,6 %",
+        "meaning": "Horas con humedad relativa mayor a 80%"
+      },
       "kind": "solucion",
       "zones": [
         "costa"
@@ -66,13 +69,14 @@
         "lima"
       ],
       "topics": [
-        "energia",
-        "ciudades"
+        "salud",
+        "ciudades",
+        "agua"
       ],
       "place": "Villa María del Triunfo",
-      "period": "2026",
+      "period": "2005–2023",
       "interest": 3
     }
   ],
-  "limits": "Las recomendaciones se basan en un solo caso y solo son indicativas para climas costeros desérticos parecidos. El análisis se hizo en la etapa de diseño, antes de construir el edificio."
+  "limits": "El estudio revisa la coherencia del diseño con el clima, pero no simula el consumo de energía ni demuestra el rendimiento de las recomendaciones. Se basa en un solo edificio y en datos climáticos de reanálisis, no en mediciones tomadas en el lugar."
 }

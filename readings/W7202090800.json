@@ -36,18 +36,18 @@
     "url": "https://doi.org/10.3390/f17080946",
     "open_url": "https://doi.org/10.3390/f17080946"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En la franja estudiada del bosque de Zárate hay 919,4 toneladas de carbono sobre el suelo; una especie de árbol aporta casi tres cuartas partes.",
-      "explanation": "Midieron 27 parcelas entre 3 034 y 3 200 metros de altura y calcularon el carbono de los árboles. Esto muestra el valor local de conservar este bosque andino. La especie que más aporta es Escallonia resinosa.",
-      "quote": "Total aboveground carbon stock for the altitudinal belt in the study area was 919.4 Mg C (18.6 Mg C ha−1), equivalent to 3374.2 Mg CO2, with Escallonia resinosa accounting for approximately 71% of the estimated stock.",
+      "message": "En 49 hectáreas del bosque de Zárate, dos especies guardan unas 919 toneladas de carbono sobre el suelo, sobre todo en el chachacomo.",
+      "explanation": "Los investigadores midieron 27 parcelas entre 2023 y 2024 y calcularon el carbono de dos especies. La cifra es una estimación y el carbono no está distribuido de manera uniforme en la zona estudiada.",
+      "quote": "Overall, 919.4 Mg C (95% CI 534–1305) constitutes the carbon stock in the 49.36-ha belt analyzed, equivalent to the 3374.2 Mg CO2 stored in the aboveground biomass, 71% of which was contributed by E. resinosa",
       "figure": {
-        "value": "919,4 Mg de carbono",
-        "meaning": "Carbono almacenado sobre el suelo"
+        "value": "919,4 megagramos de carbono",
+        "meaning": "Carbono almacenado en la franja estudiada"
       },
       "kind": "observado",
       "zones": [
@@ -58,16 +58,16 @@
       ],
       "topics": [
         "bosques",
-        "agricultura"
+        "sociedad"
       ],
       "place": "Bosque de Zárate",
-      "period": null,
+      "period": "2023–2024",
       "interest": 3
     },
     {
-      "message": "Entre 1985 y 2025, el bosque de Zárate mantuvo su cobertura en la franja evaluada.",
-      "explanation": "Compararon imágenes satelitales de varias décadas y observaron que la cobertura forestal persistió entre 3 034 y 3 200 metros. El resultado identifica una zona que ha conservado su presencia forestal durante décadas.",
-      "quote": "Multi-decadal satellite observations indicated persistent forest cover within the evaluated belt",
+      "message": "En el bosque de Zárate, el balance entre árboles y arbustos fue mayormente estable durante cuatro décadas, pese a variaciones ligadas al clima.",
+      "explanation": "Compararon imágenes satelitales tomadas entre 1985 y 2025 y revisaron la estructura del bosque entre 2018 y 2025. La señal apunta a cambios temporales, no a una pérdida continua del bosque.",
+      "quote": "Taken together, these patterns indicate climate-driven, reversible fluctuations in canopy conditions rather than a directional loss of forest cover.",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -77,12 +77,34 @@
         "lima"
       ],
       "topics": [
-        "bosques"
+        "bosques",
+        "tiempo"
+      ],
+      "place": "Bosque de Zárate",
+      "period": "1985–2025",
+      "interest": 3
+    },
+    {
+      "message": "En el Bosque de Zárate, conservar los parches que quedan sería más importante que plantar árboles como única medida.",
+      "explanation": "Las imágenes muestran que el dosel se ha mantenido estable y el estudio plantea priorizar la integridad del bosque existente. Así se protegerían el carbono acumulado, el hábitat y otros servicios del ecosistema.",
+      "quote": "Based on the long-term evidence of structural canopy persistence reported here, we suggest that articulated conservation efforts focus on preserving the integrity of the existing forest patches rather than planting new trees as the sole conservation objective.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad",
+        "sociedad"
       ],
       "place": "Bosque de Zárate",
       "period": "1985–2025",
       "interest": 3
     }
   ],
-  "limits": "La cantidad almacenada no demuestra cuánto carbono captura el bosque cada año ni crea por sí sola créditos de carbono. Harían falta estudios específicos sobre captura de carbono para medir su capacidad de mitigación."
+  "limits": "El estudio no calcula cuánto carbono captura el bosque cada año ni demuestra que su stock pueda venderse como créditos. Las estimaciones de carbono tienen más incertidumbre de la reportada porque no incorporaron todos los errores posibles."
 }

@@ -18,10 +18,10 @@
     "url": "https://doi.org/10.3390/su18136557",
     "open_url": "https://doi.org/10.3390/su18136557"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
       "message": "Entre 2005 y 2023, la temperatura del Perú subió de forma sostenida, a un ritmo promedio de 0,18 grados por década.",
@@ -43,9 +43,9 @@
       "interest": 4
     },
     {
-      "message": "La Amazonía peruana perdió 1,9 millones de hectáreas de bosque durante el periodo analizado.",
-      "explanation": "La pérdida de bosques amazónicos ocurrió durante el periodo analizado, entre 2005 y 2023, junto con cambios del clima y vulnerabilidad social.",
-      "quote": "In addition, a loss of 1.9 million hectares of Amazon forest was identified, alongside high levels of socioeconomic vulnerability in Andean and Amazon regions",
+      "message": "La Amazonía perdió 1,9 millones de hectáreas de bosque entre 2005 y 2022, con más emisiones y menos servicios naturales.",
+      "explanation": "El estudio comparó la cobertura vegetal amazónica entre 2005 y 2022. La pérdida debilita servicios como la regulación del agua y aumenta las emisiones.",
+      "quote": "The analysis of vegetation cover indicates a net loss of approximately 1.9 million hectares of Amazon forest between 2005 and 2022, equivalent to 2.8% of the national total [32].",
       "figure": {
         "value": "1,9 millones de hectáreas",
         "meaning": "Bosque amazónico perdido"
@@ -60,29 +60,54 @@
         "riesgos"
       ],
       "place": "Amazonía peruana",
-      "period": "2005–2023",
+      "period": "2005–2022",
       "interest": 4
     },
     {
-      "message": "En las regiones andinas y amazónicas, la pobreza y la dependencia agrícola dejan menos margen para enfrentar el cambio climático.",
-      "explanation": "La evaluación relacionó la vulnerabilidad con pobreza, dependencia de la agricultura y poco acceso a servicios. Estas condiciones limitan la capacidad de adaptación de las comunidades.",
-      "quote": "alongside high levels of socioeconomic vulnerability in Andean and Amazon regions, where poverty, agricultural dependence, and limited access to services reduce adaptive capacity.",
-      "figure": null,
+      "message": "La sierra sur y la sierra central están entre las zonas más vulnerables al clima por su pobreza, dependencia agrícola y menor acceso a agua segura.",
+      "explanation": "Se compararon pobreza rural, dependencia de la agricultura, acceso al agua y educación en las regiones del país durante 2023. La sierra sur y la sierra central quedaron entre las zonas de mayor vulnerabilidad, lo que limita su capacidad de respuesta.",
+      "quote": "The Andean and Amazon regions show the highest levels of vulnerability, especially the Southern Highlands and the Central Highlands, where rural poverty exceeds 45%, and dependence on agriculture is greater than 70%.",
+      "figure": {
+        "value": "70 %",
+        "meaning": "Dependencia de la agricultura"
+      },
       "kind": "observado",
       "zones": [
-        "valles",
-        "selva-baja"
+        "valles"
       ],
       "regions": [],
       "topics": [
         "sociedad",
         "agricultura",
+        "agua"
+      ],
+      "place": "sierra sur",
+      "period": "2023",
+      "interest": 4
+    },
+    {
+      "message": "En proyectos piloto de Cusco, Áncash y San Martín, restaurar ecosistemas con participación local mejoró el acceso al agua y redujo el riesgo de erosión.",
+      "explanation": "Se revisaron experiencias aplicadas entre 2019 y 2023 en esas tres regiones. Los resultados sugieren beneficios locales para la disponibilidad de agua y la reducción del riesgo de erosión cuando la comunidad participa.",
+      "quote": "Pilot projects in Cusco, Áncash, and San Martín demonstrated increases in water availability and a reduction in erosion risks [17,19,58].",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [
+        "cusco",
+        "ancash",
+        "san-martin"
+      ],
+      "topics": [
+        "agua",
         "riesgos"
       ],
-      "place": "Regiones andinas y amazónicas del Perú",
-      "period": "2005–2023",
+      "place": "Cusco, Áncash y San Martín",
+      "period": "2019–2023",
       "interest": 3
     }
   ],
-  "limits": "El estudio identifica relaciones entre cambios ambientales y desigualdades sociales, pero no demuestra que una de ellas cause directamente a la otra. Tampoco cuantifica cuánto reducirían la vulnerabilidad las estrategias propuestas."
+  "limits": "El diseño descriptivo no prueba que el cambio climático haya causado cada impacto ni que las soluciones funcionen igual en todo el país. Parte de los datos de 2020–2023 fue estimada y no se midió la eficacia de las soluciones a largo plazo."
 }

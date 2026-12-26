@@ -1,0 +1,103 @@
+{
+  "study": {
+    "id": "W4313248689",
+    "title": "Análisis de serie de tiempo de patrones estacionales en defunciones por neumonía en el Perú, periodo 2003-2017",
+    "year": 2022,
+    "kind": "article",
+    "source": "Anales de la Facultad de Medicina",
+    "authors": [
+      {
+        "name": "Carlos Sánchez",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas",
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      },
+      {
+        "name": "Cristina Dávila",
+        "institutions": []
+      },
+      {
+        "name": "Wil Laura",
+        "institutions": [
+          "University of Liverpool"
+        ]
+      },
+      {
+        "name": "Ciro Peregrino Maguiña Vargas",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.15381/anales.v83i4.23713",
+    "url": "https://doi.org/10.15381/anales.v83i4.23713",
+    "open_url": "https://revistasinvestigacion.unmsm.edu.pe/index.php/anales/article/download/23713/18952"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Tarma, Arequipa y Cusco, las muertes por neumonía tienden a aumentar cuando baja la temperatura mínima.",
+      "explanation": "Se compararon muertes mensuales y temperaturas mínimas entre 2003 y 2017 en esas ciudades. La relación señala meses más fríos con mayor mortalidad.",
+      "quote": "En Tarma, Arequipa y Cusco la temperatura mínima tiene una correlación negativa con las defunciones por neumonía en todas las edades y al menos uno de los grupos de riesgo.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin",
+        "arequipa",
+        "cusco"
+      ],
+      "topics": [
+        "salud",
+        "tiempo"
+      ],
+      "place": "Tarma, Arequipa y Cusco",
+      "period": "2003–2017",
+      "interest": 4
+    },
+    {
+      "message": "En Iquitos, las muertes por neumonía en menores de cinco años tienden a aumentar cuando sube la temperatura mínima.",
+      "explanation": "Se compararon muertes mensuales y temperatura mínima entre 2003 y 2017. La relación identifica un patrón distinto para los niños pequeños de Iquitos.",
+      "quote": "En Iquitos la temperatura mínima tiene una correlación positiva con las defunciones en menores de 5 años.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "salud",
+        "tiempo"
+      ],
+      "place": "Iquitos",
+      "period": "2003–2017",
+      "interest": 4
+    },
+    {
+      "message": "En siete ciudades del Perú, las muertes por neumonía sugieren un patrón de norte a sur durante el año y el clima, uno de sur a norte.",
+      "explanation": "Se comparó la distribución anual de las muertes con la variación espacial del clima en siete ciudades. El análisis sugiere que ambos patrones siguen direcciones opuestas durante el año.",
+      "quote": "La distribución durante el año de las muertes por neumonía sugiere una secuencia norte-sur, mientras que el análisis espaciotemporal del clima sugiere un patrón que va de sur-norte.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "salud",
+        "tiempo"
+      ],
+      "place": "Siete ciudades del Perú",
+      "period": "2003–2017",
+      "interest": 3
+    }
+  ],
+  "limits": "El diseño observacional no permite afirmar que la temperatura cause las muertes. El estudio analiza siete ciudades y la mayoría de los registros no identifica el organismo causante."
+}

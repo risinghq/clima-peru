@@ -18,10 +18,102 @@
     "url": "https://hdl.handle.net/20.500.12748/667",
     "open_url": "https://hdl.handle.net/20.500.12748/667"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": "El texto solo resume temas y actividades del informe; no entrega cifras, lugares concretos ni resultados propios verificables."
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "El glaciar Huillca, en Áncash, retrocedió más de 18 metros en un año.",
+      "explanation": "INAIGEM midió el glaciar entre octubre de 2021 y setiembre de 2022. La pérdida de hielo reduce una reserva de agua y puede cambiar los riesgos aguas abajo.",
+      "quote": "El retroceso de la lengua glaciar Huillca tiene un promedio de -18,41 metros para este periodo",
+      "figure": {
+        "value": "-18,41 metros",
+        "meaning": "Retroceso de la lengua glaciar"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "glaciar Huillca, cuenca del río Santa",
+      "period": "octubre 2021–setiembre 2022",
+      "interest": 3
+    },
+    {
+      "message": "Cuatro evaluaciones ubicaron a 16 105 personas expuestas a aluviones en Puno, Cusco, Apurímac y Junín.",
+      "explanation": "El informe reunió evaluaciones de peligro y riesgo en cuatro zonas de montaña. La cifra señala dónde deben concentrarse la prevención y la preparación.",
+      "quote": "Como resultado de estos estudios, se identificó que 16 105 personas, en total, están expuestas al peligro de aluvión",
+      "figure": {
+        "value": "16 105 personas",
+        "meaning": "Personas expuestas a aluviones"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno",
+        "cusco",
+        "apurimac",
+        "junin"
+      ],
+      "topics": [
+        "riesgos",
+        "glaciares"
+      ],
+      "place": "Puno, Cusco, Apurímac y Junín",
+      "period": "2022",
+      "interest": 4
+    },
+    {
+      "message": "En varias cuencas de Áncash, el drenaje ácido está dañando el agua y los ecosistemas acuáticos.",
+      "explanation": "Se analizaron aguas de varias cuencas y se hallaron metales pesados que en algunos casos superaron los límites permitidos. Esto afecta el agua disponible y la vida acuática.",
+      "quote": "las cuales presentaron concentraciones significativas de metales pesados y que en algunos casos exceden los límites permitidos por los estándares de calidad ambiental, lo cual evidencia que el DAR está contribuyendo a la acidificación de los cuerpos de agua en las zonas de estudio, lo que afecta tanto la calidad del agua como los ecosistemas acuáticos.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "biodiversidad"
+      ],
+      "place": "Cordillera Blanca, Áncash",
+      "period": "2021–2022",
+      "interest": 4
+    },
+    {
+      "message": "En la Cordillera Blanca, los glaciares cercanos a ciudades acumularon más hollín, que contribuye a derretir el hielo.",
+      "explanation": "Las mediciones de 2016 a 2019 compararon el hollín en los glaciares Yanapaccha y Shallap. El hallazgo vincula la contaminación cercana a ciudades con una mayor fusión del hielo.",
+      "quote": "los glaciares cercanos a las ciudades presentan mayor concentración de carbono negro, el cual a su vez contribuye a su derretimiento con mayor intensidad.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "ciudades"
+      ],
+      "place": "glaciares Yanapaccha y Shallap, Cordillera Blanca",
+      "period": "2016–2019",
+      "interest": 4
+    }
+  ],
+  "limits": "Las evaluaciones de aluviones describen escenarios posibles y no predicen cuándo ocurrirá un desastre. El retroceso de Huillca corresponde a un solo glaciar y no permite calcular la pérdida de todos los glaciares del Perú."
 }

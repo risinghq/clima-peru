@@ -1,0 +1,116 @@
+{
+  "study": {
+    "id": "W7224134705",
+    "title": "Irrigation priority, late hedging and an undocumented minimum-flow rule: twelve years of gauged allocation at Poechos, Chira basin, Peru",
+    "year": 2026,
+    "kind": "article",
+    "source": "International Journal of River Basin Management",
+    "authors": [
+      {
+        "name": "Juan Carlos Breña Aliaga",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Joel Cruz Machacuay",
+        "institutions": [
+          "Universidad Privada del Norte"
+        ]
+      },
+      {
+        "name": "Jorge Luis Breña-Ore",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      },
+      {
+        "name": "Diego Alonzo Tacusi Cuadros",
+        "institutions": [
+          "Servicio Nacional de Meteorología e Hidrología del Perú"
+        ]
+      }
+    ],
+    "citations": 2,
+    "doi": "10.1080/15715124.2026.2742502",
+    "url": "https://doi.org/10.1080/15715124.2026.2742502",
+    "open_url": "https://doi.org/10.1080/15715124.2026.2742502"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Poechos, los canales reciben prioridad cuando escasea el agua: se quedan con 80% de la descarga y el río con 12,5%.",
+      "explanation": "Se midieron durante 12,6 años las entradas y salidas diarias del reservorio. Esto revela una prioridad para el riego que no aparece formalmente en la norma.",
+      "quote": "Under low flow, irrigation canals receive 80% of the release and the river 12.5%; from high to low flow, they lose 39%, and the river 81%.",
+      "figure": {
+        "value": "80 %",
+        "meaning": "Parte de la descarga para los canales"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "reservorio Poechos, cuenca del río Chira",
+      "period": "12,6 años",
+      "interest": 4
+    },
+    {
+      "message": "En Poechos, el río quedó seco 70 días de 2024 mientras los canales recibían tres veces el agua necesaria para mantener su caudal de referencia.",
+      "explanation": "El registro comparó el caudal del río con las entregas a los canales y detectó 70 días sin agua en 2024. La asignación no aseguró el caudal de referencia cuando el agua escaseó.",
+      "quote": "In 2024, the river was dry on 70 days while canals received three times the volume the setpoint required.",
+      "figure": {
+        "value": "70 días",
+        "meaning": "Días con el río seco en 2024"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "reservorio Poechos, cuenca del río Chira",
+      "period": "2024",
+      "interest": 4
+    },
+    {
+      "message": "En Poechos, la regulación redujo en 87% el caudal que el río iguala o supera la mitad del tiempo y elevó los días sin agua de ninguno a 92.",
+      "explanation": "El estudio comparó el régimen natural del río con el observado después de la regulación. El cambio elimina buena parte del agua durante la época seca y aumenta el riesgo para el ecosistema fluvial.",
+      "quote": "Regulation removes the dry half of the regime: median flow falls 87% and zero-flow days rise from 0 to 92.",
+      "figure": {
+        "value": "87 %",
+        "meaning": "Caída del caudal mediano"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "biodiversidad",
+        "riesgos"
+      ],
+      "place": "cuenca del río Chira",
+      "period": "12,6 años",
+      "interest": 4
+    }
+  ],
+  "limits": "La relación con El Niño es una hipótesis preliminar basada en solo 12 veranos y no demuestra una causa. El registro describe Poechos y no permite generalizar sus reglas a todos los reservorios del Perú."
+}

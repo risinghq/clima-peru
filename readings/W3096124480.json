@@ -1,0 +1,56 @@
+{
+  "study": {
+    "id": "W3096124480",
+    "title": "Near-real time aboveground carbon emissions in Peru",
+    "year": 2020,
+    "kind": "article",
+    "source": "PLoS ONE",
+    "authors": [
+      {
+        "name": "Ovidiu Csillik",
+        "institutions": [
+          "Arizona State University"
+        ]
+      },
+      {
+        "name": "Gregory P. Asner",
+        "institutions": [
+          "Arizona State University"
+        ]
+      }
+    ],
+    "citations": 20,
+    "doi": "10.1371/journal.pone.0241418",
+    "url": "https://doi.org/10.1371/journal.pone.0241418",
+    "open_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241418&type=printable"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Perú, las zonas de amortiguamiento perdieron mucho más carbono que los parques y reservas que rodean.",
+      "explanation": "El análisis comparó las pérdidas anuales dentro de áreas protegidas y en sus zonas de amortiguamiento. La diferencia señala pérdidas de carbono especialmente altas alrededor de las áreas protegidas.",
+      "quote": "Different levels of protection and the wide range of enforcement levels were reflected in annual ACE, which were low for national parks and reserves (0.23 and 0.15 Tg C respectively), but very high for their buffer areas, with 4.77 Tg C.",
+      "figure": {
+        "value": "4,77 teragramos de carbono",
+        "meaning": "Pérdida anual en zonas de amortiguamiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "Zonas de amortiguamiento de áreas protegidas del Perú",
+      "period": "2017–2018",
+      "interest": 4
+    }
+  ],
+  "limits": "Las cifras trimestrales y mensuales podrían estar sobreestimadas porque se usaron máscaras anuales de pérdida forestal. El método detecta perturbaciones naturales y humanas, pero no las separa bien."
+}

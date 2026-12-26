@@ -44,10 +44,53 @@
     "url": "https://doi.org/10.3390/rs17091544",
     "open_url": "https://doi.org/10.3390/rs17091544"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": "El texto no informa qué zonas resultaron más vulnerables ni presenta cifras o resultados concretos de la evaluación."
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En El Mirador de Lambayeque, la mayor vulnerabilidad climática está en el interior de la plataforma principal y la cima de la pirámide.",
+      "explanation": "Analizaron un modelo de superficie del complejo y combinaron señales de lluvia, viento y radiación solar. Esas dos zonas concentran la exposición que requiere mayor protección.",
+      "quote": "The total vulnerability map (Figure 8d) reveals that the EMLAC areas most exposed to climatic factors are the top of the truncated pyramid and the inner sectors of the main platform.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "riesgos",
+        "tiempo",
+        "sociedad"
+      ],
+      "place": "complejo arqueológico El Mirador de Lambayeque",
+      "period": "2020–2025",
+      "interest": 3
+    },
+    {
+      "message": "En El Mirador de Lambayeque, las lluvias fuertes podrían erosionar canales y dejar agua estancada en la plataforma principal.",
+      "explanation": "El análisis del relieve ubicó canales donde se concentra el escurrimiento y depresiones cerradas donde el agua puede quedarse. Esto señala puntos sensibles cuando ocurren lluvias intensas asociadas al fenómeno de El Niño.",
+      "quote": "In the case of relevant rain events, e.g., those related to ENSO events, such incisions will be subjected to erosion (Figure 4b,d) because of water flow, while the closed depressions within the platform will be subjected to water stagnation and, depending on the local permeability, the infiltration of the sub-soil (Figure 4c).",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "plataforma principal del complejo arqueológico El Mirador de Lambayeque",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no predice la intensidad de futuras lluvias o eventos de El Niño porque faltan series climáticas largas. Tampoco demuestra cuánto reducirían el daño las cubiertas u otras medidas, pues su eficacia a largo plazo aún no fue evaluada."
 }

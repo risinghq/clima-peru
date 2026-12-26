@@ -42,14 +42,14 @@
     "url": "https://doi.org/10.3390/f17080894",
     "open_url": "https://www.mdpi.com/1999-4907/17/8/894/pdf?version=1785414238"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "Con emisiones altas, el hábitat más favorable para la queñua en el sur del Perú podría pasar de 30 965 a 374 hectáreas hacia fin de siglo.",
-      "explanation": "Se modeló el hábitat de la queñua para tres periodos futuros bajo un escenario de emisiones altas. Esto señala una fuerte reducción del espacio favorable para este bosque altoandino.",
+      "message": "En Arequipa, Moquegua y Tacna, el hábitat más favorable para la queñua podría casi desaparecer hacia 2100 bajo emisiones altas.",
+      "explanation": "El modelo comparó tres escenarios climáticos entre 2011 y 2100. Esto advierte una fuerte reducción del espacio donde la especie tendría mejores condiciones.",
       "quote": "Under the SSP3-7.0 scenario, the most suitable areas decreased from 30,965 ha during 2011–2040 to 374 ha during 2071–2100, indicating a progressive contraction of favorable habitat.",
       "figure": {
         "value": "374 ha",
@@ -59,33 +59,72 @@
       "zones": [
         "puna"
       ],
-      "regions": [],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
       "topics": [
         "bosques",
-        "biodiversidad"
+        "biodiversidad",
+        "riesgos"
       ],
-      "place": "bosques altoandinos de Polylepis rugulosa en el sur del Perú",
+      "place": "bosques altoandinos del sur del Perú",
       "period": "2011–2100",
       "interest": 4
     },
     {
-      "message": "Para la queñua del sur del Perú, se propone conservar áreas estables, restaurar las que podrían perderse y proteger y vigilar las potencialmente nuevas.",
-      "explanation": "El estudio clasificó el futuro hábitat según si permanece, se pierde o aparece en nuevos lugares. Esa clasificación ordena distintas prioridades para cuidar y recuperar estos bosques.",
-      "quote": "Finally, based on the projected habitat trajectories of P. rugulosa, three strategic management typologies were defined: conservation in stable areas, restoration in areas experiencing habitat loss, and preventive conservation and monitoring in areas with future establishment potential.",
-      "figure": null,
-      "kind": "solucion",
+      "message": "Con emisiones intermedias a altas, el sur andino perdería más hábitat de queñua del que ganaría hacia fines de siglo.",
+      "explanation": "El modelo calculó pérdidas, ganancias y áreas estables bajo distintos escenarios climáticos. La pérdida neta indica una contracción general del hábitat.",
+      "quote": "When evaluating the compensation offered, 67,915 ha was estimated as habitat gain, mostly by altitudinal expansion; the ecosystem registers a net deficit of −86,171 ha.",
+      "figure": {
+        "value": "−86 171 ha",
+        "meaning": "Pérdida neta de hábitat"
+      },
+      "kind": "proyectado",
       "zones": [
         "puna"
       ],
-      "regions": [],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
       "topics": [
         "bosques",
-        "biodiversidad"
+        "biodiversidad",
+        "riesgos"
       ],
-      "place": "bosques altoandinos de Polylepis rugulosa en el sur del Perú",
+      "place": "sur del Perú",
+      "period": "2011–2100",
+      "interest": 4
+    },
+    {
+      "message": "En los Andes del sur, el hábitat estable de la queñua se concentraría entre 4 000 y 4 500 metros de altura.",
+      "explanation": "El estudio relacionó las áreas estables proyectadas con sus condiciones de altura y terreno. Esto ubica los refugios climáticos en zonas cada vez más elevadas.",
+      "quote": "Consequently, the stable habitat shifts to higher altitudes, showing its highest-density range between 4000 and 4500 m a.s.l.",
+      "figure": {
+        "value": "4 000–4 500 m",
+        "meaning": "Altitud del hábitat estable"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad",
+        "agua"
+      ],
+      "place": "bosques altoandinos del sur del Perú",
       "period": "2011–2100",
       "interest": 3
     }
   ],
-  "limits": "Son proyecciones del hábitat potencial, no mediciones de pérdidas futuras ya ocurridas. El texto no demuestra que las acciones propuestas funcionen ni estima sus costos."
+  "limits": "El modelo estima condiciones favorables, no garantiza que la queñua esté presente o pueda establecerse allí. No incluyó el uso del suelo, el pastoreo, los incendios ni la dispersión de semillas, y usó un solo modelo climático."
 }

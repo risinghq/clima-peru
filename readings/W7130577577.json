@@ -1,0 +1,108 @@
+{
+  "study": {
+    "id": "W7130577577",
+    "title": "Modeling vegetation carbon stock and soil greenhouse gas emission dynamics in undrained degraded peat swamp forests of Indonesia and Peru",
+    "year": 2026,
+    "kind": "article",
+    "source": "The Science of The Total Environment",
+    "authors": [
+      {
+        "name": "Erin Swails",
+        "institutions": [
+          "Center for International Forestry Research"
+        ]
+      },
+      {
+        "name": "Kristell Anaïk Hergoualc'h",
+        "institutions": [
+          "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+          "Ecologie fonctionnelle & biogéochimie des sols & des agro-systèmes",
+          "Center for International Forestry Research"
+        ]
+      },
+      {
+        "name": "Jia Jun Deng",
+        "institutions": [
+          "University of New Hampshire"
+        ]
+      },
+      {
+        "name": "Steve E. Frolking",
+        "institutions": [
+          "University of New Hampshire"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.1016/j.scitotenv.2026.181536",
+    "url": "https://doi.org/10.1016/j.scitotenv.2026.181536",
+    "open_url": "https://www.sciencedirect.com/science/article/pii/S0048969726001968/pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Tras una tala o corte de palmeras, la vegetación de las turberas peruanas tardaría 80 años en recuperar su carbono.",
+      "explanation": "El modelo simuló tala selectiva y corte de palmeras en bosques pantanosos de turba del Perú. La recuperación del carbono forestal sería lenta tras la perturbación.",
+      "quote": "Vegetation carbon stocks recovered 40 years after modeled disturbance in Indonesia, and 80 years post-disturbance in Peru.",
+      "figure": {
+        "value": "80 años",
+        "meaning": "Tiempo para recuperar el carbono vegetal"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques"
+      ],
+      "place": "bosques pantanosos de turba del Perú",
+      "period": "hasta 80 años después de la perturbación",
+      "interest": 4
+    },
+    {
+      "message": "En las turberas peruanas, la degradación elevaría 121% las emisiones de dióxido de carbono durante la primera década.",
+      "explanation": "El modelo comparó turberas degradadas y conservadas después de una perturbación en el Perú. El aumento volvería a niveles previos durante la segunda década.",
+      "quote": "Simulated degradation increased the peat onsite CO2 EF during the first decade post-disturbance by 557% and 121% in Indonesia and Peru, respectively, with recovery by the second decade post-disturbance at both locations.",
+      "figure": {
+        "value": "121 %",
+        "meaning": "Aumento de emisiones de dióxido de carbono"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques"
+      ],
+      "place": "turberas no drenadas del Perú",
+      "period": "primera y segunda década después de la perturbación",
+      "interest": 3
+    },
+    {
+      "message": "En las turberas peruanas, la degradación elevaría 323% las emisiones de óxido nitroso y el aumento duraría cuatro décadas.",
+      "explanation": "El modelo calculó las emisiones del suelo después de una perturbación en turberas peruanas. El incremento persistiría durante mucho más tiempo que el del dióxido de carbono.",
+      "quote": "Degradation also induced an increase in soil N2O emissions in Indonesia (344%) and Peru (323%), with elevations persisting for four decades.",
+      "figure": {
+        "value": "323 %",
+        "meaning": "Aumento de emisiones de óxido nitroso"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques"
+      ],
+      "place": "turberas no drenadas del Perú",
+      "period": "hasta cuatro décadas después de la perturbación",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio presenta simulaciones, no mediciones directas en cada turbera peruana. No permite saber si estos tiempos y aumentos ocurrirán igual en todos los lugares."
+}

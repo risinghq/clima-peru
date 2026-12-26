@@ -30,26 +30,26 @@
     "url": "https://doi.org/10.3390/jmse8020090",
     "open_url": "https://www.mdpi.com/2077-1312/8/2/90/pdf?version=1580645228"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En la bahía del Callao, la gran descarga de sedimentos del Rímac coincidió con un avance de la orilla de cerca de un kilómetro en 2017.",
-      "explanation": "Se compararon imágenes satelitales de 1985 a 2019 y los cambios de la orilla durante los grandes fenómenos de El Niño. Las olas redistribuyeron el sedimento del Rímac y la costa avanzó también en zonas situadas hasta 7 kilómetros al norte de la desembocadura.",
-      "quote": "During this event, in the district of Lima, the Rimac River discharged a huge amount of sediment into the Callao Bay, and the shoreline accreted approximately 1 km, demonstrating the significant effects that an EN can have on coastal zones.",
+      "message": "Los grandes Niños de 1982–1983, 1997–1998 y 2017 formaron un delta de casi dos kilómetros en la bahía del Callao.",
+      "explanation": "Compararon imágenes satelitales de la bahía entre 1985 y 2019. Los eventos extraordinarios cambiaron mucho más la costa que los Niños menores.",
+      "quote": "The major shoreline variations occurred during the extraordinary EN events of 1982–1983, 1997–1998, and 2017. In all three cases a significant delta, 1700–1800 m long and 750–950 m wide, formed at the mouth of the Rimac River.",
       "figure": {
-        "value": "1 km",
-        "meaning": "avance aproximado de la orilla"
+        "value": "1700–1800 m",
+        "meaning": "Largo del delta formado"
       },
       "kind": "observado",
       "zones": [
-        "costa"
+        "costa",
+        "mar"
       ],
       "regions": [
-        "callao",
-        "lima"
+        "callao"
       ],
       "topics": [
         "el-nino",
@@ -59,7 +59,28 @@
       "place": "bahía del Callao, desembocadura del río Rímac",
       "period": "1985–2019",
       "interest": 4
+    },
+    {
+      "message": "En Callao, los Niños de 1986–1987 y 1995 no formaron un delta en la desembocadura del Rímac.",
+      "explanation": "Compararon imágenes de años con Niños extraordinarios, moderados y débiles. Las diferencias en las lluvias podrían explicar por qué los eventos extraordinarios cambiaron más la costa.",
+      "quote": "Neither the ENs of 1986–1987 nor 1995 caused a delta formation at the mouth of the Rimac River (Figure 10).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "callao"
+      ],
+      "topics": [
+        "el-nino",
+        "agua"
+      ],
+      "place": "desembocadura del río Rímac, bahía del Callao",
+      "period": "1986–1995",
+      "interest": 3
     }
   ],
-  "limits": "El estudio se concentra en la bahía del Callao y no permite afirmar que el mismo cambio ocurra en todas las costas del Perú. Tampoco cuantifica cuánto durará el avance de la orilla."
+  "limits": "Las imágenes registran también cambios causados por olas, mareas y subida del mar, por lo que no todo cambio puede atribuirse al Niño. El Niño de 1982–1983 no fue analizado directamente por falta de imágenes satelitales."
 }

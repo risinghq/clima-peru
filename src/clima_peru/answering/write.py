@@ -23,7 +23,7 @@ EFFORT = "medium"
 
 WRITERS = 6
 # The question and each thing it looks for bring this many findings.
-FINDINGS_PER_SEARCH = 18
+FINDINGS_PER_SEARCH = 30
 
 Search = Callable[[str, int], Sequence[FindingRecord]]
 

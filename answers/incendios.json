@@ -2,15 +2,16 @@
   "slug": "incendios",
   "question": "¿Por qué hay más incendios forestales?",
   "short": {
-    "text": "No hay una sola respuesta: las sequías coinciden con más incendios en algunas zonas, pero no se ha demostrado que los causen por sí solas.",
+    "text": "No hay una sola causa confirmada. En los Andes y la Amazonía, varios años secos coincidieron con más incendios o mayor daño, pero esa coincidencia no demuestra por sí sola qué los causó.",
     "findings": [
       "W3205206607-177d",
+      "W2145327161-3eb9",
       "W3136182649-cbe3"
     ]
   },
   "known": [
     {
-      "text": "Varios estudios coinciden en la relación entre sequía e incendios. En los Andes peruanos, los incendios subieron entre 100 % y 400 % en 2005, 2010 y 2016, años de sequía; en Chachapoyas, varios episodios secos coincidieron con años de más incendios.",
+      "text": "Varios estudios coinciden en relacionar los años secos con más incendios. En los Andes peruanos aumentaron entre 100% y 400% en 2005, 2010 y 2016; en Chachapoyas también coincidieron episodios secos con años de más incendios.",
       "findings": [
         "W3205206607-177d",
         "W3136182649-cbe3"
@@ -23,40 +24,53 @@
       ]
     },
     {
-      "text": "En pastizales de alta montaña de Cusco, ensayos con fuego indicaron que la cantidad de hierba seca y su humedad influyeron en que el fuego siguiera avanzando.",
+      "text": "En pastizales de alta montaña de Cusco, pruebas de fuego indicaron que la cantidad de hierba seca y su humedad influyeron en que el fuego siguiera avanzando.",
       "findings": [
         "W2503764628-c3ba"
       ]
     },
     {
-      "text": "En los Andes peruanos, la temporada de incendios pasó de 4 a 12 meses al año entre 1973 y 2014.",
+      "text": "En los Andes peruanos, los incendios se concentraron entre agosto y noviembre, especialmente en Cusco, Cajamarca, Puno y Apurímac. Fueron más frecuentes al final de la época seca y al comenzar las lluvias.",
       "findings": [
-        "W2916570987-0320"
+        "W2977446810-9a92"
+      ]
+    },
+    {
+      "text": "En los bosques de turba del Perú, el 75 % de las emisiones por incendios estuvo ligado a la agricultura entre 2020 y 2021. Esa cifra se refiere a emisiones, no a la cantidad de incendios.",
+      "findings": [
+        "W4408427962-86b7"
       ]
     }
   ],
   "disputed": [],
   "missing": [
     {
-      "text": "Falta medir cómo varían los incendios en cada departamento amazónico: las cifras disponibles no permiten precisar sus tendencias departamentales.",
+      "text": "Hace falta medir más datos de vegetación, clima y circulación del aire para entender mejor las causas de los incendios en los Andes y la Amazonía peruanos.",
       "findings": [
-        "W2145327161-3eb9"
+        "W2977446810-76d6"
       ]
     },
     {
-      "text": "Habría que medir si la cantidad y la humedad de la hierba tienen el mismo efecto en otros bosques: los ensayos se hicieron en parcelas pequeñas de Cusco.",
+      "text": "Hace falta medir el área quemada con imágenes más completas para saber si está aumentando en los páramos del Perú. La subida aparente no se confirmó tras corregir los cambios en la detección.",
       "findings": [
-        "W2503764628-c3ba"
+        "W4409137431-acd2"
       ]
     },
     {
-      "text": "Falta medir cuántos incendios omiten los registros oficiales en zonas remotas o de gran altura.",
+      "text": "Hace falta observar más lugares de Chachapoyas para precisar la relación entre sequías e incendios: el estudio usó una estación y datos estimados en una zona con pocas estaciones meteorológicas.",
       "findings": [
-        "W7154378422-432c"
+        "W3136182649-cbe3"
       ]
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "text": "En los Andes peruanos se evaluó el agua en la vegetación como posible señal de alerta: menos agua coincidió con más días secos y más incendios. La señal podría apoyar la prevención, pero no predice por sí sola que habrá fuego.",
+      "findings": [
+        "W3205206607-3c22"
+      ]
+    }
+  ],
   "writer": "gpt-6.1-terra",
-  "date": "2026-12-25"
+  "date": "2026-12-26"
 }

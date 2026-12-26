@@ -1,0 +1,56 @@
+{
+  "study": {
+    "id": "W2416844062",
+    "title": "Spatially explicit analysis of field inventories for national forest carbon monitoring",
+    "year": 2016,
+    "kind": "article",
+    "source": "Carbon Balance and Management",
+    "authors": [
+      {
+        "name": "David C. Marvin",
+        "institutions": [
+          "Carnegie Institution for Science"
+        ]
+      },
+      {
+        "name": "Gregory P. Asner",
+        "institutions": [
+          "Carnegie Institution for Science"
+        ]
+      }
+    ],
+    "citations": 25,
+    "doi": "10.1186/s13021-016-0050-0",
+    "url": "https://doi.org/10.1186/s13021-016-0050-0",
+    "open_url": "https://cbmjournal.biomedcentral.com/counter/pdf/10.1186/s13021-016-0050-0"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Perú, los muestreos estimaron bien el carbono local en hasta el 44 % de los bosques, frente a un mapa de referencia.",
+      "explanation": "El análisis comparó mapas hechos con parcelas y un mapa de referencia de una hectárea. La información local seguiría siendo poco confiable incluso con miles de parcelas.",
+      "quote": "two common methods for large-scale field sampling fail to produce accurate (within a 10 % interval around the model ACD) carbon estimates for any more than 44 % of the total forested areas of Perú (approximately 76 million ha), based on a model of carbon geography.",
+      "figure": {
+        "value": "44 %",
+        "meaning": "Bosque con carbono bien ubicado"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "bosques del Perú",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Es un ejercicio teórico: no usó datos nuevos de inventarios de campo y trató como referencia un mapa de carbono elaborado con sensores y parcelas previas. Solo evaluó dos métodos de muestreo y mapas con resolución de una hectárea."
+}

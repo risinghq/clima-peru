@@ -1,0 +1,127 @@
+{
+  "study": {
+    "id": "W1844105144",
+    "title": "Spatial and temporal contrasts in the distribution of crops and pastures across Amazonia: A new agricultural land use data set from census data since 1950",
+    "year": 2015,
+    "kind": "article",
+    "source": "Global Biogeochemical Cycles",
+    "authors": [
+      {
+        "name": "Pablo Imbach",
+        "institutions": [
+          "Centro Agronómico Tropical de Investigación y Enseñanza"
+        ]
+      },
+      {
+        "name": "Marilyn Manrow",
+        "institutions": [
+          "Centro Agronómico Tropical de Investigación y Enseñanza"
+        ]
+      },
+      {
+        "name": "Elizabeth Barona",
+        "institutions": []
+      },
+      {
+        "name": "Alberto Barretto",
+        "institutions": []
+      },
+      {
+        "name": "Glenn Graham Hyman",
+        "institutions": [
+          "International Center for Tropical Agriculture",
+          "International Center for Tropical Agriculture"
+        ]
+      },
+      {
+        "name": "Philippe Ciais",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université de Versailles Saint-Quentin-en-Yvelines",
+          "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+          "Laboratoire des Sciences du Climat et de l'Environnement"
+        ]
+      }
+    ],
+    "citations": 14,
+    "doi": "10.1002/2014gb004999",
+    "url": "https://doi.org/10.1002/2014gb004999",
+    "open_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/2014GB004999"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la Amazonía peruana, los cultivos ganaron terreno frente a los pastos después de 1970, aunque los pastos siguieron dominando.",
+      "explanation": "Compararon censos agrícolas de 1961, 1972, 1994 y 2012 en las provincias amazónicas. Esto indica un cambio gradual en el uso de la tierra, sin que los cultivos superaran a los pastos.",
+      "quote": "Peru has a decreasing trend of CPR during 1960–1970, followed by an increase in the later censuses of 1994 and 2012.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "amazonas",
+        "cusco",
+        "huanuco",
+        "junin",
+        "loreto",
+        "madre-de-dios",
+        "pasco",
+        "san-martin",
+        "ucayali"
+      ],
+      "topics": [
+        "agricultura",
+        "bosques",
+        "agua"
+      ],
+      "place": "Amazonía peruana",
+      "period": "1961–2012",
+      "interest": 3
+    },
+    {
+      "message": "En la Amazonía peruana, más de nueve de cada diez hectáreas de pasto eran naturales en todos los censos revisados.",
+      "explanation": "Revisaron la superficie de pastos registrada en los censos agrícolas del Perú. Los pastos naturales ocupaban más superficie que los sembrados.",
+      "quote": "For example, Peru and Bolivia have over 94% of their pasture lands with natural pastures across all censuses.",
+      "figure": {
+        "value": "94 %",
+        "meaning": "Pastos naturales en la superficie ganadera"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "amazonas",
+        "ancash",
+        "apurimac",
+        "ayacucho",
+        "cajamarca",
+        "cusco",
+        "huanuco",
+        "junin",
+        "la-libertad",
+        "loreto",
+        "madre-de-dios",
+        "pasco",
+        "piura",
+        "puno",
+        "san-martin",
+        "ucayali"
+      ],
+      "topics": [
+        "agricultura",
+        "bosques"
+      ],
+      "place": "Amazonía peruana",
+      "period": "1961–2012",
+      "interest": 3
+    }
+  ],
+  "limits": "Los datos registran la superficie agrícola en cada censo, pero no permiten seguir los cambios brutos entre cultivos, pastos sembrados y pastos naturales. Los autores también advierten que faltan evaluaciones de calidad y que las fechas y definiciones no son siempre comparables."
+}

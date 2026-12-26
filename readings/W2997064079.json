@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "W2997064079",
+    "title": "Risk Factors for Dengue in Peru: 2000 - 2019",
+    "year": 2019,
+    "kind": "dissertation",
+    "source": "ResearchWorks at the University of Washington (University of Washington)",
+    "authors": [
+      {
+        "name": "Tia K.H. Dostal",
+        "institutions": [
+          "University of Washington"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/1773/44800",
+    "open_url": "https://digital.lib.washington.edu/bitstreams/23301831-9f92-448b-8a45-0c39e871fb33/download"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En los distritos del Perú, cada grado más de temperatura mensual se asoció con una tasa de dengue 1,52 veces mayor.",
+      "explanation": "Se compararon casos confirmados y temperatura mensual en 1 841 distritos entre 2000 y 2019. El calor fue el factor ambiental más relacionado con los casos registrados.",
+      "quote": "The results of the GEE model support the findings of the bivariate models and indicate that there is a positive association between dengue cases and temperature in Peru, with a 1.52 times higher dengue incidence rate for a 1 °C increase in temperature.",
+      "figure": {
+        "value": "1,52 veces",
+        "meaning": "más casos por cada grado adicional"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "salud",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "2000–2019",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, los periodos de El Niño se asociaron con más dengue al usar un indicador del calor del mar cercano.",
+      "explanation": "Se compararon los casos mensuales con un indicador de calentamiento del mar cercano a Perú. La relación fue positiva incluso después de considerar población, región y centros de salud.",
+      "quote": "When the El Niño index was changed from the ONI index to the ICEN index, the GEE model shows that there is a positive and significant association between time classified as El Niño and dengue incidence rate.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa",
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "salud",
+        "tiempo"
+      ],
+      "place": null,
+      "period": "2000–2019",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio relaciona el clima con los casos registrados, pero no demuestra que el clima los cause. La vigilancia pasiva puede dejar casos fuera y no se incluyeron los controles contra mosquitos ni las poblaciones del vector."
+}

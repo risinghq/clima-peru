@@ -1,0 +1,88 @@
+{
+  "study": {
+    "id": "W2604357247",
+    "title": "Improving the Resilience of Peru's Road Network to Climate Events",
+    "year": 2017,
+    "kind": "report",
+    "source": "World Bank, Washington, DC eBooks",
+    "authors": [
+      {
+        "name": "Cecilia M. Briceno-Garmendia",
+        "institutions": []
+      },
+      {
+        "name": "Julie Rozenberg",
+        "institutions": []
+      },
+      {
+        "name": "Xijie Lu",
+        "institutions": []
+      },
+      {
+        "name": "Laura Bonzanigo",
+        "institutions": []
+      },
+      {
+        "name": "Harry Moroz",
+        "institutions": []
+      }
+    ],
+    "citations": 23,
+    "doi": "10.1596/1813-9450-8013",
+    "url": "https://doi.org/10.1596/1813-9450-8013",
+    "open_url": "https://hdl.handle.net/10986/26355"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Tres zonas de carreteras son especialmente vulnerables: la Central cerca de Lima, Piura y el sur de la Panamericana.",
+      "explanation": "El estudio cruzó la importancia de las rutas con su exposición a inundaciones, deslizamientos y marejadas. Allí un corte podría afectar especialmente al transporte y las exportaciones.",
+      "quote": "The study finds that because of high traffic and agriculture exports – combined with exposure to floods, landslides, and storm surges – disruption risks could be especially high for three clusters of the Peruvian road network: Carretera Central near Lima, Piura in the north and a southern part of the Pan Americana road.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima",
+        "piura",
+        "arequipa"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Carretera Central, Piura y sur de la Panamericana",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En tramos críticos de la Panamericana, un corte podría causar desvíos de 300 kilómetros en promedio y costar casi 3 millones de dólares diarios.",
+      "explanation": "El modelo calculó las pérdidas para los tramos críticos expuestos a inundaciones de ríos y del mar. El impacto recaería directamente en quienes transportan personas y mercancías.",
+      "quote": "The cluster Pan Americana – a set of critical links located on the Pan Americana highway – is exposed to river and coastal floods, and if disrupted costs close to $3 million a day to its users – forcing them to drive an average of 300 additional kilometers.",
+      "figure": {
+        "value": "300 kilómetros",
+        "meaning": "Desvío promedio de las rutas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "riesgos"
+      ],
+      "place": "Panamericana al norte de Arequipa",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no incluye pérdidas indirectas, como mercancías perecibles, horas de trabajo perdidas o congestión. Tampoco calcula pérdidas por inundaciones costeras porque no tenía datos probabilísticos."
+}

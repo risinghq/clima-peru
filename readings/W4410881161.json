@@ -1,0 +1,122 @@
+{
+  "study": {
+    "id": "W4410881161",
+    "title": "COVID-19 impacts on Amazon deforestation",
+    "year": 2025,
+    "kind": "article",
+    "source": "Trees, Forests and People",
+    "authors": [
+      {
+        "name": "Jerico Fiestas-Flores",
+        "institutions": [
+          "Leibniz University Hannover"
+        ]
+      },
+      {
+        "name": "Minoru Higa",
+        "institutions": [
+          "Universidad de Los Andes"
+        ]
+      },
+      {
+        "name": "Javier Gustavo Montoya-Zumaeta",
+        "institutions": [
+          "University of Bern"
+        ]
+      }
+    ],
+    "citations": 3,
+    "doi": "10.1016/j.tfp.2025.100888",
+    "url": "https://doi.org/10.1016/j.tfp.2025.100888",
+    "open_url": "https://www.sciencedirect.com/science/article/pii/S2666719325001141/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En 2020, la pandemia explicó un tercio del aumento de la deforestación en la Amazonía peruana.",
+      "explanation": "Compararon la pérdida anual de bosque en 394 distritos entre 2015 y 2022 con los casos de COVID-19. El golpe fue concentrado en 2020 y elevó la pérdida de bosque.",
+      "quote": "We find that COVID-19 explains one-third of the increase in deforestation in 2020.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2020",
+      "interest": 4
+    },
+    {
+      "message": "La deforestación ligada a la pandemia liberó más de ocho millones de toneladas de dióxido de carbono en la Amazonía peruana, según los cálculos.",
+      "explanation": "Calcularon las emisiones del bosque perdido usando datos de cobertura forestal y del inventario nacional de gases. El costo social estimado superó varias veces el presupuesto anual para proteger los bosques.",
+      "quote": "Pandemic-driven deforestation increased CO2 emissions by over 8 million tons, representing a social cost five times the national budget for forest management.",
+      "figure": {
+        "value": "más de 8 millones de toneladas",
+        "meaning": "Emisiones adicionales estimadas en 2020"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2020",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía peruana, la pandemia tuvo un mayor efecto en la deforestación de distritos con coca o minería ilegal.",
+      "explanation": "Compararon el aumento de la deforestación entre distritos con y sin esas actividades durante la pandemia. La diferencia muestra que el efecto estimado de la pandemia fue mayor donde estaban presentes esas actividades.",
+      "quote": "Our findings indicate that deforestation is more pronounced in districts associated with coca production or illegal mining.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Distritos de la Amazonía peruana",
+      "period": "2020",
+      "interest": 3
+    },
+    {
+      "message": "Durante la pandemia, la supervisión de la extracción de madera a cargo del organismo peruano de vigilancia forestal cayó 77 %.",
+      "explanation": "Revisaron los registros nacionales de supervisión forestal y las acciones policiales durante 2020. La vigilancia ambiental se debilitó justo cuando aumentó la pérdida de bosque.",
+      "quote": "Panel (c) shows a 77 % drop in OSINFOR (National Monitoring Agency of Forest Resources and Wildlife) timber extraction supervision.",
+      "figure": {
+        "value": "77 %",
+        "meaning": "Caída de la supervisión de madera"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "bosques",
+        "sociedad"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2020",
+      "interest": 4
+    }
+  ],
+  "limits": "La estimación de emisiones es conservadora: no incluye el carbono liberado al quemar el bosque ni el que habrían capturado los árboles. El estudio tampoco permite saber si las áreas protegidas frenaron la deforestación durante la pandemia."
+}

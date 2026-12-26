@@ -1,0 +1,96 @@
+{
+  "study": {
+    "id": "W4385758872",
+    "title": "Analysis of forest cover in Parque Nacional Tingo María (Peru) using the random forest algorithm",
+    "year": 2023,
+    "kind": "article",
+    "source": "Scientia Agropecuaria",
+    "authors": [
+      {
+        "name": "Ronald Puerta",
+        "institutions": [
+          "Universidad Nacional Agraria de la Selva"
+        ]
+      },
+      {
+        "name": "José Iannacone‍",
+        "institutions": [
+          "Universidad Nacional Federico Villarreal"
+        ]
+      }
+    ],
+    "citations": 9,
+    "doi": "10.17268/sci.agropecu.2023.025",
+    "url": "https://doi.org/10.17268/sci.agropecu.2023.025",
+    "open_url": "https://doi.org/10.17268/sci.agropecu.2023.025"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el Parque Nacional Tingo María, el bosque cubrió más de nueve décimas de la superficie en los años evaluados entre 2017 y 2023.",
+      "explanation": "Compararon imágenes de satélite tomadas en 2017, 2019, 2021 y 2023. El parque conservó casi toda su cobertura boscosa.",
+      "quote": "Durante los cuatro años de evaluación, la cobertura boscosa dentro del PNTM se ha mantenido muy similar, ocupando más del 90% de la superficie total del área natural protegida (Tabla 3).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "bosques"
+      ],
+      "place": "Parque Nacional Tingo María",
+      "period": "2017–2023",
+      "interest": 3
+    },
+    {
+      "message": "En la zona de amortiguamiento del Parque Nacional Tingo María, la superficie cubierta por bosque disminuyó entre 2017 y 2023.",
+      "explanation": "Compararon la superficie boscosa de la zona en 2017 y 2023 mediante imágenes de satélite. La proporción cubierta por bosque bajó de 76,66 % a 64,46 %.",
+      "quote": "en el 2017 cubrían 76,66% del área total de la ZA, y en el 2023 se redujo al 64,46% (Tabla 4).",
+      "figure": {
+        "value": "64,46 %",
+        "meaning": "Bosque en la zona en 2023"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "bosques",
+        "agricultura"
+      ],
+      "place": "Zona de amortiguamiento del Parque Nacional Tingo María",
+      "period": "2017–2023",
+      "interest": 4
+    },
+    {
+      "message": "En Tingo María, el bosque del parque está menos dividido en partes separadas que el de su zona de amortiguamiento.",
+      "explanation": "Compararon la continuidad y separación de los parches de bosque en el parque y su zona de amortiguamiento en 2017 y 2023. El bosque fuera del parque estaba más dividido.",
+      "quote": "Las métricas del paisaje utilizadas sugieren que los bosques del PNTM se encuentran moderadamente fragmentados y los bosques de la ZA se encuentran fuertemente fragmentados",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad"
+      ],
+      "place": "Parque Nacional Tingo María y su zona de amortiguamiento",
+      "period": "2017–2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis compara solo cuatro años y una imagen por año, por lo que no describe los cambios ocurridos entre esas fechas. Los autores señalan que aún falta relacionar la deforestación con infraestructura, factores naturales y condiciones sociales."
+}

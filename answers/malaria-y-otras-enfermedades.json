@@ -1,80 +1,77 @@
 {
   "slug": "malaria-y-otras-enfermedades",
-  "question": "¿Qué otras enfermedades cambian con el clima?",
+  "question": "Además del dengue, ¿qué enfermedades cambian con el clima?",
   "short": {
-    "text": "La diarrea, la malaria y el dengue se han relacionado con condiciones del clima en el Perú. Los resultados varían según la enfermedad y el lugar.",
+    "text": "La malaria y la diarrea infantil también se relacionan con condiciones del clima en el Perú. La malaria podría extenderse a nuevas zonas.",
     "findings": [
-      "W3130772428-b98d",
+      "W1938051828-83c8",
       "W7165635990-e903",
-      "W1938051828-83c8"
+      "W3130772428-b98d"
     ]
   },
   "known": [
     {
-      "text": "En provincias del Perú, las semanas más cálidas se asociaron con más consultas por diarrea en menores de cinco años durante las tres semanas siguientes. En las provincias con poca agua entubada, los periodos moderados o fuertes de El Niño también coincidieron con más consultas.",
+      "text": "En el Perú, las semanas más cálidas se asociaron con más consultas por diarrea en menores de cinco años durante las tres semanas siguientes.",
       "findings": [
-        "W3130772428-b98d",
-        "W3130772428-1ef3"
+        "W3130772428-b98d"
       ]
     },
     {
-      "text": "En comunidades de Loreto, las lluvias muy intensas y las noches más cálidas se relacionaron con más casos de malaria varias semanas después. Estas relaciones no demuestran que la lluvia o el calor hayan causado directamente los casos.",
+      "text": "En comunidades de Loreto, las lluvias muy intensas se relacionaron con mayor incidencia de malaria varias semanas después. Las noches más cálidas también se asociaron con mayor incidencia.",
       "findings": [
         "W7165635990-e903",
         "W7165635990-084b"
       ]
     },
     {
-      "text": "En el Perú, el cambio climático podría extender las zonas con dengue. Si la temperatura sigue subiendo, los casos de dengue ligados al calor también podrían aumentar hacia 2050.",
+      "text": "En Loreto, la incidencia de malaria fue menor durante los periodos de El Niño que durante los periodos neutros. Estas relaciones no prueban que el clima haya causado directamente los casos.",
       "findings": [
-        "W1938051828-83c8",
-        "W7147170785-fb14"
-      ]
-    },
-    {
-      "text": "En Lima y Piura, una mayor variación de temperatura entre estaciones se asoció con más sensibilización a ácaros del polvo entre pacientes de clínicas especializadas. El estudio no prueba que la temperatura haya causado esa sensibilización.",
-      "findings": [
-        "W7242486832-22fb"
-      ]
-    }
-  ],
-  "disputed": [
-    {
-      "text": "Una revisión sobre el Perú vincula El Niño con más casos de malaria, mientras que en Loreto se registró menos malaria durante El Niño que en periodos neutros. Los resultados corresponden a ámbitos y periodos distintos.",
-      "findings": [
-        "W1938051828-83c8",
         "W7165635990-09ef"
       ]
-    }
-  ],
-  "missing": [
+    },
     {
-      "text": "Para saber cuántos episodios de diarrea ocurren en las provincias estudiadas, habría que medir también los que no llegan a las clínicas; el estudio contó consultas.",
+      "text": "En provincias del Perú con poca agua entubada, los periodos moderados o fuertes de El Niño coincidieron con más consultas por diarrea infantil.",
       "findings": [
-        "W3130772428-b98d"
+        "W3130772428-1ef3"
       ]
     },
     {
-      "text": "Para estimar mejor los futuros casos de dengue, habría que incorporar cambios en las lluvias, la población, las políticas sanitarias y la adaptación. La proyección consideró solo el efecto de la temperatura.",
+      "text": "En Loreto, la relación del calor con la malaria fue más fuerte en comunidades junto a ríos que en comunidades cercanas a la carretera.",
       "findings": [
-        "W7147170785-fb14"
+        "W7165635990-4cdf"
+      ]
+    }
+  ],
+  "disputed": [],
+  "missing": [
+    {
+      "text": "Habría que medir cómo se relaciona el clima con la malaria en otras zonas del Perú y cuánto podrían cambiar los casos en el futuro. Los datos observados citados corresponden a Loreto y la revisión nacional no calcula ese cambio.",
+      "findings": [
+        "W7165635990-e903",
+        "W1938051828-83c8"
+      ]
+    },
+    {
+      "text": "Para conocer mejor la relación con la diarrea infantil, habría que medir también los episodios que no llegan a consulta y considerar directamente las lluvias y sequías.",
+      "findings": [
+        "W3130772428-b98d"
       ]
     }
   ],
   "actions": [
     {
-      "text": "En la Amazonía peruana se evaluó un sistema que anticipó brotes de malaria entre 8 y 12 semanas antes. Todavía enfrenta dificultades para incorporarse a la vigilancia habitual y no se sabe si ha reducido los casos.",
+      "text": "En la Amazonía peruana se validó un sistema que anticipó brotes de malaria entre 8 y 12 semanas antes. El estudio no permite saber si redujo los casos.",
       "findings": [
         "W3194332872-e42e"
       ]
     },
     {
-      "text": "El plan climático del Perú propone vigilar enfermedades bajo distintos escenarios del clima y explica cómo cumplir esa tarea.",
+      "text": "En Loreto se probaron modelos para anticipar la malaria: un indicador del océano tuvo mejor desempeño que El Niño con más de tres meses de anticipación.",
       "findings": [
-        "W4387449012-17b5"
+        "W7124466854-fbed"
       ]
     }
   ],
   "writer": "gpt-6.1-terra",
-  "date": "2026-12-25"
+  "date": "2026-12-26"
 }

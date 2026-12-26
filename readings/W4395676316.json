@@ -1,0 +1,141 @@
+{
+  "study": {
+    "id": "W4395676316",
+    "title": "Spatio-Temporal Evolution of Olive Tree Water Status Using Land Surface Temperature and Vegetation Indices Derived from Landsat 5 and 8 Satellite Imagery in Southern Peru",
+    "year": 2024,
+    "kind": "article",
+    "source": "Agriculture",
+    "authors": [
+      {
+        "name": "Javier Quille-Mamani",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Germán Huayna",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Edwin Pino-Vargas",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Samuel Chucuya",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Bertha Silvana Vera Barrios",
+        "institutions": [
+          "Universidad Nacional de Moquegua"
+        ]
+      },
+      {
+        "name": "Lía Ramos-Fernández",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Jorge Espinoza-Molina",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      },
+      {
+        "name": "Fredy Cabrera-Olivera",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      }
+    ],
+    "citations": 8,
+    "doi": "10.3390/agriculture14050662",
+    "url": "https://doi.org/10.3390/agriculture14050662",
+    "open_url": "https://doi.org/10.3390/agriculture14050662"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En 2024, la sequía severa alcanzó al 38% de los olivares del acuífero Caplina, en Tacna.",
+      "explanation": "Se analizaron imágenes de verano tomadas cada cinco años entre 1985 y 2024. La falta de agua afecta una parte extensa del cultivo y complica su manejo.",
+      "quote": "In contrast, severe drought presented a percentage higher than 40% in the years 2010, 2015 and 2020, while in 2024 it obtained 38% (13,552.1 ha).",
+      "figure": {
+        "value": "38 %",
+        "meaning": "Olivares en sequía severa"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "riesgos"
+      ],
+      "place": "acuífero Caplina",
+      "period": "1985–2024",
+      "interest": 4
+    },
+    {
+      "message": "Entre 1985 y 2024, casi la mitad del área de olivares del acuífero Caplina apareció marchita en promedio en las imágenes de verano.",
+      "explanation": "Las imágenes satelitales clasificaron el vigor de los olivares durante nueve veranos del periodo. La señal de plantas marchitas fue la categoría más extensa del cultivo observado.",
+      "quote": "Furthermore, the characteristic with the highest average area from 1985 to 2024 is wilting with 48%, followed by moderate with 27%, severe with 14%, and finally mild and healthy with 5% and 6%, respectively.",
+      "figure": {
+        "value": "48 %",
+        "meaning": "Área promedio de olivares marchitos"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "acuífero Caplina",
+      "period": "1985–2024",
+      "interest": 3
+    },
+    {
+      "message": "El área de olivares analizada casi se cuadruplicó desde 2005 hasta 2024 en el acuífero Caplina.",
+      "explanation": "El estudio comparó la superficie identificada como olivar en imágenes satelitales de distintos años. La expansión agrícola puede aumentar las necesidades de agua y la presión sobre el acuífero.",
+      "quote": "From 2005 (9427.2 ha) to 2024 (35,559.7 ha), a significant progressive increase is seen (Table 2).",
+      "figure": {
+        "value": "35 559,7 hectáreas",
+        "meaning": "Área de olivares identificada en 2024"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "riesgos"
+      ],
+      "place": "acuífero Caplina",
+      "period": "2005–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "El índice de sequía aún no fue validado con sensores de humedad ni mediciones de conductancia de los árboles. Las imágenes solo cubren el verano y no permiten describir todo el año."
+}

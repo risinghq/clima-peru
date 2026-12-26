@@ -66,10 +66,34 @@
     "url": "https://doi.org/10.3390/urbansci10010057",
     "open_url": "https://doi.org/10.3390/urbansci10010057"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": "El texto presenta una propuesta arquitectónica, pero no demuestra su funcionamiento real ni su impacto ambiental una vez construida."
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En los manglares de Tumbes, las lluvias se concentran a comienzos de año y casi desaparecen entre junio y septiembre.",
+      "explanation": "Marzo es el mes más lluvioso, seguido de febrero y abril. Esta variación condiciona el drenaje y la protección de los recorridos.",
+      "quote": "Precipitation is concentrated in the first months of the year, with March being the wettest month (57 mm), followed by February and April. Conversely, from June to September, rainfall is almost absent (<1 mm), confirming a predominantly dry climatic condition",
+      "figure": {
+        "value": "57 mm",
+        "meaning": "lluvia registrada en marzo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "manglares de Tumbes",
+      "period": "1981–2011 y 2025",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio presenta un diseño arquitectónico, pero no demuestra todavía que el centro reduzca la degradación ni que funcione en la práctica. Su aplicación en otros lugares dependerá de las condiciones ecológicas y de la capacidad institucional."
 }

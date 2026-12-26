@@ -18,10 +18,78 @@
     "url": "https://hdl.handle.net/20.500.12748/610",
     "open_url": "https://hdl.handle.net/20.500.12748/610"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": "El texto describe logros institucionales, pero no presenta un resultado climático concreto, cuantificado y atribuible al estudio."
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Los glaciares del Perú perdieron más de la mitad de su superficie entre 1962 y 2016, reduciendo sus reservas de agua.",
+      "explanation": "El inventario nacional comparó la superficie glaciar de todas las cordilleras peruanas entre 1962 y 2016. Esto alerta sobre una menor reserva de agua para las cuencas que dependen de los glaciares.",
+      "quote": "En el 2018, presentamos el primer Inventario Nacional de Glaciares, que reveló una pérdida del 54 % de la superficie glaciar del Perú, entre 1962 y 2016.",
+      "figure": {
+        "value": "54 %",
+        "meaning": "superficie glaciar perdida"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares",
+        "agua",
+        "riesgos"
+      ],
+      "place": "cordilleras glaciares del Perú",
+      "period": "1962–2016",
+      "interest": 5
+    },
+    {
+      "message": "En el glaciar Huaytapallana, el hollín proviene también de actividades humanas cercanas y regionales.",
+      "explanation": "INAIGEM midió el hollín del aire en Huaytapallana durante distintos momentos del día, el mes y el año, e identificó sus fuentes. Esto vincula la contaminación de ciudades, incendios y quemas con un glaciar cercano.",
+      "quote": "Al 2024, los estudios en este tema se fortalecieron en el glaciar Huaytapallana, donde se han identificado las principales fuentes de carbono negro atmosférico y los niveles de concentración a escala horaria, diaria y mensual. Se evidencia la contribución de las actividades humanas, tanto locales como regionales, en la generación de estas partículas contaminantes.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "glaciares",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "glaciar Huaytapallana",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "La laguna Palcacocha ya se vigila sin pausa para seguir el riesgo de posibles desbordes en Huaraz.",
+      "explanation": "INAIGEM instaló un sistema que transmite datos del tiempo e imágenes de video continuamente desde la laguna. La información llega al sistema regional de emergencias y ayuda a seguir el peligro en tiempo real.",
+      "quote": "Esta tecnología, pionera en el país, transmite datos hidrometeorológicos e imágenes de video en tiempo real, las 24 horas del día, los siete días de la semana, y contribuye significativamente al monitoreo continuo de la laguna ante posibles desbordes.",
+      "figure": {
+        "value": "24 horas",
+        "meaning": "vigilancia diaria de la laguna"
+      },
+      "kind": "solucion",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "glaciares"
+      ],
+      "place": "laguna Palcacocha, Huaraz",
+      "period": "desde 2017",
+      "interest": 4
+    }
+  ],
+  "limits": "El libro no permite calcular cuánta agua habrá disponible en cada cuenca ni cuándo ocurrirán desbordes. Tampoco demuestra cuánto del retroceso glaciar se debe a cada actividad humana."
 }

@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "W3178763620",
+    "title": "A data-mining approach to investigate El Niño damage in Peru",
+    "year": 2020,
+    "kind": "conference-abstract",
+    "source": null,
+    "authors": [
+      {
+        "name": "Fabio Brill",
+        "institutions": [
+          "GFZ Helmholtz Centre for Geosciences"
+        ]
+      },
+      {
+        "name": "Heidi Kreibich",
+        "institutions": [
+          "GFZ Helmholtz Centre for Geosciences"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5194/egusphere-egu2020-10025",
+    "url": "https://doi.org/10.5194/egusphere-egu2020-10025",
+    "open_url": "https://doi.org/10.5194/egusphere-egu2020-10025"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En las zonas bajas del Perú, el terreno propenso a acumular agua destaca entre los indicadores de daños por El Niño.",
+      "explanation": "Compararon los daños de unas 180.000 viviendas con mapas del terreno y lluvias de 2017. Esto apunta a la acumulación de agua o a las inundaciones de los ríos como posibles procesos detrás de los daños en las zonas bajas.",
+      "quote": "In the lowlands, topographic wetness is very dominant, indicating ponding water or riverine floods.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "el-nino"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 4
+    },
+    {
+      "message": "En las montañas bajas y cañones del Perú, las pendientes y la lluvia máxima se asocian con daños ligados a procesos rápidos durante El Niño.",
+      "explanation": "Los algoritmos relacionaron los daños observados con la inclinación del terreno, el suelo desnudo, los cauces y la lluvia máxima. Esto distingue a las quebradas y laderas de otras zonas afectadas.",
+      "quote": "The slope length and steepness, bare soil index, stream power index, and maximum rainfall are dominating the damage processes in lower mountain ranges and canyons, indicating rapid processes.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "el-nino"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 3
+    },
+    {
+      "message": "En las montañas altas del Perú, el daño parece relacionarse con la lluvia acumulada, el terreno y la vegetación.",
+      "explanation": "El análisis separó las áreas montañosas y comparó sus daños con lluvias, terreno y vegetación. La diferencia ayuda a reconocer que no todas las montañas enfrentan el mismo tipo de peligro.",
+      "quote": "Damage in upper mountain areas seem more influenced by the rainfall sum, local topographic position, and vegetation cover.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "bosques",
+        "el-nino"
+      ],
+      "place": null,
+      "period": "2017",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis identifica indicadores asociados con los daños, pero no demuestra que alguno los cause por sí solo. Sus resultados corresponden al evento de El Niño costero de 2017 y no permiten generalizar automáticamente a otros eventos."
+}

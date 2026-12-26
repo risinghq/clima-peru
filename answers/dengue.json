@@ -2,43 +2,46 @@
   "slug": "dengue",
   "question": "¿El calor trae más dengue?",
   "short": {
-    "text": "Sí, el calor se relacionó con más dengue en zonas del Perú, aunque eso no prueba que cause cada brote. Si la temperatura sigue subiendo, los casos ligados al calor podrían aumentar hacia 2050.",
+    "text": "Sí, el calor se ha asociado con más dengue en el Perú, pero esa relación no prueba que por sí solo cause los casos.",
     "findings": [
-      "W4283731535-b446",
-      "W4410461559-a414",
-      "W7147170785-fb14"
+      "W2997064079-7a4f",
+      "W4283731535-b446"
     ]
   },
   "known": [
     {
-      "text": "En Balsas, una temperatura mínima más alta se relacionó con más dengue dos meses después, durante la temporada de lluvias.",
+      "text": "En Callería, Yarinacocha y Manantay, más lluvia y mayor temperatura máxima se asociaron con más dengue. En Balsas, una temperatura mínima más alta se relacionó con más dengue dos meses después durante la temporada de lluvias.",
       "findings": [
+        "W7215716036-818c",
         "W4410461559-a414"
       ]
     },
     {
-      "text": "En el Perú, si la temperatura sigue subiendo, los casos de dengue ligados al calor podrían aumentar 73,2 % hacia 2046–2050. La estimación no incorpora cambios futuros en lluvias, población, políticas sanitarias ni adaptación.",
+      "text": "Si la temperatura siguiera subiendo, los casos de dengue ligados al calor en el Perú podrían aumentar 73,2 % hacia 2046–2050. Es un escenario posible, no una predicción definitiva.",
       "findings": [
         "W7147170785-fb14"
       ]
-    },
+    }
+  ],
+  "disputed": [
     {
-      "text": "En la costa peruana, la relación entre la temperatura del mar y los casos de dengue fue distinta según la región. No permite establecer una regla para todo el país.",
+      "text": "La relación con El Niño varió según el lugar: en el Perú, El Niño costero se relacionó con más brotes en la costa y la selva alta, pero con menos en la selva baja. En una zona de Huánuco, El Niño débil o moderado no se asoció con un aumento de casos; los estudios abarcaron lugares y periodos distintos.",
       "findings": [
-        "W2989873824-e52d"
+        "W4283731535-a188",
+        "W2968369583-b310"
       ]
     }
   ],
-  "disputed": [],
   "missing": [
     {
-      "text": "Los estudios por distrito no permiten saber cuánto riesgo tiene una persona ni si el calor causó cada brote. Haría falta medir el riesgo de las personas y considerar las medidas de prevención.",
+      "text": "Para saber mejor cuánto influye el calor por sí solo, habría que medir también las medidas contra mosquitos y sus poblaciones. Los estudios de distritos no las incluyeron y podrían haber dejado casos sin registrar.",
       "findings": [
+        "W2997064079-7a4f",
         "W4283731535-b446"
       ]
     },
     {
-      "text": "No se sabe cuánto cambiarían los casos futuros al considerar también las lluvias, la población, las políticas sanitarias y la adaptación. Habría que incorporar esos cambios en las estimaciones.",
+      "text": "Para afinar lo que podría pasar en el futuro, habría que considerar cambios en las lluvias, la población, las políticas sanitarias y la adaptación. La proyección nacional solo aisló el efecto de la temperatura.",
       "findings": [
         "W7147170785-fb14"
       ]
@@ -46,18 +49,18 @@
   ],
   "actions": [
     {
-      "text": "En Iquitos, una prueba comparó hogares que usaron repelentes ambientales con otros que recibieron un producto simulado. Las infecciones por dengue se redujeron en 34 % entre quienes usaron los repelentes.",
+      "text": "En Iquitos, una prueba comparó hogares que usaron repelentes ambientales con otros que recibieron un producto simulado. Los repelentes redujeron en 34 % las infecciones por dengue.",
       "findings": [
         "W4407349196-7754"
       ]
     },
     {
-      "text": "Una revisión de ensayos en Iquitos concluyó que controlar solo las larvas difícilmente bastaría para frenar el dengue; también habría que reducir los mosquitos adultos.",
+      "text": "Una revisión de ensayos en Iquitos indicó que controlar solo las larvas difícilmente bastaría para frenar el dengue sin reducir también los mosquitos adultos.",
       "findings": [
         "W4407349196-6473"
       ]
     }
   ],
   "writer": "gpt-6.1-terra",
-  "date": "2026-12-25"
+  "date": "2026-12-26"
 }

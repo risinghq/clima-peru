@@ -60,50 +60,35 @@
     "url": "https://doi.org/10.3390/rs14040824",
     "open_url": "https://www.mdpi.com/2072-4292/14/4/824/pdf?version=1644483132"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "En 2017, lluvias torrenciales en la costa del sur de Ecuador y norte del Perú provocaron inundaciones, erosión y huaicos.",
-      "explanation": "Los radares siguieron la lluvia con mucho detalle durante el evento de 2017. El exceso de agua causó muertes y daños importantes en infraestructura.",
-      "quote": "In spite of neutral to cold conditions after the decaying 2015/16 El Niño in the central Pacific, the coastal region was hit by torrential rainfall in 2017 causing floods, erosion and landslides with many fatalities and significant damages to infrastructure.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "costa"
-      ],
-      "regions": [],
-      "topics": [
-        "tiempo",
-        "riesgos",
-        "el-nino"
-      ],
-      "place": "costa del sur de Ecuador y norte del Perú",
-      "period": "2017",
-      "interest": 4
-    },
-    {
-      "message": "En 2017 llovió más de lo habitual tanto en la llanura costera como en las laderas orientales de los Andes del sur de Ecuador y norte del Perú.",
-      "explanation": "El análisis comparó este episodio con las lluvias de 2014 a 2018 y encontró aumentos en ambas zonas. Las laderas orientales suelen recibir más lluvia durante eventos de enfriamiento del Pacífico.",
-      "quote": "Altogether, the coastal El Niño of 2017, at the same time, caused positive rainfall anomalies in the coastal plain and on the eastern slopes of the Andes, the latter normally associated only with La Niña events.",
-      "figure": null,
+      "message": "En Sullana, casi cada día cayó lluvia de 40 a 100 milímetros desde el 21 de febrero de 2017.",
+      "explanation": "El radar siguió las lluvias diarias en la provincia durante más de un mes.",
+      "quote": "Almost each day from 21 February onward brought rain totals in the range of 40 to 100 mm to the Sullana region, Peru.",
+      "figure": {
+        "value": "40 a 100 mm",
+        "meaning": "Lluvia diaria en Sullana"
+      },
       "kind": "observado",
       "zones": [
         "costa",
         "valles"
       ],
-      "regions": [],
-      "topics": [
-        "tiempo",
-        "agua",
-        "el-nino"
+      "regions": [
+        "piura"
       ],
-      "place": "llanura costera y laderas orientales de los Andes",
-      "period": "2014–2018",
-      "interest": 3
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "provincia de Sullana",
+      "period": "21 de febrero–marzo de 2017",
+      "interest": 4
     }
   ],
-  "limits": "El análisis cubre el sur de Ecuador y el norte del Perú, por lo que no permite afirmar que el mismo patrón ocurrió en todo el país. La red de radares observó con gran detalle la lluvia, pero el texto no demuestra que cada daño tuviera una sola causa."
+  "limits": "El radar cubrió solo el sur de Ecuador y el norte de Perú entre 2014 y 2018, así que no permite generalizar a todo el país. Los autores señalan que hace falta un periodo más largo y otro El Niño clásico para comparar."
 }

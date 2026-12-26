@@ -66,21 +66,46 @@
     "url": "https://doi.org/10.3390/f17080897",
     "open_url": "https://doi.org/10.3390/f17080897"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "findings": [
     {
-      "message": "Si las emisiones siguen altas, en Tacna podría perderse 17,4 % del hábitat apto para Polylepis rugulosa y todo el apto para Polylepis tarapacana.",
-      "explanation": "Compararon mapas de hábitat para varias posibilidades de cambio del clima entre 2081 y 2100. Las dos especies de queñual enfrentarían riesgos muy distintos en Tacna.",
-      "quote": "Within Tacna, suitable habitat above the maxSSS threshold is projected to contract by 17.4% for Polylepis rugulosa and by 100% for Polylepis tarapacana under SSP585 by 2081–2100 (MaxEnt ensemble; the near-total loss is unanimous across the contributing GCMs), revealing divergent climatic vulnerabilities.",
+      "message": "En Tacna, el hábitat apto para la queñua de mayor altura podría desaparecer antes de fin de siglo si siguen las emisiones altas.",
+      "explanation": "Se proyectó el hábitat de ambas especies con varios modelos climáticos hasta 2100. Para la queñua de mayor altura, todos los modelos coincidieron en una pérdida casi total en Tacna.",
+      "quote": "Polylepis tarapacana lost suitable habitat monotonically with warming under every SSP and fell entirely below the maxSSS threshold by 2081–2100 under SSP585 (−100%);",
       "figure": {
-        "value": "100 %",
-        "meaning": "Pérdida proyectada de hábitat apto"
+        "value": "−100 %",
+        "meaning": "Pérdida del hábitat apto proyectado"
       },
       "kind": "proyectado",
       "zones": [
+        "puna",
+        "nieve"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "bosques",
+        "riesgos"
+      ],
+      "place": "Tacna",
+      "period": "2081–2100",
+      "interest": 4
+    },
+    {
+      "message": "En Tacna, la queñua de menor altura perdería casi una quinta parte de su hábitat apto si las emisiones siguen altas.",
+      "explanation": "El modelo comparó el hábitat actual con cuatro escenarios climáticos hasta fines de siglo.",
+      "quote": "Polylepis rugulosa was comparatively buffered: suitable area was stable to slightly increased under SSP126/245 across all four horizons (−0.0 to +10.1%) and declined under SSP585 only from +5.8% in the 2030s through −4.4% (2050s) and −8.7% (2070s) to −17.4% by 2081–2100, with a ∼11 km centroid shift.",
+      "figure": {
+        "value": "−17,4 %",
+        "meaning": "Reducción del hábitat apto"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
         "puna"
       ],
       "regions": [
@@ -90,10 +115,10 @@
         "bosques",
         "riesgos"
       ],
-      "place": "región de Tacna",
+      "place": "Tacna",
       "period": "2081–2100",
       "interest": 3
     }
   ],
-  "limits": "El mapa de hábitat apto no demuestra que allí estén presentes las especies ni que puedan sobrevivir sin cambios. La relación entre la aptitud y la estructura de los bosques no quedó validada y requiere más parcelas y datos demográficos."
+  "limits": "La resolución de unos 5 kilómetros puede ocultar refugios pequeños en quebradas y laderas. El mapa indica dónde podrían persistir condiciones climáticas, pero no predice por sí solo la recolonización ni el estado del bosque."
 }

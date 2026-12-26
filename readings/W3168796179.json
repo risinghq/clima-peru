@@ -56,10 +56,32 @@
     "url": "https://doi.org/10.3390/rs13122274",
     "open_url": "https://www.mdpi.com/2072-4292/13/12/2274/pdf?version=1623847706"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": null
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el sur de Amazonas, la deforestación se desplazó hacia zonas más bajas entre 2001 y 2019.",
+      "explanation": "Analizaron año por año la altura de las áreas donde desapareció el bosque. La pérdida ocurrió progresivamente en terrenos más bajos.",
+      "quote": "There is a clear negative trend in the elevation of forest loss, indicating that deforestation has been occurring at progressively lower elevations from 2001–2019.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "bosques",
+        "agricultura"
+      ],
+      "place": "sur del departamento de Amazonas",
+      "period": "2001–2019",
+      "interest": 3
+    }
+  ],
+  "limits": "El satélite no permite saber qué parte de la pérdida fue por agricultura, ganadería, minería, caminos o deslizamientos. Tampoco permite ver todas las terrazas bajo el bosque."
 }
