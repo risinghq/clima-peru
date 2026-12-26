@@ -55,17 +55,35 @@ export function litFaces() {
 }
 
 /** Layers of rock that follow the land and forget its small bumps with depth. */
-export function veins() {
-  const lines = [14, 34, 62].map((depth, layer) => {
-    const reach = 7 + layer * 11;
-    const flat = 0.94 - layer * 0.2;
-    const points = surface.flatMap(([x], i): Point[] => {
-      if (x < SHORE) return [];
-      const near = surface.slice(Math.max(0, i - reach), i + reach + 1);
-      const top = near.reduce((sum, each) => sum + each[1], 0) / near.length;
-      return [[x, SEA_LEVEL - (SEA_LEVEL - top) * flat + depth * 0.6]];
-    });
-    return stroke(`M${line(points)}`, EARTH.vein, 1.8 - layer * 0.3);
+const LAYERS = [14, 34, 62].map((depth, layer) => {
+  const reach = 7 + layer * 11;
+  const flat = 0.94 - layer * 0.2;
+  const points = surface.flatMap(([x], i): Point[] => {
+    if (x < SHORE) return [];
+    const near = surface.slice(Math.max(0, i - reach), i + reach + 1);
+    const top = near.reduce((sum, each) => sum + each[1], 0) / near.length;
+    return [[x, SEA_LEVEL - (SEA_LEVEL - top) * flat + depth * 0.6]];
   });
+  return { points, thickness: 1.8 - layer * 0.3 };
+});
+
+export function veins() {
+  const lines = LAYERS.map(({ points, thickness }) =>
+    stroke(`M${line(points)}`, EARTH.vein, thickness),
+  );
   return [`<g clip-path="url(#land)">${lines.join("")}</g>`];
 }
+
+/** The same layers past the end of the drawing, `reach` long and level like the land there. */
+export const veinsBeyond = (reach: number) =>
+  LAYERS.map(({ points, thickness }) => {
+    const [x, depth] = points.at(-1)!;
+    return stroke(
+      `M${line([
+        [x, depth],
+        [x + reach, depth],
+      ])}`,
+      EARTH.vein,
+      thickness,
+    );
+  });

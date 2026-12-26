@@ -14,6 +14,7 @@ import {
   stroke,
   WATER,
 } from "./ink.ts";
+import { veinsBeyond } from "./earth.ts";
 import { between, ground, HEIGHT, heightAt, SEA_LEVEL, zoneOf, type Point } from "./land.ts";
 import { WIDTH } from "../zones.ts";
 
@@ -183,7 +184,8 @@ export function rainforest() {
     [92, 33, -4],
     [103, 22, 6],
     [164, 29, 4],
-    [191, 36, -6],
+    // A crown that crosses the edge of the drawing is cut there, so the last tree stands clear.
+    [185, 36, -6],
   ].map(([from, height, lean]) => tree(left + from!, height!, lean!, height! * 0.72, true));
   const front = [
     [31, 22, -4, 19],
@@ -223,7 +225,7 @@ export function beyond(reach: number) {
   const floor = fill(`M${WIDTH} ${round(level)}h${reach}V${HEIGHT}H${WIDTH}z`, EARTH.shade);
 
   const backdrop = [
-    [14, 34, 5],
+    [20, 34, 5],
     [47, 24, -3],
     [66, 38, 6],
     [98, 28, -5],
@@ -247,7 +249,15 @@ export function beyond(reach: number) {
       clump(x, level + 4, random(9, 19), "mid", random(0, 1) < 0.4 ? "sun" : "light"),
     );
 
-  return [floor, ...backdrop, lupuna(WIDTH + 176, 72), ...palms, ...front, ...undergrowth];
+  return [
+    floor,
+    ...veinsBeyond(reach),
+    ...backdrop,
+    lupuna(WIDTH + 176, 72),
+    ...palms,
+    ...front,
+    ...undergrowth,
+  ];
 }
 
 /** A storm leaning west: a heavy base, and rain that falls in one slant. */

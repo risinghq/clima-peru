@@ -20,8 +20,12 @@ for (const zone of ZONES) {
 }
 export const zoneOf = (slug: string) => placed.find((zone) => zone.slug === slug)!;
 
-/** The height of the land, in metres, at a horizontal place in the drawing. */
-export function heightAt(x: number) {
+/**
+ * The height of the land, in metres, at a horizontal place in the drawing. The profile
+ * ends with the drawing, and the land past it stays level.
+ */
+export function heightAt(place: number) {
+  const x = Math.min(place, WIDTH);
   const zone = placed.find((each) => x <= each.right) ?? placed.at(-1)!;
   const share = (x - zone.left) / zone.width;
   const longitude = zone.west + share * (zone.east - zone.west);
