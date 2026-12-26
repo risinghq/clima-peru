@@ -1,46 +1,64 @@
 # Corpus
 
 These rules decide which studies are read. The code is in
-`src/clima_peru/corpus.py` and `openalex.py`.
+`src/clima_peru/corpus.py`, `openalex.py` and `lareferencia.py`.
 
 ## Candidates
 
-`clima fetch` asks OpenAlex for the works that have an author at an institution
-in Peru, or the keyword "Peru" whoever wrote them, and match one of these:
+`clima fetch` downloads records from two open catalogues. Neither needs an API
+key.
+
+[OpenAlex](https://openalex.org) holds journal articles from everywhere. The
+command asks it for the works that have an author at an institution in Peru, or
+the keyword "Peru" whoever wrote them, and match one of these:
 
 - Sustainable Development Goal 13, climate action.
 - The keyword "climate change".
 - The keyword of a related subject, such as glaciers, drought or deforestation.
   `SUBJECTS` in `openalex.py` lists them.
 
-It needs no API key. It stops with an error when one filter matches more than
-10,000 works, because numbered pages end there.
+It stops with an error when one filter matches more than 10,000 works, because
+numbered pages end there.
+
+[LA Referencia](https://www.lareferencia.info) gathers the repositories of
+Peru's universities and public institutes, such as SENAMHI, INAIGEM and IMARPE.
+It holds the theses and reports that OpenAlex leaves out. The command asks it
+for every Peruvian record that names a climate subject. The server refuses more
+than two connections at once.
 
 ## Selection
 
 A candidate is read when all of these hold:
 
-- Its title or abstract names Peru and a climate subject.
+- Its title or abstract names Peru and a climate subject. A record from a
+  Peruvian repository may name one of the regions instead of the country. It has
+  to name the climate in its title, or twice in all.
 - It is not retracted.
 - It is a study. Datasets, errata, peer reviews, news briefs and periodic
-  bulletins are out.
+  bulletins are out. So are four or more repository records whose titles differ
+  only in a number or a month.
 - It is the most cited copy among those with the same title and year.
 - It has an open full text, or an abstract of at least 500 characters.
+
+A repository often holds a copy of an article that OpenAlex records too. The two
+are one study when they share the title or the DOI. The study keeps its OpenAlex
+record, and the repository gives one more place to find its text.
 
 These rules let in works that name Peru only in passing. The model that reads
 them decides: it writes no finding for a work that is not about Peru.
 
 A study by authors abroad is missing when OpenAlex does not give it the keyword
-"Peru". So are the reports that OpenAlex does not record.
+"Peru". A thesis or report is missing when its institution does not share its
+repository with LA Referencia.
 
 ## Full texts
 
-`clima texts` tries the open copies that OpenAlex lists and Europe PMC. When a
-copy is a page of a DSpace repository, which most Peruvian universities run,
-`dspace.py` asks the repository for its files. A text is kept only when it holds
-most of the words of the title near its start, so a cookie page or another paper
-is not taken for the study. The texts stay in `data/texts` and are not
-published.
+`clima texts` tries the open copies that OpenAlex lists, Europe PMC and the
+copies in Peruvian repositories. When a copy is a page of a DSpace repository,
+which most Peruvian universities run, `dspace.py` asks the repository for its
+files. A text is kept only when it holds most of the words of the title near its
+start, so a cookie page or another paper is not taken for the study. The texts
+stay in `data/texts` and are not published.
 
 Some publishers and repositories turn programs away with an error or a bot
 check. Their studies are read from the abstract.

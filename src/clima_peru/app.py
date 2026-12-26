@@ -261,7 +261,8 @@ def read_evidence(library: NamedDependency[Library]) -> Evidence:
 @get("/studies/{study_id:str}", summary="Leer un estudio", sync_to_thread=False)
 def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> StudyDetail:
     """Un estudio con sus hallazgos, las citas que los prueban y las preguntas que ayuda a
-    responder. El identificador es el de OpenAlex, como `W2039871205`."""
+    responder. El identificador es el de OpenAlex, como `W2039871205`, o el de LA Referencia,
+    que empieza con `PE_`."""
     reading = _reading_named(library, study_id)
     records = records_of(reading)
     return StudyDetail(

@@ -7,7 +7,12 @@ from collections.abc import Iterator
 import msgspec
 
 
-ITEM_PAGE = re.compile(r"(https?://[^/]+)/items/([0-9a-f-]{36})")
+ITEM_PAGE = re.compile(r"(https?://[^/]+)/(?:server/api/core/)?items/([0-9a-f-]{36})")
+HANDLE_PAGE = re.compile(r"(https?://[^/]+)/handle/([^/?#]+/[^/?#]+)")
+# A page that its own script fills in, so it says nothing about the study.
+EMPTY_PAGE = b"<ds-app></ds-app>"
+# They ask programs to wait ten seconds between requests.
+UNHURRIED_SITES = {"https://repositorioacademico.upc.edu.pe"}
 
 
 class _Link(msgspec.Struct):
@@ -35,6 +40,15 @@ class _Bundle(msgspec.Struct):
 
 class _BundlePage(msgspec.Struct):
     embedded: dict[str, list[_Bundle]] = msgspec.field(name="_embedded", default_factory=dict)
+
+
+def item_address(page: str, body: bytes) -> str | None:
+    """Where the repository describes the item of a page it sent empty."""
+    found = HANDLE_PAGE.match(page)
+    is_empty = EMPTY_PAGE in b"".join(body.split())
+    if not found or not is_empty or found[1] in UNHURRIED_SITES:
+        return None
+    return f"{found[1]}/server/api/pid/find?id={found[2]}"
 
 
 def files_address(page: str) -> str | None:

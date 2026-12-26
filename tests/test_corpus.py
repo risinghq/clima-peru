@@ -4,8 +4,29 @@ import msgspec
 import pytest
 
 from clima_peru.corpus import select_papers
+from clima_peru.lareferencia import Record
 from clima_peru.openalex import Work
-from clima_peru.paper import Paper
+from clima_peru.paper import Author, Paper
+
+
+THESIS = "Efectos del cambio climático en los cultivos de papa de Huancavelica"
+
+
+def deposit(title: str = THESIS, **changes: Any) -> Record:
+    """A record with the field names LA Referencia uses."""
+    fields = {
+        "id": "PE_1",
+        "title": title,
+        "description": "",
+        "author": ["Quispe Mamani, Ana"],
+        "format": ["masterThesis"],
+        "publishDate": ["2019"],
+        "instname_str": "Universidad Nacional de Huancavelica",
+        "url": ["https://hdl.handle.net/1/2"],
+        "bitstream_url_str_mv": ["https://repositorio.edu.pe/tesis.pdf"],
+        **changes,
+    }
+    return msgspec.convert(fields, Record)
 
 
 def record(title: str, abstract: str = "", **changes: Any) -> Work:
@@ -66,3 +87,46 @@ def test_keeps_the_most_cited_of_two_copies() -> None:
     ]
 
     assert [paper.citations for paper in select_papers(copies)] == [9]
+
+
+def test_a_subject_counts_with_or_without_its_accent() -> None:
+    assert only(record("Riesgo climático en el Perú"))
+    assert only(record("Riesgo climatico en el Peru"))
+
+
+def test_a_thesis_may_name_only_its_region() -> None:
+    (paper,) = select_papers([], [deposit()])
+
+    assert paper.kind == "dissertation"
+    assert paper.year == 2019
+    assert paper.authors == [
+        Author("Ana Quispe Mamani", ["Universidad Nacional de Huancavelica"]),
+    ]
+    assert paper.copies == ["https://hdl.handle.net/1/2", "https://repositorio.edu.pe/tesis.pdf"]
+
+
+@pytest.mark.parametrize(
+    "records",
+    [
+        [deposit("Clima organizacional en una empresa de Lima")],
+        [deposit("Gestión municipal en Puno", description="Menciona el cambio climático.")],
+        [deposit("Efectos del cambio climático en los cultivos de Bolivia")],
+        [
+            deposit(f"Perspectivas del clima en el Perú, {month} 2020", id=f"PE_{month}")
+            for month in ("enero", "febrero", "marzo", "abril")
+        ],
+    ],
+    ids=["work climate", "in passing", "abroad", "serial"],
+)
+def test_leaves_out_deposits_that_are_not_studies_of_perus_climate(records: list[Record]) -> None:
+    assert select_papers([], records) == []
+
+
+def test_a_deposit_of_a_known_study_only_adds_its_copies() -> None:
+    known = record(THESIS, "Se midió en el Perú.", publication_year=2018)
+
+    (paper,) = select_papers([known], [deposit()])
+
+    assert paper.id.startswith("W")
+    assert paper.year == 2018
+    assert "https://repositorio.edu.pe/tesis.pdf" in paper.copies

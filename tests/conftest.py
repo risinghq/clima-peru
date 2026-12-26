@@ -11,7 +11,7 @@ from clima_peru.answering.answer import Answer, Statement
 from clima_peru.app import create_app
 from clima_peru.embedder import Vectors
 from clima_peru.finding_record import records_of
-from clima_peru.paper import Author, Study
+from clima_peru.paper import Author, Paper, Study
 from clima_peru.reading.finding import CheckedFinding, Figure, Reading
 from clima_peru.store import write_store
 
@@ -70,6 +70,11 @@ GLACIER = Reading(
     ],
     limits="No midieron el espesor del hielo.",
 )
+
+
+def glacier_paper(abstract: str = "") -> Paper:
+    fields = msgspec.to_builtins(GLACIER.study) | {"abstract": abstract, "copies": []}
+    return msgspec.convert(fields, Paper)
 
 
 def reading(study_id: str, title: str, year: int, author: str, finding: CheckedFinding) -> Reading:

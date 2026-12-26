@@ -12,9 +12,15 @@ from clima_peru.answering.write import load_answers, write_answers
 from clima_peru.corpus import select_papers
 from clima_peru.embedder import Embedder
 from clima_peru.finding_record import FindingRecord, records_of
+from clima_peru.lareferencia import Record, fetch_records
 from clima_peru.openalex import Work, fetch_candidates
 from clima_peru.paper import Paper
-from clima_peru.reading.library import download_texts, load_readings, read_papers
+from clima_peru.reading.library import (
+    download_texts,
+    judge_readings,
+    load_readings,
+    read_papers,
+)
 from clima_peru.search import Filters, Library
 from clima_peru.store import Store, write_store
 from clima_peru.vector_cache import embed_cached
@@ -22,6 +28,7 @@ from clima_peru.vector_cache import embed_cached
 
 DATA = Path("data")
 CANDIDATES = DATA / "candidates.json.gz"
+REPOSITORIES = DATA / "repositories.json.gz"
 TEXTS = DATA / "texts"
 CORPUS = DATA / "corpus.sqlite"
 VECTORS = DATA / "vectors.sqlite"
@@ -32,11 +39,15 @@ ANSWERS = Path("answers")
 
 
 def fetch() -> None:
-    works = fetch_candidates()
-
     DATA.mkdir(exist_ok=True)
+
+    works = fetch_candidates()
     CANDIDATES.write_bytes(gzip.compress(msgspec.json.encode(works)))
     print(f"{len(works):,} candidates in {CANDIDATES}")
+
+    records = fetch_records()
+    REPOSITORIES.write_bytes(gzip.compress(msgspec.json.encode(records)))
+    print(f"{len(records):,} candidates in {REPOSITORIES}")
 
 
 def texts() -> None:
@@ -45,6 +56,10 @@ def texts() -> None:
 
 def read() -> None:
     read_papers(_papers(), TEXTS, READINGS)
+
+
+def judge(before: str) -> None:
+    judge_readings(_papers(), TEXTS, READINGS, before)
 
 
 def answer() -> None:
@@ -79,7 +94,8 @@ def build() -> None:
 
 def _papers() -> list[Paper]:
     works = msgspec.json.decode(gzip.decompress(CANDIDATES.read_bytes()), type=list[Work])
-    return select_papers(works)
+    records = msgspec.json.decode(gzip.decompress(REPOSITORIES.read_bytes()), type=list[Record])
+    return select_papers(works, records)
 
 
 def main() -> None:
@@ -88,7 +104,11 @@ def main() -> None:
     commands.add_parser("fetch", help="list the papers there are").set_defaults(run=fetch)
     commands.add_parser("texts", help="download the open full texts").set_defaults(run=texts)
     commands.add_parser("read", help="write findings with a model").set_defaults(run=read)
+    judging = commands.add_parser("judge", help="judge old findings again with a model")
+    judging.add_argument("--before", required=True, metavar="DAY", help="such as 2026-12-26")
+    judging.set_defaults(run=judge)
     commands.add_parser("answer", help="answer the questions with a model").set_defaults(run=answer)
     commands.add_parser("build", help="make the file the API serves").set_defaults(run=build)
 
-    parser.parse_args().run()
+    arguments = vars(parser.parse_args())
+    arguments.pop("run")(**arguments)

@@ -1,5 +1,6 @@
 """Where the text of a study comes from, and when a study is read again."""
 
+from collections.abc import Sequence
 from pathlib import Path
 
 import httpx2
@@ -8,11 +9,12 @@ import pytest
 
 from clima_peru.paper import Paper
 from clima_peru.reading import library
-from clima_peru.reading.finding import Reading, Source
+from clima_peru.reading.finding import Finding, Reading, Source
 from clima_peru.reading.interpret import Interpretation
+from clima_peru.reading.judge import Verdict
 from clima_peru.reading.texts import MAX_BYTES, fetch_text
 
-from .conftest import GLACIER
+from .conftest import GLACIER, glacier_paper
 
 
 TITLE = "Retroceso glaciar en la cordillera"
@@ -20,6 +22,9 @@ BODY = f"{TITLE}\n" + "El hielo perdió la mitad de su área. " * 300
 
 HANDLE = "https://repositorio.edu.pe/handle/1/2"
 ITEM = "https://repositorio.edu.pe/items/ce33260e-6000-414e-ac0d-03c3d900451c"
+EMPTY_HANDLE = "https://repositorio.edu.pe/handle/1/3"
+FOUND = "https://repositorio.edu.pe/server/api/pid/find?id=1/3"
+DESCRIBED = ITEM.replace("/items/", "/server/api/core/items/")
 FILES = "https://repositorio.edu.pe/server/api/core/bitstreams"
 
 
@@ -34,7 +39,11 @@ def repository(request: httpx2.Request) -> httpx2.Response:
     address = str(request.url)
     if address == HANDLE:
         return httpx2.Response(302, headers={"location": ITEM})
-    if address == ITEM:
+    if address == FOUND:
+        return httpx2.Response(302, headers={"location": DESCRIBED})
+    if address == EMPTY_HANDLE:
+        return httpx2.Response(200, text="<html><ds-app></ds-app></html>")
+    if address in {ITEM, DESCRIBED}:
         return httpx2.Response(200, text="<html></html>")
     if address.endswith("/bundles?embed=bitstreams"):
         bundles = [
@@ -47,9 +56,10 @@ def repository(request: httpx2.Request) -> httpx2.Response:
     return httpx2.Response(404)
 
 
-def test_a_repository_gives_its_own_text_when_the_pdf_is_too_large() -> None:
+@pytest.mark.parametrize("page", [HANDLE, EMPTY_HANDLE])
+def test_a_repository_gives_its_own_text_when_the_pdf_is_too_large(page: str) -> None:
     with httpx2.Client(transport=httpx2.MockTransport(repository)) as client:
-        assert fetch_text(client, TITLE, [HANDLE]) == BODY
+        assert fetch_text(client, TITLE, [page]) == BODY
 
 
 @pytest.mark.parametrize(
@@ -70,7 +80,7 @@ def test_a_study_is_read_once_from_the_best_text_there_is(
     expected: list[Source],
 ) -> None:
     abstract = "El hielo se redujo. " * 40
-    paper = msgspec.convert(msgspec.to_builtins(GLACIER.study) | {"abstract": abstract}, Paper)
+    paper = glacier_paper(abstract)
     (tmp_path / f"{paper.id}.txt").write_text(full_text)
     readings = tmp_path / "readings"
     readings.mkdir()
@@ -91,3 +101,39 @@ def test_a_study_is_read_once_from_the_best_text_there_is(
     library.read_papers([paper], tmp_path, readings)
 
     assert asked == expected
+
+
+def test_judging_again_keeps_what_passes_and_its_quote(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    good = GLACIER.findings[0]
+    borrowed = msgspec.structs.replace(good, quote="Otros autores hallaron 48% entre 2000 y 2020.")
+    readings = tmp_path / "readings"
+    readings.mkdir()
+    library.write_reading(readings, msgspec.structs.replace(GLACIER, findings=[good, borrowed]))
+    paper = glacier_paper()
+    (tmp_path / f"{paper.id}.txt").write_text(f"{good.quote} {borrowed.quote}")
+
+    asked: list[int] = []
+
+    def judge(_paper: Paper, _text: str, findings: Sequence[Finding], _model: str) -> list[Verdict]:
+        asked.append(len(findings))
+        return [
+            Verdict(
+                decision="publicar" if each.quote == good.quote else "descartar",
+                reason="",
+                message=each.message,
+                explanation=each.explanation,
+                interest=3,
+            )
+            for each in findings
+        ]
+
+    monkeypatch.setattr("clima_peru.reading.interpret.judge", judge)
+    # The second run finds the reading judged and leaves it alone.
+    for _ in range(2):
+        library.judge_readings([paper], tmp_path, readings, before="2026-12-26")
+
+    (judged,) = library.load_readings(readings)
+    assert judged.findings == [msgspec.structs.replace(good, interest=3)]
+    assert asked == [2]

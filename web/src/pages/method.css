@@ -48,6 +48,10 @@
     line-height: 1.55;
   }
 
+  & p + p {
+    margin-top: var(--space-3);
+  }
+
   & a {
     color: var(--accent);
     text-decoration: underline;

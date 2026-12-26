@@ -5,8 +5,9 @@ turns that JSON into one SQLite file. A web process reads the file and serves
 the API and the site.
 
 ```text
-OpenAlex ---- clima fetch --> data/candidates.json.gz
-open copies - clima texts --> data/texts/
+OpenAlex ------ clima fetch --> data/candidates.json.gz
+LA Referencia - clima fetch --> data/repositories.json.gz
+open copies --- clima texts --> data/texts/
                                    |
                               clima read ----> readings/<study>.json
                                                     |
@@ -40,6 +41,7 @@ These are in `src/clima_peru`.
 | ------------------- | ------------------------------------------------------------ |
 | `cli.py`            | The `clima` commands                                         |
 | `openalex.py`       | Downloads the candidate records and finds open copies        |
+| `lareferencia.py`   | Downloads the records of Peru's repositories                 |
 | `corpus.py`         | Selects the papers to read                                   |
 | `reading/`          | Turns the text of a paper into checked findings              |
 | `answering/`        | Holds the questions and answers them from the findings       |

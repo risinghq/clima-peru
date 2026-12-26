@@ -1,5 +1,6 @@
 """Turns the text of one paper into findings in plain Spanish."""
 
+from collections.abc import Sequence
 from datetime import UTC, datetime
 
 import msgspec
@@ -53,8 +54,19 @@ def interpret(paper: Paper, text: str, source: Source) -> Interpretation:
     return Interpretation(reading, notes)
 
 
+def judge_again(paper: Paper, text: str, reading: Reading) -> Interpretation:
+    """The same reading with only the findings that pass today's judge."""
+    notes: list[tuple[str, str]] = []
+    checked = _judged(paper, text, reading.findings, notes)
+
+    judged = msgspec.structs.replace(
+        reading, judge=JUDGE, date=datetime.now(UTC).date().isoformat(), findings=checked
+    )
+    return Interpretation(judged, notes)
+
+
 def _judged(
-    paper: Paper, text: str, findings: list[Finding], notes: list[tuple[str, str]]
+    paper: Paper, text: str, findings: Sequence[Finding], notes: list[tuple[str, str]]
 ) -> list[CheckedFinding]:
     verdicts = judge(paper, text, findings, JUDGE)
     if len(verdicts) != len(findings):

@@ -22,6 +22,18 @@ The result is `readings/<study id>.json`. A study with no finding worth telling
 keeps a file with an empty list, so it is not read again. A study read from its
 abstract is read again when `clima texts` brings its full text.
 
+When the rules of the judge in `instructions.py` change, judge the older
+findings again. This drops or corrects findings and keeps the quotes, so the ids
+that answers cite stay valid. Reading the study again would swap good findings
+for others.
+
+```sh
+uv run clima judge --before 2026-12-26
+```
+
+The day is the one the rules changed. A reading holds the day it was last
+judged, so a run that stops can be started again.
+
 A reading keeps the unit of the study. `src/clima_peru/units.py` shows megagrams
 and larger units as tonnes when a finding is published.
 

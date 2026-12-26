@@ -2,6 +2,8 @@
 
 import re
 
+from unicodedata import combining, normalize
+
 
 TOPICS = (
     "tiempo",
@@ -48,15 +50,35 @@ REGIONS = (
     "ucayali",
 )
 
-PERU = re.compile(r"\bper(?:u|ú|uvians?|uan[oa]s?)\b", re.IGNORECASE)
-
+# These look at words without accents.
+PERU = re.compile(r"\bper(?:u|uvians?|uan[oa]s?)\b", re.IGNORECASE)
+REGION = re.compile(
+    rf"\b(?:{'|'.join(each.replace('-', ' ') for each in REGIONS)})\b", re.IGNORECASE
+)
 CLIMATE = re.compile(
-    r"\b(?:climat|clima\b|calentamiento global|global warming|glacia|glaciar|el ni[nñ]o\b|enso\b"
-    r"|drought|sequ[ií]a|greenhouse gas|efecto invernadero|deforest"
+    r"\b(?:climat|clima\b(?! (?:organizacional|laboral|institucional|social|escolar|familiar))"
+    r"|calentamiento global|global warming|glacia|el nino\b|enso\b"
+    r"|drought|sequia|greenhouse gas|efecto invernadero|deforest"
     r"|carbon (?:stock|sequest|emission|footprint)|huella de carbono)",
     re.IGNORECASE,
 )
 
 
-def is_about_peru_climate(text: str) -> bool:
-    return bool(PERU.search(text) and CLIMATE.search(text))
+def names_peru(text: str) -> bool:
+    return bool(PERU.search(without_accents(text)))
+
+
+def names_region(text: str) -> bool:
+    return bool(REGION.search(without_accents(text)))
+
+
+def names_climate(text: str) -> bool:
+    return count_climate(text) > 0
+
+
+def count_climate(text: str) -> int:
+    return len(CLIMATE.findall(without_accents(text)))
+
+
+def without_accents(text: str) -> str:
+    return "".join(each for each in normalize("NFD", text) if not combining(each))

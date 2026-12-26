@@ -26,7 +26,7 @@ const LIMITS = [
   {
     name: "Faltan estudios",
     about:
-      "No están los que OpenAlex no registra, y pueden faltar algunos hechos desde otros países.",
+      "Solo buscamos en dos catálogos abiertos. Pueden faltar informes y trabajos hechos desde otros países.",
   },
   {
     name: "Más hallazgos no es más cambio",
@@ -76,10 +76,14 @@ function Notes() {
       <section>
         <h2>De dónde salen los estudios</h2>
         <p>
-          De <a href="https://openalex.org">OpenAlex</a>, un catálogo abierto de la investigación
-          mundial. Entran los trabajos que tratan del clima y nombran al Perú, si los firma alguien
-          de una institución peruana o si el catálogo los clasifica como estudios sobre el país.
-          Quedan fuera los retractados.
+          Los artículos vienen sobre todo de <a href="https://openalex.org">OpenAlex</a>, un
+          catálogo abierto de la investigación mundial. Las tesis y los informes de institutos como
+          Senamhi, Inaigem e Imarpe vienen de los repositorios peruanos que reúne{" "}
+          <a href="https://www.lareferencia.info">LA Referencia</a>.
+        </p>
+        <p>
+          Entran los trabajos que tratan del clima y nombran al Perú o a una de sus regiones. Quedan
+          fuera los retractados y los boletines periódicos.
         </p>
       </section>
       <section>

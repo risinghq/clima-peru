@@ -8,12 +8,13 @@ from subprocess import TimeoutExpired
 import httpx2
 import msgspec
 
+from clima_peru.lareferencia import is_repository_id
 from clima_peru.openalex import fetch_open_copies
 from clima_peru.paper import Paper
 from clima_peru.reading.codex import ModelError
 from clima_peru.reading.finding import Reading, Source
-from clima_peru.reading.interpret import interpret
-from clima_peru.reading.texts import fetch_text
+from clima_peru.reading.interpret import Interpretation, interpret, judge_again
+from clima_peru.reading.texts import fetch_text, open_client
 
 
 DOWNLOADS = 16
@@ -25,13 +26,16 @@ MIN_ABSTRACT = 500
 def download_texts(papers: Sequence[Paper], texts: Path) -> None:
     """Keep each text in a file. An empty file marks a paper with no readable copy."""
     texts.mkdir(parents=True, exist_ok=True)
-    missing = [each for each in papers if each.open_url and not _text_file(texts, each).exists()]
-    copies = fetch_open_copies([each.id for each in missing])
+    is_open = [each for each in papers if each.open_url or each.copies]
+    missing = [each for each in is_open if not _text_file(texts, each).exists()]
+    in_openalex = [each.id for each in missing if not is_repository_id(each.id)]
+    copies = fetch_open_copies(in_openalex)
 
-    with httpx2.Client(timeout=httpx2.Timeout(30, connect=10)) as client:
+    with open_client() as client:
 
         def download(paper: Paper) -> str:
-            text = fetch_text(client, paper.title, copies.get(paper.id, [])) or ""
+            addresses = [*copies.get(paper.id, []), *paper.copies]
+            text = fetch_text(client, paper.title, addresses) or ""
             _text_file(texts, paper).write_text(text)
             return f"{len(text):,} characters"
 
@@ -46,9 +50,7 @@ def read_papers(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
         text, source = _best_text(paper, texts)
         result = interpret(paper, text, source)
         write_reading(readings, result.reading)
-
-        notes = "".join(f"\n    {message}\n      {reason}" for message, reason in result.notes)
-        return f"{len(result.reading.findings)} findings from the {source} text{notes}"
+        return f"{len(result.reading.findings)} findings from the {source} text{_notes(result)}"
 
     read_from = {each.study.id: each.source for each in load_readings(readings)}
 
@@ -58,6 +60,31 @@ def read_papers(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
         return bool(text) and read_from.get(paper.id) not in {source, "full"}
 
     _run_all([each for each in papers if is_waiting(each)], read, READERS)
+
+
+def judge_readings(papers: Sequence[Paper], texts: Path, readings: Path, before: str) -> None:
+    """Judge again the findings last judged before a day, after the judge's rules change."""
+    old = {
+        each.study.id: each
+        for each in load_readings(readings)
+        if each.findings and each.date < before
+    }
+    waiting = [each for each in papers if each.id in old and _best_text(each, texts)[0]]
+    print(f"{len(old) - len(waiting)} studies have no text here to judge against")
+
+    def judge(paper: Paper) -> str:
+        reading = old[paper.id]
+        result = judge_again(paper, _best_text(paper, texts)[0], reading)
+        write_reading(readings, result.reading)
+
+        kept = len(result.reading.findings)
+        return f"{kept} of {len(reading.findings)} findings stay{_notes(result)}"
+
+    _run_all(waiting, judge, READERS)
+
+
+def _notes(result: Interpretation) -> str:
+    return "".join(f"\n    {message}\n      {reason}" for message, reason in result.notes)
 
 
 def write_reading(readings: Path, reading: Reading) -> None:

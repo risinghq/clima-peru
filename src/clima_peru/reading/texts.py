@@ -5,6 +5,7 @@ import re
 import threading
 
 from collections.abc import Iterator, Sequence
+from pathlib import Path
 from typing import Any
 from xml.etree import ElementTree
 
@@ -12,13 +13,15 @@ import httpx2
 import msgspec
 import pypdfium2 as pdfium  # pyright: ignore[reportMissingTypeStubs]
 
-from clima_peru.reading.dspace import file_addresses, files_address
+from clima_peru.reading.dspace import file_addresses, files_address, item_address
 
 
 EUROPE_PMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 AGENT = {"User-Agent": "Mozilla/5.0 (compatible; open-research-reader)"}
 MAX_BYTES = 40_000_000
 OK = 200
+# IMARPE's server does not send this public certificate, which links its own to a trusted root.
+MISSING_CERTIFICATE = Path(__file__).with_name("sectigo-dv-r36.pem")
 
 # Shorter than this is a cover page, a scan or a notice.
 MIN_CHARACTERS = 6_000
@@ -44,6 +47,12 @@ class _Download(msgspec.Struct, frozen=True):
     # Where the redirects ended.
     url: str
     body: bytes
+
+
+def open_client() -> httpx2.Client:
+    certificates = httpx2.create_ssl_context()
+    certificates.load_verify_locations(MISSING_CERTIFICATE)
+    return httpx2.Client(timeout=httpx2.Timeout(30, connect=10), verify=certificates)
 
 
 def fetch_text(client: httpx2.Client, title: str, copies: Sequence[str]) -> str | None:
@@ -90,7 +99,9 @@ def _addresses_in(client: httpx2.Client, page: _Download) -> Iterator[str]:
     if named:
         yield html.unescape(named[1].decode(errors="replace"))
 
-    listed = files_address(page.url)
+    described = item_address(page.url, page.body)
+    item = _open(client, described) if described else page
+    listed = item and files_address(item.url)
     listing = _download(client, listed) if listed else None
     if listing:
         yield from file_addresses(listing, MAX_BYTES)

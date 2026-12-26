@@ -8,15 +8,14 @@ import pytest
 from clima_peru.answering import proof as answer_proof
 from clima_peru.answering.answer import Statement
 from clima_peru.finding_record import records_of
-from clima_peru.paper import Paper
 from clima_peru.reading import proof
 from clima_peru.reading.finding import Figure
 
-from .conftest import GLACIER, GLACIER_ID
+from .conftest import GLACIER, GLACIER_ID, glacier_paper
 
 
 TEXT = "Introducción. El área gla-\nciar se redujo 48% entre 2000 y 2020. La lluvia subió 1.6 mm."
-PAPER = msgspec.convert(msgspec.to_builtins(GLACIER.study) | {"abstract": ""}, Paper)
+PAPER = glacier_paper()
 
 
 def fault_of(**changes: Any) -> str | None:

@@ -47,8 +47,12 @@ def judge(paper: Paper, text: str, findings: Sequence[Finding], model: str) -> l
 
 def apply(verdict: Verdict, finding: Finding) -> CheckedFinding:
     fields = msgspec.structs.asdict(finding)
-    fields |= {"message": verdict.message, "explanation": verdict.explanation}
-    return CheckedFinding(**fields, interest=verdict.interest)
+    fields |= {
+        "message": verdict.message,
+        "explanation": verdict.explanation,
+        "interest": verdict.interest,
+    }
+    return CheckedFinding(**fields)
 
 
 def _figure(finding: Finding) -> str:

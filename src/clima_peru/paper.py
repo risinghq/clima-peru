@@ -25,9 +25,11 @@ class Study(msgspec.Struct, frozen=True):
 
 
 class Paper(Study, frozen=True):
-    """A study with the abstract, which only the reader of the paper needs."""
+    """A study with what only its reader needs."""
 
     abstract: str
+    # Addresses in Peru's repositories that may hold the full text.
+    copies: list[str]
 
 
 def study_of(paper: Paper) -> Study:
