@@ -2,22 +2,28 @@
   "slug": "hidroelectricas",
   "question": "¿Habrá agua para las hidroeléctricas?",
   "short": {
-    "text": "No hay una sola respuesta: el agua para las hidroeléctricas podría disminuir en algunas cuencas, pero las proyecciones cambian según el lugar y el escenario.",
+    "text": "Dependería de la cuenca y de las lluvias. En el Perú, las hidroeléctricas potenciales podrían producir hasta 11% menos de energía garantizada en años secos hacia 2050.",
     "findings": [
       "W2617847387-bf1f",
-      "W3083218867-9844",
-      "W3138590722-e80a"
+      "W4411234276-4c13"
     ]
   },
   "known": [
     {
-      "text": "En el Perú, las hidroeléctricas potenciales podrían producir hasta 11% menos de energía garantizada en años secos hacia 2050. El resultado cambiaría según la zona y el escenario.",
+      "text": "En el Perú, el agua disponible para las hidroeléctricas estudiadas cambiaría de forma distinta según la cuenca.",
       "findings": [
-        "W4411234276-4c13"
+        "W2617847387-bf1f"
       ]
     },
     {
-      "text": "En la cordillera Vilcanota, una fuerte reducción de lluvias podría hacer retroceder los glaciares y reducir el agua disponible para generar electricidad y otros usos hacia 2100.",
+      "text": "Varios estudios coinciden en que el agua para generar electricidad podría reducirse en periodos secos. En Chaglla, los periodos de poco caudal podrían alargarse hasta 40 %; en la cuenca del río Santa, habría entre 11% y 16% menos agua en la estación seca hacia 2050.",
+      "findings": [
+        "W4220939130-518b",
+        "W3083218867-9844"
+      ]
+    },
+    {
+      "text": "En la cordillera Vilcanota, una fuerte reducción de lluvias podría hacer retroceder los glaciares y dejar menos agua para generar electricidad hacia 2100.",
       "findings": [
         "W2559104859-bb1e"
       ]
@@ -29,7 +35,7 @@
       ]
     },
     {
-      "text": "En el Mantaro, la generación hidroeléctrica creció hasta 2006 y luego bajó gradualmente hasta 2024. El estudio no prueba que la lluvia o El Niño hayan causado por sí solos esos cambios.",
+      "text": "En el complejo hidroenergético del Mantaro, la generación creció hasta 2006 y luego bajó gradualmente hasta 2024. El estudio no prueba que la lluvia o El Niño causaran por sí solos esos cambios.",
       "findings": [
         "W7196940371-de6b"
       ]
@@ -37,7 +43,7 @@
   ],
   "disputed": [
     {
-      "text": "Las proyecciones para el Perú apuntan en distintas direcciones: la energía garantizada de hidroeléctricas potenciales bajaría en años secos hacia 2050, mientras que la capacidad utilizable mensual de centrales grandes subiría hacia 2100. Los estudios consideran medidas, centrales y periodos distintos.",
+      "text": "Las proyecciones nacionales apuntan en distintas direcciones: la energía garantizada de hidroeléctricas potenciales podría bajar en años secos hacia 2050, mientras la capacidad utilizable mensual de grandes centrales podría subir hacia 2100. Los estudios consideran centrales, periodos y medidas distintos.",
       "findings": [
         "W4411234276-4c13",
         "W3138590722-e80a"
@@ -46,23 +52,35 @@
   ],
   "missing": [
     {
-      "text": "Faltan mediciones en campo para confirmar los lugares identificados como potenciales para hidroeléctricas en el Perú; las proyecciones también dependen de los modelos y escenarios usados.",
+      "text": "Falta medir y evaluar qué cuencas que abastecen a las centrales instaladas tendrían más o menos agua. El estudio disponible no identifica esos cambios por cuenca.",
       "findings": [
-        "W4411234276-4c13"
+        "W2617847387-bf1f"
       ]
     },
     {
-      "text": "En la cuenca del Santa se necesita medir mejor el agua y las condiciones del clima para precisar la estimación de agua disponible en cada localidad.",
+      "text": "En Vilcanota, haría falta calcular cuánto retrocederían los glaciares y cuánta electricidad se perdería bajo los escenarios de reducción de lluvias.",
       "findings": [
-        "W3083218867-9844"
+        "W2559104859-bb1e"
+      ]
+    },
+    {
+      "text": "Para las hidroeléctricas potenciales del Perú, haría falta verificar en campo los lugares identificados y evaluar los costos de construcción.",
+      "findings": [
+        "W4411234276-4c13"
       ]
     }
   ],
   "actions": [
     {
-      "text": "En la cuenca Vilcanota-Urubamba, un modelo evaluó instalar muchos reservorios pequeños. Podrían almacenar por temporada tanta agua como la que se perdería por el retroceso glaciar, aunque falta comprobar su funcionamiento en campo.",
+      "text": "En la central Callahuanca, se calculó cómo repartir la potencia entre los grupos según su rendimiento. La metodología ayuda a usar mejor el agua cuando la central funciona por debajo de su capacidad.",
       "findings": [
-        "W7222581877-927a"
+        "PE_a2dd4e3d4f5a43f21cd330f2322d3556-1cad"
+      ]
+    },
+    {
+      "text": "En la cuenca del río Piura, se compararon registros de caudal y viento. Como suelen ir en sentidos opuestos, combinarlos podría ayudar a sostener la generación cuando una fuente baje.",
+      "findings": [
+        "PE_1ac35ded6af41680bc646b60e9f429bc-3e4a"
       ]
     }
   ],

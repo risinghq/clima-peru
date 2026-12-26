@@ -2,41 +2,42 @@
   "slug": "incendios",
   "question": "¿Por qué hay más incendios forestales?",
   "short": {
-    "text": "No hay una sola causa confirmada. En los Andes y la Amazonía, varios años secos coincidieron con más incendios o mayor daño, pero esa coincidencia no demuestra por sí sola qué los causó.",
+    "text": "La sequedad está relacionada con más incendios en algunas zonas, pero los estudios no permiten explicar por completo su aumento. En los páramos del Perú no se confirmó un aumento del área quemada.",
     "findings": [
-      "W3205206607-177d",
-      "W2145327161-3eb9",
-      "W3136182649-cbe3"
+      "W2977446810-76d6",
+      "W3136182649-cbe3",
+      "W4409137431-acd2"
     ]
   },
   "known": [
     {
-      "text": "Varios estudios coinciden en relacionar los años secos con más incendios. En los Andes peruanos aumentaron entre 100% y 400% en 2005, 2010 y 2016; en Chachapoyas también coincidieron episodios secos con años de más incendios.",
+      "text": "Varios estudios coinciden en relacionar los periodos secos con más incendios. En los Andes, los aumentos de 2005 y 2010 se asociaron con sequías extremas en la Amazonía; en Chachapoyas también coincidieron episodios secos con años de más incendios.",
       "findings": [
-        "W3205206607-177d",
+        "W2977446810-76d6",
         "W3136182649-cbe3"
       ]
     },
     {
-      "text": "En la Amazonía peruana, la sequía extrema de 2005 coincidió con el mayor daño por incendios forestales.",
+      "text": "En la Amazonía peruana, la sequía extrema de 2005 coincidió con la mayor superficie de bosque quemada entre 2000 y 2011. La coincidencia apunta a un mayor riesgo en años muy secos.",
       "findings": [
         "W2145327161-3eb9"
       ]
     },
     {
-      "text": "En pastizales de alta montaña de Cusco, pruebas de fuego indicaron que la cantidad de hierba seca y su humedad influyeron en que el fuego siguiera avanzando.",
+      "text": "En Junín, la sequedad de la vegetación fue la señal más importante para ubicar zonas propensas al fuego. En la ciudad del Cusco, el pajonal y los arbustos, con calor y poca humedad, forman zonas de alto peligro.",
       "findings": [
-        "W2503764628-c3ba"
+        "PE_b9552751d6575f5ce71daf332f4a510f-c4d3",
+        "PE_e86a992b0b27a0cdcea69959dbf36cd9-af8b"
       ]
     },
     {
-      "text": "En los Andes peruanos, los incendios se concentraron entre agosto y noviembre, especialmente en Cusco, Cajamarca, Puno y Apurímac. Fueron más frecuentes al final de la época seca y al comenzar las lluvias.",
+      "text": "En los Andes peruanos, los incendios se concentraron entre agosto y noviembre, sobre todo en Cusco, Cajamarca, Puno y Apurímac. Ocurrieron con mayor frecuencia al final de la época seca y al comenzar las lluvias.",
       "findings": [
         "W2977446810-9a92"
       ]
     },
     {
-      "text": "En los bosques de turba del Perú, el 75 % de las emisiones por incendios estuvo ligado a la agricultura entre 2020 y 2021. Esa cifra se refiere a emisiones, no a la cantidad de incendios.",
+      "text": "En los bosques de turba del Perú, se estimó que el 75 % de las emisiones por incendios entre 2020 y 2021 estuvo ligado a la agricultura. La estimación no indica qué proporción de incendios se debió a esa actividad.",
       "findings": [
         "W4408427962-86b7"
       ]
@@ -45,29 +46,30 @@
   "disputed": [],
   "missing": [
     {
-      "text": "Hace falta medir más datos de vegetación, clima y circulación del aire para entender mejor las causas de los incendios en los Andes y la Amazonía peruanos.",
+      "text": "Falta medir más datos de vegetación, clima y circulación del aire para entender mejor las causas de los incendios en los Andes. La coincidencia con sequías no demuestra que estas los causen por sí solas.",
       "findings": [
-        "W2977446810-76d6"
+        "W2977446810-76d6",
+        "W3205206607-3c22"
       ]
     },
     {
-      "text": "Hace falta medir el área quemada con imágenes más completas para saber si está aumentando en los páramos del Perú. La subida aparente no se confirmó tras corregir los cambios en la detección.",
+      "text": "Haría falta medir mejor el área quemada y los incendios en los páramos para aclarar sus cambios a lo largo del tiempo. Algunos años tuvieron pocas imágenes y el registro puede subestimar las áreas quemadas.",
       "findings": [
         "W4409137431-acd2"
-      ]
-    },
-    {
-      "text": "Hace falta observar más lugares de Chachapoyas para precisar la relación entre sequías e incendios: el estudio usó una estación y datos estimados en una zona con pocas estaciones meteorológicas.",
-      "findings": [
-        "W3136182649-cbe3"
       ]
     }
   ],
   "actions": [
     {
-      "text": "En los Andes peruanos se evaluó el agua en la vegetación como posible señal de alerta: menos agua coincidió con más días secos y más incendios. La señal podría apoyar la prevención, pero no predice por sí sola que habrá fuego.",
+      "text": "En los Andes peruanos se evaluó el agua de la vegetación como señal de alerta: menos agua coincidió con más días secos y más incendios. La señal no predice por sí sola que habrá fuego.",
       "findings": [
         "W3205206607-3c22"
+      ]
+    },
+    {
+      "text": "En Junín, un mapa clasificó 262 100 hectáreas con muy alta susceptibilidad a incendios. Identifica zonas propensas, pero no predice con certeza dónde ni cuándo ocurrirá un incendio.",
+      "findings": [
+        "PE_b9552751d6575f5ce71daf332f4a510f-f5a8"
       ]
     }
   ],

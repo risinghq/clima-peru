@@ -2,54 +2,54 @@
   "slug": "ninos-y-nutricion",
   "question": "¿Cómo afecta el clima a los niños?",
   "short": {
-    "text": "El clima se relaciona con la salud, la alimentación y la memoria de los niños. En Perú se observaron asociaciones con el peso y la talla, y en distintos lugares con diarrea y problemas respiratorios.",
+    "text": "El clima se relaciona con la salud, el crecimiento y el aprendizaje de los niños. Los efectos observados varían según el lugar y las condiciones del tiempo.",
     "findings": [
       "W2277677912-4ca6",
       "W2277677912-4ca6-2",
       "W3130772428-b98d",
-      "W3125497442-ffcf",
-      "W2905237065-8ca0",
       "W4399327717-e822"
     ]
   },
   "known": [
     {
-      "text": "En Perú, el calor extremo durante el embarazo se asoció con menor peso al nacer y menor talla en los primeros cinco años de vida.",
+      "text": "En Perú, varios estudios coinciden en relacionar el calor durante el embarazo con menor peso al nacer. También se asoció con menor talla en los primeros años de vida.",
       "findings": [
         "W2277677912-4ca6",
+        "W7110552497-7dff",
         "W2277677912-4ca6-2"
       ]
     },
     {
-      "text": "En provincias del Perú, las semanas más cálidas se asociaron con más consultas por diarrea infantil. Durante El Niño, las consultas también aumentaron en las provincias donde menos hogares tenían agua entubada.",
+      "text": "En Perú, las semanas más cálidas se asociaron con más consultas por diarrea infantil. En provincias con poco acceso a agua entubada, durante El Niño también hubo más consultas.",
       "findings": [
         "W3130772428-b98d",
         "W3130772428-1ef3"
       ]
     },
     {
-      "text": "En la zona Suni de Puno, las semanas más frías y secas se asociaron con más infecciones respiratorias en niños pequeños. En Iquitos, las muertes por neumonía en menores de cinco años tendían a aumentar cuando subía la temperatura mínima.",
+      "text": "En Iquitos, las muertes por neumonía en niños pequeños tendieron a aumentar cuando subió la temperatura mínima. En la zona Suni de Puno, las semanas más frías y secas se asociaron con más infecciones respiratorias en niños pequeños.",
       "findings": [
-        "W3125497442-ffcf",
-        "W4313248689-d742"
+        "W4313248689-d742",
+        "W3125497442-ffcf"
       ]
     },
     {
-      "text": "En la Amazonía peruana, las niñas consumieron menos energía que los niños durante años con El Niño y La Niña. Durante La Niña, los niños pequeños consumieron más energía en promedio, aunque continuaron las diferencias entre niñas y niños.",
-      "findings": [
-        "W2905237065-8ca0",
-        "W2905237065-8ca0-2"
-      ]
-    },
-    {
-      "text": "En las comunidades peruanas estudiadas, las lluvias anormales durante el embarazo y los primeros dos años se asociaron con menor memoria de trabajo en los niños.",
+      "text": "En comunidades peruanas estudiadas, las lluvias anormales durante el embarazo y los primeros años se asociaron con menor memoria de trabajo en los niños.",
       "findings": [
         "W4399327717-e822"
       ]
     },
     {
-      "text": "Los niños nacidos en Loreto y Ucayali en la década de 2030 podrían sufrir el mayor deterioro de salud física del país, según una proyección.",
+      "text": "En la selva rural, el calor del año anterior se asoció con menor asistencia escolar de niños y más abandono de niñas y niños. En la sierra rural, los años fríos se asociaron con mayor asistencia y menor abandono.",
       "findings": [
+        "PE_99ec66a4e659494fcde424cd19850d23-73be",
+        "PE_99ec66a4e659494fcde424cd19850d23-2f1d"
+      ]
+    },
+    {
+      "text": "En Piura se registraron golpes de calor en niños durante fenómenos de El Niño. En Loreto y Ucayali, los niños nacidos en la década de 2030 podrían sufrir el mayor deterioro de salud física del país.",
+      "findings": [
+        "W2604796798-7a6a",
         "W2793105713-4fa5"
       ]
     }
@@ -57,21 +57,35 @@
   "disputed": [],
   "missing": [
     {
-      "text": "Habría que medir cómo afectan estas condiciones a los niños en otras zonas y comunidades del Perú. Los resultados de la Amazonía y de las comunidades donde se estudió la memoria no representan necesariamente a todo el país.",
+      "text": "Para saber cuánto de las enfermedades infantiles se debe al clima, habría que estudiar sus causas: las relaciones observadas no prueban que el calor o el frío causaran cada caso.",
       "findings": [
-        "W2905237065-8ca0",
+        "W3130772428-b98d",
+        "W3125497442-ffcf",
+        "W4313248689-d742"
+      ]
+    },
+    {
+      "text": "Habría que medir los efectos de las lluvias en el aprendizaje de niños de más comunidades, incluidas familias que migraron. La muestra estudiada no representa a todo el Perú ni midió directamente el rendimiento escolar.",
+      "findings": [
         "W4399327717-e822"
       ]
     },
     {
-      "text": "Habría que estudiar de qué manera el calor afecta la salud infantil y medir si sus efectos son iguales en las distintas zonas. Las asociaciones observadas no prueban por sí solas que el calor sea la causa.",
+      "text": "Habría que estudiar cómo afecta el calor a la salud infantil y cuántos niños sufrirían ese deterioro en el futuro. La proyección no identifica los mecanismos concretos y supone que los nacimientos mantendrán su distribución de 2010.",
       "findings": [
         "W2793105713-4fa5",
-        "W2277677912-4ca6"
+        "W7110552497-7dff"
       ]
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "text": "En hogares peruanos estudiados, recibir apoyo de Juntos después de lluvias anormales se asoció con mejor control de impulsos en los niños. La comparación no permite asegurar que el programa causara la mejora.",
+      "findings": [
+        "W7225211543-8b12"
+      ]
+    }
+  ],
   "writer": "gpt-6.1-terra",
   "date": "2026-12-26"
 }
