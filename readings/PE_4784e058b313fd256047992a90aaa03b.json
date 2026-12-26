@@ -1,0 +1,96 @@
+{
+  "study": {
+    "id": "PE_4784e058b313fd256047992a90aaa03b",
+    "title": "Anomalías del campo gravitacional en la Región Lima y Callao",
+    "year": 2021,
+    "kind": "report",
+    "source": "Universidad Nacional del Callao",
+    "authors": [
+      {
+        "name": "Juan Neil Mendoza Nolorbe",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12952/5677",
+    "open_url": "https://hdl.handle.net/20.500.12952/5677"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Lima y Callao llueve poco de mayo a agosto y la lluvia vuelve a subir hasta alcanzar su máximo en marzo.",
+      "explanation": "Se compararon registros mensuales de lluvia entre 2002 y 2016. La población enfrenta una estación seca marcada y un periodo lluvioso que culmina en marzo.",
+      "quote": "El ciclo intranual de los datos de precipirtación evidencia una variación estacional, la precipitación es mínima entre mayo - mgosto mostrando una estación seca en estos meses, a partir de mgosto la precipitación aumenta alcanzando su valor máximo en el mes marzo.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Región Lima-Callao",
+      "period": "2002–2016",
+      "interest": 3
+    },
+    {
+      "message": "En Lima y Callao, la lluvia y el agua almacenada muestran su mayor relación con dos meses de diferencia.",
+      "explanation": "Compararon registros mensuales de lluvia y de agua almacenada entre 2002 y 2016. La relación más fuerte apareció con un retraso de dos meses.",
+      "quote": "La precipitación y las anomalías gravitacionales están correlacionadas, presentan un coeficiente de correlación máximo de 0.8677 para un retraso de 2 meses.",
+      "figure": {
+        "value": "2 meses",
+        "meaning": "Demora entre lluvia y agua almacenada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Región Lima-Callao",
+      "period": "2002–2016",
+      "interest": 3
+    },
+    {
+      "message": "En Lima y Callao, El Niño se asoció con más agua almacenada en 2009-2010 y 2015-2016; en el último caso, la lluvia no subió igual.",
+      "explanation": "Se revisaron las series mensuales del agua almacenada, la lluvia y El Niño entre 2002 y 2016. El aumento del agua fue especialmente claro durante el evento fuerte de 2015-2016, aun sin un aumento similar de la lluvia.",
+      "quote": "Se encontró que los eventos de El Niño moderado 10/2009 - 05/2010 y El Niño fuerte 03/2015 - 06/2016, están estrechamente relacionados con un incremento de las anomalías gravitacionales. Existe un aumento significativo en las anomalías gravitacionales que no se percibe en los datos de precipitación relacionado con El Niño 03/2015 - 06/2016.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "el-nino",
+        "agua",
+        "riesgos"
+      ],
+      "place": "Región Lima-Callao",
+      "period": "2002–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no permite afirmar que la lluvia o El Niño causen por sí solos los cambios del agua almacenada. Solo analiza Lima-Callao y no pudo contrastar los resultados con mediciones sistemáticas de pozos."
+}

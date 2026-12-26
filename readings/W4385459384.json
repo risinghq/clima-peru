@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "W4385459384",
+    "title": "PROBABILIDAD DE OCURRENCIA DE INCENDIOS FORESTALES EN APURÍMAC",
+    "year": 2023,
+    "kind": "article",
+    "source": "Hatun Yachay Wasi",
+    "authors": [
+      {
+        "name": "Niltón B. Rojas Briceño",
+        "institutions": [
+          "Universidad Tecnológica de Los Andes"
+        ]
+      },
+      {
+        "name": "Carolina Soto Carrión",
+        "institutions": [
+          "Universidad Tecnológica de Los Andes"
+        ]
+      },
+      {
+        "name": "Shírley Jhovanna Tuesta Mendoza",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Jhonsy O. Silva-López",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Gregorio Sáenz Pohl",
+        "institutions": [
+          "Universidad Nacional Santiago Antúnez de Mayolo"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.57107/hyw.v2i2.49",
+    "url": "https://doi.org/10.57107/hyw.v2i2.49",
+    "open_url": "https://revistas.utea.edu.pe/index.php/hyw/article/download/49/46"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Apurímac, una quinta parte del territorio tiene probabilidad alta o muy alta de incendios.",
+      "explanation": "El mapa se construyó con 1 312 incendios registrados entre 2003 y 2022. Señala una concentración importante del riesgo en el norte regional.",
+      "quote": "El 5.4 % (1134.20 km2) y 15 % (3171.54 km2) del territorio presenta probabilidad ‘Muy alta’ y ‘Alta’, respectivamente, para la ocurrencia de incendios.",
+      "figure": {
+        "value": "15 %",
+        "meaning": "Territorio con probabilidad alta"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "apurimac"
+      ],
+      "topics": [
+        "riesgos",
+        "bosques"
+      ],
+      "place": "norte de Apurímac",
+      "period": "2003–2022",
+      "interest": 4
+    },
+    {
+      "message": "El matorral andino concentra la mayor superficie con probabilidad muy alta de incendios en Apurímac.",
+      "explanation": "El estudio comparó el riesgo entre los ecosistemas de la región. El matorral andino encabeza las áreas identificadas, seguido por zonas agrícolas y pajonales.",
+      "quote": "Los ecosistemas de Matorral andino (561.25 km2), Zona agrícola (277.01 km2) y Pajonal de puna húmeda (230.37 km2) presentan las mayores superficies con probabilidad ‘muy alta’ de ocurrencia de incendios forestales.",
+      "figure": {
+        "value": "561,25 km²",
+        "meaning": "Matorral andino en riesgo muy alto"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "apurimac"
+      ],
+      "topics": [
+        "riesgos",
+        "bosques",
+        "agricultura"
+      ],
+      "place": "Apurímac",
+      "period": "2003–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "No permite saber cuándo ocurrirá un incendio ni afirmar que una sola condición lo causa. No incorporó la estacionalidad ni la heterogeneidad detallada de la vegetación."
+}

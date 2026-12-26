@@ -1,0 +1,91 @@
+{
+  "study": {
+    "id": "PE_cfa28459fd9040b20731f3dbbac20fb3",
+    "title": "El niño-oscilación del sur y el cambio de la cantidad total de agua almacenada sobre las regiones del Perú usando datos satelitales",
+    "year": 2023,
+    "kind": "report",
+    "source": "Universidad Nacional del Callao",
+    "authors": [
+      {
+        "name": "Juan Neil Mendoza Nolorbe",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12952/7213",
+    "open_url": "https://hdl.handle.net/20.500.12952/7213"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En las 24 regiones del Perú, el agua almacenada sube de diciembre a mayo y baja de junio a noviembre cada año.",
+      "explanation": "Se analizaron datos satelitales mensuales de 2004 a 2016 en las 24 regiones. Esto identifica el ciclo anual del agua almacenada en el país.",
+      "quote": "El análisis de las series de tiempo de los datos GRACE muestran que el agua total alamacenada tiene un ciclo de carga y recarga anual, en todas las 24 regiones del Perú. Aumenta de diciembre a mayo y disminuyen de junio a noviembre.",
+      "figure": {
+        "value": "24 regiones",
+        "meaning": "Regiones analizadas"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [
+        "amazonas",
+        "ancash",
+        "apurimac",
+        "arequipa",
+        "ayacucho",
+        "cajamarca",
+        "callao",
+        "cusco",
+        "huancavelica",
+        "huanuco",
+        "ica",
+        "junin",
+        "la-libertad",
+        "lambayeque",
+        "lima",
+        "loreto",
+        "madre-de-dios",
+        "moquegua",
+        "pasco",
+        "piura",
+        "puno",
+        "san-martin",
+        "tacna",
+        "tumbes",
+        "ucayali"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": "Perú",
+      "period": "2004–2016",
+      "interest": 4
+    },
+    {
+      "message": "En Tumbes y Piura, el agua almacenada tuvo picos más intensos durante El Niño fuerte de 2015-2016.",
+      "explanation": "Se compararon los registros satelitales de agua con los eventos de El Niño entre 2004 y 2016. La señal fue más marcada en los departamentos del norte.",
+      "quote": "Se puede observar el fenomeno de El Niño fuerte en el 2015/2016 tiene una relación con la cantidad total de agua almacenada que presenta picos de mayor intensidad en este evento, esto es mas evidente en los departamento del norte, tales como Tumbes y Piura.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura",
+        "tumbes"
+      ],
+      "topics": [
+        "agua",
+        "el-nino"
+      ],
+      "place": "Tumbes y Piura",
+      "period": "2004–2016",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no separa cuánto del agua almacenada corresponde a lluvia, suelo, aguas superficiales o agua subterránea. Tampoco contrasta los resultados con mediciones directas en pozos, lagos o lagunas."
+}

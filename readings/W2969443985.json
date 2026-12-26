@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "W2969443985",
+    "title": "EFECTOS DEL CAMBIO CLIMÁTICO SOBRE LA PRODUCCION DE ACEITUNA EN YARADA, REGION TACNA",
+    "year": 2013,
+    "kind": "article",
+    "source": "CIENCIA & DESARROLLO",
+    "authors": [
+      {
+        "name": "Juan Tonconi Quispe",
+        "institutions": [
+          "Universidad Nacional Jorge Basadre Grohmann"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.33326/26176033.2013.16.352",
+    "url": "https://doi.org/10.33326/26176033.2013.16.352",
+    "open_url": "https://revistas.unjbg.edu.pe/index.php/cyd/article/download/352/349"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Yarada, el modelo relaciona temperaturas máximas más altas con un mayor rendimiento del olivo, hasta un óptimo de 24,07 °C.",
+      "explanation": "El modelo relacionó el rendimiento con las temperaturas registradas entre 1993 y 2012. El promedio de las temperaturas máximas aún no había alcanzado el punto óptimo estimado.",
+      "quote": "el nivel de temperatura máxima aún no ha alcanzado a su óptimo (24,07°C). Un aumento de temperatura promedio máxima aumenta los rendimientos para este cultivo.",
+      "figure": {
+        "value": "24,07 °C",
+        "meaning": "Temperatura máxima óptima del olivo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "fundo Yarada",
+      "period": "1993–2012",
+      "interest": 3
+    },
+    {
+      "message": "En Yarada, el olivo rinde mejor cerca de 16,24 °C de temperatura mínima; las caídas extremas podrían perjudicar su productividad.",
+      "explanation": "El análisis calculó un umbral de temperatura mínima para la producción de aceituna. Las temperaturas mínimas registradas ya superaron ese punto óptimo, según el artículo.",
+      "quote": "Sucede lo contrario con el nivel de temperatura mínima (16.24°C), por lo que las caídas de la temperatura mínima extremas podría tener efectos desfavorables sobre este cultivo.",
+      "figure": {
+        "value": "16,24 °C",
+        "meaning": "Temperatura mínima óptima del olivo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "fundo Yarada",
+      "period": "1993–2012",
+      "interest": 3
+    },
+    {
+      "message": "Hacia 2030, el rendimiento de la aceituna en Yarada podría caer entre 4,94 % y 6,42 % según el escenario climático.",
+      "explanation": "El artículo proyectó el rendimiento con dos rangos de cambios climáticos para la costa peruana. La caída prevista sería pequeña, pero afectaría la producción de los agricultores de Yarada.",
+      "quote": "Considerado los Escenarios Climáticos al año 2030 para las zonas costeras del Perú, el SENAAIHI (2010), pronostica que al año 2030, ocurra unos descensos leves del rendimiento de la producción de aceituna. (4.94 % en el nivel bajo y 6.42% en el nivel alto).",
+      "figure": {
+        "value": "6,42 %",
+        "meaning": "Caída máxima proyectada del rendimiento"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "fundo Yarada",
+      "period": "hacia 2030",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio encuentra relaciones entre clima y rendimiento, pero no demuestra que el clima sea la única causa de los cambios. Además, el texto menciona tanto 2030 como 2050 para la proyección, por lo que el año proyectado no es completamente consistente."
+}

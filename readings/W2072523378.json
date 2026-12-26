@@ -59,18 +59,18 @@
     "url": "https://doi.org/10.15381/rpb.v21i3.10897",
     "open_url": "https://revistasinvestigacion.unmsm.edu.pe/index.php/rpb/article/download/10897/9831"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "Tras la sequía de 2010, las parcelas de Tambopata perdieron biomasa en promedio, pero el cambio no fue significativo.",
-      "explanation": "Se comparó el cambio de biomasa antes y después de la sequía en nueve parcelas. El balance posterior fue negativo, aunque la diferencia no fue significativa.",
-      "quote": "Antes de la sequía de 2010 se encontró un cambio en la biomasa de 1.88 t ha-1 año-1 y post sequía fue –0.18 t ha-1 año-1 en promedio, aunque la diferencia no fue significativa.",
+      "message": "En Tambopata, la biomasa crecía antes de 2010, pero después de la sequía bajó ligeramente en las parcelas observadas.",
+      "explanation": "Se midieron nueve parcelas entre 2003 y 2011 y se comparó la biomasa antes y después de la sequía de 2010. La caída sugiere un posible impacto de la sequía, aunque no fue estadísticamente significativa.",
+      "quote": "Previo al 2010 hubo un incremento de biomasa de 1.88 t ha-1 año-1 por contraste, en el periodo post sequía hubo una pérdida de biomasa de –0.18 t ha-1 año-1",
       "figure": {
-        "value": "−0,18 t por hectárea al año",
-        "meaning": "Cambio promedio tras la sequía"
+        "value": "−0,18 toneladas por hectárea al año",
+        "meaning": "Pérdida anual de biomasa tras la sequía"
       },
       "kind": "observado",
       "zones": [
@@ -81,12 +81,13 @@
       ],
       "topics": [
         "bosques",
-        "tiempo"
+        "agua",
+        "riesgos"
       ],
       "place": "Reserva Nacional Tambopata",
-      "period": "2008–2011",
+      "period": "2003–2011",
       "interest": 3
     }
   ],
-  "limits": "El estudio no demuestra que la sequía haya causado por sí sola la pérdida de biomasa, porque la diferencia no fue significativa. Sus resultados corresponden a nueve parcelas de la Reserva Nacional Tambopata y no representan a toda la Amazonía peruana."
+  "limits": "Con nueve parcelas y un periodo corto, el estudio no permite afirmar una tendencia de largo plazo ni atribuir con certeza la caída de biomasa a la sequía de 2010. Los autores advierten que la ecuación usada podría sobreestimar la biomasa."
 }

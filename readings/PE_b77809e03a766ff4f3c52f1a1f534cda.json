@@ -1,0 +1,50 @@
+{
+  "study": {
+    "id": "PE_b77809e03a766ff4f3c52f1a1f534cda",
+    "title": "Sistema de alerta de inundaciones en tiempo casi real usando percepción remota para el río Tumbes en Perú",
+    "year": 2010,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Luis Metzger Terrazas",
+        "institutions": []
+      },
+      {
+        "name": "Yunqing Xuan",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1048",
+    "open_url": "https://hdl.handle.net/20.500.12542/1048"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la cuenca del río Tumbes, un sistema web combina lluvia satelital y de una estación para generar caudales diarios y alertas.",
+      "explanation": "El sistema usa estimaciones de lluvia del satélite y una estación automática para calcular el caudal diario en El Tigre. Así, las autoridades pueden vigilar inundaciones aun donde faltan estaciones de lluvia.",
+      "quote": "Para ello se ha creado el modelo Sacramento (SAC-SMA). Es un modelo hidrológico que permite generar descargas diarias en la estación El Tigre. Este modelo recibe las estimaciones de lluvia mejoradas del satélite y de la estación automática.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Tumbes",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El texto no informa cuánto mejoraron las alertas ni con qué frecuencia fueron acertadas. Tampoco demuestra que el sistema reduzca los daños por inundaciones."
+}

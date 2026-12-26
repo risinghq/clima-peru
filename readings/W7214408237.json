@@ -1,0 +1,94 @@
+{
+  "study": {
+    "id": "W7214408237",
+    "title": "Modelamiento espacial para la estimación de reservas de carbono orgánico del suelo en el altiplano Puno -microcuenca Pacramayo",
+    "year": 2023,
+    "kind": "dissertation",
+    "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+    "authors": [
+      {
+        "name": "Daniel Canaza Mamani",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://repositorio.unap.edu.pe/handle/20.500.14082/23334",
+    "open_url": "https://repositorio.unap.edu.pe/bitstreams/be3dbcd6-8fbb-460d-b597-105f4d7b394f/download"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la microcuenca Pacramayo, los suelos de la zona montañosa guardan más carbono que los de la zona aluvial.",
+      "explanation": "Se estimaron las reservas del suelo y se compararon las zonas aluvial y montañosa. La diferencia señala que las áreas montañosas concentran más carbono.",
+      "quote": "El Kriging Ordinario mostró que el COS varía entre 1.93 y 6.81 kg/m², siendo menor en la zona aluvial y mayor en la región montañosa.",
+      "figure": {
+        "value": "6,81 kg/m²",
+        "meaning": "Reserva máxima de carbono del suelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "bosques"
+      ],
+      "place": "microcuenca Pacramayo",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Pacramayo, las capas profundas del suelo guardan menos carbono que la superficie, tanto en las zonas bajas como en las altas.",
+      "explanation": "El estudio calculó las reservas en tres profundidades del suelo y encontró una disminución en los horizontes más profundos. Esto ubica la mayor reserva de carbono cerca de la superficie.",
+      "quote": "En cuanto a la profundidad de 45-105 cm (Figura 24), los valores de carbono orgánico del suelo (COS) en toda el área oscilan entre 0,87 kg/m2y 2,65 kg/m2. Estos resultados indican que las capas más profundas del suelo exhiben una menor cantidad de reservas de carbono.",
+      "figure": {
+        "value": "2,65 kg/m²",
+        "meaning": "Máximo en las capas más profundas"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "microcuenca Pacramayo",
+      "period": null,
+      "interest": 2
+    },
+    {
+      "message": "En la capa superficial de Pacramayo, el suelo guarda más carbono donde llueve más, hace más frío y la altitud es mayor.",
+      "explanation": "Se midieron las reservas superficiales junto con altitud, lluvia y temperatura, y se compararon sus variaciones. La relación ayuda a identificar los ambientes altoandinos con mayor almacenamiento.",
+      "quote": "En la estimación de las reservas de COS en la capa superior del suelo, se evaluaron altitud, precipitación, temperatura y materia orgánica, con coeficientes de correlación de Pearson de 0.402, 0.388, -0.318 y 0.592, respectivamente. Se encontró que a mayor altitud y precipitación, el contenido de COS aumenta, mientras que las bajas temperaturas favorecen su acumulación al retardar la descomposición de la materia orgánica.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "microcuenca Pacramayo",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio solo representa a la microcuenca Pacramayo, no a todo Puno ni al Perú. Las relaciones con altitud, lluvia y temperatura no prueban por sí solas que esos factores causen los cambios en el carbono."
+}

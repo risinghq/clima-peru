@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "PE_5dc32b8b05762e54a6ff5ce8bf4276bd",
+    "title": "Agro-environmental vulnerability and ecosystem sustainability in Peruvian family farming: integrating survey data, spatial modeling, and remote sensing",
+    "year": 2026,
+    "kind": "article",
+    "source": "Instituto Nacional de Innovación Agraria",
+    "authors": [
+      {
+        "name": "Samuel Pizarro",
+        "institutions": []
+      },
+      {
+        "name": "Dennis Ccopi Trucios",
+        "institutions": []
+      },
+      {
+        "name": "José Otoya Barrenechea",
+        "institutions": []
+      },
+      {
+        "name": "Juan Romero Vasquez",
+        "institutions": []
+      },
+      {
+        "name": "María Tolentino Soriano",
+        "institutions": []
+      },
+      {
+        "name": "Alexander Cotrina Sanchez",
+        "institutions": []
+      },
+      {
+        "name": "Elgar Barboza",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/su18031407",
+    "url": "https://doi.org/10.3390/su18031407",
+    "open_url": "http://hdl.handle.net/20.500.12955/3026"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Loreto y Ucayali, entre seis y siete de cada diez distritos tienen vulnerabilidad alta o muy alta para la agricultura familiar.",
+      "explanation": "El índice combinó la encuesta agrícola de 2024 con datos ambientales y de vegetación en 1 552 distritos. La concentración más fuerte aparece en estos dos departamentos amazónicos.",
+      "quote": "Departments with highest vulnerability concentrations include Loreto and Ucayali (Amazon), where High and Very High categories together account for 60–70% of districts, with Very High alone reaching ~20–25%.",
+      "figure": {
+        "value": "60–70 %",
+        "meaning": "Distritos con vulnerabilidad alta o muy alta"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "ucayali"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura",
+        "bosques"
+      ],
+      "place": null,
+      "period": "2024",
+      "interest": 4
+    },
+    {
+      "message": "En Ica, cerca de siete de cada diez distritos tienen vulnerabilidad alta para la agricultura familiar.",
+      "explanation": "El análisis comparó sequía, disponibilidad de agua, infraestructura y condiciones sociales entre distritos. La escasez de agua, la exposición a sequías y la dependencia del riego podrían estar relacionadas con la alta vulnerabilidad de la agricultura familiar en Ica.",
+      "quote": "Notably, Ica (southern coast) also exhibits high vulnerability (~70% in High category), likely associated with water scarcity, drought exposure, and irrigation dependence despite coastal location.",
+      "figure": {
+        "value": "≈70 %",
+        "meaning": "Distritos de Ica con vulnerabilidad alta"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "departamento de Ica",
+      "period": "2024",
+      "interest": 4
+    }
+  ],
+  "limits": "La encuesta usada no tiene una muestra suficientemente grande para estimar con plena solidez la situación de cada distrito. El análisis por distrito también puede ocultar diferencias entre comunidades o parcelas dentro de un mismo territorio."
+}

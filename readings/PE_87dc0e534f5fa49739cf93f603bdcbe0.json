@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "PE_87dc0e534f5fa49739cf93f603bdcbe0",
+    "title": "Simulación del rendimiento de quinua (Chenopodium quinoa Willd) con el modelo Aquacrop, bajo escenarios de cambio climático en Puno, Perú",
+    "year": 2023,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Agraria La Molina",
+    "authors": [
+      {
+        "name": "Wilfredo Julián Yzarra Tito",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12996/5795",
+    "open_url": "https://hdl.handle.net/20.500.12996/5795"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Taraco y Juliaca, la quinua sembrada temprano rindió más en las simulaciones con La Niña y en años neutros.",
+      "explanation": "Se simularon rendimientos históricos para tres variedades, tres fechas de siembra y distintas condiciones de riego. La respuesta de la quinua cambia según el evento climático y el momento de siembra.",
+      "quote": "En las localidades de Taraco y Juliaca, se obtuvieron rendimientos dentro del promedio bajo a normal en condiciones de El Niño (EN) siendo mayores con un manejo de riego en comparación con las de secano. Lo contrario sucede bajo los eventos La Niña (LN) y Neutro (N), notándose un incremento de los rendimientos para S1 (25/10).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "el-nino"
+      ],
+      "place": "Taraco y Juliaca",
+      "period": "1980–2010",
+      "interest": 3
+    },
+    {
+      "message": "En Taraco y Juliaca, la quinua sin riego podría rendir hasta 40 % menos en un escenario de altas emisiones.",
+      "explanation": "Se compararon simulaciones futuras de tres variedades en Taraco y Juliaca con distintos escenarios de emisiones. Uno de los modelos proyecta el mayor descenso en cultivos sin riego, lo que vuelve más incierta la cosecha futura.",
+      "quote": "disminución en los rendimientos de hasta el 40 por ciento y en especial para el escenario RCP 8.5.",
+      "figure": {
+        "value": "40 %",
+        "meaning": "Descenso máximo del rendimiento en secano"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "Taraco y Juliaca",
+      "period": "2070–2099",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones cambian según el modelo climático y el escenario de emisiones. La validación fue menos precisa en parcelas de secano, por lo que los descensos no son una predicción exacta para cada chacra."
+}

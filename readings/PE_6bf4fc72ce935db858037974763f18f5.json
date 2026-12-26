@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "PE_6bf4fc72ce935db858037974763f18f5",
+    "title": "Evaluación del peligro de aluvión por desborde de laguna glaciar en la subcuenca Casca",
+    "year": 2026,
+    "kind": "report",
+    "source": "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña",
+    "authors": [
+      {
+        "name": "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12748/668",
+    "open_url": "https://hdl.handle.net/20.500.12748/668"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el escenario grande, un aluvión de la laguna Llaca podría llegar al norte de Huaraz en 22 minutos.",
+      "explanation": "El modelo simuló tres desbordes posibles y calculó sus tiempos de llegada a la ciudad. El escenario más grande dejaría muy poco tiempo para reaccionar.",
+      "quote": "El modelamiento de flujo de detritos aguas abajo muestra un comportamiento típico de aluviones de origen glaciar, caracterizado por la formación de un abanico aluvial en el tramo final del cauce principal, en la confluencia con el río Santa, en la zona urbana presentan velocidades promedios 1.44, 2.38 y 2.72, m/s y altura de flujos promedio 2.32, 3.50 y 3.87 m, con tiempos de viaje para llegar al norte de la ciudad de Huaraz de 41, 25 y 22 minutos",
+      "figure": {
+        "value": "22 minutos",
+        "meaning": "Tiempo de llegada del escenario grande"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "riesgos"
+      ],
+      "place": "subcuenca Casca y norte de Huaraz",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Un aluvión desde la laguna Llaca podría exponer a unos 8880 habitantes y 2604 viviendas en la subcuenca Casca.",
+      "explanation": "El estudio cruzó las áreas inundables simuladas con datos censales y densidades de población. La exposición se concentra en barrios de Huaraz y poblados cercanos al río Casca.",
+      "quote": "A partir del área de posible impacto, se realiza una estimación de la exposición poblacional y habitacional, calculándose aproximadamente 8880 habitantes y 2604 viviendas potencialmente expuestas, sin considerar una representación cartográfica adicional de la exposición.",
+      "figure": {
+        "value": "8880 habitantes",
+        "meaning": "Población potencialmente expuesta"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "ciudades",
+        "sociedad"
+      ],
+      "place": "río Casca y norte de Huaraz",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "La obra de seguridad de la laguna Llaca está deteriorada y no garantiza resistir las olas que causaría una avalancha.",
+      "explanation": "La obra necesita mantenimiento urgente y la zona frontal de la laguna contiene materiales poco compactos y fáciles de erosionar. Esto aumenta la preocupación por su comportamiento ante el impacto de una ola.",
+      "quote": "En el sentido descrito, cabe precisar que las condiciones actuales de la obra de seguridad de la laguna Llaca, no ofrece la garantía de un adecuado comportamiento frente al impacto de la ola que se generaría en los 3 escenarios del proceso en cadena avalancha, ondas de impulso y el impacto contra la zona frontal de la laguna, lo cual posteriormente resultaría en un flujo de detritos aguas abajo de la laguna.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "agua",
+        "riesgos"
+      ],
+      "place": "laguna Llaca",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "Los tiempos, áreas afectadas y volúmenes corresponden a simulaciones de escenarios posibles; no predicen que el desborde ocurrirá ni cuándo. La probabilidad se evaluó de manera cualitativa."
+}

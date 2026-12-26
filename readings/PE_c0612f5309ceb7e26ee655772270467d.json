@@ -1,0 +1,70 @@
+{
+  "study": {
+    "id": "PE_c0612f5309ceb7e26ee655772270467d",
+    "title": "Análisis de tendencias de precipitación y temperatura (1970–2017) en la ciudad de Puerto Maldonado, Perú",
+    "year": 2019,
+    "kind": "dissertation",
+    "source": "Universidad Nacional de San Antonio Abad del Cusco",
+    "authors": [
+      {
+        "name": "Andrea Susans Aucahuasi Almidón",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/20.500.12918/4769",
+    "open_url": "http://hdl.handle.net/20.500.12918/4769"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Puerto Maldonado, la temperatura media subió 2,40 °C y la máxima 2,34 °C entre 1970 y 2017.",
+      "explanation": "Se revisaron los registros de la estación meteorológica durante 48 años. La ciudad enfrentó un calentamiento sostenido, aunque no se probó su causa.",
+      "quote": "En los resultados encontramos un incremento significativo (P-value < 0.05) en 2.40°C (Tmean), en 2.34°C (Tmax) y no significativas para las mínimas y la precipitación observada no presentó incremento durante el periodo 1970-2017.",
+      "figure": {
+        "value": "2,40 °C",
+        "meaning": "Aumento de la temperatura media"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "ciudad de Puerto Maldonado",
+      "period": "1970–2017",
+      "interest": 4
+    },
+    {
+      "message": "La lluvia anual no aumentó ni disminuyó de forma clara en Puerto Maldonado entre 1970 y 2017.",
+      "explanation": "Se analizaron las lluvias anuales y mensuales de la estación meteorológica durante 48 años. Esto indica que el cambio principal registrado fue el calor, no la cantidad total de lluvia.",
+      "quote": "No se encontró un incremento o disminución significativa en la precipitación anual ni mensual.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "ciudad de Puerto Maldonado",
+      "period": "1970–2017",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio se concentra en Puerto Maldonado y usa una estación meteorológica, por lo que no permite generalizar sus resultados a todo Madre de Dios. Las asociaciones con la deforestación no prueban una relación de causa y efecto."
+}

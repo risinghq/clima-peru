@@ -1,0 +1,100 @@
+{
+  "study": {
+    "id": "PE_cc0dafe0c9ec69d2e8d0c2435064f6e0",
+    "title": "Uso del modelo Random Forest mediante Google Earth Engine para determinar el cambio de área de los ecosistemas y su relación con el cambio climático en la cuenca Sibinacocha, 1984 – 2020",
+    "year": 2022,
+    "kind": "dissertation",
+    "source": "Universidad Nacional de San Antonio Abad del Cusco",
+    "authors": [
+      {
+        "name": "Joshua Jonatan Castro Camacho",
+        "institutions": [
+          "Universidad Nacional de San Antonio Abad del Cusco"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/20.500.12918/7024",
+    "open_url": "http://hdl.handle.net/20.500.12918/7024"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la cuenca Sibinacocha, el área glaciar perdió más de un tercio mientras subieron las temperaturas.",
+      "explanation": "Se compararon mapas de glaciares y registros climáticos de 1984 a 2020. El retroceso modifica otros ecosistemas de alta montaña.",
+      "quote": "Se determina que, los ecosistemas glaciares son importantes en la cuenca Sibinacocha debido a la función de regulación sobre otros ecosistemas, y su retroceso observado (-35%) se puede explicar mediante el incremento de la temperatura mínima anual (+0.91°C), de la temperatura media anual (+0.78°C), y de la temperatura máxima estacional (+1.01°C).",
+      "figure": {
+        "value": "-35 %",
+        "meaning": "pérdida del área glaciar"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "puna"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca Sibinacocha",
+      "period": "1984–2020",
+      "interest": 4
+    },
+    {
+      "message": "En Sibinacocha, el área de los cuerpos de agua aumentó tras el represamiento de la laguna en 1996.",
+      "explanation": "Se compararon sus áreas año por año y se revisó su relación con el retroceso glaciar y la laguna represada. El cambio afecta la disponibilidad y el almacenamiento de agua en la cuenca.",
+      "quote": "Consecuentemente, se observó la variación anual de los ecosistemas cuerpos de agua en +14%. Esto se desarrolla principalmente por el incremento del volumen de la laguna Sibinacocha a partir del represamiento de la laguna en 1996.",
+      "figure": {
+        "value": "+14 %",
+        "meaning": "aumento del área de cuerpos de agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "laguna Sibinacocha",
+      "period": "1984–2020",
+      "interest": 3
+    },
+    {
+      "message": "En Sibinacocha, humedales y pastizales tendieron a cambiar en sentido opuesto a lo largo de los años.",
+      "explanation": "Los mapas anuales registraron la evolución de ambos ecosistemas durante 37 años. La relación sugiere que cuando uno ocupa más espacio, el otro tiende a reducirse.",
+      "quote": "La variación de los humedales (-17%) en la cuenca Sibinacocha, presenta una alta relación inversa a los cambios del área de los pastizales (+2%), y a la variación de los glaciares (-35%), pero también al incremento de la temperatura máxima estacional (+1.01°C).",
+      "figure": {
+        "value": "-17 %",
+        "meaning": "reducción del área de humedales"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "biodiversidad"
+      ],
+      "place": "cuenca Sibinacocha",
+      "period": "1984–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "Las correlaciones y regresiones no prueban que la temperatura haya causado por sí sola los cambios. El aumento del agua también estuvo ligado al represamiento de la laguna en 1996 y el clima fue estimado con un modelo."
+}

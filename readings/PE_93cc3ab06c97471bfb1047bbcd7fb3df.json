@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "PE_93cc3ab06c97471bfb1047bbcd7fb3df",
+    "title": "Impacto del uso de suelo y cambio climático en el caudal y generación de sedimentos en la cuenca Puyango-Tumbes",
+    "year": 2024,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Agraria La Molina",
+    "authors": [
+      {
+        "name": "Robinson Fabricio Peña Murillo",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12996/6814",
+    "open_url": "https://hdl.handle.net/20.500.12996/6814"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Entre 1985 y 2015, la cuenca Puyango-Tumbes ganó pastizales y perdió sabanas.",
+      "explanation": "Compararon mapas de cobertura de la cuenca en cuatro años. El cambio altera el territorio donde se almacena y circula el agua.",
+      "quote": "El análisis de LULC muestra un aumento del porcentaje de área de la cuenca cubierta por pastizales (18 %) y una disminución de las sabanas (38 %).",
+      "figure": {
+        "value": "38 %",
+        "meaning": "Disminución del área de sabanas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "agua",
+        "bosques"
+      ],
+      "place": "cuenca del río Puyango-Tumbes",
+      "period": "1985–2015",
+      "interest": 3
+    },
+    {
+      "message": "Entre 1985 y 2015, el caudal bajó en las estaciones de Pindo, Puyango y El Tigre.",
+      "explanation": "El estudio simuló el balance hídrico de la cuenca y encontró una disminución del caudal en las tres estaciones. Una menor disponibilidad de agua afecta la planificación de la cuenca.",
+      "quote": "Las características del caudal cambiaron desde 1985 al 2015 en las tres estaciones hidrométricas analizadas. La estación Pindo presentó una disminución de 4,05 m3s-1, la estación Puyango 33,38 m3s-1 y la estación El Tigre con 21,82 m3s-1.",
+      "figure": {
+        "value": "33,38 m³/s",
+        "meaning": "Baja del caudal en Puyango"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Puyango-Tumbes",
+      "period": "1985–2015",
+      "interest": 4
+    },
+    {
+      "message": "Si el calentamiento sigue alto y se mantiene el uso de suelo de 2015, aumentaría el sedimento en los ríos de Puyango-Tumbes.",
+      "explanation": "Simularon escenarios futuros combinando dos niveles de calentamiento con el uso de suelo de 1985 o 2015. El escenario más desfavorable produciría más sedimentos en los tres puntos medidos.",
+      "quote": "Las simulaciones futuras indicaron en Pindo, Puyango y El Tigre un aumento en la generación de sedimentos para el escenario pesimista bajo SSP5–8.5, seguido por el escenario pesimista SSP2–4.5.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Puyango-Tumbes",
+      "period": "2035–2100",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones son escenarios modelados, no mediciones del futuro. La comparación histórica no permite separar por sí sola cuánto corresponde al clima y cuánto al cambio de uso del suelo."
+}

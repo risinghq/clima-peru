@@ -18,33 +18,96 @@
     "url": "https://hdl.handle.net/20.500.12866/17073",
     "open_url": "https://repositorio.upch.edu.pe/bitstream/20.500.12866/17073/1/Analisis_EscobarMedina_Carlos.pdf"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "Durante los años de El Niño, la producción que sostiene la vida marina disminuye en el mar peruano.",
-      "explanation": "Se compararon los cambios interanuales de la producción con los eventos de El Niño entre 1988 y 2021. El resultado identifica una caída durante esos eventos, aunque no establece una tendencia de largo plazo.",
-      "quote": "También se observó variabilidad interanual relacionada con ENSO (El Niño-Oscilación del Sur), con una disminución de la PPI durante eventos El Niño y mayores concentraciones en Chicama, Chimbote y Pisco.",
-      "figure": null,
+      "message": "El mar peruano produce más vida cerca de Puerto Pizarro, Chicama, Chimbote, Callao y Pisco.",
+      "explanation": "El modelo calculó la producción entre 1988 y 2021 con observaciones y datos satelitales. Esas zonas concentran los mayores valores y son relevantes para la vida marina y la pesca.",
+      "quote": "La PPI promedio es de 40 molC m-2y -1, concentrada en tres zonas cerca de la costa: Puerto Pizarro, entre Chicama y Chimbote, y desde Callao hasta Pisco.",
+      "figure": {
+        "value": "40 molC m² al año",
+        "meaning": "Producción primaria marina promedio"
+      },
       "kind": "observado",
       "zones": [
         "mar"
       ],
       "regions": [
+        "tumbes",
         "la-libertad",
         "ancash",
+        "callao",
+        "lima",
         "ica"
       ],
       "topics": [
-        "el-nino",
-        "oceano"
+        "oceano",
+        "biodiversidad",
+        "agricultura"
       ],
-      "place": "Sistema de Afloramiento de Humboldt",
+      "place": "mar peruano, especialmente Puerto Pizarro, Chicama-Chimbote y Callao-Pisco",
+      "period": "1988–2021",
+      "interest": 3
+    },
+    {
+      "message": "En el mar peruano, la producción de vida marina alcanza sus máximos en primavera y verano y sus mínimos en invierno y otoño.",
+      "explanation": "El análisis comparó la producción marina entre las estaciones del periodo estudiado. La disponibilidad de alimento para el ecosistema cambia de forma marcada a lo largo del año.",
+      "quote": "El análisis reveló patrones estacionales significativos, con picos en primavera y verano y mínimos en invierno y otoño.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "oceano",
+        "tiempo",
+        "biodiversidad"
+      ],
+      "place": "mar peruano",
+      "period": "1988–2021",
+      "interest": 3
+    },
+    {
+      "message": "Durante los eventos de El Niño estudiados, bajó la producción de vida que alimenta al ecosistema del mar peruano.",
+      "explanation": "El estudio comparó los valores de producción durante eventos cálidos y fríos del océano. En los años de El Niño, la producción disminuyó, lo que puede afectar la base alimentaria marina.",
+      "quote": "También se observó variabilidad interanual relacionada con ENSO (El Niño-Oscilación del Sur), con una disminución de la PPI durante eventos El Niño",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "oceano",
+        "biodiversidad"
+      ],
+      "place": "mar peruano",
       "period": "1988–2021",
       "interest": 4
+    },
+    {
+      "message": "La producción de vida que alimenta al ecosistema del mar peruano no mostró una tendencia clara en el periodo estudiado.",
+      "explanation": "El estudio revisó los cambios anuales de la producción calculada durante el periodo analizado. No encontró una tendencia general estadísticamente significativa de subida o bajada.",
+      "quote": "La PPI interanual no muestra una tendencia marcada y no es significativa.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "oceano",
+        "tiempo"
+      ],
+      "place": "mar peruano",
+      "period": "2002–2021",
+      "interest": 3
     }
   ],
-  "limits": "El estudio no permite afirmar que la producción esté aumentando o disminuyendo a largo plazo, porque la tendencia interanual no fue marcada ni significativa. Tampoco demuestra que El Niño sea la única causa de los cambios observados."
+  "limits": "La producción fue calculada con un modelo que combina datos satelitales y observaciones, no medida continuamente en todo el mar. El estudio no permite afirmar por sí solo cómo cambiarán las pesquerías o la producción en el futuro."
 }

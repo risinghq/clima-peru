@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "PE_2852ec332c934bf423c41bb5b1bb6c04",
+    "title": "Estimación del consumo de combustible de ómnibus interprovinciales por el método de análisis de regresión lineal múltiple basado en parámetros operacionales y estilos de conducción en la ruta Lima - Trujillo",
+    "year": 2022,
+    "kind": "dissertation",
+    "source": "Pontificia Universidad Católica del Perú",
+    "authors": [
+      {
+        "name": "Willy Alexander Gamboa Gonzáles",
+        "institutions": [
+          "Pontificia Universidad Católica del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/20.500.12404/24626",
+    "open_url": "http://hdl.handle.net/20.500.12404/24626"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la ruta Trujillo-Lima, mejores hábitos de conducción y operación podrían ahorrar hasta 5,76 galones por viaje.",
+      "explanation": "Se analizaron tres ómnibus con datos de peso, velocidad, ubicación, clima y conducción. El ahorro calculado señala cuánto podrían bajar el gasto y las emisiones por viaje.",
+      "quote": "El modelo matemático obtenido por regresión lineal múltiple permitió cuantificar la influencia de cada una de las variables y estimar que las mejores condiciones conductuales y operacionales consiguen ahorros de hasta 5.76 galones por viaje en la ruta Trujillo – Lima",
+      "figure": {
+        "value": "5,76 galones por viaje",
+        "meaning": "Combustible ahorrado en cada viaje"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "la-libertad"
+      ],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": "ruta Lima-Trujillo",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Perú, mejorar la conducción de una cuarta parte de los buses matriculados entre 2010 y 2018 podría reducir las emisiones anuales.",
+      "explanation": "El cálculo aplicó el ahorro estimado a una cuarta parte de los buses matriculados entre 2010 y 2018. El resultado proyecta un menor consumo y menos emisiones a escala nacional.",
+      "quote": "Sí esta mejora se consiguiera en el 25% de la flota vehicular matriculada en el Perú entre el 2010 y 2018 se alcanzaría un ahorro de combustible de 878,201.69 galones y una reducción de 9´348,688 Kg CO2eq al año.",
+      "figure": {
+        "value": "9´348,688 kg de CO2 equivalente",
+        "meaning": "Emisiones reducidas cada año"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia",
+        "sociedad"
+      ],
+      "place": "Perú",
+      "period": "2010–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo se construyó con datos de solo tres ómnibus y no demuestra que el ahorro se logre en toda la flota. La proyección nacional supone que la mejora se aplica a 25% de los buses matriculados entre 2010 y 2018."
+}

@@ -1,0 +1,91 @@
+{
+  "study": {
+    "id": "PE_ae2ca5d33ec6310a0c348c6a76109151",
+    "title": "Dynamique des vents côtiers dans le système d’upwelling du Pérou dans des conditions de réchauffement: impacts d’El Niño et du changement climatique régional",
+    "year": 2018,
+    "kind": "dissertation",
+    "source": "Instituto del Mar del Perú",
+    "authors": [
+      {
+        "name": "Adolfo Chamorro-Gómez",
+        "institutions": [
+          "Instituto del Mar del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12958/3410",
+    "open_url": "https://hdl.handle.net/20.500.12958/3410"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Durante El Niño de 1997-1998, el calentamiento mayor del norte aceleró los vientos frente a la costa del Perú.",
+      "explanation": "El modelo simuló el episodio y comparó experimentos con distinto calentamiento del mar a lo largo de la costa. Esto ayuda a entender por qué el viento aumentó pese al calentamiento del océano.",
+      "quote": "Sensitivity experiments show that the inhomogenous alongshore surface warming, larger in the north, drives an enhanced alongshore pressure gradient that accelerates the alongshore wind.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "tiempo",
+        "oceano"
+      ],
+      "place": "costa del Perú",
+      "period": "1997–1998",
+      "interest": 3
+    },
+    {
+      "message": "Si las emisiones siguen altas, los vientos costeros del Perú podrían bajar en verano y subir en invierno.",
+      "explanation": "Se compararon simulaciones del clima presente y futuro con un escenario de emisiones muy altas, usando 31 modelos. El cambio reforzaría ligeramente la diferencia entre ambas estaciones.",
+      "quote": "Mainly driven by the alongshore pressure gradient, summer winds decrease (by 0– 5 %) whereas winter winds increase (by 5–10 %), thus slightly reinforcing the seasonal cycle.",
+      "figure": {
+        "value": "5–10 %",
+        "meaning": "aumento del viento en invierno"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "oceano"
+      ],
+      "place": "costa del Perú",
+      "period": "2080–2100",
+      "interest": 3
+    },
+    {
+      "message": "En invierno, los vientos podrían aumentar más en la bahía de Paracas que en otras zonas costeras del Perú.",
+      "explanation": "Una simulación con mayor detalle espacial calculó un aumento local más fuerte del viento invernal en esa bahía. Esto señala una diferencia importante dentro de la costa peruana.",
+      "quote": "The use of a high resolution nested grid (7 km) off Peru allows to simulate an enhanced local wind increase in winter in the Paracas bay area.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "tiempo",
+        "oceano"
+      ],
+      "place": "bahía de Paracas",
+      "period": "2080–2100",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones corresponden al escenario de emisiones más altas y no describen necesariamente el futuro real. El trabajo no calcula directamente cómo cambiarían la pesca o la productividad marina."
+}

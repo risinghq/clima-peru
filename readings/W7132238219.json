@@ -18,66 +18,74 @@
     "url": "https://hdl.handle.net/20.500.12866/15711",
     "open_url": "https://repositorio.upch.edu.pe/bitstream/20.500.12866/15711/1/Evaluacion_AchayaCarhuachin_Lucero.pdf"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "La concha de abanico de Sechura y Paracas y la macha fueron las más vulnerables al cambio climático entre las cadenas acuícolas evaluadas en el Perú.",
-      "explanation": "Se compararon 13 cadenas acuícolas actuales y posibles en ecosistemas marino-costeros del Perú. El resultado ayuda a priorizar la investigación, el financiamiento y las medidas de adaptación.",
+      "message": "La concha de abanico en Sechura y Paracas, junto con la macha, concentra la mayor vulnerabilidad climática de la acuicultura evaluada.",
+      "explanation": "Expertos compararon 13 cadenas acuícolas actuales y potenciales de la costa peruana. Estas cadenas requieren especial atención al priorizar investigación y adaptación.",
       "quote": "Las CPA de concha de abanico en Sechura y en Paracas, y la de macha, fueron las más vulnerables.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "costa",
-        "mar"
+        "mar",
+        "costa"
       ],
       "regions": [
         "piura",
         "ica"
       ],
       "topics": [
-        "riesgos"
+        "riesgos",
+        "oceano"
       ],
       "place": "Sechura y Paracas",
-      "period": "2024",
+      "period": "2021–2024",
       "interest": 4
     },
     {
-      "message": "La chita, el yuyo y la ostra fueron las cadenas acuícolas menos vulnerables al cambio climático entre las evaluadas en el Perú.",
-      "explanation": "La evaluación comparó la vulnerabilidad climática de 13 cadenas productivas acuícolas. El resultado ayuda a distinguir qué actividades son menos vulnerables frente al cambio climático.",
-      "quote": "Las CPA menos vulnerables fueron las de chita, yuyo y ostra.",
+      "message": "En la costa peruana no hubo una diferencia clara de vulnerabilidad climática entre los cultivos acuícolas de alta y baja intensidad.",
+      "explanation": "El estudio comparó los puntajes de vulnerabilidad de cadenas con ambos tipos de tecnología. La diferencia no fue significativa, así que la tecnología por sí sola no marcó una ventaja clara.",
+      "quote": "No hubo diferencias significativas en la vulnerabilidad entre CPA intensivas y extensivas",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "mar"
+        "mar",
+        "costa"
       ],
       "regions": [],
       "topics": [
-        "riesgos"
+        "riesgos",
+        "oceano"
       ],
-      "place": null,
-      "period": "2024",
+      "place": "costa del Perú",
+      "period": "2021–2024",
       "interest": 3
     },
     {
-      "message": "En el Perú, las cadenas acuícolas que usan más recursos y las que dependen más de la naturaleza no mostraron una diferencia clara en su vulnerabilidad climática.",
-      "explanation": "La comparación no encontró diferencias significativas entre las cadenas de producción intensiva, que concentran más recursos y esfuerzo, y las extensivas, que aprovechan más las condiciones naturales.",
-      "quote": "No hubo diferencias significativas en la vulnerabilidad entre CPA intensivas y extensivas; tampoco se encontró diferencias significativas en los índices de resiliencia entre las CPA de concha de abanico y de langostino.",
+      "message": "En la costa peruana, las cadenas de langostino y concha de abanico no mostraron una diferencia clara para recuperarse ante el cambio climático.",
+      "explanation": "Se compararon los índices de resiliencia de las dos cadenas. La diferencia entre ambas no fue significativa.",
+      "quote": "tampoco se encontró diferencias significativas en los índices de resiliencia entre las CPA de concha de abanico y de langostino.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "mar"
+        "mar",
+        "costa"
       ],
-      "regions": [],
+      "regions": [
+        "piura",
+        "ica"
+      ],
       "topics": [
-        "riesgos"
+        "riesgos",
+        "oceano"
       ],
-      "place": null,
-      "period": "2024",
+      "place": "cadenas productivas de langostino y concha de abanico",
+      "period": "2021–2024",
       "interest": 3
     }
   ],
-  "limits": "Los resultados corresponden a 13 cadenas productivas actuales y potenciales, por lo que no permiten afirmar que representen a toda la acuicultura peruana. La evaluación de resiliencia solo comparó las cadenas de concha de abanico y langostino."
+  "limits": "La vulnerabilidad se estimó con puntajes de expertos y perfiles de especies, no con observaciones directas de daños climáticos futuros. La resiliencia solo se evaluó para langostino y concha de abanico, porque eran las cadenas con información suficiente."
 }

@@ -61,15 +61,38 @@
     "url": "https://doi.org/10.1002/qj.3398",
     "open_url": "https://hdl.handle.net/20.500.12542/227"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "En la cuenca del Mantaro, el frío extremo de verano se asocia con aire frío y seco que avanza por el lado oriental de los Andes.",
-      "explanation": "Se analizaron temperaturas mínimas y circulación atmosférica entre 1979 y 2010. Esto ubica el origen de estos episodios en el transporte de aire desde el sur.",
-      "quote": "ECEs in the MB are associated with the advection of cold and dry air along the east of the Andes through equatorward propagation of extratropical Rossby wave trains (ERWTs).",
+      "message": "En la cuenca del Mantaro, las olas de frío del verano duran uno o dos días y la temperatura mínima cae casi dos grados.",
+      "explanation": "Se analizaron temperaturas mínimas de 1979 a 2010 y 56 episodios extremos. Para agricultores y autoridades, el frío llega rápido y suele pasar pronto.",
+      "quote": "Extreme cold episodes in the Mantaro basin have a duration of only 1 - 2 days and are characterized by a sharp drop in minimum temperature of, on average, approximately 1.97ºC ± 0.86°C between day -1 and day 0.",
+      "figure": {
+        "value": "1,97 °C",
+        "meaning": "Caída promedio de la temperatura mínima"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cuenca del Mantaro",
+      "period": "1979–2010",
+      "interest": 4
+    },
+    {
+      "message": "En el Mantaro, el aire frío y seco que avanza desde el sur parece favorecer el frío extremo y reducir las nubes.",
+      "explanation": "Los registros de temperatura y viento mostraron el avance de aire frío y seco durante los episodios. Esto podría ayudar a explicar el descenso nocturno de temperatura en el Mantaro.",
+      "quote": "Extreme cold episodes in the Mantaro basin appear to be caused by cold air advection associated with equatorward propagation of midlatitude Rossby wave trains to the east of the Andes at nighttime or early morning.",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -85,7 +108,30 @@
       "place": "cuenca del Mantaro",
       "period": "1979–2010",
       "interest": 3
+    },
+    {
+      "message": "En la cuenca del Mantaro, muchos episodios de frío extremo coinciden con ciertas fases de una oscilación atmosférica.",
+      "explanation": "El análisis vinculó los episodios con fases específicas de una oscilación atmosférica durante enero-marzo. Esta coincidencia ayuda a reconocer cuándo aumenta el riesgo de frío extremo.",
+      "quote": "The MJO is associated with ECEs in the Mantaro basin during austral summer. 59% of all Type-1 ECEs in the MB are associated with RMM Phases 7, 8, 1 and 2; they feature a weakened Bolivian High induced by the northward propagation of cold and dry air along the Andes.",
+      "figure": {
+        "value": "59 %",
+        "meaning": "Episodios de un tipo en esas fases"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cuenca del Mantaro",
+      "period": "1979–2010",
+      "interest": 2
     }
   ],
-  "limits": "El análisis solo cubre la cuenca del Mantaro durante enero a marzo de 1979 a 2010. Describe asociaciones atmosféricas, pero no permite predecir cada episodio ni extender el resultado a todo el Perú."
+  "limits": "El estudio no permite estimar cuántas cosechas se perderían ni probar un sistema de alerta. El análisis se limita al verano austral y al periodo 1979–2010."
 }

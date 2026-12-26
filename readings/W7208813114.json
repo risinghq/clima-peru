@@ -1,0 +1,78 @@
+{
+  "study": {
+    "id": "W7208813114",
+    "title": "Predicción de heladas meteorológicas mediante modelos ensemble de aprendizaje automático con un enfoque multi-horizonte para la alerta agroclimática en el Altiplano de Puno, 2015-2024",
+    "year": 2026,
+    "kind": "article",
+    "source": "Revista de Investigaciones Altoandinas - Journal of High Andean Research",
+    "authors": [
+      {
+        "name": "Romel Gonzalo Quispe-Valero",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      },
+      {
+        "name": "Jorge Luis Flores-Quispe",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.18271/ria.2026.849",
+    "url": "https://doi.org/10.18271/ria.2026.849",
+    "open_url": "https://huajsapata.unap.edu.pe/index.php/ria/article/download/849/402"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Puno, las heladas afectaron 31,3 % de los días en Ilave, frente a 7,7 % en la ciudad de Puno.",
+      "explanation": "Se revisaron diez años de datos diarios en seis estaciones del altiplano. La cercanía al lago Titicaca se relacionó con menos días de helada.",
+      "quote": "La meseta alta de Puno presentó una distribución heterogénea de heladas, evidenciando la escala espacial (del 7,7 % en Puno al 31,3 % en Ilave) y confirmando la influencia termorreguladora del lago Titicaca sobre esta zona, que conduce a temperaturas más templadas y a menos heladas que en las áreas continentales circundantes.",
+      "figure": {
+        "value": "31,3 %",
+        "meaning": "Días con helada en Ilave"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "Ilave y ciudad de Puno",
+      "period": "2015–2024",
+      "interest": 4
+    },
+    {
+      "message": "En Puno, el promedio de las temperaturas mínimas de tres días fue la principal señal en un modelo para anticipar heladas.",
+      "explanation": "El modelo comparó 57 variables meteorológicas y ordenó cuáles pesaban más en sus pronósticos. La temperatura mínima reciente destacó por encima de la temperatura media y otros datos del tiempo.",
+      "quote": "El análisis de interpretabilidad con valores SHAP indicó que la temperatura mínima de la media móvil de 3 días fue el predictor con mayor impacto (media |SHAP| = 1,274), seguida por la temperatura media diaria y la temperatura mínima, lo que resalta la importancia física de la acumulación de aire frío en los días previos a los eventos de helada por irradiación.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "seis estaciones del altiplano de Puno",
+      "period": "2015–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio usó datos de reanálisis y no mediciones directas de las estaciones del Servicio Nacional de Meteorología e Hidrología, por lo que puede no representar todos los efectos locales. La herramienta solo fue evaluada para alertas de uno a tres días, no para pronósticos de 15 a 30 días."
+}

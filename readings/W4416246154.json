@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "W4416246154",
+    "title": "Diseño de un modelo de vivienda de adobe utilizando un material de cambio de fase (PCM) para lograr el confort térmico en climas extremos fríos en el sur del Perú mediante la simulación con el software DesignBuilder",
+    "year": 2025,
+    "kind": "dissertation",
+    "source": "Universidad Peruana de Ciencias Aplicadas (UPC)",
+    "authors": [
+      {
+        "name": "Erick Martin Huayta",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      },
+      {
+        "name": "Ferrandiz Salazar, Daniel Matias",
+        "institutions": [
+          "Universidad Peruana de Ciencias Aplicadas"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.19083/tesis/684927",
+    "url": "https://doi.org/10.19083/tesis/684927",
+    "open_url": "https://doi.org/10.19083/tesis/684927"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Imata, una vivienda de adobe con material que almacena calor podría ser 13,83 °C más cálida en promedio durante los días más fríos.",
+      "explanation": "La simulación comparó el modelo final con los días más fríos de 2018 en Imata. Esto indica que el diseño podría mejorar el abrigo dentro de la vivienda.",
+      "quote": "Por último, el modelo final evidencia un aumento promedio de las temperaturas interna de la vivienda en los días más fríos del año 2018 en 13.83°C.",
+      "figure": {
+        "value": "13,83 °C",
+        "meaning": "Aumento promedio de la temperatura interna"
+      },
+      "kind": "solucion",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "salud",
+        "ciudades"
+      ],
+      "place": "Imata",
+      "period": "2018",
+      "interest": 4
+    },
+    {
+      "message": "En Imata, un diseño de vivienda podría reducir la humedad y casi eliminar la incomodidad por la temperatura en los días más fríos.",
+      "explanation": "La simulación calculó la humedad y las horas de incomodidad por la temperatura del modelo final durante los días más fríos de 2018. Para los habitantes, la incomodidad sería nula hasta las 16:00 y menor de una hora después.",
+      "quote": "En relación a la humedad relativa, el modelo definitivo logra un disminuir el promedio de humedad relativa interna de la vivienda en los días más fríos del año 2018 en 15.38%. Asimismo, disminuye el promedio de horas de disconfort térmico de los habitantes",
+      "figure": {
+        "value": "15,38 %",
+        "meaning": "Reducción promedio de la humedad interna"
+      },
+      "kind": "solucion",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "salud",
+        "ciudades"
+      ],
+      "place": "Imata",
+      "period": "2018",
+      "interest": 3
+    }
+  ],
+  "limits": "El resultado proviene de una simulación, no de una vivienda construida y monitoreada. Solo evalúa los días más fríos de 2018, por lo que no permite afirmar el desempeño durante todo el año."
+}

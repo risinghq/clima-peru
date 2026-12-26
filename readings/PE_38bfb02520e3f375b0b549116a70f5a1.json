@@ -1,0 +1,110 @@
+{
+  "study": {
+    "id": "PE_38bfb02520e3f375b0b549116a70f5a1",
+    "title": "Proyección de caudales y sequías hidrológicas mediante SWAT en la cuenca Fortaleza bajo escenarios del CMIP-6, Áncash, 2025",
+    "year": 2025,
+    "kind": "dissertation",
+    "source": "Universidad Cesar Vallejo",
+    "authors": [
+      {
+        "name": "Yassir Luigui Cordova Abarca",
+        "institutions": [
+          "Universidad Cesar Vallejo"
+        ]
+      },
+      {
+        "name": "Devora Darly Layme Guerrero",
+        "institutions": [
+          "Universidad Cesar Vallejo"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12692/182724",
+    "open_url": "https://hdl.handle.net/20.500.12692/182724"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "La cuenca Fortaleza podría calentarse hasta 2,79 °C hacia 2100 si las emisiones siguen altas.",
+      "explanation": "Compararon temperaturas históricas y proyectadas para distintos puntos de la cuenca hasta 2100. El calentamiento puede cambiar la disponibilidad de agua.",
+      "quote": "En cuanto al objetivo específico 03, se proyecta para 2016-2100 un calentamiento robusto en toda la cuenca, con incrementos de temperatura mínima y máxima de +1.55 a +2.36 °C y de +1.33 a +2.27 °C en SSP3-7.0, y de +2.01 a +2.79 °C y de +1.80 a +2.63 °C en SSP5-8.5;",
+      "figure": {
+        "value": "2,79 °C",
+        "meaning": "máximo aumento proyectado de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "ancash",
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Fortaleza",
+      "period": "2016–2100",
+      "interest": 3
+    },
+    {
+      "message": "En la cuenca Fortaleza, las sequías podrían repetirse unas tres veces por década y alcanzar una duración media de 55 % con altas emisiones.",
+      "explanation": "Las proyecciones hasta 2100 apuntan a sequías más frecuentes y de mayor duración media que en el periodo histórico, aunque aumente el caudal promedio.",
+      "quote": "Finalmente, en relación con el objetivo específico 05, el SDI-12 confirma hacia 2100 un aumento de la frecuencia de sequías de 2.2 a aproximadamente 3.0 eventos por década y una mayor duración media de 44 % a 53 % en SSP3-7.0 y 55 % en SSP5-8.5, con predominio de eventos leves a moderados (72 a 74 %) y severos del 8 al 9 %;",
+      "figure": {
+        "value": "55 %",
+        "meaning": "años con sequía en el escenario más alto"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "ancash",
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Fortaleza",
+      "period": "2016–2100",
+      "interest": 4
+    },
+    {
+      "message": "En la desembocadura de la cuenca Fortaleza podría haber unos 3,2 episodios de sequía por década.",
+      "explanation": "Compararon las 26 subcuencas y hallaron los mayores registros de sequía en la desembocadura. Esto señala una zona prioritaria para vigilar el déficit de agua.",
+      "quote": "además, la Subcuenca 15 incrementa la frecuencia con menor severidad y la Subcuenca 26 registra las mayores duraciones (53 a 54 %) y las frecuencias más altas (alrededor de 3.2 eventos por década), confirmando la persistencia del déficit hídrico bajo condiciones de alta emisión.",
+      "figure": {
+        "value": "3,2 eventos por década",
+        "meaning": "frecuencia de sequías en la subcuenca 26"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ancash",
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "subcuenca 26, desembocadura del río Fortaleza",
+      "period": "2016–2100",
+      "interest": 3
+    }
+  ],
+  "limits": "Son proyecciones de escenarios climáticos, no pronósticos exactos de lo que ocurrirá. No permiten saber por sí solas cómo cambiarán la demanda de agua, los cultivos o las decisiones de manejo."
+}

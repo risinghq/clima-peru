@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "PE_77c7c1639f652d588daab7a5acda5b38",
+    "title": "Current and Future Spatial Distribution of the Aedes aegypti in Peru Based on Topoclimatic Analysis and Climate Change Scenarios",
+    "year": 2025,
+    "kind": "article",
+    "source": "Universidad Nacional de Jaén",
+    "authors": [
+      {
+        "name": "Ocaña Zúñiga,Candy Lisbeth",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3390/insects16050487",
+    "url": "https://doi.org/10.3390/insects16050487",
+    "open_url": "https://hdl.handle.net/20.500.14689/1064"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Hoy, una décima parte del territorio peruano ofrece condiciones muy favorables para el mosquito del dengue.",
+      "explanation": "El mapa de 2023 calculó la probabilidad de distribución usando registros de dengue y condiciones ambientales. Señala dónde conviene vigilar al mosquito, no dónde todas las personas enfermarán.",
+      "quote": "The current (year 2023) mapping of the probability distribution areas of Ae. aegypti in Peru (Figure 4) indicates that 10.23% of Peru (132,053.96 km2) is highly suitable for the distribution of Ae. aegypti (Table 3).",
+      "figure": {
+        "value": "10,23 %",
+        "meaning": "Territorio con alta probabilidad"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "salud",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "2023",
+      "interest": 4
+    },
+    {
+      "message": "En un escenario moderado, un modelo proyecta que las zonas muy favorables para el mosquito ocuparían casi una séptima parte del Perú en 2070.",
+      "explanation": "El cálculo proyectó el mapa actual con escenarios de clima futuro. En ese escenario, crecería el territorio donde el mosquito podría encontrar condiciones favorables.",
+      "quote": "By the year 2070, the HadGEM3-GC31-LL model exhibited the most pronounced increase in Ae. aegypti distribution, rising from 10.23% to 14.70% in the SSP 245 scenario and from 10.23% to 11.75% in the SSP 585 scenario.",
+      "figure": {
+        "value": "14,70 %",
+        "meaning": "Territorio favorable proyectado"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "salud",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "hacia 2070",
+      "interest": 4
+    },
+    {
+      "message": "En Piura y Lambayeque, más de un millón y casi un millón de personas viven en zonas muy favorables para el mosquito del dengue.",
+      "explanation": "El estudio cruzó el mapa de alta probabilidad con la población de cada departamento. Esas cifras representan personas potencialmente expuestas a zonas donde podría adaptarse el mosquito.",
+      "quote": "The results indicate that the departments of Piura, Lambayeque, Callao, San Martin and Lima have the highest numbers of people that could be affected by the adaptation of areas for the distribution of Ae. aegypti (Figure 5), with 1,126,356, 942,013, 771,973, 512,207 and 382,892 people possibly affected (Table S2).",
+      "figure": {
+        "value": "1 126 356 personas",
+        "meaning": "Personas potencialmente expuestas en Piura"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "selva-alta"
+      ],
+      "regions": [
+        "piura",
+        "lambayeque",
+        "callao",
+        "san-martin",
+        "lima"
+      ],
+      "topics": [
+        "salud",
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Piura y Lambayeque",
+      "period": "2023",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio estima condiciones favorables y población potencialmente expuesta, pero no predice cuántos casos de dengue ocurrirán ni confirma la presencia del mosquito en cada lugar. Las proyecciones cambian según el escenario y el modelo climático elegido."
+}

@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "PE_99ec66a4e659494fcde424cd19850d23",
+    "title": "Shocks climáticos y capital humano: un estudio para el Perú rural",
+    "year": 2017,
+    "kind": "dissertation",
+    "source": "Universidad del Pacífico",
+    "authors": [
+      {
+        "name": "Daniela Britto Falcón",
+        "institutions": [
+          "Universidad del Pacífico"
+        ]
+      },
+      {
+        "name": "Brenda Alejandra Teruya Revilla",
+        "institutions": [
+          "Universidad del Pacífico"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/11354/1808",
+    "open_url": "http://hdl.handle.net/11354/1808"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la sierra rural, los años fríos se asocian con más asistencia y menos abandono escolar entre niñas y niños.",
+      "explanation": "Compararon años fríos con la asistencia, el abandono y el retraso escolar en la sierra. En esos años, más estudiantes siguen en el colegio, especialmente los niños.",
+      "quote": "Así, por ejemplo, en la sierra, un shock contemporáneo de frío generaría un incremento de 5,3 puntos porcentuales (de 70,8 a 76,1%) en la probabilidad de asistencia de una niña al colegio y de 4,95 puntos porcentuales (73,2 a 78,15%) en la asistencia de niños. Asimismo, se reduciría la probabilidad de abandono escolar en niñas en 5,7 puntos porcentuales (de 19,2 a 13,5%) y en niños en 9 puntos porcentuales (de 18,2 a 9,3%)",
+      "figure": {
+        "value": "9 puntos porcentuales",
+        "meaning": "Menor abandono escolar en niños"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "sociedad",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "sierra rural",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En la selva rural, el calor del año anterior se asocia con menos asistencia de niños y más abandono de niñas y niños.",
+      "explanation": "Compararon el calor ocurrido el año anterior con la asistencia y el abandono escolar en la selva. El resultado puede estar relacionado con enfermedades favorecidas por el calor.",
+      "quote": "Así, un shock rezagado de calor disminuye la probabilidad de asistencia a la escuela de un niño en 7,5 puntos porcentuales, pasando de ser 67,1 a 59,7% e incrementa en 4,3 puntos porcentuales la probabilidad de abandono escolar en niñas (de 20,6 a 24,9%) y en 6,7 puntos porcentuales en niños (de 21,5 a 28,2%).",
+      "figure": {
+        "value": "7,5 puntos porcentuales",
+        "meaning": "Menor asistencia escolar de niños"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja",
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "salud",
+        "sociedad",
+        "riesgos"
+      ],
+      "place": "selva rural",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio identifica asociaciones mediante regresiones y no prueba por completo que el clima sea la única causa. Sus resultados para la selva son menos atribuibles al clima porque allí también pesan la tala y la minería ilegal."
+}

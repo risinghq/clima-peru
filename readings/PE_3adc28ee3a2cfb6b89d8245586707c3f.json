@@ -1,0 +1,96 @@
+{
+  "study": {
+    "id": "PE_3adc28ee3a2cfb6b89d8245586707c3f",
+    "title": "Acercándonos a una definición de ola de calor para Lima Metropolitana: relación entre mortalidad y temperaturas extremas",
+    "year": 2025,
+    "kind": "dissertation",
+    "source": "Universidad Peruana Cayetano Heredia",
+    "authors": [
+      {
+        "name": "Luciana Patricia Blanco Villafuerte",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12866/17666",
+    "open_url": "https://hdl.handle.net/20.500.12866/17666"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Lima, el primer día de calor extremo habría dejado unas 49 muertes atribuibles entre adultos mayores en 2015 y 2016.",
+      "explanation": "El cálculo usó 151 muertes ocurridas al inicio de esos eventos y el riesgo observado para ese día. La carga no se limita a malestares: también aparece en las defunciones de personas mayores.",
+      "quote": "Se estima que aproximadamente 49 muertes fueron atribuibles al primer día de exposición a calor extremo de percentil 99 en los años 2015 y 2016.",
+      "figure": {
+        "value": "49 muertes",
+        "meaning": "muertes atribuibles al primer día caluroso"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "salud",
+        "riesgos"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2015–2016",
+      "interest": 4
+    },
+    {
+      "message": "En Lima, los días de calor extremo vinculados a más muertes aparecieron sobre todo durante años afectados por El Niño.",
+      "explanation": "Al retirar 2015 y 2016, los días extremos dejaron de asociarse claramente con la mortalidad y no hubo eventos del nivel más intenso. Esto sugiere que los picos peligrosos dependen de condiciones climáticas excepcionales.",
+      "quote": "Estos resultados sugieren que la ocurrencia de días de calor extremo significativos en Lima Metropolitana está fuertemente vinculada a condiciones climáticas excepcionales, como las inducidas por El Niño, más que a la variabilidad térmica propia de los patrones climáticos habituales de la ciudad.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "el-nino",
+        "riesgos",
+        "salud"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2005–2016",
+      "interest": 4
+    },
+    {
+      "message": "En Lima, el aumento del riesgo de muerte asociado al calor extremo fue mayor en adultas mayores que en hombres de la misma edad.",
+      "explanation": "El análisis separado por sexo comparó el riesgo durante el primer día de calor más intenso. La diferencia apunta a las mujeres mayores como un grupo potencialmente vulnerable en la ciudad.",
+      "quote": "Se observó un RR más elevado en mujeres (RR = 1.44) en comparación con hombres (RR = 1.25) en el primer día de exposición a temperaturas extremas de percentil 99.",
+      "figure": {
+        "value": "1,44 veces",
+        "meaning": "riesgo observado en mujeres mayores"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "salud",
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2005–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio encuentra asociaciones, pero no demuestra que el calor haya causado cada muerte. Solo analiza adultos mayores de Lima durante los meses de verano de 2005 a 2016, por lo que no permite extender los resultados a todo el Perú."
+}

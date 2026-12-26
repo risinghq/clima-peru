@@ -18,40 +18,17 @@
     "url": "http://hdl.handle.net/20.500.12894/11736",
     "open_url": "http://hdl.handle.net/20.500.12894/11736"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "En el Valle del Mantaro, las lluvias alcanzan su máximo en marzo y vuelven a subir en diciembre, mientras junio es el mes más seco.",
-      "explanation": "Se midió la lluvia mensual en diez estaciones entre 2000 y 2010. La disponibilidad de agua cambia mucho según el mes.",
-      "quote": "Los resultados son los más altos enero (118.5 mm), febrero (117.1 mm) y marzo (123.8 mm) descienden en abril (45.7 mm) y mayo (17.6 mm) y los más bajos Junio (7.4 mm), y Julio (13.4 mm) ascienden en setiembre (35.2 mm) octubre (75.1 mm) noviembre (72.9 mm) y el más alto en diciembre (115.4 mm)",
+      "message": "En el Valle del Mantaro, Runatullo recibe bastante más lluvia anual que Viques, en zonas de distinta altitud.",
+      "explanation": "Se compararon los registros de estaciones durante once años. La diferencia muestra una distribución desigual de la lluvia entre las zonas del valle.",
+      "quote": "las estaciones del flanco izquierdo son las que tienen los promedios más altos Runatullo con 1042.2 mm, Comas 906.5 mm se encuentran en el sistema andino influenciado por la formación de nubosidad provenientes de selva alta, y Shullcas 861.7 mm",
       "figure": {
-        "value": "123,8 mm",
-        "meaning": "Lluvia mensual máxima registrada"
-      },
-      "kind": "observado",
-      "zones": [
-        "valles"
-      ],
-      "regions": [
-        "junin"
-      ],
-      "topics": [
-        "tiempo",
-        "agua"
-      ],
-      "place": "Valle del Mantaro",
-      "period": "2000–2010",
-      "interest": 3
-    },
-    {
-      "message": "En el Valle del Mantaro, Runatullo recibió un promedio de 1 042,2 milímetros de lluvia al año.",
-      "explanation": "Se compararon los acumulados anuales de diez estaciones durante once años. Las zonas altas del flanco izquierdo fueron más lluviosas que las de menor altitud.",
-      "quote": "Los promedios de precipitaciones totales mensuales anuales acumulados periodos de once años, las estaciones del flanco izquierdo son más altos, Runatullo (3498 msnm) con 1042.2 mm, Comas (3590 msnm) 906.5 mm y la más baja Viques (3218 msnm) 608.4 mm",
-      "figure": {
-        "value": "1 042,2 mm",
+        "value": "1042,2 mm",
         "meaning": "Lluvia anual en Runatullo"
       },
       "kind": "observado",
@@ -67,8 +44,31 @@
       ],
       "place": "Valle del Mantaro",
       "period": "2000–2010",
-      "interest": 2
+      "interest": 3
+    },
+    {
+      "message": "En el Valle del Mantaro, Viques es más cálido que Shullcas: la diferencia llega a casi seis grados en enero.",
+      "explanation": "Se compararon las temperaturas mensuales promedio de varias estaciones del valle. La diferencia muestra contrastes térmicos entre lugares cercanos y afecta sus condiciones climáticas.",
+      "quote": "la estación de Shullcas tiene las temperaturas promedio mensual más bajas en enero 8,645 °C, julio 6.47 °C y diciembre 8.92 °C, y la estación de Viques las temperaturas promedio mensual más altas enero 14,44 °C julio 11.755 °C y diciembre 14.39 °C",
+      "figure": {
+        "value": "14,44 °C",
+        "meaning": "Temperatura promedio de Viques en enero"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "Valle del Mantaro",
+      "period": "2000–2010",
+      "interest": 3
     }
   ],
-  "limits": "El estudio describe la lluvia en diez estaciones del Valle del Mantaro entre 2000 y 2010, pero no permite afirmar que estos patrones se mantengan en todo el Perú ni que sean causados únicamente por el cambio climático."
+  "limits": "El estudio describe diferencias entre estaciones, pero no demuestra que el cambio climático las haya causado. Sus autores señalan que faltaba información de algunas estaciones y que los datos no estaban disponibles para los investigadores."
 }

@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "PE_36cb567e1c54aa6426d6d2273c54d32e",
+    "title": "Integrating agroecological suitability of cacao (Theobroma cacao L.) with biodiversity and land-use constraints in Peru",
+    "year": 2026,
+    "kind": "article",
+    "source": "Instituto Nacional de Innovación Agraria",
+    "authors": [
+      {
+        "name": "Alexander Cotrina Sanchez",
+        "institutions": []
+      },
+      {
+        "name": "Betty Karina Guzman Valque",
+        "institutions": []
+      },
+      {
+        "name": "Elgar Barboza",
+        "institutions": []
+      },
+      {
+        "name": "Manuel Oliva",
+        "institutions": []
+      },
+      {
+        "name": "Angel Fernando Huaman Pilco",
+        "institutions": []
+      },
+      {
+        "name": "Nilton B. Rojas Briceño",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1016/j.agsy.2026.104637",
+    "url": "https://doi.org/10.1016/j.agsy.2026.104637",
+    "open_url": "http://hdl.handle.net/20.500.12955/3022"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En San Martín, 2 271,56 km² combinan alta aptitud para cacao, fácil acceso y gran biodiversidad, incluso con todas las restricciones.",
+      "explanation": "El estudio superpuso mapas de aptitud, acceso a ciudades y riqueza de especies en cuatro escenarios. Allí la expansión agrícola podría chocar con la conservación de la biodiversidad.",
+      "quote": "The largest high-risk areas (value 4 in bivariate maps) were found in San Martín, ranging from 5017.05 km2 in Case 1 to 2271.56 km2 in Case 4",
+      "figure": {
+        "value": "2271,56 km²",
+        "meaning": "Zona de alto riesgo en San Martín"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "biodiversidad",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "San Martín",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En tierras degradadas de Huánuco, Ucayali y San Martín aún hay espacio apto para cacao bajo todas las restricciones.",
+      "explanation": "El mapa cruzó las tierras degradadas de 2022 con las zonas aptas para cacao. Esas áreas ofrecen una posible vía para restaurar terrenos ya afectados sin ocupar bosques restantes.",
+      "quote": "In the most restrictive Case 4, priority areas persisted in Hu´anuco (1537.12 km2), Ucayali (1243.86 km2), and San Martín (831.67 km2).",
+      "figure": {
+        "value": "1537,12 km²",
+        "meaning": "Tierra degradada apta en Huánuco"
+      },
+      "kind": "solucion",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco",
+        "ucayali",
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "bosques"
+      ],
+      "place": "Tierras degradadas de Huánuco, Ucayali y San Martín",
+      "period": "2022",
+      "interest": 4
+    }
+  ],
+  "limits": "El mapa refleja dónde ya se cultiva cacao, no necesariamente dónde produciría más o de manera sostenible. Su resolución nacional no permite decidir sobre parcelas; tampoco incorpora tenencia, mercados ni incentivos locales."
+}

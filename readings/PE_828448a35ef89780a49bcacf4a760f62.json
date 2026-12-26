@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "PE_828448a35ef89780a49bcacf4a760f62",
+    "title": "Modelación numérica del transporte de contaminantes atmosféricos y su relación con las condiciones meteorológicas en Lima Metropolitana",
+    "year": 2018,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Agraria La Molina",
+    "authors": [
+      {
+        "name": "Freddy Jesús Rojas Chávez",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12996/3809",
+    "open_url": "https://hdl.handle.net/20.500.12996/3809"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Lima, la contaminación por partículas bajó en periodos lluviosos y cuando aumentaron la humedad y el viento.",
+      "explanation": "Se compararon concentraciones de partículas con lluvia, humedad, temperatura y viento en Lima Metropolitana. La relación ayuda a entender cuándo el aire puede acumular más contaminación.",
+      "quote": "La contaminación por PM10 y PM2.5 es afectada por las variables meteorológicas como la precipitación, la humedad, la temperatura y la velocidad del viento, se encontró que en los periodos lluviosos la contaminación descendió",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2014–2015",
+      "interest": 3
+    },
+    {
+      "message": "Entre febrero y junio, Lima tuvo mayor riesgo de acumular contaminación; en abril, la capa donde se dispersa el aire llegó a solo 200 metros.",
+      "explanation": "El estudio relacionó la concentración de partículas con la altura de la capa de aire y estimó su variación mensual. La menor altura coincidió con un mayor potencial de contaminación en la ciudad.",
+      "quote": "El alto potencial de la contaminación atmosférica para Lima Metropolitana se da entre los meses de febrero a junio (siendo en abril la altura mínima de la capa límite de 200 metros)",
+      "figure": {
+        "value": "200 metros",
+        "meaning": "Altura mínima de la capa de aire"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Lima Metropolitana",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no permite atribuir toda la contaminación al transporte, porque recomienda incorporar fuentes fijas e intradomiciliarias. Además, el modelo subestimó algunas mediciones, especialmente en Huachipa."
+}

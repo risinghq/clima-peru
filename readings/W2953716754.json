@@ -16,54 +16,76 @@
     "url": "https://hdl.handle.net/20.500.12996/3807",
     "open_url": "https://hdl.handle.net/20.500.12996/3807"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "En 2010, una sequía extrema afectó cerca de la mitad de la cuenca andino-amazónica.",
-      "explanation": "Los índices de temperatura, vegetación y lluvia señalaron una sequía extrema en 2010. La emergencia alcanzó una gran parte de la cuenca.",
-      "quote": "Mediante un análisis a escala de cuenca, los índices muestran que los años 2005 y 2010 fueron años de sequías de categoría extrema con +-30 por ciento de área de la cuenca afectada durante el 2005 y un +-50 por ciento durante la sequía del 2010.",
+      "message": "La sequía extrema cubrió cerca de la mitad de la cuenca andino-amazónica en 2010, más que en 2005.",
+      "explanation": "Los índices de temperatura, vegetación y lluvia calcularon el área afectada durante 2005 y 2010. En 2010, la sequía alcanzó una extensión mayor.",
+      "quote": "los años 2005 y 2010 fueron años de sequías de categoría extrema con +-30 por ciento de área de la cuenca afectada durante el 2005 y un +-50 por ciento durante la sequía del 2010.",
       "figure": {
         "value": "50 %",
-        "meaning": "Área afectada por la sequía extrema"
+        "meaning": "Área afectada por sequía extrema en 2010"
       },
       "kind": "observado",
       "zones": [
-        "valles",
         "selva-alta",
-        "selva-baja"
+        "selva-baja",
+        "valles"
       ],
       "regions": [],
       "topics": [
-        "tiempo",
+        "riesgos",
         "agua",
-        "riesgos"
+        "bosques"
       ],
       "place": "cuenca andino-amazónica peruana",
       "period": "2001–2016",
       "interest": 4
     },
     {
-      "message": "En la Amazonía peruana, más días secos se relacionan con peores condiciones de la vegetación, sobre todo al sur de los 6 grados de latitud sur.",
-      "explanation": "Compararon los días secos con la vegetación usando tres fuentes de lluvia y encontraron una relación marcada. Esto señala una mayor presión del agua sobre la vegetación amazónica del sur.",
-      "quote": "Sin embargo, la Frecuencia de Días Secos (DDF) y los valores de NDVI sí se encuentran significativamente relacionados (r = -0.86 para datos HOP, r = -0.75 para datos 3B42 y r = -0.68 para datos 3B42-RT). Esto muestra que valores altos de DDF involucra una disminución en las condiciones de vegetación. Esta relación es particularmente significativa al sur de los 6˚S",
+      "message": "En la Amazonía peruana, más días secos se relacionan con una vegetación menos vigorosa, sobre todo al sur.",
+      "explanation": "Compararon los días secos con la vegetación observada por satélite. La relación fue especialmente clara al sur de los 6 grados sur.",
+      "quote": "Sin embargo, la Frecuencia de Días Secos (DDF) y los valores de NDVI sí se encuentran significativamente relacionados (r = -0.86 para datos HOP, r = -0.75 para datos 3B42 y r = -0.68 para datos 3B42-RT). Esto muestra que valores altos de DDF involucra una disminución en las condiciones de vegetación.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "selva-baja"
+        "selva-baja",
+        "selva-alta"
       ],
       "regions": [],
       "topics": [
-        "agua",
         "bosques",
+        "agua",
         "riesgos"
       ],
-      "place": "Amazonía peruana al sur de los 6˚S",
+      "place": "Amazonía peruana al sur de los 6°S",
+      "period": "2001–2016",
+      "interest": 4
+    },
+    {
+      "message": "Las lluvias estimadas casi al momento permiten vigilar sequías extremas con posibles efectos en la vegetación andino-amazónica del Perú.",
+      "explanation": "El trabajo combinó estimaciones de lluvia en tiempo real con datos satelitales de vegetación. Con ello desarrolló un indicador para seguir sequías extremas de manera continua.",
+      "quote": "Finalmente, utilizando estimaciones de precipitación a tiempo real (TRMM 3B42-RT) se desarrolló un indicador (la Frecuencia de Días Secos - DDF) para el monitoreo continuo de las sequías extremas con posibles impactos en la vegetación de la cuenca andino-amazónica.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "selva-alta",
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "bosques",
+        "agua"
+      ],
+      "place": "cuenca andino-amazónica peruana",
       "period": "2001–2016",
       "interest": 3
     }
   ],
-  "limits": "El estudio no permite afirmar que la falta de lluvia sea la única causa de los cambios en la vegetación. Tampoco demuestra por sí solo los daños concretos que las sequías causaron a la población o a la agricultura."
+  "limits": "El trabajo no demuestra que la falta de lluvia cause por sí sola la pérdida de vegetación. Sus resultados describen relaciones y posibles impactos, no daños medidos directamente en la población o la agricultura."
 }

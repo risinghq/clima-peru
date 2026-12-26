@@ -1,0 +1,72 @@
+{
+  "study": {
+    "id": "PE_34fdf745dec433bae8433fa8bb23f7f6",
+    "title": "Estimación y reducción de la huella de carbono empleando energía solar en el hotel Sebastian Palermo, Camaná - Arequipa",
+    "year": 2023,
+    "kind": "dissertation",
+    "source": "Universidad Nacional de San Agustín",
+    "authors": [
+      {
+        "name": "Pedro Pablo Zea Espinoza",
+        "institutions": [
+          "Universidad Nacional de San Agustín"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12773/16597",
+    "open_url": "https://hdl.handle.net/20.500.12773/16597"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En un hotel de Camaná, la electricidad concentra más de la mitad de las emisiones.",
+      "explanation": "El estudio calculó la huella del hotel y comparó sus fuentes de emisión. Esto señala que el consumo eléctrico es el principal foco para reducirla.",
+      "quote": "La huella de carbono para el hotel se ha estimado en 3.6 tCO2e, siendo la electricidad una de las fuentes principales de emisiones de GEI con un 56.21% del total de la huella de carbono, seguido del papel con el 38.94%",
+      "figure": {
+        "value": "56,21 %",
+        "meaning": "Emisiones atribuidas a la electricidad"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "hotel Sebastian Palermo, Camaná",
+      "period": "2023",
+      "interest": 2
+    },
+    {
+      "message": "En el hotel Sebastian Palermo de Camaná, un sistema solar podría recortar más de la mitad de sus emisiones.",
+      "explanation": "El estudio simuló un sistema con paneles, baterías e inversor para reemplazar electricidad de la red. La reducción calculada ayudaría a disminuir las emisiones del hotel, pero requiere una inversión de 25 166,64 soles.",
+      "quote": "Se ha diseñado un sistema con 6 baterías de litio de 100Ah, 8 paneles solares de 450W y un inversor de 3000W para una producción de 3913 kWh/año, este diseño permite reducir la huella de carbono en un 56.21%.",
+      "figure": {
+        "value": "56,21 %",
+        "meaning": "Reducción calculada de emisiones"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "hotel Sebastian Palermo, Camaná",
+      "period": "2023",
+      "interest": 3
+    }
+  ],
+  "limits": "La reducción solar es una simulación de diseño, no una medición después de instalar el sistema. El cálculo corresponde a un solo hotel y no permite generalizar sus resultados a toda Camaná o Arequipa."
+}

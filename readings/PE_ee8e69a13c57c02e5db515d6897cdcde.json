@@ -1,0 +1,104 @@
+{
+  "study": {
+    "id": "PE_ee8e69a13c57c02e5db515d6897cdcde",
+    "title": "Mapping hazards from glacier lake outburst floods based on modelling of process cascades at Lake 513, Carhuaz, Peru",
+    "year": 2014,
+    "kind": "article",
+    "source": "Autoridad Nacional del Agua",
+    "authors": [
+      {
+        "name": "D. Schneider",
+        "institutions": []
+      },
+      {
+        "name": "Christian Huggel",
+        "institutions": []
+      },
+      {
+        "name": "Alejo Cochachin Rapre",
+        "institutions": []
+      },
+      {
+        "name": "Javier García Hernández",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5194/adgeo-35-145-2014",
+    "url": "https://doi.org/10.5194/adgeo-35-145-2014",
+    "open_url": "https://hdl.handle.net/20.500.12543/3199"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Sin los túneles de la laguna 513, la crecida de 2010 habría tenido diez veces más volumen y caudal máximo, o incluso más.",
+      "explanation": "El análisis comparó el evento de 2010 con el nivel que habría tenido la laguna sin los túneles. La obra redujo el volumen y el caudal máximo que podían bajar hacia Carhuaz.",
+      "quote": "The analysis of the 2010 event indicated that without the tunnel constructions in 1993/94, the water level of Laguna 513 would have been higher and the volume and peak discharges of the flood wave in 2010 would have been easily one magnitude larger or more.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "glaciares"
+      ],
+      "place": "Laguna 513 y ciudad de Carhuaz",
+      "period": "2010",
+      "interest": 4
+    },
+    {
+      "message": "Una crecida podría llegar cerca de Carhuaz en alrededor de media hora a hora y media, según el tamaño de la avalancha.",
+      "explanation": "El modelo calculó el tiempo desde la avalancha hasta el abanico alto cerca de Carhuaz para tres tamaños de evento. Ese margen cambia según la magnitud de la avalancha.",
+      "quote": "In general, the chain processes need roughly about 30/60/90 min from the initial ice-rock avalanche until the flood wave reaches the upper fan area near the city of Carhuaz for the small/medium/large scenario respectively.",
+      "figure": {
+        "value": "30/60/90 minutos",
+        "meaning": "Tiempo de llegada según escenario"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "glaciares"
+      ],
+      "place": "Cuenca del río Chucchún, cerca de Carhuaz",
+      "period": "escenarios futuros",
+      "interest": 4
+    },
+    {
+      "message": "Carhuaz usó el mapa de peligro de la cuenca del Chucchún para definir rutas de evacuación ante emergencias.",
+      "explanation": "El estudio combinó simulaciones de crecidas con trabajo de campo para elaborar el mapa. Las autoridades de Carhuaz lo incorporaron para planificar evacuaciones.",
+      "quote": "the authorities of the city of Carhuaz recognize the hazard map produced in the framework of this study, and are using it among other for definition of evacuation routes in case of emergencies.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Cuenca del río Chucchún y ciudad de Carhuaz",
+      "period": "2014",
+      "interest": 3
+    }
+  ],
+  "limits": "No permite saber cada cuánto ocurrirá una crecida: los autores dicen que no hay base estadística para calcular periodos de retorno. Tampoco recomienda hacer mapas solo con modelos, porque deben verificarse en campo."
+}

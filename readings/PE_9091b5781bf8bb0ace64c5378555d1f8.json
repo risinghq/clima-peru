@@ -1,0 +1,85 @@
+{
+  "study": {
+    "id": "PE_9091b5781bf8bb0ace64c5378555d1f8",
+    "title": "Análisis de la competitividad de una empresa de generación eléctrica con certificados de energía renovable",
+    "year": 2022,
+    "kind": "dissertation",
+    "source": "Universidad ESAN",
+    "authors": [
+      {
+        "name": "Joel Félix Mendoza Calderón",
+        "institutions": [
+          "Universidad ESAN"
+        ]
+      },
+      {
+        "name": "Yurika Roque Sarmiento",
+        "institutions": [
+          "Universidad ESAN"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12640/3208",
+    "open_url": "https://hdl.handle.net/20.500.12640/3208"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Electroperú, un aumento de los contratos de energía podría elevar el valor de la empresa cerca de 2%.",
+      "explanation": "La simulación comparó contratos del 82% y 83% de la energía firme de la empresa. El resultado sugiere que los certificados pueden ayudar a cerrar nuevos contratos.",
+      "quote": "el valor de la compañía se incrementaría de 1 846 559 Miles $ (valor con certificación de la energía) a 1 880 152 Miles $, aproximadamente 2%, cuando se varía el nivel de contratación de 82% a 83%",
+      "figure": {
+        "value": "2 %",
+        "meaning": "Aumento simulado del valor empresarial"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia"
+      ],
+      "place": "ELECTROPERU S.A.",
+      "period": "2020–2028",
+      "interest": 2
+    },
+    {
+      "message": "Para Electroperú, certificar la electricidad renovable costaría menos de un décimo de dólar por megavatio-hora.",
+      "explanation": "El cálculo sumó los cobros de la certificadora internacional y los convirtió a dólares. Ese costo permite ofrecer certificados a clientes que buscan electricidad renovable.",
+      "quote": "El costo total de la certificación es igual a: 0.08 $/ MWh (menos de 1 $/ MWh)",
+      "figure": {
+        "value": "0,08 dólares por megavatio-hora",
+        "meaning": "Costo de certificar la electricidad"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia"
+      ],
+      "place": "ELECTROPERU S.A.",
+      "period": "2022",
+      "interest": 2
+    },
+    {
+      "message": "Sin reglas mínimas ni un registro común, los certificados renovables podrían contarse dos veces en el Perú.",
+      "explanation": "La revisión del mercado peruano encontró certificadoras que operan sin una cámara de compensación internacional o local. Eso debilita el control y la confianza sobre el origen renovable de la electricidad.",
+      "quote": "al no tener una regulación mínima, existen empresas certificadoras que vienen certificando la energía renovable, sin considerar la operación de una cámara de compensación internacional y local, existiendo alta posibilidad de existir una doble contabilidad de la energía renovable",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "energia"
+      ],
+      "place": "Perú",
+      "period": "2019–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "La simulación económica corresponde a Electroperú y no demuestra que todas las empresas generadoras obtendrán el mismo aumento de valor. El estudio propone reglas para el mercado, pero no prueba todavía sus efectos ambientales a escala nacional."
+}

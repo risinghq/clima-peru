@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "PE_849e8923b4794540c495bbefafaeeef6",
+    "title": "Multi-Source Glacial Lake Outburst Flood Hazard Assessment and Mapping for Huaraz, Cordillera Blanca, Peru",
+    "year": 2018,
+    "kind": "article",
+    "source": "Autoridad Nacional del Agua",
+    "authors": [
+      {
+        "name": "Holger Frey",
+        "institutions": []
+      },
+      {
+        "name": "Christian Huggel",
+        "institutions": []
+      },
+      {
+        "name": "Patrick Baer",
+        "institutions": []
+      },
+      {
+        "name": "Rachel E. Chisolm",
+        "institutions": []
+      },
+      {
+        "name": "Brian McArdell",
+        "institutions": []
+      },
+      {
+        "name": "Alejo Cochachin Rapre",
+        "institutions": []
+      },
+      {
+        "name": "César Portocarrero",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.3389/FEART.2018.00210",
+    "url": "https://doi.org/10.3389/FEART.2018.00210",
+    "open_url": "https://hdl.handle.net/20.500.12543/3140"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Quillcay, el lago más pequeño, Cuchillacocha, podría causar el mayor desborde si cae una avalancha mediana.",
+      "explanation": "Los escenarios calcularon que una avalancha mediana podría vaciar por completo el lago. Para la población aguas abajo, el tamaño del lago por sí solo no indica el peligro.",
+      "quote": "Thus, both for the medium and the large scenario, the overtopping volume corresponds to the lake volume (2 × 106 m3, cf. Table 2). This is remarkable, as—at least for the medium scenario—the highest GLOF volume originates from the smallest lake, which is contradicting assessment schemes that consider lake area as a criterion for hazard level determination.",
+      "figure": {
+        "value": "2 × 10⁶ m³",
+        "meaning": "Volumen total del lago"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "glaciares",
+        "agua"
+      ],
+      "place": "lago Cuchillacocha, cuenca de Quillcay",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "El mapa de Quillcay sirve para evacuar y alertar temprano, pero no para decidir con detalle dónde construir en Huaraz.",
+      "explanation": "Las instituciones evaluaron el uso del mapa y sus datos de terreno. La ciudad necesita información más detallada para ordenar sus construcciones.",
+      "quote": "For Quillcay, the hazard map was found to be appropriate as a basis for evacuation plans and procedures, including early warning, but not for detailed urban land-use planning.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "riesgos",
+        "ciudades"
+      ],
+      "place": "Huaraz y cuenca de Quillcay",
+      "period": "2018",
+      "interest": 4
+    }
+  ],
+  "limits": "El mapa no sirve para el ordenamiento urbano detallado porque no incluye edificios ni otras obras. Tampoco evalúa terremotos ni todos los posibles detonantes."
+}

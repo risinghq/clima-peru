@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "PE_72b1d71de5b79e82440cc9010065d65f",
+    "title": "Diseño de cobertura de cierre para el control de la generación de drenaje acido de mina en un depósito de desmonte",
+    "year": 2023,
+    "kind": "dissertation",
+    "source": "Universidad Nacional de Ingeniería",
+    "authors": [
+      {
+        "name": "Carlos Dario Carrillo Balbin",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/20.500.14076/27825",
+    "open_url": "http://hdl.handle.net/20.500.14076/27825"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En un depósito de desmonte de Cusco, una cobertura de 0,8 metros bajaría la infiltración de 24 % a 5 % del agua de lluvia.",
+      "explanation": "El modelo comparó el depósito con y sin cobertura usando una lluvia promedio de 826 milímetros. La cobertura dejaría entrar menos agua al desmonte.",
+      "quote": "La infiltración que ingresaría hacia el depósito de desmonte se reduciría significativamente de 24 % a 5% cuando se considera la colocación de un sistema de cobertura de cierre de 0.8 m de espesor total",
+      "figure": {
+        "value": "24 %",
+        "meaning": "Infiltración sin cobertura"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "depósito de desmonte de una mina a tajo abierto en Cusco",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "Aun con una lluvia muy intensa, la cobertura de Cusco mantendría la infiltración en 5 % del agua caída.",
+      "explanation": "El modelo probó una lluvia de 1 553 milímetros, calculada como un escenario húmedo extremo, y mantuvo la misma proporción de infiltración. Esto sugiere que la cobertura conservaría su desempeño bajo lluvias excepcionales, según el cálculo.",
+      "quote": "En el Escenario 2 se esperaría una infiltración de 76 mm equivalente a un 5 % de la precipitación.",
+      "figure": {
+        "value": "5 %",
+        "meaning": "Agua que atravesaría la cobertura"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "depósito de desmonte de una mina a tajo abierto en Cusco",
+      "period": "hacia un año húmedo de 500 años de periodo de retorno",
+      "interest": 3
+    }
+  ],
+  "limits": "Las infiltraciones son estimaciones de un modelo de una dimensión, no mediciones de largo plazo en todo el depósito. Los autores advierten que la lluvia extrema calculada es incierta porque solo usaron 27 años de registros."
+}

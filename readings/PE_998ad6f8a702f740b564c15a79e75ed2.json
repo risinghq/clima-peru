@@ -1,0 +1,62 @@
+{
+  "study": {
+    "id": "PE_998ad6f8a702f740b564c15a79e75ed2",
+    "title": "Forecast model of piura river flows calibrated with El Niño Costero 2017 [Pronóstico de caudales del río Piura calibrado con El Niño Costero 2017]",
+    "year": 2020,
+    "kind": "article",
+    "source": "Latin American and Caribbean Consortium of Engineering Institutions",
+    "authors": [
+      {
+        "name": "de Reyes M.F.",
+        "institutions": []
+      },
+      {
+        "name": "Olivares A.",
+        "institutions": []
+      },
+      {
+        "name": "Neyra D.",
+        "institutions": []
+      },
+      {
+        "name": "Gonzalez I.",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.18687/LACCEI2020.1.1.276",
+    "url": "https://doi.org/10.18687/LACCEI2020.1.1.276",
+    "open_url": "https://hdl.handle.net/20.500.12390/2593"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el río Piura, se podría pronosticar el caudal hasta 18 horas antes si Maray no descarga agua hacia la cuenca.",
+      "explanation": "El modelo usa datos de estaciones de monitoreo y amplía el plazo del pronóstico cuando el aliviadero Maray no descarga excedentes. Ese margen puede dar más tiempo para reaccionar ante una crecida.",
+      "quote": "Cuando el aliviadero Maray del reservorio San Lorenzo no está descargando las excedencias a la cuenca del río Piura, la anticipación de los modelos aumenta a 18 horas.",
+      "figure": {
+        "value": "18 horas",
+        "meaning": "Horas de aviso disponibles"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Piura",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El modelo solo pronostica el caudal en Los Ejidos y necesita al menos tres días seguidos de datos. No demuestra que evite inundaciones ni que funcione igual en otras cuencas."
+}

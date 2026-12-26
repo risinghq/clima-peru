@@ -1,0 +1,98 @@
+{
+  "study": {
+    "id": "PE_370f4e30e3f3b15a252233ac058987b8",
+    "title": "El efecto de las fluctuaciones climáticas en el ingreso de los hogares agropecuarios: un análisis para el caso peruano (Capítulo)",
+    "year": 2020,
+    "kind": "book-chapter",
+    "source": "Universidad del Pacífico",
+    "authors": [
+      {
+        "name": "Sandra Huaitalla Rosado",
+        "institutions": []
+      },
+      {
+        "name": "Karen Huaringa Aliaga",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.21678/978-9972-57-457-3-2",
+    "url": "https://doi.org/10.21678/978-9972-57-457-3-2",
+    "open_url": "https://hdl.handle.net/11354/6579"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En zonas frías del Perú, una variación de un grado puede reducir la producción agropecuaria en 1.807 soles frente al rango de referencia.",
+      "explanation": "Compararon la producción de los hogares con el clima promedio de los 12 meses previos usando encuestas nacionales de 2004 a 2014. El golpe fue mayor en los climas fríos frente al rango de referencia.",
+      "quote": "condicionado al rango de temperaturas promedio de 2,5 a 5 °C en los últimos 12 meses, una variación en 1 °C reduciría la producción total en S/ 1.807 por comparación con el rango base.",
+      "figure": {
+        "value": "−1.807 soles",
+        "meaning": "Pérdida de producción total por una variación térmica"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura"
+      ],
+      "place": null,
+      "period": "2004–2014",
+      "interest": 4
+    },
+    {
+      "message": "En la sierra sur, más lluvias dentro de un rango moderado o alto se asocian con mayor producción agrícola de secano.",
+      "explanation": "Compararon la producción agrícola con las lluvias acumuladas durante los 12 meses previos, entre 2004 y 2014. El agua de lluvia importa más donde las parcelas no tienen riego tecnificado.",
+      "quote": "Respecto a las lluvias, el impacto de las variaciones promedio en las precipitaciones de los últimos 12 meses sobre la agricultura es significativo y positivo en zonas con precipitaciones de 100 a 200 ml.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "puno",
+        "apurimac",
+        "cusco"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "sierra sur del Perú",
+      "period": "2004–2014",
+      "interest": 3
+    },
+    {
+      "message": "En la sierra sur, las variaciones del clima se relacionan con la pobreza de las familias agropecuarias.",
+      "explanation": "Relacionaron la pobreza de hogares agrícolas y ganaderos con la temperatura y la lluvia de los 12 meses previos, entre 2004 y 2014. La sierra sur aparece como el foco de mayor vulnerabilidad.",
+      "quote": "Las fluctuaciones climáticas son un factor determinante en la condición de pobreza de las familias agropecuarias, en especial en la sierra sur del país.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "puno",
+        "apurimac",
+        "cusco"
+      ],
+      "topics": [
+        "riesgos",
+        "sociedad",
+        "agricultura"
+      ],
+      "place": "sierra sur del Perú",
+      "period": "2004–2014",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio usa un mismo clima óptimo para todos los cultivos y distritos, y agrupa el clima en rangos. Por eso no permite precisar qué cultivo o ganado es más vulnerable en cada distrito."
+}

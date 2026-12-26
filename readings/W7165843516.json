@@ -1,0 +1,76 @@
+{
+  "study": {
+    "id": "W7165843516",
+    "title": "Uso de redes neuronales LSTM y ConvLSTM para el pronóstico de precipitación diaria en Puno, Perú (2016-2022)",
+    "year": 2026,
+    "kind": "article",
+    "source": "South Florida Journal of Development",
+    "authors": [
+      {
+        "name": "Juan Manuel Pesantes Rojas",
+        "institutions": []
+      },
+      {
+        "name": "Héctor Ladislao Huisacaina Soto",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      },
+      {
+        "name": "Martín Benedicto Sandoval Casas",
+        "institutions": []
+      },
+      {
+        "name": "Ricardo Otilio Verde Vera",
+        "institutions": []
+      },
+      {
+        "name": "Gilberth Pesantes Calderón",
+        "institutions": []
+      },
+      {
+        "name": "Juan Manuel Pesantes Calderón",
+        "institutions": []
+      },
+      {
+        "name": "Ana Lucía Ñazco Ramírez",
+        "institutions": []
+      },
+      {
+        "name": "Ernesto Ever Menacho Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.46932/sfjdv7n6-036",
+    "url": "https://doi.org/10.46932/sfjdv7n6-036",
+    "open_url": "https://ojs.southfloridapublishing.com/ojs/index.php/jdev/article/download/6597/4343"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En cuatro estaciones de Puno, ambos modelos se quedan cortos al pronosticar lluvias intensas.",
+      "explanation": "Al revisar las predicciones, los investigadores vieron que los picos de lluvia quedaban por debajo de los observados. Esto limita su uso inmediato para alertas por lluvias severas.",
+      "quote": "La inspección cualitativa de las predicciones mostró que LSTM y ConvLSTM tienden a suavizar los picos de precipitación y a subestimar sistemáticamente los eventos intensos.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Chuquibambilla, Cojata, Cuyo Cuyo y Huaraya Moho",
+      "period": "2016–2022",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio usó solo temperatura máxima y mínima, y entrenó los modelos por estación. No permite saber si funcionarían igual con radar, satélite u otras zonas del Perú."
+}

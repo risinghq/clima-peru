@@ -1,0 +1,68 @@
+{
+  "study": {
+    "id": "PE_b9552751d6575f5ce71daf332f4a510f",
+    "title": "Modelación espacial de la susceptibilidad a incendios forestales en la región Junín utilizando el algoritmo Random Forest",
+    "year": 2021,
+    "kind": "dissertation",
+    "source": "Universidad Nacional del Centro del Perú",
+    "authors": [
+      {
+        "name": "Bryan Fredy Yarupaita Echevarria",
+        "institutions": [
+          "Universidad Nacional del Centro del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/20.500.12894/7524",
+    "open_url": "http://hdl.handle.net/20.500.12894/7524"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Junín, 262 100 hectáreas fueron clasificadas con muy alta susceptibilidad a incendios forestales.",
+      "explanation": "El modelo combinó datos de clima, terreno, vegetación y acceso para clasificar el territorio. La extensión identificada marca dónde concentrar la vigilancia y la prevención.",
+      "quote": "así mismo se evidencia que la región Junín presenta un área de 262 100 hectáreas de muy alta susceptibilidad y un área de 654 577 hectáreas de alta susceptibilidad a incendios forestales.",
+      "figure": {
+        "value": "262 100 hectáreas",
+        "meaning": "Área con muy alta susceptibilidad"
+      },
+      "kind": "solucion",
+      "zones": [],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "riesgos",
+        "bosques"
+      ],
+      "place": "región Junín",
+      "period": "2021",
+      "interest": 4
+    },
+    {
+      "message": "La sequedad de la vegetación fue la señal más importante para ubicar zonas propensas al fuego en Junín.",
+      "explanation": "El modelo comparó variables de clima, terreno, vegetación y acceso. La sequedad resultó más influyente que la altitud y el calor del terreno al identificar estas zonas.",
+      "quote": "las variables con mayor importancia significativa, en orden decreciente, son el índice de sequía de multibanda normalizado (NMDI), altitud, temperatura de la superficie terrestre",
+      "figure": null,
+      "kind": "observado",
+      "zones": [],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "riesgos",
+        "bosques",
+        "tiempo"
+      ],
+      "place": "región Junín",
+      "period": "2021",
+      "interest": 3
+    }
+  ],
+  "limits": "El mapa identifica susceptibilidad, no predice con certeza dónde ni cuándo ocurrirá un incendio. Tampoco permite anticipar la intervención humana, que los autores señalan como difícil de predecir espacial y temporalmente."
+}

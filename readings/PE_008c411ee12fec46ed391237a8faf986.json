@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "PE_008c411ee12fec46ed391237a8faf986",
+    "title": "Climate variation in the Amazonian peneplain due to deforestation and urban expansion in Iquitos - Peru, between 1984 and 2023",
+    "year": 2024,
+    "kind": "article",
+    "source": "Universidad Peruana de Ciencias Aplicadas",
+    "authors": [
+      {
+        "name": "Alexia Jimena Yuijan Rodriguez Prieto",
+        "institutions": []
+      },
+      {
+        "name": "Jennifer Fransheska Quispe Roldan",
+        "institutions": []
+      },
+      {
+        "name": "Khalil Ian Breytner Sanchez Rosales",
+        "institutions": []
+      },
+      {
+        "name": "Ximena Casasola Lescano",
+        "institutions": []
+      },
+      {
+        "name": "Yaritza Milen Sanjinez Viera",
+        "institutions": []
+      },
+      {
+        "name": "Ulises Francisco Giraldo Malca",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.18687/LACCEI2024.1.1.1828",
+    "url": "https://doi.org/10.18687/LACCEI2024.1.1.1828",
+    "open_url": "https://doi.org/10.18687/LACCEI2024.1.1.1828"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Iquitos creció hasta triplicar su área y es al menos 1,1 °C más caliente que las zonas rurales cercanas.",
+      "explanation": "Compararon imágenes y registros meteorológicos entre 1984 y 2023. La expansión urbana se relacionó con más calor para quienes viven en la ciudad.",
+      "quote": "Como resultados se obtuvo que la ciudad de Iquitos triplicó su extensión desde 1984, teniendo un crecimiento medio de 58.4 hectáreas anuales, que provoca un efecto de isla de calor, con al menos 1.1°C más que áreas rurales cercanas",
+      "figure": {
+        "value": "1,1 °C",
+        "meaning": "Diferencia de temperatura urbana"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "ciudades",
+        "tiempo",
+        "bosques"
+      ],
+      "place": "ciudad de Iquitos",
+      "period": "1984–2023",
+      "interest": 4
+    },
+    {
+      "message": "En el área estudiada de Iquitos, la temperatura siguió más de cerca las variaciones de la temperatura global; el 38 % del territorio estaba alterado.",
+      "explanation": "Compararon la temperatura local con registros del calentamiento global y con la proporción de territorio alterado. La relación fue menor en el lugar con más bosque conservado.",
+      "quote": "También se encontró una mayor correlación entre las temperaturas medias del cuadrante de Iquitos con los registros de variaciones anuales de la temperatura global (R²=0.639), que se debería a la mayor superficie que tiene con CUS (38%) expuesta a la radiación solar, en contraste a Pebas que tiene solo un 7% de su territorio alterado, y Trompeteros con apenas un 1%, según el mapa de ecosistemas de MINAM [48].",
+      "figure": {
+        "value": "38 %",
+        "meaning": "Territorio alterado en Iquitos"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "tiempo",
+        "bosques"
+      ],
+      "place": "Iquitos, Pebas y Trompeteros",
+      "period": "1984–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis correlacional no demuestra que la deforestación sea la única causa de los cambios de temperatura o lluvia. Tampoco permite afirmar efectos directos sobre la salud o los ingresos de la población."
+}

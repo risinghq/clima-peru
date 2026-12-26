@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "PE_5182601b3bc48ba849ad1f47e080e06c",
+    "title": "Simulación hidráulica del transporte de sedimentos en obra de control de inundaciones en el Río Motupe",
+    "year": 2024,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Agraria La Molina",
+    "authors": [
+      {
+        "name": "Manuel Angel Contreras Canchan",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12996/6727",
+    "open_url": "https://hdl.handle.net/20.500.12996/6727"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el río Motupe, la obra simulada desviaría casi la mitad del caudal durante una avenida de diseño.",
+      "explanation": "El modelo calculó que la estructura desviaría 417,5 de 905,8 metros cúbicos por segundo en una avenida de 25 años. Es la capacidad de referencia de la obra antes de considerar el lecho móvil.",
+      "quote": "En condiciones de lecho fijo, la estructura logra derivar 417.5 m3/s de los 905.8 m3/s que la cuenca produce para el tiempo de retorno de diseño.",
+      "figure": {
+        "value": "417,5 m³/s",
+        "meaning": "Caudal desviado por la obra"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "río Motupe",
+      "period": "avenida de 25 años",
+      "interest": 3
+    },
+    {
+      "message": "En una simulación del río Motupe, los sedimentos arrastrados por el agua redujeron en 14 % el caudal desviado por la obra.",
+      "explanation": "Las simulaciones con lecho móvil compararon sedimentos suspendidos, de fondo y totales. El peor escenario para la captación fue el de sedimentos suspendidos.",
+      "quote": "Los resultados en lecho móvil demuestran que el escenario más pesimista es considerando únicamente el transporte de sedimento en suspensión debido a que el caudal derivado se reduce en un 14%",
+      "figure": {
+        "value": "14 %",
+        "meaning": "Reducción del caudal desviado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "río Motupe",
+      "period": "avenida de 25 años",
+      "interest": 3
+    }
+  ],
+  "limits": "Las cifras corresponden a simulaciones de una alternativa de obra y a una avenida con período de retorno de 25 años. No permiten asegurar el desempeño de la estructura en otros eventos ni después de construirla."
+}

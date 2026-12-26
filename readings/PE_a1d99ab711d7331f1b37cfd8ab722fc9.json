@@ -1,0 +1,87 @@
+{
+  "study": {
+    "id": "PE_a1d99ab711d7331f1b37cfd8ab722fc9",
+    "title": "Investigación de la climatología de la humedad atmosférica y su relación con la sequia en la costa peruana utilizando imágenes de satélite del sensor MODIS/TERRA",
+    "year": 2015,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Mayor de San Marcos",
+    "authors": [
+      {
+        "name": "Jhon Brayan Guerrero Salinas",
+        "institutions": [
+          "Universidad Nacional Mayor de San Marcos"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12390/122",
+    "open_url": "https://hdl.handle.net/20.500.12390/122"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la costa peruana, el aire es más húmedo hacia el norte y más seco hacia el sur.",
+      "explanation": "Las imágenes satelitales de 2001 a 2013 mostraron que el vapor de agua disminuye de norte a sur. La diferencia ayuda a distinguir las condiciones de humedad entre las zonas costeras.",
+      "quote": "En la costa los niveles de PWV aumentan de sur a norte.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "costa peruana",
+      "period": "2001–2013",
+      "interest": 3
+    },
+    {
+      "message": "En la costa norte, el vapor de agua cayó durante la sequía de 2003 y 2004.",
+      "explanation": "Se compararon registros satelitales de vapor de agua con vegetación, temperatura del mar y producción. La señal seca apareció en el norte, pero no en las zonas centro y sur.",
+      "quote": "Las series temporales de PWV (valores máximos mensuales) muestran una notable anomalía negativa que corresponde al periodo de sequía 2003-2004 en la costa norte.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque",
+        "la-libertad"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "costa norte del Perú",
+      "period": "2003–2004",
+      "interest": 3
+    },
+    {
+      "message": "En la costa peruana, el vapor de agua suele ser mayor en verano y menor en invierno.",
+      "explanation": "Las series satelitales de las tres zonas costeras mostraron un ciclo anual, con máximos en verano y mínimos en invierno. Ese cambio estacional marca cuándo el aire costero contiene más humedad.",
+      "quote": "Estas se caracterizan por estar dominadas por el ciclo estacional, con valores máximos durante el verano y mínimos en invierno.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "costa peruana",
+      "period": "2000–2013",
+      "interest": 2
+    }
+  ],
+  "limits": "La tesis llama provisional a su climatología porque usa 13 años, no los 30 años recomendados para definir una climatología. Además, recomienda validar las estimaciones con GPS y radiosondeos."
+}

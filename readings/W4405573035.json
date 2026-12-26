@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "W4405573035",
+    "title": "ANÁLISIS ESPACIO-TEMPORAL DE CUERPOS DE AGUA Y SU PREDICCIÓN AL 2031 EN AMAZONAS, PERÚ",
+    "year": 2024,
+    "kind": "article",
+    "source": "Hatun Yachay Wasi",
+    "authors": [
+      {
+        "name": "Elgar Barboza",
+        "institutions": [
+          "Universidad Tecnológica de Los Andes"
+        ]
+      },
+      {
+        "name": "David Camán Aliaga",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Ruth E. Guiop-Servan",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      },
+      {
+        "name": "Jhoivi Puerta-Culqui",
+        "institutions": [
+          "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.57107/hyw.v4i1.81",
+    "url": "https://doi.org/10.57107/hyw.v4i1.81",
+    "open_url": "https://revistas.utea.edu.pe/index.php/hyw/article/download/81/102"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la microcuenca de Burlan, las zonas sin vegetación y los cultivos llegaron a 34,35 °C en las mediciones de 1988 a 2019.",
+      "explanation": "Las imágenes térmicas midieron la temperatura de la superficie en distintos tipos de terreno. Los lugares con menos vegetación y los cultivos fueron los más calientes.",
+      "quote": "En la microcuenca Burlan, la temperatura superficial máxima se registró en zonas sin vegetación y cultivos (30,83 a 34,35 °C); mientras que, la temperatura mínima fue de 23,16 °C para el 2019.",
+      "figure": {
+        "value": "34,35 °C",
+        "meaning": "Máxima temperatura superficial"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "microcuenca Burlan",
+      "period": "1988–2019",
+      "interest": 3
+    },
+    {
+      "message": "Si continúa la tendencia, el bosque seco de Burlan podría reducirse a la mitad para 2031, reemplazado por cultivos y zonas urbanas.",
+      "explanation": "El modelo proyectó los cambios del suelo usando los mapas de 2007 y 2019. La pérdida de bosque dejaría más espacio para actividades agrícolas y urbanas.",
+      "quote": "En la microcuenca Burlan la pérdida al 2031 del bosque seco será del 50,32 %, que será reemplazado por las clases de cultivos y zona urbana.",
+      "figure": {
+        "value": "50,32 %",
+        "meaning": "Pérdida proyectada de bosque seco"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "amazonas"
+      ],
+      "topics": [
+        "bosques",
+        "agricultura"
+      ],
+      "place": "microcuenca Burlan",
+      "period": "hacia 2031",
+      "interest": 4
+    }
+  ],
+  "limits": "La proyección depende de la precisión de las clasificaciones y de la resolución de las imágenes satelitales. El estudio no separa cuánto de los cambios se debe al clima y cuánto a las actividades humanas."
+}

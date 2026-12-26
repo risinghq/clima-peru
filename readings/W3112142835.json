@@ -42,47 +42,57 @@
     "url": "https://hdl.handle.net/20.500.12958/3397",
     "open_url": "https://hdl.handle.net/20.500.12958/3397"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "Durante el evento cálido de 2015-2016, las corrientes marinas cambiaron en intensidad y profundidad frente a la costa norte del Perú.",
-      "explanation": "El equipo midió corrientes a distintas profundidades durante cruceros realizados en 2015 y 2016. Esto revela cambios en el movimiento del mar durante ese evento cálido.",
-      "quote": "Los resultados muestran circulación compleja con cambios diferenciados en la distribución vertical e intensidad de las corrientes superficiales (Corriente de Humboldt) y subsuperficiales (Corriente Subsuperficial Perú-Chile).",
-      "figure": null,
+      "message": "Frente a Paita, la zona con menos oxígeno bajó hasta unos 200 metros en marzo de 2016, mientras el agua se mantuvo oxigenada.",
+      "explanation": "Las mediciones de oxígeno en la columna de agua registraron esa profundidad frente a Paita en marzo de 2016. Esto indica que el agua oxigenada ocupó entonces una capa más extensa.",
+      "quote": "Mientras que la distribución de oxígeno disuelto en la columna de agua en esta sección presentó en marzo mayor profundización de la mínima de oxígeno que se situó alrededor de 200 m de profundidad, manteniendo una estructura vertical homogénea y oxigenada (Fig. 4).",
+      "figure": {
+        "value": "200 metros",
+        "meaning": "profundidad de la zona con menos oxígeno"
+      },
       "kind": "observado",
       "zones": [
         "mar"
       ],
-      "regions": [],
+      "regions": [
+        "piura"
+      ],
       "topics": [
         "oceano",
         "el-nino"
       ],
-      "place": "costa norte del Perú",
-      "period": "2015–2016",
+      "place": "frente a Paita",
+      "period": "marzo de 2016",
       "interest": 3
     },
     {
-      "message": "Durante el evento cálido de 2015-2016, cambió de forma importante el oxígeno del mar frente a la costa norte del Perú.",
-      "explanation": "Se midió el oxígeno disuelto hasta 500 metros de profundidad durante los cruceros de 2015 y 2016. También cambió la zona del mar donde el oxígeno es más escaso.",
-      "quote": "Además, la distribución de oxígeno muestra cambios significativos en la distribución de la Zona de Mínima de Oxígeno y los valores mínimos alcanzados.",
-      "figure": null,
+      "message": "Al norte de Pimentel, el mar estuvo principalmente oxigenado durante los cruceros de medición de 2015 y 2016.",
+      "explanation": "Los cruceros midieron oxígeno disuelto dentro de la plataforma continental al norte de Pimentel. La zona ofreció condiciones favorables para la vida marina durante esos periodos.",
+      "quote": "En general, durante los cruceros de evaluación de recursos demersales realizados en los años 2014, 2015 y 2016, se encontró principalmente un ambiente oxigenado (Fig. 5) en el área dentro de la plataforma continental al norte de Pimentel, con valores de oxígeno disuelto > 2 mL/L (Cr. 1405-06) y > 1,5 mL/L (Cr. 1505-06 y Cr. 1605-06).",
+      "figure": {
+        "value": "más de 1,5 mililitros por litro",
+        "meaning": "oxígeno disuelto en 2015 y 2016"
+      },
       "kind": "observado",
       "zones": [
         "mar"
       ],
-      "regions": [],
+      "regions": [
+        "lambayeque"
+      ],
       "topics": [
         "oceano",
         "el-nino"
       ],
-      "place": "costa norte del Perú",
+      "place": "plataforma continental al norte de Pimentel",
       "period": "2015–2016",
       "interest": 3
     }
   ],
-  "limits": "El estudio describe cambios durante 2015-2016, pero el texto no indica cuánto duraron ni si se repiten en otros años. Tampoco permite afirmar que el evento cálido causó por sí solo todos los cambios observados."
+  "limits": "Las observaciones cubren solo algunos meses y dos secciones frente a la costa norte. No permiten afirmar que estos cambios ocurrieron durante todo el año ni en toda la costa peruana."
 }

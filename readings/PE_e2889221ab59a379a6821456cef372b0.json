@@ -1,0 +1,94 @@
+{
+  "study": {
+    "id": "PE_e2889221ab59a379a6821456cef372b0",
+    "title": "Evaluación del área y CO2 en bofedales y su relación al cambio climático en la cuenca Huancané mediante Google Earth Engine (2010 - 2022)",
+    "year": 2024,
+    "kind": "dissertation",
+    "source": "Universidad Nacional del Altiplano",
+    "authors": [
+      {
+        "name": "Yesica Magnolia Mamani Arpasi",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://repositorio.unap.edu.pe/handle/20.500.14082/21967",
+    "open_url": "https://repositorio.unap.edu.pe/handle/20.500.14082/21967"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la cuenca Huancané, los bofedales perdieron 109,43 km² en época lluviosa y 85,6 km² en época seca.",
+      "explanation": "Se compararon imágenes satelitales de los bofedales entre 2010 y 2022. La pérdida reduce estos humedales altoandinos en ambas épocas.",
+      "quote": "Se concluye que los bofedales en época lluviosa disminuyo su área a -109.43 km² durante los 13 años esta tendencia es negativa (-), esto indica que: presento el 61,50% de bofedales ha variado en época lluviosa, de la misma manera los bofedales en la época seca disminuyo su área a -85.6 km² durante los 13 años",
+      "figure": {
+        "value": "109,43 km²",
+        "meaning": "Área perdida en época lluviosa"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Huancané",
+      "period": "2010–2022",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca Huancané, los bofedales capturaron menos carbono: la caída fue de 16,994 kg por metro cuadrado en época lluviosa.",
+      "explanation": "Se estimó la captura de carbono con imágenes satelitales entre 2010 y 2022. La reducción indica que estos humedales retuvieron menos carbono al final del periodo.",
+      "quote": "Se concluye que la captura del CO₂ en bofedales disminuyo -16,994 kg*C/m² durante los 13 años, esta tendencia es negativa (-), indica que: durante los 13 años el 68,40% el CO₂ vario en época lluviosa",
+      "figure": {
+        "value": "16,994 kg de carbono por m²",
+        "meaning": "Caída de la captura en época lluviosa"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Huancané",
+      "period": "2010–2022",
+      "interest": 3
+    },
+    {
+      "message": "En Huancané, menos lluvia y mayores temperaturas máximas se asociaron con menos bofedales y menor captura de carbono.",
+      "explanation": "Se compararon los cambios anuales de bofedales y carbono con registros climáticos de 2010 a 2022. La relación señala un problema conjunto, pero no prueba que una variable cause directamente la otra.",
+      "quote": "Los resultados obtenidos de la correlación por el método de Pearson, determinaron que los bofedales en la época seca y lluviosa con respecto a las precipitaciones tuvieron un correlación proporcionalmente alta y positiva de (0.71 y 0.72), los bofedales en la época seca y lluviosa con respecto a las temperaturas máximas tuvieron un correlación proporcionalmente alta e inversa de (-0.77 y -0.75).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Huancané",
+      "period": "2010–2022",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio relaciona los cambios con variables climáticas, pero no demuestra que el clima sea la única causa. Tampoco mide directamente cuánto carbono se liberó a la atmósfera."
+}

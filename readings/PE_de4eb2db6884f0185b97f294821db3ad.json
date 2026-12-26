@@ -1,0 +1,116 @@
+{
+  "study": {
+    "id": "PE_de4eb2db6884f0185b97f294821db3ad",
+    "title": "Huella de carbono de la producción de leche y evaluación económica y ambiental en fincas ganaderas del trópico húmedo peruano",
+    "year": 2024,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Agraria La Molina",
+    "authors": [
+      {
+        "name": "Deysi Yenny Ruiz Llontop",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12996/6522",
+    "open_url": "https://hdl.handle.net/20.500.12996/6522"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En fincas lecheras de San Martín, la huella de un kilo de leche ajustada rondó los dos kilos de dióxido de carbono equivalente.",
+      "explanation": "La tesis calculó las emisiones de varias fincas mediante un análisis de toda la producción. Esto permite dimensionar la carga climática de la leche en la zona.",
+      "quote": "Con asignación de masas fue de 2.14 ± 0.16 kg CO2e/kg de leche corregida a grasa y proteína (LCGP)",
+      "figure": {
+        "value": "2,14 ± 0,16 kg de CO₂ equivalente por kg de leche",
+        "meaning": "Emisiones de la producción de leche"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "energia"
+      ],
+      "place": "fincas ganaderas de la región San Martín",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "En las fincas lecheras de San Martín, el metano de la digestión fue la mayor fuente de gases que calientan el clima.",
+      "explanation": "La investigación separó las emisiones de la digestión del ganado y del manejo del estiércol. La digestión resultó ser el principal foco de emisiones de la actividad.",
+      "quote": "La emisión de metano por fermentación entérica fue la principal fuente de gases de efecto invernadero, seguida de la emisión de óxido nitroso por manejo de estiércol.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "energia"
+      ],
+      "place": "fincas ganaderas de la región San Martín",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "En fincas de San Martín, combinar árboles y pastos podría reducir casi una quinta parte el metano del ganado por unidad de producción.",
+      "explanation": "La tesis simuló sistemas con árboles, pastos y ganado. En el escenario con árboles también aumentó la captura de carbono en la finca.",
+      "quote": "Además, la implementación de SSP redujo la intensidad de emisión de metano entérico (18.80 %) y aumentó el secuestro de carbono (26.36 %).",
+      "figure": {
+        "value": "18,80 %",
+        "meaning": "Reducción del metano del ganado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "bosques"
+      ],
+      "place": "fincas ganaderas de la región San Martín",
+      "period": "hacia 2034",
+      "interest": 4
+    },
+    {
+      "message": "En fincas de San Martín, los bloques nutritivos podrían reducir el metano del ganado por unidad de producción y resultar rentables.",
+      "explanation": "La tesis evaluó mediante un modelo el uso de bloques nutritivos. El escenario con bloques tuvo una rentabilidad interna de 22,39 %.",
+      "quote": "La estrategia BMN también resultó eficiente, con un VAN positivo y una TIR rentable (22.39 %), así como reduciendo la intensidad de emisión de metano entérico (3.09 %).",
+      "figure": {
+        "value": "3,09 %",
+        "meaning": "Reducción del metano del ganado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "energia"
+      ],
+      "place": "fincas pastoriles de la región San Martín",
+      "period": "durante 10 años",
+      "interest": 3
+    }
+  ],
+  "limits": "Los efectos de los árboles y los bloques se calcularon con modelos; no se comprobaron en una prueba prolongada en campo. Los resultados no permiten afirmar que las estrategias funcionen igual en todas las fincas del Perú."
+}

@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "PE_1ac35ded6af41680bc646b60e9f429bc",
+    "title": "Influencia de la variabilidad climática en el Perú en la producción hidroeléctrica",
+    "year": 2020,
+    "kind": "dissertation",
+    "source": "Universidad Nacional de Ingeniería",
+    "authors": [
+      {
+        "name": "Leonardo Franco Castillo Navarro",
+        "institutions": [
+          "Universidad Nacional de Ingeniería"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://hdl.handle.net/20.500.14076/24853",
+    "open_url": "http://hdl.handle.net/20.500.14076/24853"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Gallito Ciego, la electricidad acumulada durante El Niño y La Niña fue menor que en los periodos neutrales.",
+      "explanation": "Se revisaron los registros mensuales de la central entre 2005 y 2019 y se compararon sus fases climáticas. Los acumulados no indican por sí solos qué fase fue más favorable, pues pueden abarcar periodos de distinta duración.",
+      "quote": "Sin embargo, durante la fase El Niño se generó un acumulado de 602.98 Gw.h, en La Niña se generó un acumulado de 677.11 Gw.h y durante la fase neutral se generó 1032.33 Gw.h.",
+      "figure": {
+        "value": "1 032,33 GWh",
+        "meaning": "Generación en periodos neutrales"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "energia",
+        "el-nino"
+      ],
+      "place": "Central Hidroeléctrica Gallito Ciego",
+      "period": "2005–2019",
+      "interest": 3
+    },
+    {
+      "message": "En Piura, el caudal y el viento suelen ir en sentidos opuestos, lo que podría ayudar a sostener la generación eléctrica.",
+      "explanation": "Se compararon registros históricos de caudal y viento en la cuenca del Piura y estaciones cercanas. La combinación podría ayudar a mantener la generación cuando una fuente baje.",
+      "quote": "Los resultados que aplican el coeficiente de correlación de Pearson dan valores de -0.86 para la relación de caudal promedio (clúster_1) con velocidad de viento de la Estación San Miguel, y un coeficiente de Pearson de -0.75 para el caudal promedio mensual (clúster_1) con la Estación Miraflores.",
+      "figure": {
+        "value": "−0,86",
+        "meaning": "Relación entre caudal y viento"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "energia",
+        "agua"
+      ],
+      "place": "cuenca del río Piura",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no permite afirmar que El Niño o La Niña causen por sí solos los cambios en la generación. Sus resultados se concentran en la vertiente nor-Pacífico y en la central Gallito Ciego, por lo que no representan a todo el Perú."
+}

@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "PE_3100ef351836b0f0096aa22cf4d07b02",
+    "title": "Gestión de la calidad del aire por aprovechamiento energético del metano generado en los biodigestores Imhoff de la planta de tratamiento de aguas residuales Totora – Ayacucho, 2015",
+    "year": 2018,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Federico Villarreal",
+    "authors": [
+      {
+        "name": "Alfredo Arias Jara",
+        "institutions": [
+          "Universidad Nacional Federico Villarreal"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.13084/2020",
+    "open_url": "https://hdl.handle.net/20.500.13084/2020"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Los seis tanques de la planta de Totora liberan casi 20 toneladas de metano al año en Ayacucho.",
+      "explanation": "Se midió el gas que salía de los seis tanques durante la operación de 2015. La planta aporta una emisión adicional que debe considerarse al gestionar el aire y los residuos.",
+      "quote": "Las mediciones de generación y emisión de biogás medidas desde la superficie líquida de los canales de ventilación dan un valor promedio de emisión específica de biogás de 10,68 L/m2.h a la presión local de 0,72 atm y la temperatura media de 27,2 °C, con una composición de 70,5 % de metano, que resulta en una emisión total anual observada de 19,55 toneladas de metano",
+      "figure": {
+        "value": "19,55 toneladas de metano",
+        "meaning": "emisión anual observada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "residuos",
+        "riesgos"
+      ],
+      "place": "Planta de Tratamiento de Aguas Residuales Totora",
+      "period": "2015",
+      "interest": 3
+    },
+    {
+      "message": "Si captura el metano, la planta de Totora podría generar electricidad y calor para sus operaciones en Ayacucho.",
+      "explanation": "El trabajo calculó la energía que produciría un sistema de captura, limpieza y cogeneración con el gas medido. La propuesta convertiría una emisión de la planta en energía útil para su funcionamiento.",
+      "quote": "sin embargo, la propuesta del sistema de aprovechamiento energético del gas metano generado por los tanques Imhoff a través del proceso de cogeneración CHP permitiría generar simultáneamente al menos 81,53 MW.h/año de energía eléctrica y 122,30 MW.h/año de energía térmica, que deben incorporarse en la integración energética de la planta de tratamiento de aguas residuales",
+      "figure": {
+        "value": "81,53 megavatios-hora al año",
+        "meaning": "electricidad anual estimada"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "residuos",
+        "energia"
+      ],
+      "place": "Planta de Tratamiento de Aguas Residuales Totora",
+      "period": "2015",
+      "interest": 3
+    }
+  ],
+  "limits": "La producción de energía es una propuesta calculada, no una instalación probada en funcionamiento. Las mediciones de metano corresponden a la operación evaluada en 2015 y no permiten saber cómo cambia la emisión en otros años."
+}

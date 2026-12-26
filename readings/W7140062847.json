@@ -1,0 +1,72 @@
+{
+  "study": {
+    "id": "W7140062847",
+    "title": "Downscaling del viento en el sistema de afloramiento peruano usando redes neuronales: impacto del cambio climático sobre el transporte y bombeo de Ekman",
+    "year": 2025,
+    "kind": "dissertation",
+    "source": "Universidad Peruana Cayetano Heredia Institutional Repository",
+    "authors": [
+      {
+        "name": "Victor André Ruiz Ccori",
+        "institutions": [
+          "Universidad Peruana Cayetano Heredia"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12866/18438",
+    "open_url": "https://hdl.handle.net/20.500.12866/18438"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Hacia 2081-2100, el afloramiento del norte del Perú podría reducirse: bajarían el transporte y el bombeo provocados por el viento.",
+      "explanation": "La tesis calculó ambos movimientos del agua a partir de los vientos proyectados por 12 modelos. El resultado apunta a un afloramiento más débil, aunque no incluye todas las corrientes del mar.",
+      "quote": "A partir de la media multimodelo y para la región norte de Perú durante el futuro lejano (2081-2100), se estima una reducción en el transporte (10-20 %) y bombeo de Ekman (~10 %), estos resultados son robustos desde la perspectiva multimodelo",
+      "figure": {
+        "value": "10-20 %",
+        "meaning": "reducción del transporte por viento"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "oceano"
+      ],
+      "place": "norte del Perú",
+      "period": "2081-2100",
+      "interest": 4
+    },
+    {
+      "message": "Hacia fines de siglo, el movimiento del agua asociado al afloramiento podría aumentar cerca de 17° S, en invierno y primavera.",
+      "explanation": "El análisis multimodelo comparó el movimiento del agua futuro con el del periodo histórico. El aumento es pequeño, pero consistente en esa zona y en esas estaciones.",
+      "quote": "alrededor de 17° S se evidencia un incremento del ~5 % durante invierno-primavera (robusto).",
+      "figure": {
+        "value": "5 %",
+        "meaning": "aumento del viento"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua"
+      ],
+      "topics": [
+        "tiempo",
+        "oceano"
+      ],
+      "place": "alrededor de 17° S",
+      "period": "2081-2100",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones se hicieron solo para el escenario más pesimista de emisiones. No incluyen las corrientes geostróficas ni otros cambios del océano, por lo que no permiten calcular por sí solas el afloramiento total ni sus efectos sobre la productividad."
+}

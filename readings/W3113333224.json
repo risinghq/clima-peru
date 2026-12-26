@@ -96,16 +96,19 @@
     "url": "https://hdl.handle.net/20.500.12958/3389",
     "open_url": "https://repositorio.imarpe.gob.pe/bitstream/20.500.12958/3389/1/Boletin%2034%282%29-14.pdf"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "En agosto, con aguas oceánicas más cerca, el mar frente al Callao fue menos ácido y aparecieron organismos característicos de El Niño.",
-      "explanation": "Compararon las masas de agua, la acidez del mar y los organismos presentes en abril y agosto. El cambio coincidió con la llegada de aguas oceánicas y con organismos asociados a El Niño.",
-      "quote": "Cambios en las masas de agua en invierno dio posibilidad al acercamiento de aguas oceánicas y con ello incremento del pH y presencia de organismos calcificantes cocolitofóridos, organismos que se han identificado como característicos de El Niño.",
-      "figure": null,
+      "message": "Frente al Callao, el afloramiento costero fue mucho más persistente en invierno, cuando superó el noventa por ciento.",
+      "explanation": "Se compararon vientos y afloramiento durante 2018 frente a Callao. Esto indica que el invierno tuvo condiciones más favorables para el afloramiento.",
+      "quote": "Hacia el invierno se intensificaron los vientos, alcanzando en agosto intensidades de vientos moderados a fuertes (> 5 m/s) y una alta persistencia del afloramiento costero (> 90%) que se mantuvo hasta fin de año.",
+      "figure": {
+        "value": "90 %",
+        "meaning": "Persistencia del afloramiento en invierno"
+      },
       "kind": "observado",
       "zones": [
         "mar"
@@ -114,19 +117,21 @@
         "callao"
       ],
       "topics": [
-        "oceano",
-        "el-nino",
-        "biodiversidad"
+        "tiempo",
+        "oceano"
       ],
-      "place": "mar frente al Callao",
-      "period": "abril y agosto de 2018",
+      "place": "frente al Callao",
+      "period": "2018",
       "interest": 3
     },
     {
-      "message": "El fondo marino frente al Callao aún podría conservar señales de los efectos de El Niño costero de 2017 en el oxígeno y la materia orgánica.",
-      "explanation": "Analizaron el sedimento y los organismos del fondo durante los cruceros de 2018. Los resultados sugieren que todavía podrían quedar señales del impacto de El Niño costero de 2017.",
-      "quote": "En el sedimento, la respuesta indica condiciones que aún reflejarían aspectos asociados con El Niño costero 2017 y su impacto en la oxigenación y la materia orgánica, lo cual se refleja en el predominio de poliquetos como Magelona phyllisae y la disminución de tapices bacterianos (Candidatus Marithioploca).",
-      "figure": null,
+      "message": "Frente al Callao, la clorofila superó 3,0 microgramos por litro en abril y fue menor en agosto.",
+      "explanation": "Se midió la clorofila durante dos cruceros, en abril y agosto de 2018. La diferencia apunta a una menor productividad del mar en agosto.",
+      "quote": "Los resultados de clorofila-a in situ muestran valores mayores a 3,0 µg/L en abril, mientras que, en agosto se presentaron menores a 1,0 µg/L en toda la transecta.",
+      "figure": {
+        "value": "3,0 µg/L",
+        "meaning": "Clorofila medida en abril"
+      },
       "kind": "observado",
       "zones": [
         "mar"
@@ -135,14 +140,13 @@
         "callao"
       ],
       "topics": [
-        "el-nino",
         "oceano",
         "biodiversidad"
       ],
-      "place": "sedimento marino frente al Callao",
-      "period": "2018",
+      "place": "frente al Callao",
+      "period": "abril-agosto de 2018",
       "interest": 3
     }
   ],
-  "limits": "El trabajo compara solo abril y agosto de 2018, por lo que no permite describir todo el año ni una tendencia de largo plazo. Las observaciones muestran coincidencias entre las condiciones del mar y los organismos, pero no prueban por sí solas qué cambio causó a otro."
+  "limits": "El trabajo compara solo dos cruceros, realizados en abril y agosto, y no permite describir todos los meses ni toda la costa peruana. Los autores señalan que aún no identifican con claridad los umbrales que determinan las floraciones del plancton."
 }

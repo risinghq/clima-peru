@@ -1,0 +1,108 @@
+{
+  "study": {
+    "id": "W4220810878",
+    "title": "Regionalización Estadística de Escenarios Climáticos con CMIP5 para el Perú",
+    "year": 2022,
+    "kind": "article",
+    "source": "Revista Geográfica",
+    "authors": [
+      {
+        "name": "Jorge Llamocca Huamaní",
+        "institutions": []
+      }
+    ],
+    "citations": 1,
+    "doi": "10.35424/regeo.164.2022.1085",
+    "url": "https://doi.org/10.35424/regeo.164.2022.1085",
+    "open_url": "https://revistasipgh.org/index.php/regeo/article/download/1085/1938"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Si se cumplen los escenarios estudiados, la temperatura subiría más en la selva baja del Perú entre 2041 y 2070.",
+      "explanation": "Compararon cuatro modelos con el periodo 1981–2005 y calcularon cambios para 2041–2070. El mayor calentamiento se concentraría en la selva baja.",
+      "quote": "Los resultados a nivel anual muestran que en general existe el posible aumento de la temperatura mínima del aire, con rangos que varían entre 1.5 °C a 1.8 °C bajo el RCP4.5 y 2.6 °C a 3.7 °C bajo el RCP8.5, para la temperatura máxima del aire de 1.6 °C a 1.8 °C bajo el RCP4.5 y 2.7°C a 3.9 °C bajo el RCP8.5. Estos incrementos en general estarías más centrados en la selva baja norte, centro y sur de Perú.",
+      "figure": {
+        "value": "3,9 °C",
+        "meaning": "Aumento máximo de la temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo"
+      ],
+      "place": null,
+      "period": "2041–2070",
+      "interest": 4
+    },
+    {
+      "message": "Si se cumplen los escenarios estudiados, la lluvia aumentaría en la costa norte y centro, pero disminuiría en la costa sur del Perú.",
+      "explanation": "Los modelos calcularon cambios de lluvia para 2041–2070 frente a 1981–2005. El resultado cambia según el tramo de la costa, lo que importa para planificar el agua.",
+      "quote": "Para la precipitación, bajo los dos escenarios RCP, varía según el área de análisis evidenciando los incrementos significativos para la costa norte y costa centro de Perú entre 20% a 10% respectivamente y estaríanasociados con la dinámica del océano, principalmente del pacífico central y oriental. Para la costa sur las proyecciones muestran deficiencias entre -10% a -20%",
+      "figure": {
+        "value": "20 %",
+        "meaning": "Aumento máximo de la lluvia costera"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "oceano"
+      ],
+      "place": null,
+      "period": "2041–2070",
+      "interest": 4
+    },
+    {
+      "message": "Si se cumplen los escenarios estudiados, la lluvia podría aumentar hasta 20% en los Andes del centro y sur del Perú.",
+      "explanation": "Compararon la lluvia futura con el periodo 1981–2005 usando cuatro modelos climáticos. El aumento previsto alcanza a las zonas andinas centrales y sureñas.",
+      "quote": "sin embargo, para zona andina centro y sur, las proyecciones son de incremento al 20% y estarían asociadas a la teleconexión que existe entre elPacífico Central y la zona andina de Perú.",
+      "figure": {
+        "value": "20 %",
+        "meaning": "Aumento previsto de la lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua"
+      ],
+      "place": null,
+      "period": "2041–2070",
+      "interest": 4
+    },
+    {
+      "message": "Si se cumplen los escenarios estudiados, la lluvia podría reducirse entre 12% y 20% en la selva baja del Perú.",
+      "explanation": "Los modelos proyectaron la lluvia de 2041–2070 y la compararon con 1981–2005. La selva baja aparece como una de las zonas donde la lluvia disminuiría respecto a ese periodo.",
+      "quote": "Por otro lado, las proyecciones son de reducción para la selva baja entre -12% y -20%.",
+      "figure": {
+        "value": "−20 %",
+        "meaning": "Reducción máxima de la lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "bosques"
+      ],
+      "place": null,
+      "period": "2041–2070",
+      "interest": 4
+    }
+  ],
+  "limits": "Son proyecciones de cuatro modelos para dos escenarios, no predicciones exactas de lo que ocurrirá. El estudio no permite saber cómo cambiará la lluvia o la temperatura en cada localidad específica."
+}

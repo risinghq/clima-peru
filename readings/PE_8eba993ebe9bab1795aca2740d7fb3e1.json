@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "PE_8eba993ebe9bab1795aca2740d7fb3e1",
+    "title": "Modeling a glacial lake outburst flood process chain: the case of Lake Palcacocha and Huaraz, Peru",
+    "year": 2016,
+    "kind": "article",
+    "source": "Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña",
+    "authors": [
+      {
+        "name": "Marcelo A. Somos-Valenzuela",
+        "institutions": []
+      },
+      {
+        "name": "Rachel E. Chisolm",
+        "institutions": []
+      },
+      {
+        "name": "Denny S. Rivas",
+        "institutions": []
+      },
+      {
+        "name": "Cesar Portocarrero",
+        "institutions": []
+      },
+      {
+        "name": "Daene C. McKinney",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5194/hess-20-2519-2016",
+    "url": "https://doi.org/10.5194/hess-20-2519-2016",
+    "open_url": "https://hdl.handle.net/20.500.12748/676"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Si una avalancha cae en Palcacocha, Huaraz podría inundarse y gran parte del área afectada sería de alto peligro.",
+      "explanation": "Simularon tres avalanchas y sus olas desde la laguna hasta Huaraz con el nivel actual. La amenaza se concentra especialmente en las zonas cercanas al río Quillcay.",
+      "quote": "With the current lake level, all three avalanche events result in inundation in Huaraz due to wave overtopping, and the resulting preliminary hazard map shows a total affected area of 2.01 km2, most of which is in the high hazard category.",
+      "figure": {
+        "value": "2,01 km²",
+        "meaning": "Área total potencialmente afectada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "riesgos",
+        "agua"
+      ],
+      "place": "laguna Palcacocha y ciudad de Huaraz",
+      "period": "2016",
+      "interest": 4
+    },
+    {
+      "message": "Bajar el nivel de Palcacocha podría reducir en casi un tercio el área inundada de Huaraz y aliviar el mayor peligro.",
+      "explanation": "Compararon el nivel actual con escenarios de bajar la laguna 15 y 30 metros. La reducción se daría sobre todo en las zonas de mayor peligro, aunque no eliminaría la inundación.",
+      "quote": "With mitigation through lake lowering, the total affected area is reduced (by around 30 % for a 30 m lowering scenario), but the greatest impact of lake lowering is that more of the high and medium hazard zones areas are downgraded to low hazard.",
+      "figure": {
+        "value": "30 %",
+        "meaning": "Reducción del área afectada"
+      },
+      "kind": "solucion",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "riesgos",
+        "agua"
+      ],
+      "place": "laguna Palcacocha y ciudad de Huaraz",
+      "period": "2016",
+      "interest": 4
+    }
+  ],
+  "limits": "Las avalanchas fueron representadas como agua y no existen datos de campo para calibrar o validar bien las simulaciones. El escenario de colapso total de la morrena fue impuesto aparte y no se incorporó al mapa principal de peligro."
+}

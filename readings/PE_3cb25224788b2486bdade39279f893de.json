@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "PE_3cb25224788b2486bdade39279f893de",
+    "title": "Climate Risk Stress Test: Impact of Climate Change on the Peruvian Financial System",
+    "year": 2024,
+    "kind": "article",
+    "source": "Pontificia Universidad Católica del Perú",
+    "authors": [
+      {
+        "name": "Daniel Romero",
+        "institutions": []
+      },
+      {
+        "name": "Juan Carlos Salinas",
+        "institutions": []
+      },
+      {
+        "name": "Jacqueline Talledo",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://revistas.pucp.edu.pe/index.php/economia/article/view/28990",
+    "open_url": "http://revistas.pucp.edu.pe/index.php/economia/article/view/28990"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Bajo un escenario de lluvias intensas y sequías, el riesgo de impago financiero peruano subiría casi 5% al 2050.",
+      "explanation": "Compararon la probabilidad de impago de los créditos en diciembre de 2020 con una proyección para diciembre de 2050. Eso señala una presión futura para bancos y prestatarios.",
+      "quote": "We find that, on average, by December 2050, the probability of default of the Peruvian financial system would increase by 4.9% with respect to December 2020.",
+      "figure": {
+        "value": "4,9 %",
+        "meaning": "Aumento del riesgo de impago"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos"
+      ],
+      "place": null,
+      "period": "2020–2050",
+      "interest": 4
+    },
+    {
+      "message": "Las lluvias afectarían a quienes tienen préstamos en Piura, Lambayeque, Ayacucho y Cusco; las sequías, en Madre de Dios y Ucayali.",
+      "explanation": "El análisis ubicó los efectos según la zona geográfica y el tipo de amenaza climática. El riesgo se concentraría en la costa norte, los Andes del sur y la selva.",
+      "quote": "By geographic area, borrowers located on the northern coast (Piura, Lambayeque) and the southern highlands (Ayacucho, Cusco) would be negatively affected by heavy rainfall, while the rainforest (Madre de Dios, Ucayali) would be negatively affected by droughts.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles",
+        "selva-baja"
+      ],
+      "regions": [
+        "piura",
+        "lambayeque",
+        "ayacucho",
+        "cusco",
+        "madre-de-dios",
+        "ucayali"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "costa norte, Andes del sur y selva peruana",
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, los créditos a agricultura, comercio y transporte enfrentarían más riesgo de impago por lluvias intensas o sequías.",
+      "explanation": "El análisis separó los créditos por actividad económica y evaluó su respuesta a lluvias intensas y sequías. El impacto financiero no se repartiría igual entre sectores.",
+      "quote": "Moreover, the economic sectors affected by heavy rainfall or droughts would be agriculture, commerce, and transportation & communications.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "hacia 2050",
+      "interest": 3
+    }
+  ],
+  "limits": "El cálculo considera solo riesgos físicos, como lluvias intensas y sequías; no incluye riesgos de transición. Estima cambios en la probabilidad de impago, no pérdidas financieras efectivas."
+}

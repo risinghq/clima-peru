@@ -1,0 +1,119 @@
+{
+  "study": {
+    "id": "W4412527815",
+    "title": "Impactos del cambio climático en los pajonales altoandinos del Perú: un análisis multiescenario",
+    "year": 2025,
+    "kind": "book-chapter",
+    "source": "Instituto Universitario de Innovación Ciencia y Tecnología Inudi Perú eBooks",
+    "authors": [
+      {
+        "name": "José Cairampoma",
+        "institutions": [
+          "Universidad Nacional del Centro del Perú"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.35622/inudi.c.03.22",
+    "url": "https://doi.org/10.35622/inudi.c.03.22",
+    "open_url": "https://editorial.inudi.edu.pe/index.php/editorialinudi/catalog/download/168/344/474?inline=1"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En Chongos Alto, la estación de crecimiento de los pajonales se alargó casi un día y medio por año.",
+      "explanation": "Las imágenes satelitales de 1985 a 2023 registraron un aumento significativo de la temporada de crecimiento. Esto cambia el calendario ecológico del pajonal en Junín.",
+      "quote": "La longitud del periodo fenológico muestra una tendencia significativa al aumento (pendiente: 1.463 días/año, p-valor: 0.047), siendo este el único parámetro estadísticamente significativo en esta localidad.",
+      "figure": {
+        "value": "1,463 días por año",
+        "meaning": "Aumento anual de la estación de crecimiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "biodiversidad"
+      ],
+      "place": "Chongos Alto",
+      "period": "1985–2023",
+      "interest": 3
+    },
+    {
+      "message": "En Chuquibambilla, la estación de crecimiento de los pajonales empieza casi dos días antes cada año.",
+      "explanation": "El análisis satelital detectó un adelanto significativo en el inicio de la temporada entre 1985 y 2023. La vegetación cambia su calendario en esta zona alta de Apurímac.",
+      "quote": "El SOS para los pajonales ubicados en Chuquibambilla (Abancay, zona centro y sur) muestra una tendencia negativa significativa (pendiente: -1.926 días/año, p-valor: 0.009), siendo el cambio más pronunciado y estadísticamente significativo de todos.",
+      "figure": {
+        "value": "−1,926 días por año",
+        "meaning": "Adelanto anual del inicio de crecimiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "apurimac"
+      ],
+      "topics": [
+        "tiempo",
+        "biodiversidad"
+      ],
+      "place": "Chuquibambilla",
+      "period": "1985–2023",
+      "interest": 3
+    },
+    {
+      "message": "En Macusani, las heladas se intensificaron más que en los otros pajonales estudiados.",
+      "explanation": "La comparación de las series térmicas mostró el mayor aumento del congelamiento en Macusani. Esto señala una presión especial sobre el pajonal alto de Puno.",
+      "quote": "Macusani exhibió la tendencia más marcada en el índice de congelamiento (pendiente: 7.218, p-valor: 0.002), lo que indica un incremento considerable en la intensidad de las heladas.",
+      "figure": {
+        "value": "7,218",
+        "meaning": "Tendencia del aumento de las heladas"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Macusani",
+      "period": "1984–2012",
+      "interest": 3
+    },
+    {
+      "message": "Con las mayores emisiones, Chongos Alto y Macusani podrían perder gran parte de sus ciclos de congelación y descongelación.",
+      "explanation": "Las proyecciones hasta 2100 compararon tres futuros posibles y hallaron los cambios más severos en el escenario de mayores emisiones. Esto marca a ambas localidades como zonas prioritarias para la planificación climática.",
+      "quote": "La situación de Chongos Alto y Macusani, con una reducción considerable de los ciclos, subraya la necesidad urgente de implementar medidas de adaptación y restauración para evitar el colapso de los servicios ecosistémicos esenciales.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin",
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "biodiversidad"
+      ],
+      "place": "Chongos Alto y Macusani",
+      "period": "hacia 2100",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio cubre solo cuatro localidades, por lo que no representa todos los pajonales del Perú. Los datos satelitales y las proyecciones climáticas pueden no detectar cambios súbitos y contienen incertidumbre."
+}

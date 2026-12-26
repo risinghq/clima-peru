@@ -1,0 +1,75 @@
+{
+  "study": {
+    "id": "W2774899822",
+    "title": "Modelación hidrológica de escenarios futuros de caudales medios con la aplicación del modelo hidrológico weap en la cuenca del rio Ilave - Puno",
+    "year": 2016,
+    "kind": "dissertation",
+    "source": "renati",
+    "authors": [
+      {
+        "name": "Alex Cesar Ticona Mamani",
+        "institutions": [
+          "Universidad Nacional del Altiplano"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "http://repositorio.unap.edu.pe/handle/20.500.14082/4617",
+    "open_url": "http://repositorio.unap.edu.pe/handle/20.500.14082/4617"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "Si las lluvias siguen bajando y la temperatura sube, la cuenca del río Ilave tendría hacia mediados de siglo 631,3 millones de metros cúbicos de agua al año.",
+      "explanation": "La tesis ingresó al modelo cambios de lluvia, temperatura y cobertura vegetal para calcular el agua disponible en la cuenca. Ese escenario serviría para anticipar la disponibilidad de agua para las poblaciones y actividades que dependen del río.",
+      "quote": "aumento de temperatura de +2ºC, disminución de humedad relativa de a -6% y precipitación a -20%, usando estos parámetros en el modelo hidrológico WEAP se obtuvo una disponibilidad hídrica futura para el año 2050 de 631.3 MMC/año, en la cuenca del rio Ilave.",
+      "figure": {
+        "value": "631,3 MMC/año",
+        "meaning": "Agua disponible anualmente hacia 2050"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca del río Ilave",
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del río Ilave, el caudal medio mensual llega a su máximo en febrero y cae a su nivel más bajo en octubre.",
+      "explanation": "La tesis comparó los caudales medios mensuales observados y simulados en la cuenca. La marcada diferencia entre la temporada lluviosa y la seca importa para organizar el uso del agua durante el año.",
+      "quote": "producto de esto se ve el caudal máximo medio mensual es en el mes de febrero con 138.4 m3/s y el más bajo en octubre un caudal mínimo de 5.6 m3/s.",
+      "figure": {
+        "value": "138,4 m³/s",
+        "meaning": "Caudal medio mensual máximo"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": "cuenca del río Ilave",
+      "period": "1965–2013",
+      "interest": 3
+    }
+  ],
+  "limits": "La proyección depende de los cambios de lluvia, temperatura y cobertura vegetal que se asumieron para el escenario. No permite afirmar que esa será la disponibilidad real ni atribuir los cambios a una sola causa."
+}

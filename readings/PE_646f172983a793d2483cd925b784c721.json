@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "PE_646f172983a793d2483cd925b784c721",
+    "title": "Reliability of cross-regional applications of global fire danger models: a Peruvian case study",
+    "year": 2022,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Harry Podschwit",
+        "institutions": []
+      },
+      {
+        "name": "William Jolly",
+        "institutions": []
+      },
+      {
+        "name": "Ernesto Alvarado",
+        "institutions": []
+      },
+      {
+        "name": "Satyam Verma",
+        "institutions": []
+      },
+      {
+        "name": "Blanca Ponce",
+        "institutions": []
+      },
+      {
+        "name": "Andrea Markos",
+        "institutions": []
+      },
+      {
+        "name": "Vannia Aliaga Nestares",
+        "institutions": []
+      },
+      {
+        "name": "Diego Rodríguez Zimmermann",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1186/s42408-022-00150-7",
+    "url": "https://doi.org/10.1186/s42408-022-00150-7",
+    "open_url": "https://hdl.handle.net/20.500.12542/2519"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En el Perú, los índices de peligro de incendio difieren entre regiones; casi todas las diferencias se detectaron con pocos datos.",
+      "explanation": "Compararon cuatro índices diarios entre cada par de regiones y detectaron diferencias en todos los casos. Salvo en un par de regiones amazónicas, bastaron menos de 90 días de datos para detectarlas. Usar los mismos umbrales nacionales puede llevar a interpretar mal el peligro de incendio según el lugar.",
+      "quote": "Significant regional differences in the distributions of daily FDI values were observed in every pair of regions within Peru, and with the exception of a pair of regions within the Amazon, little data (< 90 days) were necessary to detect these differences.",
+      "figure": {
+        "value": "< 90 días",
+        "meaning": "Datos necesarios para detectar diferencias"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Perú",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "Con igual peligro calculado, las predicciones de focos de calor en dos regiones del Perú diferían hasta 47 puntos porcentuales.",
+      "explanation": "Compararon las predicciones diarias de focos de calor después de considerar la estación y el año. Esto sugiere que otros factores del lugar también pueden influir mucho en la actividad de los incendios.",
+      "quote": "differences in predicted hotspot percentiles were common, differing by as much as 47 percentage points.",
+      "figure": {
+        "value": "47 puntos porcentuales",
+        "meaning": "Diferencia máxima entre predicciones"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Perú",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no identifica cuáles son los otros factores que explican las diferencias ni prueba un nuevo sistema de predicción. Tampoco permite afirmar que los incendios hayan aumentado en el tiempo."
+}

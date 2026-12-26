@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "PE_0c8ce413ecb7862217962d16e1bd8f3e",
+    "title": "Modelamiento de sequías agrícolas en la región sur del Perú mediante el uso de funciones cópula",
+    "year": 2023,
+    "kind": "dissertation",
+    "source": "Universidad Nacional Agraria La Molina",
+    "authors": [
+      {
+        "name": "Juan Walter Cabrera Cabrera",
+        "institutions": [
+          "Universidad Nacional Agraria La Molina"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12996/6158",
+    "open_url": "https://hdl.handle.net/20.500.12996/6158"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En las cuencas altas de Locumba y Caplina, las sequías extremas serían más frecuentes con aire entre diez y doce grados y mar entre veinticuatro y veintiséis.",
+      "explanation": "El modelo combinó registros de sequía, temperatura del aire y temperatura del mar en las cuencas altas. Ese patrón identifica las condiciones en que la sequía extrema apareció con mayor frecuencia.",
+      "quote": "Finalmente se procedió a estimar la probabilidad de ocurrencia conjunta bajo condiciones de sequía extrema, encontrándose que estas ocurren con mayor frecuencia bajo condiciones de temperaturas medias del aire entre 10°C a 12|°C, y temperaturas superficiales del mar en la zona 1+2 entre 24°C a 26°C.",
+      "figure": {
+        "value": "10–12 °C",
+        "meaning": "Temperatura del aire asociada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuencas altas de los ríos Locumba y Caplina",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En las cuencas altas de Locumba y Caplina, las señales de El Niño se relacionaron poco con las sequías y quedaron fuera del modelo.",
+      "explanation": "El estudio comparó varios índices de El Niño con el indicador de sequía en las estaciones analizadas. La relación fue baja o muy baja, por lo que el modelo usó la temperatura del aire y del mar.",
+      "quote": "El análisis mostró que las correlaciones existentes con los índices ENSO son bajas y muy bajas, motivo por el cual se descartó su uso; en cambio, la Temperatura superficial del mar en la zona 1+2 (SST1+2) y la temperatura del aire (T) mostraron correlación media, por lo que fueron seleccionadas para la construcción del modelo.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "mar"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "agricultura",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "cuencas altas de los ríos Locumba y Caplina",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no demuestra que esas temperaturas causen las sequías. Sus resultados se limitan a las cuencas altas de Locumba y Caplina y no son una proyección futura."
+}

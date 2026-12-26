@@ -30,29 +30,69 @@
     "url": "https://hdl.handle.net/20.500.12958/3240",
     "open_url": "https://repositorio.imarpe.gob.pe/bitstream/20.500.12958/3240/1/Boletin%2033%282%2911.pdf"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "En el mar peruano, las reglas para pescar pota han cambiado según cómo responde el recurso a la variabilidad climática.",
-      "explanation": "Se revisaron casi 30 años de medidas para ordenar esta pesquería y su relación con el clima, sobre todo con el fenómeno de El Niño. Esto indica que manejar la pota exige considerar los cambios del mar.",
-      "quote": "la evolución del sistema de ordenación pesquera de esta especie en el país, ha sido fuertemente condicionada por el comportamiento de este recurso, en respuesta a la variabilidad climática característica del mar peruano, principalmente el ENOS.",
+      "message": "Durante El Niño de 1992, la pota se alejó de los caladeros peruanos y bajaron las tasas de captura, lo que llevó a cambiar las reglas de pesca.",
+      "explanation": "El trabajo revisó normas, informes y registros sobre la pesquería entre 1989 y 2018. La menor disponibilidad coincidió con la migración del recurso durante El Niño y llevó a ampliar la duración de las concesiones y el esfuerzo de pesca permitido.",
+      "quote": "En 1992 el desarrollo de El Niño provocó la migración del recurso y la reducción de las tasas de captura (disminución de la disponibilidad) en los caladeros explotados hasta ese momento.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "mar"
+        "mar",
+        "costa"
       ],
       "regions": [],
       "topics": [
-        "oceano",
-        "el-nino"
+        "el-nino",
+        "oceano"
       ],
       "place": "mar peruano",
-      "period": "casi 30 años",
+      "period": "1992–1994",
+      "interest": 4
+    },
+    {
+      "message": "Tras El Niño de 1997-1998, la pota comenzaba a distribuirse otra vez por todo el litoral peruano hacia fines de 1999.",
+      "explanation": "Un crucero de investigación encontró larvas y calamares pequeños y juveniles en 1999. Esto indica que la recuperación vino de ejemplares que permanecieron en aguas peruanas.",
+      "quote": "A fines de ese año, la distribución del calamar gigante ya comenzaba a abarcar otra vez todo el litoral (Castillo et al. 2000).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "oceano"
+      ],
+      "place": "litoral peruano",
+      "period": "1997–1999",
       "interest": 3
+    },
+    {
+      "message": "Desde 2014, bajaron los desembarques de pota en el Perú durante un periodo cálido y hubo conflictos por escasez en la principal zona de pesca.",
+      "explanation": "El análisis comparó los desembarques con la temperatura del mar entre 2011 y 2017. La flota artesanal, con poca autonomía, fue la más afectada porque el recurso estuvo menos disponible cerca de la costa.",
+      "quote": "Sin embargo, el efecto de la variabilidad climática, tiene un mayor impacto sobre la disponibilidad de calamar gigante para esta flota de poca autonomía, como se observa en la disminución de los desembarques desde 2014 asociado a un periodo cálido (Fig. 5), lo que ha generado algunos conflictos por escasez de pota en la zona principal de pesca.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar",
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "oceano",
+        "sociedad"
+      ],
+      "place": "principal zona de pesca de pota en el Perú",
+      "period": "2014–2017",
+      "interest": 4
     }
   ],
-  "limits": "El texto no cuantifica cuánto cambió la pota ni cuánto influyó cada evento climático. Tampoco permite atribuir cambios concretos en las capturas a una medida específica."
+  "limits": "El trabajo no permite separar con precisión cuánto cambió la abundancia de la pota y cuánto cambió solo su ubicación. Tampoco evalúa directamente los efectos sociales y económicos de las medidas de ordenación."
 }

@@ -1,0 +1,79 @@
+{
+  "study": {
+    "id": "PE_a9e6a676c6c752116671ca25a1554452",
+    "title": "Determination of the maximum flows occurring in the Piura River during the El Niño 2017 [Determinación de los caudales máximos ocurridos en el río Piura durante el fenómeno El Niño 2017]",
+    "year": 2020,
+    "kind": "article",
+    "source": "Latin American and Caribbean Consortium of Engineering Institutions",
+    "authors": [
+      {
+        "name": "Salazar J.R.",
+        "institutions": []
+      },
+      {
+        "name": "del Rosario Terrones Carrillo D.",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.18687/LACCEI2020.1.1.275",
+    "url": "https://doi.org/10.18687/LACCEI2020.1.1.275",
+    "open_url": "https://hdl.handle.net/20.500.12390/2605"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-26",
+  "findings": [
+    {
+      "message": "En la presa Los Ejidos, el caudal recalculado de la crecida de 2017 fue 16% mayor que el valor reportado.",
+      "explanation": "Se usaron los niveles de agua a los que tuvieron acceso los investigadores y las ecuaciones de diseño de la presa.",
+      "quote": "El caudal obtenido aplicando las ecuaciones del diseño de la presa, la metodología de [3] y, además, con los datos a los que se tuvo acceso, de los niveles de agua registrados durante la ocurrencia del Fenómeno El Niño 2016-2017, asciende a 4023 m3⁄s y difiere en un 16% del valor registrado la fecha de la avenida máxima, que fue de 3468 m3⁄s.",
+      "figure": {
+        "value": "16 %",
+        "meaning": "Diferencia entre el cálculo y el registro"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": "presa Los Ejidos, río Piura",
+      "period": "enero–mayo de 2017",
+      "interest": 3
+    },
+    {
+      "message": "Para que la presa Los Ejidos, en Piura, soporte un caudal de 4 700 m³/s, se propone sumar compuertas y alargar la salida de agua.",
+      "explanation": "El estudio calculó una combinación de cambios en las compuertas y en la longitud del vertedero para un caudal mayor. La propuesta busca evitar daños y desbordes que afecten al Bajo Piura.",
+      "quote": "Para lograr adaptar la Presa Los Ejidos de manera que pueda soportar un caudal de diseño de 4700 m3⁄s, la alternativa más adecuada consistiría en incrementar una compuerta en el canal de limpia, dos en el aliviadero de compuertas y finalmente añadir de 30 a 40 metros de longitud en el vertedero libre.",
+      "figure": {
+        "value": "30 a 40 metros",
+        "meaning": "Longitud adicional del vertedero"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "presa Los Ejidos, río Piura",
+      "period": "hacia un caudal de diseño de 4700 m³/s",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio reconoce que los sedimentos pudieron elevar ligeramente los niveles de agua registrados. Las propuestas se basan en escenarios ideales de operación y no prueban su desempeño durante una nueva crecida real."
+}
