@@ -6,10 +6,10 @@ import { FINDING_KINDS, STUDY_KINDS } from "../labels.ts";
 /** A finding in a list: the year, what the study found, and which study it is. */
 export function FindingRow(props: { card: FindingCard }) {
   const finding = () => props.card.finding;
+  // An institute that signs its own report is named once.
+  const venue = () => (props.card.venue === props.card.authors ? null : props.card.venue);
   const published = () =>
-    [STUDY_KINDS[props.card.publication] ?? "Documento", props.card.venue]
-      .filter(Boolean)
-      .join(", ");
+    [STUDY_KINDS[props.card.publication] ?? "Documento", venue()].filter(Boolean).join(", ");
 
   return (
     <li class="finding-row">

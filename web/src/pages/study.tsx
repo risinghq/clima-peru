@@ -43,7 +43,10 @@ function Head(props: { detail: StudyDetail }) {
       <p class="lead">{authorNames(props.detail)}</p>
       <p>
         {STUDY_KINDS[study().kind] ?? "Documento"}, {study().year}
-        <Show when={study().source}>. {study().source}</Show>
+        {/* An institute that signs its own report is named once. */}
+        <Show when={study().source !== authorNames(props.detail) && study().source}>
+          . {study().source}
+        </Show>
       </p>
       <LinkButton variant="primary" size="lg" href={study().open_url ?? study().url}>
         {study().open_url ? "Leer el estudio completo" : "Ver el estudio en su fuente"}
