@@ -1,7 +1,7 @@
 # Corpus
 
 These rules decide which studies are read. The code is in
-`src/clima_peru/corpus.py`, `openalex.py` and `lareferencia.py`.
+`src/clima_peru/corpus.py`, `openalex.py`, `lareferencia.py` and `senamhi.py`.
 
 ## Candidates
 
@@ -26,23 +26,36 @@ It holds the theses and reports that OpenAlex leaves out. The command asks it
 for every Peruvian record that names a climate subject. The server refuses more
 than two connections at once.
 
+[SENAMHI's library](https://repositorio.senamhi.gob.pe) is about Peru's weather,
+climate and water, and LA Referencia holds only a part of it. The site checks
+for bots, so a person lists it: open the library in a browser, run
+`scripts/list-senamhi.js` in the console and save the result as
+`data/senamhi.json`. The script asks for the articles, books, conference papers,
+reports, theses, projects and historical documents. It leaves out the monthly
+bulletins, the outreach material and the data sets. Without the file, the other
+commands work with the two catalogues alone.
+
 ## Selection
 
 A candidate is read when all of these hold:
 
 - Its title or abstract names Peru and a climate subject. A record from a
   Peruvian repository may name one of the regions instead of the country. It has
-  to name the climate in its title, or twice in all.
+  to name the climate in its title, or twice in all. A document of SENAMHI's
+  library only has to name the weather, the climate or the water.
 - It is not retracted.
 - It is a study. Datasets, errata, peer reviews, news briefs and periodic
   bulletins are out. So are four or more repository records whose titles differ
-  only in a number or a month.
+  only in a number or a month. From SENAMHI's library, forecasts, courses,
+  manuals and news of the institution are out too. `NOT_A_STUDY` in `senamhi.py`
+  lists how their titles start.
 - It is the most cited copy among those with the same title and year.
 - It has an open full text, or an abstract of at least 500 characters.
 
-A repository often holds a copy of an article that OpenAlex records too. The two
-are one study when they share the title or the DOI. The study keeps its OpenAlex
-record, and the repository gives one more place to find its text.
+A repository often holds a copy of a study that another catalogue records too.
+The two are one study when they share the title or the DOI. The study keeps the
+record of the first catalogue, in the order above, and the repository gives one
+more place to find its text.
 
 These rules let in works that name Peru only in passing. The model that reads
 them decides: it writes no finding for a work that is not about Peru.

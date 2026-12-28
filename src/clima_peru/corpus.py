@@ -79,14 +79,20 @@ KINDS = {
 }
 
 
-def select_papers(works: Iterable[Work], records: Sequence[Record] = ()) -> list[Paper]:
-    """The papers about Peru's climate, one for each title and year."""
+def select_papers(
+    works: Iterable[Work], records: Sequence[Record] = (), senamhi: Sequence[Record] = ()
+) -> list[Paper]:
+    """The papers about Peru's climate, one for each title and year.
+
+    SENAMHI's records come last, so a study keeps the id another catalogue gave it.
+    """
     papers = [paper for work in works if (paper := _read_work(work))]
     papers.sort(key=lambda paper: (paper.citations, len(paper.abstract)))
 
     # The most cited copy comes last, so it is the one that stays.
     unique = {(_title_key(paper.title), paper.year): paper for paper in papers}
-    return _with_deposits(list(unique.values()), _read_records(records))
+    deposits = [*filter(_is_about_perus_climate, _read_records(records)), *_read_records(senamhi)]
+    return _with_deposits(list(unique.values()), deposits)
 
 
 def _with_deposits(papers: Sequence[Paper], deposits: Iterable[Paper]) -> list[Paper]:
@@ -165,20 +171,22 @@ def _read_records(records: Sequence[Record]) -> list[Paper]:
     return [paper for each in singles if (paper := _read_record(each))]
 
 
+def _is_about_perus_climate(deposit: Paper) -> bool:
+    text = f"{deposit.title}. {deposit.abstract}"
+    # A thesis on any subject may name the climate once in passing.
+    if not names_climate(deposit.title) and count_climate(text) < CLIMATE_MENTIONS:
+        return False
+    # A thesis from a Peruvian university may name only the region it studies.
+    return names_peru(text) or names_region(text)
+
+
 def _read_record(record: Record) -> Paper | None:
     title = _clean(record.title)
     abstract = _clean_abstract(record.description)
-    text = f"{title}. {abstract}"
     kind = next((KINDS[each] for each in record.format if each in KINDS), None)
     year = next((found[0] for each in record.publish_date if (found := YEAR.match(each))), None)
 
     if not title or not kind or not year or not record.pages or _is_bulletin(title):
-        return None
-    # A thesis on any subject may name the climate once in passing.
-    if not names_climate(title) and count_climate(text) < CLIMATE_MENTIONS:
-        return None
-    # A thesis from a Peruvian university may name only the region it studies.
-    if not (names_peru(text) or names_region(text)):
         return None
 
     source = record.institution

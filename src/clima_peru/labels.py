@@ -64,6 +64,17 @@ CLIMATE = re.compile(
 )
 
 
+# Wider than the climate: what a weather service measures.
+WEATHER = re.compile(
+    r"\b(?:lluvia|precipitaci|temperatura|helada|friaje|nevada|granizad|viento|radiacion|nub"
+    r"|inundaci|avenida|caudal|escorrentia|huaico|flujos? de (?:detrito|lodo)|hidro(?:log|met|clim)"
+    r"|meteorolog|agrometeorolog|atmosfer|evapotrans|balance hidric|olas? de (?:calor|frio)"
+    r"|rainfall|precipitation|temperature|frost|snow|wind|flood|streamflow|runoff|hydrolog"
+    r"|hydro(?:met|clim)|atmospher|evapotrans|heat ?wave|cold)",
+    re.IGNORECASE,
+)
+
+
 def names_peru(text: str) -> bool:
     return bool(PERU.search(without_accents(text)))
 
@@ -74,6 +85,10 @@ def names_region(text: str) -> bool:
 
 def names_climate(text: str) -> bool:
     return count_climate(text) > 0
+
+
+def names_weather(text: str) -> bool:
+    return names_climate(text) or bool(WEATHER.search(without_accents(text)))
 
 
 def count_climate(text: str) -> int:

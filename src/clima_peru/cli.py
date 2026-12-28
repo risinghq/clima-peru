@@ -23,6 +23,7 @@ from clima_peru.reading.library import (
     read_papers,
 )
 from clima_peru.search import Filters, Library
+from clima_peru.senamhi import read_list
 from clima_peru.store import Store, write_store
 from clima_peru.vector_cache import embed_cached
 
@@ -30,6 +31,8 @@ from clima_peru.vector_cache import embed_cached
 DATA = Path("data")
 CANDIDATES = DATA / "candidates.json.gz"
 REPOSITORIES = DATA / "repositories.json.gz"
+# A person saves this one from a browser.
+SENAMHI = DATA / "senamhi.json"
 TEXTS = DATA / "texts"
 CORPUS = DATA / "corpus.sqlite"
 VECTORS = DATA / "vectors.sqlite"
@@ -100,7 +103,8 @@ def build() -> None:
 def _papers() -> list[Paper]:
     works = msgspec.json.decode(gzip.decompress(CANDIDATES.read_bytes()), type=list[Work])
     records = msgspec.json.decode(gzip.decompress(REPOSITORIES.read_bytes()), type=list[Record])
-    return select_papers(works, records)
+    senamhi = read_list(SENAMHI.read_bytes()) if SENAMHI.exists() else []
+    return select_papers(works, records, senamhi)
 
 
 def main() -> None:
