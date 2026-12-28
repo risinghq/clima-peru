@@ -28,6 +28,74 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El pronóstico para 1992 era de intensidad ligera a moderada y dependía de las señales observadas en 1991. El estudio no permite saber exactamente dónde llovería ni cuánto duraría el evento."
+  "findings": [
+    {
+      "message": "En Piura, las lluvias de abril de 1983 superaron en 15 000 % lo normal durante El Niño.",
+      "explanation": "El estudio encontró un gran exceso de lluvia en Piura durante abril de 1983. Una lluvia así elevó el riesgo de desbordes, inundaciones y daños en la costa norte.",
+      "quote": "Las precipitaciones se caracterizaron por su alta frecuencia e intensidad, con mayor significancia para los meses de enero a junio de 1983 con valores mensuales que superaron los 15,000 % en Piura durante el mes de abril y 1,080 % en Lambayeque durante el mes de marzo",
+      "figure": {
+        "value": "15 000 %",
+        "meaning": "Exceso de lluvia sobre lo normal"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Piura",
+      "period": "1982–1983",
+      "interest": 4
+    },
+    {
+      "message": "En Tumbes y Piura, el agua que corrió por la superficie durante El Niño provocó inundaciones y erosión.",
+      "explanation": "El balance de agua del evento de 1982-1983 identificó un volumen extraordinario de agua que corrió por la superficie en ambas regiones. Eso provocó inundaciones y erosión.",
+      "quote": "Debe considerarse el enorme volumen de agua de escorrentía, especialmente en Tumbes y Piura, los cuales provocaron inundaciones y erosiones.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes",
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Tumbes y Piura",
+      "period": "1982–1983",
+      "interest": 4
+    },
+    {
+      "message": "Entre abril de 1982 y diciembre de 1983, el nivel del lago Titicaca bajó 110 cm.",
+      "explanation": "El estudio revisó las lluvias y los caudales del Altiplano durante ese episodio. Las lluvias disminuyeron considerablemente entre diciembre de 1982 y marzo de 1983.",
+      "quote": "El caudal medio anual, presentó una deficiencia promedio de 59%. El Lago Titicaca no incrementó su nivel, registrándose un descenso de 110 cm. desde abril 82 hasta diciembre del 83.",
+      "figure": {
+        "value": "110 cm",
+        "meaning": "Descenso del nivel del lago"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "lago Titicaca",
+      "period": "1982–1983",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no permite afirmar que todos los eventos de El Niño produzcan la misma lluvia o sequía, porque compara episodios de distinta intensidad y reconoce variaciones regionales. La previsión para 1992 no fue comprobada dentro del estudio."
 }

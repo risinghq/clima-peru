@@ -20,6 +20,56 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El documento usa estaciones seleccionadas, por lo que no permite generalizar cada resultado a todo el país. Tampoco mide daños en cultivos, salud o viviendas."
+  "findings": [
+    {
+      "message": "En agosto, las noches fueron hasta 3 °C más frías de lo normal entre Andahuaylas, Granja Kayra y Urubamba.",
+      "explanation": "SENAMHI comparó las temperaturas mínimas de agosto con sus valores habituales en la sierra sur y suroriental. El frío nocturno fue especialmente marcado en esas zonas altas.",
+      "quote": "En la sierra sur y suroriental, las anomalías fueron más intensas, llegando a registrarse anomalías hasta de -3,0°C entre Andahuaylas, Granja Kayra y Urubamba.",
+      "figure": {
+        "value": "−3,0 °C",
+        "meaning": "Descenso de la temperatura mínima"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "apurimac",
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Andahuaylas–Granja Kayra–Urubamba",
+      "period": "agosto de 1994",
+      "interest": 3
+    },
+    {
+      "message": "En julio, un friaje bajó la mínima a 9 °C en Puerto Maldonado y también enfrió Pucallpa e Iquitos.",
+      "explanation": "El informe registró un friaje fuerte en la Amazonía y midió sus temperaturas mínimas en tres ciudades. La entrada de aire frío alcanzó selvas del sur, centro y norte.",
+      "quote": "En julio sólo se detectó el ingreso de un friaje a fines de la primera década del mes, con intensidad fuerte en toda nuestra amazonía. La temperatura mínima en Puerto Maldonado descendió hasta 9.0°C, mientras en Pucallpa a 14.3°C e Iquitos a 17.0°C.",
+      "figure": {
+        "value": "9,0 °C",
+        "meaning": "Temperatura mínima en Puerto Maldonado"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios",
+        "ucayali",
+        "loreto"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Amazonía peruana",
+      "period": "julio de 1994",
+      "interest": 4
+    }
+  ],
+  "limits": "El documento resume observaciones de junio a agosto de 1994 y no permite afirmar que estos patrones sean una tendencia de largo plazo. Tampoco demuestra sus causas."
 }

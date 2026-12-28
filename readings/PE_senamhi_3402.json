@@ -1,0 +1,94 @@
+{
+  "study": {
+    "id": "PE_senamhi_3402",
+    "title": "VICON : determinación y vigilancia de la contaminación atmosférica en Lima Metropolitana",
+    "year": 1991,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Ángel Sosa Espinoza",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3402",
+    "open_url": "https://hdl.handle.net/20.500.12542/3402"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del Rímac, casi ocho de cada diez milímetros de lluvia caen entre diciembre y marzo.",
+      "explanation": "El análisis de las estaciones pluviométricas calculó la distribución anual de la lluvia en la cuenca. Esto concentra el abastecimiento y los riesgos de crecida en pocos meses.",
+      "quote": "En base a los valores promedios correspondientes a los años hidrológicos característicos como son el seco, húmedo y medio de todas las estaciones de lared pluviométrica se ha determinado la precipitación promedio para cada uno de estos años a partir de la isoyeta de 100 mm., encontrando que el 78% de la precipitación total anual se produce en los meses de Diciembre a Marzo.",
+      "figure": {
+        "value": "78 %",
+        "meaning": "Lluvia anual caída entre diciembre y marzo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Rímac",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "La cuenca del Rímac encadenó tres años secos y 1989-90 fue el más extremo de su serie histórica.",
+      "explanation": "El equipo comparó las lluvias y los caudales de 1987-88, 1988-89 y 1989-90 con registros históricos. La señal permitió prever menos agua disponible durante el estiaje.",
+      "quote": "Tal es el caso del análisis que se planteó en el año 1987-88 y 1988-89, 1989-90 que fueron años secos consecutivos siendo el último el más extremo de la serie histórica",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Rímac",
+      "period": "1987–1990",
+      "interest": 4
+    },
+    {
+      "message": "En el Rímac, conocer los caudales y las lluvias permitiría alertar unas seis horas antes de una crecida aguas abajo.",
+      "explanation": "Se midió la velocidad del río con flotadores en distintos tramos para estimar cuánto tardaría en avanzar una crecida. Ese margen podría servir para alertar a las zonas inundables.",
+      "quote": "es decir un rango de 6 horas para dar una alerta conociendo los caudales de San Mateo y lapresencia de precipitaciones.",
+      "figure": {
+        "value": "6 horas",
+        "meaning": "Anticipación máxima para alertar"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles",
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca media y baja del río Rímac",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El propio trabajo señala que la aproximación de la tendencia de los caudales no llega al 100%. Sus resultados dependen de contar con mediciones de lluvia y caudal transmitidas a tiempo real."
+}

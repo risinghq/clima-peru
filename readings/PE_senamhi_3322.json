@@ -20,6 +20,50 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El informe no permite afirmar que la lluvia cause por sí sola los cambios en el rendimiento del arroz. También señala que faltaban observaciones fenológicas y datos agrícolas actualizados para construir modelos más firmes."
+  "findings": [
+    {
+      "message": "En Madre de Dios, la selva peruana tiene una estación seca marcada y llueve más entre diciembre y febrero.",
+      "explanation": "El informe dividió el trópico húmedo peruano en seis zonas según sus patrones anuales de lluvia. En Madre de Dios encontró una temporada seca diferenciada.",
+      "quote": "Zona VI: Se encuentra en el departamento de Madre de Dios. En esta zona ya se destaca un período seco marcado con lluvias máximas en los meses estivales entre Diciembre y Febrero.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Madre de Dios",
+      "period": "1965–1985",
+      "interest": 3
+    },
+    {
+      "message": "En Iquitos, el arroz tendió a rendir menos cuando llovió más de 200 milímetros al mes durante la siembra o al inicio de la floración.",
+      "explanation": "Se compararon rendimientos de arroz con la lluvia de los meses previos en Iquitos. El informe señala una asociación entre el exceso de humedad y menores cosechas.",
+      "quote": "En Iquitos se aprecian rendimientos promedio del orden de 2 TM/Ha, y al parecer el exceso de humedad en los meses de siembra e inicio de floración de mas de 200 mm. (nos reducen los rendimientos",
+      "figure": {
+        "value": "200 mm",
+        "meaning": "lluvia asociada a menores rendimientos"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Iquitos",
+      "period": "1983–1985",
+      "interest": 3
+    }
+  ],
+  "limits": "La relación entre lluvia y rendimiento del arroz es exploratoria y no demuestra que la lluvia sea la única causa. Faltaban observaciones del nivel de los ríos y había vacíos en los registros agrícolas y meteorológicos."
 }

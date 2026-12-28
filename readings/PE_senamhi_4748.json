@@ -20,6 +20,30 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El informe no permite separar cuánto del retraso se debió a la falta de lluvias y cuánto a la falta de fertilizantes. Sus datos describen Junín en 1987 y no permiten generalizar a otros años."
+  "findings": [
+    {
+      "message": "En Junín, la falta de lluvias dejó las siembras de trigo 65 % por debajo de lo previsto.",
+      "explanation": "El informe comparó lo programado con lo sembrado entre agosto y noviembre de 1987. Esto revela un fuerte retraso en la campaña agrícola de la sierra.",
+      "quote": "El acumulado de siembras ejecutadas en lo que va de la campaña agrícola son menores a los programados en 18, 8, 65 y 43% en los cultivos de papa, maíz amiláceo, trigo y cebada, respectivamente.",
+      "figure": {
+        "value": "65 %",
+        "meaning": "Siembra de trigo bajo lo programado"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Junín",
+      "period": "agosto–noviembre de 1987",
+      "interest": 4
+    }
+  ],
+  "limits": "El informe es preliminar y cubre meses y estaciones seleccionados. No permite atribuir todo el retraso de las siembras al clima, porque también menciona la falta de fertilizantes."
 }

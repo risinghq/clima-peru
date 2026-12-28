@@ -68,10 +68,80 @@
     "url": "https://hdl.handle.net/20.500.12542/1775",
     "open_url": "https://hdl.handle.net/20.500.12542/1775"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": null
+  "findings": [
+    {
+      "message": "En julio, Mazocruz tiene una diferencia promedio de 28 °C entre el día y la noche.",
+      "explanation": "La estación meteorológica de Mazocruz registró la diferencia mensual promedio entre sus temperaturas máxima y mínima. Estos cambios bruscos complican las actividades expuestas al frío nocturno.",
+      "quote": "En julio, en la estación meteorológica de Mazocruz, ubicada a 4003 m s. n. m. (El Collao), el rango promedio mensual es de 28 °C.",
+      "figure": {
+        "value": "28 °C",
+        "meaning": "Diferencia promedio entre día y noche"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "Mazocruz, El Collao",
+      "period": "julio",
+      "interest": 4
+    },
+    {
+      "message": "En la isla de Taquile, al noroeste del Titicaca, llueve alrededor de 1350 milímetros al año.",
+      "explanation": "El atlas calculó el acumulado anual de lluvia en la isla y la comparó con otros lugares del altiplano. Taquile destaca como uno de los puntos más lluviosos de esa región.",
+      "quote": "En el noroeste del Lago se ubica la localidad más lluviosa de todo el Altiplano sudamericano, la isla de Taquile, donde el acumulado anual de lluvia es alrededor de 1350 mm.",
+      "figure": {
+        "value": "1350 mm",
+        "meaning": "Lluvia acumulada anualmente"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "isla de Taquile",
+      "period": "anual",
+      "interest": 3
+    },
+    {
+      "message": "En el lago Titicaca se evapora una capa de agua de 1300 milímetros al año, sobre todo entre abril y setiembre.",
+      "explanation": "El atlas presenta el balance de agua del lago con la evaporación, la lluvia, los ríos y el desagüe. La evaporación ocurre principalmente durante la estación seca.",
+      "quote": "El balance hídrico del lago está muy influenciado por la evaporación de 1300 mm/año.",
+      "figure": {
+        "value": "1300 mm/año",
+        "meaning": "Agua perdida por evaporación"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "lago Titicaca",
+      "period": "anual",
+      "interest": 4
+    }
+  ],
+  "limits": "El atlas describe condiciones climáticas y balances de agua, pero no permite predecir el tiempo de un día específico. Tampoco demuestra que los cambios observados se deban únicamente al cambio climático."
 }

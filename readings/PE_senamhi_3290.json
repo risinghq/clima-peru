@@ -22,24 +22,72 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "Durante casi todos los eventos de El Niño estudiados, el aire se calentó en gran parte del área que incluye al Perú, hasta 2,5 °C.",
-      "explanation": "El estudio trazó los cambios de temperatura del aire durante cinco eventos de El Niño. El calentamiento fue general, aunque algunas zonas registraron descensos.",
-      "quote": "En general se observa que durante la ocurrencia de los Eventos El Niño se han producido lncrementos de temperatura del aire en el área de estudio, con anomalias máximas positivas de 2,5 eC y anomal ias máximas negativas en zonas menores, a excepción de EI Niño 1973 en que la anomal ia rregatlva abarca el sur del perú y el territorio chileno principalment€",
+      "message": "En 1983, El Niño trajo lluvias abundantes al norte y centro del Perú; en otros eventos hubo sequías en el sur.",
+      "explanation": "El informe comparó la lluvia anual de cinco eventos de El Niño en Sudamérica. La diferencia entre regiones ayuda a anticipar daños opuestos dentro del Perú.",
+      "quote": "Del análisis regional a nivel anual de los cinco Eventos seleccionados, se observa que estos causaron abundancia de precipitaciones en el Ecuador, zona norte y centro del Peru, zona central de Chile, y en Paraguay y Uruguay durante 1983, con anomalías positivas máximas de 1 500 % registradas durante 1983 y en la zona del litoral en el limite entre Perú y cuador. Asi tambien durante dichos Eventos se han presentado sequías en la zona sur del Peru, norte de Chile, norte de Argentina, Paraguay y Uruguay para los Eventos restantes.",
       "figure": {
-        "value": "2,5 °C",
-        "meaning": "aumento máximo de temperatura del aire"
+        "value": "1 500 %",
+        "meaning": "Máxima anomalía de lluvia"
       },
       "kind": "observado",
-      "zones": [],
+      "zones": [
+        "costa",
+        "valles"
+      ],
       "regions": [],
       "topics": [
-        "el-nino",
-        "tiempo"
+        "tiempo",
+        "agua",
+        "el-nino"
       ],
-      "place": null,
+      "place": "zona norte y centro del Perú",
+      "period": "1965–1987",
+      "interest": 4
+    },
+    {
+      "message": "Durante El Niño, la temperatura subió hasta 2,5 °C en el área estudiada de Sudamérica; el sur del Perú se enfrió en 1973.",
+      "explanation": "Se compararon mapas de temperatura del aire durante cinco eventos de El Niño. El calentamiento predominó, aunque no ocurrió igual en todas las zonas ni en todos los años.",
+      "quote": "En general se observa que durante la ocurrencia de los Eventos El Niño se han producido incrementos de temperatura del aire en el area de estudio, con anomalias máximas positivas de 2,5 QC y anomalias máximas negativas en zonas menores, a excepción de El Niño 1973 en que la anomalia negativa abarca el sur del Perú y el territorio chileno principalmente, con un valor mínimo de -1,0 0C.",
+      "figure": {
+        "value": "2,5 °C",
+        "meaning": "Mayor aumento de temperatura del aire"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "el-nino"
+      ],
+      "place": "sur del Perú",
       "period": "1965–1987",
       "interest": 3
+    },
+    {
+      "message": "De cinco eventos de El Niño, el de 1983 fue el más severo: inundó la vertiente del Pacífico peruano y secó la del Titicaca.",
+      "explanation": "El informe ordenó la intensidad de cinco eventos y comparó sus efectos hidrológicos. El resultado señala riesgos opuestos entre la costa del Pacífico y el entorno del Titicaca.",
+      "quote": "El Evento de 1983 fue el más severo y afectó principalmente el territorio ecuatoriano y la vertiente del Pacífico peruano con inundaciones y la cuenca del río Magdalena y vertiente del lago Titicaca con sequías extraordinarias, le siguen en orden de intensidad los Eventos de 1972, 1973, 1965 y 1987.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": "vertiente del Pacífico peruano y vertiente del lago Titicaca",
+      "period": "1983",
+      "interest": 4
     }
   ],
-  "limits": "El análisis usa cinco eventos y los datos disponibles de cuencas seleccionadas. Sus autores dicen que debe contrastarse con otras variables y completarse con más información."
+  "limits": "El informe analiza solo cinco eventos y reconoce que la información hidrológica disponible era limitada. Sus resultados deben contrastarse con otras variables hidrometeorológicas."
 }

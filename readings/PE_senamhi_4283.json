@@ -22,28 +22,12 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "El año hidrológico 1994/95 fue seco en el Perú y dejó menos agua de la esperada en varias cuencas.",
-      "explanation": "Comparó lluvias, caudales y reservas de varias cuencas peruanas entre septiembre de 1994 y agosto de 1995 con sus promedios. La falta de agua alcanzó a distintas regiones y sistemas de abastecimiento.",
-      "quote": "El territorio peruano, durante eL año hidrológico L994/95 ha presentado caracterlsticas de un ¡ño sEco regietrando 1os déficj_te hÍdricos siguientes:",
-      "figure": null,
-      "kind": "observado",
-      "zones": [],
-      "regions": [],
-      "topics": [
-        "agua",
-        "tiempo"
-      ],
-      "place": null,
-      "period": "1994–1995",
-      "interest": 4
-    },
-    {
-      "message": "El lago Titicaca registró un nivel anual 29% menor que su promedio normal, en Puno.",
-      "explanation": "Midió el nivel del lago y lo comparó con su promedio normal y con el año anterior. El déficit señala una menor disponibilidad de agua en la cuenca del Titicaca.",
-      "quote": "E1 lago Titicaca registr6 niveles con un déficit anuaL de 29 * respecto a su nivel prornedio normal y de lO t en relación aI nivel promedio que registró eI año hidrológico anterior.",
+      "message": "En Puno, el nivel promedio del lago Titicaca sobre una cota de referencia llegó al 71 % de lo normal.",
+      "explanation": "Se midieron los niveles del lago durante todo el año hidrológico y se compararon con su promedio histórico.",
+      "quote": "El promedio de los niveles registrados, representa el 71% del nivel normal correspondiente y el 90% del nivel promedio que registró el año hidrológico anterior.",
       "figure": {
-        "value": "29 %",
-        "meaning": "Déficit anual frente al nivel normal"
+        "value": "71 %",
+        "meaning": "Nivel promedio frente a lo normal"
       },
       "kind": "observado",
       "zones": [
@@ -53,12 +37,60 @@
         "puno"
       ],
       "topics": [
-        "agua"
+        "agua",
+        "tiempo"
       ],
       "place": "lago Titicaca",
-      "period": "1994–1995",
+      "period": "1994/95",
       "interest": 3
+    },
+    {
+      "message": "En Iquitos, el nivel promedio del río Amazonas estuvo 1,2 metros por debajo de lo normal durante el año hidrológico.",
+      "explanation": "El boletín calculó el nivel promedio del río durante el año hidrológico y lo comparó con el promedio de un año normal.",
+      "quote": "El nivel de agua promedio, alcanzado en el río Amazonas, durante el año hidrológico 1994/95 fue de 112,9 msnm. Este valor comparándolo con el nivel medio durante un Año Normal es inferior en 1,2 m.",
+      "figure": {
+        "value": "1,2 metros",
+        "meaning": "Diferencia frente al nivel normal"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "río Amazonas en Iquitos",
+      "period": "1994/95",
+      "interest": 3
+    },
+    {
+      "message": "En Piura, Poechos cerró el año hidrológico con 140,6 millones de metros cúbicos de agua, frente a 637 millones un año antes.",
+      "explanation": "Se comparó el volumen del reservorio al cierre de agosto de 1995 con el registrado en agosto de 1994. La caída dejó menos agua disponible para la campaña agrícola del norte.",
+      "quote": "Al finalizar año hidrológico 1994/95, agosto/95 su volumen de agua fue de 140,6 MMC inferior al volumen almacenado en agosto/94 (fin del el año hidrológico 1993/94) el que fue de 637,0 MMC.",
+      "figure": {
+        "value": "140,6 millones de metros cúbicos",
+        "meaning": "Agua almacenada en Poechos"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "reservorio Poechos, río Chira",
+      "period": "agosto de 1995",
+      "interest": 4
     }
   ],
-  "limits": "Describe solo el año hidrológico 1994/95 y no permite afirmar que la falta de agua se mantendrá. No atribuye los déficits al cambio climático ni evalúa sus daños económicos."
+  "limits": "El boletín describe el estado del agua durante 1994/95, pero no permite saber cuánto duraron sus efectos ni predecir la siguiente campaña. Sus comparaciones se basan en estaciones y reservorios específicos, no en cada localidad del país."
 }

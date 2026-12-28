@@ -22,9 +22,9 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la vertiente norte del Pacífico peruano, El Niño suele traer inundaciones o ríos crecidos entre diciembre y abril.",
-      "explanation": "La conclusión describe los efectos de El Niño en la vertiente norte del Pacífico durante los meses de diciembre a abril.",
-      "quote": "En la vertiente norte del Pacifico origina inundacioneE y/o caudalcs sobre su normal, durante dicieubre-abril.",
+      "message": "En la costa norte, los eventos de El Niño traen lluvias y ríos crecidos que pueden causar inundaciones entre diciembre y abril.",
+      "explanation": "El estudio revisó lluvias y caudales de cinco eventos en las cuencas del Pacífico norte. Para las ciudades, caminos y cultivos, el mayor peligro se concentra en esos meses.",
+      "quote": "En la vertiente norte del Pacifico origina inundaciones y/o caudales sobre su normal, durante diciembre-abril.",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -34,8 +34,7 @@
         "tumbes",
         "piura",
         "lambayeque",
-        "la-libertad",
-        "ancash"
+        "la-libertad"
       ],
       "topics": [
         "agua",
@@ -43,14 +42,17 @@
         "el-nino"
       ],
       "place": "vertiente norte del Pacífico",
-      "period": "1964–1987",
+      "period": "1964/65–1986/87",
       "interest": 4
     },
     {
-      "message": "En el Altiplano peruano, El Niño suele traer algo más de agua en los ríos de octubre a diciembre y escasez de enero a marzo.",
-      "explanation": "La conclusión distingue dos periodos en la vertiente del lago Titicaca: caudales ligeramente superiores a lo normal y, después, déficit de agua.",
-      "quote": "En la zona sur (Altiplano) vertiente del lago fiticaca, caudales ligeramente por enciua de la no¡mal, durante los EeseE de octubre a diciembre, y déficit de agua durante enero a marzo.",
-      "figure": null,
+      "message": "En el Altiplano, los ríos que llegan al Titicaca tuvieron un déficit promedio de agua del 58 % durante el evento de El Niño más severo.",
+      "explanation": "Se compararon los caudales de los principales ríos del lago durante varios eventos. La falta de agua fue especialmente grave en 1982/83.",
+      "quote": "Estacionalmente ríos afluentes al lago mantienen su a ticiencia de agua similar a la anual y el año 1982/83 es el más severo de los eventos ENOS, con una deficiencia promedio de 58%.",
+      "figure": {
+        "value": "58 %",
+        "meaning": "déficit promedio de agua"
+      },
       "kind": "observado",
       "zones": [
         "puna"
@@ -62,10 +64,32 @@
         "agua",
         "el-nino"
       ],
-      "place": "vertiente del lago Titicaca",
-      "period": "1964–1987",
+      "place": "cuenca del lago Titicaca",
+      "period": "1982/83",
+      "interest": 4
+    },
+    {
+      "message": "En la selva baja, El Niño trae agua abundante de octubre a febrero, pero escasez entre junio y septiembre.",
+      "explanation": "El estudio comparó los niveles de los ríos amazónicos durante los eventos revisados. La alternancia estacional afecta la disponibilidad de agua en la selva.",
+      "quote": "En la zona oriental o vertiente baja del Amazonas causa abundancia de agua durante los meses de octubre a febrero y escasez de junio a setiembre.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "ucayali",
+        "madre-de-dios"
+      ],
+      "topics": [
+        "agua",
+        "el-nino"
+      ],
+      "place": "vertiente baja del Amazonas",
+      "period": "1964/65–1986/87",
       "interest": 4
     }
   ],
-  "limits": "El estudio compara cinco eventos pasados y no permite pronosticar cuándo ocurrirá el próximo. Sus conclusiones son regionales y no describen por sí solas los efectos en salud, producción o transporte."
+  "limits": "El estudio compara cinco eventos pasados y no permite pronosticar cuándo ocurrirá el próximo ENOS. Tampoco permite estimar por sí solo los daños futuros en cada localidad."
 }

@@ -24,6 +24,31 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El estudio es preliminar y reconoce vacíos e inconsistencias en los registros de lluvia. No permite asegurar el rendimiento real ni las fechas de cosecha, porque en la zona todavía no había observaciones fenológicas suficientes."
+  "findings": [
+    {
+      "message": "En Huánuco, el cacao podría tardar de tres a siete años en dar su primera cosecha, según el calor disponible.",
+      "explanation": "El equipo simuló el crecimiento del cacao usando las temperaturas de distintas zonas del ámbito estudiado. El tiempo hasta la primera cosecha cambia mucho entre áreas cálidas y más frescas.",
+      "quote": "Asi tenemos que en las zonas de mayores recursos térmicos, el crecimiento es más rápido alcanzando en promedio 3 años, y a medida que descienden estos valores se retrasa hasta hasta 5-7 años el ciclo biiológico entre la siembra-lera. cosecha",
+      "figure": {
+        "value": "5–7 años",
+        "meaning": "tiempo hasta la primera cosecha"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "valles"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "ámbito de estudio de Huánuco",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los registros de lluvia tenían vacíos e inconsistencias, y el estudio fue preliminar. El tiempo de la primera cosecha se simuló con recursos térmicos, no con observaciones fenológicas completas."
 }

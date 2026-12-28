@@ -22,9 +22,9 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la selva de Junín se perdieron 327 hectáreas de cultivos por erosión y plagas.",
-      "explanation": "El informe registró pérdidas en café, plátano, papaya, yuca, cacao y naranjo en enero. La erosión y las plagas explican el daño.",
-      "quote": "En Ia Selva de la UNA XVI-Junín se perrli.erc'n 327 Hás. de dif erentes cultiv'.',s: caf ó, p1áEan:'r, papay,), yuca, caca,l y naranjc, siendc el causal de pér,.lida p.r er'¡si,3n 47 Hás. y 280 Iiás de papay.r prr ataque rlc plagas",
+      "message": "En la selva de Junín, la erosión y las plagas acabaron con 327 hectáreas de cultivos en enero de 1988.",
+      "explanation": "El informe registró pérdidas de cultivos en la selva durante enero de 1988 y separó las causadas por erosión y por plagas. El daño afectó directamente la producción agrícola de la zona.",
+      "quote": "En la Selva de la UNA XVI-Junin se perdieron 327 Hás. de diferentes cultivos: café, plátano, papayo, yuca, cacao y naranjo, siendo el causal de pérdida por erosión 47 Hás. y 280 Hás de papayo por ataque de plagas",
       "figure": {
         "value": "327 hectáreas",
         "meaning": "Cultivos perdidos en la selva"
@@ -38,12 +38,61 @@
       ],
       "topics": [
         "agricultura",
-        "riesgos"
+        "riesgos",
+        "tiempo"
       ],
-      "place": "Selva de Junín",
+      "place": "selva de Junín",
       "period": "enero de 1988",
+      "interest": 4
+    },
+    {
+      "message": "Una granizada en Carhuacallanga, Junín, hizo perder 234 hectáreas de cebada.",
+      "explanation": "El reporte recogió los daños de una granizada en la zona altina durante mayo de 1988. La pérdida redujo la cosecha disponible de cebada para las familias agricultoras.",
+      "quote": "En la Zona altina (Distrito de Carhuacallanga cayó una fuerte granizada ocasionando una pérdida de 234 Has. de cebada y 30 Hás. de arveja, afectando además a 15 Hás. de habas y 57 de trigo.",
+      "figure": {
+        "value": "234 hectáreas",
+        "meaning": "Cebada perdida por granizada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Carhuacallanga",
+      "period": "mayo de 1988",
       "interest": 3
+    },
+    {
+      "message": "En Junín, la falta de lluvia y el calor marchitaban el maíz en 30 a 40% del área sembrada a fines de octubre.",
+      "explanation": "En noviembre se observaron plantas marchitas y semillas que no germinaron por la falta de humedad y las altas temperaturas diurnas. El problema amenazó la cosecha de los agricultores que sembraron tarde.",
+      "quote": "Debido a la escasez de lluvias en frecuencia e intensidad y altas temperaturas durante el día, las plantas de maíz amiláceo sembradas a fines de octubre se están marchitando aproximadamente en un 30 a 40% de la superficie sembrada",
+      "figure": {
+        "value": "30 a 40 %",
+        "meaning": "Superficie de maíz marchita"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "tiempo"
+      ],
+      "place": "departamento de Junín",
+      "period": "noviembre de 1988",
+      "interest": 4
     }
   ],
-  "limits": "El informe cubre meses concretos de 1988 y estaciones o zonas investigadas, por lo que no permite describir todo el año ni cada localidad de Junín. Las causas atribuidas provienen de la evaluación agroclimática y no de un experimento."
+  "limits": "El informe no permite atribuir todos los daños únicamente al clima, porque también menciona plagas, costos de insumos y problemas de transporte. Sus resultados corresponden a Junín y no permiten generalizar al resto del país."
 }

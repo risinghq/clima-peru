@@ -22,10 +22,36 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En Milloc, enero fue el mes con más lluvia entre los meses revisados en el informe.",
-      "explanation": "El informe comparó las lluvias en Milloc. Enero fue el mes con la mayor precipitación y también el de lluvias más regulares.",
-      "quote": "El mes más regular es Enero, con un CV igual a 0.436. Se registran en este mismo mes la mayor precipitación ( 156.8 mm).",
-      "figure": null,
+      "message": "En Milloc, en la cuenca alta del Rímac, cuatro de cada diez tormentas de febrero de 1986 comenzaron entre el mediodía y las cuatro de la tarde.",
+      "explanation": "Se revisaron las tormentas registradas en Milloc durante febrero de 1986. Ese horario concentra el inicio más frecuente de las lluvias intensas en la cuenca alta.",
+      "quote": "En el Cuadro N? 4.1 de tormentas de Febrero de 1986 se observa que la hora de inicio más frecuente de las tormentas en la parte alta de la cuenca del Rímac ocurre en el intervalo de 12 a 16 horas. La frecuencia porcentual es de 40 %.",
+      "figure": {
+        "value": "40 %",
+        "meaning": "Tormentas que comenzaron entre 12 y 16 horas"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "estación Milloc, parte alta de la cuenca del Rímac",
+      "period": "febrero de 1986",
+      "interest": 3
+    },
+    {
+      "message": "En San José de Parac, tres cuartas partes de la lluvia de la temporada cayeron durante el día, no por la noche.",
+      "explanation": "Se compararon las lluvias diurnas y nocturnas registradas en la estación durante los años hidrológicos analizados. El patrón ayuda a distinguir cómo cambia la lluvia entre zonas de la cuenca.",
+      "quote": "La proporción de las precipitaciones diurnas (19 hrs), 76% del total, es alta comparada con las precipitaciones \"nocturnas\" (07 hrs).",
+      "figure": {
+        "value": "76 %",
+        "meaning": "Lluvia que cayó durante el día"
+      },
       "kind": "observado",
       "zones": [
         "puna"
@@ -37,10 +63,10 @@
         "tiempo",
         "agua"
       ],
-      "place": "estación Milloc, cuenca alta del río Rímac",
+      "place": "estación San José de Parac, cuenca del Rímac",
       "period": "1988/89–1998/99",
       "interest": 3
     }
   ],
-  "limits": "El modelo es preliminar y usa información de tormentas de poca calidad para 1997, 1998 y 1999. No es continuo ni se actualiza automáticamente, por lo que el informe no permite asegurar pronósticos confiables para todas las crecidas."
+  "limits": "El modelo y sus resultados son preliminares. Los autores advierten que la información horaria es incompleta y que el método puede ser demasiado simple cuando la relación entre lluvia y escorrentía no es lineal."
 }

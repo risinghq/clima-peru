@@ -22,29 +22,51 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "Los mayores déficits de lluvia se ubicaron en las zonas occidentales de Moquegua, Arequipa y Piura.",
-      "explanation": "El estudio calculó el déficit total de cada sequía y lo comparó entre departamentos. Las pérdidas de lluvia acumuladas fueron mayores en la franja occidental de esos tres departamentos.",
-      "quote": "Los dÉficlEs toEaleg de aequfas (D) de rrayorga valores¡ se presenLa¡i en los departa¡Entos de llogueguar Arequipa y piura en sru zonas n6..: occidentales; y los merioEeg valoreg áe -presentan en eI departarnento de Pr¡ro.",
+      "message": "Las sequías fueron más intensas en Piura y menos intensas en Puno, según las lluvias registradas.",
+      "explanation": "Compararon las lluvias anuales de estaciones agrupadas por zonas del país. Piura aparece como el lugar más afectado por la intensidad, mientras Puno registra la menor.",
+      "quote": "En el departamento de Puno ocurren eventos de: sequías anuales cuyas intensidades medias determinan una media regional menor que en otros departamentos y la más intensa le corresponde al departamento de Piura.",
       "figure": null,
       "kind": "observado",
       "zones": [
         "costa",
-        "valles"
+        "puna"
       ],
       "regions": [
-        "moquegua",
-        "arequipa",
-        "piura"
+        "piura",
+        "puno"
       ],
       "topics": [
         "tiempo",
-        "agua",
-        "agricultura"
+        "riesgos"
       ],
-      "place": "zonas occidentales de Moquegua, Arequipa y Piura",
-      "period": "1963–1978/79",
-      "interest": 3
+      "place": null,
+      "period": "1963/64–1978/79",
+      "interest": 4
+    },
+    {
+      "message": "El mayor faltante de lluvia se concentró en el oeste de Moquegua, Arequipa y Piura; Puno tuvo el menor.",
+      "explanation": "El trabajo comparó el faltante acumulado durante los eventos de sequía en estaciones de la costa y la sierra. La diferencia señala dónde pueden ser más fuertes las pérdidas de agua acumuladas.",
+      "quote": "Los déficits totales de sequías (D) de mayores valores, se presentan en los departamentos de Moquegua, Arequipa y Piura en sus zonas más occidentales; y los menores valores se presentan en el departamento de Puno.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "puna"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "piura",
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "1963/64–1978/79",
+      "interest": 4
     }
   ],
-  "limits": "El estudio cubre parcialmente el territorio nacional y se concentra en la costa y la sierra. Sus resultados describen sequías históricas hasta 1978/79 y se basan principalmente en la lluvia, por lo que no permiten afirmar cómo serán las sequías futuras ni sus efectos actuales."
+  "limits": "El análisis cubrió parcialmente el territorio nacional y usó solo datos de lluvia. Sus registros abarcan 16 años, por lo que no describen necesariamente todas las sequías del Perú."
 }

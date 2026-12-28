@@ -20,6 +20,30 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El informe describe una campaña y no permite afirmar que estos patrones se repitan en otros años. Las reducciones o aumentos de siembra no se explican con certeza por una sola causa."
+  "findings": [
+    {
+      "message": "En Yurimaguas, un veranillo de enero frenó el desarrollo del arroz y el maíz sembrados entre setiembre y noviembre.",
+      "explanation": "El informe registró un veranillo durante los primeros veinte días de enero y revisó sus efectos sobre cultivos del Centro de Desarrollo Rural Yurimaguas. El arroz y el maíz fueron afectados en su desarrollo.",
+      "quote": "En los primeros 20 días de este mes, se presentó un veranillo muy marcado afectando el normal desarrollo de los cultivos de arroz y maíz amarillo duro, especialmente los sembrados en los meses de setiembre a noviembre.",
+      "figure": {
+        "value": "20 días",
+        "meaning": "Duración del veranillo de enero"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "Centro de Desarrollo Rural Yurimaguas",
+      "period": "enero de 1988",
+      "interest": 4
+    }
+  ],
+  "limits": "El informe compara una sola campaña con la anterior y no permite atribuir todos los cambios agrícolas únicamente al clima. Tampoco cuantifica cuánto limo se habría perdido ni el efecto final sobre la siguiente campaña."
 }

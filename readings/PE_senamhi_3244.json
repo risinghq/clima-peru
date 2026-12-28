@@ -30,42 +30,38 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la cuenca del Mantaro, el periodo con agua suficiente para cultivar dura más que en el borde occidental de la zona estudiada.",
-      "explanation": "Compararon lluvias y demanda de agua en 47 estaciones con al menos 25 años de registros. Esto marca una diferencia clara para planificar siembras entre zonas vecinas.",
-      "quote": "La duración del período de cultivo (DPC) varía de 0 a 17 décadas. Las zonas de mayor duración se hallan en la cuenca del río Mantaro, extendiéndose hasta la localidad de Tunel Cero en el departamento de Huancavelica, con valores ente 13 y 17 décadas.",
+      "message": "En la cuenca del Mantaro y hasta Huancavelica, el periodo con agua para cultivos dura más que al oeste de la zona estudiada.",
+      "explanation": "Se analizaron lluvias de 47 estaciones con al menos 25 años de registros. La zona del Mantaro tuvo la temporada agrícola con agua más larga, mientras el oeste tuvo la más corta.",
+      "quote": "La duración del período de cultivo (DPC) varía de 0 a 17 décadas. Las zonas de mayor duración se hallan en la cuenca del río Mantaro, extendiéndose hasta la localidad de Tunel Cero en el departamento de Huancavelica, con valores entre 13 y 17 décadas. Al sur, en el departamento de Apurímac, la DPC varía entre 6 y 10 décadas. Los menores valores se ubican al oeste, bordeando el límite de la zona estudiada, entre 0 y 4 décadas",
       "figure": {
-        "value": "13 a 17 décadas",
-        "meaning": "Duración del periodo con agua suficiente"
+        "value": "0 a 17 décadas",
+        "meaning": "duración del periodo con agua suficiente"
       },
       "kind": "observado",
       "zones": [
-        "valles",
-        "puna"
+        "valles"
       ],
       "regions": [
         "junin",
         "huancavelica",
-        "apurimac",
-        "ayacucho"
+        "apurimac"
       ],
       "topics": [
         "agua",
-        "agricultura",
-        "riesgos"
+        "agricultura"
       ],
       "place": "cuenca del río Mantaro",
       "period": "1960–2005",
       "interest": 4
     },
     {
-      "message": "En la sierra central, la papa mostró estrés débil por falta de agua en una zona más extensa que el maíz.",
-      "explanation": "Calcularon el balance de agua diario de ambos cultivos según distintas fechas de siembra. La papa tuvo estrés débil en gran parte de la zona, mientras el maíz lo tuvo sobre todo en Mantaro y Apurímac.",
-      "quote": "Los resultados de IEH para el cultivo de maíz muestan valores bajos del índice (0,0-0,2: esfrés débil), en la cuenca del río Mantaro y en el departamento de Apurímac, mientas que valores ente 0,3 a 0,4 abarcan gran parte del resto del iárea esfudiada; los valores altos de IEH (0,5-1,0: esüés moderado a fuerte) se presentaron al str oeste.",
+      "message": "En una simulación en la sierra central, la papa sufrió menos falta de agua que el maíz en gran parte de la zona estudiada.",
+      "explanation": "El balance de agua simuló los ciclos de papa y maíz bajo secano en las estaciones estudiadas. La papa tuvo estrés débil en gran parte del territorio, pero el maíz solo en el Mantaro y Apurímac.",
+      "quote": "Los resultados de /EH para el cultivo de maíz muestran valores bajos del índice (0,0-0,2: estrés débil), en la cuenca del río Mantaro y en el departamento de Apurímac, mientras que valores entre 0,3 a 0,4 abarcan gran parte del resto del área estudiada; los valores altos de /EH (0,5-1,0: estrés moderado a fuerte) se presentaron al sur oeste.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "valles",
-        "puna"
+        "valles"
       ],
       "regions": [
         "junin",
@@ -74,26 +70,25 @@
         "ayacucho"
       ],
       "topics": [
-        "agricultura",
         "agua",
+        "agricultura",
         "riesgos"
       ],
       "place": "sierra central del Perú",
-      "period": "1960–2005",
+      "period": null,
       "interest": 4
     },
     {
-      "message": "En la sierra central, los máximos de lluvia y vegetación no coinciden: están separados por uno a tres meses.",
-      "explanation": "Compararon la lluvia acumulada y la vegetación registrada cada diez días entre 1998 y 2004. La vegetación alcanza su máximo después de las lluvias, una señal útil para seguir el calendario de los cultivos.",
-      "quote": "Además, en el análisis de la correlación ente la precipitación y el NDVI, se observó que estos tenían una relación exponencial, y cuyos valores máximos, de ambos parámetros, se encontraban desfasados (1 a 3 meses);",
+      "message": "En partes de la sierra central, la vegetación alcanza su mayor vigor entre uno y tres meses después del pico de lluvias.",
+      "explanation": "Se compararon lluvias mensuales acumuladas con imágenes de vegetación tomadas cada diez días entre 1998 y 2004. El desfase indica que la respuesta de la vegetación no ocurre al mismo tiempo que la lluvia.",
+      "quote": "El gráfico 11.8.1 muestra la existencia de un desfase entre la precipitación y el NDVI, situación causada por varias razones, una de ellas la infiltración de las lluvias en el terreno quedando a disposición de las plantas, las cuales luego de transcurrido un periodo de tiempo la utilizan en sus procesos fisiológicos. Este desfase en promedio varía de 1 a 3 meses en algunas estaciones, entre el punto más alto del NDVI y el máximo de precipitación acumulada mensual.",
       "figure": {
-        "value": "1–3 meses",
-        "meaning": "Retraso entre lluvia y vegetación"
+        "value": "1 a 3 meses",
+        "meaning": "retraso entre lluvia y mayor vegetación"
       },
       "kind": "observado",
       "zones": [
-        "valles",
-        "puna"
+        "valles"
       ],
       "regions": [
         "junin",
@@ -110,5 +105,5 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no permite afirmar cómo cambiará el clima en el futuro. Tampoco mide directamente cuánto aumentó o disminuyó la cosecha de cada cultivo."
+  "limits": "Los resultados representan condiciones históricas y simuladas bajo secano para papa y maíz; no permiten predecir una campaña específica. El modelo no considera la escorrentía superficial y el estudio advierte que la nubosidad y la altura afectan el cálculo de la vegetación."
 }

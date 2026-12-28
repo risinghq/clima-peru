@@ -20,6 +20,31 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El informe describe campañas y meses concretos del Valle Sagrado; no permite atribuir estos cambios al calentamiento global ni generalizarlos a todo el Perú."
+  "findings": [
+    {
+      "message": "Las lluvias y los días nublados afectaron hasta un 30 % del área sembrada de maíz en el Valle Sagrado.",
+      "explanation": "El informe registró lluvias por encima de lo normal, poca luz y hongos en marzo de 1988. La maduración y la calidad del grano se vieron afectadas.",
+      "quote": "Las condiciones ambientales han favorecido la formación de hongos y pudrición de mazorcas '; 'afectando hasta en un 30% de las áreas instaladas en piso de Valles.",
+      "figure": {
+        "value": "30 %",
+        "meaning": "Áreas de maíz afectadas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Valle Sagrado de los Incas",
+      "period": "marzo de 1988",
+      "interest": 4
+    }
+  ],
+  "limits": "Los resultados corresponden al Valle Sagrado y a periodos concretos; no permiten generalizar a todo el Perú ni atribuir los daños solo al clima."
 }

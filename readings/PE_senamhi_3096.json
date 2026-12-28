@@ -22,9 +22,9 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "El Niño de 1983 dejó inundaciones en la costa peruana y una sequía extraordinaria en la vertiente del lago Titicaca.",
-      "explanation": "El informe comparó seis eventos y calificó sus efectos hidrológicos en distintas zonas del Perú. Para decidir dónde prepararse, muestra que un mismo evento puede traer exceso de agua y sequía.",
-      "quote": "El Evento de 1983 fué eI náE severo y afectó principalnente eI territorio ecuatoriano y la vertiente deI pacffico p€ruano con inundaciones y la cuenca del rfo Magdalena y verti€nte del Lago Tj.ticaca con sequfas extraordinarias",
+      "message": "De los eventos estudiados, El Niño de 1983 fue el más severo: inundó la costa peruana y dejó sequías extraordinarias junto al Titicaca.",
+      "explanation": "El informe comparó seis eventos de El Niño y sus efectos hidrológicos en varias zonas del Perú. El evento de 1983 tuvo impactos opuestos en la vertiente del Pacífico y la del Titicaca.",
+      "quote": "El Evento de 1983 fué el más severo y afectó principalmente el territorio ecuatoriano y la vertiente del Pacífico peruano con inundaciones y la cuenca del río Magdalena y vertiente del Lago Titicaca con sequías extraordinarias",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -37,10 +37,52 @@
         "riesgos",
         "el-nino"
       ],
-      "place": "vertiente del Pacífico peruano y vertiente del lago Titicaca",
+      "place": "vertiente del Pacífico peruano y vertiente del Lago Titicaca",
       "period": "1983",
       "interest": 4
+    },
+    {
+      "message": "En 1983, la lluvia llegó a superar en quince veces su nivel normal en la costa entre Perú y Ecuador.",
+      "explanation": "El informe comparó la lluvia anual de seis eventos con sus promedios históricos. El mayor exceso se registró en 1983, en el litoral fronterizo entre ambos países.",
+      "quote": "con anomalías positivas máximas de 1 500% registradas durante 1983 y en la zona del litoral en el límite entre Perú y Ecuador.",
+      "figure": {
+        "value": "1 500 %",
+        "meaning": "Aumento máximo de la lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua",
+        "el-nino"
+      ],
+      "place": "litoral en el límite entre Perú y Ecuador",
+      "period": "1983",
+      "interest": 4
+    },
+    {
+      "message": "El río Ramis, en Perú, llevó menos agua de lo normal durante los eventos de El Niño estudiados, sobre todo en 1983.",
+      "explanation": "El informe comparó los caudales del Ramis con sus promedios históricos durante seis eventos de El Niño. El mayor déficit ocurrió en 1983.",
+      "quote": "los ríos Magdalena (Colombia) y Ramís (Perú), presentan caudales menores que sus normales históricas durante los Eventos seleccionados, presentándose el mayor déficit en 1983.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "el-nino"
+      ],
+      "place": "río Ramis",
+      "period": "1965–1993",
+      "interest": 3
     }
   ],
-  "limits": "El informe advierte que sus resultados deben contrastarse con otras variables hidrometeorológicas. La información histórica sobre inundaciones y sequías era muy limitada en algunas cuencas."
+  "limits": "Los autores señalan que estos resultados deben contrastarse con otras variables hidrometeorológicas. También faltó información de cuencas representativas de Brasil, Bolivia y otros países."
 }

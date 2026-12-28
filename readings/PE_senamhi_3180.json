@@ -26,12 +26,12 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En Cajamarca y La Libertad, las temperaturas mínimas subieron hasta seis grados sobre lo habitual.",
-      "explanation": "Se compararon registros de estaciones entre agosto de 1997 y abril de 1998 con sus promedios históricos. El calor nocturno fue especialmente anómalo durante ese Niño.",
-      "quote": "A nivel de temperatura, las mayores anomalías se registraron en la temperatura mínima con valores máximos entre 4 oC. a 6.C. mayor al promedio histórico.",
+      "message": "En Cajamarca y La Libertad, las temperaturas nocturnas alcanzaron máximos de 4 a 6 °C por encima de lo habitual durante El Niño.",
+      "explanation": "Se compararon las temperaturas mínimas de estaciones meteorológicas con su promedio histórico. El aumento nocturno fue especialmente marcado para la población y los cultivos.",
+      "quote": "Las mayores anomalías se registraron en la temperatura mínima con valores máximos entre 4 °C. a 6 °C. mayor al promedio histórico.",
       "figure": {
-        "value": "6 °C",
-        "meaning": "máxima subida de la temperatura mínima"
+        "value": "4–6 °C",
+        "meaning": "aumento de la temperatura mínima"
       },
       "kind": "observado",
       "zones": [
@@ -47,17 +47,17 @@
         "tiempo",
         "el-nino"
       ],
-      "place": null,
+      "place": "jurisdicción de la Dirección Regional Senamhi Cajamarca",
       "period": "agosto de 1997–abril de 1998",
       "interest": 3
     },
     {
-      "message": "En la costa de La Libertad, las lluvias superaron ampliamente lo habitual durante El Niño.",
-      "explanation": "El estudio comparó las lluvias registradas entre agosto de 1997 y abril de 1998 con los promedios históricos.",
-      "quote": "Las precipitaciones en la zona costera superaron los 7600 7o más de los normal",
+      "message": "En la costa de La Libertad, la lluvia superó en más de 7600 % lo normal durante El Niño.",
+      "explanation": "Se compararon las lluvias registradas en estaciones costeras con sus promedios históricos. La cantidad excepcional de agua elevó el riesgo de inundaciones y daños en viviendas y caminos.",
+      "quote": "Las precipitaciones en la zona costera superaron los 7600 % más de los normal y en la zona andina superó 1000% más de lo normal.",
       "figure": {
-        "value": "7 600 %",
-        "meaning": "exceso de lluvia sobre lo normal"
+        "value": "7600 %",
+        "meaning": "lluvia sobre el promedio normal"
       },
       "kind": "observado",
       "zones": [
@@ -68,13 +68,39 @@
         "la-libertad"
       ],
       "topics": [
+        "tiempo",
         "riesgos",
         "el-nino"
       ],
-      "place": null,
-      "period": "agosto de 1997–abril de 1998",
+      "place": "zona costera de la jurisdicción de Senamhi Cajamarca",
+      "period": "1997–1998",
+      "interest": 4
+    },
+    {
+      "message": "En Cajamarca, El Niño arrasó 3 215 hectáreas de cultivos y afectó otras 1 759.",
+      "explanation": "El estudio registró las áreas agrícolas dañadas durante el fenómeno. La pérdida comprometió la producción y los ingresos de las familias agricultoras.",
+      "quote": "Areas de cultivos arrasados 3 215 hectáreas, valorizados 3 150 000 dólares.\n\n- Areas de cultivos afectados 1 759 hectáreas, valorizados en 900 000 dólares",
+      "figure": {
+        "value": "3 215 hectáreas",
+        "meaning": "cultivos arrasados"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "costa"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": "Cajamarca",
+      "period": "1997–1998",
       "interest": 4
     }
   ],
-  "limits": "El estudio describe lo ocurrido durante ese episodio y no permite proyectar que otro Niño produzca exactamente los mismos cambios. Tampoco demuestra que todos los daños registrados fueran causados solo por la lluvia o la temperatura."
+  "limits": "El análisis se basa en estaciones de la jurisdicción de Senamhi Cajamarca y no permite generalizar a todo el Perú. No evalúa la evaporación ni permite atribuir cada daño a una sola causa."
 }

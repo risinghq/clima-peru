@@ -26,28 +26,30 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En las zonas agrícolas de Cañete y San Juan falta agua más de siete meses al año y se necesita riego.",
-      "explanation": "El balance de agua y la lluvia fueron evaluados en ambas cuencas. La agricultura depende del riego, salvo áreas limitadas de las partes altas.",
-      "quote": "La deficiencia anuar de agua supera am priamente ros 2oo mm. y se extiend.e más de siete meses af año en tod,os los casos, por ro que tod.a Ia zona se compren de como d.e climas agrfcoras con necesidad de riego.",
-      "figure": null,
+      "message": "Por encima de 3 800 metros en Cañete y San Juan, el frío deja la zona sin suficiente tiempo para cultivar.",
+      "explanation": "El estudio comparó temperaturas y días sin heladas según la altura. Allí predominan los pastos y las tierras de protección, con serias limitaciones para la agricultura.",
+      "quote": "Se ubica por encima de los 3,800 m. aproximadamente (Mapa N° 16). La temperatura media anual de la zona es de unos 10°C alcanzando en unas zonas 15°C y en otros 6°C. Presenta serias limitaciones térmicas durante gran parte del año, no encontrándose un periódo apto para la agricultura suficientemente largo.",
+      "figure": {
+        "value": "3 800 m",
+        "meaning": "altura aproximada del límite agrícola"
+      },
       "kind": "observado",
       "zones": [
-        "costa",
-        "valles"
+        "valles",
+        "puna"
       ],
       "regions": [
         "lima",
-        "ica",
         "huancavelica"
       ],
       "topics": [
-        "agua",
-        "agricultura"
+        "agricultura",
+        "tiempo"
       ],
-      "place": "cuencas de los ríos Cañete y San Juan",
+      "place": "partes altas de las cuencas de Cañete y San Juan",
       "period": "1964–1985",
-      "interest": 4
+      "interest": 3
     }
   ],
-  "limits": "El estudio es de reconocimiento y su red meteorológica no permite ubicar con mucho detalle los límites climáticos. La aptitud agrícola no constituye una delimitación absoluta de las zonas."
+  "limits": "La red de 15 estaciones meteorológicas solo permitió una evaluación de reconocimiento, no un detalle preciso de los límites climáticos. Los autores señalan que esos límites no son absolutos y que se necesita una red más densa."
 }

@@ -28,6 +28,48 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El balance de agua es preliminar porque usa datos mensuales y supone que el suelo almacena 100 milímetros de agua. Las conclusiones sobre heladas solo son válidas para áreas muy restringidas alrededor de las estaciones."
+  "findings": [
+    {
+      "message": "En Chachapoyas y Chota, el lupino puede cultivarse sin riego durante su ciclo en condiciones promedio.",
+      "explanation": "El balance entre lluvia y demanda de agua no mostró necesidades de riego en condiciones promedio en esas estaciones. Allí la siembra puede planificarse teniendo en cuenta otros riesgos del cultivo.",
+      "quote": "Sin requerimientos de riego: Chachapoyas y Chota",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "amazonas",
+        "cajamarca"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "Chachapoyas y Chota",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Huancabamba, el lupino necesita riego durante todo su ciclo en condiciones promedio.",
+      "explanation": "El balance hídrico encontró déficit de agua durante el ciclo del cultivo en esa estación. La falta de lluvia allí limita el cultivo sin aporte adicional de agua.",
+      "quote": "Ricgo necesario durante todo el ciclo vegetativo: Huan- cabamba.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "Huancabamba",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El balance hídrico es preliminar porque usa datos mensuales y valores medios, sin estimar bien la variabilidad de las sequías. Los resultados sobre heladas corresponden a puntos y áreas restringidas, por lo que no se pueden generalizar a toda la región."
 }

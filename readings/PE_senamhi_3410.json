@@ -20,6 +20,52 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "Es un informe preliminar y los autores recomiendan ampliarlo con información de todas las estaciones pluviométricas e hidrométricas involucradas. Las anomalías de la temperatura del mar, por sí solas, no permiten pronosticar bien la evolución o intensidad de El Niño."
+  "findings": [
+    {
+      "message": "En dos estaciones de la costa norte del Perú, las mayores crecidas anuales ocurrieron entre enero y abril, sobre todo en marzo.",
+      "explanation": "Se comparó el mes de ocurrencia de los caudales máximos anuales en varias estaciones. La concentración coincide con la temporada de lluvias.",
+      "quote": "En las Fig. 5.1 y 5.2 se observa un solo período de ocurrencias, entre Enero y Abril, ocurriendo la mayor cantidad de picos en el mes de Marzo, coincidiendo estos meses con el período de ocurrencia de lluvias.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lambayeque",
+        "la-libertad",
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "ríos de la costa norte del Perú",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Chicama, la temperatura del mar en septiembre y octubre anticipó poco sobre El Niño, salvo en 1997/98.",
+      "explanation": "Se compararon las temperaturas mensuales del mar en Chicama durante varios eventos de El Niño y años normales. Al inicio del año hidrológico, salvo en 1997/98, esas diferencias no permitieron anticipar bien la evolución ni la intensidad del fenómeno.",
+      "quote": "De los eventos graficados se puede observar también que, a excepción del evento 1997/98, las anomalías respecto a las condiciones “normales” en los meses de inicio del año hidrológico (Septiembre, Octubre, Ver Cuadro N° 5.2) no proporcionan mayor información respecto a la evolución e intensidad del fenómeno que se avecina.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "oceano",
+        "el-nino",
+        "tiempo"
+      ],
+      "place": "estación de Chicama",
+      "period": "1925–1999",
+      "interest": 3
+    }
+  ],
+  "limits": "Es un informe preliminar: los autores recomiendan incorporar todas las estaciones pluviométricas e hidrométricas y ajustar algunos procedimientos. Por ello, sus resultados no describen necesariamente toda la costa norte ni permiten hacer un pronóstico preciso de cada evento de El Niño."
 }

@@ -1,0 +1,118 @@
+{
+  "study": {
+    "id": "PE_senamhi_3569",
+    "title": "Los cambios del clima y sus impactos en la disponibilidad hídrica y principales cultivos en la subcuenca del río Shullcas-Junín",
+    "year": 2012,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3569",
+    "open_url": "https://hdl.handle.net/20.500.12542/3569"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del Mantaro bajaron las heladas y aumentaron las noches cálidas de 1965 a 2010.",
+      "explanation": "SENAMHI revisó registros de temperatura de 1965 a 2010 en varios puntos de la cuenca. Esto cambia las condiciones que enfrentan los cultivos y el ganado.",
+      "quote": "Esto guarda relación con la disminución de las heladas meteorológicas en la mayoría de los puntos de observación a razón de 0.52 días/año (aproximadamente una disminución de 23 días).",
+      "figure": {
+        "value": "0,52 días por año",
+        "meaning": "Cambio anual de los días con helada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin",
+        "huancavelica",
+        "ayacucho"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "cuenca del Mantaro",
+      "period": "1965–2010",
+      "interest": 4
+    },
+    {
+      "message": "En San Juan de Jarpa, Junín, la lluvia mostró una tendencia a disminuir durante 45 años.",
+      "explanation": "Se compararon los registros de lluvia de la estación San Juan de Jarpa durante 45 años.",
+      "quote": "La mayor reducción de lluvias se viene dando en la estación San Juan de Jarpa (3726 msnm) al sur-oeste del valle del Mantaro, con una tasa de reducción del orden de -51 mm/década y un nivel de significancia del 99%. Este valor representa una disminución de la precipitación de hasta 400 mm en los últimos 45 años.",
+      "figure": {
+        "value": "−51 milímetros por década",
+        "meaning": "Reducción anual de la lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "San Juan de Jarpa",
+      "period": "1965–2010",
+      "interest": 3
+    },
+    {
+      "message": "En la subcuenca del Shullcas, falta agua entre mayo y septiembre, sobre todo en julio.",
+      "explanation": "El balance hídrico se calculó con mediciones de lluvia y escorrentía de la subcuenca. La falta estacional afecta la planificación del agua para consumo, riego y energía.",
+      "quote": "Luego se determinó el Balance Hídrico Superficial de la subcuenca del río Shullcas, teniendo que de mayo a septiembre se presenta deficiencia hídrica, siendo más acentuado el déficit en julio; los demás meses existe un exceso de oferta hídrica.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "nieve"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "subcuenca del río Shullcas",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Si se cumple el escenario futuro, la papa blanca rendiría más y subiría hacia los 3 700 metros en Shullcas.",
+      "explanation": "El análisis comparó el rendimiento actual con un escenario climático para 2015 a 2039. La producción favorable podría desplazarse hacia zonas más altas de la subcuenca.",
+      "quote": "Bajo un escenario de clima futuro (2015-2039), podemos concluir que el rendimiento promedio del cultivo de papa blanca en la zona presenta una tendencia a incrementarse y a desplazarse hacia zonas de mayor altitud (3700 msnm).",
+      "figure": {
+        "value": "3 700 metros",
+        "meaning": "Altitud hacia donde subiría el cultivo"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "subcuenca del río Shullcas",
+      "period": "2015–2039",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones de lluvia son inciertas: algunos modelos calculan reducciones y otros aumentos. Los rendimientos futuros son escenarios, no una garantía de cosecha."
+}

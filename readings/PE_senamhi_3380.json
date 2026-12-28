@@ -22,12 +22,12 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En Rica Playa, Tumbes, la temperatura y la lluvia fueron poco favorables para sembrar maíz y limón.",
-      "explanation": "Se compararon temperatura y lluvia en 12 estaciones entre 1978 y 1993. Rica Playa quedó entre las zonas menos adecuadas para esos cultivos.",
-      "quote": "Las zonas circundantes a Ia estación Rica Playa no se eueatran propiciae para los cultivos de oafz y linón pués su score es de 5, el más bajo entre todas Ias estaciones estudiadas.",
+      "message": "Rica Playa obtuvo la mejor calificación para sembrar sorgo entre las estaciones evaluadas en Tumbes.",
+      "explanation": "Se compararon temperatura, lluvia, altura y suelo en las estaciones. Allí el sorgo tuvo la mejor combinación de condiciones para producir.",
+      "quote": "Los mayores puntajes obtenidos en las estaciones son los siguientes: En el Salto con score 21 favorable para el cultivo de soya; Puerto Pizarro obtuvo score 31 para la vid; Papayal y Corpac su más alto score es 29 en sorgo; Zarumilla alcanzó 21 en arroz y mango; Rica Playa obtuvo 32 para sorgo;",
       "figure": {
-        "value": "5 puntos",
-        "meaning": "Puntaje agroclimático más bajo"
+        "value": "32",
+        "meaning": "Puntaje para el sorgo"
       },
       "kind": "observado",
       "zones": [
@@ -45,12 +45,12 @@
       "interest": 3
     },
     {
-      "message": "Rica Playa fue la zona mejor calificada para sorgo en Tumbes, con una condición agroclimática superior a la de las demás estaciones.",
-      "explanation": "La calificación comparó temperatura, lluvia, altura y suelo en las estaciones estudiadas. Rica Playa obtuvo el puntaje más alto para sorgo dentro de esa comparación.",
-      "quote": "Rica Playa obtuvo 32 para r¡orgo; Tunpis 29 en sorgo; Cañaveral aLcenzó 26 para vid y manl;",
+      "message": "Puerto Pizarro obtuvo la mejor calificación para cultivar vid entre las estaciones evaluadas en Tumbes.",
+      "explanation": "El estudio comparó las condiciones de temperatura, lluvia, altura y suelo de las estaciones de Tumbes. Puerto Pizarro obtuvo la mejor calificación para la vid.",
+      "quote": "Los mayores puntajes obtenidos en las estaciones son los siguientes: En el Salto con score 21 favorable para el cultivo de soya; Puerto Pizarro obtuvo score 31 para la vid;",
       "figure": {
-        "value": "32 puntos",
-        "meaning": "Puntaje para cultivar sorgo"
+        "value": "31",
+        "meaning": "Puntaje para la vid"
       },
       "kind": "observado",
       "zones": [
@@ -63,10 +63,33 @@
         "agricultura",
         "tiempo"
       ],
-      "place": "Rica Playa",
+      "place": "Puerto Pizarro",
+      "period": "1978–1993",
+      "interest": 3
+    },
+    {
+      "message": "En Tumbes, ninguna zona evaluada alcanzó las condiciones óptimas para los cultivos estudiados.",
+      "explanation": "La evaluación combinó temperatura, lluvia, altura y textura del suelo en las estaciones seleccionadas. Sirve para distinguir zonas más favorables, pero no para considerar que alguna sea perfecta.",
+      "quote": "Si se contrasta los calificativos extremos (6 a 37 puntos) según las exigencias agroclimáticas de cada cultivo, con los calificativos obtenidos (6 a 32 puntos) en las estaciones meteorológicas, se concluye que no se alcanza las condiciones óptimas, sin embargo, es posible delimitar unas zonas con condiciones agroclimáticas más favorables que otras.",
+      "figure": {
+        "value": "32",
+        "meaning": "Puntaje máximo alcanzado"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Subregión Tumbes",
       "period": "1978–1993",
       "interest": 3
     }
   ],
-  "limits": "La calificación no incluyó topografía, salinidad, nutrientes ni profundidad de la napa freática. Por eso no basta para asegurar que un cultivo tendrá buen rendimiento en cada parcela."
+  "limits": "No permite asegurar el rendimiento ni la rentabilidad de un cultivo, porque no evaluó la topografía, la salinidad, los nutrientes ni la napa freática. Los resultados representan las zonas cercanas a las estaciones estudiadas."
 }

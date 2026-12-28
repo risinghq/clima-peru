@@ -24,6 +24,30 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El estudio usa promedios mensuales de siete estaciones y no describe la lluvia ni el agua disponible en cada parcela. Sus resultados orientan la planificación agrícola, pero no determinan por sí solos el riego de cada cultivo."
+  "findings": [
+    {
+      "message": "En San Marcos y cerca de tres ríos de Cajamarca, la demanda potencial de agua supera los 1 400 milímetros al año.",
+      "explanation": "El estudio estimó la evaporación y el agua que requieren las plantas en el valle, relacionándolas con la altitud. La demanda es especialmente alta en San Marcos y junto a los ríos Cajamarca, Condebamba y Crisnejas.",
+      "quote": "valores superiores a 1400 mm. se encuentra, en la localidad de San Marcos e inmediaciones del Río Cajamarca, Río Condebamba y Río Crisnejas.",
+      "figure": {
+        "value": "1400 mm/año",
+        "meaning": "demanda anual de agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "San Marcos y ríos Cajamarca, Condebamba y Crisnejas",
+      "period": "1966–1985",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio estima la demanda de agua de un cultivo de referencia, no las necesidades exactas de cada cultivo. Además, parte de los datos faltantes fue simulada y solo se usaron siete estaciones meteorológicas."
 }

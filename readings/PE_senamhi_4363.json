@@ -1,0 +1,98 @@
+{
+  "study": {
+    "id": "PE_senamhi_4363",
+    "title": "Caracterización climática: Cuenca Río Piura (2005)",
+    "year": 2005,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/4363",
+    "open_url": "https://hdl.handle.net/20.500.12542/4363"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del río Piura, las lluvias de setiembre a abril van de 65 a 1100 mm y son mayores en las zonas altas.",
+      "explanation": "El estudio calculó los acumulados del periodo lluvioso en toda la cuenca y sus subcuencas. Esto marca una diferencia importante en la disponibilidad de agua entre las partes bajas y altas.",
+      "quote": "Durante el periodo lluvioso, la cuenca del río Piura, acumula cantidades comprendidas entre 65 a 1100 mm, presentándose los totales mayores en la zona alta de la cuenca; en los alrededores de las localidades de Santo Domingo, Quinchayo, Pampa Ramada, etc.",
+      "figure": {
+        "value": "1100 mm",
+        "meaning": "Lluvia máxima del periodo lluvioso"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "cuenca del río Piura",
+      "period": "setiembre–abril",
+      "interest": 4
+    },
+    {
+      "message": "En los periodos lluviosos de El Niño de 1982/83 y 1997/98, Yapatera acumuló en promedio 3 950 mm de lluvia.",
+      "explanation": "El estudio comparó los acumulados promedio de las subcuencas durante los dos episodios de El Niño más fuertes. En Yapatera, el volumen fue mucho mayor que en un periodo lluvioso normal.",
+      "quote": "Durante el periodo lluvioso de los Niños 1982/83 y 1997/98, las lluvias se incrementaron significativamente en las tres subcuencas, presentando acumulados promedios de: 1150, 3425, 3 950 mm, en las subcuencas del Bajo Piura, San Francisco y Yapatera, respectivamente.",
+      "figure": {
+        "value": "3 950 mm",
+        "meaning": "Lluvia promedio en Yapatera"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "el-nino",
+        "agua",
+        "riesgos"
+      ],
+      "place": "subcuenca de Yapatera",
+      "period": "1982/83 y 1997/98",
+      "interest": 4
+    },
+    {
+      "message": "En Piura, marzo aporta el 26% de la lluvia del periodo lluvioso en Bajo Piura, el 46% en San Francisco y el 36% en Yapatera.",
+      "explanation": "El estudio comparó la lluvia de marzo con el total del periodo lluvioso en las tres subcuencas. Por eso, una alteración de ese mes puede cambiar mucho el balance de agua de la temporada.",
+      "quote": "Climatológicamente, marzo es el mes más lluvioso en la cuenca del río Piura; dado que las lluvias representan el 26%, 46% y 36% del periodo lluvioso en las subcuencas del Bajo Piura, San Francisco y Yapatera, respectivamente.",
+      "figure": {
+        "value": "46 %",
+        "meaning": "Parte de la lluvia en marzo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Piura",
+      "period": "periodo lluvioso",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio describe patrones observados y episodios pasados; no permite pronosticar cuánto lloverá en un próximo El Niño. Tampoco demuestra que El Niño sea la causa única de cada variación local."
+}

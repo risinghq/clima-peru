@@ -22,9 +22,9 @@
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En Mazocruz, Puno, se registró el frío más extremo del atlas: 25,2 grados bajo cero.",
-      "explanation": "El atlas revisó temperaturas mínimas de estaciones peruanas y halló este récord el 30 de junio de 1966. La cifra muestra el peligro de frío extremo en el altiplano.",
-      "quote": "La menor temperatura mínima absoluta registrada en una estación meteorológica se presentó en la estación de Mazocruz,con-25.2 \"C, eldía 30de juniode 1966.",
+      "message": "En Mazocruz, Puno, la temperatura llegó a 25,2 grados bajo cero el 30 de junio de 1966, el registro más bajo del atlas.",
+      "explanation": "El atlas revisó temperaturas mínimas registradas en estaciones meteorológicas del país. Ese valor marca un frío extremo para los cultivos y animales de la zona.",
+      "quote": "La menor temperatura mínima absoluta registrada en una estación meteorológica se presentó en la estación de Mazocruz, con -25.2 °C, el día 30 de junio de 1966.",
       "figure": {
         "value": "−25,2 °C",
         "meaning": "Temperatura mínima registrada"
@@ -38,35 +38,33 @@
       ],
       "topics": [
         "tiempo",
+        "agricultura",
         "riesgos"
       ],
-      "place": "Mazocruz",
-      "period": "1966",
+      "place": "estación de Mazocruz",
+      "period": "30 de junio de 1966",
       "interest": 4
     },
     {
-      "message": "En Loreto y San Martín, las temperaturas mínimas extremas rondaron entre 9 y 12 grados de junio a agosto.",
-      "explanation": "El atlas comparó las temperaturas mínimas extremas de estaciones de la selva y las ubicó entre 9 y 12 grados. Ocurrieron entre junio y agosto, cuando llegan los friajes amazónicos.",
-      "quote": "Las temperaturas mínimas extremas en la Selva (Loreto, San Martín) se encuentran en el orden de 9 y 12'C. Estas temperaturas se presentan en los meses de Junio-Agosto, y corresponden a los meses donde inciden los friajes en laamazonía.",
-      "figure": {
-        "value": "9–12 °C",
-        "meaning": "Temperaturas mínimas extremas"
-      },
+      "message": "En Isla Soto e Isla Taquile, en el lago Titicaca, las temperaturas mínimas extremas estuvieron cerca de cero pese a la gran altura.",
+      "explanation": "El atlas comparó los registros de ambas estaciones con los de otras zonas altas del Altiplano. El lago podría contribuir a moderar el frío extremo en sus áreas cercanas.",
+      "quote": "Obsérvese también que, a pesar de la altitud, las estaciones de Isla Soto e Isla Taquile, sus valores mínimos absolutos llegan apenas a valores cercanos a 0° C. Esto es debido, sin duda, al efecto termoregulador que ejerce el lago Titicaca.",
+      "figure": null,
       "kind": "observado",
       "zones": [
-        "selva-baja"
+        "puna"
       ],
       "regions": [
-        "loreto",
-        "san-martin"
+        "puno"
       ],
       "topics": [
-        "tiempo"
+        "tiempo",
+        "agricultura"
       ],
-      "place": "Selva de Loreto y San Martín",
-      "period": "junio–agosto",
+      "place": "lago Titicaca",
+      "period": null,
       "interest": 3
     }
   ],
-  "limits": "Las temperaturas se midieron a unos 1,5 metros del suelo, por lo que cerca del suelo las heladas pueden ser más tempranas o durar menos tiempo libre de heladas. En zonas montañosas, los mapas representan sobre todo condiciones de valle y los datos tienen brechas y registros incompletos."
+  "limits": "El atlas advierte que, en zonas montañosas, sus mapas representan sobre todo las condiciones de los valles. También señala que muchos registros tienen datos faltantes y que el control de calidad fue parcial."
 }

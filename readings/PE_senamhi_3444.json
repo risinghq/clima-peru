@@ -20,6 +20,51 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "Los autores señalan que las conclusiones valen para la zona del ensayo o para lugares con características climáticas parecidas. El experimento usó una sola variedad y se realizó en un campo experimental, por lo que no permite generalizar a todas las variedades o parcelas."
+  "findings": [
+    {
+      "message": "En el valle de Cajamarca, la quinua rindió más cuando recibió más horas de sol.",
+      "explanation": "Midieron el clima y la cosecha durante dos campañas en un campo experimental de Cajamarca. La relación ayuda a entender qué condiciones favorecieron el rendimiento de esta variedad.",
+      "quote": "Además la heliofanía influye significativamente en los rendimientos con un r = 0.7099 con 95 % de seguridad,",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "Valle de Cajamarca",
+      "period": "1981–1983",
+      "interest": 3
+    },
+    {
+      "message": "En Cajamarca, la quinua produjo casi la mitad en la segunda campaña frente a la primera, en un año que los autores vinculan al fenómeno de El Niño.",
+      "explanation": "Compararon los rendimientos de las campañas 1981-1982 y 1982-1983 en el mismo experimento. El artículo plantea que el menor rendimiento pudo relacionarse con plantas caídas, temperaturas más altas y El Niño.",
+      "quote": "Del cuadro 5 se ve claramente la baja en los rendimientos casi en un 50 por ciento del 2º año comparado con el 1º de las campañas respectivas.",
+      "figure": {
+        "value": "50 %",
+        "meaning": "caída aproximada del rendimiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agricultura",
+        "el-nino",
+        "tiempo"
+      ],
+      "place": "Valle de Cajamarca",
+      "period": "1981–1983",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados provienen de una sola variedad y un campo experimental de Cajamarca durante dos campañas; los autores indican que son válidos para esa zona o lugares con clima parecido."
 }

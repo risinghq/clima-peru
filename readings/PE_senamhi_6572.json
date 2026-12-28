@@ -20,18 +20,18 @@
     "url": "https://hdl.handle.net/20.500.12542/6572",
     "open_url": "https://hdl.handle.net/20.500.12542/6572"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la carretera Chota-Samangay, los cálculos indican que la lluvia puede volver inestable el suelo arcilloso del talud 1.",
-      "explanation": "Los cálculos hallaron que el agua aumenta la humedad y la presión dentro del suelo, y reduce su resistencia. El riesgo es mayor en las capas arcillosas del talud 1.",
-      "quote": "Los resultados obtenidos indican que la precipitación incrementa la humedad y la presión de poros, reduciendo la resistencia al corte y el factor de seguridad, en el talud 1, el FS disminuyó hasta 0.566 en suelo ML, 0.479 en suelo CH y 0.771 en suelo CL, lo que indica inestabilidad;",
+      "message": "En la carretera Chota-Samangay, un talud alcanzó una probabilidad calculada de deslizamiento de hasta 98 %.",
+      "explanation": "El análisis probabilístico comparó tres secciones del talud bajo distintos escenarios de lluvia. Esto identifica al talud 1 como el tramo más vulnerable para la seguridad vial.",
+      "quote": "El análisis probabilístico mediante el método de Rosenblueth permitió identificar una mayor probabilidad de falla en el Talud 1, con valores comprendidos entre 91 % y 98 %",
       "figure": {
-        "value": "0,479",
-        "meaning": "menor nivel de estabilidad calculado"
+        "value": "98 %",
+        "meaning": "Probabilidad máxima de falla"
       },
       "kind": "observado",
       "zones": [
@@ -41,20 +41,20 @@
         "cajamarca"
       ],
       "topics": [
-        "tiempo",
-        "riesgos"
+        "riesgos",
+        "tiempo"
       ],
       "place": "carretera Chota-Samangay",
-      "period": null,
-      "interest": 3
+      "period": "periodos de retorno de 2, 10 y 50 años",
+      "interest": 4
     },
     {
-      "message": "En la carretera Chota-Samangay, el talud 2 se mantuvo estable en los escenarios de lluvia evaluados.",
-      "explanation": "El análisis mantuvo la estabilidad del talud 2 bajo los escenarios de precipitación evaluados. Esto marca una diferencia importante frente al talud 1 del mismo tramo vial.",
-      "quote": "mientras que en el talud 2 se mantuvo estable con valores superiores a 1.693.",
+      "message": "En Quinuamayo, el talud 2 resultó estable en los cálculos, mientras que el talud 1 mostró alta inestabilidad.",
+      "explanation": "La investigación modeló tres secciones del talud 2. Sus valores de estabilidad se mantuvieron por encima del umbral usado por los autores.",
+      "quote": "El Talud 2 mantuvo factores de seguridad superiores a 1.25, con un valor mínimo de 1.693.",
       "figure": {
         "value": "1,693",
-        "meaning": "menor nivel de estabilidad calculado"
+        "meaning": "Valor mínimo de estabilidad calculado"
       },
       "kind": "observado",
       "zones": [
@@ -64,35 +64,13 @@
         "cajamarca"
       ],
       "topics": [
-        "tiempo",
-        "riesgos"
+        "riesgos",
+        "tiempo"
       ],
-      "place": "carretera Chota-Samangay",
-      "period": null,
-      "interest": 3
-    },
-    {
-      "message": "En la carretera Chota-Samangay, el pasto vetiver podría elevar cerca de una quinta parte la estabilidad del talud.",
-      "explanation": "La investigación calculó un aumento de la estabilidad al incorporar pasto vetiver. El resultado respalda su uso como medida de estabilización en los taludes evaluados.",
-      "quote": "Además, el uso de pasto vetiver incrementa el FS en aproximadamente 18% esto constituye una medida efectiva de estabilización.",
-      "figure": {
-        "value": "18 %",
-        "meaning": "aumento aproximado de estabilidad"
-      },
-      "kind": "solucion",
-      "zones": [
-        "valles"
-      ],
-      "regions": [
-        "cajamarca"
-      ],
-      "topics": [
-        "riesgos"
-      ],
-      "place": "carretera Chota-Samangay",
-      "period": null,
+      "place": "Quinuamayo, carretera Chota-Samangay",
+      "period": "periodos de retorno de 2, 10 y 50 años",
       "interest": 3
     }
   ],
-  "limits": "La precipitación no es el único factor que determina la estabilidad de los taludes. Los resultados se refieren a los dos puntos evaluados de esta carretera y no permiten generalizar a otros taludes."
+  "limits": "Los resultados se basan en dos taludes y en datos de la estación Chotano Lajas, por lo que no representan todas las lluvias del distrito. El estudio no considera la actividad sísmica ni la intervención humana directa."
 }

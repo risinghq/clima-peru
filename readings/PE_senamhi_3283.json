@@ -28,6 +28,72 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "Las fechas y temperaturas son promedios calculados con series históricas relativamente cortas y estaciones que no siempre estaban bien ubicadas para fines agrícolas. El estudio no permite estimar por sí solo los daños concretos en cada cultivo."
+  "findings": [
+    {
+      "message": "En Puno, las heladas de invierno son más fuertes en las partes altas y más suaves junto al lago Titicaca.",
+      "explanation": "Se compararon las temperaturas mínimas de invierno registradas en estaciones ubicadas a distintas alturas y distancias del lago. La diferencia cambia el peligro de daño por frío para los cultivos.",
+      "quote": "Las heladas invernales más intensas, ocurren a mayores altitudes y las menos intensas en las zonas mas cercanas al lago. Según lo descrito, se aprecia el efecto termo-regulador del lago Titicaca en la manifestación de las heladas.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "lago Titicaca y zonas altas de Puno",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En Puno, la lluvia se concentra entre primavera y otoño, con sus mayores cantidades en enero y febrero.",
+      "explanation": "El estudio usó registros mensuales de lluvia de 20 años para calcular cantidades asociadas a distintas probabilidades. Esto permite distinguir la temporada con mayor disponibilidad de agua para la agricultura.",
+      "quote": "El régimen de precipitación del departamento es de carácter monomodal, en razón de que su estación lluviosa se presenta durante un período del año, que se extiende, en líneas generales, desde mediados de primavera hasta principios del otoño, alcanzando sus mayores magnitudes en los meses de Enero y - Febrero.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "departamento de Puno",
+      "period": "1961–1980",
+      "interest": 3
+    },
+    {
+      "message": "En Puno, la lluvia disminuye hacia el suroeste y presenta las mayores diferencias entre lugares en el noroeste.",
+      "explanation": "Se compararon los promedios y las variaciones mensuales de lluvia en estaciones distribuidas por el departamento. La distribución del agua no es igual entre las distintas zonas de Puno.",
+      "quote": "La precipitación disminuye hacia el SW. Las variaciones espa-ciales mas significativas se localizan en el NW del departamento.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "departamento de Puno",
+      "period": "1961–1980",
+      "interest": 3
+    }
+  ],
+  "limits": "Las fechas e intensidades de las heladas deben tomarse con reservas porque las series fueron relativamente cortas, no coincidían siempre en el tiempo y la ubicación de las estaciones no era ideal. Los resultados de lluvia puntual tienen alcance espacial limitado y el estudio no permite afirmar cambios futuros del clima."
 }

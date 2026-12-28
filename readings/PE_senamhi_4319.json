@@ -20,6 +20,30 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El boletín se refiere a un solo valle y a periodos concretos; no permite generalizar sus resultados a todo el Perú. Las comparaciones entre campañas no separan con claridad el efecto del clima de otros factores agrícolas."
+  "findings": [
+    {
+      "message": "En el valle de Jequetepeque, las siembras cayeron 26,6 % cuando el río demoró en recuperar sus descargas.",
+      "explanation": "El boletín comparó las áreas sembradas hasta abril de 1988 con la campaña anterior y relacionó la caída con el retraso del caudal del río. La menor disponibilidad de agua redujo la superficie que pudo cultivarse.",
+      "quote": "De Agosto a Abril en la presente campaña Agricola, se tienen instaladas en el valle Jequetepeque 22,010 Has., comparado con el área instalada la campaña anterior (1986-1987) se tiene que disminuyó en un 26.6%, por que las descargas del Río Jequetepeque se retrazaron más que lo normal",
+      "figure": {
+        "value": "26,6 %",
+        "meaning": "Caída de la superficie sembrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "valle de Jequetepeque",
+      "period": "agosto de 1987–abril de 1988",
+      "interest": 4
+    }
+  ],
+  "limits": "El boletín evalúa meses y campañas concretas; no permite pronosticar la producción futura. En algunos meses faltan registros meteorológicos, como las horas de sol."
 }

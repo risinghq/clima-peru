@@ -20,6 +20,75 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "Los autores consideran preliminares los promedios porque las series meteorológicas tienen entre 5 y 20 años de registro."
+  "findings": [
+    {
+      "message": "En la subcuenca de los ríos Porcón y Grande, la lluvia se concentra entre diciembre y marzo y escasea de mayo a agosto.",
+      "explanation": "El estudio analizó registros de lluvia de seis pisos altitudinales en la subcuenca. Para agricultores y autoridades, la disponibilidad de agua cambia mucho entre la temporada lluviosa y la seca.",
+      "quote": "Se determinan para la subcuenca del río Porcón y Grande tres períodos : a.- Lluvioso : Diciembre a Marzo (51%) b.- Intermedio : Abril y de Setiembre a Noviembre (37%) c.- Seco : Mayo a agosto (12%",
+      "figure": {
+        "value": "51 %",
+        "meaning": "Lluvia del periodo diciembre-marzo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "subcuenca de los ríos Porcón y Grande",
+      "period": "1987",
+      "interest": 4
+    },
+    {
+      "message": "En la subcuenca de los ríos Porcón y Grande, las temperaturas máximas y medias bajan a medida que aumenta la altitud.",
+      "explanation": "Se compararon temperaturas de estaciones a distintas altitudes. Esto marca condiciones distintas para los cultivos y la vida diaria según la altura.",
+      "quote": "Las temperaturas máximas y medias disminuyen con el incremento de los pisos altitudinales andinos, del piso templado o qheswa, al piso de transición o piso de puna.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "subcuenca de los ríos Porcón y Grande",
+      "period": "1987",
+      "interest": 2
+    },
+    {
+      "message": "En los ríos Porcón y Grande, las crecidas suelen ocurrir de octubre a abril y el caudal baja de mayo a septiembre.",
+      "explanation": "El estudio relacionó los registros de lluvia con el comportamiento de ambos ríos en seis pisos altitudinales. Este cambio estacional define cuándo aumenta o disminuye el agua disponible.",
+      "quote": "La época de avenida se manifiesta en el río Porcón y Grande, a partir del mes de octubre hasta fines de abril, manifestándose un período de estiaje de mayo a setiembre, coincidiendo con el régimen pluviométrico, para los seis pisos altitudinales.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "ríos Porcón y Grande",
+      "period": "1987",
+      "interest": 3
+    }
+  ],
+  "limits": "El propio estudio advierte que sus promedios son preliminares porque las series tienen entre 5 y 20 años. No permite afirmar que estas condiciones representen cambios de largo plazo."
 }

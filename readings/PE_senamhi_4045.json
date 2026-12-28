@@ -20,6 +20,52 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El informe describe condiciones observadas durante 1994 y no permite afirmar que estos cambios se repitan cada año. Tampoco demuestra que el enfriamiento del mar haya causado por sí solo las lluvias o los friajes."
+  "findings": [
+    {
+      "message": "En otoño de 1994, el mar frente a la costa peruana estuvo hasta 3 °C por debajo de lo normal, mientras el Pacífico central se calentó ligeramente.",
+      "explanation": "El informe comparó la temperatura del mar entre abril y junio de 1994 en distintas zonas del Pacífico. La costa peruana mantuvo aguas frías mientras el centro del océano se calentaba.",
+      "quote": "La persistencia de las condiciones anormalmente frías en la costa del Perú y Ecuador, donde se presentaron anomalías hasta de -2,0°C y -3,0°C en la Temperatura Superficial del Mar (TSM), en contraste con lo observado en el Pacífico Ecuatorial Central (Niño 3) y Occidental (Niño 4), donde se observó un ligero incremento de la TSM",
+      "figure": {
+        "value": "−3,0 °C",
+        "meaning": "Mayor enfriamiento del mar costero"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "oceano"
+      ],
+      "place": "costa peruana",
+      "period": "abril-junio de 1994",
+      "interest": 3
+    },
+    {
+      "message": "En Tumbes, la lluvia de enero superó en 512 % lo normal, mientras marzo también fue más lluvioso.",
+      "explanation": "El informe comparó la lluvia mensual con el promedio de cada estación en la costa norte. Tumbes concentró las mayores diferencias, aunque su promedio habitual es bajo.",
+      "quote": "Precipitación.- En cuanto a este parámetro, como es usual, las lluvias se manifestaron en la costa norte, presentando las máximas anomalías en Tumbes 512% y 80% más de su normal en enero y marzo respectivamente.",
+      "figure": {
+        "value": "512 %",
+        "meaning": "Lluvia sobre lo normal en enero"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Tumbes",
+      "period": "enero-marzo de 1994",
+      "interest": 4
+    }
+  ],
+  "limits": "El informe describe condiciones observadas durante el verano y otoño de 1994, pero no permite saber si estos cambios se mantuvieron después ni atribuir impactos concretos en la población o la producción."
 }

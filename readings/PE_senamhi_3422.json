@@ -20,6 +20,53 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "Los autores advierten que los valores absolutos no se pueden trasladar directamente a cualquier lugar: dependen de la altura, la forma del terreno y la cobertura del suelo. La extensión propuesta se refiere principalmente a valles interandinos con condiciones parecidas."
+  "findings": [
+    {
+      "message": "En el valle de Cajamarca, la radiación solar se mantuvo intensa durante todo el año, con poca variación entre meses.",
+      "explanation": "Se midió la radiación solar diaria entre 1973 y 1984 y se compararon sus promedios mensuales. La disponibilidad de sol fue relativamente estable para aprovechar energía solar.",
+      "quote": "La radiación solar es intensa todo el año, a causa de la ubicación geográfica, poco contenido de vapor de agua y falta de contaminación atmosférica; oscilando la radiación global de 425 a 504 langley/día.",
+      "figure": {
+        "value": "504 langley/día",
+        "meaning": "Mayor radiación solar diaria registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "valle de Cajamarca",
+      "period": "1973–1984",
+      "interest": 3
+    },
+    {
+      "message": "En La Victoria, Cajamarca, el viento sopla con más fuerza entre las dos y las cuatro de la tarde.",
+      "explanation": "Los registros horarios de 1973 a 1984 mostraron que el viento aumenta después del mediodía y alcanza su máximo en la tarde. Ese patrón importa para actividades expuestas al viento y para equipos solares.",
+      "quote": "en terrenos de cultivo, donde se registran mayores velocidades entre las 14 y 16 horas, que van de 10.8 a 16.6 Km/hora; con predominancia de la dirección SW",
+      "figure": {
+        "value": "16,6 km/h",
+        "meaning": "Velocidad máxima del viento"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "energia"
+      ],
+      "place": "estación La Victoria",
+      "period": "1973–1984",
+      "interest": 2
+    }
+  ],
+  "limits": "Los valores se midieron principalmente en el valle de Cajamarca; sus autores advierten que cambian según la altura, el relieve y la cobertura del suelo. La extensión a otros lugares se considera indicativa y se limita a valles interandinos parecidos."
 }

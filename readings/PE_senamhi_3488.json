@@ -1,0 +1,76 @@
+{
+  "study": {
+    "id": "PE_senamhi_3488",
+    "title": "VICON : Determinación y vigilancia de la contaminación atmosférica en Lima Metropolitana – N°2",
+    "year": 1992,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3488",
+    "open_url": "https://hdl.handle.net/20.500.12542/3488"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En las avenidas del centro de Lima, el monóxido de carbono rebasó el límite durante las horas de mayor tráfico.",
+      "explanation": "VICON tomó muestras en avenidas céntricas y las comparó con el límite de referencia. El tránsito intenso concentró los valores más altos, sobre todo en las horas punta.",
+      "quote": "Las mediciones efectuadas de partículas en suspensión en las principales avenidas del centro de la ciudad, dan resultados que superan las 35 partes por millón (ppm) durante una hora, de monóxido de carbono y en horas punta de mayor tránsito (08, 13 y 19 hrs.) por encima incluso de las 50 ppm en una hora; sobrepasando el límite máximo permisible de 30 ppm estabiecido porla OMS.",
+      "figure": {
+        "value": "50 ppm",
+        "meaning": "Monóxido de carbono en una hora"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "salud",
+        "ciudades"
+      ],
+      "place": "Centro de Lima",
+      "period": "1992",
+      "interest": 3
+    },
+    {
+      "message": "En Cusco, el humo de incendios amazónicos redujo la visibilidad y dejó sin viajar a unos ocho mil pasajeros.",
+      "explanation": "El análisis revisó datos meteorológicos, imágenes satelitales y reportes de vuelos de agosto y septiembre de 1991. El humo quedó atrapado y afectó los aterrizajes y despegues durante cinco días.",
+      "quote": "El periodo crítico más resaltante, en el caso de 1991, se presentó en el Cusco con cinco días de visibilidad menores a los dos kilómetros, en las horas más importantes para el aterrizaje y el decolaje de aeronaves (6 a.m. a 11 a.m.). Se estima que se dejaron de transportar entre lascompañías Faucett, Aero Perú y Americana de Aviación unos 8,000 pasajeros en la ruta Lima-Cusco-Lima entre el 4 y el 8 de Setiembre de 1991.",
+      "figure": {
+        "value": "8 000 pasajeros",
+        "meaning": "Personas que dejaron de viajar"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "cusco",
+        "huanuco",
+        "san-martin"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Aeródromo del Cusco",
+      "period": "agosto–septiembre de 1991",
+      "interest": 4
+    }
+  ],
+  "limits": "El boletín presenta resultados preliminares y solo mide algunos contaminantes y lugares. Sus datos no permiten atribuir directamente enfermedades a una fuente específica."
+}

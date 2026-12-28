@@ -20,6 +20,26 @@
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "Los valores son estimaciones y no reemplazan mediciones locales. El propio informe advierte que en cuencas menores de 100 km² pueden pesar mucho las condiciones del terreno y que los errores llegaron hasta 30 %."
+  "findings": [
+    {
+      "message": "En la cuenca del Titicaca, el caudal por superficie aumenta con la altura en Coata y disminuye en Ramis, Huancané e Ilave.",
+      "explanation": "El inventario comparó la altura media de las cuencas con el caudal por superficie y distinguió dos comportamientos hidrológicos en la vertiente del Titicaca.",
+      "quote": "La Cuenca del Lago Titicaca posee dos zonas hidrológicas características en función de la altitud media de la cuenca de recepción y el caudal específico; en una de ellas esta relación es creciente - (cuenca río Coata) en la otra es decreciente(cuenca",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": "cuencas de los ríos Coata, Ramis, Huancané e Ilave",
+      "period": "1963–1979",
+      "interest": 3
+    }
+  ],
+  "limits": "Los caudales son estimativos; en cuencas menores de 100 km² deben contrastarse con las condiciones del terreno. La escasez y la duración desigual de los registros impidieron una comparación nacional plenamente consistente."
 }
