@@ -1,0 +1,88 @@
+{
+  "study": {
+    "id": "PE_senamhi_472",
+    "title": "Estudios hidrológicos del SENAMHI: resúmenes ejecutivos 2020",
+    "year": 2020,
+    "kind": "book",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/472",
+    "open_url": "https://hdl.handle.net/20.500.12542/472"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Perú ya tiene caudales mensuales estimados para miles de subcuencas, incluso donde no hay mediciones de ríos.",
+      "explanation": "Los caudales se estimaron para 3 954 subcuencas, incluidas algunas sin mediciones. Esta información puede ayudar a vigilar sequías y conocer el agua disponible en esas cuencas.",
+      "quote": "En este trabajo se generó satisfactoriamente una base de datos de caudales mensuales a escala de 3954 subcuencas a nivel nacional, aplicando un esquema de regionalización de parámetros del modelo hidrológico GR2M.",
+      "figure": {
+        "value": "3 954 subcuencas",
+        "meaning": "subcuencas con caudales mensuales"
+      },
+      "kind": "solucion",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "1981–2016",
+      "interest": 3
+    },
+    {
+      "message": "En la quebrada Pedregal de Chosica, una lluvia extrema podría afectar a parte de la población que vive en la zona de depósito de sedimentos.",
+      "explanation": "El equipo hizo trabajo de campo y simuló cómo correrían el agua y los sedimentos durante una lluvia extrema. El resultado advierte un posible impacto sobre la zona habitada de la quebrada.",
+      "quote": "Los resultados sugieren que de ocurrir un evento extremo (PR 100 años) se afectaría parte de la población asentada en el abanico aluvial, debido a la alteración de las condiciones naturales de la zona de estudio.",
+      "figure": {
+        "value": "100 años",
+        "meaning": "periodo de retorno del evento"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "quebrada Pedregal, Chosica",
+      "period": "evento de 100 años",
+      "interest": 3
+    },
+    {
+      "message": "En la selva peruana, las lluvias alcanzaron duraciones menores que en los Andes, pero fueron más intensas.",
+      "explanation": "Se analizaron registros de lluvia por hora en estaciones de todo el país. El contraste importa para anticipar crecidas rápidas y diseñar obras que soporten lluvias fuertes.",
+      "quote": "Se observa que las regiones de los Andes han alcanzado mayores duraciones que la Selva, pero esta presenta intensidades superiores con respecto a las regiones de los Andes.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": null,
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "Las simulaciones no permiten saber con exactitud qué personas serían afectadas ni reemplazan las mediciones locales. El sistema de alertas usa solo la lluvia antecedente y la susceptibilidad del terreno, por lo que no considera todos los factores que pueden activar un huaico."
+}

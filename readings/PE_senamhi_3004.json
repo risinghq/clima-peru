@@ -1,0 +1,102 @@
+{
+  "study": {
+    "id": "PE_senamhi_3004",
+    "title": "Determination of atmospheric aerosol components in an urban area to evaluate the air quality and identify the sources of contamination",
+    "year": 2023,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Patricia Bedregal",
+        "institutions": []
+      },
+      {
+        "name": "Marco Ubillus",
+        "institutions": []
+      },
+      {
+        "name": "Cynthia Cáceres-Rivero",
+        "institutions": []
+      },
+      {
+        "name": "Paula Olivera",
+        "institutions": []
+      },
+      {
+        "name": "Roy Antonio Garay Saravia",
+        "institutions": []
+      },
+      {
+        "name": "Jhojan Pool Rojas Quincho",
+        "institutions": []
+      },
+      {
+        "name": "Rafael Zafra",
+        "institutions": []
+      },
+      {
+        "name": "Franceso Renato Urdanivia Lermo",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3004",
+    "open_url": "https://hdl.handle.net/20.500.12542/3004"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Carabayllo, las partículas finas promediaron más del doble del límite mundial y bajaron 66% al final de la medición.",
+      "explanation": "Midieron partículas finas durante diez meses, entre abril de 2019 y marzo de 2020. Aunque bajaron hacia el verano, el aire siguió siendo insalubre según el límite mundial.",
+      "quote": "Since the beginning of the monitoring, the mass concentration of PM2.5 decreased by 66% by the end of the campaign, as shown in the mean results for each season. It can be said that the WHO target value according to the 2021 guidelines was not accomplished, which would mean a non healthy air quality during the time of the monitoring.",
+      "figure": {
+        "value": "66 %",
+        "meaning": "Bajada de partículas finas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "salud",
+        "ciudades"
+      ],
+      "place": "Carabayllo",
+      "period": "abril de 2019–marzo de 2020",
+      "interest": 3
+    },
+    {
+      "message": "En Carabayllo, los gases de escape aportaron casi un tercio de las partículas atribuidas a cinco fuentes, seguidos por la industria metalúrgica.",
+      "explanation": "Analizaron la composición de las partículas y separaron cinco fuentes de contaminación. El resultado señala al tránsito y a las actividades industriales como los mayores aportes identificados.",
+      "quote": "It was identified five sources that contributes to high percentage of species in the atmosphere: vehicle exhaust 32%, metallurgical industry 22%, sea salt 18%, industrial activity 18%, and dust and no-exhaust emissions 10%.",
+      "figure": {
+        "value": "32 %",
+        "meaning": "Aporte de los vehículos"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "salud",
+        "ciudades",
+        "energia"
+      ],
+      "place": "Carabayllo",
+      "period": "2019–2020",
+      "interest": 4
+    }
+  ],
+  "limits": "La medición se hizo en un solo punto de Carabayllo y durante diez meses, por lo que no permite describir todo Lima ni todo el año. Las fuentes fueron estimadas con un modelo y no prueban por sí solas cuánto aporta cada fábrica o vehículo individual."
+}

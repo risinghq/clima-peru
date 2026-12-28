@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "PE_senamhi_449",
+    "title": "Estudio de determinación de umbrales de temperatura y precipitación pluvial para las cuencas de los ríos Coata e Ilave-región Puno",
+    "year": 2013,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Renny Díaz Aguilar",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/449",
+    "open_url": "https://hdl.handle.net/20.500.12542/449"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la estación de Puno, entre las cuencas del Coata y el Ilave, las lluvias extraordinarias alcanzaron hasta 78 milímetros al día.",
+      "explanation": "Se calcularon umbrales de lluvia diaria con datos de estaciones de ambas cuencas. Ese valor es el extremo superior de las lluvias extraordinarias en la estación de Puno y sirve para reconocer lluvias inusualmente intensas.",
+      "quote": "Las precipitaciones extraordinarias oscilan entre los 35 mm/día a 78 mm/día. La estación de Puno ubicado en la zona de intercuenca presenta los índices más extremos con precipitaciones extraordinarias de hasta 78 mm/día.",
+      "figure": {
+        "value": "78 mm/día",
+        "meaning": "Lluvia extraordinaria máxima"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuencas de los ríos Coata e Ilave",
+      "period": "1964–2012",
+      "interest": 3
+    },
+    {
+      "message": "En Lampa, estación referencial de la cuenca del Coata, las lluvias superaron los 10 milímetros durante 70 días al año.",
+      "explanation": "Se contaron los días de cada año que superaron los umbrales de lluvia en las estaciones estudiadas. Lampa fue el punto con más días de lluvia intensa, una señal útil para vigilar desbordes y daños.",
+      "quote": "La estación meteorológica de Lampa, referencial a la del río Coata, presenta mayor frecuencia e intensidad de precipitaciones con registros superiores a 20 mm y 10 mm en 28 y 70 días por año",
+      "figure": {
+        "value": "70 días/año",
+        "meaning": "Días con lluvia de al menos 10 milímetros"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "estación Lampa, cuenca del río Coata",
+      "period": "1964–2012",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio identifica umbrales, pero no analiza si las lluvias o temperaturas cambiaron con el tiempo. Sus resultados dependen de las estaciones disponibles y no representan con igual detalle las zonas altas de la cuenca del Ilave."
+}

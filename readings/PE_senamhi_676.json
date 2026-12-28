@@ -1,0 +1,94 @@
+{
+  "study": {
+    "id": "PE_senamhi_676",
+    "title": "Tendhis : tendencias históricas de precipitación y temperatura, guía técnica",
+    "year": 2020,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/676",
+    "open_url": "https://hdl.handle.net/20.500.12542/676"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Acomayo, Cusco, la lluvia anual mostró una tendencia a bajar 22,68 milímetros por década entre 1965 y 2018.",
+      "explanation": "Se analizaron los acumulados anuales de lluvia registrados en la estación de Acomayo durante ese periodo. Esto señala una posible menor disponibilidad de agua, aunque el rango calculado incluye valores cercanos a cero y un ligero aumento.",
+      "quote": "El valor de la tendencia es de -22.68 mm/década nos indica que existe evidencia del decrecimiento de los acumulados de precipitación total anual a lo largo del periodo comprendido entre 1965 al 2018.",
+      "figure": {
+        "value": "-22,68 mm por década",
+        "meaning": "Cambio anual de la lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "estación de Acomayo",
+      "period": "1965–2018",
+      "interest": 3
+    },
+    {
+      "message": "En Pampa Blanca, Arequipa, las noches se calentaron 0,12 °C por década entre 1966 y 2018.",
+      "explanation": "Se revisó la temperatura mínima media anual registrada en la estación durante ese periodo. El aumento sostenido puede cambiar las condiciones que enfrentan cultivos y personas durante la noche.",
+      "quote": "La tendencia es de +0.12°C/década indica que existe evidencia de un aumento progresivo de la temperatura mínima media anual a lo largo del periodo comprendido entre 1966 al 2018.",
+      "figure": {
+        "value": "+0,12 °C por década",
+        "meaning": "Aumento de la temperatura mínima"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "estación Pampa Blanca",
+      "period": "1966–2018",
+      "interest": 3
+    },
+    {
+      "message": "En Arapa, Puno, la temperatura máxima subió 0,5 °C por década entre 1989 y 2018, pero no puede atribuirse directamente al cambio climático.",
+      "explanation": "Se calculó la tendencia de la temperatura máxima media anual para ese periodo y se comparó con la variabilidad de los años observados. El resultado advierte que un periodo corto puede exagerar o distorsionar la señal de largo plazo.",
+      "quote": "La tendencia en dicho periodo es de +0.5°C/década; sin embargo, no es posible afirmar con seguridad que dicho calentamiento esté atribuido directamente al cambio climático, dado que en este periodo se cuentan con valores más altos de temperaturas asociadas principalmente a la variabilidad interanual;",
+      "figure": {
+        "value": "+0,5 °C por década",
+        "meaning": "Calentamiento de la temperatura máxima"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "estación Arapa",
+      "period": "1989–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "Estos resultados describen tendencias en estaciones concretas y no permiten generalizarlas automáticamente a todo el país. Los autores advierten que las tendencias, sobre todo en periodos cortos, pueden deberse a la variabilidad natural y no necesariamente al cambio climático."
+}

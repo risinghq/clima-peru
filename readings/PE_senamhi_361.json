@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "PE_senamhi_361",
+    "title": "Posible influencia de la estacionalidad y las variables atmosféricas en el COVID-19",
+    "year": 2020,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/361",
+    "open_url": "https://hdl.handle.net/20.500.12542/361"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Si el brote no se frena, el clima podría adelantar el pico en Perú y elevar las infecciones desde casi el doble hasta el triple.",
+      "explanation": "El informe simuló escenarios para Perú con y sin cambios estacionales en la transmisión. La autoridad debe tomarlo como una señal de riesgo, no como una predicción exacta.",
+      "quote": "En un escenario en que no se suprima el brote, algunas simulaciones preliminares indican que un potencial efecto estacional podría adelantar hasta en 6-7 meses el pico de infecciones que de otra manera se esperaría a finales del año 2020 o inicios del 2021, así como aumentar fuertemente el total de infecciones de COVID-19 en el Perú, sin descartar aumentos que van desde un 70% más hasta triplicar las infecciones.",
+      "figure": {
+        "value": "70 %",
+        "meaning": "aumento mínimo simulado de infecciones"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "tiempo",
+        "salud"
+      ],
+      "place": "Perú",
+      "period": "2020–2021",
+      "interest": 4
+    },
+    {
+      "message": "Aun con el brote controlado, el invierno podría provocar en Perú un segundo pico de infecciones mucho mayor.",
+      "explanation": "El modelo simuló un brote que primero baja y luego incorpora un posible efecto estacional. Esto advierte que controlar el primer aumento no eliminaría el riesgo de otro repunte.",
+      "quote": "En un escenario en que se contenga el brote y las infecciones presenten próximamente un pico para luego decrecer, algunas simulaciones preliminares indican que el efecto estacional podría incrementar el número de reproducción hasta exceder uno y producir un segundo pico de infecciones sustancialmente mayor al primero.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "tiempo",
+        "salud"
+      ],
+      "place": "Perú",
+      "period": "2020",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, el frío y la sequedad podrían asociarse con una mayor transmisión del COVID-19 durante el invierno.",
+      "explanation": "El informe revisó estudios recientes sobre clima y transmisión, y halló evidencia preliminar consistente con otros virus respiratorios. La relación seguía siendo incierta y podía cambiar con nuevos datos.",
+      "quote": "La revisión crítica indica que si bien es aún incierto que el COVID-19 presente estacionalidad, hay evidencia preliminar de que condiciones climáticas frías y/o secas se asocian a mayor transmisividad, o sea el potencial de crecimiento del brote, las cuales se darían en los próximos meses en el Perú a medida que entremos al invierno.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "salud"
+      ],
+      "place": "Perú",
+      "period": "2020",
+      "interest": 3
+    }
+  ],
+  "limits": "Las simulaciones no son proyecciones y sus cifras son referenciales. El modelo usó datos epidemiológicos limitados y no representó bien las diferencias entre regiones del país."
+}

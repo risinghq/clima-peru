@@ -1,0 +1,75 @@
+{
+  "study": {
+    "id": "PE_senamhi_2139",
+    "title": "Balance hídrico superficial del río Marañón",
+    "year": 2012,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2139",
+    "open_url": "https://hdl.handle.net/20.500.12542/2139"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En el Alto Marañón, el balance hídrico muestra déficit de junio a setiembre, aunque termina el año con sobrante.",
+      "explanation": "El estudio comparó la lluvia y la pérdida de agua en la parte alta de la cuenca. La escasez estacional puede complicar el abastecimiento durante la época seca.",
+      "quote": "Parte de la cuenca que comprende la zona de montaña, presenta dos períodos, uno que ocurre entre Octubre – Mayo, donde el superávit promedio mensual es de 36,1 mm/mes y el otro deficitario que ocurre entre junio – setiembre de cada año, con un déficit promedio mensual es de -15,5 mm/mes.",
+      "figure": {
+        "value": "-15,5 mm/mes",
+        "meaning": "déficit mensual medio en época seca"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "ancash",
+        "cajamarca",
+        "la-libertad"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del Alto Marañón",
+      "period": "1969–2010",
+      "interest": 4
+    },
+    {
+      "message": "Hasta Borja, se estima que el lado peruano genera menos de la mitad del agua que escurre por la cuenca del Marañón.",
+      "explanation": "El estudio comparó el balance calculado en territorio peruano con el caudal registrado en Borja. El resultado indica que una parte importante del agua llegaría desde el lado ecuatoriano.",
+      "quote": "Hasta el punto de control (Borja) la cuenca resulta con un superávit anual de 768,9 mm; es decir, en la parte peruana se genera el 43% del escurrimiento de la cuenca hasta este control hidrométrico y 57% restante se generaría en el lado Ecuatoriano.",
+      "figure": {
+        "value": "43 %",
+        "meaning": "escurrimiento generado en Perú"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "agua",
+        "sociedad"
+      ],
+      "place": "punto de control hidrométrico de Borja",
+      "period": "1969–2010",
+      "interest": 3
+    }
+  ],
+  "limits": "El balance considera solo aguas superficiales y no incluye aguas subterráneas. Tampoco incorpora los efectos de El Niño, La Niña ni del cambio climático."
+}

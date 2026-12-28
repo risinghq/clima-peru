@@ -1,0 +1,45 @@
+{
+  "study": {
+    "id": "PE_senamhi_270",
+    "title": "Evaluación de predictores para el pronóstico climático",
+    "year": 2017,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Christian Barreto Schuler",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/270",
+    "open_url": "https://hdl.handle.net/20.500.12542/270"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "El Pacífico tropical fue la señal más útil para anticipar las lluvias de verano en el Perú.",
+      "explanation": "Se evaluaron predictores del Pacífico tropical frente a lluvias observadas en nueve regiones del país. Esa zona oceánica dio los mejores resultados en conjunto, aunque la señal no fue igual de fuerte en todas partes.",
+      "quote": "Cabe señalar que, a pesar de los bajos valores de PC obtenidos, y considerando los scores de 2AFC, los experimentos con mejor performance (independientemente de los modelos y/o de los datos observados empleados) fueron los asociados a la dinámica del Pacifico tropical, posicionando a esta área como una de las más influentes en las precipitaciones de verano sobre el país.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua",
+        "oceano"
+      ],
+      "place": "Pacífico tropical",
+      "period": "1982–2010",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis solo cubre las lluvias de verano y el periodo 1982–2010; no permite afirmar cómo funcionarán los pronósticos en otras estaciones o para la temperatura. Los autores también piden validar los patrones físicos y comparar los resultados con estaciones de medición."
+}

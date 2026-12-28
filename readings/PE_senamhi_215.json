@@ -1,0 +1,128 @@
+{
+  "study": {
+    "id": "PE_senamhi_215",
+    "title": "Evaluación de los modelos CMIP5 del IPCC en el Perú : proyecciones al año 2030 en la región Ancash, reporte ejecutivo",
+    "year": 2013,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Delia Acuña",
+        "institutions": []
+      },
+      {
+        "name": "Grinia Avalos",
+        "institutions": []
+      },
+      {
+        "name": "Félix Cubas Saucedo",
+        "institutions": []
+      },
+      {
+        "name": "Alan Llacza Rodríguez",
+        "institutions": []
+      },
+      {
+        "name": "Christian Barreto Schuler",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/215",
+    "open_url": "https://hdl.handle.net/20.500.12542/215"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Recuay y Chiquián, las temperaturas máximas aumentaron desde 1965, con mayor fuerza en Chiquián.",
+      "explanation": "SENAMHI revisó mediciones meteorológicas de 1965 a 2012 en ambas localidades. El cambio fue más marcado en Chiquián.",
+      "quote": "Los datos medidos desde instrumental meteorológico desde 1965 a la fecha evidencian una señal clara del incremento de las temperaturas máximas en Recuay de 0.4 °C/década y en Chiquian a razón de 1 °C/década.",
+      "figure": {
+        "value": "1 °C por década",
+        "meaning": "Aumento de la temperatura máxima"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Recuay y Chiquián",
+      "period": "1965–2012",
+      "interest": 3
+    },
+    {
+      "message": "En Recuay aumentaron los días muy lluviosos y extremadamente lluviosos, en una zona con riesgo potencial de inundaciones y huaicos.",
+      "explanation": "El estudio analizó indicadores de lluvias extremas en registros meteorológicos de la región. Recuay aparece como una localidad con riesgo potencial de estos eventos.",
+      "quote": "Los días muy lluviosos y los días extremamente lluviosos muestran incrementos significativos en Recuay, siendo una localidad de riesgo potencial a eventos hidrometeorológicos.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Recuay",
+      "period": "1965–2012",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2030, Áncash podría calentarse hasta 1,8 °C con respecto al clima actual.",
+      "explanation": "Cuatro modelos climáticos proyectaron cambios para 2016–2045 bajo un escenario de emisiones altas.",
+      "quote": "hay un claro patrón de calentamiento a futuro en la Región Ancash hasta en 1,8 °C relativo al clima actual",
+      "figure": {
+        "value": "1,8 °C",
+        "meaning": "Aumento máximo de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Región Ancash",
+      "period": "2016–2045, centrado en 2030",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2030, las lluvias anuales en el centro, norte y costa de Áncash podrían aumentar menos de 10 %, dentro de su variación habitual.",
+      "explanation": "Los modelos compararon el periodo 2016–2045 con la lluvia de 1971–2000. El aumento proyectado quedó dentro del rango de variación normal observado.",
+      "quote": "Según el escenario pesimista de emisiones de gases de efecto invernadero RCP8.5, la precipitación anual tendería aumentar al 2030 en cantidades menores al 10% en zona central, norte y costa de la Región Ancash.",
+      "figure": {
+        "value": "menos de 10 %",
+        "meaning": "Aumento proyectado de lluvia anual"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Región Ancash",
+      "period": "2016–2045, centrado en 2030",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones son una primera aproximación: no se aplicaron técnicas de reducción de escala y los modelos representan de forma limitada el relieve local. La lluvia futura es más incierta que la temperatura, por lo que estos resultados no permiten estimar cambios precisos para cada localidad."
+}

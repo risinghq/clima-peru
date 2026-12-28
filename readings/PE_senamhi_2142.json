@@ -1,0 +1,52 @@
+{
+  "study": {
+    "id": "PE_senamhi_2142",
+    "title": "Índices climáticos como predictor del caudal en la costa norte el Perú",
+    "year": 2012,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2142",
+    "open_url": "https://hdl.handle.net/20.500.12542/2142"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la costa norte, el mar y la presión del aire pueden avisar con meses de anticipación cómo vendrá el caudal de los ríos.",
+      "explanation": "Compararon caudales mensuales de seis ríos con registros del océano y la atmósfera entre 1970 y 2011. Esto puede ayudar a anticipar cambios en la disponibilidad de agua para las zonas bajas.",
+      "quote": "De todas las variables climáticas consideradas en este estudio, las que han tenido mayor importancia en el pronóstico del caudal han sido la temperatura del mar en la región niño12 con desfase de un mes (lag-1) y la presión al nivel medio del mar con desfase de 8 y 7 meses (lag-8 y lag-7).",
+      "figure": {
+        "value": "8 meses",
+        "meaning": "anticipación asociada a la presión del aire"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque",
+        "la-libertad"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "cuencas de los ríos de la costa norte",
+      "period": "1970–2011",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no demuestra que estas variables causen los cambios del caudal. Sus autores recomiendan validar las ecuaciones mes a mes y ampliar el análisis a la costa central y sur."
+}

@@ -1,0 +1,84 @@
+{
+  "study": {
+    "id": "PE_senamhi_3258",
+    "title": "Análisis de tendencias de precipitación y temperatura considerando los movimientos en masa en el departamento de Lima",
+    "year": 2024,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Luis Alberto Metzger Terrazas",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3258",
+    "open_url": "https://hdl.handle.net/20.500.12542/3258"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En las zonas bajas de las cuencas estudiadas en Lima subieron las temperaturas mínimas y los días calurosos, salvo estos últimos en Donoso.",
+      "explanation": "Se analizaron datos de temperatura de cuatro cuencas entre 1970 y 2019. El cambio se repite en las zonas bajas, salvo en Donoso, donde disminuyeron los días calurosos.",
+      "quote": "El análisis de tendencias con el software RClimdex para la variable temperatura es contundente, en la parte baja de todas las cuencas evaluadas, se puede observar un incremento en la temperatura mínima (TNN) y en la temperatura máxima (SU25), salvo en la estación Donoso que muestra un descenso en la temperatura máxima.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": null,
+      "period": "1970–2019",
+      "interest": 3
+    },
+    {
+      "message": "En Chosica aumentaron las lluvias intensas y los días muy húmedos, y ocurrieron varios huaicos.",
+      "explanation": "Se compararon registros de lluvia con los huaicos reportados cerca de Chosica y otras estaciones entre 2003 y 2018. La coincidencia señala una mayor alerta para esa zona, pero no demuestra por sí sola una causa única.",
+      "quote": "En cuanto a la relación entre el cambio de las variables temperatura y precipitación y el incremento de los huaicos en el departamento de Lima, se puede asegurar que en el caso de la cuenca media del Rímac, a partir de los resultados obtenidos con RClimdex, los 3 indicadores climáticos de precipitación presentaron incremento",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos"
+      ],
+      "place": "cuenca media del río Rímac",
+      "period": "1970–2019",
+      "interest": 4
+    },
+    {
+      "message": "En las zonas bajas de las cuencas estudiadas en Lima disminuyeron las lluvias intensas y los días muy húmedos; la lluvia anual habría subido solo en dos estaciones.",
+      "explanation": "El estudio comparó varios indicadores de lluvia en las cuatro cuencas entre 1970 y 2019. El resultado muestra cambios distintos según el lugar, por lo que no se puede hablar de una sola tendencia para toda Lima.",
+      "quote": "El análisis de tendencias con el software RClimdex para la variable precipitación en la parte baja de las cuencas evaluadas, en general se puede observar que el comportamiento de la precipitación disminuye en todas las cuencas para los indicadores de precipitación intensa y días muy húmedos, la precipitación total anual solo se habría incrementado en las estaciones Lomas de Lachay y Von Humboldt.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": null,
+      "period": "1970–2019",
+      "interest": 3
+    }
+  ],
+  "limits": "La relación entre lluvia y huaicos solo pudo revisarse para 2003–2018 y con reportes cercanos a tres estaciones. La falta de datos de temperatura y los vacíos en varias estaciones limitan las conclusiones para las partes media y alta."
+}

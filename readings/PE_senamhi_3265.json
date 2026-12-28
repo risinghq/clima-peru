@@ -1,0 +1,76 @@
+{
+  "study": {
+    "id": "PE_senamhi_3265",
+    "title": "Estudio de vulnerabilidad climática de los recursos hídricos en las cuencas de los ríos Chillón, Rímac, Lurín y parte alta del Mantaro – Informe técnico N°10: propuesta de medidas de adaptación",
+    "year": 2016,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      },
+      {
+        "name": "Servicio de Agua Potable y Alcantarillado de Lima",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3265",
+    "open_url": "https://hdl.handle.net/20.500.12542/3265"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En el Rímac, usar toda la historia de caudales máximos eleva hasta 39 % las estimaciones de crecidas frente a usar registros más recientes.",
+      "explanation": "El informe comparó los caudales máximos registrados entre 1920–2014 con los de 1956–2014. Esto puede encarecer o sobredimensionar las obras contra inundaciones.",
+      "quote": "los caudales máximos presenta sobrestimaciones de 26% hasta 39% para tiempos de retorno de 5 y 1000 años, con respecto a los caudales máximos del período 1956-2014, respectivamente",
+      "figure": {
+        "value": "39 %",
+        "meaning": "sobrestimación máxima de crecidas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Rímac",
+      "period": "1920–2014",
+      "interest": 3
+    },
+    {
+      "message": "En el río Rímac, los caudales máximos podrían seguir bajando durante las próximas décadas.",
+      "explanation": "El informe ajustó los caudales máximos de ventanas de 20 años y proyectó su comportamiento hasta 2050. La baja prevista cambiaría la referencia usada para diseñar obras frente a crecidas.",
+      "quote": "Según estos resultados obtenidos se verifica una tendencia decreciente de los caudales máximos del río Rímac para el horizonte proyectado 2020 - 2050.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "cuenca del río Rímac",
+      "period": "2020–2050",
+      "interest": 3
+    }
+  ],
+  "limits": "El informe atribuye la caída observada a las obras de regulación y trasvase y a un clima de menor aporte pluviométrico, pero no separa cuánto corresponde a cada causa. La proyección no permite saber cómo cambiará cada crecida concreta."
+}

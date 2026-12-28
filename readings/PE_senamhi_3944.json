@@ -1,0 +1,125 @@
+{
+  "study": {
+    "id": "PE_senamhi_3944",
+    "title": "Análisis y caracterización de la sequía hidrológica en la vertiente del Lago Titicaca durante el año hidrológico 2023 - 2024",
+    "year": 2025,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Alexis Renato Collado Tello",
+        "institutions": []
+      },
+      {
+        "name": "Oscar Gustavo Felipe Obando",
+        "institutions": []
+      },
+      {
+        "name": "Waldo Sven Lavado Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3944",
+    "open_url": "https://hdl.handle.net/20.500.12542/3944"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "El Lago Titicaca alcanzó sus niveles más bajos registrados desde 1981 durante el año hidrológico 2023-2024.",
+      "explanation": "Se revisaron los niveles medidos en la estación Muelle Enafer y se compararon con registros históricos. La falta de agua fue excepcional para el lago y su manejo hídrico.",
+      "quote": "El análisis de los niveles observados durante el año hidrológico de interés revela que los niveles alcanzados correspondes a mínimos históricos registrados en la estación desde 1981.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Lago Titicaca",
+      "period": "2023-2024",
+      "interest": 4
+    },
+    {
+      "message": "En 2023, el Lago Titicaca quedó con unos 7 490 kilómetros cuadrados, su menor superficie entre 2021 y 2024.",
+      "explanation": "Se compararon imágenes de radar del lago tomadas entre 2021 y 2024. La reducción del espejo de agua muestra que la sequía se agravó en 2023.",
+      "quote": "destacando el año 2023 como el de menor extensión registrada (~ 7 490 km²).",
+      "figure": {
+        "value": "7 490 km²",
+        "meaning": "superficie mínima registrada del lago"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Lago Titicaca",
+      "period": "2023",
+      "interest": 4
+    },
+    {
+      "message": "En la vertiente del Titicaca, las lluvias quedaron por debajo de lo habitual en 2022 y 2023, sobre todo durante la época seca.",
+      "explanation": "Se compararon las lluvias de ambos años hidrológicos con la mediana histórica en las cuencas de la vertiente. El déficit fue persistente y apunta a una menor disponibilidad de agua.",
+      "quote": "En el ámbito de la vertiente del Titicaca, para los años hidrológicos 2022 y 2023 se ha identificado un déficit de precipitación en el régimen, con acumulados por debajo de la mediana histórica.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "vertiente peruana del Lago Titicaca",
+      "period": "2022-2023",
+      "interest": 3
+    },
+    {
+      "message": "En la vertiente del Titicaca, la sequía en los ríos se asoció con la falta de lluvia hasta 12 meses antes.",
+      "explanation": "Se compararon los periodos secos de lluvia con los cambios posteriores en los caudales de los ríos. La relación apareció generalmente con un desfase de 0 a 2 meses, aunque en algunos casos llegó a 12 meses.",
+      "quote": "La correlación de Spearman entre el índice SPI (sequía meteorológica) y el índice SSI (sequía hidrológica) muestra respuestas hidrológicas rápidas en un rango de 0-2 meses, con casos que se extienden hasta 12 meses.",
+      "figure": {
+        "value": "0–2 meses",
+        "meaning": "respuesta rápida de los ríos"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "vertiente peruana del Lago Titicaca",
+      "period": "2023-2024",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio identifica asociaciones entre la lluvia, el océano y la sequía, pero no demuestra que un solo fenómeno haya causado todo el déficit. Parte de las series de caudal fue completada con datos simulados."
+}

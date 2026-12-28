@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "PE_senamhi_2872",
+    "title": "Comportamiento de las heladas y friajes a nivel nacional, periodo enero - abril 2023. Informe Técnico Nº25-2023/SENAMHI-DMA-SPC",
+    "year": 2023,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2872",
+    "open_url": "https://hdl.handle.net/20.500.12542/2872"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Las heladas fueron más frecuentes por encima de 4 000 metros en Arequipa, Tacna y Puno.",
+      "explanation": "El informe contó los días con heladas entre enero y abril de 2023. Allí se concentró la mayor frecuencia, por lo que esas zonas enfrentaron más noches bajo cero.",
+      "quote": "En lo que va del 2023, la región andina registró heladas meteorológicas en zonas por encima de los 4000 m s. n. m., siendo más frecuentes en los departamentos de Arequipa, Tacna y Puno;",
+      "figure": {
+        "value": "4000 m",
+        "meaning": "Altitud donde se concentraron las heladas"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "arequipa",
+        "tacna",
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Andes por encima de 4 000 metros",
+      "period": "enero–abril 2023",
+      "interest": 3
+    },
+    {
+      "message": "En Mazo Cruz, Puno, las heladas de abril alcanzaron los 14 grados bajo cero.",
+      "explanation": "Las estaciones meteorológicas registraron las temperaturas mínimas más bajas entre enero y abril. En Mazo Cruz se llegó a 14 grados bajo cero, una señal de alto riesgo para personas y animales en esa zona.",
+      "quote": "con valores de hasta -14°C en la estación Mazo Cruz (Puno).",
+      "figure": {
+        "value": "-14 °C",
+        "meaning": "Temperatura mínima registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "estación Mazo Cruz",
+      "period": "enero–abril 2023",
+      "interest": 3
+    },
+    {
+      "message": "Entre enero y abril, tres friajes golpearon sobre todo la selva sur y bajaron bruscamente sus temperaturas.",
+      "explanation": "El informe identificó tres ingresos de aire frío en la Amazonía durante ese periodo. Sus descensos repentinos afectaron tanto las temperaturas máximas como las mínimas, especialmente en la selva sur.",
+      "quote": "En lo que va del 2023, en la región amazónica en total se presentaron 03 friajes; los cuales modularon los descensos de temperaturas del aire principalmente en la selva sur, donde se vieron afectadas las temperaturas máximas y mínimas con descensos abruptos.",
+      "figure": {
+        "value": "03 friajes",
+        "meaning": "Friajes registrados en la Amazonía"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "selva sur",
+      "period": "enero–abril 2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El informe registra temperaturas en estaciones, pero no mide daños concretos en la salud, la agricultura o la ganadería. La Amazonía tiene menos puntos de observación, por lo que algunos cambios locales pueden no estar representados."
+}

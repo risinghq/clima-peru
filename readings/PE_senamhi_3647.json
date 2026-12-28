@@ -1,0 +1,94 @@
+{
+  "study": {
+    "id": "PE_senamhi_3647",
+    "title": "Uso de datos climáticos para la investigación científica",
+    "year": 2024,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Jorge Llamocca",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3647",
+    "open_url": "https://hdl.handle.net/20.500.12542/3647"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Hacia 2050, la lluvia podría aumentar en la costa norte y bajar en la Amazonía si las emisiones siguen altas.",
+      "explanation": "Se proyectaron cambios de lluvia para 2050 con un escenario de emisiones altas y resolución de 5 kilómetros. Esto sugiere contrastes regionales que pueden afectar el agua disponible.",
+      "quote": "Incremento de la precipitación en la zona norte costera y la ladera oriental sur de los Andes\n• Reducción de la precipitación en la zona amazónica y ladera occidental sur de los Andes",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "selva-alta",
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": null,
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2050, los periodos secos podrían crecer hasta 15% en los Andes y la Amazonía si las emisiones siguen altas.",
+      "explanation": "El análisis proyectó cambios en la duración de periodos secos para 2050 bajo un escenario de emisiones altas. Esto señala una posible mayor presión sobre el agua en esas zonas.",
+      "quote": "Incremento hasta en un 15% promedio de los días secos consecutivos en los Andes y Amazonia.",
+      "figure": {
+        "value": "15 %",
+        "meaning": "Aumento promedio de días secos consecutivos"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2050, los días cálidos podrían aumentar entre 40% y 60% en la costa y los Andes si las emisiones siguen altas.",
+      "explanation": "El estudio proyectó la frecuencia de días cálidos para 2050 con un escenario de emisiones altas. El cambio alcanzaría tanto zonas costeras como andinas.",
+      "quote": "Incremento de los días cálidos en la Costa y Andes entre 40% – 60%.",
+      "figure": {
+        "value": "40–60 %",
+        "meaning": "Aumento de días cálidos"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "salud",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "hacia 2050",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones dependen del escenario de emisiones y no indican por sí solas cuándo ocurrirá cada cambio. El texto no precisa resultados por departamento."
+}

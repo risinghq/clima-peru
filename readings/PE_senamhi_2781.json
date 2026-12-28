@@ -1,0 +1,45 @@
+{
+  "study": {
+    "id": "PE_senamhi_2781",
+    "title": "Conjunto de datos de precipitación grillada diaria de alta resolución para la vertiente del pacifico en Perú mediante una interpolación especial Random Forest, estudio final",
+    "year": 2022,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Carlos Millán Arancibia",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2781",
+    "open_url": "https://hdl.handle.net/20.500.12542/2781"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la vertiente peruana del Pacífico, la nueva estimación calcula más lluvia en el norte y algo menos en el extremo sur.",
+      "explanation": "Compararon los promedios anuales de lluvia de ambos productos entre 2014 y 2020 en cinco regiones del Pacífico. Las diferencias importan al estimar agua disponible y posibles crecidas en cada zona.",
+      "quote": "PISCOpd_PacRF son mayores en el Pacífico norte Jequetepeque-Zarummilla y Huarmey-Chicama, y hay una leve similitud para el Pacífico central (Cañete-Fortaleza) y bajo sur (Cháparra-Chincha), mientras que en el Pacífico Sur (Caplina-Ocoña) se observa que PISCOpd_Op supera levemente las intensidades de PISCOpd_PacRF.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "vertiente del Pacífico peruano",
+      "period": "2014–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados se basan en el periodo 2014–2020 y no permiten saber si el producto mantendrá el mismo desempeño en otros años. La validación solo cubrió la vertiente del Pacífico, no todo el Perú."
+}

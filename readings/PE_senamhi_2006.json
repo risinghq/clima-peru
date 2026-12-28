@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "PE_senamhi_2006",
+    "title": "A Novel High-Resolution Gridded Precipitation Dataset for Peruvian and Ecuadorian Watersheds: Development and Hydrological Evaluation",
+    "year": 2022,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Carlos Fernández Palomino",
+        "institutions": []
+      },
+      {
+        "name": "Fred Hattermann",
+        "institutions": []
+      },
+      {
+        "name": "Valentina Krysanova",
+        "institutions": []
+      },
+      {
+        "name": "Anastasia Lobanova",
+        "institutions": []
+      },
+      {
+        "name": "Fiorella Vega Jácome",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      },
+      {
+        "name": "William Santini",
+        "institutions": []
+      },
+      {
+        "name": "Cesar Luis Aybar Camacho",
+        "institutions": []
+      },
+      {
+        "name": "Axel Bronstert",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2006",
+    "open_url": "https://hdl.handle.net/20.500.12542/2006"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En cuencas de páramo y montaña de Perú y Ecuador, una estimación dejó fuera en promedio el 28% de la lluvia total.",
+      "explanation": "Ajustaron la lluvia con datos de caudal en cuencas de páramo y montaña. Esa falta de lluvia altera el cálculo de cuánta agua entra y sale del sistema.",
+      "quote": "For a BCF of 1.38, on average, 28% of total precipitation is the precipitation underpredicted in paramo and montane watersheds in the study area which falls in the range (0%–30%) of cloud/fog water contribution to total precipitation reported in previous studies of the region.",
+      "figure": {
+        "value": "28 %",
+        "meaning": "lluvia subestimada en promedio"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "páramos y cuencas montañosas amazónicas",
+      "period": "1981–2015",
+      "interest": 3
+    }
+  ],
+  "limits": "El desempeño de RAIN4PE podría cambiar si se usa otro modelo hidrológico. La lluvia estimada tiene más incertidumbre en lugares donde fue inferida a partir del caudal observado."
+}

@@ -1,0 +1,69 @@
+{
+  "study": {
+    "id": "PE_senamhi_1114",
+    "title": "Caracterización de eventos de tormenta pluviométricas de utilidad para el diseño hidráulico en el Perú",
+    "year": 2020,
+    "kind": "dissertation",
+    "source": null,
+    "authors": [
+      {
+        "name": "Natali Vanessa Quijada Diaz",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1114",
+    "open_url": "https://hdl.handle.net/20.500.12542/1114"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Las tormentas de la selva peruana dejan más lluvia y caen con mayor fuerza que en los Andes y el Pacífico.",
+      "explanation": "Se analizaron 37 792 tormentas registradas entre 2014 y 2019 en 286 estaciones automáticas. La selva concentra los eventos con más lluvia y mayor intensidad.",
+      "quote": "Los eventos de TP registrados en el territorio peruano tienen precipitaciones e intensidades que van desde 0.7 a 46mm y 0.2 a 7.2mm/hr, respectivamente. Siendo las regiones de la Selva las que presentan mayor precipitación e intensidad.",
+      "figure": {
+        "value": "7,2 mm por hora",
+        "meaning": "mayor intensidad promedio registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "2014–2019",
+      "interest": 3
+    },
+    {
+      "message": "En el Perú, casi ocho de cada diez tormentas duran entre cuatro y ocho horas.",
+      "explanation": "El estudio clasificó las tormentas horarias registradas en todo el país según su duración. Esto ayuda a reconocer cuánto tiempo suelen exigir las lluvias intensas a los drenajes y cauces.",
+      "quote": "se encontró que el 77% de los eventos de TP tiene entre 4 y 8 horas de duración, seguidas de un 17% con una duración entre 8 – 12 horas y solo el 6% superó las 12 horas de duración",
+      "figure": {
+        "value": "77 %",
+        "meaning": "tormentas que duran cuatro a ocho horas"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "2014–2019",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados pueden ser menos adecuados en la Amazonía por la baja densidad de estaciones. Los autores recomiendan validar los perfiles con modelos hidráulicos e hidrológicos."
+}

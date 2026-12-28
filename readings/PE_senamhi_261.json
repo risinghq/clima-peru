@@ -1,0 +1,85 @@
+{
+  "study": {
+    "id": "PE_senamhi_261",
+    "title": "Atlas de erosión de suelos por regiones hidrológicas del Perú. Nota Técnica Nº 002 SENAMHI-DHI-2017",
+    "year": 2017,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Evelin Sabino Rojas",
+        "institutions": []
+      },
+      {
+        "name": "Oscar Felipe-Obando",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/261",
+    "open_url": "https://hdl.handle.net/20.500.12542/261"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la región hidrológica Atlántico 10 del Perú, el 62 % del territorio tiene erosión de moderada a muy alta.",
+      "explanation": "El atlas estimó la erosión anual entre 1981 y 2014 y clasificó las áreas afectadas. Esto señala una zona prioritaria para proteger suelos y cursos de agua.",
+      "quote": "En las cuencas del Atlántico los más serios problemas de erosión se presenta en la región hidrológica Atlántico 10 donde el 62% de su territorio está afectado por niveles de erosión calificado con grado de Moderada a Muy Alto, según la clasificación FAO.",
+      "figure": {
+        "value": "62 %",
+        "meaning": "Territorio con erosión moderada o mayor"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [
+        "amazonas",
+        "cajamarca",
+        "la-libertad"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "agricultura"
+      ],
+      "place": "región hidrológica Atlántico 10",
+      "period": "1981–2014",
+      "interest": 3
+    },
+    {
+      "message": "En la región del Titicaca, la erosión de moderada a muy alta afectó al 51 % del territorio en 2001.",
+      "explanation": "El atlas calculó cada año la superficie con erosión moderada, alta o muy alta entre 1981 y 2014.",
+      "quote": "En el año 2001 el 51% del territorio de esta región fue afectado por el más alto nivel de erosión entre Moderado a Muy alto.",
+      "figure": {
+        "value": "51 %",
+        "meaning": "Territorio afectado en 2001"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "agricultura"
+      ],
+      "place": "región hidrológica del Titicaca",
+      "period": "2001",
+      "interest": 3
+    }
+  ],
+  "limits": "Son estimaciones de un modelo y no mediciones directas de suelo perdido en cada lugar. El atlas no permite calcular cuánto aumentará la erosión en el futuro ni atribuirla solo al cambio climático."
+}

@@ -1,0 +1,65 @@
+{
+  "study": {
+    "id": "PE_senamhi_4469",
+    "title": "Bayesian calibration of a 2D hydraulic model using a convolutional neural network emulator",
+    "year": 2025,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Jose Zevallos",
+        "institutions": []
+      },
+      {
+        "name": "J. Zevallos",
+        "institutions": []
+      },
+      {
+        "name": "Eduardo Chávarri-Velarde",
+        "institutions": []
+      },
+      {
+        "name": "Ronald R. Gutierrez",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/4469",
+    "open_url": "https://hdl.handle.net/20.500.12542/4469"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En el bajo Piura, una imagen satelital permitió contrastar profundidades del desborde cuando no había mediciones en tierra.",
+      "explanation": "El equipo reconstruyó profundidades a partir del borde de la inundación visto en una imagen de abril de 2017. Esto ofrece una forma de revisar mapas de inundación en zonas con pocos datos de campo.",
+      "quote": "The methodology relied on the visual delineation of the flood extent and elevation-based reconstruction of water depths along 6 cross-sections, providing a feasible proxy for model evaluation in the absence of in-situ measurements.",
+      "figure": {
+        "value": "6 secciones transversales",
+        "meaning": "Puntos para reconstruir profundidades"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "cuenca baja del río Piura",
+      "period": "2017",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio usa un solo evento y condiciones de flujo estable, por lo que no permite representar bien inundaciones que cambian con el tiempo o tienen varios picos. La validación satelital se basó en profundidades reconstruidas y tuvo incertidumbre interpretativa."
+}

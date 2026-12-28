@@ -1,0 +1,69 @@
+{
+  "study": {
+    "id": "PE_senamhi_3068",
+    "title": "Rainfall Erosivity in Peru: A New Gridded Dataset Based on GPM-IMERG and Comprehensive Assessment (2000–2020)",
+    "year": 2023,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Leonardo Gutierrez",
+        "institutions": []
+      },
+      {
+        "name": "Adrian Huerta",
+        "institutions": []
+      },
+      {
+        "name": "Evelin Sabino",
+        "institutions": []
+      },
+      {
+        "name": "Luc Bourrel",
+        "institutions": []
+      },
+      {
+        "name": "Frédéric Frappart",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3068",
+    "open_url": "https://hdl.handle.net/20.500.12542/3068"
+  },
+  "source": "abstract",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Perú, la lluvia tiene un alto potencial para erosionar el suelo en la costa norte y la Amazonía baja.",
+      "explanation": "El estudio calculó la erosividad anual con datos de lluvia de 2000 a 2020. Esto señala dónde la lluvia puede contribuir más a la pérdida de suelo.",
+      "quote": "An average annual 𝑅𝐸 for Peru of 7840 MJ • mm • ha−1−1• h−1−1 was estimated with a general increase towards the lowland Amazon regions, and high values were found on the North Pacific Coast area of Peru.",
+      "figure": {
+        "value": "7840 MJ·mm·ha⁻¹·h⁻¹",
+        "meaning": "potencial erosivo anual promedio"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": null,
+      "period": "2000–2020",
+      "interest": 4
+    }
+  ],
+  "limits": "La erosividad indica el potencial de la lluvia para causar erosión, pero no cuánto suelo se perdió realmente en cada zona. El texto tampoco precisa los departamentos incluidos en la costa norte y la Amazonía baja."
+}

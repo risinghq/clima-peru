@@ -1,0 +1,69 @@
+{
+  "study": {
+    "id": "PE_senamhi_478",
+    "title": "Caracterización del peligro por movimientos en masa debido a lluvias extremas en la quebrada Pedregal : informe final",
+    "year": 2020,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Henry Joel Asencios Astorayme",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/478",
+    "open_url": "https://hdl.handle.net/20.500.12542/478"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Si ocurre una tormenta de cien años en Pedregal, el flujo de escombros podría alcanzar casi siete metros de profundidad.",
+      "explanation": "El modelo simuló una tormenta extrema y estimó el avance del agua mezclada con sedimentos en Chosica. La quebrada podría golpear a buena parte de la población asentada.",
+      "quote": "Los resultados sugieren que, de ocurrir una tormenta con PR de 100 años, se afectaría una buena parte de la población asentada. Asimismo, se observa que la magnitud de la profundidad del flujo de agua-sedimentos podría llegar a los 6,6 m",
+      "figure": {
+        "value": "6,6 m",
+        "meaning": "profundidad máxima del flujo"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "quebrada Pedregal, Chosica",
+      "period": "hacia un periodo de retorno de 100 años",
+      "interest": 4
+    },
+    {
+      "message": "En la quebrada Pedregal, los depósitos de las orillas del cauce son la principal fuente de sedimentos.",
+      "explanation": "El estudio examinó el terreno y tomó muestras de los depósitos junto al cauce. Esos materiales pueden alimentar los flujos de escombros durante lluvias extremas.",
+      "quote": "Se ha encontrado que la principal fuente de sedimentos corresponde a depósitos sedimentarios aluviales recientes y antiguos localizados en las márgenes de la red de drenaje.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "quebrada Pedregal, Chosica",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Las simulaciones no fueron validadas con mediciones de agua ni sedimentos en la quebrada. Además, asumieron lluvia uniforme sobre toda el área."
+}

@@ -1,0 +1,70 @@
+{
+  "study": {
+    "id": "PE_senamhi_4314",
+    "title": "Atlas de evaporación en el Perú",
+    "year": 1994,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/4314",
+    "open_url": "https://hdl.handle.net/20.500.12542/4314"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "La evaporación anual llega a 2 800 milímetros en Pampa de Majes y baja a 800 en otras zonas del Perú.",
+      "explanation": "El atlas comparó registros de evaporación de 64 estaciones entre 1972 y 1981. La diferencia marca dónde el agua puede perderse más rápido y dónde menos.",
+      "quote": "La evaporación media total anual en eI perú presenta una oscilación entre 800 y 2 800 mm/año.presentándos€ valorEs puntualeE extremos superiores a estos lfmites. Las zonas que presentan mayores vaLores de evaporación se encuentran en los departamentos de Arequipa (Pampa dé Majes) y piura (Desierto de S€chura ) con 2 800 y 2 600 mm/año",
+      "figure": {
+        "value": "2 800 mm/año",
+        "meaning": "Evaporación anual máxima registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa",
+        "piura",
+        "ica"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Pampa de Majes",
+      "period": "1972–1981",
+      "interest": 3
+    },
+    {
+      "message": "En la costa del Perú, la evaporación suele ser mayor en diciembre y enero y menor en junio y julio.",
+      "explanation": "El atlas agrupó los registros mensuales de estaciones costeras del periodo 1972–1981. La demanda de agua cambia bastante según la época del año.",
+      "quote": "Zona gue presenta los máximos valores en diciembre y enero, y los ¡nf nimos en junio y julio, con una anplitud anual entre l-L7 y 30 n¡n/mes, en San Camilo y Calana, respectivamente y con una amplitud prornedio de 79 nm/mes",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": null,
+      "period": "1972–1981",
+      "interest": 3
+    }
+  ],
+  "limits": "El atlas es una primera aproximación y reconoce que la información es menos precisa en la selva y en las zonas altas. Mide evaporación en tanques, no la pérdida real de agua de cada cultivo."
+}

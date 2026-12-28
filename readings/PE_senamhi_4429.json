@@ -1,0 +1,75 @@
+{
+  "study": {
+    "id": "PE_senamhi_4429",
+    "title": "Desarrollo de modelos de inteligencia artificial para el pronóstico de heladas en la cuenca del río Mantaro, Chupaca, 2024",
+    "year": 2025,
+    "kind": "dissertation",
+    "source": null,
+    "authors": [
+      {
+        "name": "Delbin Aldair Santiago Blancas",
+        "institutions": []
+      },
+      {
+        "name": "Trhiany Eloy Rojas Huari",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/4429",
+    "open_url": "https://hdl.handle.net/20.500.12542/4429"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del Mantaro, un modelo pudo anticipar heladas entre seis horas y dos días antes.",
+      "explanation": "Se probaron varios modelos con datos meteorológicos de cinco años y pronósticos de hasta 48 horas. Esto abre una ventana de alerta para agricultores y autoridades locales.",
+      "quote": "Los resultados mostraron que Random Forest y Extra Trees fueron los modelos más precisos para predecir heladas en un horizonte de 6 a 48 horas.",
+      "figure": {
+        "value": "48 horas",
+        "meaning": "máximo tiempo de anticipación probado"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "cuenca del río Mantaro, Chupaca",
+      "period": "2018–2023",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del Mantaro, los registros muestran patrones ligados a heladas, especialmente entre junio y agosto.",
+      "explanation": "El análisis de los registros históricos identificó patrones repetidos en esos meses y relacionó las heladas con bajas temperaturas, más humedad y poca radiación nocturna. El patrón ayuda a reconocer cuándo aumenta el riesgo para los cultivos.",
+      "quote": "El análisis de los datos históricos permitió identificar patrones climáticos críticos que facilitan la detección anticipada de heladas, especialmente en los meses de junio, julio y agosto, evidenciando una fuerte relación entre bajas temperaturas mínimas, altos niveles de humedad y baja radiación nocturna.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "valle del Mantaro",
+      "period": "2018–2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio no demuestra que las alertas reduzcan pérdidas en cultivos, porque no evaluó su uso en campo. Los escenarios de inversión térmica y El Niño fueron simulados, no observados durante una emergencia real."
+}

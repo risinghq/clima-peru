@@ -1,0 +1,78 @@
+{
+  "study": {
+    "id": "PE_senamhi_343",
+    "title": "Atlas de energía solar",
+    "year": 2003,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/343",
+    "open_url": "https://hdl.handle.net/20.500.12542/343"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "La costa sur y la sierra por encima de 2 500 metros reciben más sol que la selva peruana.",
+      "explanation": "El atlas calculó promedios diarios anuales con datos de 1975 a 1990 para todo el país. Esto señala dónde conviene evaluar proyectos de energía solar.",
+      "quote": "A nivel anual, la zona de mayor potencial de energía solar del territorio peruano se encuentra principalmente en la costa sur (16° a 18° S), donde se dispone de 6,0 a 6,5 kW h/m2. Otras zonas en las que se registra alta disponibilidad de energía solar diaria, entre 5,5 a 6,0 kW h/m2 son la costa norte (3 a 8° S) y gran parte de la sierra sobre los 2 500 msnm",
+      "figure": {
+        "value": "6,5 kilovatios hora por metro cuadrado",
+        "meaning": "máximo promedio diario anual"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "costa sur y sierra peruana",
+      "period": "1975–1990",
+      "interest": 3
+    },
+    {
+      "message": "En el litoral peruano llega menos sol que en las partes altas durante la mayoría de los meses, pero en verano ocurre lo contrario.",
+      "explanation": "El atlas comparó mediciones de estaciones automáticas tomadas en tres transectos entre 2001 y 2002. La diferencia importa al ubicar paneles o instalaciones que dependan del sol.",
+      "quote": "observándose que la irradiación solar recibida a lo largo del litoral, en la mayoría de los meses del año, es menor entre el 15% y el 30% que la recibida en partes más altas, mientras que en el verano esta situación se revierte en un 10%.",
+      "figure": {
+        "value": "30 %",
+        "meaning": "menor irradiación en el litoral"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica",
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "litoral de la costa sur",
+      "period": "2001–2002",
+      "interest": 3
+    }
+  ],
+  "limits": "El atlas no demuestra cuánto costaría ni cuánta electricidad produciría una instalación concreta. Las diferencias del litoral sur se observaron con datos de 2001 y 2002 en tres transectos, no en toda la costa."
+}

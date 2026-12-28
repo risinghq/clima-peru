@@ -1,0 +1,80 @@
+{
+  "study": {
+    "id": "PE_senamhi_1977",
+    "title": "Influence of cloudiness on the incident shortwave radiation of Nevado Coropuna",
+    "year": 2018,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Isabel Ramos",
+        "institutions": []
+      },
+      {
+        "name": "Gustavo De la Cruz",
+        "institutions": []
+      },
+      {
+        "name": "Wilson Suarez",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1977",
+    "open_url": "https://hdl.handle.net/20.500.12542/1977"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Entre diciembre y marzo, la nubosidad diurna supera el 80 % en Arequipa; el Coropuna muestra un patrón similar.",
+      "explanation": "Analizaron imágenes satelitales y datos de estaciones para comparar la nubosidad durante 2015–2016. Esto coincide con meses de menor radiación solar en el glaciar.",
+      "quote": "Arequipa, during the day, has more clouds between December to March above 80%. At night the cloudiness diminish significantly, hourly there are more clouds in the afternoon. The NC has a similar pattern, and there is a difference among the oriental and occidental side.",
+      "figure": {
+        "value": "más de 80 %",
+        "meaning": "nubosidad diurna entre diciembre y marzo"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "glaciares"
+      ],
+      "place": "Nevado Coropuna",
+      "period": "2015–2017",
+      "interest": 3
+    },
+    {
+      "message": "En enero y febrero, la radiación solar máxima en días nublados en el nevado Coropuna fue cerca de la mitad que en días despejados.",
+      "explanation": "Compararon la radiación medida en días despejados y nublados durante dos años. La diferencia cambia la energía disponible sobre el glaciar.",
+      "quote": "In cloudy days, the radiation does not pass the 600 W / m2 whereas in the clear sky could, it reaches values close to 1200 W / m2.",
+      "figure": {
+        "value": "600 W/m²",
+        "meaning": "radiación máxima en días nublados"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "glaciares",
+        "energia"
+      ],
+      "place": "Nevado Coropuna",
+      "period": "2015–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "La nubosidad estimada por satélite todavía no había sido validada en la región. En julio, la estimación pudo ser poco precisa porque casi no hubo nubes."
+}

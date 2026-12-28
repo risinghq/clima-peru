@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "PE_senamhi_654",
+    "title": "Regional parameter estimation of the SWAT model: methodology and application to river basins in the Peruvian Pacific drainage",
+    "year": 2020,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Flavio Alexander Asurza Véliz",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/654",
+    "open_url": "https://hdl.handle.net/20.500.12542/654"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En 52 cuencas de la costa peruana, los ríos aportarían al mar 990 metros cúbicos por segundo en promedio, o 872 sin dos grandes El Niño.",
+      "explanation": "El modelo calculó el caudal anual de 52 cuencas entre 1981 y 2016, con y sin los eventos de El Niño de 1982–1983 y 1997–1998. La cifra ayuda a planificar el agua disponible en la costa peruana.",
+      "quote": "Considering the average annual flows of the 52 basins shown in Figure 7, the total flow that drains to the Pacific Ocean in the period 1981–2016 is 990 m3/s and 872 m3/s without considering the ENSO extreme events of 1982/1983 and 1997/1998",
+      "figure": {
+        "value": "990 m³/s",
+        "meaning": "Caudal anual hacia el océano"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "nieve"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque",
+        "la-libertad",
+        "ancash",
+        "lima",
+        "ica",
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "el-nino"
+      ],
+      "place": "vertiente peruana del Pacífico",
+      "period": "1981–2016",
+      "interest": 3
+    },
+    {
+      "message": "En las regiones de la vertiente peruana del Pacífico, el agua que se evapora y liberan las plantas iguala o supera la que escurre.",
+      "explanation": "El modelo calculó el balance entre lluvia, evaporación y agua liberada por las plantas, y escorrentía en 730 subcuencas durante 1981–2016. El resultado refleja las condiciones áridas de la región.",
+      "quote": "Some characteristics of the study area are observed in all regions, in which ET rates are estimated at equal or greater magnitudes than Q rates.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "nieve"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque",
+        "la-libertad",
+        "ancash",
+        "lima",
+        "ica",
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "vertiente peruana del Pacífico",
+      "period": "1981–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo subestima los caudales máximos durante los periodos lluviosos. Las estimaciones de humedad del suelo y evaporación no fueron calibradas directamente porque no había observaciones."
+}

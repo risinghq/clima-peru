@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "PE_senamhi_3586",
+    "title": "Cambio climático al 2050 por efecto de la deforestación en la cuenca de Río Monzón",
+    "year": 2024,
+    "kind": "dissertation",
+    "source": null,
+    "authors": [
+      {
+        "name": "Yack Luis Rodas Burga",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3586",
+    "open_url": "https://hdl.handle.net/20.500.12542/3586"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "La cuenca del río Monzón se calentó 0,25 °C en 36 años, mientras la lluvia no mostró cambios claros.",
+      "explanation": "Se analizaron temperaturas y lluvias de Tingo María entre 1987 y 2022. El calentamiento ya observado contrasta con una lluvia sin tendencia definida.",
+      "quote": "Los resultados revelan una tasa anual de deforestación del -0,18% en la cuenca del Monzón, así como un aumento de la temperatura de 0,25°C en los últimos 36 años, sin cambios significativos en los niveles de precipitación.",
+      "figure": {
+        "value": "0,25 °C",
+        "meaning": "Aumento de temperatura en 36 años"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Monzón",
+      "period": "1987–2022",
+      "interest": 3
+    },
+    {
+      "message": "Hacia 2050, la temperatura promedio del Monzón podría subir 0,29 °C, sin cambios importantes en las lluvias.",
+      "explanation": "El cálculo combinó los registros de Tingo María con modelos climáticos ajustados para la cuenca. El cambio previsto sería principalmente de temperatura, no de lluvia.",
+      "quote": "Se proyecta un aumento de 0,29°C en la temperatura promedio para el 2050, mientras que no se esperan cambios significativos en las precipitaciones.",
+      "figure": {
+        "value": "0,29 °C",
+        "meaning": "Aumento proyectado de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Monzón",
+      "period": "hacia 2050",
+      "interest": 3
+    },
+    {
+      "message": "En la cuenca del río Monzón, la deforestación no aparece vinculada directamente con los cambios de temperatura o lluvia.",
+      "explanation": "Se compararon espacialmente la cobertura vegetal, la temperatura y la precipitación en la cuenca. La comparación no encontró una relación directa entre ellas, por lo que no atribuye el calentamiento a la deforestación local.",
+      "quote": "Se determinó que la temperatura y la precipitación no guardan una relación directa con la deforestación en la cuenca del Río Monzón.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "bosques",
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Monzón",
+      "period": "1987–2022",
+      "interest": 3
+    }
+  ],
+  "limits": "La proyección climática se elaboró con datos de la estación de Tingo María, por lo que no representa necesariamente cada punto de la cuenca. La correlación no permite afirmar que la deforestación cause o no cause el calentamiento."
+}

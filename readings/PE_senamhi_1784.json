@@ -1,0 +1,53 @@
+{
+  "study": {
+    "id": "PE_senamhi_1784",
+    "title": "Desarrollo de datos grillados de precipitación horaria para el Perú, estudio final",
+    "year": 2022,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Adrian Huerta",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      },
+      {
+        "name": "Oscar Felipe-Obando",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1784",
+    "open_url": "https://hdl.handle.net/20.500.12542/1784"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En gran parte del Perú, la lluvia alcanza su mayor intensidad en verano entre las 4 y 10 o las 16 y 22 horas.",
+      "explanation": "Revisaron el promedio horario de la lluvia durante los veranos de 2015 a 2020. El horario más lluvioso cambia según el lugar, especialmente hacia los Andes orientales.",
+      "quote": "La hora máxima de precipitación tiende a oscilar entre los rangos de 16-22 y 4-10 horas para gran parte del territorio nacional.",
+      "figure": {
+        "value": "16-22 horas",
+        "meaning": "Rango de una hora de máxima lluvia"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": null,
+      "period": "2015–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El producto representa una cuadrícula de unos 10 kilómetros, por lo que no permite comparar directamente cada punto con una estación. Mantiene mayor incertidumbre en la Amazonía y problemas en las zonas fronterizas."
+}

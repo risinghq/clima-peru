@@ -1,0 +1,49 @@
+{
+  "study": {
+    "id": "PE_senamhi_2223",
+    "title": "Entendiendo las inundaciones y la ocurrencia de flujos hiperconcentrados: estudios a escala regional y local",
+    "year": 2022,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Henry Joel Asencios Astorayme",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2223",
+    "open_url": "https://hdl.handle.net/20.500.12542/2223"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la quebrada Cusipata, una lluvia de 4,2 mm podría generar caudales máximos de 2,7 a 10,2 metros cúbicos por segundo, según su duración.",
+      "explanation": "El modelo calculó distintos caudales máximos para la misma lluvia, según el tiempo que durara. Esto cambia la magnitud de la posible crecida que deben considerar las autoridades.",
+      "quote": "PP Total ~ 4.2 mm \n(14/03/2017)\nQuebrada Cusipata\nI (mm/hrs) = 8.4\nD (min) = 30 \nI (mm/hrs) = 4.2\nD (min) = 60 \nI (mm/hrs) = 2.8\nD (min) = 90 \nI (mm/hrs) = 2.1\nD (min) = 120 \nI (mm/hrs) = 1.7\nD (min) = 150 \nI (mm/hrs) = 1.4\nD (min) = 180 \nQp = 10.2 m3/s\nCV = 12 %\nQp = 7.1 m3/s\nCV = 13 %\nQp = 5.3 m3/s\nCV = 15 %\nQp = 4.2 m3/s\nCV = 13 %\nQp = 3.3 m3/s\nCV = 12 %\nQp = 2.7 m3/s\nCV = 11 %",
+      "figure": {
+        "value": "10,2 m³/s",
+        "meaning": "Pico máximo calculado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "quebrada Cusipata",
+      "period": "2017",
+      "interest": 3
+    }
+  ],
+  "limits": "La ponencia no permite afirmar que esos caudales ocurrieron realmente: son resultados de simulación. Tampoco permite estimar daños ni el riesgo para cada población."
+}

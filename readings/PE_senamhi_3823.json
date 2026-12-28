@@ -1,0 +1,82 @@
+{
+  "study": {
+    "id": "PE_senamhi_3823",
+    "title": "Generación de escenarios para inundaciones por flujos hiperconcentrados en la quebrada Pedregal, distrito de Lurigancho-Chosica",
+    "year": 2025,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Andrés Goyburo Peña",
+        "institutions": []
+      },
+      {
+        "name": "Eder Pineda Yaros",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      },
+      {
+        "name": "Oscar Gustavo Felipe Obando",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3823",
+    "open_url": "https://hdl.handle.net/20.500.12542/3823"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la quebrada Pedregal, lluvias con una probabilidad anual de una entre dos o una entre cinco no activarían el cauce en las simulaciones.",
+      "explanation": "El modelo simuló lluvias de distintos periodos y calculó la escorrentía en cuatro secciones de la quebrada. Esto ayuda a distinguir lluvias fuertes de las que podrían desencadenar un huaico.",
+      "quote": "Los periodos de retorno de 2 y 5 años no generan escorrentía suficiente para ser considerados como eventos de activación de la quebrada.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "quebrada Pedregal, Lurigancho-Chosica",
+      "period": "periodos de retorno de 2–5 años",
+      "interest": 3
+    },
+    {
+      "message": "En la quebrada Pedregal, una lluvia con probabilidad anual de una entre 500 podría exponer a un flujo peligroso más de una quinta parte del área urbana.",
+      "explanation": "El modelo comparó seis lluvias posibles y clasificó el peligro según la profundidad y velocidad del flujo. La desembocadura es la zona más afectada.",
+      "quote": "Como es esperable, para el PR de 500 años se muestra la mayor área urbana afectada con vulnerabilidad alta de 21.69%, siendo la desembocadura de la quebrada la más afectada (Figura 33).",
+      "figure": {
+        "value": "21,69 %",
+        "meaning": "área urbana en alto riesgo"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "ciudades"
+      ],
+      "place": "desembocadura de la quebrada Pedregal, Lurigancho-Chosica",
+      "period": "periodos de retorno de 10–500 años",
+      "interest": 4
+    }
+  ],
+  "limits": "Las simulaciones no pudieron validarse con mediciones de agua y sedimentos tomadas durante huaicos. Los resultados tampoco permiten fijar por sí solos umbrales confiables para una alerta temprana."
+}

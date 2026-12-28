@@ -1,0 +1,94 @@
+{
+  "study": {
+    "id": "PE_senamhi_3287",
+    "title": "Evaluación del potencial eólico en el departamento de Arequipa",
+    "year": 2005,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Orlando Ccora Tuya",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3287",
+    "open_url": "https://hdl.handle.net/20.500.12542/3287"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Santa Rita, Arequipa, hubo vientos fuertes durante parte de un mes de otoño.",
+      "explanation": "En un mes de otoño, los vientos alcanzaron cerca de 10 metros por segundo durante unas 130 horas y 3 metros por segundo durante unas 600 horas.",
+      "quote": "Se observa en el mapa la presencia de vientos cercanos a los 10 m/s con una frecuencia de 130 horas durante el mes.",
+      "figure": {
+        "value": "10 m/s",
+        "meaning": "velocidad del viento registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "tiempo"
+      ],
+      "place": "Santa Rita",
+      "period": "1985–1986",
+      "interest": 3
+    },
+    {
+      "message": "En Pampa Majes, Arequipa, casi un tercio de las horas de un mes de verano tuvo vientos útiles para generar energía.",
+      "explanation": "El trabajo revisó las velocidades horarias de Pampa Majes en distintas estaciones del año. En verano, los vientos fueron especialmente aprovechables para electricidad y bombeo de agua.",
+      "quote": "La utilización de la fuerza del viento con fines de energía es buena, dado de que un 30% de horas durante un mes, tienen velocidades por encima de los 5,0 m/s. En el 70% de las horas, se puede utilizar en la instalación de molinos para bombeo de agua.",
+      "figure": {
+        "value": "30 %",
+        "meaning": "horas con vientos sobre 5 m/s"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "tiempo",
+        "agua"
+      ],
+      "place": "Pampa Majes",
+      "period": "1995–1997",
+      "interest": 3
+    },
+    {
+      "message": "En La Pampilla, Arequipa, los vientos débiles y moderados ofrecen poco potencial energético, salvo para bombear agua.",
+      "explanation": "Se compararon los registros horarios de viento de La Pampilla entre 1995 y 1997. La baja velocidad limita su uso energético a las aerobombas.",
+      "quote": "El aprovechamiento con fines energéticos es bajo, soto se aplicaría para el uso de aerobombas.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "energia",
+        "agua",
+        "tiempo"
+      ],
+      "place": "La Pampilla",
+      "period": "1995–1997",
+      "interest": 3
+    }
+  ],
+  "limits": "Los autores advierten que algunos puntos solo tienen dos o tres años de datos. Recomiendan más estaciones y series históricas para ajustar los resultados."
+}

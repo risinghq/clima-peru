@@ -1,0 +1,86 @@
+{
+  "study": {
+    "id": "PE_senamhi_2115",
+    "title": "Simulación hidrológica de la oferta hídrica superficial futura: cuencas Pampas, Apurímac y Urubamba",
+    "year": 2011,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2115",
+    "open_url": "https://hdl.handle.net/20.500.12542/2115"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Sicuani, la temperatura podría subir 1,6 °C en promedio entre 2030 y 2039.",
+      "explanation": "Compararon el promedio de 2030-2039 con los registros de Sicuani de 1971-2000. El cambio puede aumentar la demanda de agua de cultivos y ecosistemas.",
+      "quote": "De las Tablas 11 y 12 se observa que los datos de temperatura sufren un incremento de 1.6°C para el escenario 2030-39.",
+      "figure": {
+        "value": "1,6 °C",
+        "meaning": "Aumento promedio de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "Sicuani",
+      "period": "2030-2039",
+      "interest": 3
+    },
+    {
+      "message": "En Pampas, Apurímac y Urubamba, podría llover más en verano y menos durante los meses secos hacia 2030-2039.",
+      "explanation": "Compararon las lluvias simuladas por varios modelos con sus periodos de referencia. El agua se concentraría más en la época húmeda y escasearía más en la seca.",
+      "quote": "De acuerdo a los modelos climáticos se espera que la precipitación en el horizonte 2030-39 aumente durante los meses de verano y disminuya paro los meses secos",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuencas Pampas, Apurímac y Urubamba",
+      "period": "2030-2039",
+      "interest": 4
+    },
+    {
+      "message": "En las cuencas Pampas, Apurímac y Urubamba, las sequías podrían durar menos y afectar menos territorio entre 2012 y 2059.",
+      "explanation": "Simularon las lluvias futuras con tres modelos y las compararon con las sequías de 1970-2008. El resultado proyecta sequías de menor duración, magnitud y extensión que las históricas.",
+      "quote": "Para el horizonte simulado se esperaría una reducción en la duración, magnitud y extensión espacial de las sequías",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "cuencas Pampas, Apurímac y Urubamba",
+      "period": "2012-2059",
+      "interest": 4
+    }
+  ],
+  "limits": "Las cifras futuras son simulaciones bajo el escenario A1B, no predicciones seguras. Los autores piden tomar con mucha precaución los resultados de Angostura y revisar los datos del río Paucartambo."
+}

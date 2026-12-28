@@ -1,0 +1,53 @@
+{
+  "study": {
+    "id": "PE_senamhi_224",
+    "title": "Corrección de bias para pronósticos de precipitación del modelo ETA/SENAMHI",
+    "year": 2016,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Gustavo De la Cruz",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/224",
+    "open_url": "https://hdl.handle.net/20.500.12542/224"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "El modelo exageró la lluvia en los Andes orientales y la selva, sobre todo entre diciembre y febrero.",
+      "explanation": "Compararon pronósticos y mediciones de 365 estaciones peruanas entre 2010 y 2015. En Junín y Huancavelica, la diferencia fue especialmente grande en la temporada lluviosa.",
+      "quote": "Los valores de precipitación del modelo pueden alcanzar los 1000 mm acumulados, en estaciones de Junín y Huancavelica, donde según los datos observados, llegan en realidad a 400 mm.",
+      "figure": {
+        "value": "1000 mm",
+        "meaning": "Lluvia acumulada pronosticada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "junin",
+        "huancavelica"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "vertiente oriental de los Andes",
+      "period": "2010–2015",
+      "interest": 2
+    }
+  ],
+  "limits": "El estudio usa solo cinco años de datos, de 2010 a 2015, por lo que sus resultados podrían cambiar con series más largas. Evalúa pronósticos de lluvia, no cambios futuros del clima."
+}

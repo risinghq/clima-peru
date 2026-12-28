@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "PE_senamhi_2964",
+    "title": "Rainfall Erosivity in Peru: A New Gridded Dataset Based on GPMIMERG and Comprehensive Assessment (2000–2020)",
+    "year": 2023,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Leonardo Gutierrez",
+        "institutions": []
+      },
+      {
+        "name": "Adrian Huerta",
+        "institutions": []
+      },
+      {
+        "name": "Evelin Sabino",
+        "institutions": []
+      },
+      {
+        "name": "Luc Bourrel",
+        "institutions": []
+      },
+      {
+        "name": "Frederic Frappart",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2964",
+    "open_url": "https://hdl.handle.net/20.500.12542/2964"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En marzo, la lluvia tiene su mayor poder de desgaste en el Perú; diciembre, enero y febrero le siguen.",
+      "explanation": "El mapa nacional calculó la erosividad mensual con datos de lluvia entre 2000 y 2020. La presión sobre los suelos se concentra en los meses lluviosos.",
+      "quote": "The RE climatology map in Figure 9 shows that the month with the highest erosiveness is March (954 M Jmmha−1h −1), followed by December, January and February (793 to 846 M Jmmha−1h −1).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "2000–2020",
+      "interest": 3
+    },
+    {
+      "message": "En el Perú, las zonas de transición hacia la llanura amazónica concentran el mayor riesgo de erosión por la lluvia.",
+      "explanation": "El mapa combinó la cantidad de lluvia con la concentración de su poder erosivo en todo el país. Allí se ubican las áreas donde el suelo queda más expuesto a ser removido.",
+      "quote": "The high-risk areas are found mainly in the region 8 and 9, only some areas were identified in region 7, due to their high rates of precipitation and ED.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "Amazonía baja peruana",
+      "period": "2000–2020",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía central del Perú, aumentó el poder erosivo de la lluvia en dos temporadas, pero bajó en el norte y sur de la selva baja.",
+      "explanation": "El estudio comparó las tendencias estacionales de la erosividad entre 2000 y 2020. El cambio no fue igual en toda la Amazonía, por lo que el riesgo varía según la zona y la temporada.",
+      "quote": "The seasonal periods of SON and DJF show an increase in the central low and high Amazon regions with positive annual changes greater than 50 M Jmmha−1h −1, while in the southern and northern low Amazon regions the change is negative at rates of 80 M Jmmha−1h −1.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Amazonía peruana",
+      "period": "2000–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El producto subestima las tormentas extremas en algunas regiones, lo que puede reducir la erosividad calculada. La escasez de estaciones limita la corrección, especialmente en la región 8."
+}

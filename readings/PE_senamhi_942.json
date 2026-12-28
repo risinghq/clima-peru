@@ -1,0 +1,75 @@
+{
+  "study": {
+    "id": "PE_senamhi_942",
+    "title": "Modelamiento hidrológico de la cuenca Chancay - Huaral: aplicando el modelo WEAP",
+    "year": 2014,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      },
+      {
+        "name": "Darwin Santos",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/942",
+    "open_url": "https://hdl.handle.net/20.500.12542/942"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En las partes altas de Chancay-Huaral, las lluvias son más intensas entre diciembre y mayo.",
+      "explanation": "Se calcularon promedios de lluvia por zonas y estaciones para 1969–2012. Esto marca cuándo y dónde se recarga principalmente el agua de la cuenca.",
+      "quote": "las lluvias están concentradas en las partes altas y son más intensas en DEF y MAM.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Chancay-Huaral",
+      "period": "1969–2012",
+      "interest": 3
+    },
+    {
+      "message": "En Chancay-Huaral, Vichaycocha, Baños y Carac serían las subcuencas que más agua aportan entre diciembre y abril.",
+      "explanation": "El modelo calculó los caudales mensuales de los principales afluentes de la cuenca. Identificó a esas subcuencas como las mayores aportantes durante la temporada húmeda.",
+      "quote": "siendo los mayores aportantes para el periodo húmedo (Diciembre – abril) las subcuencas Vichaycocha, Baños y Carac, con regímenes que varían de 4 – 10 m3/s",
+      "figure": {
+        "value": "4–10 m³/s",
+        "meaning": "caudal mensual de los mayores aportantes"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "subcuencas Vichaycocha, Baños y Carac",
+      "period": "1969–2012",
+      "interest": 3
+    }
+  ],
+  "limits": "La escasez de datos sobre reservorios y otras variables hace que los resultados deban usarse como referencia, no como valores exactos. El estudio no permite estimar con precisión el efecto de cada reservorio sobre los caudales."
+}

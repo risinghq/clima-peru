@@ -1,0 +1,100 @@
+{
+  "study": {
+    "id": "PE_senamhi_2130",
+    "title": "Caracterización y escenarios climáticos de la microcuencas de Santo Tomás y Challhuahuacho: Cusco y Apurímac",
+    "year": 2013,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2130",
+    "open_url": "https://hdl.handle.net/20.500.12542/2130"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Entre 1965 y 2008, las heladas aumentaron en promedio 12 días por década en el sur de Cusco y Apurímac.",
+      "explanation": "El estudio calculó la frecuencia de heladas con registros de estaciones del sur andino. Esto señala más noches frías, sobre todo en las zonas altas de las microcuencas.",
+      "quote": "En el caso de la región sur de Cusco y Apurímac, el número de heladas se está incrementando a razón de 12 días por década, lo que signifi ca que hay 12 días más de heladas cada década desde el año 1965 en promedio, esta condición es coherente con lo analizado a nivel de los índices de temperatura que hacer referencia de que cada año tenemos mayor frecuencia de noches frías.",
+      "figure": {
+        "value": "12 días por década",
+        "meaning": "Aumento de días con heladas"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "cusco",
+        "apurimac"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "sur de Cusco y Apurímac",
+      "period": "1965–2009",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2030, la primavera podría traer 25 % menos lluvia al sureste de la microcuenca de Santo Tomás.",
+      "explanation": "Cinco modelos proyectaron la lluvia futura frente al promedio de 1971 a 2000. Menos lluvia en primavera podría agravar la sequedad de esa zona alta.",
+      "quote": "La primavera es la estación que mayor cambio presentaría hacia el 2030 presentando disminución de lluvias de manera signifi cativa principalmente hacia la región sureste de la microcuenca de Santo Tomás con variaciones del orden de -25%.",
+      "figure": {
+        "value": "−25 %",
+        "meaning": "Cambio proyectado de la lluvia primaveral"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "sureste de la microcuenca de Santo Tomás",
+      "period": "hacia 2030",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2030, el invierno podría tener hasta 1,3 °C más en la temperatura máxima de Santo Tomás y Challhuahuacho.",
+      "explanation": "El cálculo combinó cinco modelos climáticos y comparó el futuro con el promedio de 1971 a 2000. El mayor aumento se concentraría durante el invierno en ambos distritos.",
+      "quote": "En el invierno se proyectan los mayores incrementos de temperatura máxima hasta de 1.3°C principalmente en los distritos de Santo Tomás y Challhuahuacho, esta condición es bastante signifi cativa considerando que es la estación donde las temperaturas máximas registran los más altos valores del año.",
+      "figure": {
+        "value": "1,3 °C",
+        "meaning": "Aumento de la temperatura máxima invernal"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cusco",
+        "apurimac"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "distritos de Santo Tomás y Challhuahuacho",
+      "period": "hacia 2030",
+      "interest": 3
+    }
+  ],
+  "limits": "Las señales de lluvia y heladas en las microcuencas son aproximadas, porque faltan series largas y estaciones locales. Las proyecciones dependen de un solo escenario de emisiones."
+}

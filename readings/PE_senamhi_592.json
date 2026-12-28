@@ -1,0 +1,100 @@
+{
+  "study": {
+    "id": "PE_senamhi_592",
+    "title": "Sostenibilidad hídrica de la laguna Yanacocha al 2030 con relación al abastecimiento de la población de Carhuamayo, Junín, 2020",
+    "year": 2020,
+    "kind": "dissertation",
+    "source": null,
+    "authors": [
+      {
+        "name": "Lamadrid Jordan Marcel Jorge",
+        "institutions": []
+      },
+      {
+        "name": "Helen Patricia Ninalaya Ayra",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/592",
+    "open_url": "https://hdl.handle.net/20.500.12542/592"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la microcuenca Yanacocha, la lluvia podría caer 10 % al 2030.",
+      "explanation": "Se analizaron las lluvias de 1970 a 2019 y se proyectaron hasta 2030. Menos lluvia podría reducir el agua que alimenta la laguna.",
+      "quote": "siendo la precipitación promedio del periodo 2010 al 2019 de 1369.97 mm con proyección que disminuirá en 10% al 2030 con una cantidad de 1232.26 mm,",
+      "figure": {
+        "value": "10 %",
+        "meaning": "Disminución proyectada de la lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "microcuenca Yanacocha",
+      "period": "1970–2030",
+      "interest": 4
+    },
+    {
+      "message": "Aun en el escenario más desfavorable, Yanacocha podría mantener agua para Carhuamayo hasta 2030.",
+      "explanation": "El estudio calculó tres escenarios de agua disponible para la laguna entre 2020 y 2030. Todos alcanzarían para cubrir las necesidades de la población de Carhuamayo.",
+      "quote": "La sostenibilidad hídrica de la laguna Yanacocha está relacionada con la disponibilidad hídrica tras la estimación de la oferta hídrica promedio 2020-2030, que determina cuánta agua disponible queda en la laguna, estimándose los escenarios de oferta hídrica optimista, estabilización y pesimista con valores de 1,278,655.83 m3, 1,162,414.39 m3 y 1,046,172.95 m3respectivamente, por lo que se prevé que habrá disponibilidad de agua en la laguna para cubrir las necesidades de los pobladores de Carhuamayo al 2030,",
+      "figure": {
+        "value": "1 046 172,95 m³",
+        "meaning": "Agua disponible en el peor escenario"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "laguna Yanacocha",
+      "period": "2020–2030",
+      "interest": 4
+    },
+    {
+      "message": "La cobertura vegetal de la microcuenca Yanacocha cayó 24 % entre 1999 y 2019.",
+      "explanation": "Se compararon imágenes de la microcuenca de 1989, 1999 y 2019. La pérdida de vegetación puede alterar la retención de agua y aumentar la erosión del suelo.",
+      "quote": "del análisis de 1989 al 1999 se mostró una disminución de 6% y en las dos décadas siguientes (1999-2019) disminuyó en 24%, incrementándose la superficie del suelo debido al aumento de la actividad agropecuaria intensiva, el avance urbanístico en la microcuenca, la falta de manejo del suelo y los posibles efectos del cambio climático,",
+      "figure": {
+        "value": "24 %",
+        "meaning": "Pérdida de cobertura vegetal"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "bosques",
+        "agua",
+        "agricultura"
+      ],
+      "place": "microcuenca Yanacocha",
+      "period": "1999–2019",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio solo usó temperatura y precipitación; no incluyó viento, humedad, caudal ni escurrimiento. Sus escenarios tampoco incorporaron contaminación, gases de efecto invernadero ni eventos extremos como sequías y heladas."
+}

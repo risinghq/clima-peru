@@ -1,0 +1,67 @@
+{
+  "study": {
+    "id": "PE_senamhi_1347",
+    "title": "Escenarios de ocurrencia de dengue y malaria a nivel nacional en clima futuro. Nota Técnica",
+    "year": 2021,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1347",
+    "open_url": "https://hdl.handle.net/20.500.12542/1347"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Con emisiones altas, el clima podría favorecer al dengue en toda la selva peruana y en Tumbes y Piura.",
+      "explanation": "Compararon mapas climáticos actuales y futuros para 2036–2065 usando tres modelos. Esto señala nuevas zonas donde las condiciones favorecerían al dengue.",
+      "quote": "Tumbes y Piura (costa norte) presentarían condiciones ideales, mientras que la selva transitaría de condiciones óptimas actuales focalizadas en la zona norte, a cubrir la totalidad de su territorio.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "selva-baja"
+      ],
+      "regions": [
+        "piura",
+        "tumbes"
+      ],
+      "topics": [
+        "salud",
+        "tiempo"
+      ],
+      "place": "selva baja y costa norte del Perú",
+      "period": "2036–2065",
+      "interest": 4
+    },
+    {
+      "message": "Con emisiones altas, el clima podría favorecer un tipo de malaria en zonas de la selva peruana donde antes no había casos.",
+      "explanation": "El análisis comparó la distribución climática futura y actual de la malaria falciparum. La expansión prevista ocurre principalmente en la selva, no en la costa norte.",
+      "quote": "En el caso de la malaria falciparum, será posible encontrarla en zonas en donde antes no se registraban casos, mientras que la malaria vivax incrementará su presencia en la ceja de selva, pero es difícil predecir el comportamiento que tendrá en la selva baja.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "salud",
+        "tiempo"
+      ],
+      "place": "selva del Perú",
+      "period": "2036–2065",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones solo valen para el escenario de emisiones muy altas y los modelos seleccionados; cambiarían con escenarios más optimistas. Los umbrales climáticos son referencias y no valores definitivos."
+}

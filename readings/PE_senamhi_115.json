@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "PE_senamhi_115",
+    "title": "Modelamiento hidrológico para pronóstico estacional de caudales del Río Ramis",
+    "year": 2017,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Luis Metzger Terrazas",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/115",
+    "open_url": "https://hdl.handle.net/20.500.12542/115"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Puente Carretera Ramis, el río suele llevar más agua en febrero y menos en setiembre.",
+      "explanation": "Revisaron los caudales mensuales medidos en Puente Carretera Ramis durante 24 años. Esto ubica los meses de mayor y menor disponibilidad de agua.",
+      "quote": "El comportamiento del caudal observado en la estación Puente Carretera Ramis en los últimos 24 años se ha mantenido sin cambios, es decir el mayor caudal se presenta en el mes de febrero y el caudal mínimo se presenta en el mes de setiembre.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "cuenca del río Ramis",
+      "period": "1992–2015",
+      "interest": 3
+    },
+    {
+      "message": "En la cuenca del Ramis, la lluvia de diciembre aumentó en los años recientes frente al periodo anterior.",
+      "explanation": "Compararon la lluvia mensual entre 1992–2007 y 2008–2015. El cambio concentra más agua en diciembre, aunque el estudio no establece por qué ocurrió.",
+      "quote": "solo en los últimos años se ha observado un incremento en la precipitación en el mes de diciembre entre los años 2008-2015, de 100 a casi 150 mm/mes.",
+      "figure": {
+        "value": "casi 150 mm/mes",
+        "meaning": "lluvia de diciembre en 2008–2015"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Ramis",
+      "period": "1992–2015",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados describen el periodo analizado y no prueban que el aumento de diciembre continúe ni explican su causa. Para calibrar y validar modelos, los autores recomiendan contar con al menos 30 años de información."
+}

@@ -1,0 +1,88 @@
+{
+  "study": {
+    "id": "PE_senamhi_3743",
+    "title": "Caracterización de lluvias intensas asociada a peligro de remoción en masa en la quebrada Torre Blanca – Carabayllo",
+    "year": 2021,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3743",
+    "open_url": "https://hdl.handle.net/20.500.12542/3743"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Torre Blanca, los depósitos de las márgenes son la principal fuente de sedimentos cuando llueve con extrema fuerza.",
+      "explanation": "El estudio revisó el terreno y analizó depósitos aluviales en la quebrada de Carabayllo. Esto identifica de dónde podría salir el material que alimenta los huaicos.",
+      "quote": "Se ha encontrado que la principal fuente de sedimentos corresponde a depósitos sedimentarios aluviales recientes y antiguos localizados en las márgenes del sistema fluvial.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos"
+      ],
+      "place": "quebrada Torre Blanca, Carabayllo",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Torre Blanca, el abanico aluvial está habitado y no se observan zonas naturales donde se depositen los sedimentos.",
+      "explanation": "El estudio observó el uso del suelo y la ocupación del abanico aluvial. Por eso, el material arrastrado por una lluvia extrema puede afectar directamente a la zona habitada.",
+      "quote": "Asimismo, debido a que el abanico aluvial está habitado por la población, no se evidencia zonas naturales de deposición de sedimentos.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "ciudades"
+      ],
+      "place": "abanico aluvial de la quebrada Torre Blanca, Carabayllo",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En Torre Blanca, una lluvia extrema con periodo de retorno de 500 años podría arrastrar 25 580,9 toneladas de sedimentos.",
+      "explanation": "El estudio simuló la lluvia, el escurrimiento y el transporte de sedimentos en la quebrada. Es un escenario de cálculo para dimensionar la magnitud posible de un huaico.",
+      "quote": "PR 500 años 30.0 1.4 22.8 153784.8 7.4 36853.2 255699.4 25580.9 1224.0",
+      "figure": {
+        "value": "25 580,9 toneladas",
+        "meaning": "sedimentos transportados en el escenario extremo"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "quebrada Torre Blanca, Carabayllo",
+      "period": "evento de 500 años",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio usa lluvias uniformes sobre la quebrada y simulaciones, no una medición directa de un huaico. El modelo no representa la erosión en cárcavas ni la erosión de las orillas durante el flujo hiperconcentrado."
+}

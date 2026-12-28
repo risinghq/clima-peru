@@ -1,0 +1,53 @@
+{
+  "study": {
+    "id": "PE_senamhi_1781",
+    "title": "Estimación de umbrales de lluvia para movimientos en masa potenciales a partir de datos diarios grillados en el Perú, estudio final",
+    "year": 2022,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Carlos Millán Arancibia",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      },
+      {
+        "name": "Oscar Felipe-Obando",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1781",
+    "open_url": "https://hdl.handle.net/20.500.12542/1781"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En distintas regiones del Perú, los umbrales estimados de lluvia acumulada para alertar sobre deslizamientos van de 4,23 a 92,77 milímetros.",
+      "explanation": "Compararon lluvias asociadas a deslizamientos con otras que no lo estuvieron en 11 regiones del país. Por eso, una misma alerta de lluvia no sirve igual en todo el Perú.",
+      "quote": "A nivel regional, el umbral con mejor rendimiento de una sola variable, lluvia acumulada E, tiene un promedio de 33 mm, que varía entre 4.23 mm (región Pacific 2) y 92.77 mm (región Amazon 2).",
+      "figure": {
+        "value": "4,23–92,77 mm",
+        "meaning": "rango de lluvia acumulada umbral"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "11 regiones homogéneas de precipitación del Perú",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "Los umbrales no representan bien los movimientos en masa de bajo impacto y su rendimiento bajó al validarlos con los eventos de 2020. Los autores señalan incertidumbres en la lluvia estimada, las cuencas analizadas y los registros de deslizamientos."
+}

@@ -1,0 +1,111 @@
+{
+  "study": {
+    "id": "PE_senamhi_1469",
+    "title": "Escenarios climáticos: cambios en los extremos climáticos en el Perú al 2050",
+    "year": 2021,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Gustavo De la Cruz",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1469",
+    "open_url": "https://hdl.handle.net/20.500.12542/1469"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la costa norte, las lluvias extremas podrían intensificarse más de 20%.",
+      "explanation": "Compararon proyecciones de 2036–2065 con 1981–2005 usando tres modelos climáticos. Esto anticipa lluvias más fuertes para la costa norte.",
+      "quote": "Los resultados de los índices relacionados a intensidad como son el PRCPTOT, RX1DAY, SDII y R95PTOT proyectan incrementos en las intensidades de precipitaciones extremas para la costa norte del país, siendo estos cambios en los índices mayores al 20%.",
+      "figure": {
+        "value": "más de 20 %",
+        "meaning": "aumento de la intensidad de lluvias extremas"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque"
+      ],
+      "topics": [
+        "riesgos"
+      ],
+      "place": "costa norte del Perú",
+      "period": "2036–2065",
+      "interest": 4
+    },
+    {
+      "message": "En los Andes, las noches y días cálidos podrían aumentar más de la mitad hacia 2050.",
+      "explanation": "El estudio comparó tres modelos para 2036–2065 con el periodo 1981–2005. El calentamiento sería más marcado en la región andina.",
+      "quote": "En los Andes, los cambios indican aumentos en la magnitud de los índices de extremos de temperaturas en más de 2°C, y a nivel país, es la que presenta aumentos mayores a 50% en la frecuencia de ocurrencia de noches cálidas y días cálidos.",
+      "figure": {
+        "value": "más de 50 %",
+        "meaning": "aumento de noches y días cálidos"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "ancash",
+        "cajamarca",
+        "cusco",
+        "huancavelica",
+        "junin",
+        "pasco",
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "salud"
+      ],
+      "place": "Andes del Perú",
+      "period": "2036–2065",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía, la intensidad de las lluvias podría bajar 10% en promedio y habría menos días de lluvia intensa.",
+      "explanation": "Se compararon proyecciones de tres modelos con el clima de 1981–2005. La reducción prevista alcanza a la cantidad de días húmedos consecutivos y a la frecuencia de días de lluvia intensa; la reducción de intensidad cae dentro del rango de variación actual.",
+      "quote": "En la Amazonia, se ha identificado la reducción de los días húmedos consecutivos y del número de días con precipitaciones intensas y muy intensas. Las reducciones de la intensidad de la precipitación son del 10% en promedio y caen dentro del rango de la variabilidad actual.",
+      "figure": {
+        "value": "10 %",
+        "meaning": "reducción promedio de la intensidad de lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "amazonas",
+        "huanuco",
+        "junin",
+        "loreto",
+        "madre-de-dios",
+        "san-martin",
+        "ucayali"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "Amazonia peruana",
+      "period": "2036–2065",
+      "interest": 3
+    }
+  ],
+  "limits": "Son proyecciones bajo un escenario de altas emisiones, no un pronóstico. En varias zonas de la Amazonia, los cambios en la intensidad de la lluvia no tienen una señal clara."
+}

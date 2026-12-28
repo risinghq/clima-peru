@@ -1,0 +1,78 @@
+{
+  "study": {
+    "id": "PE_senamhi_2825",
+    "title": "Desarrollo de curvas pluviométricas Intensidad-Duración-Frecuencia (IDF) en Perú",
+    "year": 2023,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Cristian Albert Montesinos Cáceres",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      },
+      {
+        "name": "Natali Quijada Diaz",
+        "institutions": []
+      },
+      {
+        "name": "Leonardo Gutierrez Lope",
+        "institutions": []
+      },
+      {
+        "name": "Oscar Felipe-Obando",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2825",
+    "open_url": "https://hdl.handle.net/20.500.12542/2825"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Perú, 77 % de las tormentas empieza entre la una de la tarde y las once de la noche, y la mayoría dura de tres a seis horas.",
+      "explanation": "Revisaron 62 959 tormentas registradas por estaciones automáticas entre 2014 y 2019. Esto ayuda a anticipar cuándo suelen concentrarse las lluvias intensas.",
+      "quote": "El análisis exploratorio de los datos y la identificación de eventos de tormentas pluviométricas (TP) permitió saber que en el rango de 13:00 a 23:00 horas ocurre el 77 % de los eventos de TP (Figura 7), siendo las 16 horas la hora más predominante de inicio de los eventos de TP para cada región de precipitación máxima del Perú. Mientras para las duraciones, se encontró que más del 86.4 % de eventos de TP duran entre 3 y 6 horas",
+      "figure": {
+        "value": "77 %",
+        "meaning": "tormentas que empiezan entre 13:00 y 23:00"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "2014–2019",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, las lluvias fuertes podrían ser más frecuentes y acumular más agua bajo escenarios de cambio climático.",
+      "explanation": "Compararon tres modelos climáticos y su mediana con simulaciones del clima actual bajo escenarios de cambio climático. Esto advierte que las obras y la gestión del agua enfrentarían lluvias extremas distintas a las del pasado.",
+      "quote": "Bajo los escenarios de cambio climático examinados aquí, los modelos ACCESS1-0, HadGEM2-ES, MPI-ESM-LR y la Mediana, mostraron un cambio hacia una mayor frecuencia de fuertes precipitaciones y una mayor acumulación de las precipitaciones, comparadas con las simulaciones del clima actual.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "2035–2065",
+      "interest": 4
+    }
+  ],
+  "limits": "Las estimaciones para lluvias con periodos de retorno mayores de 200 años requieren registros históricos más largos. Los autores también señalan que usaron pocos modelos climáticos para medir toda la incertidumbre."
+}

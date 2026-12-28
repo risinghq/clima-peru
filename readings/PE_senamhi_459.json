@@ -1,0 +1,120 @@
+{
+  "study": {
+    "id": "PE_senamhi_459",
+    "title": "Evaluación de los escenarios de peligro hidrológico en los ríos Colca-Majes-Camaná",
+    "year": 2020,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Luis Metzger Terrazas",
+        "institutions": []
+      },
+      {
+        "name": "César Pantoja",
+        "institutions": []
+      },
+      {
+        "name": "C. Martínez",
+        "institutions": []
+      },
+      {
+        "name": "D. Yaranga",
+        "institutions": []
+      },
+      {
+        "name": "Carlos Millán Arancibia",
+        "institutions": []
+      },
+      {
+        "name": "G. Gutierrez",
+        "institutions": []
+      },
+      {
+        "name": "J. Cutipa",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/459",
+    "open_url": "https://hdl.handle.net/20.500.12542/459"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En los valles Majes-Camaná, una crecida extrema podría inundar hasta 3200 hectáreas.",
+      "explanation": "Se analizaron 22 años de caudales en Huatiapa y se trazaron las zonas inundables para crecidas extremas. El impacto podría extenderse ampliamente por la parte baja de la cuenca.",
+      "quote": "Para los caudales estimados con tiempo de retorno de 25 años, 50 años y 100 años se ha determinado que la superficie afectada por inundación podría alcanzar las 950.0 ha, 1689.0 ha y 3200 ha, respectivamente.",
+      "figure": {
+        "value": "3200 ha",
+        "meaning": "superficie inundable estimada"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "valles Majes-Camaná",
+      "period": "100 años de tiempo de retorno",
+      "interest": 4
+    },
+    {
+      "message": "Si falla el dique de Achoma, Huatiapa recibiría una crecida por encima del nivel de peligro.",
+      "explanation": "El modelo simuló una rotura del dique y calculó el caudal que llegaría a Huatiapa. El escenario comprometería zonas de Aplao y Corire, aguas abajo.",
+      "quote": "Este pico de caudal llegaría amortiguado en Huatiapa con aproximadamente 1000.0 m3/s, superando el umbral de peligro de inundación fijado en 400.0 m3/s.",
+      "figure": {
+        "value": "1000.0 m3/s",
+        "meaning": "caudal que llegaría a Huatiapa"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Huatiapa, cuenca Majes-Camaná",
+      "period": "2020",
+      "interest": 4
+    },
+    {
+      "message": "En marzo de 2020, una crecida del río inundó cultivos del valle de Majes.",
+      "explanation": "El registro de Huatiapa midió el caudal máximo ocurrido el 1 de marzo y se reportaron daños en zonas de cultivos del valle de Majes.",
+      "quote": "Durante el mes de marzo del presente año la cuenca experimentó eventos intensos de lluvias que provocaron inundaciones. El 1ro de marzo se alcanzó un caudal pico de 848.0 m3/s y se reportaron daños en zonas de cultivos del valle de Majes.",
+      "figure": {
+        "value": "848.0 m3/s",
+        "meaning": "caudal máximo registrado"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "riesgos"
+      ],
+      "place": "valle de Majes",
+      "period": "marzo de 2020",
+      "interest": 3
+    }
+  ],
+  "limits": "Las áreas inundables son escenarios estimados y no indican que la crecida ocurrirá en una fecha determinada. La simulación de la rotura del dique depende de supuestos sobre sus dimensiones y su falla."
+}

@@ -1,0 +1,75 @@
+{
+  "study": {
+    "id": "PE_senamhi_3270",
+    "title": "Estudio de vulnerabilidad climática de los recursos hídricos en las cuencas de los ríos Chillón, Rímac, Lurín y parte alta del Mantaro – Informe técnico N°6: resumen ejecutivo",
+    "year": 2015,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      },
+      {
+        "name": "Servicio de Agua Potable y Alcantarillado de Lima",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3270",
+    "open_url": "https://hdl.handle.net/20.500.12542/3270"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En las cuencas del Chillón, Rímac, Lurín y Alto Mantaro, el calor podría subir hasta 2 °C hacia 2045.",
+      "explanation": "Compararon 36 modelos para 2016-2045 con el clima de 1981-2005. El aumento sería mayor en invierno y en las cuencas medias y altas.",
+      "quote": "Todos los modelos globales de gruesa resolución espacial del CMIP5 analizados en este estudio, proyectan cambios positivos de la temperatura máxima y temperatura mínima, es decir aumentos que fluctúan entre +0.8\"C y 2\"C para el período 2OL6-2045, respecto a línea base climática 1981-2005.",
+      "figure": {
+        "value": "2 °C",
+        "meaning": "aumento máximo proyectado de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "lima",
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuencas de los ríos Chillón, Rímac, Lurín y Alto Mantaro",
+      "period": "2016–2045",
+      "interest": 4
+    },
+    {
+      "message": "En años de La Niña, los vientos del noreste y este pueden llevar más humedad a las partes bajas de las cuencas limeñas.",
+      "explanation": "El estudio examinó vientos satelitales y modelos en la costa central, y relacionó su confluencia con las lluvias bajas. En esos años, las lluvias pueden superar lo normal.",
+      "quote": "durante años El Niño Oscilación del Sur (ENOS) de fase negativas asociado a la confluencia de los vientos del noreste - este acentúan las lluvias de la zona baja principalmente, superando sus valores normales.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "franja costera y partes bajas de las cuencas del Rímac, Chillón y Lurín",
+      "period": "2000–2013",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones provienen de modelos globales de resolución gruesa y no bastan para gestionar el clima a escala de cuenca. La precipitación tiene una incertidumbre mayor, por lo que las magnitudes deben tomarse con cautela."
+}

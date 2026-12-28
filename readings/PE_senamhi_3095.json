@@ -1,0 +1,68 @@
+{
+  "study": {
+    "id": "PE_senamhi_3095",
+    "title": "Balance hídrico superficial cuenca del río Chicama",
+    "year": 2004,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3095",
+    "open_url": "https://hdl.handle.net/20.500.12542/3095"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "La cuenca del Chicama tiene un déficit anual de agua y no cubre la demanda hasta el punto de control de Salinar.",
+      "explanation": "El balance comparó la lluvia, la evaporación y el caudal medio entre 1969 y 1999. Esto indica una falta de agua superficial para los usos de la cuenca.",
+      "quote": "A nivel muiltianual la cuenca hasta el punto de control (Salinar) presenta una precipitción media areal de 583,2 mm y una evapotranpiración media areal de 843,7 mm, lo gue significa un déficit de 260,5 mm.",
+      "figure": {
+        "value": "260,5 mm",
+        "meaning": "déficit anual de agua"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca del río Chicama",
+      "period": "1969–1999",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del Chicama, la mayor parte de la lluvia cae entre noviembre y abril, y el resto del año es mucho más seco.",
+      "explanation": "El análisis de 31 años distribuyó la lluvia por meses y encontró una marcada concentración estacional. Esta diferencia condiciona cuándo llega la mayor parte del agua superficial.",
+      "quote": "El periodo lluvioso se inicia en el mes de noviembre y termina en abril del año siguiente; siendo en este periodo donde se produce el 84% de la precipitación total del año.",
+      "figure": {
+        "value": "84 %",
+        "meaning": "lluvia anual entre noviembre y abril"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Chicama",
+      "period": "1969–1999",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio describe condiciones históricas de 1969 a 1999; no permite afirmar cómo cambiará el agua en el futuro. Analiza el balance superficial y no la disponibilidad de agua subterránea."
+}

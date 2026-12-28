@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "PE_senamhi_450",
+    "title": "Determinación de umbrales de temperatura del aire y precipitación pluvial de la cuenca del río Chicama- regiones La Libertad y Cajamarca",
+    "year": 2013,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Tania Ita Vargas",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/450",
+    "open_url": "https://hdl.handle.net/20.500.12542/450"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En una zona de la cuenca del río Chicama, una lluvia diaria de 7,8 milímetros ya se considera extraordinaria.",
+      "explanation": "Se calcularon umbrales con lluvias diarias de la región I de la cuenca. La clasificación identifica como extraordinarias las lluvias que alcanzan o superan ese valor.",
+      "quote": "Por último, se clasificará a la precipitación como extraordinaria cuando alcance un valor superior o igual a los 7,8 mm en el acumulado diario.",
+      "figure": {
+        "value": "7,8 mm",
+        "meaning": "Umbral de lluvia extraordinaria"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "riesgos"
+      ],
+      "place": "subcuenca Bajo Chicama",
+      "period": "1934–1988",
+      "interest": 3
+    },
+    {
+      "message": "En la montaña del Alto Chicama, en julio se consideran muy bajas las temperaturas de 2,6 grados o menos.",
+      "explanation": "Se compararon los registros mensuales de temperatura de la estación Cachicadán. El resultado identifica el periodo y nivel de mayor frío en la zona alta.",
+      "quote": "En la parte alta o montañosa de ésta región (ver tabla 10), los menores valores de temperatura del aire (temperaturas muy bajas) se registran en el mes de julio bajo el umbral de 2,6 °C",
+      "figure": {
+        "value": "2,6 °C",
+        "meaning": "Umbral de temperatura muy baja"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "parte montañosa del Alto Chicama",
+      "period": "2001–2012",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio fija umbrales estadísticos, pero no demuestra que una lluvia o temperatura cause daños concretos. Tampoco permite atribuir estos extremos al cambio climático ni explica los mecanismos que los producen."
+}

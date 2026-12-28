@@ -1,0 +1,73 @@
+{
+  "study": {
+    "id": "PE_senamhi_446",
+    "title": "Impacto del Cambio Climático en Cultivos anuales de las Regiones de Cusco y Apurimac",
+    "year": 2011,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/446",
+    "open_url": "https://hdl.handle.net/20.500.12542/446"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Cusco y Apurímac, las cosechas podrían adelantarse hasta 13 días hacia 2030.",
+      "explanation": "El modelo simuló el desarrollo de papa, maíz, trigo, cebada y habas en seis localidades. El calor proyectado aceleraría su crecimiento y adelantaría la cosecha.",
+      "quote": "otra característica de los cultivos que es ligeramente alterada en el escenario futuro, es la fecha de cosecha que se adelantaría hasta en 13 días, en tanto asimismo el ciclo del cultivo se acortaría en ese mismo tiempo, en general para todos los cultivos.",
+      "figure": {
+        "value": "13 días",
+        "meaning": "Adelanto máximo de las cosechas"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco",
+        "apurimac"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Valles de Cusco y Apurímac",
+      "period": "hacia 2030",
+      "interest": 4
+    },
+    {
+      "message": "Con 28% menos lluvia en Sicuani, el déficit de rendimiento llegaría a entre 12% y 15% hacia 2030.",
+      "explanation": "La simulación comparó el rendimiento futuro con el actual bajo distintos cambios de lluvia. En Sicuani, la menor lluvia agravaría la falta de agua que ya afecta a los cultivos.",
+      "quote": "donde ocurría disminuciones de lluvia en niveles de 28% (Sicuani) estos porcentajes de déficit de rendimientos serían entre 12 a 15%.",
+      "figure": {
+        "value": "12 a 15 %",
+        "meaning": "Aumento del déficit de rendimiento"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "Sicuani",
+      "period": "hacia 2030",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados son referenciales porque usaron datos fenológicos generales, no características propias de cada cultivo local. El modelo tampoco contabilizó otros efectos, como el aumento del dióxido de carbono."
+}

@@ -1,0 +1,101 @@
+{
+  "study": {
+    "id": "PE_senamhi_90",
+    "title": "Extreme rainfall forecast with the WRF-ARW model in the Central Andes of Peru",
+    "year": 2018,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "A.S. Moya-álvarez",
+        "institutions": []
+      },
+      {
+        "name": "J. Gálvez",
+        "institutions": []
+      },
+      {
+        "name": "A. Holguín",
+        "institutions": []
+      },
+      {
+        "name": "R. Estevan",
+        "institutions": []
+      },
+      {
+        "name": "S. Kumar",
+        "institutions": []
+      },
+      {
+        "name": "E. Villalobos",
+        "institutions": []
+      },
+      {
+        "name": "D. Martínez-Castro",
+        "institutions": []
+      },
+      {
+        "name": "Yamina Silva",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/90",
+    "open_url": "https://hdl.handle.net/20.500.12542/90"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Las lluvias más fuertes se concentraron en la mitad sur de la cuenca del Mantaro, con un máximo de 57,8 milímetros en Tunelcero.",
+      "explanation": "Revisaron 40 lluvias extremas registradas en 30 estaciones de la cuenca. El mayor acumulado estuvo en el sur y cerca de la cordillera occidental.",
+      "quote": "The maximum value (57.8 mm) was recorded in Tunelcero, precisely where the southernmost station is located, and in the region of the western mountain range.",
+      "figure": {
+        "value": "57,8 mm",
+        "meaning": "máxima lluvia diaria registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del Mantaro",
+      "period": "2009–2012",
+      "interest": 3
+    },
+    {
+      "message": "Durante las lluvias extremas del Mantaro, hubo más humedad de lo normal desde la Amazonía hacia los Andes del centro y sur del Perú.",
+      "explanation": "Compararon la humedad durante 40 lluvias extremas con el promedio de la temporada lluviosa entre 1981 y 2017. Esa entrada de humedad acompañó las condiciones de lluvia intensa en la cuenca.",
+      "quote": "Relative humidity anomalies lie in the 8–12% range in the southern half of Peru and in upstream regions of the Amazon.",
+      "figure": {
+        "value": "8–12 %",
+        "meaning": "aumento de humedad observado"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del Mantaro",
+      "period": "1981–2017",
+      "interest": 3
+    }
+  ],
+  "limits": "Las conclusiones se basan en 40 casos de 2009–2012 y no necesariamente representan todas las lluvias del Perú. Las posibles causas del error del modelo requieren pruebas adicionales."
+}

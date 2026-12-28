@@ -1,0 +1,76 @@
+{
+  "study": {
+    "id": "PE_senamhi_2721",
+    "title": "Sistema de Alerta Temprana en zona de aluviones",
+    "year": 2016,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Jorge Chira La Rosa",
+        "institutions": []
+      },
+      {
+        "name": "J.M. Kuroiwa",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2721",
+    "open_url": "https://hdl.handle.net/20.500.12542/2721"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Chosica, los huaycos podrían comenzar en media hora con lluvias de tres milímetros por hora y diez milímetros al día.",
+      "explanation": "El equipo revisó lluvias y reportes de huaycos en la cuenca media-alta del Rímac. Eso deja muy poco tiempo para avisar y evacuar a la población.",
+      "quote": "En base al análisis de información hidrológica e histórica se estimó el tiempo de inicio de escorrentía y ocurrencia de aluviones en aproximadamente media hora. El umbral de escorrentía es una intensidad relativamente baja, de 3 mm/hora y una precipitación diaria total de 10 mm.",
+      "figure": {
+        "value": "3 mm/hora",
+        "meaning": "Lluvia que inicia la escorrentía"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cuenca media-alta del río Rímac, Chosica",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Si se instala el sistema propuesto en Chosica, los beneficios anuales superarían sus costos de operación.",
+      "explanation": "El estudio calculó los costos del sistema y las pérdidas que podrían evitarse en la carretera y los servicios de salud. La evaluación económica considera viable la propuesta, pero no prueba todavía su funcionamiento en campo.",
+      "quote": "Asimismo, basado en un estudio del Ministerio de economía y Finanzas, se ha calculado las perdidas evitadas, considerando la interrupción a la carretera y a los gastos en salud evitados, como Pérdidas de Tiempo Evitadas, Costo de Trasbordo Carga evitados, Perdidas productos Perecibles evitados, Perdidas en Atención Hospitalaria, los cuales totalizaban anualmente $ 561331 dólares evitados, el cual se generó una relación B/C de 1.47",
+      "figure": {
+        "value": "1,47 veces",
+        "meaning": "Beneficios frente a costos"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "salud"
+      ],
+      "place": "Chosica",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "La alerta temprana propuesta no fue implementada ni probada durante un huayco, por lo que el estudio no demuestra que efectivamente reduzca muertes o daños. La evaluación económica depende de pérdidas evitadas estimadas."
+}

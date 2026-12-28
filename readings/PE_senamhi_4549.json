@@ -1,0 +1,99 @@
+{
+  "study": {
+    "id": "PE_senamhi_4549",
+    "title": "Diseño de un seguro indexado como mecanismo de transferencia del riesgo climático en la región Lima",
+    "year": 2025,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/4549",
+    "open_url": "https://hdl.handle.net/20.500.12542/4549"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la región Lima, el exceso o la falta de lluvia se asociaron con casi todas las indemnizaciones del seguro agrícola en 2022-2023.",
+      "explanation": "El estudio comparó los pagos del seguro agrícola con los eventos meteorológicos de esa campaña. La mayor parte de las indemnizaciones se asoció con el exceso o la falta de lluvia.",
+      "quote": "Tomando como referencia las indemnizaciones de la campaña agrícola 2022-2023 (ver Tabla 2) el 95.6% de estas se encuentran asociadas a la variable meteorológica precipitación, ya sea por exceso (huaico, lluvia excesiva, exceso de humedad, enfermedades e inundación) o por deficiencia (sequía).",
+      "figure": {
+        "value": "95,6 %",
+        "meaning": "Indemnizaciones asociadas a la lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "riesgos"
+      ],
+      "place": "región Lima",
+      "period": "campaña agrícola 2022-2023",
+      "interest": 4
+    },
+    {
+      "message": "En la región Lima, dos de cada tres avisos de daño de marzo de 2023 llegaron en solo tres días.",
+      "explanation": "El estudio revisó 456 avisos del seguro agrícola y comparó sus fechas de reporte. La concentración muestra que muchos daños se comunicaron en pocos días.",
+      "quote": "Asimismo, entre los días 13, 14 y 15 de marzo de 2023, se reportaron 210 avisos de siniestro, es decir, el 66% de los avisos del mes (ver Figura 3).",
+      "figure": {
+        "value": "66 %",
+        "meaning": "Avisos reportados en tres días"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos",
+        "agua"
+      ],
+      "place": "región Lima",
+      "period": "marzo de 2023",
+      "interest": 3
+    },
+    {
+      "message": "En Cochas, un seguro por 21 días secos o más habría pagado en cinco de los 43 años simulados.",
+      "explanation": "El estudio simuló este seguro con 43 años de lluvias y estimó pagos en cinco años. El ejemplo ayuda a comparar una cobertura menos frecuente con otra más cara y frecuente.",
+      "quote": "En cambio, en el escenario correspondiente al número de días secos igual o mayor que 21 días, se hubiesen pagado indemnizaciones en 5 años de los 43 años (ver Figura 12).",
+      "figure": {
+        "value": "5 años",
+        "meaning": "Años con pagos en la simulación"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "riesgos"
+      ],
+      "place": "sector estadístico Cochas, distrito de Gorgor, provincia de Cajatambo",
+      "period": "1981-2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El propio estudio advierte que el historial del seguro es corto y no refleja por completo el riesgo climático. La propuesta es un ejemplo: aún recomienda probar otros índices, hacer simulaciones y definir el diseño final."
+}

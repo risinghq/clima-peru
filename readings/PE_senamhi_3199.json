@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "PE_senamhi_3199",
+    "title": "Balance hídrico superficial cuenca del río Chaman",
+    "year": 2004,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Héctor Alberto Vera Arévalo",
+        "institutions": []
+      },
+      {
+        "name": "Juan Julio Ordóñez Gálvez",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3199",
+    "open_url": "https://hdl.handle.net/20.500.12542/3199"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del río Chaman, casi toda la lluvia cae entre noviembre y abril.",
+      "explanation": "El análisis de lluvias mensuales de 1969 a 1999 mostró que la temporada lluviosa concentra casi toda la precipitación anual. Esto marca cuándo se concentra el aporte natural de agua.",
+      "quote": "El período lluvioso se inicia en el mes de noviembre y termina en abril del año siguiente; siendo en este período donde se produce el 960,6 de la precipitación totaldelaño.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Chaman",
+      "period": "1969–1999",
+      "interest": 3
+    },
+    {
+      "message": "En la cuenca del río Chaman, la lluvia queda 851,5 milímetros por debajo de la evaporación y transpiración estimadas.",
+      "explanation": "Con datos de 1969 a 1999, el balance comparó la lluvia media con la evaporación y transpiración estimadas. La diferencia indica un déficit hídrico en la cuenca.",
+      "quote": "A nivel muiltianual Ia cuenca hasta el á¡ea de recepción (Cherrepe) presenüa una precipitción media areal de 155,2 mm y una evapotranpiración media areal de 1006,7 mm, lo que significa un déficit de 851,5 mm.",
+      "figure": {
+        "value": "851,5 mm",
+        "meaning": "déficit medio de agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca del río Chaman hasta Cherrepe",
+      "period": "1969–1999",
+      "interest": 3
+    },
+    {
+      "message": "En la cuenca del río Chaman, el agua no alcanza para cubrir la demanda y el río Zaña aporta parte de lo que falta, sobre todo durante las crecidas.",
+      "explanation": "El caudal usado para Cherrepe fue de 3,9 metros cúbicos por segundo y se comparó con el balance de la cuenca. El estudio atribuye parte de la cobertura del déficit al aporte del río Zaña en época de crecidas.",
+      "quote": "Considerando que el caudal medido es de 3,9 m3/s que equivale a 8,49 mm, nos indica que la cuenca no satisface las demanadas de agua en la zona, déficit que en parte es cubierto por el aporte de agua del río Zaña sobretodo en época de avenidas.",
+      "figure": {
+        "value": "3,9 m³/s",
+        "meaning": "caudal medido en Cherrepe"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Cherrepe",
+      "period": "1969–1999",
+      "interest": 4
+    }
+  ],
+  "limits": "El caudal de Cherrepe se estimó usando información de la estación Batan, ubicada en la cuenca del río Zaña. El balance no permite saber por sí solo cuánto consume cada usuario ni garantizar agua disponible en cada punto de la cuenca."
+}

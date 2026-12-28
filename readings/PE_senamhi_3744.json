@@ -1,0 +1,102 @@
+{
+  "study": {
+    "id": "PE_senamhi_3744",
+    "title": "Estudio de determinación de la intensidad de Islas de Calor Urbana en Lima Metropolitana",
+    "year": 2022,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Patricia Porras",
+        "institutions": []
+      },
+      {
+        "name": "Dora Marin",
+        "institutions": []
+      },
+      {
+        "name": "Wil Laura",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3744",
+    "open_url": "https://hdl.handle.net/20.500.12542/3744"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Santa Anita, el aire urbano llegó a estar casi nueve grados más caliente que en Ñaña a las 11 de la mañana.",
+      "explanation": "Compararon las temperaturas horarias de una estación urbana y otra rural entre 2018 y 2020. Ese contraste señala la mayor diferencia observada entre las estaciones comparadas en Lima Este.",
+      "quote": "El evento de ICU más resaltante ocurrió el 17 de diciembre de 2019 a las 11 horas, siendo el espacio urbano de Santa Anita más caliente (ICU= 8.8ºC) que el espacio rural de Ñaña en Lima Este; es decir, a esa hora se registró la máxima diferencia de temperaturas del aire entre los dos espacios analizados (rural y urbano).",
+      "figure": {
+        "value": "8,8 °C",
+        "meaning": "Diferencia máxima entre ciudad y campo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades",
+        "riesgos"
+      ],
+      "place": "Santa Anita y Ñaña, Lima Este",
+      "period": "2018–2020",
+      "interest": 4
+    },
+    {
+      "message": "Durante la ola de calor de enero de 2019, San Juan de Lurigancho tuvo la mayor diferencia de calor urbano por la noche.",
+      "explanation": "El estudio comparó el calor urbano durante una ola de calor ocurrida a fines de enero de 2019. San Juan de Lurigancho fue el punto urbano con la diferencia nocturna más alta frente al entorno rural.",
+      "quote": "Durante la ola de calor de finales de enero de 2019 se evidenció que la intensidad de las ICU nocturnas se incrementaron; la máxima ICU nocturna se registró en el distrito de San Juan de Lurigancho, alcanzando hasta 3.5°C.",
+      "figure": {
+        "value": "3,5 °C",
+        "meaning": "Diferencia nocturna máxima"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "ciudades"
+      ],
+      "place": "San Juan de Lurigancho",
+      "period": "enero de 2019",
+      "interest": 3
+    },
+    {
+      "message": "En Lima, la diferencia de calor entre zonas urbanas y Ancón tendió a ser mayor cuando el aire estaba más seco.",
+      "explanation": "Relacionaron las diferencias de temperatura entre estaciones urbanas y rurales con la humedad del aire. La relación apareció frente a Ancón, pero no frente a Ñaña, por lo que varía según el lugar.",
+      "quote": "Existe una correlación negativa entre las ICU y la humedad relativa tanto en el periodo nocturno (r=-0.57) como en el diurno (r=-0.55) respecto al ámbito rural de Ancón (Lima norte).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades"
+      ],
+      "place": "Lima norte y Ancón",
+      "period": "2018–2020",
+      "interest": 3
+    }
+  ],
+  "limits": "Las mediciones solo cubrieron ocho estaciones y no representan por igual todos los distritos de Lima. Las olas de calor se analizaron con pocos años de datos, así que no permiten generalizar su frecuencia ni probar causas."
+}

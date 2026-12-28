@@ -1,0 +1,92 @@
+{
+  "study": {
+    "id": "PE_senamhi_476",
+    "title": "Caracterización del peligro por movimiento en masa debido a lluvias extremas en las quebradas Santo Domingo y La Cantuta : informe final",
+    "year": 2020,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Henry Joel Asencios Astorayme",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/476",
+    "open_url": "https://hdl.handle.net/20.500.12542/476"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Santo Domingo y La Cantuta, los depósitos de sedimentos pueden alimentar huaicos durante lluvias extremas.",
+      "explanation": "Los depósitos aluviales son la principal fuente de sedimentos. La mezcla de agua y sedimentos puede formar flujos de escombros activados por lluvias extremas.",
+      "quote": "Se ha encontrado que los depósitos sedimentarios aluviales contienen clastos semi-redondeados embutidos en una matriz de arenas con escaza presencia de limos (<2%).",
+      "figure": {
+        "value": "<2 %",
+        "meaning": "Proporción de materiales finos"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "quebradas Santo Domingo y Cantuta, Chosica",
+      "period": "2020",
+      "interest": 3
+    },
+    {
+      "message": "Una tormenta extrema podría afectar a buena parte de la población asentada en Santo Domingo y Cantuta.",
+      "explanation": "El estudio simuló el recorrido del agua y los sedimentos para una tormenta estadísticamente esperada una vez en cien años. El resultado ubica una amenaza amplia sobre la población del abanico aluvial.",
+      "quote": "Los resultados sugieren que, de ocurrir una tormenta con PR de 100 años, se afectaría una buena parte de la población asentada.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "quebradas Santo Domingo y Cantuta, Chosica",
+      "period": "hacia 100 años",
+      "interest": 4
+    },
+    {
+      "message": "En Santo Domingo y Cantuta, la lluvia podría hacer que el agua que corre por la superficie aumente dos horas antes.",
+      "explanation": "El modelo comparó diez formas de repartir una tormenta de seis horas y encontró respuestas muy distintas. Esa diferencia cambia el tiempo disponible para alertar a la población.",
+      "quote": "Asimismo, el hidrograma de CH10% recién comienza a ascender aproximadamente 2 horas después de CH90%.",
+      "figure": {
+        "value": "2 horas",
+        "meaning": "Diferencia en el inicio de la escorrentía"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "quebradas Santo Domingo y Cantuta, Chosica",
+      "period": "hacia 100 años",
+      "interest": 3
+    }
+  ],
+  "limits": "Las simulaciones no pudieron validarse porque no existen mediciones del agua ni de los sedimentos durante una activación. Además, se supuso que la lluvia cae de manera uniforme sobre ambas quebradas."
+}

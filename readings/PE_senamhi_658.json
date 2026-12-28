@@ -1,0 +1,86 @@
+{
+  "study": {
+    "id": "PE_senamhi_658",
+    "title": "Towards a more consistent eco-hydrological modelling through multi-objective calibration: a case study in the Andean Vilcanota River basin, Peru",
+    "year": 2020,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Carlos Fernández Palomino",
+        "institutions": []
+      },
+      {
+        "name": "F.F. Hattermann",
+        "institutions": []
+      },
+      {
+        "name": "V. Krysanova",
+        "institutions": []
+      },
+      {
+        "name": "Fiorella Vega-Jácome",
+        "institutions": []
+      },
+      {
+        "name": "A. Bronstert",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/658",
+    "open_url": "https://hdl.handle.net/20.500.12542/658"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del Vilcanota, casi ocho de cada diez litros del caudal corresponden al flujo de base, alimentado en parte por acuíferos profundos.",
+      "explanation": "El estudio calculó el balance hídrico de la cuenca entre 1985 y 2015. Esto muestra la importancia del agua subterránea para el abastecimiento durante la época seca.",
+      "quote": "The baseflow is the main component of the long-term streamflow (78% of it, on average) with an important contribution from deep aquifers that sustains the dry-season baseflow.",
+      "figure": {
+        "value": "78 %",
+        "meaning": "Parte del caudal proveniente del subsuelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": "cuenca del río Vilcanota",
+      "period": "1985–2015",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del Vilcanota, los pastizales combinan una mayor producción de agua con un aporte alto de caudal de base.",
+      "explanation": "El modelo comparó el agua producida y el aporte subterráneo entre distintos usos del suelo. Los pastizales combinaron mayor producción de agua con un aporte alto al caudal.",
+      "quote": "We observed, however, that pasture presents important hydrological services such as greater water yields and higher rates of baseflow simultaneously in comparison to forest, which shows higher baseflow but poor water yields in VRB.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca del río Vilcanota",
+      "period": "1985–2015",
+      "interest": 3
+    }
+  ],
+  "limits": "El reparto entre agua superficial y subterránea se estimó con un modelo y filtros indirectos, no con mediciones directas. Por eso no permite asegurar que el mismo patrón ocurra en toda la cordillera."
+}

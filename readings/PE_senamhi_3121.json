@@ -1,0 +1,78 @@
+{
+  "study": {
+    "id": "PE_senamhi_3121",
+    "title": "Determinación de Vulnerabilidad a la Sequía en el Perú",
+    "year": 2024,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Sofia Marisol Endara Huanca",
+        "institutions": []
+      },
+      {
+        "name": "Karina Obregon",
+        "institutions": []
+      },
+      {
+        "name": "Waldo Lavado Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3121",
+    "open_url": "https://hdl.handle.net/20.500.12542/3121"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Perú, tres de cada diez distritos tienen vulnerabilidad alta ante la sequía.",
+      "explanation": "El estudio integró indicadores sociales, económicos y ambientales de los distritos del país. Esto ubica a casi un quinto adicional en vulnerabilidad muy alta.",
+      "quote": "En relación a la vulnerabilidad global predomina la categoría “Alta” con el 30.91 % de distritos, el 19.75 % con categoría “Muy alta” y 18.79 % con categoría media.",
+      "figure": {
+        "value": "30,91 %",
+        "meaning": "Distritos con vulnerabilidad alta"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "sociedad"
+      ],
+      "place": null,
+      "period": "2024",
+      "interest": 5
+    },
+    {
+      "message": "En Tacna, casi un tercio de los distritos tiene vulnerabilidad alta ante la sequía y otro tanto, muy alta.",
+      "explanation": "El estudio comparó los niveles de vulnerabilidad global entre los distritos costeros. Tacna aparece entre los departamentos costeros con mayor concentración de vulnerabilidad elevada.",
+      "quote": "10 TACNA 12.50 12.50 12.50 31.25 31.25 16",
+      "figure": {
+        "value": "31,25 %",
+        "meaning": "Distritos con vulnerabilidad muy alta"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tacna"
+      ],
+      "topics": [
+        "riesgos",
+        "agua",
+        "sociedad"
+      ],
+      "place": "departamento de Tacna",
+      "period": "2024",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no incluye información sobre la capacidad de adaptación de la población o los sistemas. Sus resultados describen vulnerabilidad, pero no calculan por sí solos el riesgo ni los daños de una sequía específica."
+}

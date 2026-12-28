@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "PE_senamhi_1918",
+    "title": "Caracterización y zonificación por aptitud agroclimática del cultivo de Café (Coffea arabica) en las provincias de Jaén y San Ignacio, Cajamarca",
+    "year": 2020,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1918",
+    "open_url": "https://hdl.handle.net/20.500.12542/1918"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Jaén y San Ignacio, casi nueve de cada diez hectáreas son medianamente aptas para café, pero tienen alguna limitación.",
+      "explanation": "El estudio cruzó suelo, clima, altitud y pendiente en ambas provincias. Esto indica que el café puede crecer allí, aunque no necesariamente logre su máximo desarrollo.",
+      "quote": "La mayor parte del territorio entra dentro de la clasificación moderadamente apto, siendo esta el 89.5 % del área de estudio (Mapa 10), la cual alberga diferentes tipos de limitaciones entre limitaciones de suelo (pH, textura y profundidad efectiva), de clima (temperatura y precipitación) y de territorio (altitud y pendiente).",
+      "figure": {
+        "value": "89,5 %",
+        "meaning": "Área medianamente apta para café"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "provincias de Jaén y San Ignacio",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En Jaén y San Ignacio, el suelo es el principal freno para el café, por encima del clima.",
+      "explanation": "La zonificación combinó datos de suelo y clima en las dos provincias. La mayor parte quedó con limitaciones fuertes de ambos componentes, pero el suelo pesó más.",
+      "quote": "A modo general se puede decir sobre la aptitud de clima y suelo para el cultivo de café en el área de estudio que, el tipo de aptitud más común es la moderadamente apta con fuerte limitación de suelo y clima, representando un 68,9 % del área total de estudio. También se puede decir que la principal limitante es el suelo; además que la clasificación no apta representa sólo un 0,02 %, siendo esta muy reducida.",
+      "figure": {
+        "value": "68,9 %",
+        "meaning": "Área con fuertes limitaciones de suelo y clima"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "provincias de Jaén y San Ignacio",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En El Limón, Jaén, llovieron en promedio 367 milímetros al año, una cantidad insuficiente para el café.",
+      "explanation": "Se compararon las lluvias acumuladas de seis estaciones de Jaén durante 1990–2019. En El Limón, el agua disponible quedó clasificada como no apta para el cultivo.",
+      "quote": "mientras que las estaciones Jaén, Hacienda Pucará, Sallique y El Limón, ubicadas a 618, 1061, 1804 y 1110 msnm respectivamente, presentan valores de precipitación acumulada anual de 732, 593, 432 y 367 mm respectivamente, proporcionando humedad insuficiente para un desarrollo apto del cultivo de café, entrando en la clasificación de no apto.",
+      "figure": {
+        "value": "367 mm",
+        "meaning": "Lluvia anual en El Limón"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "El Limón, provincia de Jaén",
+      "period": "1990–2019",
+      "interest": 3
+    }
+  ],
+  "limits": "La zonificación indica aptitud potencial, pero no permite asegurar el rendimiento real ni la rentabilidad del café. Usa promedios históricos y no estima cómo cambiarán estas condiciones en el futuro."
+}

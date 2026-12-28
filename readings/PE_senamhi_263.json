@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "PE_senamhi_263",
+    "title": "Caracterización hidroclimática del distrito del Vilque - Puno",
+    "year": 2019,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Tannia Sánchez Bernardo",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/263",
+    "open_url": "https://hdl.handle.net/20.500.12542/263"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Vilque, casi toda la lluvia cae entre octubre y abril, y el periodo más seco va de mayo a setiembre.",
+      "explanation": "Se analizaron las lluvias mensuales del distrito entre 1995 y 2018. La agricultura enfrenta una marcada diferencia entre la época lluviosa y la seca.",
+      "quote": "La precipitación media anual en el distrito de Vilque es de 697 mm, los valores extremos mensuales son 154 mm en enero y 2 mm en junio. El comportamiento de la lluvia es de régimen estacional con módulos importantes durante octubre a abril que representan el 94% del valor anual; con módulos menores en los meses de mayo a setiembre que corresponden al 5% del valor anual.",
+      "figure": {
+        "value": "94 %",
+        "meaning": "Lluvia caída entre octubre y abril"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "distrito de Vilque",
+      "period": "1995–2018",
+      "interest": 3
+    },
+    {
+      "message": "En Vilque, las noches de julio bajan en promedio a 3,6 grados bajo cero y el frío aumenta en las zonas más altas.",
+      "explanation": "Se calcularon las temperaturas mínimas mensuales y su variación según la altura del distrito. El frío nocturno puede afectar a las personas, los animales y los cultivos de las partes altas.",
+      "quote": "En el distrito de Vilque la temperatura mínima multianual alcanza los 0.9º C, siendo el mes más cálido febrero con una temperatura de 4.3ºC y el mes más frio es julio con una temperatura de -3.6ºC. Espacialmente la temperatura mínima en el distrito decrece con la altitud desde 3ºC hasta -10ºC.",
+      "figure": {
+        "value": "−3,6 °C",
+        "meaning": "Temperatura mínima promedio de julio"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "salud"
+      ],
+      "place": "distrito de Vilque",
+      "period": "1995–2018",
+      "interest": 3
+    },
+    {
+      "message": "En Vilque, Ccollpacucho pierde por el agua casi 38 toneladas de suelo por hectárea al año, según una estimación.",
+      "explanation": "Se estimó la pérdida de suelo por lluvia entre 1981 y 2018 en las cinco cuencas del distrito. Ccollpacucho aparece como la zona más expuesta al desgaste del suelo.",
+      "quote": "La microcuenca Ccollpacucho presenta mayor perdidas de suelo por erosión hídrica de 37.7 tn/ha/año y la subcuenca Conaviri presenta menor perdida de suelo con 14.6 tn/Ha/año. En los dos casos el grado de erosión es catalogado como moderado",
+      "figure": {
+        "value": "37,7 toneladas por hectárea al año",
+        "meaning": "Pérdida media de suelo en Ccollpacucho"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "microcuenca Ccollpacucho",
+      "period": "1981–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "Los caudales no fueron medidos directamente en Vilque: fueron estimados usando información de la cuenca del río Coata. El estudio describe condiciones pasadas y no permite saber cómo cambiarán en el futuro."
+}

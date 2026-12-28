@@ -1,0 +1,71 @@
+{
+  "study": {
+    "id": "PE_senamhi_448",
+    "title": "Estudio de caracterización climática de la cuenca del río Chicama",
+    "year": 2013,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Tania Ita Vargas",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/448",
+    "open_url": "https://hdl.handle.net/20.500.12542/448"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del Chicama llueve más en las zonas altas y hacia el este, sobre todo desde unos 2 800 metros.",
+      "explanation": "El estudio comparó la lluvia anual en distintas alturas y zonas de la cuenca. Esto distingue dónde se concentra el agua para la agricultura y los ríos.",
+      "quote": "Las precipitaciones son mayores en las zonas ubicadas a mayor altitud (aproximadamente sobre los 2 800 m.s.n.m.) y más al este de la cuenca.",
+      "figure": {
+        "value": "2 800 metros",
+        "meaning": "altura desde la que aumenta la lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "la-libertad",
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca del río Chicama",
+      "period": "1971–2010",
+      "interest": 3
+    },
+    {
+      "message": "El Bajo Chicama mantiene un clima seco durante todo el año, pese a que la lluvia aumenta algo en verano.",
+      "explanation": "Los registros de la estación Casa Grande compararon mes a mes la temperatura y la lluvia. La zona costera enfrenta escasez de lluvias en todas las estaciones.",
+      "quote": "Durante los 12 meses del año, la curva de temperatura supera considerablemente al de precipitación, esto nos indica que la región presenta un clima seco durante todo el año.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "la-libertad"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "subcuenca Bajo Chicama",
+      "period": "1971–2010",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio describe condiciones climáticas, pero no permite saber si el clima está cambiando con el tiempo. Los periodos de observación no son iguales en todas las estaciones y faltan registros en algunas zonas."
+}

@@ -1,0 +1,85 @@
+{
+  "study": {
+    "id": "PE_senamhi_437",
+    "title": "Regionalización y caracterización de sequias en el Perú",
+    "year": 2015,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Fiorella Vega-Jácome",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/437",
+    "open_url": "https://hdl.handle.net/20.500.12542/437"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "El altiplano y la selva alta norte tuvieron más sequías que otras zonas del Perú; en el altiplano fueron más cortas.",
+      "explanation": "Se revisaron las lluvias mensuales de 1970 a 2014 y se agruparon las zonas con patrones parecidos. Esto señala una presión frecuente sobre el agua en el altiplano.",
+      "quote": "En términos de cantidad de eventos, las regiones 2 – LT (Altiplano) y la región NS (Selva alta norte) presentaron el mayor número de eventos secos el país, mientras que la región 6-CN es la que menos eventos secos presentó durante el periodo de análisis. En relación a la duración de las sequías, las regiones que presentaron mayor duración fueron la región 4-AN y 8-CC, pertenecientes a la selva alta norte y la costa central, respectivamente; mientras que las menores duraciones se evidenciaron en la región 2-LT (Altiplano).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "tiempo"
+      ],
+      "place": "Altiplano",
+      "period": "1970–2014",
+      "interest": 4
+    },
+    {
+      "message": "Las sequías duraron más en la selva alta norte y la costa central que en otras regiones del país.",
+      "explanation": "El estudio comparó cuánto duró cada periodo seco en ocho regiones formadas con estaciones meteorológicas. Los episodios prolongados pueden complicar la planificación del agua y las actividades que dependen de ella.",
+      "quote": "En relación a la duración de las sequías, las regiones que presentaron mayor duración fueron la región 4-AN y 8-CC, pertenecientes a la selva alta norte y la costa central, respectivamente; mientras que las menores duraciones se evidenciaron en la región 2-LT (Altiplano).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "tiempo"
+      ],
+      "place": "Selva alta norte y costa central",
+      "period": "1970–2014",
+      "interest": 4
+    },
+    {
+      "message": "En la costa sur y el altiplano, las sequías tendieron a intensificarse entre junio y noviembre durante el periodo estudiado.",
+      "explanation": "Se compararon los cambios estacionales de las lluvias en las regiones agrupadas por patrones similares. La señal fue estadísticamente clara en esas dos zonas y puede aumentar su exposición a sequías fuertes.",
+      "quote": "A nivel regional se evidenció una tendencia significativa a la intensificación de los eventos de sequía tanto en la costa sur (región 5-CS) como en la región del altiplano (región 2-LT), enfocadas en los periodos de JJA y SON con menor intensidad.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "agua",
+        "tiempo"
+      ],
+      "place": "Costa sur y altiplano",
+      "period": "1970–2014",
+      "interest": 4
+    }
+  ],
+  "limits": "El indicador usado solo considera la lluvia y no la evaporación ni todos los efectos de una sequía. La falta de estaciones en la Amazonía deja mayor incertidumbre sobre esa zona."
+}

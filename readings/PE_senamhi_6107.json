@@ -1,0 +1,126 @@
+{
+  "study": {
+    "id": "PE_senamhi_6107",
+    "title": "Evaluación de patrones espacio-temporales de sequías hidrológicas diarias en el Perú",
+    "year": 2026,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Jonathan Giovanni Qquenta Chambi",
+        "institutions": []
+      },
+      {
+        "name": "Harold Omar Llauca Soto",
+        "institutions": []
+      },
+      {
+        "name": "Katherin Samantha Vásquez Escobar",
+        "institutions": []
+      },
+      {
+        "name": "Waldo Sven Lavado Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/6107",
+    "open_url": "https://hdl.handle.net/20.500.12542/6107"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la vertiente del Amazonas, los ríos tuvieron poco caudal entre 49% y 70% del tiempo entre 1981 y 2023.",
+      "explanation": "El estudio calculó los caudales diarios de la vertiente amazónica durante 43 años. Esto indica que la escasez de agua allí es recurrente, pese al gran volumen de sus ríos.",
+      "quote": "Si bien los volúmenes absolutos de agua son de orden de magnitud mayores que en otras vertientes, el hecho de que los caudales permanezcan por debajo del umbral normal entre el 49% y 70% del tiempo deja en evidencia que la sequía hidrológica no es un evento esporádico, sino una condición recurrente y estructural del sistema.",
+      "figure": {
+        "value": "49–70 %",
+        "meaning": "Tiempo con caudales bajos"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "vertiente del Amazonas",
+      "period": "1981–2023",
+      "interest": 4
+    },
+    {
+      "message": "En la vertiente del Pacífico, los ríos estuvieron por debajo de su caudal normal entre 45% y 74% del tiempo.",
+      "explanation": "Se analizaron los caudales diarios de las estaciones del Pacífico entre 1981 y 2023. La falta de agua no aparece solo durante sequías excepcionales, sino que forma parte del régimen habitual de varios ríos.",
+      "quote": "En el Pacífico, los valores de LFI, superiores a 0.45 en todas las estaciones y con máximos que alcanzan 0.74, indican que los caudales se mantienen por debajo del umbral de normalidad entre el 45% y 74% del tiempo.",
+      "figure": {
+        "value": "45–74 %",
+        "meaning": "Tiempo con caudales bajos"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "vertiente del Pacífico",
+      "period": "1981–2023",
+      "interest": 4
+    },
+    {
+      "message": "El Ciruelo, en la vertiente del Pacífico, tuvo 42 sequías entre 1981 y 2023, entre las cifras más altas de las estaciones estudiadas.",
+      "explanation": "El estudio contó los eventos diarios de sequía en cada estación durante 43 años. El resultado identifica a El Ciruelo como una zona con sequías hidrológicas recurrentes.",
+      "quote": "A nivel general (Figura 26), se observa que algunas estaciones como El Ciruelo (42 eventos) en el Pacífico y Puente Cunyac (38 eventos) en el Atlántico registran la mayor cantidad de eventos de SH en todo el periodo de estudio, lo que indica una alta susceptibilidad a condiciones secas recurrentes en estas zonas.",
+      "figure": {
+        "value": "42 eventos",
+        "meaning": "Sequías registradas en El Ciruelo"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "estación El Ciruelo, cuenca Chira",
+      "period": "1981–2023",
+      "interest": 3
+    },
+    {
+      "message": "En la vertiente del Amazonas, ocho estaciones registraron un aumento significativo del caudal entre 1981 y 2023.",
+      "explanation": "El estudio comparó las tendencias de los caudales medidos y simulados en las estaciones amazónicas. El cambio fue extendido en varios puntos de la cuenca, aunque el estudio no demuestra su causa.",
+      "quote": "En la Vertiente del Amazonas, donde se identifica una clara señal de cambio. Ocho estaciones, incluyendo a Borja, Tamshiyacu, Tabatinga y Pucallpa, exhiben tendencias crecientes significativas.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja",
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "vertiente del Amazonas",
+      "period": "1981–2023",
+      "interest": 3
+    }
+  ],
+  "limits": "Los caudales fueron simulados y la incertidumbre aumenta donde el producto funciona peor. Algunos eventos no pudieron validarse por falta de registros observados."
+}

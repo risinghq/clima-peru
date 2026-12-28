@@ -1,0 +1,69 @@
+{
+  "study": {
+    "id": "PE_senamhi_955",
+    "title": "Determinación de extremos de precipitación a partir del Pisco diario",
+    "year": 2017,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Sofia Marisol Endara Huanca",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/955",
+    "open_url": "https://hdl.handle.net/20.500.12542/955"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Las lluvias diarias más extremas del país llegaron a 1 277 milímetros al sur de Madre de Dios.",
+      "explanation": "Se revisaron lluvias diarias de 1981 a 2016 en las regiones hidrológicas del Perú. Los mayores extremos aparecen al sur de Madre de Dios.",
+      "quote": "Para la RHA la precipitación máxima diaria varia de 0 a 1277 mm. Entre los 1000 a 1277 mm se presenta al sur del departamento de Madre de Dios.",
+      "figure": {
+        "value": "1 277 mm",
+        "meaning": "máxima lluvia diaria registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "madre-de-dios"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "sur del departamento de Madre de Dios",
+      "period": "1981–2016",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía y el norte del Pacífico peruano, una lluvia debe ser más intensa para considerarse extrema que en el centro y sur de la región del Pacífico.",
+      "explanation": "El estudio calculó umbrales de lluvia diaria para 14 regiones hidrológicas entre 1981 y 2016. La intensidad que se considera extrema cambia según la zona.",
+      "quote": "Espacialmente los mayores valores de umbrales de precipitación se localizan en la RHA y en el norte de la RHP. Asimismo, los valores de bajos de umbrales de precipitación se localizan en la zona central y sur de RHP.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "regiones hidrográficas del Amazonas y del Pacífico",
+      "period": "1981–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio advierte que los extremos y la gran cantidad de días sin lluvia pueden afectar el uso de percentiles para fijar umbrales. También señala que la baja densidad de estaciones, sobre todo en la región del Atlántico, puede reducir la precisión del producto."
+}

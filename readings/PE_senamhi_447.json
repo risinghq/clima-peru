@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "PE_senamhi_447",
+    "title": "Estudio de caracterización climática de la precipitación pluvial y temperatura del aire para las cuencas de los ríos Coata e Ilave",
+    "year": 2013,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Renny Díaz Aguilar",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/447",
+    "open_url": "https://hdl.handle.net/20.500.12542/447"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Coata e Ilave, más de la mitad de la lluvia anual cae entre diciembre y febrero, y casi nada entre junio y agosto.",
+      "explanation": "Compararon registros de lluvia de 23 estaciones entre 1965 y 2012. El agua se concentra en pocos meses y escasea durante el invierno.",
+      "quote": "El periodo de máximas precipitaciones se presenta entre los meses de diciembre a febrero (temporada húmeda), cuando se registra más del 55 % de la precipitación total anual, en tanto que en la temporada seca comprendida entre los meses de junio y agosto, sólo se registra el 5 % de la precipitación total anual.",
+      "figure": {
+        "value": "55 %",
+        "meaning": "lluvia anual entre diciembre y febrero"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuencas de los ríos Coata e Ilave",
+      "period": "1965–2012",
+      "interest": 4
+    },
+    {
+      "message": "En las cuencas de Coata e Ilave, las noches más frías pueden bajar hasta 16 grados bajo cero en la temporada fría.",
+      "explanation": "Revisaron temperaturas mínimas registradas en estaciones de ambas cuencas. El frío invernal es mucho más intenso que durante la temporada de lluvias.",
+      "quote": "En relación a la temporada de bajas temperaturas, la temperatura mínima más extrema registrada corresponde a -16 °C, mientras que para el verano (temporada de lluvias) las temperaturas mínimas varían entre los 0 °C y 6 °C.",
+      "figure": {
+        "value": "−16 °C",
+        "meaning": "temperatura mínima más extrema"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cuencas de los ríos Coata e Ilave",
+      "period": "1965–2012",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del río Ilave, el sur recibe entre 500 y 550 milímetros de lluvia al año, menos que el norte.",
+      "explanation": "Mapearon la lluvia anual con registros de estaciones de la cuenca y sus alrededores. La cantidad de lluvia cambia entre el sur y el norte de Ilave.",
+      "quote": "En ella, se observa que la precipitación total anual es mayor en la cuenca alta con precipitaciones alrededor de los 800 mm a 1 000 mm al año, sin embargo al sur de la cuenca, se encuentra la zona más seca con precipitaciones que varían entre los 500 mm y 550 mm (observándose marcada relación entre la latitud y la precipitación), mientras que en la cuenca baja, la precipitación anual oscila entre los 600 mm a 650 mm.",
+      "figure": {
+        "value": "500–550 mm",
+        "meaning": "lluvia anual en el sur de Ilave"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "cuenca del río Ilave",
+      "period": "1965–2012",
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio describe promedios históricos, pero no permite afirmar cómo cambiará el clima en el futuro. En las zonas altas de Ilave faltaban estaciones, por lo que algunos valores del mapa son estimaciones."
+}

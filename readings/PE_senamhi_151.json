@@ -1,0 +1,151 @@
+{
+  "study": {
+    "id": "PE_senamhi_151",
+    "title": "Identifying, attributing, and overcoming common data quality issues of manned station observations",
+    "year": 2017,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Stefan Hunziker",
+        "institutions": []
+      },
+      {
+        "name": "Stefanie Gubler",
+        "institutions": []
+      },
+      {
+        "name": "J. Calle",
+        "institutions": []
+      },
+      {
+        "name": "Isabel Moreno",
+        "institutions": []
+      },
+      {
+        "name": "Marcos Andrade",
+        "institutions": []
+      },
+      {
+        "name": "Fernando Velarde",
+        "institutions": []
+      },
+      {
+        "name": "Laura Ticona",
+        "institutions": []
+      },
+      {
+        "name": "Gualberto Carrasco",
+        "institutions": []
+      },
+      {
+        "name": "Yaruska Castellón",
+        "institutions": []
+      },
+      {
+        "name": "Clara Oria",
+        "institutions": []
+      },
+      {
+        "name": "M. Croci-Maspoli",
+        "institutions": []
+      },
+      {
+        "name": "Thomas Konzelmann",
+        "institutions": []
+      },
+      {
+        "name": "M. Rohrer",
+        "institutions": []
+      },
+      {
+        "name": "Stefan Brönnimann",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/151",
+    "open_url": "https://hdl.handle.net/20.500.12542/151"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En cerca de una sexta parte de las estaciones peruanas faltan lluvias fuertes en los registros.",
+      "explanation": "Revisaron registros de lluvia de estaciones bolivianas y peruanas y hallaron que los valores altos desaparecían desde cierto umbral. Esto puede ocultar los aguaceros más intensos al analizar riesgos o inundaciones.",
+      "quote": "In Peru, about 15% of the stations are affected by the same issue, but the truncation occurs usually at 10 mm.",
+      "figure": {
+        "value": "15 %",
+        "meaning": "estaciones peruanas afectadas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "puno",
+        "cusco",
+        "junin"
+      ],
+      "topics": [
+        "riesgos"
+      ],
+      "place": null,
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En seis de cada diez series de registros de Bolivia y Perú faltan lluvias pequeñas.",
+      "explanation": "Compararon los registros diarios y detectaron que las lluvias débiles no se anotaban o se acumulaban hasta la siguiente lectura. Esto puede cambiar el número de días lluviosos y la duración de las sequías registradas.",
+      "quote": "A large fraction of about 60–65% of the Bolivian and Peruvian time series is affected by small PRCP gaps.",
+      "figure": {
+        "value": "60–65 %",
+        "meaning": "series con lluvias pequeñas faltantes"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "puno",
+        "cusco",
+        "junin"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": null,
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En una estación de Puno faltan mediciones de temperaturas cercanas a cero, lo que puede sesgar los extremos.",
+      "explanation": "En la estación Progreso, revisaron los datos y el termómetro junto con el observador, y encontraron una lectura equivocada bajo cero. El error afecta los cálculos de frío y de temperaturas extremas.",
+      "quote": "In Bolivia and Peru, approximately 10–20% of the station records are affected by missing temperature intervals.",
+      "figure": {
+        "value": "10–20 %",
+        "meaning": "registros con temperaturas faltantes"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "estación Progreso",
+      "period": null,
+      "interest": 2
+    }
+  ],
+  "limits": "Los datos peruanos no cubren todo el territorio de Puno, Cusco y Junín. Los casos y porcentajes no permiten estimar la calidad de todas las estaciones del Perú."
+}

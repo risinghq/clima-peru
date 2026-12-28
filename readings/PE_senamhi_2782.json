@@ -1,0 +1,82 @@
+{
+  "study": {
+    "id": "PE_senamhi_2782",
+    "title": "Estudio de determinación de la intensidad de Islas de Calor Urbana en la provincia de Lima",
+    "year": 2022,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Patricia Porras",
+        "institutions": []
+      },
+      {
+        "name": "Dora Evelith Marin Sanchez",
+        "institutions": []
+      },
+      {
+        "name": "Wil Laura",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/2782",
+    "open_url": "https://hdl.handle.net/20.500.12542/2782"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Santa Anita, la ciudad llegó a estar 8,8 °C más caliente que el campo al final de la mañana.",
+      "explanation": "Compararon temperaturas horarias urbanas y rurales entre 2018 y 2020. Esto señala un fuerte golpe de calor diurno en Lima Este.",
+      "quote": "El evento de ICU más resaltante ocurrió el 17 de diciembre de 2019, a las 11:00 horas, siendo el espacio urbano de Santa Anita más caliente (ICU= 8.8 °C) que el espacio rural de Ñaña en Lima Este",
+      "figure": {
+        "value": "8,8 °C",
+        "meaning": "Diferencia máxima de temperatura"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades",
+        "salud"
+      ],
+      "place": "Santa Anita y Ñaña",
+      "period": "2018–2020",
+      "interest": 4
+    },
+    {
+      "message": "Durante la ola de calor, San Juan de Lurigancho estuvo hasta 3,5 °C más caliente de noche que una zona rural.",
+      "explanation": "Examinaron la ola de calor de finales de enero de 2019 y compararon estaciones urbanas y rurales. La diferencia de temperatura nocturna aumentó durante el evento.",
+      "quote": "Durante la ola de calor de finales de enero de 2019 se evidenció que la intensidad de las ICU nocturnas incrementaron. La máxima ICU nocturna se registró en el distrito de San Juan de Lurigancho, alcanzando hasta 3.5 °C.",
+      "figure": {
+        "value": "3,5 °C",
+        "meaning": "Diferencia máxima nocturna"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades",
+        "salud"
+      ],
+      "place": "San Juan de Lurigancho",
+      "period": "28–30 de enero de 2019",
+      "interest": 3
+    }
+  ],
+  "limits": "Las estaciones cubrieron solo seis distritos urbanos y dos zonas rurales, por lo que los resultados no representan por igual toda la provincia. La tendencia histórica se estimó con datos interpolados y debe tomarse como una aproximación."
+}

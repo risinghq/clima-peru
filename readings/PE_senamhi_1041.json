@@ -1,0 +1,73 @@
+{
+  "study": {
+    "id": "PE_senamhi_1041",
+    "title": "Uso del modelo “Brazilian Regional Atmospheric Modeling System” (brams) en el análisis del huaico de Chosica en Lima Perú",
+    "year": 2017,
+    "kind": "article",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Jerónimo García Villanueva",
+        "institutions": []
+      },
+      {
+        "name": "Bremilda Andrea Sutizal Sánchez",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1041",
+    "open_url": "https://hdl.handle.net/20.500.12542/1041"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del Rímac, la lluvia del huaico aumentó hasta 1.500 metros y luego disminuyó en las zonas más altas.",
+      "explanation": "El modelo y las estaciones confirmaron ese patrón para el 23 de marzo de 2015. La lluvia se concentró en las partes bajas de la cuenca.",
+      "quote": "La distribución altitudinal de las precipitaciones pronosticadas indicaron comportamiento de aumento en los puntos ubicados a menor altitud de 1500m y disminución por encima de este nivel altitudinal.",
+      "figure": {
+        "value": "1500 m",
+        "meaning": "Umbral del cambio en la lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cuenca del río Rímac",
+      "period": "23 de marzo de 2015",
+      "interest": 3
+    },
+    {
+      "message": "En Chosica, el relieve, los vientos del oeste y una atmósfera que podía volverse inestable favorecieron la lluvia del huaico.",
+      "explanation": "El análisis de vientos, relieve y condiciones atmosféricas identificó esos factores durante el evento. Juntos ayudaron a formar la lluvia que desencadenó el huaico.",
+      "quote": "Los factores forzantes de las precipitaciones asociadas al huayco ocurrido en Chosica fueron la barrera orográfica que propició convección forzada y levantamiento de la capa atmosférica, atmósfera potencialmente inestable (dθe/dz < 0), y la presencia de los flujos del oeste o sistemas del pacífico.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Chosica, cuenca del río Rímac",
+      "period": "marzo de 2015",
+      "interest": 3
+    }
+  ],
+  "limits": "El modelo no fue calibrado ni validado, por lo que sus cantidades de lluvia solo sirven como referencia. Los datos observados coincidieron con el patrón pronosticado únicamente para el 23 de marzo."
+}

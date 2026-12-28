@@ -1,0 +1,77 @@
+{
+  "study": {
+    "id": "PE_senamhi_703",
+    "title": "Reporte climático de lluvias a nivel nacional setiembre - noviembre 2020",
+    "year": 2020,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/703",
+    "open_url": "https://hdl.handle.net/20.500.12542/703"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Entre setiembre y noviembre, la lluvia quedó casi a la mitad de lo normal en la sierra norte.",
+      "explanation": "Se compararon los acumulados de lluvia del periodo con sus valores normales en estaciones de la sierra norte. Esto señala un inicio de temporada lluviosa especialmente pobre en esa zona.",
+      "quote": "Los acumulados de lluvias en lo que va del periodo 2020 – 2021 (1 de setiembre al 30 de noviembre), tanto en sierra norte, sierra central y sierra sur oriental (específicamente Cusco) se han presentado deficitarios con anomalías porcentuales de -47%, -40% y -45% respectivamente.",
+      "figure": {
+        "value": "-47 %",
+        "meaning": "déficit de lluvia en la sierra norte"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca",
+        "la-libertad",
+        "piura",
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "sierra norte",
+      "period": "setiembre–noviembre 2020",
+      "interest": 4
+    },
+    {
+      "message": "En varias estaciones de Huancavelica y Puno, noviembre alcanzó niveles de sequedad nunca vistos en 55 años.",
+      "explanation": "Se comparó un indicador de sequía para noviembre de 2020 con los registros de esas estaciones desde 1965. Las condiciones secas fueron excepcionales en esas localidades.",
+      "quote": "Según el SPI-1 NOV 2020, condiciones secas entre moderadas a extremadamente secas se observaron en flanco oriental de la sierra central (Junín y Huancavelica) y sierra sur (Puno), donde el índice de sequía alcanzó valores nunca antes observados en los últimos 55 años (1965-2020)",
+      "figure": {
+        "value": "55 años",
+        "meaning": "periodo de comparación de la sequía"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "huancavelica",
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "flanco oriental de la sierra central y sierra sur",
+      "period": "noviembre 2020",
+      "interest": 4
+    }
+  ],
+  "limits": "La pandemia redujo significativamente el número de estaciones que reportaron datos, por lo que el panorama puede estar incompleto. El informe no mide los efectos de estas lluvias en cultivos, agua o población."
+}

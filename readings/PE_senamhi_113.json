@@ -1,0 +1,79 @@
+{
+  "study": {
+    "id": "PE_senamhi_113",
+    "title": "Modelamiento hidrológico para pronóstico estacional de caudales del río Jequetepeque",
+    "year": 2017,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Luis Metzger Terrazas",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/113",
+    "open_url": "https://hdl.handle.net/20.500.12542/113"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cuenca del Jequetepeque, la pérdida potencial de agua por evaporación y plantas subió 17 % entre los años ochenta y 2014–2016.",
+      "explanation": "Se estimó la evaporación y transpiración potencial mensual a partir de temperaturas observadas en la cuenca. Un aumento de esa demanda no significa necesariamente una pérdida real equivalente de agua.",
+      "quote": "La evapotranspiración potencial es la variable que mas ha cambiado, en los años 80’s tenía un valor promedio mensual de 88 mm/mes, entre el 2002 al 2009 tenía un valor de 98 mm/mes y entre 2014 al 2016 registró un valor promedio de 103 mm/mes, es decir entre los años 1980 a 2016 esta variable se ha incrementado en 17%.",
+      "figure": {
+        "value": "17 %",
+        "meaning": "aumento de pérdida de agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cajamarca",
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca del río Jequetepeque",
+      "period": "1980–2016",
+      "interest": 3
+    },
+    {
+      "message": "En Yonán, el caudal del río Jequetepeque en febrero fue 45 % menor en 2014–2016 que en 1981–1990.",
+      "explanation": "Se compararon los caudales promedio de febrero registrados en la estación Yonán durante ambos periodos. La caída importa para planificar el agua del valle.",
+      "quote": "El comportamiento del caudal histórico en la estación Yonán sigue un patrón similar al de la precipitación en la cuenca Jequetepeque, es decir tomando como base el caudal promedio del mes de febrero entre los años 1981-1990, el caudal entre los años 2002-2009 ha disminuido en 8% y entre los años 2014-2016 ha disminuido en 45%.",
+      "figure": {
+        "value": "45 %",
+        "meaning": "reducción del caudal de febrero"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "cajamarca",
+        "la-libertad"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "río Jequetepeque, estación Yonán",
+      "period": "1981–2016",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio no permite atribuir estos cambios al cambio climático ni generalizarlos fuera de la cuenca. Los datos de caudal tienen vacíos de casi 10 años y solo hubo 11 años para calibrar el modelo."
+}

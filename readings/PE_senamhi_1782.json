@@ -1,0 +1,77 @@
+{
+  "study": {
+    "id": "PE_senamhi_1782",
+    "title": "Modelamiento de susceptibilidad a movimientos en masa producto de lluvias intensas a nivel nacional, estudio final",
+    "year": 2022,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Eber Risco Sence",
+        "institutions": []
+      },
+      {
+        "name": "W. Lavado-Casimiro",
+        "institutions": []
+      },
+      {
+        "name": "Oscar Felipe-Obando",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/1782",
+    "open_url": "https://hdl.handle.net/20.500.12542/1782"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la cordillera andina del Perú, casi una quinta parte del área es propensa a movimientos de tierra por lluvias intensas.",
+      "explanation": "El mapa analizó registros de lluvias y movimientos de tierra en las montañas del Perú hasta 2021. Esa zona concentra una parte importante del territorio que requiere atención preventiva.",
+      "quote": "Un total del 19.54% de las áreas montañosas (cordillera andina) eran áreas propensas a movimientos en masa producto de lluvias intensas.",
+      "figure": {
+        "value": "19,54 %",
+        "meaning": "Área montañosa propensa a deslizamientos"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "cordillera andina",
+      "period": "hasta 2021",
+      "interest": 4
+    },
+    {
+      "message": "Hasta 2021, Lima reunió 545 registros de movimientos de tierra por lluvias intensas, más que cualquier otro departamento.",
+      "explanation": "El estudio reunió registros de eventos reportados por el Senamhi y el sistema nacional de respuesta. La cifra señala dónde se concentraron los reportes, pero no necesariamente dónde ocurrió el mayor riesgo real.",
+      "quote": "Lima 545 Pasco 15\nArequipa 111 Huancavelica 14\nAyacucho 80 Ica 12",
+      "figure": {
+        "value": "545 registros",
+        "meaning": "Eventos registrados en Lima"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "departamento de Lima",
+      "period": "hasta 2021",
+      "interest": 4
+    }
+  ],
+  "limits": "El mapa estima susceptibilidad, no predice cuándo ocurrirá un deslizamiento ni cuánto daño causará. Los registros por departamento pueden reflejar diferencias en la cobertura y el reporte de eventos."
+}

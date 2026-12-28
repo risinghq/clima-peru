@@ -1,0 +1,70 @@
+{
+  "study": {
+    "id": "PE_senamhi_4550",
+    "title": "Diseño de un seguro indexado como mecanismo de transferencia del riesgo climático en la región San Martín",
+    "year": 2025,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/4550",
+    "open_url": "https://hdl.handle.net/20.500.12542/4550"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En San Martín, casi todas las indemnizaciones agrícolas estuvieron asociadas a la lluvia.",
+      "explanation": "El informe comparó los siniestros pagados durante las campañas 2020-2021 a 2022-2023 con las lluvias registradas. Esto señala que el seguro debe enfocarse en excesos y faltas de lluvia.",
+      "quote": "La variable meteorológica precipitación estuvo asociada con el 98% de las indemnizaciones del seguro agrícola catastrófico en la Región San Martín.",
+      "figure": {
+        "value": "98 %",
+        "meaning": "Indemnizaciones asociadas a la precipitación"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": null,
+      "period": "2020-2023",
+      "interest": 4
+    },
+    {
+      "message": "Los avisos por daños agrícolas se concentraron cerca de Tocache, Juanjuí, Tarapoto y Moyobamba.",
+      "explanation": "El estudio ubicó espacialmente los avisos de siniestro de tres campañas agrícolas. Estas zonas concentran la experiencia reciente que puede orientar la cobertura del seguro.",
+      "quote": "Espacialmente, los sectores con aviso de siniestro se ubicaron alrededor de la ciudad de Tocache, en el sur del departamento; de las ciudades Juanjuí y Tarapoto, en la parte central-oriental del departamento; y, por último, alrededor de la ciudad de Moyobamba, en la parte nor - occidental del departamento.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "Tocache, Juanjuí, Tarapoto y Moyobamba",
+      "period": "2020-2023",
+      "interest": 3
+    }
+  ],
+  "limits": "El seguro indexado propuesto no fue implementado ni probado en campo. El ejemplo usa pagos del 100 % de la suma asegurada y no determina todavía el riesgo de base de cada índice."
+}

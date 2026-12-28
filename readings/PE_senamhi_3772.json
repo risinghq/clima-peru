@@ -1,0 +1,81 @@
+{
+  "study": {
+    "id": "PE_senamhi_3772",
+    "title": "Modelamiento hidráulico de crecidas repentinas para el soporte de Sistemas de Alerta Temprana en el río Huallaga - Tramo Tingo María",
+    "year": 2024,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Carlos Enrique Millán Arancibia",
+        "institutions": []
+      },
+      {
+        "name": "Alexis Renato Collado Tello",
+        "institutions": []
+      },
+      {
+        "name": "Waldo Sven Lavado Casimiro",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/3772",
+    "open_url": "https://hdl.handle.net/20.500.12542/3772"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Tingo María, una crecida del Huallaga con alerta roja tardaría unas dos horas en llegar y causaría una inundación de peligro bajo.",
+      "explanation": "El modelo simuló el caudal de alerta roja y calculó un tiempo promedio de llegada de dos horas. Esto da a las autoridades una ventana breve para coordinar la respuesta.",
+      "quote": "Sin embargo, el nivel de alerta rojo activa un escenario de inundación, aunque de peligrosidad baja, lo cual, en función del tiempo de arribo promedio estimado de 2 horas, valida la emisión de dicho nivel de alerta.",
+      "figure": {
+        "value": "2 horas",
+        "meaning": "Tiempo promedio de llegada"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "río Huallaga, tramo Tingo María",
+      "period": "2024",
+      "interest": 4
+    },
+    {
+      "message": "En Tingo María, todas las crecidas extremas simuladas causarían inundaciones en la ciudad.",
+      "explanation": "El modelo evaluó crecidas con periodos de retorno de 2 a 1000 años en la ciudad. Esto confirma una exposición urbana persistente frente a avenidas grandes.",
+      "quote": "Por otro lado, las simulaciones hidrológicas e hidráulicas correspondientes a máximas avenidas asociadas a distintos períodos de retorno, desde 2 hasta 1000 años, han evidenciado que estas sí generan escenarios de inundación en la ciudad de Tingo María.",
+      "figure": {
+        "value": "2–1000 años",
+        "meaning": "Rango de crecidas simuladas"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "ciudades"
+      ],
+      "place": "ciudad de Tingo María",
+      "period": "2024",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio simula escenarios de caudal y no estima daños concretos en viviendas, personas o infraestructura. Sus resultados corresponden al tramo analizado alrededor de Tingo María."
+}

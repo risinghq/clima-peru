@@ -1,0 +1,144 @@
+{
+  "study": {
+    "id": "PE_senamhi_217",
+    "title": "Evaluación de los modelos CMIP5 del IPCC en el Perú : proyecciones al año 2030 en la región Huánuco, reporte ejecutivo",
+    "year": 2013,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Delia Acuña",
+        "institutions": []
+      },
+      {
+        "name": "Félix Cubas Saucedo",
+        "institutions": []
+      },
+      {
+        "name": "Clara Oria",
+        "institutions": []
+      },
+      {
+        "name": "Alan Llacza Rodríguez",
+        "institutions": []
+      },
+      {
+        "name": "Gerardo Jácome Vergaray",
+        "institutions": []
+      },
+      {
+        "name": "Christian Barreto Schuler",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/217",
+    "open_url": "https://hdl.handle.net/20.500.12542/217"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Si las emisiones siguen altas, la temperatura máxima anual en Huánuco podría subir hasta 1,6 °C hacia 2030, sobre todo en invierno.",
+      "explanation": "Cuatro modelos proyectaron el clima de Huánuco para 2016-2045 bajo un escenario de emisiones altas. El mayor calentamiento ocurriría en la época seca, cuando el agua suele escasear.",
+      "quote": "La temperatura máxima anual mostraría variaciones hasta 1,6 °C relativo a 1971-2000 en la región Huánuco.",
+      "figure": {
+        "value": "1,6 °C",
+        "meaning": "Aumento anual de la temperatura máxima"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "puna",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "región Huánuco",
+      "period": "2016–2045, centrado en 2030",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2030, la lluvia en la selva de Huánuco podría subir menos de 9 %, dentro de su variación habitual.",
+      "explanation": "Los modelos compararon la lluvia futura con el periodo 1971-2000 bajo un escenario de emisiones altas. El cambio calculado es pequeño frente a las variaciones normales de la región.",
+      "quote": "En el sector este de la región, en la selva: provincias Leoncio Prado, Pachitea, Puerto Inca; se proyectan aumentos de las precipitaciones menores al 9%, en todos los trimestres del año DEF, MAM, JJA y SON.",
+      "figure": {
+        "value": "9 %",
+        "meaning": "Aumento máximo proyectado de la lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "puna",
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "región Huánuco",
+      "period": "2016–2045, centrado en 2030",
+      "interest": 2
+    },
+    {
+      "message": "Entre 1965 y 2012, las noches se calentaron en Huánuco y Tingo María, con el mayor aumento en la ciudad de Huánuco.",
+      "explanation": "El estudio revisó registros de temperatura de ambas localidades durante 47 años. Las noches más cálidas pueden cambiar el frío que enfrentan las personas y los cultivos.",
+      "quote": "En cuanto a la temperatura mínima, la tendencia anual es de aumento significativo en Tingo María y Huánuco, siendo de 0.15 y 0.25°C/década, respectivamente.",
+      "figure": {
+        "value": "0,25 °C por década",
+        "meaning": "Aumento de la temperatura mínima en Huánuco"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "salud"
+      ],
+      "place": "Huánuco y Tingo María",
+      "period": "1965–2012",
+      "interest": 3
+    },
+    {
+      "message": "En Tingo María, las lluvias fueron más frecuentes y breves, con menor intensidad diaria y más periodos de días secos consecutivos.",
+      "explanation": "El estudio analizó las lluvias diarias de Tingo María durante los últimos 47 años. El cambio combina pausas secas más frecuentes con episodios breves, relevante para el manejo del agua.",
+      "quote": "se ha presentado con mayor frecuencia los episodios lluviosos, siendo estos no intensos y de corta duración, así como también alternados con mayor frecuencia de días consecutivos secos.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "huanuco"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "Tingo María",
+      "period": "1965–2012",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones son una primera aproximación: no aplicaron técnicas de reducción de escala y los modelos representan de forma limitada el relieve regional. El propio estudio advierte que la lluvia es más incierta que la temperatura."
+}

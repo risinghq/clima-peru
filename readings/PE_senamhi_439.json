@@ -1,0 +1,49 @@
+{
+  "study": {
+    "id": "PE_senamhi_439",
+    "title": "Generación de base de datos de precipitación mensual grillada de alta resolución a nivel nacional 1981-2013",
+    "year": 2015,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Carlos Fernández Palomino",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/439",
+    "open_url": "https://hdl.handle.net/20.500.12542/439"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En el Perú, las estimaciones satelitales exageran las lluvias al sur de la vertiente del Pacífico y las subestiman al norte y en la Amazonía norte.",
+      "explanation": "Compararon las estimaciones satelitales con los pluviómetros durante 1981–2013. Estas diferencias regionales fueron corregidas al construir la base nacional combinada.",
+      "quote": "Se ha evaluado el producto de precipitación estimada por satélite (CHIRPS) con respecto a los datos de precipitación pluviométrica observada, encontrándose que la precipitación mensual del producto CHIRPS sobrestiman las magnitudes de la precipitación observada a lo largo del sur de la vertiente del pacífico (departamentos de Arequipa, Moquegua, Tacna) mientras tanto encontramos que subestima a norte de la vertiente del pacífico y en el norte de la Amazonía Peruana. Sin embargo estos sesgos de sobrestimación y subestimación son corregidos por el producto PISCO-Precipitación.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "selva-baja"
+      ],
+      "regions": [
+        "arequipa",
+        "moquegua",
+        "tacna"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": null,
+      "period": "1981–2013",
+      "interest": 3
+    }
+  ],
+  "limits": "La red de estaciones era poco densa en la selva y algunas series tenían segmentos inconsistentes que no se corrigieron. Por eso la base no garantiza igual precisión en cada lugar."
+}

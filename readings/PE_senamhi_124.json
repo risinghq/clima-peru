@@ -1,0 +1,118 @@
+{
+  "study": {
+    "id": "PE_senamhi_124",
+    "title": "Estudio de vulnerabilidad climática de los recursos hídricos en las cuencas de los ríos Chillón, Rímac, Lurín y parte alta del Mantaro : resumen ejecutivo",
+    "year": 2016,
+    "kind": "report",
+    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "authors": [
+      {
+        "name": "Servicio Nacional de Meteorología e Hidrología del Perú",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://hdl.handle.net/20.500.12542/124",
+    "open_url": "https://hdl.handle.net/20.500.12542/124"
+  },
+  "source": "full",
+  "reader": "gpt-5.6-luna",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Si el clima sigue la proyección, el río Lurín podría perder hasta 44 % de su agua anual en sus zonas altas.",
+      "explanation": "El estudio simuló la disponibilidad de agua hacia 2030 en las subcuencas del Lurín. Esto señala una presión fuerte sobre el abastecimiento y los usos del agua en esas zonas.",
+      "quote": "las subuencas de mayor afectación por déficit hídrico serán Chamagna, Medio Alto Lurín, Alto Lurín y Canchahuara, donde se presentaría la disminución del caudal promedio anual en 44.0%, 42.0%, 40% y 26.0%, respectivamente.",
+      "figure": {
+        "value": "44 %",
+        "meaning": "máxima caída anual del agua"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Lurín",
+      "period": "hacia 2030",
+      "interest": 4
+    },
+    {
+      "message": "En el Rímac, los picos de las crecidas podrían bajar hasta 36 %, mientras el caudal en época seca subiría hasta 38 %.",
+      "explanation": "El estudio comparó el ciclo anual de los caudales proyectados con el de referencia en la cuenca del Rímac. Habría menos agua en las crecidas y más durante la época seca, con cambios en la gestión del recurso.",
+      "quote": "se observa en las proyecciones hidrológicas una reducción de los picos de los caudales de avenidas de hasta 36%, mientras que los caudales de estiaje podría alcanzar un incremento máximo de hasta 38.0%",
+      "figure": {
+        "value": "36 %",
+        "meaning": "máxima caída de caudales de avenida"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Rímac",
+      "period": "hacia 2030",
+      "interest": 4
+    },
+    {
+      "message": "En el Chillón, el agua anual podría aumentar, pero el Alto Chillón podría perder 13 % de su caudal promedio.",
+      "explanation": "El estudio simuló la oferta de agua por subcuenca hasta 2045 y encontró resultados opuestos dentro del Chillón. El aumento total de la cuenca no evitaría problemas locales de escasez.",
+      "quote": "las subuencas que experimentarán mayor déficit hídrico serán Alto Chillón y Medio bajo Chillón, con la disminución del caudal promedio anual en 13% y 1.0%, respectivamente; por otro lado las subcuencas de Quisquichaca y Medio Alto Chillón presentarán los mayores incrementos en el caudal promedio anual con 15.0% y 2.0%, respectivamente.",
+      "figure": {
+        "value": "13 %",
+        "meaning": "caída anual del caudal en Alto Chillón"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "subcuenca Alto Chillón",
+      "period": "hacia 2030",
+      "interest": 4
+    },
+    {
+      "message": "En el Alto Mantaro, el agua podría aumentar al inicio, pero disminuir 9 % durante los cinco años más secos.",
+      "explanation": "El estudio proyectó la oferta hídrica por periodos de cinco años en la cuenca alta del Mantaro hasta 2045. La mejora inicial no garantiza agua estable, porque el periodo final tendría menor disponibilidad.",
+      "quote": "Por otro lado el quinquenio más seco será el 2041-2045, donde la disponibilidad hídrica disminuye en 9.0 % como valor medio de toda la cuenca alta.",
+      "figure": {
+        "value": "9 %",
+        "meaning": "caída media del agua en el periodo seco"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca alta del Mantaro",
+      "period": "2041–2045",
+      "interest": 4
+    }
+  ],
+  "limits": "Son proyecciones basadas en modelos y escenarios de emisiones, no mediciones del futuro. El estudio señala que falta comparar la oferta proyectada con la demanda futura de agua."
+}
