@@ -20,22 +20,20 @@
     "url": "https://hdl.handle.net/20.500.12542/1554",
     "open_url": "https://hdl.handle.net/20.500.12542/1554"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "Hacia 2030, la lluvia podría aumentar en la costa y la selva, pero bajar en parte de los Andes y la costa sur.",
-      "explanation": "El modelo calculó cambios de lluvia para Perú hacia 2030 bajo un escenario de emisiones muy altas. El resultado sugiere cambios distintos entre regiones, con posibles efectos en la disponibilidad de agua.",
+      "message": "Si las emisiones siguen altas, hacia 2030 la lluvia podría aumentar en la costa y la selva, pero bajar en parte de los Andes y la costa sur.",
+      "explanation": "El modelo comparó el clima futuro del Perú con el de referencia y encontró cambios distintos según la zona. Esto implica que la disponibilidad de agua podría variar de manera desigual entre regiones.",
       "quote": "While the results of the changes to 2030 indicate non-uniform values over Peru, with an increase in precipitation over the coast and jungle, and decreases over part of the Andes and southern coast of Peru.",
       "figure": null,
       "kind": "proyectado",
       "zones": [
         "costa",
         "valles",
-        "puna",
-        "selva-alta",
         "selva-baja"
       ],
       "regions": [],
@@ -43,32 +41,25 @@
         "tiempo",
         "agua"
       ],
-      "place": "Perú",
+      "place": null,
       "period": "hacia 2030",
       "interest": 4
     },
     {
-      "message": "Si las emisiones siguen altas, la temperatura podría subir en todo el Perú, sobre todo en los Andes, hacia 2030.",
-      "explanation": "El modelo comparó las temperaturas futuras con las del periodo de referencia y calculó aumentos para todo el país. El cambio sería más marcado en las zonas andinas.",
-      "quote": "Regarding the temperatures, there are increases over the whole country, mainly over the Andes.",
+      "message": "Si las emisiones siguen altas, hacia 2030 la mayor parte del Perú se calentaría más de un grado en verano, sobre todo en los Andes.",
+      "explanation": "La simulación calculó cambios para las temperaturas máxima y mínima bajo un escenario de emisiones altas. El mayor calentamiento en los Andes puede agravar las presiones sobre sus cultivos y fuentes de agua.",
+      "quote": "The change of the precipitation to 2030s in austral summer indicates a overestatimation in the northern coast and and a warming greater than 1 degree for most of Peru for the maximum and minimum temperature mainly on the Andes.",
       "figure": null,
       "kind": "proyectado",
-      "zones": [
-        "costa",
-        "valles",
-        "puna",
-        "nieve",
-        "selva-alta",
-        "selva-baja"
-      ],
+      "zones": [],
       "regions": [],
       "topics": [
         "tiempo"
       ],
-      "place": "Perú",
+      "place": null,
       "period": "hacia 2030",
       "interest": 4
     }
   ],
-  "limits": "Son proyecciones de un modelo bajo un solo escenario de emisiones, no un pronóstico seguro. El texto no informa cuánto cambiarían la lluvia o la temperatura en cada lugar."
+  "limits": "Son resultados de un solo escenario de emisiones y de una simulación regional. El texto no permite afirmar cuánto cambiará el clima en cada departamento."
 }

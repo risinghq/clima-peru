@@ -16,10 +16,83 @@
     "url": "https://hdl.handle.net/20.500.12542/3253",
     "open_url": "https://hdl.handle.net/20.500.12542/3253"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo plantea los objetivos y el contexto del estudio; no presenta resultados propios ni cifras sobre la precipitación en el Perú."
+  "findings": [
+    {
+      "message": "En las Lomas de Lachay, la lluvia cae sobre todo en invierno y supera a la de otras zonas de la costa central en esa estación.",
+      "explanation": "El estudio comparó los registros de lluvia de varias estaciones de la costa peruana. Lachay aparece como una excepción, con lluvias invernales mucho mayores que en áreas cercanas.",
+      "quote": "Lomas de Lachay, en la provincia de Chancay, cuya característica de distribución anual es el de tener 2 épocas, una de lluvias, de mayor magnitud que en otros lugares de la costa central en los meses de invierno y otra de menor precipitación en verano, con un total anual medio de 177.0 mm.",
+      "figure": {
+        "value": "177 mm",
+        "meaning": "lluvia anual promedio"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Lomas de Lachay",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En la sierra central y sureste, las lluvias se concentran entre primavera y otoño, mientras en invierno son escasas.",
+      "explanation": "El estudio revisó estaciones de Huánuco, Pasco, Junín, Lima, Huancavelica, Ayacucho, Apurímac, Cusco y Puno. Encontró un periodo lluvioso amplio y otro de escasas lluvias en invierno.",
+      "quote": "En la sierra central y sureste, en las zonas correspondientes a los departamentos de Huánuco, Pasco, Junín, Lima, Huancavelica, Ayacucho, Apurimac, Cuzco y Puno, el régimen de la precipitación se caracteriza por presentar dos períodos diferentes, uno de lluvias en primavera, verano y otoño, y otro de escasa precipitación en invierno.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "huanuco",
+        "pasco",
+        "junin",
+        "lima",
+        "huancavelica",
+        "ayacucho",
+        "apurimac",
+        "cusco",
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "sierra central y sureste del Perú",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En la selva norte, cerca de Ecuador y Colombia, llueve todo el año: más en invierno y menos en verano.",
+      "explanation": "El estudio comparó los registros de estaciones de la selva norte, cerca de las fronteras con Ecuador y Colombia. La lluvia no desaparece en ninguna estación, pero cambia su cantidad durante el año.",
+      "quote": "La selva norte del país, cerca a la frontera con el Ecuador y Colombia se tiene un régimen ecuatorial con lluvias durante todo el año, un máximo en invierno y un mínimo en verano",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "selva norte del Perú",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio describe patrones de lluvia, pero no determina sus causas ni permite proyectar cómo cambiarán en el futuro. Algunas estaciones tienen registros de solo cinco años, por lo que sus promedios son menos representativos."
 }

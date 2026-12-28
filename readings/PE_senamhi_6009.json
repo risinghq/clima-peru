@@ -16,36 +16,11 @@
     "url": "https://hdl.handle.net/20.500.12542/6009",
     "open_url": "https://hdl.handle.net/20.500.12542/6009"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
-    {
-      "message": "Las lluvias se intensificaron en la sierra y favorecieron la agricultura en sectores de Cusco, Chachapoyas, Piura, Pasco y Puno.",
-      "explanation": "El informe registró lluvias excesivas en sectores de esos lugares durante 1987. Allí, la actividad agrícola tuvo condiciones favorables.",
-      "quote": "Durante este periodo, se registró una intensificación de las precipitaciones en la Sierra del país, destacando lluvias de carácter excesivo en sectores de Cusco, Chachapoyas, Piura, Cerro de Pasco y Puno, lo cual resultó favorable para el desarrollo de la actividad agrícola.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "valles",
-        "puna"
-      ],
-      "regions": [
-        "cusco",
-        "amazonas",
-        "piura",
-        "pasco",
-        "puno"
-      ],
-      "topics": [
-        "tiempo",
-        "agricultura"
-      ],
-      "place": null,
-      "period": "1987",
-      "interest": 3
-    },
     {
       "message": "En la costa central, el aire llegó a estar entre 1 y 3 °C más caliente que lo habitual durante 1987.",
       "explanation": "El informe comparó las temperaturas del aire con sus valores normales en la costa central. El aumento fue notable durante el periodo analizado.",
@@ -67,7 +42,30 @@
       "place": "Costa Central",
       "period": "1987",
       "interest": 3
+    },
+    {
+      "message": "A inicios de 1987, el calor persistente en la costa norte y central afectó al algodón y haría bajar ligeramente el rendimiento del arroz y el maíz.",
+      "explanation": "El informe relacionó las temperaturas superiores a lo normal con problemas en la fructificación del algodón. También anticipó menores rendimientos para arroz y maíz amarillo duro.",
+      "quote": "ha ocasionado problemas con la fructificación en el algodonero, y hará disminuir ligeramente los rendimientos en arroz y maíz amarillo duro.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ancash",
+        "lima",
+        "ica",
+        "lambayeque"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "costa norte y central",
+      "period": "febrero de 1987",
+      "interest": 4
     }
   ],
-  "limits": "El informe describe cambios durante 1987, pero no permite atribuirlos a una causa específica. Tampoco cuantifica cuánto cambió la producción agrícola ni el volumen exacto de las reservas hídricas."
+  "limits": "El informe describe periodos y lugares concretos de 1987; no permite extrapolar estos resultados a otros años. Tampoco permite atribuir todos los daños únicamente al clima."
 }

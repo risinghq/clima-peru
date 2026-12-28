@@ -24,29 +24,11 @@
     "url": "https://hdl.handle.net/20.500.12542/3271",
     "open_url": "https://hdl.handle.net/20.500.12542/3271"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
-    {
-      "message": "En la cuenca del Rímac, la lluvia y el caudal alternaron entre periodos secos y húmedos.",
-      "explanation": "El informe revisó series históricas de precipitación y caudal y encontró cambios dentro de una misma estación y entre años. La disponibilidad de agua no se mantuvo igual durante todo el tiempo.",
-      "quote": "Las conclusiones destacan la alta variabilidad intraestacional e interanual de las series históricas de precipitación y caudal, con periodos alternantes de deficiencias y excesos hídricos.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [],
-      "regions": [
-        "lima"
-      ],
-      "topics": [
-        "tiempo",
-        "agua"
-      ],
-      "place": "cuenca del río Rímac",
-      "period": null,
-      "interest": 2
-    },
     {
       "message": "La cuenca del Rímac tuvo su periodo de cinco años más seco entre 1990 y 1994.",
       "explanation": "El informe identificó el quinquenio más seco al revisar los registros históricos de la cuenca. Ese periodo concentra la mayor señal de sequedad registrada en el análisis.",
@@ -64,7 +46,31 @@
       "place": "cuenca del río Rímac",
       "period": "1990–1994",
       "interest": 3
+    },
+    {
+      "message": "Entre diciembre y abril cae la mayor parte de la lluvia anual en las zonas altas del Rímac.",
+      "explanation": "Se calculó cómo se reparte la lluvia durante el año en las subcuencas del Rímac. Esto concentra la recarga de agua en pocos meses.",
+      "quote": "El comportamiento de las precipitaciones en la cuenca del río Rímac, está caracterizado por un marcado ciclo estacional donde el 81% de la lluvia anual, en la cuenca húmeda, formado por las subcuencas de Santa Eulalia y Rímac, se concentra en el periodo comprendido entre diciembre y abril del año hidrológico.",
+      "figure": {
+        "value": "81 %",
+        "meaning": "lluvia anual concentrada entre diciembre y abril"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "subcuencas de Santa Eulalia y Rímac",
+      "period": null,
+      "interest": 3
     }
   ],
-  "limits": "El resumen no indica cuánto cambiaron exactamente la lluvia y el caudal ni permite evaluar un pronóstico específico. Tampoco precisa los nombres de las tres regiones hidrológicas delimitadas."
+  "limits": "El informe describe la variabilidad y los pronósticos de 2008, pero no permite afirmar una tendencia significativa de lluvias anuales en la cuenca del Rímac. Los pronósticos corresponden solo a agosto-noviembre de 2008."
 }

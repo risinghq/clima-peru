@@ -52,10 +52,33 @@
     "url": "https://hdl.handle.net/20.500.12542/1985",
     "open_url": "https://hdl.handle.net/20.500.12542/1985"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto describe riesgos generales y no presenta mediciones, comparaciones ni resultados propios sobre Cusco."
+  "findings": [
+    {
+      "message": "En las cuencas que bajan a Santa Teresa hay varios lagos glaciares potencialmente peligrosos.",
+      "explanation": "Las imágenes satelitales identificaron numerosos lagos potencialmente peligrosos junto a grandes deslizamientos. Su presencia añade riesgo a las comunidades y obras ubicadas aguas abajo.",
+      "quote": "Satellite based studies on glacier lakes revealed a significant number of potentially hazardous lakes in the catchments that, together with big landslides, need to be integrated in a comprehensive risk management system",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "selva-alta"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "riesgos",
+        "glaciares",
+        "agua"
+      ],
+      "place": "cuencas que drenan hacia Santa Teresa",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los autores señalan que no hay registros climáticos de largo plazo en la zona. Para otros eventos, el origen, el detonante y las características todavía estaban en estudio."
 }

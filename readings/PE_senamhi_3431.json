@@ -24,10 +24,57 @@
     "url": "https://hdl.handle.net/20.500.12542/3431",
     "open_url": "https://hdl.handle.net/20.500.12542/3431"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto no indica las fechas concretas ni la intensidad de las heladas. Tampoco permite saber si las heladas han aumentado o disminuido con el tiempo."
+  "findings": [
+    {
+      "message": "En Puno, el tiempo sin heladas cambia mucho según la zona y puede superar medio año.",
+      "explanation": "Se compararon las fechas de las primeras y últimas heladas en estaciones del departamento. Esto marca diferencias importantes para decidir dónde y cuándo cultivar.",
+      "quote": "3. El período medio libre de heladas varía entre 5 días (Pampa Uta) hasta 224 días (Huaraya-Moho).",
+      "figure": {
+        "value": "224 días",
+        "meaning": "Mayor período sin heladas"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "departamento de Puno",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En Puno, la helada invernal más intensa fue mucho más fría en Mazo Cruz que en Huaraya-Moho.",
+      "explanation": "Se compararon las temperaturas mínimas invernales en distintas estaciones del departamento. El frío extremo eleva el riesgo para los cultivos.",
+      "quote": "4. La helada invernal mas intensa (P = 50%) se dá en Mazo Cruz (-23.4°C); la menos intensa en Huaraya-Moho (-4.4°C).",
+      "figure": {
+        "value": "−23,4 °C",
+        "meaning": "Helada invernal más intensa"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "Mazo Cruz y Huaraya-Moho",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los autores advierten que las series de heladas son relativamente cortas y no siempre coinciden en el tiempo. La red de estaciones de lluvia era poco densa y la lluvia es particularmente variable."
 }

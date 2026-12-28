@@ -16,18 +16,38 @@
     "url": "https://hdl.handle.net/20.500.12542/2932",
     "open_url": "https://hdl.handle.net/20.500.12542/2932"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "Si se cumple la proyección, en Urubamba la temperatura máxima subiría 1,38 °C hacia 2040.",
-      "explanation": "El modelo proyectó las temperaturas y la lluvia de la provincia hasta 2040. El aumento previsto implica condiciones más cálidas para la producción de maíz.",
+      "message": "En Urubamba, las temperaturas más altas se asociaron con más maíz, pero la lluvia no mostró una relación clara.",
+      "explanation": "Se compararon temperaturas, lluvias y producción de maíz entre 1980 y 2021. La producción siguió más de cerca a la temperatura que a la lluvia.",
+      "quote": "Los resultados evidencian que existe una correlación directa entre la temperatura y la producción de maíz amiláceo en cambio en la precipitación no existe una correlación.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "provincia de Urubamba",
+      "period": "1980–2021",
+      "interest": 3
+    },
+    {
+      "message": "Si la tendencia calculada continúa, la temperatura máxima en Urubamba subiría 1,38 °C hacia 2040.",
+      "explanation": "El cálculo proyectó la temperatura de la provincia hasta 2040 usando los datos registrados entre 1980 y 2021. Esto anticipa un ambiente más cálido para la agricultura del valle.",
       "quote": "del mismo modo la proyección de la temperatura máxima se incrementara en 1.38 °C; temperatura mínima en unos 0.57 °C y la precipitación en unos 126.28 mm para el año 2040.",
       "figure": {
         "value": "1,38 °C",
-        "meaning": "Aumento previsto de la temperatura máxima"
+        "meaning": "aumento proyectado de temperatura máxima"
       },
       "kind": "proyectado",
       "zones": [
@@ -45,5 +65,5 @@
       "interest": 3
     }
   ],
-  "limits": "La relación encontrada no demuestra que la temperatura cause por sí sola los cambios en la producción. La proyección depende del modelo usado y no permite asegurar el resultado real en 2040."
+  "limits": "Las proyecciones dependen del modelo econométrico y de las tendencias observadas hasta 2021. El estudio no permite afirmar que la temperatura sea la única causa de los cambios en la producción."
 }

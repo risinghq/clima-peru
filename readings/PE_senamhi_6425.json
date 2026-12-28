@@ -16,10 +16,32 @@
     "url": "https://hdl.handle.net/20.500.12542/6425",
     "open_url": "https://hdl.handle.net/20.500.12542/6425"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto no indica los años de observación ni detalla las otras regiones muestreadas además de Junín. No permite generalizar estos requerimientos a todas las variedades de maíz ni a toda la región andina."
+  "findings": [
+    {
+      "message": "En los Andes, el maíz Blanco Urubamba necesita mucho más calor para crecer que el Antahuaray.",
+      "explanation": "Se compararon ocho variedades durante campañas de 2000 a 2024 y se sumó el calor diario requerido por cada una. La diferencia ayuda a distinguir cuánto tarda térmicamente cada variedad.",
+      "quote": "Los resultados muestran diferencias en los requerimientos térmicos entre las variedades evaluadas. Blanco Urubamba presentó la mayor acumulación de grados-día (≈2520 °D), mientras que Antahuaray registró el requerimiento más bajo (≈1430 °D).",
+      "figure": {
+        "value": "≈2520 grados-día",
+        "meaning": "Calor acumulado de Blanco Urubamba"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "región andina del Perú",
+      "period": "2000–2024",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados corresponden a ocho cultivares y no permiten generalizar los requerimientos a todas las variedades de maíz. El análisis se concentra en las etapas comprendidas entre la siembra y G3."
 }

@@ -16,41 +16,18 @@
     "url": "https://hdl.handle.net/20.500.12542/4747",
     "open_url": "https://hdl.handle.net/20.500.12542/4747"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "Las lluvias de febrero elevaron los ríos de Junín y dificultaron amontonar tierra alrededor de las plantas y cosechar papa.",
-      "explanation": "El documento registró lluvias excesivas y frecuentes en febrero y sus efectos en los ríos y las labores agrícolas. Esto complicó el trabajo de los agricultores y la cosecha de papa.",
-      "quote": "En febrero, las lluvias fueron excesivas y frecuentes, siendo más notorias durante la primera y tercera década; estas condiciones incrementaron el caudal de los ríos de la sierra y la selva y dificultaron las labores culturales de aporque y la cosecha de papa.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "valles",
-        "selva-alta",
-        "selva-baja"
-      ],
-      "regions": [
-        "junin"
-      ],
-      "topics": [
-        "tiempo",
-        "agua",
-        "agricultura"
-      ],
-      "place": "departamento de Junín",
-      "period": "febrero de 1989",
-      "interest": 3
-    },
-    {
-      "message": "En el norte del Mantaro, en Junín, las máximas estuvieron hasta 3,4 °C bajo lo normal; los cultivos de la sierra se retrasaron un poco.",
-      "explanation": "Se compararon las temperaturas máximas de marzo con sus valores normales en la sierra. El frío retrasó un poco las etapas de desarrollo de los cultivos.",
-      "quote": "En marzo, en la zona de sierra, persistieron nubosidades espesas, como consecuencia de las cuales las temperaturas máximas se registraron por debajo de sus valores normales, alcanzando hasta −3,4 °C en el norte del valle del Mantaro, lo que provocó un ligero retraso en la ocurrencia de las fases fenológicas de los cultivos.",
+      "message": "En Junín se sembró 29 % menos papa que en la campaña anterior, tras la escasez de lluvias y otros obstáculos.",
+      "explanation": "El balance de la campaña comparó las áreas sembradas con el año anterior y vinculó la caída con la escasez de lluvias, la falta de insumos y la influencia del movimiento subversivo. La menor superficie dejó menos cosecha y producción acumuladas.",
+      "quote": "Así por ejemplo en el cultivo de papa, las siembras de la campaña 88/89 fue de 20,1032 Hás, y la de la campaña anterior 28,290 hás, lo que significó una disminución de 29 %.",
       "figure": {
-        "value": "−3,4 °C",
-        "meaning": "Diferencia de la temperatura máxima normal"
+        "value": "29 %",
+        "meaning": "Caída del área sembrada de papa"
       },
       "kind": "observado",
       "zones": [
@@ -60,35 +37,13 @@
         "junin"
       ],
       "topics": [
-        "tiempo",
-        "agricultura"
-      ],
-      "place": "norte del valle del Mantaro",
-      "period": "marzo de 1989",
-      "interest": 3
-    },
-    {
-      "message": "En julio, la poca lluvia ayudó a cosechar trigo y cebada en la sierra, pero cayó con fuerza en la selva de Junín.",
-      "explanation": "El documento registró lluvias escasas y esporádicas en la sierra, y poco frecuentes pero intensas en la selva. La diferencia favoreció las cosechas de trigo y cebada en la sierra, mientras la selva recibió aguaceros fuertes.",
-      "quote": "En julio, las precipitaciones en la sierra del departamento fueron esporádicas y escasas, condiciones que resultaron favorables para la ejecución de las cosechas de trigo y cebada, principalmente; en tanto que en la selva, aunque las lluvias fueron poco frecuentes, se presentaron de manera intensa, sobre todo durante la primera década.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "valles",
-        "selva-alta",
-        "selva-baja"
-      ],
-      "regions": [
-        "junin"
-      ],
-      "topics": [
-        "tiempo",
-        "agricultura"
+        "agricultura",
+        "agua"
       ],
       "place": "departamento de Junín",
-      "period": "julio de 1989",
-      "interest": 3
+      "period": "campaña 1988/1989",
+      "interest": 4
     }
   ],
-  "limits": "La evaluación solo describe febrero, marzo y julio de 1989; no permite generalizar a todo el año ni a campañas posteriores."
+  "limits": "El documento cubre solo febrero, marzo y julio de 1989, por lo que no permite describir una tendencia climática de largo plazo. La caída agrícola también se atribuye a insumos caros, créditos tardíos, problemas fitosanitarios y otros factores, no solo al clima."
 }

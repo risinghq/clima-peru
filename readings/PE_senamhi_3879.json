@@ -16,10 +16,56 @@
     "url": "https://hdl.handle.net/20.500.12542/3879",
     "open_url": "https://hdl.handle.net/20.500.12542/3879"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo enumera temas y tipos de estudio; no presenta resultados propios, cifras ni conclusiones verificables sobre el clima o la agricultura en Cajamarca."
+  "findings": [
+    {
+      "message": "En Tartar Grande, Cajamarca, hay en promedio 179 días sin heladas; la primera suele llegar en mayo y la última, en noviembre.",
+      "explanation": "Se calcularon las fechas promedio de las heladas en Tartar Grande. Esto delimita el período más seguro para cultivos sensibles al frío.",
+      "quote": "En el presente estudio se ha determinado el periodo libre de heladas para Tartar Grande - Cajamarca, en 179 días; y como fecha promedio de la primera helada el 18 de mayo y el 20 de noviembre para la última helada.",
+      "figure": {
+        "value": "179 días",
+        "meaning": "Periodo promedio sin heladas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "Tartar Grande",
+      "period": "1978",
+      "interest": 4
+    },
+    {
+      "message": "En la subcuenca del río Porcón, el balance de agua muestra déficit de julio a septiembre y exceso de enero a marzo.",
+      "explanation": "El estudio calculó el balance de agua y comparó la lluvia con la demanda del suelo durante el año. La disponibilidad cambia mucho entre la época seca y la lluviosa.",
+      "quote": "Verificándose déficit hídricos en los meses de julio, agosto y setiembre y exceso en los meses de enero a marzo.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "subcuenca del río Porcón",
+      "period": "1989",
+      "interest": 4
+    }
+  ],
+  "limits": "Los resultados agrícolas corresponden a ensayos y campañas concretas del valle de Cajamarca. No permiten asegurar que se repitan en otras zonas o años."
 }

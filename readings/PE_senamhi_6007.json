@@ -16,7 +16,7 @@
     "url": "https://hdl.handle.net/20.500.12542/6007",
     "open_url": "https://hdl.handle.net/20.500.12542/6007"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
@@ -40,7 +40,77 @@
       "place": null,
       "period": "1987–1991",
       "interest": 3
+    },
+    {
+      "message": "En 1987, las heladas y la falta de lluvia redujeron hasta 20% el rendimiento de trigo y cebada en las provincias altas de Arequipa.",
+      "explanation": "El boletín recogió daños en Condesuyos, La Unión y Caylloma durante abril de 1987. La falta de agua afectó la floración y maduración, y algunas cosechas se perdieron.",
+      "quote": "Centralmente en las provincias de Condesuyos, La Unión y Caylloma se observaron heladas inusuales y carencia de lluvias afectando a las fases de floración y maduración, se genera disminución en rendimientos que alcanzan al 20%, y en algunos casos se perdieron cosechas por 30 Hás. aproximadamente en los cultivos de trigo y cebada.",
+      "figure": {
+        "value": "20 %",
+        "meaning": "reducción máxima del rendimiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "agua"
+      ],
+      "place": "provincias de Condesuyos, La Unión y Caylloma",
+      "period": "abril de 1987",
+      "interest": 4
+    },
+    {
+      "message": "En abril de 1987, bajó el caudal de los ríos de Arequipa y se anticiparon problemas para sembrar papa en el valle de Tambo.",
+      "explanation": "Se compararon las descargas de los ríos con el mes anterior y con abril de 1983 y 1986. La reducción afectó las irrigaciones de La Joya; la disminución del río Tambo hacía prever problemas para sembrar papa.",
+      "quote": "En el mes evaluado se observa que en conjunto las descargas de los ríos es inferior al mes anterior, asi como a periodos similares del año 1983 y 1986. Sus efectos no se manifiestan en la campiña de la ciudad pero si en las irrigaciones de La Joya. Tambien es preciso señalar que el río Tambo presenta disminución considerable, preveyéndose problemas en la instalación del cultivo de papa.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "irrigaciones de La Joya y valle de Tambo",
+      "period": "abril de 1987",
+      "interest": 4
+    },
+    {
+      "message": "En 1987, en Chivay, el frío de hasta -3,8 °C y la falta de riego retrasaron el crecimiento de los cultivos.",
+      "explanation": "El boletín registró las temperaturas y el riego en Chivay durante setiembre y octubre. Los agricultores tuvieron que espaciar los riegos mientras los cultivos crecían más lentamente.",
+      "quote": "Retraso en el crecimiento de los cultivos en setiembre y octubre, ocasionaron las bajas temperaturas que alcanzaron hasta -3.8 °C en Chivay. Además, la escasez de agua de riego motivó el distanciamiento de los riegos.",
+      "figure": {
+        "value": "−3,8 °C",
+        "meaning": "temperatura mínima registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "Chivay",
+      "period": "setiembre–octubre de 1987",
+      "interest": 3
     }
   ],
-  "limits": "El texto no cuantifica la disminución de los ríos, el aumento de la productividad ni la falta de lluvias. Tampoco permite atribuir directamente el cambio del arroz a una condición meteorológica específica."
+  "limits": "El boletín describe asociaciones entre el tiempo, el agua y los daños agrícolas, pero no permite atribuir cada pérdida únicamente al clima. Tampoco permite generalizar estos resultados a otros departamentos."
 }

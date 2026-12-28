@@ -36,7 +36,7 @@
     "url": "https://hdl.handle.net/20.500.12542/3068",
     "open_url": "https://hdl.handle.net/20.500.12542/3068"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
@@ -63,7 +63,44 @@
       "place": null,
       "period": "2000–2020",
       "interest": 4
+    },
+    {
+      "message": "En la Amazonía peruana, las lluvias y las tormentas tienen el mayor potencial de erosionar el suelo del país.",
+      "explanation": "El mapa combinó la lluvia y la concentración de tormentas entre 2000 y 2020. Allí coinciden los valores más altos, por lo que el potencial de la lluvia para erosionar el suelo es especialmente elevado.",
+      "quote": "A high risk of RE is indicated at the Amazon zone based on a combination of high rainfall and high ED, where the number of storms, RE, and ED are highest of all regions.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Amazonía baja",
+      "period": "2000–2020",
+      "interest": 4
+    },
+    {
+      "message": "Entre 2000 y 2020, la fuerza de la lluvia para erosionar el suelo disminuyó en 13,5% de las celdas del mapa del Perú y aumentó en 1,1%.",
+      "explanation": "Se calcularon tendencias históricas en cada celda del mapa y se conservaron las que fueron estadísticamente significativas. El descenso abarcó muchas más áreas que el aumento.",
+      "quote": "At the national scale, we estimated that about 1.1% of all the pixels have statistically significant positive trends and 13.5% have statistically significant negative trends at the 95% confidence level.",
+      "figure": {
+        "value": "13,5 %",
+        "meaning": "celdas con disminución significativa"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "2000–2020",
+      "interest": 3
     }
   ],
-  "limits": "La erosividad indica el potencial de la lluvia para causar erosión, pero no cuánto suelo se perdió realmente en cada zona. El texto tampoco precisa los departamentos incluidos en la costa norte y la Amazonía baja."
+  "limits": "El estudio estima el potencial de erosión de la lluvia, pero no mide directamente cuánto suelo se perdió. La escasez de estaciones en la Amazonía y las dificultades del satélite para detectar tormentas extremas pueden afectar las estimaciones."
 }

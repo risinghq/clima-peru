@@ -16,10 +16,63 @@
     "url": "https://hdl.handle.net/20.500.12542/3213",
     "open_url": "https://hdl.handle.net/20.500.12542/3213"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto no informa qué condiciones de humedad se encontraron ni presenta resultados propios."
+  "findings": [
+    {
+      "message": "Las lluvias intensas hasta abril de 2009 dejaron casi llenos los reservorios de la costa norte.",
+      "explanation": "Compararon el agua almacenada al cierre del año en Poechos, Tinajones y Gallito Ciego. Esto significó una alta reserva para los usos de agua de Piura, Lambayeque y Cajamarca.",
+      "quote": "Estos reservorios se vieron favorecidos hídricamente por el aporte de las intensas lluvias registrados durante el periodo de avenidas 2009 (diciembre a abril), por lo que al culminar el año hidrológico Poechos; Tinajones y Gallito Ciego alcanzan porcentajes respecto a su capacidad útil de almacenamiento de 98.9%, 100% y 92% respectivamente.",
+      "figure": {
+        "value": "100 %",
+        "meaning": "Capacidad útil de Tinajones"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura",
+        "lambayeque",
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "reservorios Poechos, Tinajones y Gallito Ciego",
+      "period": "2008-09",
+      "interest": 4
+    },
+    {
+      "message": "En la Amazonía norte y central, cuatro de cada cinco estaciones tuvieron niveles de agua superiores a su promedio histórico en 2008-09.",
+      "explanation": "Evaluaron los niveles anuales de agua en 16 estaciones y los compararon con su promedio histórico. Durante el periodo de lluvias de 2009 también hubo crecidas repetidas.",
+      "quote": "En el análisis regional, para la vertiente hidrográfica Atlántico zona norte y centro, durante el año hidrológico 2007-08 y 2008-09 de 16 estaciones hidrométricas evaluadas el 63% y 81% de estaciones presentaron niveles de agua anuales que superaron a su promedio histórico respectivamente",
+      "figure": {
+        "value": "81 %",
+        "meaning": "Estaciones con niveles sobre el promedio"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "san-martin",
+        "huanuco",
+        "ucayali"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "vertiente hidrográfica del Atlántico, zonas norte y centro",
+      "period": "2007-08 y 2008-09",
+      "interest": 3
+    }
+  ],
+  "limits": "El informe advierte que en las zonas sur del Pacífico y del Atlántico solo hubo una estación, por lo que no permite generalizar allí. Tampoco permite inferir tendencias climáticas de largo plazo: compara siete años, y solo cuatro en Titicaca."
 }

@@ -16,10 +16,34 @@
     "url": "https://hdl.handle.net/20.500.12542/3245",
     "open_url": "https://hdl.handle.net/20.500.12542/3245"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo describe qué evaluó el estudio, pero no presenta resultados concretos sobre el clima, los cultivos o las localidades."
+  "findings": [
+    {
+      "message": "En el valle del Urubamba, Cusco, hay déficit de agua en gran parte de la zona agrícola y hace falta riego complementario.",
+      "explanation": "El balance hídrico comparó lluvia, demanda de agua y reservas del suelo en Urubamba, Yucay, Calca y Ocongate. La agricultura del valle queda expuesta a una falta persistente de agua.",
+      "quote": "Las estaciones de Urubamba, Yucay, Calca y Ocongate presentan déficit de agua durante todo el año con valores anuales que varían entre 554,7 y 830,7 mm; la ETR es igual a la precipitación en todos los meses. Es de importancia remarcar que el área tradicionalmente agrícola de la zona (valle del Urubamba) es  predominantemente deficitaria, por lo que para el desarrollo de la agricultura es necesario riego complementario.",
+      "figure": {
+        "value": "554,7–830,7 mm",
+        "meaning": "Déficit anual de agua"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "valle del Urubamba",
+      "period": "1965–1980",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio usa registros principalmente de 1965 a 1985 y no permite afirmar cómo han cambiado estas condiciones después. Sus balances dependen de estimaciones de la demanda de agua y de la capacidad de almacenamiento de los suelos."
 }

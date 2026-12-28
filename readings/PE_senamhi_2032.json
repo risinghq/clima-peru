@@ -40,10 +40,34 @@
     "url": "https://hdl.handle.net/20.500.12542/2032",
     "open_url": "https://hdl.handle.net/20.500.12542/2032"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El informe no pudo medir la lluvia con una estación en la zona y tuvo que estimarla con herramientas satelitales. Por eso, no permite precisar cuánto llovió exactamente."
+  "findings": [
+    {
+      "message": "En la quebrada La Gloria, una lluvia anómala de hasta 12 milímetros pudo provocar el huayco que llegó a la carretera.",
+      "explanation": "Imágenes satelitales estimaron la lluvia caída el 26 de enero de 2017, porque no había un pluviómetro en la zona. La lluvia excepcional pudo activar la quebrada y poner en riesgo la vía y a quienes transitaban por ella.",
+      "quote": "Las precipitaciones estimadas por imágenes satelitales para el día 26 de enero del 2017 han podido estimar que en la zona se pudieron presentar acumulados de hasta 12 mm aproximadamente entre las 15:00 y 16:00 horas, siendo considerada una precipitación anómala para la zona que pudo generar el ingreso del huayco.",
+      "figure": {
+        "value": "12 mm",
+        "meaning": "Lluvia acumulada en una hora"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "quebrada La Gloria, Uchumayo",
+      "period": "26 de enero de 2017",
+      "interest": 3
+    }
+  ],
+  "limits": "La lluvia no se midió con una estación en el lugar, sino que fue estimada con imágenes satelitales. El informe identifica el riesgo de nuevos huaycos, pero no calcula cuándo ocurrirían ni con qué frecuencia."
 }

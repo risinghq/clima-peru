@@ -16,10 +16,82 @@
     "url": "https://hdl.handle.net/20.500.12542/3573",
     "open_url": "https://hdl.handle.net/20.500.12542/3573"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo explica el propósito del estudio y no presenta resultados propios sobre el clima, el agua, el suelo o los cultivos."
+  "findings": [
+    {
+      "message": "En Cutervo, el maíz amarillo duro afrontó temperaturas demasiado bajas durante todo su ciclo, con una frecuencia de hasta 49 %.",
+      "explanation": "El estudio calculó la frecuencia de temperaturas bajo el umbral del cultivo durante la campaña agrícola. Esto señala un riesgo repetido para el crecimiento y la producción del maíz.",
+      "quote": "Respecto al cultivo de maíz amarillo duro (TB= 10 °C), observamos que la frecuencia de heladas agronómicas oscila, en promedio, de 22% a 49% durante todo el período vegetativo del cultivo.",
+      "figure": {
+        "value": "49 %",
+        "meaning": "máxima frecuencia de heladas agrícolas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "distrito de Cutervo",
+      "period": "1965–2012",
+      "interest": 3
+    },
+    {
+      "message": "Entre abril y setiembre, la lluvia apenas alcanza para la arveja de Cutervo, por lo que el riego complementario resulta necesario.",
+      "explanation": "El estudio comparó la lluvia acumulada con el agua que necesita la arveja durante su campaña. El riego complementario puede ayudar a cubrir sus necesidades.",
+      "quote": "En el período agrícola abril a setiembre, se observa que la precipitación acumulada es inferior y varía entre 340 mm a 400 mm. El cultivo de arveja, uno de los cultivos que se establecen en este período agrícola en la zona, requiere como mínimo entre 300 mm a 400 mm de lluvia para toda su fase productiva; por lo que se observa, las precipitaciones satisfacen mínimamente esta demanda hídrica y el riego complementario es una práctica muy útil y necesaria, si se quiere garantizar el éxito de la plantación",
+      "figure": {
+        "value": "340–400 mm",
+        "meaning": "lluvia acumulada entre abril y setiembre"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "distrito de Cutervo",
+      "period": "1965–2012",
+      "interest": 3
+    },
+    {
+      "message": "Pobladores de Cutervo perciben que la época de lluvias se acortó de nueve a siete meses y el período seco se alargó.",
+      "explanation": "El estudio recogió testimonios de pobladores y comparó la temporada actual con la de 15 años atrás. La percepción local apunta a una ventana más corta para las labores agrícolas de secano.",
+      "quote": "El período lluvioso se ha reducido de 9 a 7 meses, iniciando mayormente en enero y culminando en mayo. El período seco se ha prolongado 2 meses, es decir ahora culmina en octubre; aunque ocurre años donde puede finalizar en noviembre o diciembre",
+      "figure": {
+        "value": "7 meses",
+        "meaning": "duración percibida de las lluvias"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "distrito de Cutervo",
+      "period": "Últimos 15 años",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio describe condiciones promedio y percepciones locales; no permite atribuir los cambios a una causa específica ni pronosticar el clima futuro."
 }

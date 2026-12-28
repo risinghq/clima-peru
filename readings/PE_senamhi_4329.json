@@ -16,29 +16,64 @@
     "url": "https://hdl.handle.net/20.500.12542/4329",
     "open_url": "https://hdl.handle.net/20.500.12542/4329"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En febrero de 1997 llovió demasiado en las zonas altas de la sierra sur del Perú.",
-      "explanation": "El texto compara las lluvias de febrero en la sierra central y sur. La sierra sur recibió lluvias excesivas, mientras la central tuvo precipitaciones más moderadas.",
-      "quote": "En febrero de 1997, las precipitaciones en la sierra central y sur del Perú presentaron un comportamiento anómalo debido a la posición desplazada de la Alta de Bolivia y la intensidad de los anticiclones del Pacífico y Atlántico. Esto generó lluvias excesivas en la sierra sur, especialmente en zonas altas, mientras que en la sierra central las precipitaciones fueron más moderadas.",
+      "message": "Las lluvias fueron excesivas en las zonas altas de la sierra sur durante febrero de 1997.",
+      "explanation": "El informe registró lluvias excesivas en las partes altas de la sierra sur durante febrero.",
+      "quote": "Asimismo, debido a que la Alta de Bolivia sigue manteniéndose al sur-oeste de su posición normal se originaron lluvias excesivas en las partes altas de la sierra sur.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "sierra sur del Perú",
+      "period": "febrero de 1997",
+      "interest": 3
+    },
+    {
+      "message": "En la sierra central, las lluvias de febrero se concentraron principalmente en las partes altas.",
+      "explanation": "El informe comparó el comportamiento de las precipitaciones y señaló que en la sierra central los remanentes frontales fueron poco intensos. Por eso, las lluvias se concentraron sobre todo en las zonas altas.",
+      "quote": "Las precipitaciones en la sierra central se están presentando principalmcntc en las partes altas, debido a que los remanentes liontales no son muy intensos",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
         "puna"
       ],
       "regions": [],
       "topics": [
         "tiempo"
       ],
-      "place": "sierra central y sur del Perú",
+      "place": "sierra central del Perú",
+      "period": "febrero de 1997",
+      "interest": 3
+    },
+    {
+      "message": "Los vientos húmedos cruzaron los Andes y llevaron lluvias a la costa durante algunos días de febrero.",
+      "explanation": "El informe describió vientos más intensos y cargados de humedad que sobrepasaron la cordillera en algunos días. Así, las lluvias alcanzaron también zonas costeras, algo relevante para la población y las actividades del litoral.",
+      "quote": "los que cargados de humedad en algunos dias sobrepasaron la cordillera de los Andes, fenómeno conocido como trasvase, que permitieron la ocurrencia de lluvias en la costa.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "costa del Perú",
       "period": "febrero de 1997",
       "interest": 3
     }
   ],
-  "limits": "El texto no cuantifica cuánto aumentaron las lluvias ni precisa los departamentos afectados. Solo describe febrero de 1997; no permite generalizar a otros meses o años."
+  "limits": "El informe describe el comportamiento regional de las lluvias, pero no cuantifica sus acumulados ni permite atribuir daños concretos a este episodio."
 }

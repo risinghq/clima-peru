@@ -16,10 +16,35 @@
     "url": "https://hdl.handle.net/20.500.12542/6006",
     "open_url": "https://hdl.handle.net/20.500.12542/6006"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto describe el contenido de unos informes, pero no presenta resultados concretos sobre el clima ni sus efectos en Puno."
+  "findings": [
+    {
+      "message": "En Huancané se perdieron 235 hectáreas de quinua durante la campaña agrícola afectada por lluvias irregulares en Puno.",
+      "explanation": "El informe recogió pérdidas agrícolas en Huancané durante la campaña de 1987. La falta y distribución irregular de lluvias también debilitó otros cultivos de la zona.",
+      "quote": "en el Distrito de Huancané donde se perdieron 235 hás de quinua, 35 hás de cañihua, 10 hás de trigo",
+      "figure": {
+        "value": "235 hectáreas",
+        "meaning": "Quinua perdida en Huancané"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Huancané",
+      "period": "1987",
+      "interest": 3
+    }
+  ],
+  "limits": "El compendio no permite atribuir todas las pérdidas únicamente al clima, porque también menciona plagas, enfermedades y granizadas. Sus mediciones corresponden a estaciones y distritos concretos, no a cada zona de Puno."
 }

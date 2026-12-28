@@ -20,10 +20,59 @@
     "url": "https://hdl.handle.net/20.500.12542/253",
     "open_url": "https://hdl.handle.net/20.500.12542/253"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El fragmento solo presenta el tema y la importancia de los servicios climáticos; no reporta mediciones, comparaciones ni resultados propios sobre Cusco."
+  "findings": [
+    {
+      "message": "Una alerta climática para café y maíz podría generar hasta 17 millones de dólares en beneficios en Cusco.",
+      "explanation": "El cálculo supuso alertas hipotéticas funcionando durante diez años y usó encuestas a agricultores de café y maíz. La cifra ayuda a comparar el posible valor público de ofrecer ese servicio en Cusco.",
+      "quote": "Asumiendo que los servicios climáticos hipotéticos son operados en un período de 10 años y a una tasa anual de descuento social de 4%, los beneficios socioeconómicos resultantes oscilan entre 11 y 17 millones de dólares para la región Cusco",
+      "figure": {
+        "value": "11 a 17 millones de dólares",
+        "meaning": "Beneficios estimados en Cusco"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "región Cusco",
+      "period": "10 años",
+      "interest": 4
+    },
+    {
+      "message": "En Cusco, ocho de cada diez maiceros y dos de cada tres caficultores usaron información meteorológica en sus últimas decisiones de cultivo.",
+      "explanation": "En 2014 se encuestó a 63 productores de café y maíz de Cusco sobre sus decisiones de cultivo. La información meteorológica ya entra en parte de las decisiones, aunque el estudio dice que su uso sigue siendo limitado.",
+      "quote": "83% de productores de maíz y 67% de productores de café utilizaron información de SENAMHI en sus últimas decisiones de cultivo.",
+      "figure": {
+        "value": "83 %",
+        "meaning": "Maiceros que usaron información climática"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo",
+        "sociedad"
+      ],
+      "place": "Cusco",
+      "period": "mayo-junio de 2014",
+      "interest": 3
+    }
+  ],
+  "limits": "Las alertas evaluadas eran hipotéticas y el estudio no calculó cuánto costaría implementarlas y mantenerlas. Las encuestas no fueron probabilísticas, por lo que los resultados no representan necesariamente a todos los agricultores del Perú."
 }

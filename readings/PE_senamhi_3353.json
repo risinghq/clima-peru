@@ -20,10 +20,34 @@
     "url": "https://hdl.handle.net/20.500.12542/3353",
     "open_url": "https://hdl.handle.net/20.500.12542/3353"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo describe el contenido y el propósito del informe; no presenta resultados propios sobre el clima o el agua del Perú."
+  "findings": [
+    {
+      "message": "En la cuenca alta del Rímac, las lluvias intensas de febrero de 1993 provocaron huaycos y alcanzaron 158,6 milímetros en Matucana.",
+      "explanation": "El informe revisó las lluvias registradas en varias estaciones durante febrero de 1993 y las relacionó con los huaycos ocurridos en la cuenca. Esto muestra que una temporada seca también puede incluir episodios repentinos y peligrosos.",
+      "quote": "La primera década de febrero/93 se ha caracterizado por la intensidad de lluvias en San José de Parac, Casapalca y Matucana superaron su comportamiento normal en 70 % ; 29 % y 133 % respectivamente, debido a estas intensidades se produjeron eventos extremos como la ocurrencia de haycos. La mayor precipitación puntual se registró en Matucana con 158,6 mm el día.",
+      "figure": {
+        "value": "158,6 mm",
+        "meaning": "mayor lluvia diaria registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Matucana, cuenca del río Rímac",
+      "period": "febrero de 1993",
+      "interest": 4
+    }
+  ],
+  "limits": "El informe se refiere principalmente a un solo año hidrológico, por lo que no permite describir una tendencia de largo plazo. Además, varias estaciones dejaron de reportar información durante parte del periodo."
 }

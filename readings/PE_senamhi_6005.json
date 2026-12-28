@@ -16,19 +16,45 @@
     "url": "https://hdl.handle.net/20.500.12542/6005",
     "open_url": "https://hdl.handle.net/20.500.12542/6005"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "El calor por encima de lo normal aceleró las cosechas y favoreció plagas en Lambayeque.",
-      "explanation": "El reporte revisó mensualmente las temperaturas y la actividad agrícola durante 1987. Los cultivos maduraron antes y quedaron más expuestos a plagas.",
-      "quote": "A lo largo de las ediciones del año, el reporte detalla una situación crítica caracterizada por temperaturas máximas y mínimas consistentemente por encima de sus valores normales, lo que aceleró los periodos vegetativos, adelantó cosechas y propició plagas en cultivos como el maíz y la caña de azúcar.",
+      "message": "En noviembre de 1987, el reservorio de Tinajones, en Lambayeque, cayó al 11,7 % de su capacidad y la escasez de agua amenazaba las siembras de arroz y algodón.",
+      "explanation": "El informe midió el agua almacenada y las descargas del río Chancay durante 1987. La escasez amenazaba los cultivos que necesitan mucha agua.",
+      "quote": "El volúmen de agua almacenada en el reservorio de Tinajones, al mes de Noviembre fué de 37.42 Millones de m3, que representa el 11.7% de su Capacidad máxima, con valor muy por debajo a lo registrado en la Campaña anterior.",
+      "figure": {
+        "value": "11,7 %",
+        "meaning": "capacidad de Tinajones almacenada"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "reservorio de Tinajones",
+      "period": "noviembre de 1987",
+      "interest": 4
+    },
+    {
+      "message": "En Lambayeque, el descenso de las temperaturas máximas en abril de 1989 amenazaba al arroz en la formación de la espiga.",
+      "explanation": "El reporte comparó las temperaturas máximas de abril con sus valores normales y revisó la etapa de crecimiento del arroz. El descenso térmico amenazaba una fase decisiva del cultivo.",
+      "quote": "Las temperaturas máximas en el presente mes, se han presentado con marcados descensos con relación a su normal, lo cual influirá negativamente en el desarrollo de los cultivos, especificamente en el cultivo de arroz en la etapa fenológica de espigazón.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "costa"
+        "costa",
+        "valles"
       ],
       "regions": [
         "lambayeque"
@@ -37,30 +63,10 @@
         "tiempo",
         "agricultura"
       ],
-      "place": null,
-      "period": "1987",
-      "interest": 4
-    },
-    {
-      "message": "En Lambayeque, la escasez de lluvias y la caída de los caudales redujeron el agua en Tinajones y pusieron en riesgo la campaña agrícola.",
-      "explanation": "El informe comparó las lluvias y los caudales con la disponibilidad de agua almacenada en el reservorio de Tinajones. El déficit dejó en riesgo los cultivos que necesitan más agua.",
-      "quote": "Esta anomalía térmica, sumada a una drástica escasez de lluvias y a un descenso continuo en el caudal de ríos principales como el Chancay, provocó una reducción alarmante en los volúmenes de agua almacenada en el reservorio de Tinajones.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "costa"
-      ],
-      "regions": [
-        "lambayeque"
-      ],
-      "topics": [
-        "agua",
-        "agricultura"
-      ],
-      "place": "reservorio de Tinajones",
-      "period": "1987",
-      "interest": 4
+      "place": "departamento de Lambayeque",
+      "period": "abril de 1989",
+      "interest": 3
     }
   ],
-  "limits": "El texto no permite medir cuánto cayó el rendimiento de cada cultivo ni separar el efecto del calor del de la falta de agua. Tampoco confirma que haya ocurrido un nuevo fenómeno de El Niño; solo advierte esa posibilidad."
+  "limits": "El documento no permite separar cuánto del cambio agrícola se debió al clima y cuánto a decisiones de siembra, cosecha o manejo. Tampoco permite generalizar estos resultados a otros departamentos."
 }

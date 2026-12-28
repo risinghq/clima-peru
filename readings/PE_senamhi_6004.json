@@ -16,10 +16,33 @@
     "url": "https://hdl.handle.net/20.500.12542/6004",
     "open_url": "https://hdl.handle.net/20.500.12542/6004"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto no cuantifica cuánto cayeron los rendimientos o los caudales, ni separa el efecto de cada sequía."
+  "findings": [
+    {
+      "message": "En Ayacucho, la escasez de lluvias, las langostas y las heladas redujeron las cosechas de 1987 pese a que se sembró más.",
+      "explanation": "El informe comparó las campañas 1986/87 y 1985/86 y relacionó la menor cosecha con lluvias escasas, langostas y heladas. La pérdida afectó cultivos básicos pese al aumento de las áreas sembradas.",
+      "quote": "Referente a cultivos indicados, no obstante las mayores superficies sembradas en la campaña 1,986/87 con relación a la campaña 1,985/86, las superficies cosechadas fueron significativamente menores y con baja productividad, siendo la variación de producción altamente negativa a favor de la campaña 1,986/87, debido a que éstos fueron afectados por lluvias escasas, por langostas y heladas.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "departamento de Ayacucho",
+      "period": "campaña 1986/87",
+      "interest": 4
+    }
+  ],
+  "limits": "El informe mezcla datos de distintos meses, campañas y años, y contiene errores de transcripción. No permite atribuir todas las pérdidas únicamente al clima, porque también menciona plagas, falta de insumos y crédito."
 }

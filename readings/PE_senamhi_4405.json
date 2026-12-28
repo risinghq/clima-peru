@@ -16,37 +16,15 @@
     "url": "https://hdl.handle.net/20.500.12542/4405",
     "open_url": "https://hdl.handle.net/20.500.12542/4405"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En enero de 1988, Cajamarca tuvo lluvias intensas en la campiña y el valle.",
-      "explanation": "El informe registró un promedio de 139 litros por metro cuadrado y lluvia durante 20 días en enero. Fue un mes especialmente lluvioso para las zonas agrícolas bajas.",
-      "quote": "En enero de 1988 se registró una alta pluviosidad tanto en la zona de campiña como en el valle, con un promedio de 139 l/m² y una frecuencia promedio de 20 días con lluvia.",
-      "figure": {
-        "value": "139 l/m²",
-        "meaning": "lluvia promedio de enero"
-      },
-      "kind": "observado",
-      "zones": [
-        "valles"
-      ],
-      "regions": [
-        "cajamarca"
-      ],
-      "topics": [
-        "tiempo"
-      ],
-      "place": "campiña y valle de Cajamarca",
-      "period": "enero de 1988",
-      "interest": 3
-    },
-    {
-      "message": "En enero de 1988, Cajamarca tuvo temperaturas más altas de lo normal, salvo las mínimas en Contumazá.",
-      "explanation": "Se compararon las temperaturas de varias estaciones con sus valores normales del departamento. El calor estuvo extendido, pero Contumazá registró mínimas por debajo de lo normal.",
-      "quote": "Las temperaturas máximas superaron los valores normales a nivel departamental, presentando anomalías positivas; mientras que las temperaturas mínimas también se ubicaron por encima de lo normal en la mayoría de las estaciones, con excepción de Contumazá, donde se registró una anomalía negativa.",
+      "message": "En Cajamarca, el retraso de las lluvias redujo en 1988 las cosechas de maíz duro, papa, arroz y frijol.",
+      "explanation": "El informe comparó las cosechas de la campaña con la anterior y atribuyó las bajas al retraso de las lluvias. Esto afectó varios cultivos importantes del departamento.",
+      "quote": "la producción a si como las cosechas de: maíz duro, papa, arroz y frijol han sido menores referentes al de la campaña anterior; esto debido al retraso de las lluvias. De igual manera para estos cultivos su variación porcentual es negativo.",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -56,12 +34,33 @@
         "cajamarca"
       ],
       "topics": [
-        "tiempo"
+        "tiempo",
+        "agricultura"
       ],
       "place": "departamento de Cajamarca",
-      "period": "enero de 1988",
-      "interest": 3
+      "period": "1988",
+      "interest": 4
+    },
+    {
+      "message": "Entre junio y agosto de 1988, heladas de hasta cinco grados bajo cero dañaron cultivos de papa, maíz y trigo en Cajamarca.",
+      "explanation": "El informe registró heladas más intensas de lo normal durante esos meses y señaló daños en cultivos bajo riego. El frío extremo amenazó incluso parcelas con agua disponible.",
+      "quote": "Desde Junio, al mes de Agosto se presentarón heladas más intensas de lo normal, alcanzando valores de cinco grados bajo cero, situación que afecto a los pocos cultivos bajo riego como: papa, maíz, trigo, etc.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "departamento de Cajamarca",
+      "period": "junio–agosto de 1988",
+      "interest": 4
     }
   ],
-  "limits": "El texto no cuantifica pérdidas agrícolas ni permite saber si las lluvias o temperaturas causaron daños. Solo describe enero de 1988 y no permite generalizar a todo el año."
+  "limits": "El informe es mensual y departamental, por lo que no permite separar con precisión el efecto del clima del de los precios, las plagas o las decisiones de siembra. Algunas cifras de los cuadros están incompletas o deterioradas."
 }

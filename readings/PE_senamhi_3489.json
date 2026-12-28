@@ -16,10 +16,36 @@
     "url": "https://hdl.handle.net/20.500.12542/3489",
     "open_url": "https://hdl.handle.net/20.500.12542/3489"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo declara que se cumplieron los objetivos; no presenta mediciones, cambios, fuentes específicas ni resultados verificables."
+  "findings": [
+    {
+      "message": "En ciertas horas, Lima registró hasta 53 partes por millón por hora de monóxido de carbono por la congestión.",
+      "explanation": "El proyecto relacionó el mal diseño vial y la congestión con mediciones de contaminantes en Lima. Esto señala un problema especialmente grave en las vías más transitadas.",
+      "quote": "Esta falta de capacidad de las vías de circulación, ya sea por que son estrechas o porque hay una mala planificación del tránsito vehícular, han originado que se registren, bajo ciertas condiciones y a determinadas horas del día, altos índices de Contaminantes Atmosféricos gaseosos, cuyos valores máximos son del orden de 53 ppm/hora y 0.17 ppm/hora de CO y SO,",
+      "figure": {
+        "value": "53 partes por millón por hora",
+        "meaning": "Concentración máxima de monóxido de carbono"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "tiempo",
+        "ciudades",
+        "salud"
+      ],
+      "place": "Lima Metropolitana",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "Las mediciones de contaminación corresponden a ciertas horas y condiciones, por lo que no permiten afirmar que esos niveles se mantengan todo el día. El texto tampoco permite calcular cuánto de la contaminación proviene de cada tipo de vehículo."
 }

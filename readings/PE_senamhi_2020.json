@@ -48,7 +48,7 @@
     "url": "https://hdl.handle.net/20.500.12542/2020",
     "open_url": "https://hdl.handle.net/20.500.12542/2020"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
@@ -74,7 +74,74 @@
       "place": "Cordillera Vilcanota",
       "period": "futuro cercano",
       "interest": 4
+    },
+    {
+      "message": "Los glaciares de la cordillera Vilcanota han perdido cerca de un tercio de su superficie desde los años ochenta.",
+      "explanation": "La revisión calculó una reducción de alrededor de 30 % desde la segunda mitad de los años ochenta. Esto reduce la reserva natural de agua para las poblaciones y actividades del Cusco.",
+      "quote": "Especially as of the second half of the 1980s, it has been strongly affected by massive ice loss with around 30% glacier area decline until present.",
+      "figure": {
+        "value": "30 %",
+        "meaning": "pérdida de superficie glaciar"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "cordillera Vilcanota",
+      "period": "desde la segunda mitad de los años 1980 hasta 2014",
+      "interest": 4
+    },
+    {
+      "message": "El retroceso glaciar en Vilcanota ya creó lagunas nuevas y elevó otras, aumentando el riesgo de deslizamientos.",
+      "explanation": "La revisión relacionó la desaparición del hielo con la formación de lagunas y el aumento de sus niveles. Estos cambios pueden mover grandes masas de tierra en zonas que se están descongelando.",
+      "quote": "Furthermore, glacier vanishing triggers the formation of new lakes and increase of lake levels and therefore constitutes determining hazardous drivers for mass movements related to deglaciation effects.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "riesgos",
+        "agua"
+      ],
+      "place": "cordillera Vilcanota",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Con el retroceso glaciar actual, el río Vilcanota podría haber pasado su máximo caudal y tener menos agua después.",
+      "explanation": "La revisión comparó el retroceso de los glaciares con la evolución esperada del caudal del río Vilcanota. Si ese máximo ya pasó, el agua disponible podría disminuir y estabilizarse en un nivel menor, sobre todo en la época seca.",
+      "quote": "The Vilcanota River still lacks more profound hydrological studies. It is likely that its peak water has already been or might be crossed in near-future.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "río Vilcanota",
+      "period": "hacia el futuro cercano",
+      "interest": 4
     }
   ],
-  "limits": "La revisión no precisa cuándo ocurrirá el cambio ni cuál será el caudal mínimo futuro. Tampoco cuantifica cuánto aumentará la demanda de agua."
+  "limits": "El texto no cuantifica cuánto bajará el caudal mínimo futuro. Además, señala que el río Vilcanota aún carece de estudios hidrológicos profundos."
 }

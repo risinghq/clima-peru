@@ -16,10 +16,34 @@
     "url": "https://hdl.handle.net/20.500.12542/3251",
     "open_url": "https://hdl.handle.net/20.500.12542/3251"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto describe el alcance previsto del estudio, pero no presenta resultados propios sobre sequías en la hoya del Lago Titicaca."
+  "findings": [
+    {
+      "message": "En Taraco, Juliaca y Umayo, en la hoya del Titicaca, la lluvia anual promedia menos de 500 milímetros.",
+      "explanation": "El estudio trazó la distribución anual de la lluvia con datos de estaciones de la hoya. Esa zona recibe menos lluvia que las zonas más lluviosas sobre el lago y en otras partes de la hoya.",
+      "quote": "La precipitación más baja de toda la Hoya se observa en la parte central de ésta, que comprende las localidades de Taraco, Juliaca y Umayo, y presentan precipitaciones medias que no llegan a los 500 mm. al año.",
+      "figure": {
+        "value": "500 mm",
+        "meaning": "Límite anual de lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Taraco, Juliaca y Umayo",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Es un análisis preliminar basado solo en la lluvia; no considera temperatura, evaporación, humedad del suelo ni efectos en plantas. Muchas estaciones tienen registros de apenas 3 a 10 años."
 }

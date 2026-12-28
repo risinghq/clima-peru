@@ -16,10 +16,77 @@
     "url": "https://hdl.handle.net/20.500.12542/3081",
     "open_url": "https://hdl.handle.net/20.500.12542/3081"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo describe la elaboración del atlas y las estaciones usadas; no presenta resultados climáticos propios ni cambios observados."
+  "findings": [
+    {
+      "message": "En Caynarachi, San Martín, las lluvias anuales alcanzan alrededor de 3 382 mm.",
+      "explanation": "El atlas comparó la lluvia acumulada en distintos puntos del bajo Huallaga. Caynarachi destaca por recibir mucha más lluvia que otros lugares de esa zona.",
+      "quote": "Presenta un particular comportamiento en Caynarachi, donde se registran precipitaciones anuales del orden de 3 382 mm",
+      "figure": {
+        "value": "3 382 mm",
+        "meaning": "lluvia anual en Caynarachi"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "Caynarachi, bajo Huallaga",
+      "period": "1991–2020",
+      "interest": 3
+    },
+    {
+      "message": "En el Alto Mayo, los ríos de fuerte pendiente pueden provocar inundaciones durante los meses más lluviosos.",
+      "explanation": "El atlas describió ríos cortos y torrentosos en Rioja y Moyobamba, cuyos caudales aumentan y disminuyen rápidamente. Esa respuesta eleva el riesgo de inundaciones en la temporada lluviosa.",
+      "quote": "Estos ríos son de fuerte pendiente, de recorrido corto y torrentoso, por lo que aumentan y disminuyen sus caudales, lo que ocasiona inundaciones, principalmente en los meses más lluviosos.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "Alto Mayo",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Durante friajes o tormentas, ráfagas cercanas a 75 km/h pueden dañar infraestructura en San Martín.",
+      "explanation": "El atlas revisó los registros de viento y describió las ráfagas asociadas con friajes y tormentas. Aunque suelen ser menores, algunas alcanzan velocidades capaces de causar daños.",
+      "quote": "Sin embargo, cuando se suceden eventos como friajes o tormentas, se producen ráfagas de viento con velocidades que suelen ser inferiores a 45 km/h, pero en algunas ocasiones pueden registrarse velocidades cercanas a los 75 km/h, que dañan diferentes infraestructuras.",
+      "figure": {
+        "value": "75 km/h",
+        "meaning": "ráfaga máxima aproximada"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "departamento de San Martín",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El atlas describe principalmente promedios y variaciones observadas; no proyecta cómo cambiará el clima en el futuro. Sus datos tampoco permiten atribuir cada inundación o daño a una sola causa."
 }

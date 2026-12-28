@@ -16,10 +16,65 @@
     "url": "https://hdl.handle.net/20.500.12542/2789",
     "open_url": "https://hdl.handle.net/20.500.12542/2789"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto no permite afirmar que Yaku haya sido una depresión tropical: no cumplió todos los requisitos mínimos. Tampoco precisa cuánto llovió ni qué quebradas o ríos se activaron."
+  "findings": [
+    {
+      "message": "Yaku dejó lluvias extremas desde Tumbes hasta Lima, con 159,5 milímetros en Partidor, Piura, el 8 de marzo.",
+      "explanation": "El registro reportó lluvias extremas en seis estaciones costeras entre el 6 y el 13 de marzo de 2023. Esto muestra que el episodio afectó una franja amplia de la costa peruana.",
+      "quote": "Piura 8-Mar Partidor 159.5 Ext. Lluvioso",
+      "figure": {
+        "value": "159,5 milímetros",
+        "meaning": "Lluvia registrada en Partidor"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque",
+        "la-libertad",
+        "ancash",
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "costa entre Tumbes y Lima",
+      "period": "6–13 de marzo de 2023",
+      "interest": 4
+    },
+    {
+      "message": "Mientras Yaku avanzaba hacia el sur desde Piura, las lluvias persistentes activaron quebradas y ríos en su recorrido.",
+      "explanation": "El análisis siguió el desplazamiento del ciclón desde Piura hasta el sur entre el 4 y el 15 de marzo. La humedad acumulada en cuencas y quebradas elevó el riesgo de desbordes y huaicos.",
+      "quote": "Un sistema ciclónico se formo el 04 de marzo frente a costas de Piura, que se desplazo hacia el sur hasta el 15 de marzo, favoreciendo la ocurrencia de lluvias persistentes en todo su trayecto y consecuentemente activando quebradas y ríos.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "piura",
+        "lambayeque",
+        "la-libertad",
+        "ancash",
+        "lima"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos",
+        "agua"
+      ],
+      "place": "costa occidental del Perú",
+      "period": "4–15 de marzo de 2023",
+      "interest": 4
+    }
+  ],
+  "limits": "El texto no permite saber cuánto daño causaron las lluvias ni si un evento similar volverá a ocurrir. Tampoco compara este episodio con otros ciclones."
 }

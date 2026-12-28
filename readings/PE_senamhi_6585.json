@@ -16,10 +16,29 @@
     "url": "https://hdl.handle.net/20.500.12542/6585",
     "open_url": "https://hdl.handle.net/20.500.12542/6585"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo describe los temas y métodos del informe; no presenta resultados concretos sobre cambios del ozono en el Perú ni cifras verificables."
+  "findings": [
+    {
+      "message": "En diciembre de 2007, la capa de ozono sobre todo el Perú se mantuvo cada día dentro de su rango habitual.",
+      "explanation": "El informe revisó mapas diarios de ozono para Perú y encontró que todos los días quedaron dentro del rango climatológico usado como referencia. Esto indica que no se observó una distribución excepcional del ozono sobre el país ese mes.",
+      "quote": "La distribución día a día del ozono total durante diciembre 2007 presentó el 100% de los días del mes una cobertura completa dentro del rango de 250-275 UD.",
+      "figure": {
+        "value": "100 %",
+        "meaning": "Días dentro del rango habitual"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "territorio peruano",
+      "period": "diciembre de 2007",
+      "interest": 2
+    }
+  ],
+  "limits": "No fue posible comparar diciembre de 2007 con el sensor satelital OMI porque no había datos disponibles. El propio informe advierte que los valores bajos de Marcapomacocha podrían deberse al espectrofotómetro y recomienda una revisión especializada."
 }

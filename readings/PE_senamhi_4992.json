@@ -16,18 +16,18 @@
     "url": "https://hdl.handle.net/20.500.12542/4992",
     "open_url": "https://hdl.handle.net/20.500.12542/4992"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la subcuenca de Pedregal, Lima, 682 viviendas están en riesgo muy alto por huaycos y otras 1206, en riesgo alto.",
-      "explanation": "La evaluación de riesgos identificó las viviendas expuestas en la zona afectada por las lluvias de marzo de 2023. La municipalidad enfrenta una situación inaceptable que exige acciones urgentes.",
+      "message": "En la subcuenca de Pedregal, Lurigancho, alrededor de 2 765 viviendas están expuestas a huaycos.",
+      "explanation": "El estudio evaluó el peligro y la vulnerabilidad de la subcuenca después de los huaycos de marzo de 2023. La cifra muestra cuántas viviendas requieren atención ante este riesgo.",
       "quote": "Asimismo, en el presente estudio se identificó que alrededor de 2765 viviendas están expuestas al peligro, de las cuales 682 se encuentran en riesgo muy alto y 1206 en riesgo alto.",
       "figure": {
-        "value": "682 viviendas",
-        "meaning": "Viviendas en riesgo muy alto"
+        "value": "2 765 viviendas",
+        "meaning": "Viviendas expuestas a huaycos"
       },
       "kind": "observado",
       "zones": [
@@ -37,12 +37,13 @@
         "lima"
       ],
       "topics": [
-        "riesgos"
+        "riesgos",
+        "tiempo"
       ],
-      "place": "subcuenca de Pedregal",
+      "place": "subcuenca de Pedregal, distrito de Lurigancho",
       "period": "marzo de 2023",
       "interest": 4
     }
   ],
-  "limits": "El estudio no permite saber cuánto se reduciría el riesgo con futuras medidas. Tampoco proyecta nuevos huaycos ni cuantifica sus posibles daños."
+  "limits": "El estudio identifica la exposición y los niveles de riesgo, pero no permite saber cuándo ocurrirá otro huayco ni cuánto daño sufrirá cada vivienda."
 }

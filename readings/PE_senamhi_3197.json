@@ -20,10 +20,81 @@
     "url": "https://hdl.handle.net/20.500.12542/3197",
     "open_url": "https://hdl.handle.net/20.500.12542/3197"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto solo describe el objetivo, las estaciones y el periodo analizado; no presenta resultados ni tendencias concretas."
+  "findings": [
+    {
+      "message": "Las lluvias de septiembre y octubre suelen ser mayores en las sierras Norte y Centro, pero en diciembre llueve más hacia el Sur.",
+      "explanation": "Compararon los registros mensuales de diez estaciones de la sierra durante varias décadas. El inicio de lluvias avanza más tarde hacia el sur, algo relevante para la agricultura.",
+      "quote": "Los totales mensuales de precipitación en Setiembre y Octubre normalmente son más altos en la Sierra Norte y Centro que en el Sur; ocurriendo lo contrario en el mes de Diciembre.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cajamarca",
+        "lima",
+        "junin",
+        "arequipa",
+        "cusco",
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "sierra Norte, Centro y Sur del Perú",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Cajamarca, 1979-1980 cerró una racha de tres años secos y registró solo 304 milímetros de lluvia anual.",
+      "explanation": "La estación de Cajamarca registró la lluvia anual entre 1958 y 1979, incluyendo el año hidrológico 1979-1980. Fue el año más seco de los 22 examinados.",
+      "quote": "Los años más secos se han presentado durante: 1967-1968 con 392 mm., 1977-1978 con 487 mm. 1978-1979 con 511 mm., y 1979-1980 con 304 mm. correspondiendo el 55%, 69%, 72% y 43% de la normal pluviométrica respectivamente. Con estos valores se puede observar que el año 1979-1980 fue el más seco dentro de un período de 22 años y aún más los tres últimos años se han presentado consecutivamente secos.",
+      "figure": {
+        "value": "304 mm",
+        "meaning": "Lluvia anual registrada"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "estación Cajamarca (SIN)",
+      "period": "1979-1980",
+      "interest": 3
+    },
+    {
+      "message": "En Cusco, septiembre y octubre de 1979 fueron secos, pero noviembre y diciembre dejaron un inicio de lluvias muy húmedo.",
+      "explanation": "Revisaron los totales mensuales de septiembre a diciembre y los compararon con sus valores normales y con los cinco años anteriores. La lluvia se concentró al final del periodo, tras un comienzo seco.",
+      "quote": "En 1979, el total de precipitación acumulada en el Período de Inicio se encuentra muy sobre su normal y es el valor más alto de los últimos cinco años de la década del 70, y de acuerdo a la clasificación mensual de la tabla N° 2, los totales mensuales de precipitación en Setiembre y Octubre corresponden a valores muy por debajo de sus normales, en cambio los valores de Noviembre y Diciembre se encuentran muy por encima de sus valores normales.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "estación Cusco",
+      "period": "1979",
+      "interest": 3
+    }
+  ],
+  "limits": "El análisis solo cubre las lluvias de septiembre a diciembre y no permite inferir por sí solo cómo será todo el año hidrológico. Las tendencias para 1980 son cualitativas; además, la serie de Cajamarca (MAP) no fue homogenizada."
 }

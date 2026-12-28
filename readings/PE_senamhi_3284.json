@@ -16,10 +16,33 @@
     "url": "https://hdl.handle.net/20.500.12542/3284",
     "open_url": "https://hdl.handle.net/20.500.12542/3284"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El estudio identifica zonas favorables, pero no permite afirmar que sean adecuadas para cualquier ubicación astronómica ni proyectar su clima futuro."
+  "findings": [
+    {
+      "message": "En Castilla y Condesuyos, las mejores zonas para observar el cielo tienen entre 138 y 187 días despejados al año, en promedio.",
+      "explanation": "El estudio comparó nubosidad y otras variables climáticas en Arequipa y delimitó cinco zonas favorables. Las dos primeras están cerca de Andagua, Machaguay, Viraco y Yanaquihua.",
+      "quote": "Los resultados determinaron 5 zonas “optimas”, presentando las primeras un total anual promedio de 138 a 187 días con cielo despejado. Estas zonas (1 y 2) incluyen los alrededores de los centros poblados de Andagua, Machaguay y Viraco, en la provincia de Castilla; y; Yanaquihua en la provincia de Condesuyos.",
+      "figure": {
+        "value": "138 a 187 días",
+        "meaning": "Días despejados al año"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "arequipa"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Andagua, Machaguay, Viraco y Yanaquihua",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "El estudio evalúa lugares para un observatorio astronómico, no permite afirmar que sean los mejores sitios para agricultura, vivienda u otras actividades. Sus resultados describen las condiciones analizadas en ese momento y no proyectan cómo cambiarán con el calentamiento futuro."
 }

@@ -16,31 +16,63 @@
     "url": "https://hdl.handle.net/20.500.12542/4359",
     "open_url": "https://hdl.handle.net/20.500.12542/4359"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
   "findings": [
     {
-      "message": "En diciembre de 1985, volvieron las lluvias en la sierra norte, subieron los ríos y mejoró la siembra en costa y sierra norte.",
-      "explanation": "Un informe coyuntural de diciembre registró el regreso de las lluvias, más caudal en los ríos y más agua en los reservorios. También reportó una mejora de las siembras en la costa y la sierra norte.",
-      "quote": "Finalmente, el informe coyuntural de diciembre de 1985 señala el reinicio de las lluvias en la sierra norte, el incremento de las descargas de los ríos y del volumen en los reservorios de la costa norte, así como la mejora en la campaña de siembras en la costa y sierra norte.",
-      "figure": null,
+      "message": "La sequía retrasó las siembras en seis departamentos del norte y Áncash: el avance cayó 32% frente a la campaña anterior.",
+      "explanation": "El informe comparó las siembras de agosto a noviembre de 1985 con las de la campaña previa en seis departamentos. El retraso golpeó sobre todo al arroz, algodón, maíz y frijol.",
+      "quote": "donde el avance total de siembras a noviembre 1985, se redujo en 32% en comparación a las siembras durante los meses agosto-noviembre de la campaña anterior.",
+      "figure": {
+        "value": "32 %",
+        "meaning": "reducción de siembras"
+      },
       "kind": "observado",
       "zones": [
         "costa",
         "valles"
       ],
-      "regions": [],
-      "topics": [
-        "tiempo",
-        "agua",
-        "agricultura"
+      "regions": [
+        "piura",
+        "lambayeque",
+        "la-libertad",
+        "ancash",
+        "cajamarca",
+        "amazonas"
       ],
-      "place": null,
-      "period": "diciembre de 1985",
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "sierra y costa norte",
+      "period": "agosto–noviembre de 1985",
+      "interest": 4
+    },
+    {
+      "message": "En Huancavelica, la falta de lluvia ya había causado pérdidas en unas 600 hectáreas de papa.",
+      "explanation": "El informe recogió pérdidas agrícolas atribuidas a la falta de lluvia durante noviembre. La sequía afectó directamente la producción de papa en el departamento.",
+      "quote": "La falta de lluvia en el Departamento de Huancavelica ha causado ya pérdidas en el cultivo de papa de aproximadamente 600 Has.",
+      "figure": {
+        "value": "600 hectáreas",
+        "meaning": "papa perdida"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "huancavelica"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Huancavelica",
+      "period": "noviembre de 1985",
       "interest": 3
     }
   ],
-  "limits": "El texto no indica cuánto aumentaron las lluvias, los caudales o el agua almacenada. Tampoco permite atribuir la mejora de las siembras solo al reinicio de las lluvias."
+  "limits": "El informe describe condiciones y pérdidas de una campaña de 1985, pero no permite estimar los daños finales ni asegurar que la recuperación proyectada ocurriera. Tampoco demuestra que la sequía fuera causada por un cambio climático de largo plazo."
 }

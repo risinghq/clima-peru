@@ -24,10 +24,32 @@
     "url": "https://hdl.handle.net/20.500.12542/1022",
     "open_url": "https://hdl.handle.net/20.500.12542/1022"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-28",
-  "findings": [],
-  "limits": "El texto evalúa productos satelitales para representar la lluvia, pero no informa cambios observados ni efectos climáticos propios de la cuenca."
+  "findings": [
+    {
+      "message": "En la cuenca del Vilcanota, el aporte de la nieve al caudal aumentó en los últimos años.",
+      "explanation": "Compararon simulaciones de nieve y caudal con mediciones de estaciones entre 2001 y 2018. Esto vuelve más importante considerar los cambios del deshielo al planificar el agua.",
+      "quote": "The results show that the snow-runoff have increased in recent years, so new water management and planning strategies should be developed in the basin.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "cuenca del río Vilcanota",
+      "period": "2001–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "El trabajo no cuantifica cuánto aumentó el aporte de la nieve ni demuestra que el retroceso de glaciares sea la única causa. Sus resultados se refieren a la cuenca del Vilcanota y al periodo analizado."
 }
