@@ -1,11 +1,11 @@
-FROM oven/bun:1.4.5-slim AS web
+FROM oven/bun:1.5.0-slim AS web
 WORKDIR /web
 COPY web/package.json web/bun.lock ./
 RUN bun install --frozen-lockfile
 COPY web ./
 RUN bun run build
 
-FROM ghcr.io/astral-sh/uv:0.14.0-python3.13-trixie-slim AS api
+FROM ghcr.io/astral-sh/uv:0.14.0-python3.14-trixie-slim AS api
 WORKDIR /app
 ENV UV_COMPILE_BYTECODE=1 FASTEMBED_CACHE_PATH=/models PATH="/app/.venv/bin:$PATH"
 COPY pyproject.toml uv.lock ./

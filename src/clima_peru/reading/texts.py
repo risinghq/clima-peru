@@ -128,7 +128,7 @@ def _open(client: httpx2.Client, url: str) -> _Download | None:
                 if len(body) > MAX_BYTES:
                     return None
             return _Download(str(response.url), bytes(body))
-    except (httpx2.HTTPError, httpx2.InvalidURL, ValueError):
+    except httpx2.HTTPError, httpx2.InvalidURL, ValueError:
         # A server may redirect to something that is no address, which is a ValueError.
         return None
 
