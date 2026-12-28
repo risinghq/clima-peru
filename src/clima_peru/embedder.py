@@ -1,7 +1,13 @@
 """Turns text into unit vectors with a small multilingual model."""
 
+import os
+
 from collections.abc import Sequence
 from typing import Any
+
+
+# onnxruntime reports its use to Microsoft unless this is set before its import.
+os.environ["ORT_DISABLE_TELEMETRY"] = "1"
 
 import numpy as np
 import onnxruntime  # pyright: ignore[reportMissingTypeStubs]
