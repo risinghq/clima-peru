@@ -305,4 +305,53 @@ QUESTIONS = (
         "¿Cuánto le cuesta el cambio climático al Perú?",
         ("PBI pérdida por el clima", "costo económico de El Niño", "ingreso por habitante"),
     ),
+    Question(
+        "climas-del-peru",
+        "¿Cuántos climas tiene el Perú?",
+        ("clasificación climática del Perú", "tipos de clima por región", "zonas de vida clima"),
+    ),
+    Question(
+        "cuando-llueve",
+        "¿Cuándo llueve en cada región y qué lo cambia?",
+        (
+            "inicio de la temporada de lluvias",
+            "meses más lluviosos y secos",
+            "vientos y humedad que traen lluvia a los Andes",
+            "La Niña y lluvias en la sierra",
+        ),
+    ),
+    Question(
+        "friajes",
+        "¿Cuándo llegan los friajes a la selva y cuánto enfrían?",
+        (
+            "friajes en la Amazonía por año y por mes",
+            "ola de frío que avanza desde el sur hasta la selva",
+            "friaje bajó la temperatura en Madre de Dios",
+        ),
+    ),
+    Question(
+        "granizo-y-tormentas",
+        "¿Cuándo caen más nevadas, granizo y rayos?",
+        (
+            "meses con más nevadas en los Andes",
+            "rayos por mes y hora del día",
+            "a qué hora empiezan y cuánto duran las tormentas",
+            "granizada daña los cultivos",
+        ),
+    ),
+    Question(
+        "olas-de-calor",
+        "¿Hay más olas de calor en el Perú?",
+        ("olas de calor", "días y noches cálidas", "temperatura máxima extrema"),
+    ),
+    Question(
+        "aire-de-lima",
+        "¿Qué tiene que ver el clima con el aire sucio de Lima?",
+        ("calidad del aire en Lima", "partículas PM2.5 PM10", "viento y contaminación del aire"),
+    ),
+    Question(
+        "radiacion-uv",
+        "¿Dónde y a qué hora quema más el sol?",
+        ("radiación ultravioleta", "radiación ultravioleta en Lima y Arequipa", "índice UV"),
+    ),
 )

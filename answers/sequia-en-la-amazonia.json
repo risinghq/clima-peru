@@ -2,26 +2,26 @@
   "slug": "sequia-en-la-amazonia",
   "question": "¿Se está secando la Amazonía?",
   "short": {
-    "text": "Sí, hay señales de mayor sequedad y sequías intensas en partes de la Amazonía peruana, pero no ocurre igual en toda la región.",
+    "text": "Sí hay señales de mayor sequedad en partes de la Amazonía peruana, pero no son iguales en toda la región ni en todos los periodos.",
     "findings": [
       "W7167336682-9c5e",
       "W4415490650-25d7",
-      "W4411162255-8879",
       "PE_e9c8aed6aefb5720817f5091cfe24cd7-f948"
     ]
   },
   "known": [
     {
-      "text": "En casi toda la Amazonía peruana, la lluvia de la época seca cayó por debajo de 60 milímetros al mes durante 2023 y 2024. El extremo noreste del Marañón fue la excepción.",
+      "text": "En casi toda la Amazonía peruana, la lluvia de la época seca cayó por debajo de 60 milímetros al mes durante 2023 y 2024. En Tambopata, Madre de Dios, la estación seca se volvió más intensa entre 1983 y 2023.",
       "findings": [
-        "W4415490650-25d7"
+        "W4415490650-25d7",
+        "W7167336682-9c5e"
       ]
     },
     {
-      "text": "Varios estudios coinciden en que el sur ha estado más expuesto a la falta de agua. En Tambopata, Madre de Dios, la estación seca se volvió más intensa entre 1983 y 2023; en las zonas estudiadas de Ucayali y Madre de Dios, la falta de agua fue generalmente mayor que en el norte.",
+      "text": "Varios estudios coinciden en que las sequías han ejercido mayor presión sobre el agua: las sequías extremas se concentraron más en las últimas décadas hasta 2016 y la sequía se propagó con más fuerza en las cuencas amazónicas peruanas.",
       "findings": [
-        "W7167336682-9c5e",
-        "W4411162255-8879"
+        "W7163538898-3d62",
+        "PE_senamhi_2958-8d46"
       ]
     },
     {
@@ -32,44 +32,37 @@
       ]
     },
     {
-      "text": "En las cuencas amazónicas del Perú, los ríos llevaron menos agua desde mediados de los ochenta hasta 2004, sobre todo cuando su caudal era bajo. En la Amazonía peruana, las sequías extremas se concentraron cada vez más en las últimas décadas hasta 2016.",
+      "text": "El cambio no es uniforme: en la Amazonía sur, la temporada de lluvias empezó antes y se alargó entre 1981 y 2019. En las zonas estudiadas de Ucayali y Madre de Dios, la falta de agua fue generalmente mayor que en el norte amazónico entre 2000 y 2024.",
+      "findings": [
+        "PE_e9c8aed6aefb5720817f5091cfe24cd7-f948",
+        "W4411162255-8879"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "text": "Los estudios de caudales dan resultados distintos: uno encontró menos agua en las cuencas amazónicas desde mediados de los ochenta hasta 2004, mientras otro registró aumentos en ocho estaciones de la vertiente del Amazonas entre 1981 y 2023. Comparan periodos y puntos de medición distintos; el segundo también usó caudales simulados.",
       "findings": [
         "W2028876103-2e3b",
-        "W7163538898-3d62"
-      ]
-    },
-    {
-      "text": "La Amazonía también pasa por periodos de mucha agua: en Tamshiyacu, el río pasó de una sequía extrema en 2010 a una de sus mayores crecidas en abril de 2011. En la Amazonía sur, la temporada de lluvias empezó antes y se alargó entre 1981 y 2019.",
-      "findings": [
-        "W2104670074-af51",
-        "PE_e9c8aed6aefb5720817f5091cfe24cd7-f948"
-      ]
-    },
-    {
-      "text": "A futuro, la temporada de lluvias podría durar menos en la Amazonía centro-norte. En las tierras bajas de la Amazonía peruana, el agua disponible podría disminuir y las sequías ser más duras, sobre todo con altas emisiones.",
-      "findings": [
-        "PE_e9c8aed6aefb5720817f5091cfe24cd7-edac",
-        "W4322099561-ce5b"
+        "PE_senamhi_6107-b3da"
       ]
     }
   ],
-  "disputed": [],
   "missing": [
     {
-      "text": "Para conocer los daños en cultivos y poblaciones, habría que medirlos directamente. El estudio sobre exposición a sequías no los cuantificó.",
+      "text": "Faltan más estaciones de lluvia en grandes áreas de la Amazonía peruana para medir con mayor seguridad las lluvias extremas y sus cambios.",
+      "findings": [
+        "PE_senamhi_239-5a37"
+      ]
+    },
+    {
+      "text": "Haría falta medir los efectos de las sequías en cultivos, población y ecosistemas: el estudio sobre su concentración reciente mide exposición, pero no esos daños.",
       "findings": [
         "W7163538898-3d62"
       ]
     }
   ],
-  "actions": [
-    {
-      "text": "En la cuenca andino-amazónica peruana se desarrolló un indicador que combina estimaciones de lluvia con datos de vegetación para vigilar de manera continua las sequías extremas y sus posibles efectos.",
-      "findings": [
-        "W2953716754-0197"
-      ]
-    }
-  ],
+  "actions": [],
   "writer": "gpt-6.1-terra",
   "date": "2026-12-28"
 }

@@ -2,72 +2,78 @@
   "slug": "alerta-temprana",
   "question": "¿Las alertas tempranas funcionan?",
   "short": {
-    "text": "Sí, pueden dar tiempo para reaccionar, aunque su alcance varía. En Comas e Ica, las radios locales avisaron entre una y tres horas antes de una emergencia por inundación.",
+    "text": "Sí, algunas alertas dan tiempo para actuar, pero no todas funcionan o llegan por igual. En el Perú, solo uno de los sistemas ante heladas funcionaba y 16 no funcionaban en 2023.",
     "findings": [
       "W7135226598-cacf",
-      "PE_9064595bd144809aed8d3e51934516cc-41ec"
+      "PE_9064595bd144809aed8d3e51934516cc-41ec",
+      "PE_senamhi_4552-d9f2"
     ]
   },
   "known": [
     {
-      "text": "En Sucano, los avisos mediante ronderos, banderas, campanas y mensajes no llegan igual a todas las familias. La falta de señal y equipos puede dejarles menos tiempo para reaccionar.",
+      "text": "En Comas e Ica, las radios locales avisaron entre una y tres horas antes de emergencias por inundación.",
+      "findings": [
+        "W7135226598-cacf"
+      ]
+    },
+    {
+      "text": "En Sucano, los avisos dependen de ronderos, banderas, campanas y mensajes. La falta de señal y de equipos puede dejar a algunas familias con menos tiempo para reaccionar.",
       "findings": [
         "PE_9064595bd144809aed8d3e51934516cc-41ec"
       ]
     },
     {
-      "text": "En Punta Hermosa, más de 10 mm de lluvia durante un evento se asociaron de forma consistente con el inicio de huaicos. Esa cantidad sirve como señal de alerta para la zona, pero todavía no forma parte de un sistema operativo de pronóstico en tiempo real.",
+      "text": "En Lima Metropolitana, cinco de los doce sistemas de alerta no funcionaban en 2023. La base usada tenía registros duplicados, errores de ubicación y datos omitidos.",
       "findings": [
-        "W4414138013-0c26"
+        "PE_senamhi_4552-cd60"
       ]
     },
     {
-      "text": "En seis estaciones del altiplano de Puno, el promedio de las temperaturas mínimas de tres días fue la principal señal de un modelo para anticipar heladas.",
+      "text": "En Lima aumentaron los avisos emitidos con uno o dos días de anticipación y en San Martín aumentaron los emitidos con dos días previos.",
       "findings": [
-        "W7208813114-d64e"
+        "PE_senamhi_6066-9294"
       ]
     }
   ],
   "disputed": [],
   "missing": [
     {
-      "text": "Falta medir si las alertas y los preparativos reducen los daños. La revisión de Comas e Ica no puede probar por sí sola que las redes comunitarias causaron mejoras, y la evaluación del pronóstico en el río Piura no demuestra que las acciones reduzcan daños.",
+      "text": "Falta medir si las alertas reducen daños y pérdidas en inundaciones y cultivos. Los estudios de la cuenca del Huallaga y del Mantaro no demostraron esos efectos.",
       "findings": [
-        "W7135226598-cacf",
-        "W3132470335-cfd9"
+        "PE_senamhi_4181-c5a6",
+        "PE_senamhi_4429-d7d9"
       ]
     },
     {
-      "text": "Falta medir cómo funcionan los avisos en más comunidades y ciudades. La investigación de Sucano cubre una sola comunidad y la revisión de Comas e Ica no permite generalizar a todas las ciudades costeras.",
+      "text": "Falta revisar con datos de calidad el estado de los sistemas, incluida Lima provincias, que quedó fuera del diagnóstico por falta de información.",
       "findings": [
-        "PE_9064595bd144809aed8d3e51934516cc-41ec",
-        "W7135226598-cacf"
+        "PE_senamhi_4552-d9f2"
       ]
     }
   ],
   "actions": [
     {
-      "text": "En el río Piura, se compararon pronósticos con las crecidas registradas. El pronóstico local habría activado preparativos correctamente 28 % más veces que las otras opciones en los años revisados.",
+      "text": "En la cuenca del Huallaga, un sistema puede avisar hasta cinco días antes qué población, caminos y cultivos podrían inundarse.",
+      "findings": [
+        "PE_senamhi_4181-c5a6"
+      ]
+    },
+    {
+      "text": "En el río Piura, un pronóstico local habría activado preparativos correctamente 28 % más veces que las otras opciones en los años revisados.",
       "findings": [
         "W3132470335-cfd9"
       ]
     },
     {
-      "text": "En la cuenca del río Vilcanota, incorporar mediciones del río mejoró los pronósticos de caudal durante las primeras 6 a 8 horas. La prueba se hizo en la estación de Pisac durante febrero y marzo de 2022.",
-      "findings": [
-        "W4388639178-ad79"
-      ]
-    },
-    {
-      "text": "En la costa norte del Perú, se evaluó un indicador que combina señales del océano y detecta antes cambios sostenidos en la temperatura del mar, con menos falsas alarmas. Podría dar más tiempo para activar planes de emergencia.",
+      "text": "En la costa norte, un indicador detecta antes los cambios sostenidos de temperatura del mar y da menos falsas alarmas. El estudio no precisa cuánto antes ni cuánto se reducen las falsas alarmas.",
       "findings": [
         "W4413356210-a8ae"
       ]
     },
     {
-      "text": "En la cuenca andino-amazónica peruana, se desarrolló un indicador que combina estimaciones de lluvia con datos de vegetación para vigilar sequías extremas de manera continua.",
+      "text": "En Chosica, se calculó que los beneficios anuales de un sistema propuesto superarían sus costos de operación, pero no se probó durante un huaico.",
       "findings": [
-        "W2953716754-0197"
+        "PE_senamhi_2721-07fc"
       ]
     }
   ],

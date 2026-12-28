@@ -14,6 +14,8 @@ THEMES: dict[str, tuple[str, ...]] = {
         "hidroelectricas",
     ),
     "clima": (
+        "climas-del-peru",
+        "cuando-llueve",
         "cuanto-subio-la-temperatura",
         "lluvias-del-futuro",
         "sequias-en-los-andes",
@@ -21,6 +23,9 @@ THEMES: dict[str, tuple[str, ...]] = {
         "danos-de-el-nino",
         "huaicos-e-inundaciones",
         "alerta-temprana",
+        "friajes",
+        "granizo-y-tormentas",
+        "olas-de-calor",
         "clima-antiguo",
     ),
     "campo": (
@@ -55,6 +60,8 @@ THEMES: dict[str, tuple[str, ...]] = {
         "malaria-y-otras-enfermedades",
         "salud-mental",
         "ninos-y-nutricion",
+        "aire-de-lima",
+        "radiacion-uv",
         "calor-en-las-ciudades",
         "casas-para-el-frio-y-el-calor",
         "migracion",
