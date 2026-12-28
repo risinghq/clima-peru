@@ -7,7 +7,7 @@ RUN bun run build
 
 FROM ghcr.io/astral-sh/uv:0.14.0-python3.14-trixie-slim AS api
 WORKDIR /app
-ENV UV_COMPILE_BYTECODE=1 FASTEMBED_CACHE_PATH=/models PATH="/app/.venv/bin:$PATH"
+ENV UV_COMPILE_BYTECODE=1 HF_HUB_CACHE=/models PATH="/app/.venv/bin:$PATH"
 COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-dev --no-install-project
 COPY src src

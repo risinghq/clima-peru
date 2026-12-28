@@ -3,12 +3,12 @@
 from collections.abc import Sequence
 from io import BytesIO
 from pathlib import Path
+from typing import Any
 
 import httpx2
 import msgspec
+import pypdfium2  # pyright: ignore[reportMissingTypeStubs]
 import pytest
-
-from PIL import Image, ImageDraw, ImageFont
 
 from clima_peru.paper import Paper
 from clima_peru.reading import library
@@ -20,6 +20,9 @@ from clima_peru.reading.texts import MAX_BYTES, fetch_text, read_pdf
 
 from .conftest import GLACIER, glacier_paper
 
+
+# PDFium comes without types.
+pdfium: Any = pypdfium2
 
 TITLE = "Retroceso glaciar en la cordillera"
 BODY = f"{TITLE}\n" + "El hielo perdió la mitad de su área. " * 300
@@ -60,13 +63,37 @@ def repository(request: httpx2.Request) -> httpx2.Response:
     return httpx2.Response(404)
 
 
+def typed_page(lines: Sequence[str]) -> bytes:
+    """A PDF with one page of text. It has no table of offsets, which PDFium rebuilds."""
+    shown = " ".join(f"({line}) Tj T*" for line in lines)
+    content = f"BT /F 12 Tf 16 TL 50 740 Td {shown} ET"
+    objects = [
+        "<< /Type /Catalog /Pages 2 0 R >>",
+        "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R"
+        " /Resources << /Font << /F 5 0 R >> >> >>",
+        f"<< /Length {len(content)} >>\nstream\n{content}\nendstream",
+        "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+    ]
+    body = "".join(f"{number} 0 obj\n{each}\nendobj\n" for number, each in enumerate(objects, 1))
+    return f"%PDF-1.4\n{body}trailer << /Root 1 0 R >>\n%%EOF".encode("ascii")
+
+
 def scan(lines: Sequence[str]) -> bytes:
     """A PDF that holds only the image of a typed page."""
-    page = Image.new("L", (1700, 2200), "white")
-    font = ImageFont.load_default(size=36)
-    ImageDraw.Draw(page).multiline_text((100, 100), "\n".join(lines), "black", font)
+    typed = pdfium.PdfDocument(typed_page(lines))
+    width, height = typed[0].get_size()
+
+    scanned = pdfium.PdfDocument.new()
+    page = scanned.new_page(width, height)
+    image = pdfium.PdfImage.new(scanned)
+    image.set_bitmap(typed[0].render(scale=200 / 72))
+    image.set_matrix(pdfium.PdfMatrix().scale(width, height))
+    page.insert_obj(image)
+    page.gen_content()
+
     pdf = BytesIO()
-    page.save(pdf, "PDF", resolution=200)
+    scanned.save(pdf)
     return pdf.getvalue()
 
 
