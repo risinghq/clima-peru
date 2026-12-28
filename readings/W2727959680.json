@@ -49,7 +49,7 @@
   "findings": [
     {
       "message": "En los veranos estudiados, el calentamiento del Pacífico central se asoció con más lluvia en la Amazonía noroccidental peruana y menos en los Andes tropicales.",
-      "explanation": "Se compararon lluvias y temperaturas del mar durante los veranos de 1980 a 2016. El contraste afecta el agua disponible en la Amazonía y las zonas andinas.",
+      "explanation": "Aplicaron regresiones entre índices de temperatura y lluvia, junto con datos de precipitación y de la atmósfera, para los veranos de diciembre a febrero entre 1980 y 2016. El patrón del Pacífico central se diferencia del oriental: este último favorece lluvias en la costa de Ecuador y el norte peruano, pero reduce la lluvia en el Altiplano y la Amazonía.",
       "quote": "Positive C induces dry anomalies along the tropical Andes and northern South America (NSA), while wet anomalies prevail over southeastern South America (SESA). Moreover, it produces wet conditions in the northwestern Peruvian Amazon.",
       "figure": null,
       "kind": "observado",
@@ -108,5 +108,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis cubre 37 veranos y los eventos extremos pueden pesar demasiado en los resultados. En la Amazonía, el estudio no separa por completo la influencia del océano Atlántico."
+  "limits": "El análisis cubre 37 veranos y los eventos extremos pueden pesar demasiado en los resultados. En la Amazonía, el estudio no separa por completo la influencia del océano Atlántico.",
+  "checker": "gpt-6.1-terra"
 }

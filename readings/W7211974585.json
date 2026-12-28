@@ -61,7 +61,7 @@
   "findings": [
     {
       "message": "En la estación de Puno, la temperatura subió cerca de medio grado por década entre 2003 y 2024.",
-      "explanation": "Durante 22 años, la temperatura medida en la estación de Puno mostró una tendencia de calentamiento.",
+      "explanation": "La tendencia se calculó con registros diarios de la estación climatológica principal de Puno, reunidos en una serie mensual y analizados entre 2003 y 2024. El ritmo fue mayor que las tasas registradas en los Andes tropicales durante el siglo veinte.",
       "quote": "The record warms significantly at +0.54 ± 0.17 °C decade⁻¹ (p = 0.0017), which exceeds the long-term rates reported for the tropical Andes across the twentieth century",
       "figure": {
         "value": "+0,54 °C por década",
@@ -82,5 +82,6 @@
       "interest": 4
     }
   ],
-  "limits": "La mayoría de las series provino de datos reconstruidos, no de estaciones meteorológicas directas, y algunas están muy relacionadas entre sí. Los resultados solo evalúan pronósticos con un mes de anticipación y no permiten asegurar la misma precisión para plazos más largos."
+  "limits": "La mayoría de las series provino de datos reconstruidos, no de estaciones meteorológicas directas, y algunas están muy relacionadas entre sí. Los resultados solo evalúan pronósticos con un mes de anticipación y no permiten asegurar la misma precisión para plazos más largos.",
+  "checker": "gpt-6.1-terra"
 }

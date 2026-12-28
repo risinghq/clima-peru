@@ -77,7 +77,7 @@
   "findings": [
     {
       "message": "Si las emisiones siguen altas, la cuenca del Coata podría quedar corta de agua para uso doméstico en 2100, aunque por poco.",
-      "explanation": "Se comparó el agua de los ríos con la demanda doméstica proyectada hasta 2100. Coata tendría el margen más estrecho para planificar el abastecimiento.",
+      "explanation": "Lo calcularon simulando el agua de los ríos y comparándola con la demanda doméstica proyectada para Coata durante el período estudiado, con varios escenarios de clima y población. Aun así, el índice de estrés en la salida de la cuenca permaneció por debajo del nivel crítico, y los puntos de mayor presión se concentraron en pocos sectores de Coata.",
       "quote": "Under SSP3-7.0, positive balances were also maintained through 2075; however, by 2100, projected domestic demand 20.37 hm3 year−1 slightly exceeded simulated water availability 20.08 hm3 year−1, resulting in a deficit of −0.29 hm3 year−1.",
       "figure": {
         "value": "−0,29 hm³ por año",
@@ -120,5 +120,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis no permite saber si habrá escasez en la estación seca ni incluye el agua para riego, ganado e industrias. Tampoco mide la calidad del agua, la infraestructura ni toda el agua subterránea disponible."
+  "limits": "El análisis no permite saber si habrá escasez en la estación seca ni incluye el agua para riego, ganado e industrias. Tampoco mide la calidad del agua, la infraestructura ni toda el agua subterránea disponible.",
+  "checker": "gpt-6.1-terra"
 }

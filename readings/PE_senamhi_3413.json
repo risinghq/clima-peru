@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En la cuenca del río Zaña, la lluvia anual es mucho mayor en la parte alta que en la baja.",
-      "explanation": "El estudio calculó la lluvia anual en las subcuencas usando registros de 31 años. Esta diferencia concentra el aporte de agua en la zona alta.",
+      "explanation": "El estudio calculó la lluvia anual en las subcuencas usando registros de 31 años.",
       "quote": "Las zonas con mayor precipitación, esta ubicada en la parte alta de la cuenca, en la subcuenca3, donde la precipitación total anual es de 570,8. La zona de menor precipitación, esta ubicada en la parte baja de la cuenca (subcuenca 1); donde la precipitación total anual es de 10,7 mm.",
       "figure": {
         "value": "570,8 mm",
@@ -76,5 +76,6 @@
       "interest": 4
     }
   ],
-  "limits": "El balance estima la disponibilidad superficial de la cuenca, pero no permite saber cómo cambiará en el futuro. Tampoco permite atribuir el déficit a una causa específica ni evaluar por separado todas las demandas de agua."
+  "limits": "El balance estima la disponibilidad superficial de la cuenca, pero no permite saber cómo cambiará en el futuro. Tampoco permite atribuir el déficit a una causa específica ni evaluar por separado todas las demandas de agua.",
+  "checker": "gpt-6.1-terra"
 }

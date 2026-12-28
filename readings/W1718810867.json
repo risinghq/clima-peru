@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "Si se cumplen las proyecciones, la cuenca del río Ilave tendría casi un tercio menos de agua hacia fines de siglo.",
-      "explanation": "Compararon los caudales simulados de la cuenca Ilave con una proyección climática para 2071–2100. La menor disponibilidad afectaría especialmente a la zona sur del Titicaca.",
+      "explanation": "Simularon los caudales de la cuenca Ilave con datos climáticos de 1961–1990 y proyecciones para 2071–2100. La menor disponibilidad afectaría especialmente a la zona sur del Titicaca.",
       "quote": "Las simulaciones futuras de descargas muestran el mismo patrón de cambio que las precipitaciones, con variaciones en promedio anual de A2=-29.3% y B2=-28.1% de disminución en la cuenca Ilave",
       "figure": {
         "value": "−29,3 %",
@@ -66,7 +66,7 @@
     },
     {
       "message": "Si se cumplen las proyecciones, la cuenca del río Ramis tendría hasta casi una quinta parte más de agua hacia fines de siglo.",
-      "explanation": "Compararon los caudales simulados de la cuenca Ramis con una proyección climática para 2071–2100. La disponibilidad futura aumentaría en esta cuenca del Titicaca.",
+      "explanation": "Simularon los caudales de la cuenca Ramis usando una base climática de 1961–1990 y proyecciones climáticas para 2071–2100. La disponibilidad futura aumentaría en esta cuenca del Titicaca.",
       "quote": "Las simulaciones futuras de descargas muestran el mismo patrón de cambio que las precipitaciones, con variaciones en promedio anual de A2=-29.3% y B2=-28.1% de disminución en la cuenca Ilave y con incrementos de A2=18.8% y B2=6.0% para la cuenca Ramis.",
       "figure": {
         "value": "18,8 %",
@@ -88,5 +88,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las lluvias simuladas fueron mayores que las observadas, por lo que el tamaño exacto de los cambios futuros es incierto."
+  "limits": "Las lluvias simuladas fueron mayores que las observadas, por lo que el tamaño exacto de los cambios futuros es incierto.",
+  "checker": "gpt-6.1-terra"
 }

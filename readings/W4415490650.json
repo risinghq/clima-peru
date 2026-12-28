@@ -92,7 +92,7 @@
   "findings": [
     {
       "message": "En la Amazonía peruana, la lluvia de la época seca cayó por debajo de 60 milímetros al mes en casi toda la región durante 2023 y 2024.",
-      "explanation": "Compararon lluvias de esos años con el promedio de 2003–2024 en las cuencas amazónicas. La falta de lluvia alcanzó casi toda la región, salvo el extremo noreste del Marañón.",
+      "explanation": "Compararon la lluvia de la época seca, calculada con datos de satélite y estaciones, entre los años de sequía extrema y el promedio de la época seca en la región estudiada. El déficit abarcó la mayor parte de la Amazonía occidental y sus principales subcuencas, con los valores más bajos en Madre de Dios y Ucayali durante una de las sequías.",
       "quote": "In 2023 and 2024, precipitation was less than 60 mm/month for almost all the region, except for the northeastern extreme of the Marañón Basin.",
       "figure": {
         "value": "< 60 mm/mes",
@@ -139,5 +139,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los datos no permiten atribuir por sí solos las sequías a la deforestación o al cambio climático. Las estimaciones de evaporación se validaron con observaciones de solo 2018–2019 y los satélites tuvieron algunos meses faltantes."
+  "limits": "Los datos no permiten atribuir por sí solos las sequías a la deforestación o al cambio climático. Las estimaciones de evaporación se validaron con observaciones de solo 2018–2019 y los satélites tuvieron algunos meses faltantes.",
+  "checker": "gpt-6.1-terra"
 }

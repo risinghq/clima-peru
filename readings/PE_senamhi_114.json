@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En la época seca, el caudal de la subcuenca Corinto puede bajar a 0,009 metros cúbicos por segundo.",
-      "explanation": "El estudio estimó los caudales mensuales entre 1981 y 2015. En setiembre, el agua disponible para los pobladores puede ser muy escasa.",
+      "explanation": "Se estimaron los caudales mensuales de la subcuenca Corinto entre 1981 y 2015. En los años secos, su caudal promedio anual también disminuye frente al de los años húmedos.",
       "quote": "Para la subcuenca Corinto se ha estimado un caudal promedio anual de 0.06 m3/s, con un módulo máximo y mínimo de 0.79 m3/s y 0.005 m3/s respectivamente. En años húmedos el caudal promedio anual crece a 0.096 m3/s y en años secos puede bajar a 0.039 m3/s y para niveles de persistencia de 50% es de 0.060 m3/s. A escala mensual, en época de avenidas el caudal promedio alcanza 0.203 m3/s (febrero) y en estiaje llega a valores mínimos de 0.009 m3/s (setiembre).",
       "figure": {
         "value": "0,009 m³/s",
@@ -50,7 +50,7 @@
     },
     {
       "message": "Entre 1990 y 1992, sequías de moderadas a severas afectaron Pampas y Santiago de Tucuma.",
-      "explanation": "El estudio revisó las sequías ocurridas entre 1981 y 2015. Esos años tuvieron los impactos regionales más extensos y pueden servir para evaluar la preparación local.",
+      "explanation": "El estudio revisó las sequías ocurridas entre 1981 y 2015. Según la evaluación de marzo, basada en la lluvia de tres meses, las sequías de 1990, 1991 y 1992 tuvieron los impactos regionales más extensos.",
       "quote": "En general la sequía evaluada con SPI 3 en marzo muestra que los impactos regionales de mayor extensión son las registradas en 1990, 1991 y 1992 y alcanzaron intensidades de moderada a severa; otra sequia de impactos regionales pero de menor escala fue la registrada el 2005 con intensidades de leve a moderada, en las siete subcuencas.",
       "figure": null,
       "kind": "observado",
@@ -112,5 +112,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los caudales fueron estimados y el propio estudio recomienda contrastarlos con mediciones directas en épocas de aguas altas y bajas. La erosión se calculó con una base nacional, por lo que no reemplaza una evaluación detallada de cada parcela."
+  "limits": "Los caudales fueron estimados y el propio estudio recomienda contrastarlos con mediciones directas en épocas de aguas altas y bajas. La erosión se calculó con una base nacional, por lo que no reemplaza una evaluación detallada de cada parcela.",
+  "checker": "gpt-6.1-terra"
 }

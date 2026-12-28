@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En todas las viviendas revisadas de San Antonio, los ambientes interiores superan los 30 °C y resultan demasiado calurosos.",
-      "explanation": "Se midió la temperatura dentro de cinco viviendas del caserío. El calor afecta el bienestar diario de sus habitantes.",
+      "explanation": "Se midió la temperatura dentro de cinco viviendas del caserío. El calor podría dificultar las actividades cotidianas de sus habitantes en el futuro.",
       "quote": "Para finalizar con los hallazgos sobre la temperatura interna de las viviendas, se observó que el 100% de los ambientes superan los 30ºC.",
       "figure": {
         "value": "100 %",
@@ -67,5 +67,6 @@
       "interest": 3
     }
   ],
-  "limits": "Solo se midieron cinco de las 16 viviendas del caserío. La nueva tipología fue diseñada, pero el estudio no comprobó su funcionamiento mediante una construcción o una prueba posterior."
+  "limits": "Solo se midieron cinco de las 16 viviendas del caserío. La nueva tipología fue diseñada, pero el estudio no comprobó su funcionamiento mediante una construcción o una prueba posterior.",
+  "checker": "gpt-6.1-terra"
 }

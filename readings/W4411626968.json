@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "En la cuenca del Ocoña, las estimaciones sitúan las lluvias más intensas en distintos lugares.",
-      "explanation": "CHIRPS situó su máximo en la llanura costera, mientras ERA5-Land y RAIN4PE lo ubicaron en la cordillera y el altiplano del norte de Arequipa.",
+      "explanation": "CHIRPS situó su máximo en la llanura costera; ERA5-Land, en la cordillera occidental de Arequipa; y RAIN4PE, en el altiplano al norte de Arequipa.",
       "quote": "las precipitaciones máximas ocurren en la cordillera occidental, en la región de Arequipa, alcanzando un valor máximo de 54.02mm/día",
       "figure": {
         "value": "54,02 milímetros por día",
@@ -62,5 +62,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio estima lluvias, pero no calcula directamente caudales, inundaciones ni daños. Sus autores advierten que el conjunto de datos más adecuado puede cambiar según la zona estudiada."
+  "limits": "El estudio estima lluvias, pero no calcula directamente caudales, inundaciones ni daños. Sus autores advierten que el conjunto de datos más adecuado puede cambiar según la zona estudiada.",
+  "checker": "gpt-6.1-terra"
 }

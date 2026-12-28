@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En los Andes peruanos, la vegetación árida está más ligada a sequías acumuladas de meses previos, sobre todo en abril y mayo.",
-      "explanation": "Compararon imágenes de la actividad vegetal y la falta de agua mes a mes entre 1982 y 2015, según cada tipo de cobertura. Los bosques secos, cardonales y matorrales son los que más reflejan esas sequías.",
+      "explanation": "Compararon datos satelitales de la actividad vegetal con estimaciones de la falta de agua mes a mes entre 1982 y 2015, según cada tipo de cobertura. Los bosques secos, cardonales y matorrales son los que más reflejan esas sequías.",
       "quote": "En general, los tipos de cobertura vegetal cuya actividad vegetativa responde a las condiciones del SPEI de los meses previos fueron el Bosque seco de montaña, el Cardonal y el Matorral arbustivo, para escalas del SPEI entre 3 y 12 meses y con una mayor correlación en los meses de mayor actividad vegetativa (abril-mayo).",
       "figure": {
         "value": "3–12 meses",
@@ -66,5 +66,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las relaciones encontradas no prueban que la sequía sea la única causa de los cambios en la vegetación. Las imágenes satelitales no permiten medir directamente la deforestación ni explicar sus causas."
+  "limits": "Las relaciones encontradas no prueban que la sequía sea la única causa de los cambios en la vegetación. Las imágenes satelitales no permiten medir directamente la deforestación ni explicar sus causas.",
+  "checker": "gpt-6.1-terra"
 }

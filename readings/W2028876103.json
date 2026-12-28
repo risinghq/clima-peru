@@ -66,7 +66,7 @@
   "findings": [
     {
       "message": "En las cuencas amazónicas del Perú, los ríos llevaron menos agua desde mediados de los ochenta hasta 2004, sobre todo en época de caudal bajo.",
-      "explanation": "Compararon lluvias y caudales de las cuencas amazónicas entre 1969 y 2004. Esto reduce el agua disponible cuando los ríos están en su nivel más bajo.",
+      "explanation": "Compararon lluvias y caudales de las cuencas amazónicas entre 1969 y 2004. La disminución del caudal reduce el agua disponible cuando los ríos están en su nivel más bajo.",
       "quote": "Trends and change points are observed in the runoff data of Amazonian basins where rainfall and runoff decrease, especially since the mid-1980s and during the low stage season.",
       "figure": null,
       "kind": "observado",
@@ -114,7 +114,7 @@
     },
     {
       "message": "En casi todas las cuencas costeras del Perú cambió el caudal mínimo sin cambiar la lluvia; la actividad humana podría explicarlo.",
-      "explanation": "Compararon los caudales mínimos y las lluvias de las cuencas costeras durante los últimos 35 años del registro. El patrón no permite separar todavía qué actividades explican esos cambios.",
+      "explanation": "Compararon los caudales mínimos con las lluvias anuales estimadas para las cuencas costeras durante el periodo analizado. Allí, ambas variables cambian mucho según la estación y el año, en relación con los eventos extremos de El Niño.",
       "quote": "Almost all the coastal basins show some change in minimum runoff during the last 35 years while no change is observed in rainfall. This means that human activity may have changed runoff in this region of Peru, but this hypothesis deserves more study.",
       "figure": {
         "value": "35 años",
@@ -146,5 +146,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no demuestra que la actividad humana sea la causa de los cambios costeros. En algunas cuencas amazónicas, la escasez de estaciones de lluvia genera incertidumbre sobre la disminución observada."
+  "limits": "El estudio no demuestra que la actividad humana sea la causa de los cambios costeros. En algunas cuencas amazónicas, la escasez de estaciones de lluvia genera incertidumbre sobre la disminución observada.",
+  "checker": "gpt-6.1-terra"
 }

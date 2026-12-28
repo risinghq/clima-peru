@@ -35,7 +35,7 @@
   "findings": [
     {
       "message": "En 22 de Mayo, Celendín, la tela quirúrgica atrapó más agua de niebla que las otras dos mallas probadas.",
-      "explanation": "Se compararon tres atrapanieblas durante 181 días en 22 de Mayo. La tela quirúrgica fue la opción más productiva entre las probadas.",
+      "explanation": "Supieron que la tela quirúrgica atrapó más agua al medir cada día el agua recogida por tres atrapanieblas y relacionarla con el punto de rocío, la temperatura y la humedad del lugar durante seis meses. La cantidad recogida varió entre las mallas y se comparó con esas condiciones del aire.",
       "quote": "Se encontró una mayor captación de agua de niebla en la tela quirúrgica, el cual en los seis meses de recolección de datos llegó a captar un volumen de agua total de 745.39 litros, seguido de la malla Raschel con un total de 555.53 litros y finalmente el costal de fique con un total de 372.38 litros.",
       "figure": {
         "value": "745,39 litros",
@@ -57,7 +57,7 @@
     },
     {
       "message": "En 22 de Mayo, Celendín, noviembre fue el mes con mayor captación de agua de niebla y tuvo aire más húmedo que el mes de menor captación.",
-      "explanation": "Noviembre tuvo la mayor captación de agua de niebla y el aire fue más húmedo que en el mes de menor captación. Esa diferencia no prueba por sí sola una causa.",
+      "explanation": "Lo comprobaron al medir cada día el agua recogida por tres atrapanieblas y compararla con la temperatura, el punto de rocío y la humedad registrados en el lugar durante varios meses. La captación varió según el tipo de malla.",
       "quote": "Esto se ve reflejado en la toma de datos del mes de noviembre donde se obtuvieron los volúmenes de agua captados por la niebla más altos que fueron de 153.65 L con la malla tela quirúrgica, 122.86 L con la malla Rachel y 92.20 L por la malla costal de fique; en donde la temperatura fue de 9.46°C, el punto de rocío es de 7.54°C y la humedad relativa fue de 95.30%.",
       "figure": {
         "value": "153,65 litros",
@@ -79,5 +79,6 @@
       "interest": 2
     }
   ],
-  "limits": "Los resultados corresponden a una sola localidad y a seis meses de medición, por lo que no permiten saber si se repetirán en todo Cajamarca o durante todo el año. El estudio tampoco evalúa la calidad del agua ni demuestra que sea potable."
+  "limits": "Los resultados corresponden a una sola localidad y a seis meses de medición, por lo que no permiten saber si se repetirán en todo Cajamarca o durante todo el año. El estudio tampoco evalúa la calidad del agua ni demuestra que sea potable.",
+  "checker": "gpt-6.1-terra"
 }

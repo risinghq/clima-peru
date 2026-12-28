@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En agosto de 2020, 28 lagunas de la cordillera Blanca sumaban un volumen estimado de 148,04 millones de metros cúbicos de agua.",
-      "explanation": "La tesis calculó el volumen de 28 lagunas con imágenes satelitales tomadas en agosto de 2020. Es una referencia del agua almacenada en ese momento.",
+      "explanation": "Compararon mediciones de profundidad con la temperatura de la superficie obtenida de imágenes satelitales y ajustaron una fórmula para estimar el agua almacenada. La estimación es menos segura en lagunas profundas y cuando las nubes dejan zonas sin datos.",
       "quote": "El volumen estimado de 28 lagunas fue de 148.04 hm3, con imagen satelital del mes de agosto del año 2020.",
       "figure": {
         "value": "148,04 hm³",
@@ -68,5 +68,6 @@
       "interest": 3
     }
   ],
-  "limits": "No permite saber si los cambios de volumen se deben al cambio climático ni calcular un balance completo del agua, porque faltan datos de entradas y salidas. En lagunas muy profundas, la tesis advierte que el volumen fue subestimado."
+  "limits": "No permite saber si los cambios de volumen se deben al cambio climático ni calcular un balance completo del agua, porque faltan datos de entradas y salidas. En lagunas muy profundas, la tesis advierte que el volumen fue subestimado.",
+  "checker": "gpt-6.1-terra"
 }

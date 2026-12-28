@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En las zonas de Juliaca con más vehículos se registró más dióxido de carbono en el aire.",
-      "explanation": "El sistema midió gases en distintos puntos de la ciudad y encontró más dióxido de carbono donde circulaban muchos vehículos. Esto identifica zonas urbanas con mayor presencia de emisiones.",
+      "explanation": "El sistema midió gases en distintos puntos de la ciudad y encontró una concentración alta de dióxido de carbono donde circulaban muchos vehículos. Esto identifica zonas urbanas con mayor presencia de ese gas en el aire.",
       "quote": "We could observe that the CO2 content in places with a large number of vehicles is high",
       "figure": null,
       "kind": "observado",
@@ -70,5 +70,6 @@
       "interest": 3
     }
   ],
-  "limits": "El texto no da cantidades exactas ni permite saber cuánto aportan estas emisiones al total de Juliaca. Tampoco permite afirmar que los gases causen daños concretos a la salud."
+  "limits": "El texto no da cantidades exactas ni permite saber cuánto aportan estas emisiones al total de Juliaca. Tampoco permite afirmar que los gases causen daños concretos a la salud.",
+  "checker": "gpt-6.1-terra"
 }

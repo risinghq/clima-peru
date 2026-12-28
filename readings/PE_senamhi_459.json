@@ -73,7 +73,7 @@
       "explanation": "El modelo simuló una rotura del dique y calculó el caudal que llegaría a Huatiapa. El escenario comprometería zonas de Aplao y Corire, aguas abajo.",
       "quote": "Este pico de caudal llegaría amortiguado en Huatiapa con aproximadamente 1000.0 m3/s, superando el umbral de peligro de inundación fijado en 400.0 m3/s.",
       "figure": {
-        "value": "1000.0 m3/s",
+        "value": "1 000 m³/s",
         "meaning": "caudal que llegaría a Huatiapa"
       },
       "kind": "proyectado",
@@ -96,7 +96,7 @@
       "explanation": "El registro de Huatiapa midió el caudal máximo ocurrido el 1 de marzo y se reportaron daños en zonas de cultivos del valle de Majes.",
       "quote": "Durante el mes de marzo del presente año la cuenca experimentó eventos intensos de lluvias que provocaron inundaciones. El 1ro de marzo se alcanzó un caudal pico de 848.0 m3/s y se reportaron daños en zonas de cultivos del valle de Majes.",
       "figure": {
-        "value": "848.0 m3/s",
+        "value": "848 m³/s",
         "meaning": "caudal máximo registrado"
       },
       "kind": "observado",
@@ -116,5 +116,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las áreas inundables son escenarios estimados y no indican que la crecida ocurrirá en una fecha determinada. La simulación de la rotura del dique depende de supuestos sobre sus dimensiones y su falla."
+  "limits": "Las áreas inundables son escenarios estimados y no indican que la crecida ocurrirá en una fecha determinada. La simulación de la rotura del dique depende de supuestos sobre sus dimensiones y su falla.",
+  "checker": "gpt-6.1-terra"
 }

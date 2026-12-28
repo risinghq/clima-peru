@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "Desde 1962, la cordillera La Raya perdió casi nueve de cada diez kilómetros cuadrados de superficie glaciar.",
-      "explanation": "Se comparó la superficie actual, calculada con imágenes de 2023 y 2024, con la registrada en 1962. La cordillera conserva mucho menos hielo para almacenar agua.",
+      "explanation": "Se delimitó la cobertura de hielo con imágenes satelitales recientes, interpretación digital y comprobaciones de campo, y se contrastó con el registro histórico. La medición incluyó la superficie, el volumen y las características físicas de los glaciares.",
       "quote": "La Raya de 17 glaciares, 1,30 km2 de superficie, 0,028 km3 de volumen y 10,5 km2 (89,0%) de reducción",
       "figure": {
         "value": "89,0 %",
@@ -47,7 +47,7 @@
     },
     {
       "message": "Desde 1962, Vilcanota perdió más de la mitad de su superficie glaciar, aunque aún conserva 206,53 kilómetros cuadrados.",
-      "explanation": "Se midió la superficie de sus glaciares con imágenes de 2023 y 2024 y se comparó con 1962. La pérdida reduce la reserva natural de agua de esta cordillera.",
+      "explanation": "Se midió la superficie de los glaciares de Vilcanota con imágenes de 2023 y 2024 y se comparó con 1962.",
       "quote": "Vilcanota de 310 glaciares, 206,53 km2, 9,25 km3 y 243,03 km2 (54,1%).",
       "figure": {
         "value": "54,1 %",
@@ -70,5 +70,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio no permite saber cuánta agua estará disponible en el futuro ni atribuye la pérdida a una causa específica. La comparación usa imágenes actuales de 2023 y 2024 frente a un registro de 1962."
+  "limits": "El estudio no permite saber cuánta agua estará disponible en el futuro ni atribuye la pérdida a una causa específica. La comparación usa imágenes actuales de 2023 y 2024 frente a un registro de 1962.",
+  "checker": "gpt-6.1-terra"
 }

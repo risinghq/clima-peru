@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "En Perú, un auto eléctrico con energía renovable emitiría 93% menos por persona y kilómetro que uno a gasolina.",
-      "explanation": "La comparación estima las emisiones por persona y kilómetro de un auto sedán con electricidad renovable y otro a gasolina.",
+      "explanation": "Compararon las emisiones de producir electricidad renovable o térmica y calcularon escenarios para un auto sedán eléctrico, frente a uno de combustión. La diferencia depende de la fuente que alimenta el vehículo, porque la electricidad térmica también genera emisiones.",
       "quote": "La reducción de emisiones de CO2 eq. con la energía eléctrica renovable es del 93%, mientras que, con la energía eléctrica térmica se logra el 22%, en ambos casos, respecto a la fuente de energía actual: la gasolina.",
       "figure": {
         "value": "93 %",
@@ -75,7 +75,7 @@
     },
     {
       "message": "En Perú, compartir un auto a gasolina entre cuatro personas reduciría las emisiones por persona y kilómetro de 180 a 45 gramos.",
-      "explanation": "El cálculo compara un auto sedán a gasolina con una y cuatro personas a bordo. Las emisiones por persona y kilómetro bajan al compartir el viaje.",
+      "explanation": "El cálculo tomó como modelo un auto sedán y comparó distintos escenarios según la fuente de energía. También estimó qué ocurriría con electricidad renovable, nacional o fósil.",
       "quote": "El auto sedán con un ocupante que se moviliza alimentado con gasolina emite 180 g CO2 eq/pas-km, mientras que, si se moviliza a toda su capacidad (cuatro ocupantes), su Factor de Emisión se reduce a 45 g CO2 eq/pas-km.",
       "figure": {
         "value": "45 g CO2 eq/pas-km",
@@ -93,5 +93,6 @@
       "interest": 3
     }
   ],
-  "limits": "El cálculo usa un auto sedán de cuatro pasajeros y no incluye la fabricación del vehículo ni el abastecimiento de gasolina o electricidad. Por eso, no permite comparar todos los tipos de vehículos ni la huella completa de cada sistema."
+  "limits": "El cálculo usa un auto sedán de cuatro pasajeros y no incluye la fabricación del vehículo ni el abastecimiento de gasolina o electricidad. Por eso, no permite comparar todos los tipos de vehículos ni la huella completa de cada sistema.",
+  "checker": "gpt-6.1-terra"
 }

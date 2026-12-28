@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En Yambrasbamba, Amazonas, crecieron los pastos y cultivos mientras se redujeron los bosques entre 1987 y 2019.",
-      "explanation": "Se compararon imágenes satelitales y mapas de uso del suelo de 1987, 2001 y 2019. El cambio señala una presión creciente sobre los bosques del distrito.",
+      "explanation": "Se usaron imágenes satelitales y material cartográfico para evaluar los cambios entre 1987 y 2001, y entre 2001 y 2019. En ambos periodos se observó la misma tendencia de reducción de los bosques del distrito.",
       "quote": "Los resultados mostraron que hubo un aumento de extensión de las clases AA y PC, producto de actividades antropogénicas lo que originó una considerable disminución de la clase BO.",
       "figure": null,
       "kind": "observado",
@@ -44,5 +44,6 @@
       "interest": 3
     }
   ],
-  "limits": "El texto no indica cuánto aumentaron los pastos y cultivos ni cuánto se redujeron los bosques. Tampoco permite atribuir el cambio a una actividad específica."
+  "limits": "El texto no indica cuánto aumentaron los pastos y cultivos ni cuánto se redujeron los bosques. Tampoco permite atribuir el cambio a una actividad específica.",
+  "checker": "gpt-6.1-terra"
 }

@@ -51,7 +51,7 @@
   "findings": [
     {
       "message": "Frente a la costa peruana, los chorros de viento aparecen todo el año, pero son más comunes y cercanos a tierra en verano y otoño.",
-      "explanation": "Se analizaron simulaciones del viento cada seis horas entre 1994 y 2003. En verano y otoño pueden presentarse hasta en 55% de los casos, mientras que en invierno y primavera son menos frecuentes y se extienden más mar adentro.",
+      "explanation": "Se revisaron simulaciones del viento y la temperatura cada seis horas para identificar estos chorros mediante sus perfiles verticales. El viento simulado sobre la superficie del mar se comparó con observaciones satelitales. Los cambios de los chorros estarían asociados al contraste de temperatura entre la tierra y el mar, y a la influencia del anticiclón del Pacífico Sur.",
       "quote": "Las ocurrencias mensuales de los jets costeros mostraron que, frente a la costa peruana, pueden ocurrir durante todos los meses del año, con mayor frecuencia de ocurrencia en verano y otoño (hasta de 55%), concentrándose cerca de la costa, comparado con invierno y primavera, cuando los jets ocurren con menor frecuencia (<35%) y se presentan con mayor extensión horizontal, principalmente frente a la costa centro sur.",
       "figure": {
         "value": "55 %",
@@ -72,7 +72,7 @@
     },
     {
       "message": "Frente a la costa peruana, los chorros de viento son más bajos y algo menos fuertes en verano que en invierno.",
-      "explanation": "La simulación ubicó la altura y la fuerza de estos vientos durante diez años. En verano suelen estar entre 200 y 300 metros y alcanzar 8 a 10 metros por segundo; en invierno aparecen más altos y fuertes.",
+      "explanation": "El modelo regional WRF reconstruyó perfiles verticales de viento y temperatura sobre el mar frente a Perú durante una década. Los cambios por estación y zona parecen relacionarse con el contraste térmico entre tierra y mar y con el anticiclón del Pacífico Sur.",
       "quote": "Los histogramas 2-D en la Fig. 9 muestran que, los jets predominantes en el verano tienen intensidad entre 8 y 10 m.s⁻¹ y se presentan entre 200 y 300 m s.n.m., mientras que, en invierno, con mayor dispersión, predominan los jets costeros con intensidad entre 9 y 11 m.s⁻¹ y a alturas entre 400 y 500 m s.n.m.",
       "figure": {
         "value": "8 a 10 m/s",
@@ -92,5 +92,6 @@
       "interest": 2
     }
   ],
-  "limits": "El estudio describe los chorros de viento, pero no mide sus efectos concretos sobre la pesca, la agricultura o la población. Tampoco permite saber cómo cambiarán con el calentamiento global; los autores dejan ese análisis para futuras investigaciones."
+  "limits": "El estudio describe los chorros de viento, pero no mide sus efectos concretos sobre la pesca, la agricultura o la población. Tampoco permite saber cómo cambiarán con el calentamiento global; los autores dejan ese análisis para futuras investigaciones.",
+  "checker": "gpt-6.1-terra"
 }

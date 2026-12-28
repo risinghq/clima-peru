@@ -40,7 +40,7 @@
   "findings": [
     {
       "message": "Frente a la costa sur del Perú, las olas de viento crecen en el invierno austral por el fortalecimiento de los vientos costeros.",
-      "explanation": "El modelo comparó 32 años de olas y vientos, y encontró que el viento costero es más fuerte en invierno alrededor de 15°S. Allí aumenta la altura de las olas generadas por el viento.",
+      "explanation": "El modelo analizó 32 años de olas y encontró que el viento costero es más fuerte en invierno alrededor de 15°S. Allí aumenta la altura de las olas generadas por el viento.",
       "quote": "Off the coast of Peru at approximately 15°S the coastal low‐level jet is strongest during austral winter, increasing the wind sea SWH.",
       "figure": null,
       "kind": "observado",
@@ -57,5 +57,6 @@
       "interest": 3
     }
   ],
-  "limits": "El modelo tiene un sesgo espacial de aproximadamente 0,3 metros. Los autores también señalan limitaciones para separar las olas generadas por el viento de las que llegan desde lejos."
+  "limits": "El modelo tiene un sesgo espacial de aproximadamente 0,3 metros. Los autores también señalan limitaciones para separar las olas generadas por el viento de las que llegan desde lejos.",
+  "checker": "gpt-6.1-terra"
 }

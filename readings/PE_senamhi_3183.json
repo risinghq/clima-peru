@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En San Marcos y cerca de tres ríos de Cajamarca, la demanda potencial de agua supera los 1 400 milímetros al año.",
-      "explanation": "El estudio estimó la evaporación y el agua que requieren las plantas en el valle, relacionándolas con la altitud. La demanda es especialmente alta en San Marcos y junto a los ríos Cajamarca, Condebamba y Crisnejas.",
+      "explanation": "El estudio estimó la demanda potencial de agua por evaporación y transpiración de un cultivo de referencia con agua suficiente en el valle, relacionándola con la altitud. La demanda es especialmente alta en San Marcos y junto a los ríos Cajamarca, Condebamba y Crisnejas.",
       "quote": "valores superiores a 1400 mm. se encuentra, en la localidad de San Marcos e inmediaciones del Río Cajamarca, Río Condebamba y Río Crisnejas.",
       "figure": {
         "value": "1400 mm/año",
@@ -49,5 +49,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio estima la demanda de agua de un cultivo de referencia, no las necesidades exactas de cada cultivo. Además, parte de los datos faltantes fue simulada y solo se usaron siete estaciones meteorológicas."
+  "limits": "El estudio estima la demanda de agua de un cultivo de referencia, no las necesidades exactas de cada cultivo. Además, parte de los datos faltantes fue simulada y solo se usaron siete estaciones meteorológicas.",
+  "checker": "gpt-6.1-terra"
 }

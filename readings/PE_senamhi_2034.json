@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En la selva amazónica del Perú, las lluvias de puntos cercanos se parecen menos entre sí que en los Andes.",
-      "explanation": "El estudio comparó la relación entre lluvias registradas en distintos puntos de la selva y los Andes. En la selva, los puntos cercanos se parecen menos entre sí, por lo que una medición representa un área menor.",
+      "explanation": "El estudio comparó la relación entre lluvias registradas en distintos puntos de la selva y los Andes. A igual distancia, las lluvias de dos puntos se parecen menos entre sí en la selva.",
       "quote": "Considerando que en la selva, para una misma distancia entre dos puntos, se encuentran valores de p siempre más bajos que los de cualquier zona del relieve andino, se puede admitir que en la Selva, para una misma superficie S, corresponden los mínimos valores que pueden asumir tanto el coeficiente de correlación medio {i, como el índice de correlación [p ].",
       "figure": null,
       "kind": "observado",
@@ -48,5 +48,6 @@
       "interest": 3
     }
   ],
-  "limits": "El texto no entrega valores de lluvia para cada lugar ni permite saber cuánto cambiará en el futuro. Además, reconoce que los datos fueron insuficientes en algunas zonas del país."
+  "limits": "El texto no entrega valores de lluvia para cada lugar ni permite saber cuánto cambiará en el futuro. Además, reconoce que los datos fueron insuficientes en algunas zonas del país.",
+  "checker": "gpt-6.1-terra"
 }

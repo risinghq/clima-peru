@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En los distritos del Perú, cada grado más de temperatura mensual se asoció con una tasa de dengue 1,52 veces mayor.",
-      "explanation": "Se compararon casos confirmados y temperatura mensual en 1 841 distritos entre 2000 y 2019. El calor fue el factor ambiental más relacionado con los casos registrados.",
+      "explanation": "Se compararon casos confirmados y temperatura mensual en 1 841 distritos entre enero de 2000 y septiembre de 2018. El calor fue el factor ambiental más relacionado con los casos registrados.",
       "quote": "The results of the GEE model support the findings of the bivariate models and indicate that there is a positive association between dengue cases and temperature in Peru, with a 1.52 times higher dengue incidence rate for a 1 °C increase in temperature.",
       "figure": {
         "value": "1,52 veces",
@@ -67,5 +67,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio relaciona el clima con los casos registrados, pero no demuestra que el clima los cause. La vigilancia pasiva puede dejar casos fuera y no se incluyeron los controles contra mosquitos ni las poblaciones del vector."
+  "limits": "El estudio relaciona el clima con los casos registrados, pero no demuestra que el clima los cause. La vigilancia pasiva puede dejar casos fuera y no se incluyeron los controles contra mosquitos ni las poblaciones del vector.",
+  "checker": "gpt-6.1-terra"
 }

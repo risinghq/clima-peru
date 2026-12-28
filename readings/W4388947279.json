@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En Piura, una turbina eólica con aspas ajustables podría captar más de la mitad de la energía del viento fuerte.",
-      "explanation": "Usaron datos del viento de Talara y probaron la turbina por computadora; el mejor resultado fue 0,58 con las aspas contraídas. Esto indica un posible uso de energía eólica en la zona.",
+      "explanation": "Usaron datos climáticos del Atlas Mundial del Viento y del aeropuerto de Talara, y analizaron por computadora el diseño de las aspas y su comportamiento. El radio del rotor podría ajustarse con un anemómetro según la velocidad del aire.",
       "quote": "The results indicate that the VAWT is efficient (Cp = 0.58) when the blades are contracted at 13.4 m/s.",
       "figure": {
         "value": "0,58",
@@ -64,5 +64,6 @@
       "interest": 3
     }
   ],
-  "limits": "El trabajo se basa en simulaciones y datos climáticos, no en una turbina probada en campo. No permite afirmar cuánta electricidad produciría realmente ni cuánto reduciría la contaminación."
+  "limits": "El trabajo se basa en simulaciones y datos climáticos, no en una turbina probada en campo. No permite afirmar cuánta electricidad produciría realmente ni cuánto reduciría la contaminación.",
+  "checker": "gpt-6.1-terra"
 }

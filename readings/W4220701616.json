@@ -44,7 +44,7 @@
   "findings": [
     {
       "message": "Entre 1984 y 2020, los glaciares de la cuenca de Sibinacocha perdieron más de un tercio de su superficie.",
-      "explanation": "Las imágenes satelitales muestran que la superficie de los glaciares se redujo un 35 % entre 1984 y 2020.",
+      "explanation": "Usaron imágenes de los satélites Landsat de la cuenca de Sibinacocha para elaborar mapas con un modelo de clasificación, y validaron los resultados con datos de campo. El retroceso del hielo dejó espacio para cuerpos de agua y zonas con poca vegetación, mientras los humedales y pastizales cambiaron según su manejo.",
       "quote": "The results of the land cover evolution from 1984 and 2020, show significant area changes mainly on glaciers (-35%), wetlands (-17%), and water bodies (+14%) with noticeable trends",
       "figure": {
         "value": "−35 %",
@@ -67,7 +67,7 @@
     },
     {
       "message": "En la cuenca de Sibinacocha, los humedales se redujeron y la superficie cubierta por agua creció entre 1984 y 2020.",
-      "explanation": "Las imágenes satelitales muestran que los humedales disminuyeron un 17 % y la superficie cubierta por agua aumentó un 14 %.",
+      "explanation": "Compararon imágenes de satélite de la cuenca de Sibinacocha tomadas durante 36 años y clasificaron cinco tipos de cobertura del suelo. El retroceso de los glaciares estaría dando paso a nuevos cuerpos de agua y zonas con poca vegetación, en un periodo de calentamiento y mayor precipitación.",
       "quote": "The results of the land cover evolution from 1984 and 2020, show significant area changes mainly on glaciers (-35%), wetlands (-17%), and water bodies (+14%) with noticeable trends",
       "figure": {
         "value": "+14 %",
@@ -112,5 +112,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis relaciona los cambios con un clima más cálido, pero no demuestra que el clima sea la única causa. Los autores señalan que el manejo también hace variar humedales y pasturas."
+  "limits": "El análisis relaciona los cambios con un clima más cálido, pero no demuestra que el clima sea la única causa. Los autores señalan que el manejo también hace variar humedales y pasturas.",
+  "checker": "gpt-6.1-terra"
 }

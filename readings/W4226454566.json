@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "La subcuenca del río Yuracyacu perdió 32 kilómetros cuadrados de bosque amazónico entre 1989 y 2010.",
-      "explanation": "Compararon seis imágenes satelitales tomadas entre 1989 y 2010. La pérdida reduce el bosque disponible para sostener la vida y las actividades de la subcuenca.",
+      "explanation": "Revisaron seis imágenes satelitales Landsat de la subcuenca, tomadas entre 1989 y 2010, y calcularon cuánto bosque cubría cada una. La mayor pérdida ocurrió al inicio del periodo, seguida de una recuperación parcial y nuevos retrocesos.",
       "quote": "En los 21 años se han perdido 32 km2 de bosque tropical amazónico de la subcuenca con una tasa de deforestación -1.2% anual",
       "figure": {
         "value": "32 kilómetros cuadrados",
@@ -80,5 +80,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las imágenes solo corresponden a seis años, por lo que no describen cada cambio ocurrido entre esas fechas. La cifra para 2030 es un escenario del modelo, no una certeza."
+  "limits": "Las imágenes solo corresponden a seis años, por lo que no describen cada cambio ocurrido entre esas fechas. La cifra para 2030 es un escenario del modelo, no una certeza.",
+  "checker": "gpt-6.1-terra"
 }

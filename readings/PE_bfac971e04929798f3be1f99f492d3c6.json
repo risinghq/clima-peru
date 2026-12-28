@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "Entre 1970 y 2010, el crecimiento económico del Perú no redujo las emisiones de dióxido de carbono.",
-      "explanation": "Se compararon el crecimiento económico, las exportaciones industriales y el uso de energía con las emisiones entre 1970 y 2010. El aumento de la producción no trajo una mejora automática del ambiente.",
+      "explanation": "Se compararon la producción por persona, las exportaciones industriales y la energía utilizada en relación con la producción con las emisiones de dióxido de carbono por persona entre 1970 y 2010. El aumento de la producción no trajo una mejora automática del ambiente.",
       "quote": "la economía peruana no ha conseguido disminuir las emisiones de CO 2 a pesar de haber aumentado YR.",
       "figure": null,
       "kind": "observado",
@@ -40,5 +40,6 @@
       "interest": 4
     }
   ],
-  "limits": "El análisis identifica relaciones entre las variables, pero no demuestra que el crecimiento económico sea la causa directa del aumento de las emisiones. Tampoco permite saber qué medidas concretas reducirían las emisiones."
+  "limits": "El análisis identifica relaciones entre las variables, pero no demuestra que el crecimiento económico sea la causa directa del aumento de las emisiones. Tampoco permite saber qué medidas concretas reducirían las emisiones.",
+  "checker": "gpt-6.1-terra"
 }

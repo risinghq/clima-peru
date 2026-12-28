@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "El bofedal de Cullhuay guarda casi mil toneladas de carbono en sus primeros 30 centímetros de suelo.",
-      "explanation": "Se analizaron 45 muestras tomadas en tres zonas del bofedal, hasta 30 centímetros de profundidad. Es una reserva importante de carbono en la cuenca alta del Chillón.",
+      "explanation": "Se tomaron puntos al azar en las zonas seca, húmeda y saturada, y se calcularon el carbono y el agua del suelo a partir de su materia orgánica, densidad y humedad. La zona saturada concentró más carbono, mientras la húmeda almacenó más agua; la zona seca tuvo menos de ambos.",
       "quote": "The Cullhuay bofedal was estimated to store 957.69 t C within the upper 30 cm of soil",
       "figure": {
         "value": "957,69 toneladas de carbono",
@@ -85,5 +85,6 @@
       "interest": 3
     }
   ],
-  "limits": "El agua se calculó suponiendo dos metros de suelo y con la humedad observada en julio; no representa la capacidad máxima del bofedal. El carbono solo se midió en los primeros 30 centímetros y el estudio corresponde a un solo bofedal."
+  "limits": "El agua se calculó suponiendo dos metros de suelo y con la humedad observada en julio; no representa la capacidad máxima del bofedal. El carbono solo se midió en los primeros 30 centímetros y el estudio corresponde a un solo bofedal.",
+  "checker": "gpt-6.1-terra"
 }

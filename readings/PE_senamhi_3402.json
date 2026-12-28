@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En la cuenca del Rímac, casi ocho de cada diez milímetros de lluvia caen entre diciembre y marzo.",
-      "explanation": "El análisis de las estaciones pluviométricas calculó la distribución anual de la lluvia en la cuenca. Esto concentra el abastecimiento y los riesgos de crecida en pocos meses.",
+      "explanation": "El análisis de las estaciones pluviométricas calculó la distribución anual de la lluvia en la cuenca. Las inundaciones generalmente ocurren entre enero y marzo.",
       "quote": "En base a los valores promedios correspondientes a los años hidrológicos característicos como son el seco, húmedo y medio de todas las estaciones de lared pluviométrica se ha determinado la precipitación promedio para cada uno de estos años a partir de la isoyeta de 100 mm., encontrando que el 78% de la precipitación total anual se produce en los meses de Diciembre a Marzo.",
       "figure": {
         "value": "78 %",
@@ -46,7 +46,7 @@
     },
     {
       "message": "La cuenca del Rímac encadenó tres años secos y 1989-90 fue el más extremo de su serie histórica.",
-      "explanation": "El equipo comparó las lluvias y los caudales de 1987-88, 1988-89 y 1989-90 con registros históricos. La señal permitió prever menos agua disponible durante el estiaje.",
+      "explanation": "Midieron semanalmente la lluvia en Parac y Carampoma y compararon esos datos con el caudal registrado en Chosica, las series históricas y mapas meteorológicos. Las lluvias de esas estaciones guardaban relación con el promedio de la cuenca, y los informes de campo describían una cuenca seca.",
       "quote": "Tal es el caso del análisis que se planteó en el año 1987-88 y 1988-89, 1989-90 que fueron años secos consecutivos siendo el último el más extremo de la serie histórica",
       "figure": null,
       "kind": "observado",
@@ -90,5 +90,6 @@
       "interest": 4
     }
   ],
-  "limits": "El propio trabajo señala que la aproximación de la tendencia de los caudales no llega al 100%. Sus resultados dependen de contar con mediciones de lluvia y caudal transmitidas a tiempo real."
+  "limits": "El propio trabajo señala que la aproximación de la tendencia de los caudales no llega al 100%. Sus resultados dependen de contar con mediciones de lluvia y caudal transmitidas a tiempo real.",
+  "checker": "gpt-6.1-terra"
 }

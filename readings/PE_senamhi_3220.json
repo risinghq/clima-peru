@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En marzo de 2017, la lluvia en Campo de Marte, Lima, superó diez veces lo habitual para ese mes.",
-      "explanation": "SENAMHI comparó las lluvias de enero a abril de 2017 con el promedio de 2001 a 2015 en Campo de Marte.",
+      "explanation": "Se analizaron los registros de la estación Campo de Marte, la única cercana a la zona de interés, y se compararon con su climatología histórica. En todos los meses revisados, las lluvias quedaron por encima de ese patrón de referencia.",
       "quote": "Durante el periodo enero –abril 2017, las lluvias superaron sus climatologías en más del 70%, registrando su máximo acumulado en el mes de marzo con 3,3 mm, que representa +1138% con respecto a su climatología 0,3 mm.",
       "figure": {
         "value": "3,3 mm",
@@ -68,5 +68,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los datos provienen de la estación Campo de Marte, porque San Martín de Porres no tiene registros meteorológicos propios. El pronóstico del informe no permite anticipar extremos diarios."
+  "limits": "Los datos provienen de la estación Campo de Marte, porque San Martín de Porres no tiene registros meteorológicos propios. El pronóstico del informe no permite anticipar extremos diarios.",
+  "checker": "gpt-6.1-terra"
 }

@@ -50,7 +50,7 @@
   "findings": [
     {
       "message": "En Perú, la temperatura del mar frente a la costa se relacionó con los casos de dengue de forma distinta según la región.",
-      "explanation": "Se compararon los casos de dengue y la temperatura del mar en 15 regiones entre 2002 y 2010. La relación no fue igual en todo el país, por lo que no permite hacer una regla general.",
+      "explanation": "Compararon los casos de dengue con la temperatura del mar registrada en el mismo mes o en meses anteriores, usando modelos para cada región. El desfase más relacionado cambió entre regiones y, salvo en una, la temperatura ayudó a predecir los casos.",
       "quote": "The magnitude and sign of the correlation coefficient of dengue and SST varied between the 15 regions of Peru with Dengue cases.",
       "figure": {
         "value": "15 regiones",
@@ -72,5 +72,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los autores señalan que no se puede generalizar esta relación para todo el Perú. Incluir la lluvia y otras variables del clima podría mejorar el modelo."
+  "limits": "Los autores señalan que no se puede generalizar esta relación para todo el Perú. Incluir la lluvia y otras variables del clima podría mejorar el modelo.",
+  "checker": "gpt-6.1-terra"
 }

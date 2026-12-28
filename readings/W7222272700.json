@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En Villa María del Triunfo, casi todas las horas podrían atenderse con estrategias pasivas, sin enfriar el edificio.",
-      "explanation": "Se analizaron 8 760 horas del clima local entre 2005 y 2023. Esto indica que el diseño debe priorizar soluciones pasivas y no equipos de enfriamiento.",
+      "explanation": "Se analizaron 8 760 horas de un año climático típico para el lugar, elaborado con datos de 2005 a 2023. Esto indica que el diseño debe priorizar soluciones pasivas y no equipos de enfriamiento.",
       "quote": "Overall, 96.2% of the hours have the potential to be addressed through passive strategies, so the challenge is not to dissipate heat, which is absent, but to capture and conserve it.",
       "figure": {
         "value": "96,2 %",
@@ -78,5 +78,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio revisa la coherencia del diseño con el clima, pero no simula el consumo de energía ni demuestra el rendimiento de las recomendaciones. Se basa en un solo edificio y en datos climáticos de reanálisis, no en mediciones tomadas en el lugar."
+  "limits": "El estudio revisa la coherencia del diseño con el clima, pero no simula el consumo de energía ni demuestra el rendimiento de las recomendaciones. Se basa en un solo edificio y en datos climáticos de reanálisis, no en mediciones tomadas en el lugar.",
+  "checker": "gpt-6.1-terra"
 }

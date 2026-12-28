@@ -56,7 +56,7 @@
   "findings": [
     {
       "message": "La leche de cabra tuvo una huella parecida en las granjas de Lima y Áncash, aunque el uso de recursos cambió según la estación.",
-      "explanation": "Midieron las emisiones en seis granjas de cada sistema durante invierno y verano. La huella total fue similar, pero el combustible y la electricidad variaron de manera distinta entre estaciones.",
+      "explanation": "Estimaron las emisiones en seis granjas de cada sistema durante invierno y verano. La huella total fue similar, pero las emisiones asociadas al combustible y la electricidad variaron de manera distinta entre estaciones.",
       "quote": "However, CFP did not differ significantly between systems, ranging from 0.681 to 1.672 kg CO₂-eq kg −1 FPCM, with enteric fermentation accounting for 74–79% of total emissions. Significant system × season interactions for fuel and electricity emissions revealed contrasting seasonal resource-use responses between systems.",
       "figure": {
         "value": "0,681–1,672 kg de CO₂ equivalente por kg de leche",
@@ -82,7 +82,7 @@
     },
     {
       "message": "La fermentación dentro del estómago de las cabras produjo cerca de tres cuartas partes de las emisiones de su leche en Lima y Áncash.",
-      "explanation": "La digestión de las cabras fue la principal fuente de emisiones en las granjas evaluadas.",
+      "explanation": "Compararon seis granjas de cada sistema en invierno y verano, y calcularon las emisiones de tres gases por cada kilogramo de leche ajustada por grasa y proteína. Las emisiones de combustible y electricidad variaron de manera distinta entre los dos sistemas según la estación, mientras que ambos sistemas tuvieron una huella parecida.",
       "quote": "with enteric fermentation accounting for 74–79% of total emissions.",
       "figure": {
         "value": "74–79 %",
@@ -105,5 +105,6 @@
       "interest": 3
     }
   ],
-  "limits": "Se evaluaron solo seis granjas por sistema y únicamente dos sistemas extensivos, por lo que los resultados no representan toda la crianza caprina del Perú. El estudio tampoco permite atribuir las diferencias estacionales a una sola causa."
+  "limits": "Se evaluaron solo seis granjas por sistema y únicamente dos sistemas extensivos, por lo que los resultados no representan toda la crianza caprina del Perú. El estudio tampoco permite atribuir las diferencias estacionales a una sola causa.",
+  "checker": "gpt-6.1-terra"
 }

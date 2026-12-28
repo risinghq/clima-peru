@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En el valle del Mantaro, 70 % de las sequías agrícolas coincidió con años de El Niño o La Niña entre 1990 y 2021.",
-      "explanation": "Se compararon lluvias y temperaturas de seis estaciones con los eventos de El Niño y La Niña durante 1990–2021. La coincidencia señala cuándo aumenta la atención sobre el agua para los cultivos.",
+      "explanation": "Se usaron lluvias y temperaturas de seis estaciones para evaluar la sequía agrícola y compararla con los eventos de El Niño y La Niña durante 1990–2021. Los registros de cuatro estaciones empezaban después de 1990. La coincidencia señala cuándo aumenta la atención sobre el agua para los cultivos.",
       "quote": "when ENSO (El Niño or La Niña) occurred, 70% of the agricultural drought was evidenced since 1990 within the Mantaro valley.",
       "figure": {
         "value": "70 %",
@@ -55,7 +55,7 @@
     },
     {
       "message": "En cinco de seis estaciones del valle del Mantaro, las sequías agrícolas a seis meses fueron más probables durante La Niña.",
-      "explanation": "Al medir la sequedad acumulada durante seis meses, cinco de seis estaciones del valle del Mantaro mostraron mayor probabilidad de sequía agrícola durante La Niña.",
+      "explanation": "Compararon el índice de sequedad SPEI con los eventos de El Niño y La Niña identificados mediante el índice oceánico, usando datos de las estaciones meteorológicas del valle para distintos períodos entre 1990 y 2021. En una escala de doce meses, cuatro estaciones tuvieron el mismo patrón, mientras cerca de 30% de las sequías ocurrió sin esos eventos.",
       "quote": "Nevertheless, regarding SPEI 6 months 5 out of the 6 stations revealed that is more likely to have agricultural drought when La Niña occurs.",
       "figure": {
         "value": "5 de 6 estaciones",
@@ -78,5 +78,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio encuentra coincidencias entre sequías y fases de El Niño o La Niña, pero no demuestra que una cause la otra. La relación cambia entre estaciones y la severidad tuvo una correlación débil."
+  "limits": "El estudio encuentra coincidencias entre sequías y fases de El Niño o La Niña, pero no demuestra que una cause la otra. La relación cambia entre estaciones y la severidad tuvo una correlación débil.",
+  "checker": "gpt-6.1-terra"
 }

@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "Cambiar todo el diésel por gas natural podría recortar casi todas sus emisiones calculadas en el transporte peruano.",
-      "explanation": "El modelo comparó el escenario proyectado del diésel con uno en que se reemplaza por GNV, manteniendo constante la demanda energética. El resultado señala un potencial muy alto de reducción para la política de combustibles.",
+      "explanation": "El estudio comparó las emisiones proyectadas del diésel y del gas natural vehicular. Presentó el resultado como un potencial muy alto de reducción para la política de combustibles, aunque la comparación no calcula las emisiones del gas necesario para reemplazar todo el diésel.",
       "quote": "sustituir completamente diésel por GNV podría reducir las emisiones en un 99.21% entre 2022 y 2030",
       "figure": {
         "value": "99,21 %",
@@ -43,5 +43,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las reducciones son escenarios hipotéticos: suponen reemplazo completo y demanda energética constante. El estudio no prueba qué ocurriría al aplicar esa sustitución en la práctica."
+  "limits": "Las reducciones son escenarios hipotéticos: suponen reemplazo completo y demanda energética constante. El estudio no prueba qué ocurriría al aplicar esa sustitución en la práctica.",
+  "checker": "gpt-6.1-terra"
 }

@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En una vivienda de Lima, el uso consumió más energía que la etapa previa: 4 480 frente a 3 432 gigajulios.",
-      "explanation": "El análisis del ciclo de vida calculó el consumo de energía primaria desde la extracción y fabricación de materiales hasta el fin de vida. La etapa de uso concentra la mayor carga energética de esta vivienda.",
+      "explanation": "El análisis del ciclo de vida calculó el consumo de energía primaria desde la extracción y fabricación de materiales hasta el fin de vida. La etapa de uso consumió más energía que la etapa previa.",
       "quote": "En las etapas de pre-uso y uso, el consumo de energía primaria fue de 3,432 GJ y 4,480 GJ respectivamente.",
       "figure": {
         "value": "4 480 GJ",
@@ -47,5 +47,6 @@
       "interest": 3
     }
   ],
-  "limits": "El resultado corresponde a una sola vivienda unifamiliar limeña y no permite generalizarlo a todas las viviendas del Perú. El estudio identifica impactos, pero no prueba qué tecnología los reduciría más."
+  "limits": "El resultado corresponde a una sola vivienda unifamiliar limeña y no permite generalizarlo a todas las viviendas del Perú. El estudio identifica impactos, pero no prueba qué tecnología los reduciría más.",
+  "checker": "gpt-6.1-terra"
 }

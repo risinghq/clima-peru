@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "El altiplano y la selva alta norte tuvieron más sequías que otras zonas del Perú; en el altiplano fueron más cortas.",
-      "explanation": "Se revisaron las lluvias mensuales de 1970 a 2014 y se agruparon las zonas con patrones parecidos. Esto señala una presión frecuente sobre el agua en el altiplano.",
+      "explanation": "Se revisaron las lluvias mensuales de 1970 a 2014 y se agruparon las zonas con patrones parecidos.",
       "quote": "En términos de cantidad de eventos, las regiones 2 – LT (Altiplano) y la región NS (Selva alta norte) presentaron el mayor número de eventos secos el país, mientras que la región 6-CN es la que menos eventos secos presentó durante el periodo de análisis. En relación a la duración de las sequías, las regiones que presentaron mayor duración fueron la región 4-AN y 8-CC, pertenecientes a la selva alta norte y la costa central, respectivamente; mientras que las menores duraciones se evidenciaron en la región 2-LT (Altiplano).",
       "figure": null,
       "kind": "observado",
@@ -62,7 +62,7 @@
     },
     {
       "message": "En la costa sur y el altiplano, las sequías tendieron a intensificarse entre junio y noviembre durante el periodo estudiado.",
-      "explanation": "Se compararon los cambios estacionales de las lluvias en las regiones agrupadas por patrones similares. La señal fue estadísticamente clara en esas dos zonas y puede aumentar su exposición a sequías fuertes.",
+      "explanation": "Se compararon los cambios estacionales de las lluvias en las regiones agrupadas por patrones similares. La señal fue estadísticamente clara en la costa sur y el altiplano y puede aumentar su exposición a sequías fuertes.",
       "quote": "A nivel regional se evidenció una tendencia significativa a la intensificación de los eventos de sequía tanto en la costa sur (región 5-CS) como en la región del altiplano (región 2-LT), enfocadas en los periodos de JJA y SON con menor intensidad.",
       "figure": null,
       "kind": "observado",
@@ -81,5 +81,6 @@
       "interest": 4
     }
   ],
-  "limits": "El indicador usado solo considera la lluvia y no la evaporación ni todos los efectos de una sequía. La falta de estaciones en la Amazonía deja mayor incertidumbre sobre esa zona."
+  "limits": "El indicador usado solo considera la lluvia y no la evaporación ni todos los efectos de una sequía. La falta de estaciones en la Amazonía deja mayor incertidumbre sobre esa zona.",
+  "checker": "gpt-6.1-terra"
 }

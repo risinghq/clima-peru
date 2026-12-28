@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En la cuenca del río Huancané, las lluvias mostraron una tendencia a disminuir de entre casi una cuarta parte y casi un tercio.",
-      "explanation": "Se revisaron registros de lluvia de varias estaciones y se halló una tendencia descendente. Esto reduce el agua disponible para la cuenca.",
+      "explanation": "Se revisaron registros de lluvia de varias estaciones y se halló una tendencia descendente. También se encontró una tendencia a disminuir en la cantidad promedio de agua que lleva el río.",
       "quote": "Del análisis de las precipitaciones pluviales promedio (Polígono de Thiessen), para cada una de las estaciones meteorológicas, se pudo apreciar que estas tienen una tendencia a disminuir a través del tiempo, en una proporción del 24 al 30%.",
       "figure": {
         "value": "24–30 %",
@@ -48,7 +48,7 @@
     },
     {
       "message": "En la cuenca del río Huancané, la temperatura media anual mostró una tendencia a subir cerca de dos centésimas de grado cada año.",
-      "explanation": "Se analizaron registros de temperatura media de las estaciones meteorológicas de la cuenca. El aumento puede elevar la presión sobre el agua y los cultivos.",
+      "explanation": "Analizaron cómo cambiaron las temperaturas medias anuales en cada estación meteorológica de la cuenca de Huancané y en una estación de una cuenca vecina, mediante modelos de regresión lineal. El caudal promedio tendió a disminuir. Las tendencias de las lluvias y de la humedad relativa variaron según la estación.",
       "quote": "Del análisis de temperaturas medias anuales, para cada una de las estaciones meteorológicas de la cuenca en estudio y de la estación meteorológica de la cuenca adyacente, se aprecia una tendencia a aumentar (gráficos 8, 11 y 15) en una proporción de 0.017ºc por año, cuyas ecuaciones del modelo se aprecia en el cuadro Nº 07",
       "figure": {
         "value": "0,017 °C por año",
@@ -94,5 +94,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las tendencias encontradas no demuestran por sí solas que la variabilidad climática sea la única causa. El estudio tampoco permite saber cuánto disminuirá el agua en el futuro."
+  "limits": "Las tendencias encontradas no demuestran por sí solas que la variabilidad climática sea la única causa. El estudio tampoco permite saber cuánto disminuirá el agua en el futuro.",
+  "checker": "gpt-6.1-terra"
 }

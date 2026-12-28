@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En 18 cordilleras peruanas ya se cuentan 317 lagunas de origen glaciar en formación.",
-      "explanation": "Revisaron imágenes satelitales y ubicaron estas lagunas en las cordilleras peruanas.",
+      "explanation": "Identificaron las lagunas con imágenes satelitales, un índice de agua y mapas digitales, y luego validaron y clasificaron las áreas detectadas. La cordillera Vilcanota concentra la mayor cantidad, seguida por la Cordillera Blanca.",
       "quote": "Las lagunas de origen glaciar en formación se encuentran actualmente en 18 de las 20 cordilleras glaciares del Perú. A nivel nacional, se han identificado 317 lagunas en formación, con una superficie total de 6 529 667 m2.",
       "figure": {
         "value": "317 lagunas",
@@ -81,5 +81,6 @@
       "interest": 4
     }
   ],
-  "limits": "El inventario usa principalmente imágenes de 2020 y solo detecta lagunas de al menos 900 m². No incluye las lagunas bajo o dentro del hielo, que requieren otras técnicas."
+  "limits": "El inventario usa principalmente imágenes de 2020 y solo detecta lagunas de al menos 900 m². No incluye las lagunas bajo o dentro del hielo, que requieren otras técnicas.",
+  "checker": "gpt-6.1-terra"
 }

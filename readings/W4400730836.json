@@ -151,7 +151,7 @@
   "findings": [
     {
       "message": "En zonas tropicales de varios países, incluido el Perú, las lluvias intensas se asocian con más muertes por diarrea.",
-      "explanation": "Al comparar lugares de varios países, las condiciones extremadamente húmedas se asociaron con un riesgo de muerte por diarrea 17,8 % mayor que las condiciones de menor riesgo. El resultado no corresponde solo al Perú.",
+      "explanation": "Analizaron las muertes diarias por diarrea y la lluvia acumulada durante 28 días, entre 1997 y 2019, en 29 lugares de ocho países, y compararon los resultados por zona climática. En las zonas templadas y áridas, el riesgo también aumentó con condiciones muy secas, mientras que en las tropicales el menor riesgo apareció con la menor lluvia.",
       "quote": "In tropical climate, diarrheal mortality increased by 17.8% (95% CI = 10.4%, 25.7%) under extremely wet conditions compared with the minimum risk precipitation.",
       "figure": {
         "value": "17,8 %",
@@ -192,5 +192,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio no identifica qué microbios causaron las muertes ni demuestra que la lluvia las haya causado directamente. Sus resultados provienen de países de ingresos medios y no representan necesariamente a todos los países."
+  "limits": "El estudio no identifica qué microbios causaron las muertes ni demuestra que la lluvia las haya causado directamente. Sus resultados provienen de países de ingresos medios y no representan necesariamente a todos los países.",
+  "checker": "gpt-6.1-terra"
 }

@@ -56,7 +56,7 @@
   "findings": [
     {
       "message": "En algunas áreas del tramo norte del río Chili, la capacidad de retener agua bajó de 70–80% a 20–30% entre 1984 y 2022.",
-      "explanation": "Los mapas de 1984 a 2022 muestran que algunas áreas del tramo norte del río Chili perdieron capacidad para retener el agua de lluvia.",
+      "explanation": "Los autores usaron mapas de uso del suelo y tipos de suelo, junto con un valor promedio de lluvia, en un modelo geográfico aplicado al tramo urbano del río Chili. El río ayuda a controlar las crecidas repentinas en una región árida.",
       "quote": "There is a significant reduction observed here, where areas decreased their runoff retention capacity from 70–80% to 30–20%.",
       "figure": {
         "value": "70–80 % a 30–20 %",
@@ -80,7 +80,7 @@
     },
     {
       "message": "En la ribera urbana del río Chili, el área urbana aumentó 52% entre 1984 y 2022, mientras disminuyeron las áreas con vegetación.",
-      "explanation": "En la ribera urbana del río Chili, el área urbana creció y la cobertura vegetal disminuyó entre 1984 y 2022.",
+      "explanation": "La figura compara las coberturas del suelo de la ribera urbana del río Chili en dos momentos. Al inicio predominaba el uso agrícola y al final, el urbano.",
       "quote": "Figure 5 shows a 52% progressive increase in the urban area (UF) and a decrease in vegetation covers in SSSSthe study period.",
       "figure": {
         "value": "52 %",
@@ -103,5 +103,6 @@
       "interest": 3
     }
   ],
-  "limits": "El modelo usó una sola lluvia promedio para comparar los años y simplificó varios procesos del agua. Por eso, no permite calcular con precisión la inundación de cada lluvia ni proyectar por sí solo el riesgo futuro."
+  "limits": "El modelo usó una sola lluvia promedio para comparar los años y simplificó varios procesos del agua. Por eso, no permite calcular con precisión la inundación de cada lluvia ni proyectar por sí solo el riesgo futuro.",
+  "checker": "gpt-6.1-terra"
 }

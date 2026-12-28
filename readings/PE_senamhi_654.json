@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En 52 cuencas de la costa peruana, los ríos aportarían al mar 990 metros cúbicos por segundo en promedio, o 872 sin dos grandes El Niño.",
-      "explanation": "El modelo calculó el caudal anual de 52 cuencas entre 1981 y 2016, con y sin los eventos de El Niño de 1982–1983 y 1997–1998. La cifra ayuda a planificar el agua disponible en la costa peruana.",
+      "explanation": "Se sumaron los caudales anuales simulados para las cuencas de la vertiente del Pacífico entre 1981 y 2016, y se compararon con el cálculo sin los dos episodios extremos de El Niño. El resultado coincide con estimaciones anteriores y confirma que los ríos de la costa peruana, una zona árida, aportan poco caudal al océano en comparación con el caudal total que llega por la costa occidental de Sudamérica.",
       "quote": "Considering the average annual flows of the 52 basins shown in Figure 7, the total flow that drains to the Pacific Ocean in the period 1981–2016 is 990 m3/s and 872 m3/s without considering the ENSO extreme events of 1982/1983 and 1997/1998",
       "figure": {
         "value": "990 m³/s",
@@ -91,5 +91,6 @@
       "interest": 3
     }
   ],
-  "limits": "El modelo subestima los caudales máximos durante los periodos lluviosos. Las estimaciones de humedad del suelo y evaporación no fueron calibradas directamente porque no había observaciones."
+  "limits": "El modelo subestima los caudales máximos durante los periodos lluviosos. Las estimaciones de humedad del suelo y evaporación no fueron calibradas directamente porque no había observaciones.",
+  "checker": "gpt-6.1-terra"
 }

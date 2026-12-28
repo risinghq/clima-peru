@@ -35,7 +35,7 @@
   "findings": [
     {
       "message": "Ucayali podría calentarse cerca de 1,5 grados hacia 2030.",
-      "explanation": "Cuatro modelos estimaron el cambio de temperatura. El calor adicional puede afectar las actividades y servicios de la región.",
+      "explanation": "Compararon las proyecciones de cuatro modelos globales para Ucayali y promediaron sus resultados, después de adaptarlos a una cuadrícula común para la región, sin aplicar técnicas para obtener detalles locales más precisos. El calentamiento aparece en todos los modelos y sería mayor en invierno para las mínimas y en primavera para las máximas.",
       "quote": "La media de los modelos indica aumentos de la temperatura del aire de +1,5 °C (temperatura máxima y mínima).",
       "figure": {
         "value": "1,5 °C",
@@ -106,5 +106,6 @@
       "interest": 3
     }
   ],
-  "limits": "Son aproximaciones de modelos globales y no describen bien los cambios locales. Los autores piden complementarlas con técnicas de reducción de escala y más observaciones."
+  "limits": "Son aproximaciones de modelos globales y no describen bien los cambios locales. Los autores piden complementarlas con técnicas de reducción de escala y más observaciones.",
+  "checker": "gpt-6.1-terra"
 }

@@ -60,7 +60,7 @@
   "findings": [
     {
       "message": "Los pronósticos del 1 de febrero de 2017 anticiparon lluvias fuertes para mediados de marzo en la costa peruana.",
-      "explanation": "Se evaluaron pronósticos de varios modelos iniciados en distintas fechas de 2017. Los que comenzaron el 1 de febrero anticiparon lluvias intensas para mediados de marzo.",
+      "explanation": "Se compararon pronósticos de varios modelos, iniciados en distintas fechas, con las lluvias observadas en la costa peruana. El calentamiento local y la llegada de ondas desde el océano activaron una cadena entre el mar, las nubes y los vientos costeros.",
       "quote": "Forecasts initialized on 1 February 2017 predicted heavy rainfall (+2.9 mm day−1) in mid-March.",
       "figure": {
         "value": "2,9 mm/día",
@@ -81,7 +81,7 @@
     },
     {
       "message": "Si el planeta sigue calentándose, los episodios de lluvias extremas por El Niño costero podrían ser más frecuentes frente al Perú.",
-      "explanation": "La mayoría de los modelos climáticos proyectó más episodios extremos de El Niño costero en un clima más cálido.",
+      "explanation": "Los autores compararon proyecciones de varios modelos climáticos para un clima más cálido. El calentamiento sería mayor en el Pacífico suroriental que en el promedio tropical, lo que facilitaría la formación de lluvias intensas frente al Perú.",
       "quote": "In a warming climate, the frequency of extreme coastal El Niño increases in most CMIP5 models and the MME mean (Supplementary Figure 2a).",
       "figure": null,
       "kind": "proyectado",
@@ -100,5 +100,6 @@
       "interest": 4
     }
   ],
-  "limits": "La proyección no indica cuántos eventos ocurrirán exactamente en cada departamento. El pronóstico fue evaluado para un solo evento, el de 2017."
+  "limits": "La proyección no indica cuántos eventos ocurrirán exactamente en cada departamento. El pronóstico fue evaluado para un solo evento, el de 2017.",
+  "checker": "gpt-6.1-terra"
 }

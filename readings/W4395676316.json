@@ -67,7 +67,7 @@
   "findings": [
     {
       "message": "En 2024, la sequía severa alcanzó al 38% de los olivares del acuífero Caplina, en Tacna.",
-      "explanation": "Se analizaron imágenes de verano tomadas cada cinco años entre 1985 y 2024. La falta de agua afecta una parte extensa del cultivo y complica su manejo.",
+      "explanation": "Se analizaron imágenes de verano tomadas cada cinco años entre 1985 y 2020, y una de 2024. La falta de agua afecta una parte extensa del cultivo y complica su manejo.",
       "quote": "In contrast, severe drought presented a percentage higher than 40% in the years 2010, 2015 and 2020, while in 2024 it obtained 38% (13,552.1 ha).",
       "figure": {
         "value": "38 %",
@@ -137,5 +137,6 @@
       "interest": 3
     }
   ],
-  "limits": "El índice de sequía aún no fue validado con sensores de humedad ni mediciones de conductancia de los árboles. Las imágenes solo cubren el verano y no permiten describir todo el año."
+  "limits": "El índice de sequía aún no fue validado con sensores de humedad ni mediciones de conductancia de los árboles. Las imágenes solo cubren el verano y no permiten describir todo el año.",
+  "checker": "gpt-6.1-terra"
 }

@@ -49,7 +49,7 @@
   "findings": [
     {
       "message": "En Arequipa, los paneles solares produjeron entre 1 770 y 1 992 kilovatios-hora por cada kilovatio instalado al año.",
-      "explanation": "Se midió durante tres años el rendimiento de un sistema solar en Arequipa. La ciudad tuvo la mayor producción anual entre los lugares evaluados.",
+      "explanation": "Se midió durante más de tres años el rendimiento de un sistema solar en Arequipa. La ciudad tuvo la mayor producción anual entre los lugares evaluados.",
       "quote": "Arequipa showed the highest effective solar resource and the most relatively stable monthly effective irradiation profile. This resulted in values of Yf,annual for the sc-Si PV system located in this site that lay between 1770 and 1992 kWh·kW−1.",
       "figure": {
         "value": "1770–1992 kilovatios-hora por kilovatio",
@@ -71,7 +71,7 @@
     },
     {
       "message": "En Lima, dejar los paneles solares sin limpiar podría reducir la generación anual hasta en una quinta parte.",
-      "explanation": "Dos sensores separados por aproximadamente un kilómetro, uno limpiado cada semana y otro sin limpiar, permitieron estimar una pérdida de hasta 21 por ciento de la generación potencial por la suciedad.",
+      "explanation": "Compararon, durante un año, las mediciones de dos sensores de luz solar del mismo lugar y con igual orientación, uno limpiado semanalmente y otro sin limpiar. La pérdida estimada resultó mayor que la registrada en climas más lluviosos y templados.",
       "quote": "Therefore, as much as 21% of potential PV generation is estimated to be lost due to leaving the PV field unclean, which is a far larger loss than those reported in more rainy and temperate climates [49].",
       "figure": {
         "value": "21 %",
@@ -93,5 +93,6 @@
       "interest": 3
     }
   ],
-  "limits": "La comparación entre tecnologías en Lima no es completamente directa porque un sistema se limpió semanalmente y el otro no. Los autores también advierten que el resultado de los paneles de película delgada puede estar sobreestimado y que falta conocer su desgaste a largo plazo."
+  "limits": "La comparación entre tecnologías en Lima no es completamente directa porque un sistema se limpió semanalmente y el otro no. Los autores también advierten que el resultado de los paneles de película delgada puede estar sobreestimado y que falta conocer su desgaste a largo plazo.",
+  "checker": "gpt-6.1-terra"
 }

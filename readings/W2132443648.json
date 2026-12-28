@@ -35,7 +35,7 @@
   "findings": [
     {
       "message": "En Madre de Dios, los bosques cerca de caminos y zonas ya taladas concentran el mayor riesgo de nueva deforestación.",
-      "explanation": "El modelo relacionó la deforestación entre 2000 y 2009 con la accesibilidad y la distancia a zonas ya taladas. Estos factores ayudaron a estimar el riesgo mejor que la categoría oficial de uso del suelo.",
+      "explanation": "El modelo relacionó la deforestación entre 2000 y 2006 con la accesibilidad y la distancia a zonas ya taladas. Estos factores ayudaron a estimar el riesgo mejor que la categoría oficial de uso del suelo.",
       "quote": "Accessibility and distance to previous deforestation were strong predictors of deforestation risk, while land use designation was less important.",
       "figure": null,
       "kind": "observado",
@@ -54,5 +54,6 @@
       "interest": 4
     }
   ],
-  "limits": "Los autores advierten que las tasas y emisiones probablemente están subestimadas porque usaron datos conservadores y no incluyeron todo el carbono del suelo y la vegetación. La proyección funciona mejor si las tendencias pasadas continúan y no debe interpretarse como un riesgo exacto para cada píxel."
+  "limits": "Los autores advierten que las tasas y emisiones probablemente están subestimadas porque usaron datos conservadores y no incluyeron todo el carbono del suelo y la vegetación. La proyección funciona mejor si las tendencias pasadas continúan y no debe interpretarse como un riesgo exacto para cada píxel.",
+  "checker": "gpt-6.1-terra"
 }

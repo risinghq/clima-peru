@@ -55,7 +55,7 @@
   "findings": [
     {
       "message": "Entre 1970 y 1999, los glaciares de la cuenca del río Santa perdieron casi una cuarta parte de su superficie.",
-      "explanation": "El modelo comparó el cambio glaciar con imágenes tomadas en la cuenca y calculó una pérdida de 23 %, frente a 24 % observada. Esto confirma una reducción importante de las reservas de hielo de la zona.",
+      "explanation": "El modelo se validó al comparar el área glaciar simulada con imágenes Landsat y los caudales observados en puntos de control de la cuenca, usando series históricas del clima. El análisis buscaba incorporar el deshielo y los caudales en una herramienta para planificar la gestión del agua ante cambios del clima.",
       "quote": "At the global scale of the watershed, the glacier retreat is correctly simulated for the period 1970/1999 with a calculated retreat equals to -23% when the observed retreat is of -24%.",
       "figure": {
         "value": "-24 %",
@@ -77,5 +77,6 @@
       "interest": 4
     }
   ],
-  "limits": "El resultado corresponde a la cuenca del río Santa y no permite afirmar que la misma pérdida ocurrió en todos los Andes. El texto tampoco informa cuánto del caudal provino del deshielo."
+  "limits": "El resultado corresponde a la cuenca del río Santa y no permite afirmar que la misma pérdida ocurrió en todos los Andes. El texto tampoco informa cuánto del caudal provino del deshielo.",
+  "checker": "gpt-6.1-terra"
 }

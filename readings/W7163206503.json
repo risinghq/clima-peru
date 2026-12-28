@@ -67,7 +67,7 @@
   "findings": [
     {
       "message": "En la costa peruana, la forma de una cuenca influye más que su tamaño en cómo varía el caudal, sobre todo con lluvias extremas.",
-      "explanation": "Las simulaciones compararon el tamaño y la forma de 49 cuencas de la costa peruana. La forma importa más cuando llegan lluvias extremas.",
+      "explanation": "Usaron modelos basados en el área y la elongación, validados con datos de cuencas de la vertiente del Pacífico peruano. Las cuencas con elongación intermedia fueron más estables, mientras que las muy redondeadas o alargadas se acercaron a la inestabilidad.",
       "quote": "Simulations reveal that elongation exerts a stronger influence on runoff dynamics than area, particularly under extreme rainfall (e.g., El Niño events).",
       "figure": null,
       "kind": "observado",
@@ -101,5 +101,6 @@
       "interest": 3
     }
   ],
-  "limits": "El trabajo se probó en cuencas costeras del Perú, por lo que no demuestra que funcione igual en todo el país. La aplicación a otras regiones semiáridas solo queda sugerida, no comprobada."
+  "limits": "El trabajo se probó en cuencas costeras del Perú, por lo que no demuestra que funcione igual en todo el país. La aplicación a otras regiones semiáridas solo queda sugerida, no comprobada.",
+  "checker": "gpt-6.1-terra"
 }

@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "La red pública de salud de Tumbes es muy vulnerable, sobre todo por sus fallas en energía y manejo de residuos.",
-      "explanation": "Se evaluaron los 43 establecimientos públicos de Tumbes y la red obtuvo una vulnerabilidad mediana de 0,67. Esto señala carencias que pueden dificultar la atención durante una inundación.",
+      "explanation": "Compararon registros técnicos de los establecimientos con una lista de cuarenta ítems y una herramienta de seguridad hospitalaria, y calcularon la incertidumbre mediante simulaciones. Las mayores carencias estaban en el respaldo de energía y el manejo de residuos, mientras que las zonas inundables podían interrumpir la atención.",
       "quote": "Los cuarenta y tres establecimientos presentaron una mediana del IVA de 0,67 (IU 95%: 0,63-0,71), lo que clasificó a la red como altamente vulnerable",
       "figure": {
         "value": "0,67",
@@ -61,7 +61,7 @@
     },
     {
       "message": "Una inundación extrema podría dejar inoperativo al 37 % de los establecimientos públicos de salud de Tumbes.",
-      "explanation": "En una simulación de inundación extrema, 37 % de los establecimientos públicos de salud de Tumbes perdería toda su capacidad de atención.",
+      "explanation": "Los investigadores revisaron registros de 43 establecimientos y combinaron listas de vulnerabilidad con una simulación de inundación de cien años. Encontraron deficiencias en el respaldo energético y la gestión de residuos, además de exposición a zonas inundables, que podrían dificultar que los establecimientos sigan funcionando.",
       "quote": "Bajo el escenario modelado de una inundación con periodo de retorno de cien años (profundidad de 0,8-1,4 m), dieciséis establecimientos (37%) perderían totalmente su operatividad y doce (28%) presentarían pérdida parcial de operatividad",
       "figure": {
         "value": "37 %",
@@ -85,7 +85,7 @@
     },
     {
       "message": "Los puestos de salud más pequeños de Tumbes presentan mayor vulnerabilidad ambiental que el hospital evaluado.",
-      "explanation": "Los puestos de salud más pequeños de Tumbes obtuvieron un índice de vulnerabilidad ambiental de 0,74, frente a 0,58 en el hospital evaluado.",
+      "explanation": "Se revisaron registros administrativos y técnicos de 43 establecimientos públicos de Tumbes y se compararon sus condiciones ambientales. Las mayores carencias estaban en el respaldo de energía y la gestión de residuos, además de la exposición a zonas inundables.",
       "quote": "El hospital de nivel II-2 registró el IVA más bajo (0,58), mientras que los puestos de salud de nivel I-1 presentaron los valores más altos (0,74).",
       "figure": {
         "value": "0,74",
@@ -107,5 +107,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las pérdidas son escenarios modelados, no interrupciones observadas durante una inundación real. El estudio no permite establecer causalidad ni cuantificar cuánto se interrumpiría el acceso de la población a los servicios."
+  "limits": "Las pérdidas son escenarios modelados, no interrupciones observadas durante una inundación real. El estudio no permite establecer causalidad ni cuantificar cuánto se interrumpiría el acceso de la población a los servicios.",
+  "checker": "gpt-6.1-terra"
 }

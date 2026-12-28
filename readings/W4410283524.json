@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En el río Cunas, la zona inundable crecería más de un tercio con el cambio climático.",
-      "explanation": "El modelo comparó una inundación extrema de 139 años con y sin lluvias proyectadas. La crecida alcanzaría zonas hoy menos expuestas y complicaría la planificación en Chupaca.",
+      "explanation": "El modelo comparó una inundación extrema con una probabilidad de ocurrir en cualquier año de aproximadamente una entre 139, con y sin lluvias proyectadas. La crecida alcanzaría zonas hoy menos expuestas y complicaría la planificación en Chupaca.",
       "quote": "The peak discharge rose to 210.90 m3/s, representing a 3.32% increase, while the flood-prone area expanded to 1,066,850 m2, a 35.63% increase.",
       "figure": {
         "value": "35,63 %",
@@ -112,5 +112,6 @@
       "interest": 3
     }
   ],
-  "limits": "El escenario usa una trayectoria de emisiones altas y no representa todos los futuros posibles. El modelo mantiene fijo el uso del suelo y no incorpora cambios del cauce, obstrucciones temporales ni todos los flujos laterales de la planicie."
+  "limits": "El escenario usa una trayectoria de emisiones altas y no representa todos los futuros posibles. El modelo mantiene fijo el uso del suelo y no incorpora cambios del cauce, obstrucciones temporales ni todos los flujos laterales de la planicie.",
+  "checker": "gpt-6.1-terra"
 }

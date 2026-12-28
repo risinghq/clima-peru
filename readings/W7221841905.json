@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En los departamentos peruanos afectados por incendios muy intensos, la pobreza extrema se asoció con un aumento de 0,428 puntos porcentuales.",
-      "explanation": "Se compararon 24 departamentos entre 2005 y 2024, usando datos de incendios y encuestas de hogares. El aumento señala mayor vulnerabilidad entre los hogares más pobres.",
+      "explanation": "Se compararon 24 departamentos entre 2005 y 2024, usando datos de incendios y encuestas de hogares.",
       "quote": "However, IFEct reveals an opposite trend, where a department exposed to a high-intensity wildfire event increases the extreme poverty rate by 0.428 percentage points, with a statistical significance at the 10 percent level.",
       "figure": {
         "value": "0,428 puntos porcentuales",
@@ -50,7 +50,7 @@
     },
     {
       "message": "Entre quienes trabajan en agricultura, vivir en un departamento afectado por un incendio muy intenso se asoció con más pobreza extrema.",
-      "explanation": "El análisis relacionó incendios intensos, empleo agrícola y pobreza extrema en los departamentos del Perú. La asociación fue mayor entre quienes trabajan en agricultura.",
+      "explanation": "Compararon, entre 2005 y 2024, la intensidad del fuego medida por satélites con datos de encuestas de hogares, reunidos en 480 observaciones por departamento y año en el Perú. En un análisis de la pobreza extrema general de los departamentos, el vínculo apareció en el año del incendio y se mantuvo durante los dos años siguientes.",
       "quote": "being employed in the agricultural sector and living in a department with a high-intensity wildfire event (the interaction term), leads to an increase in the extreme poverty rate by 3.340 percentage points, with statistical significance at a 5 percent level.",
       "figure": {
         "value": "3,340 puntos porcentuales",
@@ -69,5 +69,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio no permite afirmar que todos los incendios aumenten la pobreza ni medir efectos mensuales. Sus autores también advierten que la pobreza podría influir en la ocurrencia de incendios."
+  "limits": "El estudio no permite afirmar que todos los incendios aumenten la pobreza ni medir efectos mensuales. Sus autores también advierten que la pobreza podría influir en la ocurrencia de incendios.",
+  "checker": "gpt-6.1-terra"
 }

@@ -44,7 +44,7 @@
   "findings": [
     {
       "message": "En las ciudades andinas, la comida comprada para el hogar por persona en el grupo de mayor gasto genera 326 % más emisiones que en el de menor gasto.",
-      "explanation": "Compararon las emisiones de la comida comprada para el hogar por persona entre cinco grupos de gasto en ciudades andinas.",
+      "explanation": "Usaron un análisis del ciclo de vida para estimar las emisiones de los alimentos comprados por persona y compararon cinco grupos de gasto en ciudades andinas. La relación también apareció en Lima y otras ciudades costeras: los hogares con mayor nivel económico tuvieron dietas asociadas con más emisiones.",
       "quote": "However, when Andean and Amazon cities are examined, the disparity between Q1 and Q5 increases substantially (326% for the former and 234% for the latter).",
       "figure": {
         "value": "326 %",
@@ -102,5 +102,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las cifras se basan principalmente en compras de los hogares y estiman las comidas fuera de casa suponiendo que tienen una composición parecida. El estudio también supone que los alimentos importados se producen dentro del Perú."
+  "limits": "Las cifras se basan principalmente en compras de los hogares y estiman las comidas fuera de casa suponiendo que tienen una composición parecida. El estudio también supone que los alimentos importados se producen dentro del Perú.",
+  "checker": "gpt-6.1-terra"
 }

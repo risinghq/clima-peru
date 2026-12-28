@@ -45,7 +45,7 @@
   "findings": [
     {
       "message": "La superficie de la laguna Palcacocha creció más de ocho veces entre 1986 y 2011, aumentando el riesgo para las poblaciones aguas abajo.",
-      "explanation": "Se compararon imágenes satelitales de la laguna entre 1984 y 2022. Más agua en la laguna aumenta la amenaza para las poblaciones aguas abajo.",
+      "explanation": "Calcularon la superficie de la laguna y del glaciar con imágenes Landsat, y las compararon con datos meteorológicos de tres estaciones entre 1984 y 2022. El cambio de la laguna se relacionó fuertemente con el aumento de la temperatura media mundial. También se relacionó con el retroceso glaciar y, durante un episodio intenso de El Niño, con más lluvias.",
       "quote": "Los resultados muestran un claro incremento en el área superficial de la laguna Palcacocha, que dentro del periodo de análisis alcanzó a multiplicarse en más de 8 veces el área que tenía entre su menor registro en 1986 (6.03 hectáreas) y el año en el que tuvo su mayor extensión en 2011 (51.2 hectáreas), lo que implica un aumento significativo del volumen de agua que contiene y el riesgo de provocar un GLOF que afecte a las poblaciones asentadas aguas abajo.",
       "figure": {
         "value": "8 veces",
@@ -116,5 +116,6 @@
       "interest": 3
     }
   ],
-  "limits": "El área superficial de la laguna por sí sola no permite predecir un desborde: también importan su profundidad, el nivel del agua y la estabilidad del dique. El estudio no contó con temperaturas medidas por estaciones ubicadas sobre los 4 000 metros en la Cordillera Blanca."
+  "limits": "El área superficial de la laguna por sí sola no permite predecir un desborde: también importan su profundidad, el nivel del agua y la estabilidad del dique. El estudio no contó con temperaturas medidas por estaciones ubicadas sobre los 4 000 metros en la Cordillera Blanca.",
+  "checker": "gpt-6.1-terra"
 }

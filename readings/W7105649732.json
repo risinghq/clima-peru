@@ -36,7 +36,7 @@
   "findings": [
     {
       "message": "Los oleajes muy fuertes en la costa peruana coincidieron con una corriente de aire en altura más rápida y concentrada sobre el Pacífico sur.",
-      "explanation": "Compararon los días de oleaje muy fuerte con el comportamiento habitual de esa corriente. En esos días, fue más intensa y tuvo cambios de velocidad más bruscos, una señal asociada a oleajes peligrosos.",
+      "explanation": "Compararon la corriente en los días previos a los oleajes muy fuertes con su comportamiento habitual. En esos días, fue más intensa y la velocidad del viento cambió más bruscamente entre lugares alrededor de su centro, una señal asociada a oleajes peligrosos.",
       "quote": "In terms of magnitude, the median intensity of the PFJ increased by +7.88 m/s during extreme events compared to the climatology, indicating a substantially stronger jet under such conditions. Similarly, sharpness increased by +7.68 m/s, suggesting a significantly more abrupt horizontal wind gradient around the jet core.",
       "figure": {
         "value": "7,88 m/s",
@@ -79,5 +79,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis solo incluyó cinco oleajes muy fuertes, por lo que no permite establecer una señal única para todos los casos. Los autores piden estudiar más eventos para mejorar las alertas."
+  "limits": "El análisis solo incluyó cinco oleajes muy fuertes, por lo que no permite establecer una señal única para todos los casos. Los autores piden estudiar más eventos para mejorar las alertas.",
+  "checker": "gpt-6.1-terra"
 }

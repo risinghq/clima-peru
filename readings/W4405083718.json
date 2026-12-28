@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "En La Ronda, una crecida extrema podría inundar un cuarto de kilómetro cuadrado junto al río Rímac.",
-      "explanation": "Para una crecida estimada con un período de retorno de cien años, el área que podría inundarse alcanza 0,25 kilómetros cuadrados.",
+      "explanation": "Analizaron registros de lluvia diaria y simularon distintos caudales para delimitar la zona afectada junto al Rímac. La intensidad y la duración de las lluvias determinan la aparición de las inundaciones.",
       "quote": "The maximum design flows obtained were 31.7 m3/s for T = 10 years, and 61.2 for T = 100 years, and the flooding area is 0.25 km2, for a design flow of 61.2 m3/s.",
       "figure": {
         "value": "0,25 km²",
@@ -83,5 +83,6 @@
       "interest": 3
     }
   ],
-  "limits": "El propio artículo advierte que sus resultados no permiten afirmar cuáles serán los impactos de futuros cambios climáticos. El área inundable proviene de una simulación para caudales de diseño, no de una inundación futura observada."
+  "limits": "El propio artículo advierte que sus resultados no permiten afirmar cuáles serán los impactos de futuros cambios climáticos. El área inundable proviene de una simulación para caudales de diseño, no de una inundación futura observada.",
+  "checker": "gpt-6.1-terra"
 }

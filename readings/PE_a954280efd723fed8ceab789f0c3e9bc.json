@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En la cuenca alta del río Virú, el agua disponible guardó relación con la demanda agrícola durante 2018-2019.",
-      "explanation": "Se calcularon los aportes de los tributarios y la escorrentía durante ese año hídrico, y se compararon con la demanda agrícola. Esto señala una relación entre ambos factores en la parte alta de la cuenca.",
+      "explanation": "Se propuso una metodología que considera el agua que corre por la superficie y los aportes de los ríos y quebradas que alimentan al río Virú para determinar los volúmenes de agua durante ese año hídrico. Se comparó el agua disponible con la demanda agrícola. Esto señala una relación entre ambos factores en la parte alta de la cuenca.",
       "quote": "en la cuenca alta se encontró una correlación R2=0.3794, donde p=0.033 mediante análisis ANOVA y el análisis de coeficientes estandarizados y no estandarizados se obtuvo p=0.033, indicando que existe correlación significativa",
       "figure": null,
       "kind": "observado",
@@ -50,5 +50,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis cubre solo el año hídrico 2018-2019. No permite afirmar que la relación se mantenga en otros años ni que una variable cause la otra."
+  "limits": "El análisis cubre solo el año hídrico 2018-2019. No permite afirmar que la relación se mantenga en otros años ni que una variable cause la otra.",
+  "checker": "gpt-6.1-terra"
 }

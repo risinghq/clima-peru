@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En Santa Anita, la ciudad llegó a estar 8,8 °C más caliente que el campo al final de la mañana.",
-      "explanation": "Compararon temperaturas horarias urbanas y rurales entre 2018 y 2020. Esto señala un fuerte golpe de calor diurno en Lima Este.",
+      "explanation": "Compararon temperaturas horarias urbanas y rurales entre 2018 y 2020. Esto señala una fuerte diferencia de temperatura diurna en Lima Este.",
       "quote": "El evento de ICU más resaltante ocurrió el 17 de diciembre de 2019, a las 11:00 horas, siendo el espacio urbano de Santa Anita más caliente (ICU= 8.8 °C) que el espacio rural de Ñaña en Lima Este",
       "figure": {
         "value": "8,8 °C",
@@ -78,5 +78,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las estaciones cubrieron solo seis distritos urbanos y dos zonas rurales, por lo que los resultados no representan por igual toda la provincia. La tendencia histórica se estimó con datos interpolados y debe tomarse como una aproximación."
+  "limits": "Las estaciones cubrieron solo seis distritos urbanos y dos zonas rurales, por lo que los resultados no representan por igual toda la provincia. La tendencia histórica se estimó con datos interpolados y debe tomarse como una aproximación.",
+  "checker": "gpt-6.1-terra"
 }

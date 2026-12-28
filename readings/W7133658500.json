@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En Lima, los paneles que siguen al sol podrían generar 43 % más electricidad al año que los paneles fijos.",
-      "explanation": "Se compararon hora por hora dos sistemas residenciales usando datos reales del clima y la demanda de Lima. Esto indica una mayor producción eléctrica, aunque se trata de una simulación.",
+      "explanation": "Se compararon hora por hora dos sistemas residenciales usando datos reales del clima y perfiles de demanda eléctrica. Esto indica una mayor producción eléctrica, aunque se trata de una simulación.",
       "quote": "The results show that the incorporation of solar tracking increased annual production by 43% compared to the fixed system (10,349 vs. 7,220 kWh/year), improving the LCOE to 0.076 USD/kWh.",
       "figure": {
         "value": "43 %",
@@ -71,5 +71,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis corresponde a un kit residencial comercial de 5,67 kilovatios instalado en Lima. Sus resultados no necesariamente se aplican a otras ciudades, tamaños de sistema o tarifas."
+  "limits": "El análisis corresponde a un kit residencial comercial de 5,67 kilovatios instalado en Lima. Sus resultados no necesariamente se aplican a otras ciudades, tamaños de sistema o tarifas.",
+  "checker": "gpt-6.1-terra"
 }

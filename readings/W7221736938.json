@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "La calefacción solar rediseñada podría mantener entre 17 y 18 grados en dos habitaciones altoandinas de 10 metros cuadrados entre las 10 de la noche y medianoche.",
-      "explanation": "El modelo calculó la temperatura nocturna de dos habitaciones de 10 metros cuadrados y el colector se ensayó en Lima. El diseño podría dar noches más templadas en viviendas altoandinas, aunque falta comprobarlo allí.",
+      "explanation": "El cálculo térmico se contrastó con ensayos del colector fabricado en Lima. Las temperaturas medidas y calculadas difirieron en promedio 6 °C, y la instalación de tres colectores costaría S/ 6 178,20.",
       "quote": "El modelo térmico del nuevo colector solar de aire de paso doble permitió mantener teóricamente la temperatura interior entre 17 °C y 18 °C desde las 22:00 horas hasta la media noche y por encima de 15 °C desde las 20:30 horas hasta las 2:00 horas.",
       "figure": {
         "value": "17–18 °C",
@@ -64,5 +64,6 @@
       "interest": 3
     }
   ],
-  "limits": "La temperatura interior fue calculada teóricamente; los ensayos se hicieron en Lima y tuvieron un error promedio de 6 °C. El texto no demuestra que el sistema mantenga esas temperaturas en viviendas altoandinas."
+  "limits": "La temperatura interior fue calculada teóricamente; los ensayos se hicieron en Lima y tuvieron un error promedio de 6 °C. El texto no demuestra que el sistema mantenga esas temperaturas en viviendas altoandinas.",
+  "checker": "gpt-6.1-terra"
 }

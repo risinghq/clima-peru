@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "Una avenida extrema dejaría 2,63 metros cúbicos por segundo en el aliviadero de Apu Sullcan, Cusco.",
-      "explanation": "El cálculo estimó 11,1 metros cúbicos por segundo de avenida y 2,63 después de pasar por la presa. Ese caudal fue usado para revisar el funcionamiento del aliviadero.",
+      "explanation": "Procesaron lluvias de 10 estaciones y calcularon la avenida con un modelo hidrológico; después simularon el aliviadero con un modelo tridimensional de volúmenes finitos. La presa redujo el caudal antes de usarlo para revisar el funcionamiento de la estructura.",
       "quote": "obteniendo un caudal pico de 11.1 m3/s y tras su tránsito en la presa el caudal se reduce a 2.63 m3/s, este caudal será usado en la simulación del aliviadero.",
       "figure": {
         "value": "2,63 m³/s",
@@ -65,5 +65,6 @@
       "interest": 3
     }
   ],
-  "limits": "El trabajo evalúa una avenida de diseño con periodo de retorno de 1 000 años, no todas las inundaciones posibles. El texto no informa una validación del modelo con mediciones de campo o un modelo físico."
+  "limits": "El trabajo evalúa una avenida de diseño con periodo de retorno de 1 000 años, no todas las inundaciones posibles. El texto no informa una validación del modelo con mediciones de campo o un modelo físico.",
+  "checker": "gpt-6.1-terra"
 }

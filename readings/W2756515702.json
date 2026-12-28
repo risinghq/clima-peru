@@ -45,7 +45,7 @@
   "findings": [
     {
       "message": "En Allin Capac y Chichi Capac, bajó la proporción de hielo glaciar situada por debajo de los 5 000 metros.",
-      "explanation": "En 1975, el 35 % del área glaciar estaba por debajo de los 5 000 metros; en 2015, esa proporción bajó al 9 %.",
+      "explanation": "Compararon imágenes Landsat de 1975, 1985, 1995, 2005 y 2015 para calcular el área glaciar con dos métodos de clasificación de nieve. El retroceso fue más fuerte en las tres últimas décadas del siglo veinte y se desaceleró durante las dos primeras del siglo veintiuno.",
       "quote": "En 1975 el 35% de la cobertura glaciar se encontraba debajo de la cota 5000 m.s.n.m., para el año 2015 solo representa el 9% del total de área glaciar.",
       "figure": {
         "value": "35 %",
@@ -68,5 +68,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las imágenes permiten medir cambios en la superficie glaciar, pero no calculan directamente cuánta agua almacenan los glaciares. La relación con la temperatura, las lluvias y El Niño no demuestra por sí sola que una sola causa explique todo el retroceso."
+  "limits": "Las imágenes permiten medir cambios en la superficie glaciar, pero no calculan directamente cuánta agua almacenan los glaciares. La relación con la temperatura, las lluvias y El Niño no demuestra por sí sola que una sola causa explique todo el retroceso.",
+  "checker": "gpt-6.1-terra"
 }

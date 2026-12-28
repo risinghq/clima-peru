@@ -63,7 +63,7 @@
   "findings": [
     {
       "message": "En la Amazonía occidental, que incluye parte del Perú, la lluvia se relacionó con casi el 80 % de la variación anual de los incendios.",
-      "explanation": "Compararon lluvias e incendios detectados por satélite entre 2000 y 2009. La falta de lluvia fue el principal factor de los cambios anuales en los incendios.",
+      "explanation": "Compararon la lluvia medida en estaciones meteorológicas con los incendios detectados por satélite entre 2000 y 2009, durante julio, agosto y septiembre. La falta de lluvia fue el principal factor de los cambios entre años en los incendios durante esos meses.",
       "quote": "Nearly 80% of JAS fire variance is explained by JAS SPI, indicating that the climate component is the main driver of fire anomalies seasonally in the region, with contributors such as land use and management likely accounting for much of the remaining fraction.",
       "figure": {
         "value": "80 %",
@@ -103,5 +103,6 @@
       "interest": 4
     }
   ],
-  "limits": "El modelo no considera cambios en el uso de la tierra ni factores sociales o económicos que también influyen en los incendios. La relación entre la lluvia y el Atlántico se debilitó entre 1982 y 1999, por lo que no se puede asumir que funcione igual en todos los periodos."
+  "limits": "El modelo no considera cambios en el uso de la tierra ni factores sociales o económicos que también influyen en los incendios. La relación entre la lluvia y el Atlántico se debilitó entre 1982 y 1999, por lo que no se puede asumir que funcione igual en todos los periodos.",
+  "checker": "gpt-6.1-terra"
 }

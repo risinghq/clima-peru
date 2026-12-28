@@ -55,7 +55,7 @@
   "findings": [
     {
       "message": "Hacia 2050, las hidroeléctricas potenciales del Perú podrían producir hasta 11% menos de energía garantizada en años secos.",
-      "explanation": "Se compararon promedios de caudales proyectados para 2036–2065 con los de 1981–2010 bajo tres escenarios de emisiones. Esto implica menos energía garantizada en años secos, aunque el resultado cambia según la zona y el escenario.",
+      "explanation": "Se compararon los promedios de energía garantizada estimados para 2036–2065 con los de 1981–2010 bajo tres escenarios de emisiones. Se proyecta menos energía garantizada en años secos en el conjunto de las hidroeléctricas potenciales, aunque el resultado cambia según la zona y el escenario.",
       "quote": "On the other hand, for potential RoR, their historical theoretical capacity of 29.1 GW decreases by −2.2 to −7.2%, while the energy production of 484.5 TWh/year changes by −1.1 to 2.9% and the firm energy of 172.7 TWh/year by −11.4 to −4.8%.",
       "figure": {
         "value": "−11,4 %",
@@ -98,5 +98,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los lugares identificados son una primera selección y necesitan verificación en campo. Las proyecciones dependen de los modelos climáticos, los escenarios de emisiones y los datos usados; no prueban cuánto costaría construir cada planta."
+  "limits": "Los lugares identificados son una primera selección y necesitan verificación en campo. Las proyecciones dependen de los modelos climáticos, los escenarios de emisiones y los datos usados; no prueban cuánto costaría construir cada planta.",
+  "checker": "gpt-6.1-terra"
 }

@@ -50,7 +50,7 @@
   "findings": [
     {
       "message": "En los páramos del Perú no se confirmó un aumento del área quemada; la subida aparente se debe en gran parte a cambios en la detección.",
-      "explanation": "Compararon las áreas quemadas año por año y corrigieron el efecto de los años con pocas imágenes disponibles. Para Perú, la aparente subida no permite afirmar que los incendios estén aumentando.",
+      "explanation": "Compararon las áreas quemadas año por año y corrigieron el efecto de los años con pocas imágenes disponibles. Para Perú, la aparente subida no permite afirmar que el área quemada esté aumentando.",
       "quote": "Overall, the omission correction does not structurally change the observed patterns but strengthens the negative trends observed in Colombia and indicates that the (non-significant) positive trends in Peru and Venezuela are largely artifacts due to changing detection probabilities through time.",
       "figure": null,
       "kind": "observado",
@@ -67,5 +67,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los autores advierten que algunos años, sobre todo al inicio de la serie, tienen menos imágenes y probablemente menos incendios detectados. También señalan que el atlas puede subestimar áreas quemadas y no permite analizar con seguridad el tamaño o número de incendios."
+  "limits": "Los autores advierten que algunos años, sobre todo al inicio de la serie, tienen menos imágenes y probablemente menos incendios detectados. También señalan que el atlas puede subestimar áreas quemadas y no permite analizar con seguridad el tamaño o número de incendios.",
+  "checker": "gpt-6.1-terra"
 }

@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En Piura, una chimenea solar podría aportar una potencia equivalente a cerca del 6,5 % de la demanda de una cementera.",
-      "explanation": "La simulación calculó una potencia de 547,845 kilovatios para una cementera cuya demanda es de 8 megavatios. Esto podría reducir parcialmente su dependencia de la red eléctrica.",
+      "explanation": "Se evaluaron las condiciones meteorológicas del distrito 26 de Octubre y se simuló el funcionamiento de la central con un modelo de aire, calor y radiación. La zona fue elegida por su alta irradiación y su clima muy caliente y seco, condiciones que favorecerían su rendimiento.",
       "quote": "Esta investigación demostró que se puede obtener una potencia de 547,845 kW valor que supera al objetivo planteado y que equivale aproximadamente al 6,5% de la demanda total de la cementera.",
       "figure": {
         "value": "547,845 kW",
@@ -71,7 +71,7 @@
     },
     {
       "message": "Con los costos y precios supuestos, la central solar en Piura podría ser rentable durante su vida útil.",
-      "explanation": "La evaluación económica calculó una tasa interna de retorno del 20,92 % anual. La rentabilidad depende de que los supuestos económicos se cumplan.",
+      "explanation": "La evaluación económica comparó el rendimiento esperado con la tasa de descuento y calculó la relación entre beneficios y costos. También estimó un costo de electricidad competitivo frente a los precios vigentes del sistema eléctrico peruano.",
       "quote": "La evaluación económica indica que el proyecto es viable, con un Valor Presente Neto (VPN) DE S/ 23 334 272,70 y una Tasa Interna de Retorno (TIR) del 20,92% anual, superior a la tasa de descuento, además, se tuvo una relación Beneficio-Costo de S/3,37.",
       "figure": {
         "value": "20,92 %",
@@ -93,5 +93,6 @@
       "interest": 2
     }
   ],
-  "limits": "La central no fue construida ni probada en campo; los resultados provienen de simulaciones. La producción futura no incorpora variaciones estacionales ni cambios climáticos de largo plazo."
+  "limits": "La central no fue construida ni probada en campo; los resultados provienen de simulaciones. La producción futura no incorpora variaciones estacionales ni cambios climáticos de largo plazo.",
+  "checker": "gpt-6.1-terra"
 }

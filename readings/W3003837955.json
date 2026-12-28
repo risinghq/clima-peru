@@ -44,7 +44,7 @@
   "findings": [
     {
       "message": "La temporada de lluvias en la cuenca del Mantaro se acortó unos 3 días por década entre 1965 y 2013.",
-      "explanation": "Los autores analizaron lluvias diarias de 19 estaciones durante ese periodo. La temporada pasó de unos 200 a 175 días.",
+      "explanation": "Los autores analizaron lluvias diarias de 19 estaciones, aunque no todas tenían registros durante todo ese periodo. La temporada pasó de unos 200 a 175 días.",
       "quote": "Figure 10a evidences a delay of 3 days/decade in the onset dates of the rainy season. The end dates present a positive trend of 0.3 days/decade, although is no statistically significant (Figure 10b). The duration of the rainy season shows a significant negative trend (~3 days/decade, p < 0.1)",
       "figure": {
         "value": "3 días por década",
@@ -95,5 +95,6 @@
       "interest": 4
     }
   ],
-  "limits": "El análisis no permite atribuir por sí solo el acortamiento al cambio climático ni predecir la fecha exacta de las lluvias cada año. Los datos de radiación usados como apoyo solo dan una aproximación de esas fechas."
+  "limits": "El análisis no permite atribuir por sí solo el acortamiento al cambio climático ni predecir la fecha exacta de las lluvias cada año. Los datos de radiación usados como apoyo solo dan una aproximación de esas fechas.",
+  "checker": "gpt-6.1-terra"
 }

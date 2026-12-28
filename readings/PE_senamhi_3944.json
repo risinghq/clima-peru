@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "El Lago Titicaca alcanzó sus niveles más bajos registrados desde 1981 durante el año hidrológico 2023-2024.",
-      "explanation": "Se revisaron los niveles medidos en la estación Muelle Enafer y se compararon con registros históricos. La falta de agua fue excepcional para el lago y su manejo hídrico.",
+      "explanation": "Se revisaron los niveles medidos en la estación Muelle Enafer y se compararon con registros históricos. La falta de agua fue excepcional para el lago y podría tener implicancias para el manejo del agua.",
       "quote": "El análisis de los niveles observados durante el año hidrológico de interés revela que los niveles alcanzados correspondes a mínimos históricos registrados en la estación desde 1981.",
       "figure": null,
       "kind": "observado",
@@ -98,7 +98,7 @@
     },
     {
       "message": "En la vertiente del Titicaca, la sequía en los ríos se asoció con la falta de lluvia hasta 12 meses antes.",
-      "explanation": "Se compararon los periodos secos de lluvia con los cambios posteriores en los caudales de los ríos. La relación apareció generalmente con un desfase de 0 a 2 meses, aunque en algunos casos llegó a 12 meses.",
+      "explanation": "Compararon un índice de sequía meteorológica, calculado con la lluvia, con otro de sequía hidrológica, basado en los caudales medidos en estaciones de la vertiente y completado con datos simulados y corregidos. En los años hidrológicos 2022 y 2023, la lluvia acumulada quedó por debajo de la mediana histórica.",
       "quote": "La correlación de Spearman entre el índice SPI (sequía meteorológica) y el índice SSI (sequía hidrológica) muestra respuestas hidrológicas rápidas en un rango de 0-2 meses, con casos que se extienden hasta 12 meses.",
       "figure": {
         "value": "0–2 meses",
@@ -121,5 +121,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio identifica asociaciones entre la lluvia, el océano y la sequía, pero no demuestra que un solo fenómeno haya causado todo el déficit. Parte de las series de caudal fue completada con datos simulados."
+  "limits": "El estudio identifica asociaciones entre la lluvia, el océano y la sequía, pero no demuestra que un solo fenómeno haya causado todo el déficit. Parte de las series de caudal fue completada con datos simulados.",
+  "checker": "gpt-6.1-terra"
 }

@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En San Rafael, Huánuco, casi ocho de cada diez hectáreas agrícolas dependen de la lluvia y quedan expuestas a la falta de agua.",
-      "explanation": "El estudio registró que 79,2 % de las tierras agrícolas son de secano. Esto vuelve decisivo el manejo del agua para sostener la producción.",
+      "explanation": "La caracterización usó información censal para comparar las tierras agrícolas con y sin riego en el distrito. También señaló que las lluvias aumentan desde octubre, alcanzan su máximo entre enero y febrero y disminuyen hacia la época seca de junio a agosto, con cambios según la altitud y la exposición del terreno.",
       "quote": "El distrito dispone de 2 967,46 ha agrícolas, de las cuales 20,8 % son de riego y 79,2 % de secano; el resto del territorio agropecuario corresponde mayormente a pastos naturales y montes, lo que condiciona la disponibilidad hídrica y la productividad.",
       "figure": {
         "value": "79,2 %",
@@ -50,7 +50,7 @@
     },
     {
       "message": "En San Rafael, Huánuco, las heladas que ponen en riesgo los cultivos se concentran entre fines de junio y la primera quincena de agosto.",
-      "explanation": "El análisis climático ubicó en ese periodo las heladas agrícolas y halló picos de hasta 27 %. Es la etapa de mayor riesgo para varios cultivos del distrito.",
+      "explanation": "El análisis clasificó las noches según la temperatura mínima y revisó su frecuencia en el calendario agrícola de San Rafael. La exposición puede comprometer la emergencia, floración y formación de frutos o granos de papa, cebada, alverja, quinua, maíz y avena.",
       "quote": "Las heladas agronómicas (Tmin < 5 °C) se concentran de fines de junio a primera quincena de agosto, con picos de 21–27 %, elevando el riesgo para fases sensibles (emergencia, floración, cuajado) de papa, cebada, alverja, quinua, maíz y avena.",
       "figure": {
         "value": "27 %",
@@ -73,5 +73,6 @@
       "interest": 4
     }
   ],
-  "limits": "La encuesta describe lo que percibieron las personas entrevistadas, pero no permite generalizar por sí sola a toda la población ni demostrar las causas de esos cambios."
+  "limits": "La encuesta describe lo que percibieron las personas entrevistadas, pero no permite generalizar por sí sola a toda la población ni demostrar las causas de esos cambios.",
+  "checker": "gpt-6.1-terra"
 }

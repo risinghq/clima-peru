@@ -39,7 +39,7 @@
   "findings": [
     {
       "message": "En la cuenca del Ucayali, llueve más al año en Pachitea y Aguaytía que en las demás subcuencas.",
-      "explanation": "El equipo calculó la lluvia promedio de 1970 a 1999 en diez subcuencas. Esta diferencia importa para repartir mejor el agua y entender dónde se concentra.",
+      "explanation": "Compararon los registros de lluvia de estaciones ubicadas en la cuenca y revisaron su calidad con un método que busca variaciones interanuales parecidas entre los datos. La cantidad de lluvia no se relaciona directamente con la altitud.",
       "quote": "En las subcuencas del Pachitea y Aguaytía hay una mayor precipitación media anual que en las otras subcuencas.",
       "figure": null,
       "kind": "observado",
@@ -57,5 +57,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio solo tuvo mediciones de caudal en Requena, por lo que no permite conocer con igual certeza los caudales de cada subcuenca. La evapotranspiración se estimó usando únicamente la temperatura, y los autores señalan que se necesitan otros métodos."
+  "limits": "El estudio solo tuvo mediciones de caudal en Requena, por lo que no permite conocer con igual certeza los caudales de cada subcuenca. La evapotranspiración se estimó usando únicamente la temperatura, y los autores señalan que se necesitan otros métodos.",
+  "checker": "gpt-6.1-terra"
 }

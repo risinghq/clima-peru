@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En la vertiente peruana del Pacífico, la nueva estimación calcula más lluvia en el norte y algo menos en el extremo sur.",
-      "explanation": "Compararon los promedios anuales de lluvia de ambos productos entre 2014 y 2020 en cinco regiones del Pacífico. Las diferencias importan al estimar agua disponible y posibles crecidas en cada zona.",
+      "explanation": "Compararon los promedios anuales de lluvia de tres conjuntos de datos entre 2014 y 2020 en cinco regiones del Pacífico. Los datos de lluvia sirven para analizar el agua disponible y los riesgos de inundaciones.",
       "quote": "PISCOpd_PacRF son mayores en el Pacífico norte Jequetepeque-Zarummilla y Huarmey-Chicama, y hay una leve similitud para el Pacífico central (Cañete-Fortaleza) y bajo sur (Cháparra-Chincha), mientras que en el Pacífico Sur (Caplina-Ocoña) se observa que PISCOpd_Op supera levemente las intensidades de PISCOpd_PacRF.",
       "figure": null,
       "kind": "observado",
@@ -41,5 +41,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los resultados se basan en el periodo 2014–2020 y no permiten saber si el producto mantendrá el mismo desempeño en otros años. La validación solo cubrió la vertiente del Pacífico, no todo el Perú."
+  "limits": "Los resultados se basan en el periodo 2014–2020 y no permiten saber si el producto mantendrá el mismo desempeño en otros años. La validación solo cubrió la vertiente del Pacífico, no todo el Perú.",
+  "checker": "gpt-6.1-terra"
 }

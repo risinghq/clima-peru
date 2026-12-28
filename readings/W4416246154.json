@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En Imata, una vivienda de adobe con material que almacena calor podría ser 13,83 °C más cálida en promedio durante los días más fríos.",
-      "explanation": "La simulación comparó el modelo final con los días más fríos de 2018 en Imata. Esto indica que el diseño podría mejorar el abrigo dentro de la vivienda.",
+      "explanation": "La simulación evaluó el modelo final durante los días más fríos de 2018 en Imata. Esto indica que el diseño podría mejorar el abrigo dentro de la vivienda.",
       "quote": "Por último, el modelo final evidencia un aumento promedio de las temperaturas interna de la vivienda en los días más fríos del año 2018 en 13.83°C.",
       "figure": {
         "value": "13,83 °C",
@@ -76,5 +76,6 @@
       "interest": 3
     }
   ],
-  "limits": "El resultado proviene de una simulación, no de una vivienda construida y monitoreada. Solo evalúa los días más fríos de 2018, por lo que no permite afirmar el desempeño durante todo el año."
+  "limits": "El resultado proviene de una simulación, no de una vivienda construida y monitoreada. Solo evalúa los días más fríos de 2018, por lo que no permite afirmar el desempeño durante todo el año.",
+  "checker": "gpt-6.1-terra"
 }

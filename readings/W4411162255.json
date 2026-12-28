@@ -108,7 +108,7 @@
     },
     {
       "message": "Una falta de agua de menor intensidad abarcó cerca del 80 % de la Amazonía peruana, según dos estimaciones.",
-      "explanation": "Dos fuentes de datos indicaron que cerca del 80 % del territorio superó el umbral más bajo de falta acumulada de agua. La extensión calculada varió según la fuente utilizada.",
+      "explanation": "Calcularon la falta de agua al comparar la lluvia con la evaporación en tres registros de datos y seis zonas de la Amazonía peruana entre 2000 y 2024. La superficie cambia según la fuente, y la falta más intensa llegó a alrededor de 20 % de la región.",
       "quote": "Using the estimations of the ERA5 and CHIRPS, the lower threshold (MCWD ≥ 30mm) attained around 80% of the area of the region, and the higher threshold (MCWD ≥ 200 mm) reached around 20%.",
       "figure": {
         "value": "80 %",
@@ -133,5 +133,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las fuentes de lluvia dieron resultados distintos sobre la extensión y el año más severo. El indicador no considera cuánta lluvia cayó en los meses previos para recargar el suelo, y el efecto sobre los árboles también depende del tipo de suelo y de la especie."
+  "limits": "Las fuentes de lluvia dieron resultados distintos sobre la extensión y el año más severo. El indicador no considera cuánta lluvia cayó en los meses previos para recargar el suelo, y el efecto sobre los árboles también depende del tipo de suelo y de la especie.",
+  "checker": "gpt-6.1-terra"
 }

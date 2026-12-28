@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En Perú, la vulnerabilidad de los hogares agrícolas fue mayor en los años con fenómenos climáticos extremos.",
-      "explanation": "Al comparar hogares agrícolas entre 2000 y 2018, la vulnerabilidad fue mayor en los años con fenómenos climáticos extremos.",
+      "explanation": "Calcularon un índice de vulnerabilidad con datos de la Encuesta Nacional de Hogares y siguieron su evolución en las regiones del país. Después de los eventos, los hogares recuperaron parte de su bienestar, pero las interrupciones se repitieron.",
       "quote": "The findings reveal an increase in the SCVI measures among Peruvian agricultural households during years where extreme weather events have taken place. This increase was observed across the entire study period (2000–2018).",
       "figure": null,
       "kind": "observado",
@@ -60,7 +60,7 @@
     },
     {
       "message": "En Puno, la vulnerabilidad de los hogares agrícolas aumentó de forma marcada entre 2000 y 2018.",
-      "explanation": "El índice regional pasó de 0.289 a 0.440 en las mediciones comparadas. Puno terminó entre los departamentos con mayor vulnerabilidad del conjunto analizado.",
+      "explanation": "Se compararon los datos de hogares agrícolas de la encuesta nacional entre distintos momentos del periodo, mediante un índice de vulnerabilidad. La región andina presenta los niveles más altos y variables, asociados al aislamiento geográfico, las limitaciones de infraestructura y las desigualdades sociales.",
       "quote": "Puno demonstrated the most significant increase, with the index rising from 0.289 in 2000 to 0.440 in 2018, reaching some of the highest values recorded in the dataset during the final years.",
       "figure": {
         "value": "0,440",
@@ -106,5 +106,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio no permite atribuir los cambios únicamente a El Niño, porque usa comparaciones de encuestas y no un experimento. Sus resultados tampoco representan a todos los hogares rurales, pues solo incluye hogares agrícolas afectados por eventos extremos."
+  "limits": "El estudio no permite atribuir los cambios únicamente a El Niño, porque usa comparaciones de encuestas y no un experimento. Sus resultados tampoco representan a todos los hogares rurales, pues solo incluye hogares agrícolas afectados por eventos extremos.",
+  "checker": "gpt-6.1-terra"
 }

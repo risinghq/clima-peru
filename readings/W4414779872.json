@@ -59,7 +59,7 @@
     },
     {
       "message": "En el Altiplano de Puno, los pronósticos de temperatura tienen menos error cerca del lago Titicaca que en zonas más altas.",
-      "explanation": "Compararon el error de los pronósticos entre estaciones con distintos paisajes y alturas. Las autoridades deben tener presente que una misma alerta no funciona igual en todo el territorio.",
+      "explanation": "Compararon el error de los pronósticos entre estaciones con distintos paisajes y alturas.",
       "quote": "Stations proximate to Lake Titicaca (Puno, Juli, Yunguyo) demonstrate reduced prediction errors (RMSE 1.2-1.4°C) due to the lake’s thermal buffering effect. Conversely, high-elevation stations (Crucero Alto, Cojata) present greater forecasting challenges (RMSE 1.8-2.1°C) attributable to enhanced thermal variability and complex topographic influences (Fig. 5).",
       "figure": {
         "value": "2,1 °C",
@@ -82,7 +82,7 @@
     },
     {
       "message": "En el Altiplano de Puno, los pronósticos pierden precisión cuando la temperatura baja de 15 grados bajo cero.",
-      "explanation": "Los autores revisaron el desempeño del sistema en distintos rangos de temperatura. Esto limita la seguridad de las alertas justo en los episodios de frío más peligroso.",
+      "explanation": "Los autores revisaron el desempeño de los modelos de pronóstico en distintos rangos de temperatura. Esto limita la confiabilidad de las alertas basadas en esos modelos durante los episodios de frío más peligroso.",
       "quote": "Extreme event prediction remains problematic, with all models exhibiting degraded accuracy for temperatures below -15°C.",
       "figure": {
         "value": "−15 °C",
@@ -105,5 +105,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio usa datos satelitales de resolución gruesa, que pueden no captar las diferencias de temperatura entre lugares cercanos. Además, los modelos podrían perder precisión si cambia el clima o si se aplican fuera de Puno."
+  "limits": "El estudio usa datos satelitales de resolución gruesa, que pueden no captar las diferencias de temperatura entre lugares cercanos. Además, los modelos podrían perder precisión si cambia el clima o si se aplican fuera de Puno.",
+  "checker": "gpt-6.1-terra"
 }

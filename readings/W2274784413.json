@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "La Carretera Marginal destruyó 5 millones de hectáreas de bosque amazónico peruano y dejó tierras agrícolas con erosión.",
-      "explanation": "El texto atribuye a la carretera la pérdida de bosque y describe erosión y empobrecimiento del suelo en las tierras ganadas. Esto redujo la capacidad de producir alimentos en la Amazonía peruana.",
+      "explanation": "El texto atribuye a la carretera la pérdida de bosque y describe erosión y empobrecimiento del suelo en las tierras ganadas. También señala que bajó la producción de cultivos alimentarios.",
       "quote": "The jungle road that had been started but never completed, Carretera Marginal, destroyed 5 million hectares of primary forest, and much of the 600,000 hectares of arable land gained by the road suffered from inappropriate farming practices which caused massive erosion and laterization of the soils.",
       "figure": {
         "value": "5 millones de hectáreas",
@@ -44,5 +44,6 @@
       "interest": 5
     }
   ],
-  "limits": "El texto no mide cambios del clima ni demuestra que la destrucción forestal haya causado esos cambios. Tampoco permite atribuir la erosión a una sola práctica agrícola, porque no presenta una comparación detallada."
+  "limits": "El texto no mide cambios del clima ni demuestra que la destrucción forestal haya causado esos cambios. Tampoco permite atribuir la erosión a una sola práctica agrícola, porque no presenta una comparación detallada.",
+  "checker": "gpt-6.1-terra"
 }

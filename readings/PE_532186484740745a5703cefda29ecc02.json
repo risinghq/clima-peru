@@ -39,7 +39,7 @@
   "findings": [
     {
       "message": "En Nueva Requena se perdió el 22 % del bosque entre 2001 y 2019, con una aceleración clara desde 2012.",
-      "explanation": "Compararon imágenes satelitales año por año y registraron 33 726 hectáreas deforestadas. La pérdida de bosque se concentró en los últimos ocho años del periodo.",
+      "explanation": "Compararon imágenes satelitales del distrito con registros de temperatura y lluvia durante todo el periodo analizado. La relación con el clima no fue significativa, posiblemente porque la resistencia del bosque y los vientos amortiguan los cambios.",
       "quote": "Los bosques primarios del distrito de Nueva Requena fueron de 153,277 has, cuyas imágenes satelitales del 2001 al 2019 muestran las áreas deforestadas con 33,726 has, que equivale al 22% del territorio boscoso; las deforestaciones entre los años 2001 al 2011 tuvo un crecimiento promedio de 0.31%, y a partir de los años 2012 al 2019 creció en promedio a 2.33%",
       "figure": {
         "value": "33 726 hectáreas",
@@ -81,5 +81,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las proyecciones suponen que las tendencias continuarán y no son una certeza del futuro. El estudio usó un solo punto para los datos climáticos y, por su diseño correlacional, no demuestra que la deforestación cause por sí sola los cambios del clima."
+  "limits": "Las proyecciones suponen que las tendencias continuarán y no son una certeza del futuro. El estudio usó un solo punto para los datos climáticos y, por su diseño correlacional, no demuestra que la deforestación cause por sí sola los cambios del clima.",
+  "checker": "gpt-6.1-terra"
 }

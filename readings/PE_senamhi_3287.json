@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Santa Rita, Arequipa, hubo vientos fuertes durante parte de un mes de otoño.",
-      "explanation": "En un mes de otoño, los vientos alcanzaron cerca de 10 metros por segundo durante unas 130 horas y 3 metros por segundo durante unas 600 horas.",
+      "explanation": "Lo determinaron con una curva de duración elaborada a partir de los registros de viento de la estación Santa Rita durante un mes de otoño. La intensidad se relaciona en gran parte con las características topográficas de la zona.",
       "quote": "Se observa en el mapa la presencia de vientos cercanos a los 10 m/s con una frecuencia de 130 horas durante el mes.",
       "figure": {
         "value": "10 m/s",
@@ -90,5 +90,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los autores advierten que algunos puntos solo tienen dos o tres años de datos. Recomiendan más estaciones y series históricas para ajustar los resultados."
+  "limits": "Los autores advierten que algunos puntos solo tienen dos o tres años de datos. Recomiendan más estaciones y series históricas para ajustar los resultados.",
+  "checker": "gpt-6.1-terra"
 }

@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "Los seis tanques de la planta de Totora liberan casi 20 toneladas de metano al año en Ayacucho.",
-      "explanation": "Se midió el gas que salía de los seis tanques durante la operación de 2015. La planta aporta una emisión adicional que debe considerarse al gestionar el aire y los residuos.",
+      "explanation": "Se midió el gas que salía por los canales de ventilación de los tanques, con base en la operación de 2015. La planta aporta una emisión adicional que debe considerarse al gestionar el aire y los residuos.",
       "quote": "Las mediciones de generación y emisión de biogás medidas desde la superficie líquida de los canales de ventilación dan un valor promedio de emisión específica de biogás de 10,68 L/m2.h a la presión local de 0,72 atm y la temperatura media de 27,2 °C, con una composición de 70,5 % de metano, que resulta en una emisión total anual observada de 19,55 toneladas de metano",
       "figure": {
         "value": "19,55 toneladas de metano",
@@ -70,5 +70,6 @@
       "interest": 3
     }
   ],
-  "limits": "La producción de energía es una propuesta calculada, no una instalación probada en funcionamiento. Las mediciones de metano corresponden a la operación evaluada en 2015 y no permiten saber cómo cambia la emisión en otros años."
+  "limits": "La producción de energía es una propuesta calculada, no una instalación probada en funcionamiento. Las mediciones de metano corresponden a la operación evaluada en 2015 y no permiten saber cómo cambia la emisión en otros años.",
+  "checker": "gpt-6.1-terra"
 }

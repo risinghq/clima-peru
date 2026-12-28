@@ -55,7 +55,7 @@
   "findings": [
     {
       "message": "En la Universidad Nacional de Juliaca, el transporte causó tres cuartas partes de las emisiones en 2023.",
-      "explanation": "Se contabilizaron las emisiones de sus tres campus durante 2023. La movilidad aparece como el principal frente para reducir la huella climática de la universidad.",
+      "explanation": "Se contabilizaron las emisiones de los tres campus de la Universidad Nacional de Juliaca durante 2023. La movilidad aparece como el principal frente para reducir la huella climática de la universidad.",
       "quote": "The primary source of emissions was transportation, accounting for 75.88% of total emissions, with home-to-university commuting alone representing 73.45%.",
       "figure": {
         "value": "75,88 %",
@@ -78,7 +78,7 @@
     },
     {
       "message": "Los viajes diarios entre casa y la Universidad Nacional de Juliaca concentraron casi tres cuartas partes de sus emisiones.",
-      "explanation": "Los traslados cotidianos entre casa y la universidad representaron el 73,45 % de sus emisiones.",
+      "explanation": "Para calcular las emisiones, midieron en 2023 el consumo de energía, los viajes y las compras de la universidad mediante encuestas y herramientas digitales. El transporte fue la principal fuente, seguido por los bienes y servicios adquiridos y el uso de energía.",
       "quote": "home-to-university commuting alone representing 73.45%.",
       "figure": {
         "value": "73,45 %",
@@ -100,5 +100,6 @@
       "interest": 3
     }
   ],
-  "limits": "La estimación del traslado entre casa y universidad tuvo alta incertidumbre porque se basó en una encuesta respondida por solo 20% de la población. No se pudieron contabilizar las emisiones de los residuos sólidos por falta de datos formales."
+  "limits": "La estimación del traslado entre casa y universidad tuvo alta incertidumbre porque se basó en una encuesta respondida por solo 20% de la población. No se pudieron contabilizar las emisiones de los residuos sólidos por falta de datos formales.",
+  "checker": "gpt-6.1-terra"
 }

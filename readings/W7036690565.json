@@ -75,7 +75,7 @@
   "findings": [
     {
       "message": "En 2022, la región que incluye al Perú registró una temperatura media 0,23 °C más alta que su promedio reciente.",
-      "explanation": "Se comparó la temperatura media de 2022 con el promedio de 1991–2020 en América del Sur central.",
+      "explanation": "La cifra se obtuvo al comparar la temperatura media anual de la región con su período de referencia. En gran parte del territorio, las temperaturas medias anuales estuvieron cerca del promedio o por encima de él. El sur del Perú tuvo temperaturas inferiores al promedio entre marzo y mayo, y algunas de sus zonas tuvieron temperaturas cercanas al promedio o inferiores a él entre junio y agosto.",
       "quote": "The 2022 mean temperature for central South America was 0.23°C above the 1991–2020 average (Fig. 7.13).",
       "figure": {
         "value": "0,23 °C",
@@ -108,5 +108,6 @@
       "interest": 3
     }
   ],
-  "limits": "El texto no desagrega los resultados por departamento peruano ni cuantifica cuánto cambió la lluvia en el sur del Perú. Tampoco permite atribuir esa falta de lluvia a una sola causa."
+  "limits": "El texto no desagrega los resultados por departamento peruano ni cuantifica cuánto cambió la lluvia en el sur del Perú. Tampoco permite atribuir esa falta de lluvia a una sola causa.",
+  "checker": "gpt-6.1-terra"
 }

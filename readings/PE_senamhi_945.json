@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "Una simulación muestra que el río Rímac se desbordaría junto al puente Trujillo con un caudal de 160 m³/s.",
-      "explanation": "El modelo simuló distintos caudales en el puente Trujillo y encontró un desborde con 160 m³/s. La zona afectada está junto al muro de contención de la margen izquierda.",
+      "explanation": "El modelo comparó varios caudales en la zona del puente Trujillo y calculó la velocidad y el nivel del agua. El desborde avanzaría hacia la margen izquierda, junto al muro de contención, con una lámina de alrededor de 0,5 m que se extendería unos 10,0 m.",
       "quote": "Asimismo cabe resaltar que se observa desborde aguas arriba del puente Trujillo hacia la margen izquierda del río con el caudal evaluado de 160.0 m3/s. La lámina de desborde esta alrededor de 0.5 m.",
       "figure": {
         "value": "160 m³/s",
@@ -46,7 +46,7 @@
     },
     {
       "message": "Una simulación muestra que el agua del Rímac rebasaría un dique de derivación con caudales mayores de 50 m³/s.",
-      "explanation": "El modelo evaluó caudales entre 30 y 160 m³/s en la entrada del canal. Desde más de 50 m³/s, el agua pasa por encima del dique y el desborde aumenta con el caudal.",
+      "explanation": "El modelo calculó el comportamiento del agua en el tramo del Rímac para distintos caudales y alrededor de los diques. Aguas abajo, el flujo alcanzaría velocidades altas, mientras que aguas arriba el dique de contención frenaría el agua y probablemente favorecería la acumulación de sedimentos cuando estos sean transportados.",
       "quote": "Como se puede apreciar en dichas figuras, caudales mayores que 50 m3/s desbordan por la corona del dique de derivación, magnificándose este efecto a medida que aumenta el caudal evaluado.",
       "figure": {
         "value": "50 m³/s",
@@ -68,5 +68,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio simula caudales estables y no representa una avenida que cambie rápidamente el lecho. La cantidad de sedimentos supone que hay material disponible sin límite aguas arriba."
+  "limits": "El estudio simula caudales estables y no representa una avenida que cambie rápidamente el lecho. La cantidad de sedimentos supone que hay material disponible sin límite aguas arriba.",
+  "checker": "gpt-6.1-terra"
 }

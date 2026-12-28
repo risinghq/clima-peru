@@ -80,7 +80,7 @@
   "findings": [
     {
       "message": "En Ayacucho, la humedad del suelo y el calor de la superficie persisten más que las variaciones mensuales de lluvia.",
-      "explanation": "Compararon datos mensuales de lluvia, humedad del suelo y temperatura superficial entre 2000 y 2025. La sequía puede mantenerse en la superficie aunque la lluvia cambie rápidamente.",
+      "explanation": "Compararon datos mensuales de lluvia, humedad del suelo y temperatura superficial entre febrero de 2000 y noviembre de 2025. La sequía puede mantenerse en la superficie aunque la lluvia cambie rápidamente.",
       "quote": "Monthly precipitation anomalies and SPI-1 showed weak lag-1 dependence (ACF1 = 0.116 and 0.115, respectively), whereas soil moisture and LST retained stronger temporal dependence (ACF1 = 0.385 and 0.654).",
       "figure": {
         "value": "0,654",
@@ -154,5 +154,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los resultados son promedios de toda la zona estudiada, no describen por igual a cada comunidad o parcela de Ayacucho. El indicador integrado sirve para diagnóstico y no demuestra una causa única ni reemplaza un sistema operativo de alerta."
+  "limits": "Los resultados son promedios de toda la zona estudiada, no describen por igual a cada comunidad o parcela de Ayacucho. El indicador integrado sirve para diagnóstico y no demuestra una causa única ni reemplaza un sistema operativo de alerta.",
+  "checker": "gpt-6.1-terra"
 }

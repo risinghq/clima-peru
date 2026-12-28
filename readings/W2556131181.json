@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En la costa norte del Perú, la lluvia podría aumentar entre 0 y 60% durante la segunda mitad del siglo XXI.",
-      "explanation": "Al corregir los sesgos de los modelos, la lluvia proyectada en la costa norte del Perú podría aumentar entre 0 y 60% durante la segunda mitad del siglo XXI.",
+      "explanation": "Propusieron un modelo que relaciona la lluvia mensual observada con la temperatura de la superficie del mar en la costa norte y toma en cuenta una temperatura mínima para que llueva. El calentamiento del mar durante El Niño puede provocar lluvias intensas, pero es probable que los errores de los modelos en la temperatura del mar y la lluvia lleven a sobreestimar los cambios futuros de la precipitación.",
       "quote": "cuando se evitan los sesgos correspondientes, se encuentra que el cambio de precipitación futuro varía en un rango de entre 0 y 60% en los últimos cincuenta años del siglo XXI.",
       "figure": {
         "value": "0–60 %",
@@ -49,5 +49,6 @@
       "interest": 4
     }
   ],
-  "limits": "El texto no precisa cómo cambiará la lluvia año a año ni permite asegurar el mismo aumento en todos los lugares de la costa norte."
+  "limits": "El texto no precisa cómo cambiará la lluvia año a año ni permite asegurar el mismo aumento en todos los lugares de la costa norte.",
+  "checker": "gpt-6.1-terra"
 }

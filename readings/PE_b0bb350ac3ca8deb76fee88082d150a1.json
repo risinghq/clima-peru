@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Pucallpa, la energía del sol se mantuvo alta durante todos los meses de 2016.",
-      "explanation": "Se midió la radiación cada día, de 7 a 17 horas, durante los 12 meses de 2016 en la estación de la Universidad Nacional de Ucayali.",
+      "explanation": "Se midió la radiación de 7 a 17 horas durante los 12 meses de 2016 en la estación de la Universidad Nacional de Ucayali, aunque las tablas muestran días sin registros.",
       "quote": "La Irradiación solar promedio mensual convertido a kilowatios (kW/m2.día), durante el año 2016, fueron los siguientes: enero 6,72; febrero 6,85; marzo 6,83; abril 7,04; mayo 6,80; junio 6,53; julio 6,71; agosto 6,97; setiembre 7,21; octubre 6,74; noviembre 6,61 y diciembre 6,56: el promedio anual es de 6.80.",
       "figure": {
         "value": "6,80 kWh/m² al día",
@@ -45,7 +45,7 @@
     },
     {
       "message": "En Pucallpa, entre las 10 de la mañana y las 2 de la tarde, la radiación ultravioleta fue muy alta y al mediodía llegó a niveles peligrosos.",
-      "explanation": "Se estimó la radiación ultravioleta con los registros solares de la estación meteorológica durante 2016. La exposición directa en esas horas implica un riesgo importante para la piel.",
+      "explanation": "Se estimó la radiación ultravioleta con los registros solares de la estación meteorológica durante 2016. La exposición directa y prolongada en esas horas implica un riesgo importante para la piel.",
       "quote": "Respecto a la radiación ultravioleta con los datos registrados con el Piranometro modelo SP Lite 2, se determinó que a partir de las 10 horas, el índice ultravioleta ya registra índice ultravioleta mayor de 8, que ya es muy alto, este índice continua subiendo obteniendo a las 12 horas índice ultravioleta, que sobrepasan los 13,5 que es extremadamente peligroso.",
       "figure": {
         "value": "13,5",
@@ -66,5 +66,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las mediciones corresponden a una sola estación de Pucallpa y al año 2016; no permiten generalizar a toda Ucayali ni a otros años. El trabajo no evalúa el rendimiento real ni el costo de instalar paneles solares."
+  "limits": "Las mediciones corresponden a una sola estación de Pucallpa y al año 2016; no permiten generalizar a toda Ucayali ni a otros años. El trabajo no evalúa el rendimiento real ni el costo de instalar paneles solares.",
+  "checker": "gpt-6.1-terra"
 }

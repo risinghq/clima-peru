@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "En la cuenca del Mantaro, las lluvias de la temporada húmeda disminuyeron entre 1970 y 2004, sobre todo de enero a marzo.",
-      "explanation": "Se analizaron lluvias de 38 estaciones entre 1970 y 2004. La caída fue mayor en los meses más lluviosos.",
+      "explanation": "Se clasificaron las temporadas de septiembre a abril con datos mensuales de estaciones meteorológicas y un índice de lluvia para medir qué tan extendidas eran las anomalías en la cuenca. Las temporadas secas fueron más frecuentes desde la segunda mitad de los años ochenta y se extendieron por más zonas después de 1986.",
       "quote": "A decreasing trend in total rainfall in the rainy season of 2% per decade was found to be due mainly to the stronger trend during the peak phase (−4%/decade), while the trend was almost zero for the onset phase.",
       "figure": {
         "value": "−4 % por década",
@@ -61,7 +61,7 @@
     },
     {
       "message": "En el Mantaro, la temperatura de la superficie del Pacífico y el Atlántico no mostró relación con las lluvias de septiembre a diciembre.",
-      "explanation": "Se compararon las lluvias de esa etapa con las temperaturas de la superficie del Pacífico y del Atlántico. Para agricultores y autoridades, esa parte de la temporada conserva una incertidumbre importante.",
+      "explanation": "Se compararon las lluvias de septiembre a diciembre con las temperaturas de la superficie del Pacífico y del Atlántico. Para agricultores y autoridades, esa parte de la temporada conserva una incertidumbre importante.",
       "quote": "Furthermore, there is a lack of correlation between the rain in this phase and SST anywhere in the Pacific or the Atlantic oceans, suggesting a lack of predictability",
       "figure": null,
       "kind": "observado",
@@ -80,5 +80,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio identifica tendencias y asociaciones, pero no demuestra que el calentamiento del océano cause por sí solo la falta o el aumento de lluvia. Sus resultados se basan en la cuenca del Mantaro y no permiten extrapolar directamente a todo el Perú."
+  "limits": "El estudio identifica tendencias y asociaciones, pero no demuestra que el calentamiento del océano cause por sí solo la falta o el aumento de lluvia. Sus resultados se basan en la cuenca del Mantaro y no permiten extrapolar directamente a todo el Perú.",
+  "checker": "gpt-6.1-terra"
 }

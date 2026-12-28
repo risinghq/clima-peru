@@ -79,7 +79,7 @@
   "findings": [
     {
       "message": "En Jaén y San Ignacio, la lluvia estuvo muy ligada a la cosecha de cacao en 2021 y 2022.",
-      "explanation": "Se compararon los registros de lluvia con los rendimientos históricos del cacao. En esos dos años, el rendimiento superó las 0,94 toneladas por hectárea.",
+      "explanation": "Se combinaron registros climáticos y de rendimiento para calcular un índice de anomalías estandarizado. La asociación entre la lluvia y la producción fue especialmente marcada en 2021 y 2022.",
       "quote": "The application of climatic and cocoa yield data allowed the calculation of the standardized anomaly index, which showed a remarkable impact of rainfall on cocoa yield, especially in 2021 and 2022, when it reached values above 0.94 MT/ha.",
       "figure": {
         "value": "0,94 toneladas por hectárea",
@@ -101,5 +101,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no permite afirmar que la lluvia por sí sola causó los cambios en el rendimiento. La diversidad de especies se evaluó en solo 15 parcelas, por lo que no necesariamente representa toda la zona."
+  "limits": "El estudio no permite afirmar que la lluvia por sí sola causó los cambios en el rendimiento. La diversidad de especies se evaluó en solo 15 parcelas, por lo que no necesariamente representa toda la zona.",
+  "checker": "gpt-6.1-terra"
 }

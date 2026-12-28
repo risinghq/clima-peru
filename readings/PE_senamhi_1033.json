@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "Una tormenta dejó una lluvia estimada de más de 120 milímetros en el sur de Ucayali.",
-      "explanation": "El satélite estimó la lluvia del sistema ocurrido el 14 de noviembre de 2003. La zona recibió una descarga intensa, con posibles impactos para poblaciones y actividades locales.",
+      "explanation": "El satélite estimó la lluvia del sistema ocurrido el 14 de noviembre de 2003. La zona recibió una descarga intensa.",
       "quote": "La figura 4, presenta la estimación de precipitación (NASA/TRMM) en la cual es evidente formarse una idea del acumulado de precipitación en la zona de ocurrencia del CCM, donde presenta un núcleo con acumulado máximo mayor a 120 mm, sobre el sur de Ucayali región de máxima formación del CCM;",
       "figure": {
         "value": "120 mm",
@@ -75,5 +75,6 @@
       "interest": 2
     }
   ],
-  "limits": "El estudio analiza un solo caso, ocurrido el 14 de noviembre de 2003, y no permite saber con qué frecuencia se repite. La lluvia fue estimada por satélite porque no había estaciones suficientes para medirla directamente en el lugar."
+  "limits": "El estudio analiza un solo caso, ocurrido el 14 de noviembre de 2003, y no permite saber con qué frecuencia se repite. La lluvia fue estimada por satélite porque no había estaciones suficientes para medirla directamente en el lugar.",
+  "checker": "gpt-6.1-terra"
 }

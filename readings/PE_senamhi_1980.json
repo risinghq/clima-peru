@@ -51,7 +51,7 @@
   "findings": [
     {
       "message": "El glaciar Quisoquipina perdió cerca de 11% de su superficie entre 1990 y 2010.",
-      "explanation": "Compararon imágenes Landsat tomadas en 1990 y 2010 para medir el área del glaciar. La pérdida confirma su retroceso y puede reducir el agua disponible en la zona.",
+      "explanation": "Compararon imágenes Landsat tomadas en 1990 y 2010 para medir el área del glaciar. La pérdida confirma su retroceso.",
       "quote": "Using Landsat 5 images, we could estimate that the area of Quisoquipina glacier has decreased by approximately 11% from 3.66 km2 in 1990 to 3.26 km2 in 2010.",
       "figure": {
         "value": "11 %",
@@ -93,5 +93,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis de radiación corresponde solo a los primeros tres años de mediciones. La comparación no permite atribuir por sí sola la pérdida del glaciar a una causa específica."
+  "limits": "El análisis de radiación corresponde solo a los primeros tres años de mediciones. La comparación no permite atribuir por sí sola la pérdida del glaciar a una causa específica.",
+  "checker": "gpt-6.1-terra"
 }

@@ -35,7 +35,7 @@
   "findings": [
     {
       "message": "En la vertiente del Amazonas, los ríos tuvieron poco caudal entre 49% y 70% del tiempo entre 1981 y 2023.",
-      "explanation": "El estudio calculó los caudales diarios de la vertiente amazónica durante 43 años. Esto indica que la escasez de agua allí es recurrente, pese al gran volumen de sus ríos.",
+      "explanation": "El estudio analizó caudales diarios simulados de la vertiente amazónica durante 43 años, complementados con registros de estaciones de medición. Esto indica que la escasez de agua allí es recurrente, pese al gran volumen de sus ríos.",
       "quote": "Si bien los volúmenes absolutos de agua son de orden de magnitud mayores que en otras vertientes, el hecho de que los caudales permanezcan por debajo del umbral normal entre el 49% y 70% del tiempo deja en evidencia que la sequía hidrológica no es un evento esporádico, sino una condición recurrente y estructural del sistema.",
       "figure": {
         "value": "49–70 %",
@@ -103,7 +103,7 @@
     },
     {
       "message": "En la vertiente del Amazonas, ocho estaciones registraron un aumento significativo del caudal entre 1981 y 2023.",
-      "explanation": "El estudio comparó las tendencias de los caudales medidos y simulados en las estaciones amazónicas. El cambio fue extendido en varios puntos de la cuenca, aunque el estudio no demuestra su causa.",
+      "explanation": "El estudio analizó las tendencias de los caudales en las estaciones amazónicas. El cambio se observó en varios puntos de la cuenca, aunque el estudio no demuestra su causa.",
       "quote": "En la Vertiente del Amazonas, donde se identifica una clara señal de cambio. Ocho estaciones, incluyendo a Borja, Tamshiyacu, Tabatinga y Pucallpa, exhiben tendencias crecientes significativas.",
       "figure": null,
       "kind": "observado",
@@ -122,5 +122,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los caudales fueron simulados y la incertidumbre aumenta donde el producto funciona peor. Algunos eventos no pudieron validarse por falta de registros observados."
+  "limits": "Los caudales fueron simulados y la incertidumbre aumenta donde el producto funciona peor. Algunos eventos no pudieron validarse por falta de registros observados.",
+  "checker": "gpt-6.1-terra"
 }

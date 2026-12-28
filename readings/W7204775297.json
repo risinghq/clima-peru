@@ -103,7 +103,7 @@
   "findings": [
     {
       "message": "En el corredor del Marañón, la diversidad de árboles aumenta desde la costa hasta los Andes y alcanza su máximo con 1299 mm de lluvia anual.",
-      "explanation": "Se compararon bosques del corredor del Marañón, muestreados entre 2016 y 2020, a lo largo de un gradiente de lluvias. Ese umbral marca dónde la variedad de árboles llega a su punto máximo.",
+      "explanation": "Se analizaron datos florísticos del Inventario Nacional Forestal en bosques del corredor del Marañón, comparando la riqueza, la composición y el predominio de los árboles con factores del clima y del suelo. En la Amazonía, la lluvia deja de explicar las diferencias de diversidad y otros factores probablemente pasan a influir en la estructura de las comunidades.",
       "quote": "Alpha diversity increased from the coastal drylands to the Andes, peaking at a 1299 mm annual precipitation threshold.",
       "figure": {
         "value": "1299 mm",
@@ -125,7 +125,7 @@
     },
     {
       "message": "En el corredor del Marañón, las especies de árboles cambian gradualmente, con diferencias marcadas alrededor de 1265 mm de lluvia anual.",
-      "explanation": "El análisis comparó qué especies de árboles forman los bosques desde las tierras secas hasta la Amazonía. La diferencia regional más marcada apareció cerca de ese nivel de lluvia.",
+      "explanation": "Analizaron árboles de bosques del corredor del Marañón, entre las tierras secas y la Amazonía, con datos del inventario forestal nacional recogidos entre 2016 y 2020. En las zonas secas predominan especies adaptadas al estrés, mientras que en la Amazonía son más comunes especies extendidas y menos dominantes.",
       "quote": "Species composition shifted gradually, exhibiting sharp regional differences at 1265 mm.",
       "figure": {
         "value": "1265 mm",
@@ -149,5 +149,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no identifica qué otros factores controlan la diversidad amazónica después del umbral de lluvia. Tampoco permite predecir exactamente cómo cambiarán estos bosques en el futuro."
+  "limits": "El estudio no identifica qué otros factores controlan la diversidad amazónica después del umbral de lluvia. Tampoco permite predecir exactamente cómo cambiarán estos bosques en el futuro.",
+  "checker": "gpt-6.1-terra"
 }

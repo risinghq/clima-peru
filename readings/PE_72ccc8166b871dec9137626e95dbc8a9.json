@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En el Perú hubo pocas lluvias durante junio, julio y agosto de 2014.",
-      "explanation": "Se compararon mapas mensuales y registros de 12 estaciones con datos satelitales y simulaciones. Esto identifica un periodo seco durante ese año, pero no su impacto en cultivos o poblaciones.",
+      "explanation": "Se analizaron mapas mensuales de lluvia obtenidos con datos satelitales y simulaciones, y se compararon los registros de 12 estaciones con ambos. Esto identifica un periodo seco durante ese año, pero no su impacto en cultivos o poblaciones.",
       "quote": "Por otro lado, se puede notar que hay escasa precipitación para los meses de Junio, Julio y Agosto.",
       "figure": null,
       "kind": "observado",
@@ -41,5 +41,6 @@
       "interest": 2
     }
   ],
-  "limits": "El análisis corresponde solo a 2014 y a 12 estaciones, por lo que no permite afirmar que este periodo seco se repita todos los años. Tampoco cuantifica sus efectos en la población o la agricultura."
+  "limits": "El análisis corresponde solo a 2014 y a 12 estaciones, por lo que no permite afirmar que este periodo seco se repita todos los años. Tampoco cuantifica sus efectos en la población o la agricultura.",
+  "checker": "gpt-6.1-terra"
 }

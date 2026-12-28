@@ -50,7 +50,7 @@
     },
     {
       "message": "En la zona de amortiguamiento del Parque Nacional Tingo María, la superficie cubierta por bosque disminuyó entre 2017 y 2023.",
-      "explanation": "Compararon la superficie boscosa de la zona en 2017 y 2023 mediante imágenes de satélite. La proporción cubierta por bosque bajó de 76,66 % a 64,46 %.",
+      "explanation": "Usaron imágenes Sentinel-2 clasificadas con un algoritmo de bosque aleatorio para comparar la cobertura de la zona en distintos años. La pérdida se relaciona con la presión de poblaciones cercanas que practican agricultura itinerante y convierten el bosque en tierras de cultivo.",
       "quote": "en el 2017 cubrían 76,66% del área total de la ZA, y en el 2023 se redujo al 64,46% (Tabla 4).",
       "figure": {
         "value": "64,46 %",
@@ -73,7 +73,7 @@
     },
     {
       "message": "En Tingo María, el bosque del parque está menos dividido en partes separadas que el de su zona de amortiguamiento.",
-      "explanation": "Compararon la continuidad y separación de los parches de bosque en el parque y su zona de amortiguamiento en 2017 y 2023. El bosque fuera del parque estaba más dividido.",
+      "explanation": "Usaron imágenes Sentinel-2 clasificadas con un algoritmo de bosque aleatorio y compararon mapas de 2017, 2019, 2021 y 2023. En la zona de amortiguamiento, la deforestación para ampliar la frontera agrícola impulsó cambios más intensos.",
       "quote": "Las métricas del paisaje utilizadas sugieren que los bosques del PNTM se encuentran moderadamente fragmentados y los bosques de la ZA se encuentran fuertemente fragmentados",
       "figure": null,
       "kind": "observado",
@@ -92,5 +92,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis compara solo cuatro años y una imagen por año, por lo que no describe los cambios ocurridos entre esas fechas. Los autores señalan que aún falta relacionar la deforestación con infraestructura, factores naturales y condiciones sociales."
+  "limits": "El análisis compara solo cuatro años y una imagen por año, por lo que no describe los cambios ocurridos entre esas fechas. Los autores señalan que aún falta relacionar la deforestación con infraestructura, factores naturales y condiciones sociales.",
+  "checker": "gpt-6.1-terra"
 }

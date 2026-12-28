@@ -63,7 +63,7 @@
   "findings": [
     {
       "message": "Perú cuenta con una base diaria de pérdida potencial de agua por evaporación y plantas, de 1 km, entre 1981 y 2016.",
-      "explanation": "Se reunieron temperatura, sol, humedad y viento de estaciones de todo el país para estimar la pérdida potencial de agua por evaporación y a través de las plantas. La información permite analizar con más detalle cómo cambia la demanda de agua en cultivos y cuencas.",
+      "explanation": "Se usaron datos de temperatura, sol, humedad y viento de estaciones meteorológicas, junto con datos de satélite y otras bases, para estimar la pérdida potencial de agua por evaporación y a través de las plantas. La información permite analizar con más detalle cómo cambia la demanda de agua en cultivos y cuencas.",
       "quote": "Considering these limitations, the product PISCOeo_pm is a gridded database at a resolution of 1 km built from a process of preliminary elaboration of gridded meteorological subvariables necessary to apply the FPM formula at a daily rate during 1981–2016.",
       "figure": {
         "value": "1 km",
@@ -103,5 +103,6 @@
       "interest": 4
     }
   ],
-  "limits": "La base estima evaporación de referencia, no la evaporación real de cada cultivo. Los autores recomiendan contrastar cualquier análisis de tendencias con datos de estaciones meteorológicas."
+  "limits": "La base estima evaporación de referencia, no la evaporación real de cada cultivo. Los autores recomiendan contrastar cualquier análisis de tendencias con datos de estaciones meteorológicas.",
+  "checker": "gpt-6.1-terra"
 }

@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "Si el clima sigue la proyección, el río Lurín podría perder hasta 44 % de su agua anual en sus zonas altas.",
-      "explanation": "El estudio simuló la disponibilidad de agua hacia 2030 en las subcuencas del Lurín. Esto señala una presión fuerte sobre el abastecimiento y los usos del agua en esas zonas.",
+      "explanation": "Se hicieron simulaciones del agua disponible para 2016-2045, usando escenarios climáticos procesados a escala de la cuenca del Lurín. La mayor afectación se concentraría en Chamagna, Medio Alto Lurín, Alto Lurín y Canchahuara.",
       "quote": "las subuencas de mayor afectación por déficit hídrico serán Chamagna, Medio Alto Lurín, Alto Lurín y Canchahuara, donde se presentaría la disminución del caudal promedio anual en 44.0%, 42.0%, 40% y 26.0%, respectivamente.",
       "figure": {
         "value": "44 %",
@@ -46,7 +46,7 @@
     },
     {
       "message": "En el Rímac, los picos de las crecidas podrían bajar hasta 36 %, mientras el caudal en época seca subiría hasta 38 %.",
-      "explanation": "El estudio comparó el ciclo anual de los caudales proyectados con el de referencia en la cuenca del Rímac. Habría menos agua en las crecidas y más durante la época seca, con cambios en la gestión del recurso.",
+      "explanation": "El estudio comparó el ciclo anual de los caudales proyectados con el de referencia en la cuenca del Rímac. Los picos de las crecidas podrían ser menores y habría más agua durante la época seca. El estudio recomienda usar las proyecciones para planificar la gestión del agua.",
       "quote": "se observa en las proyecciones hidrológicas una reducción de los picos de los caudales de avenidas de hasta 36%, mientras que los caudales de estiaje podría alcanzar un incremento máximo de hasta 38.0%",
       "figure": {
         "value": "36 %",
@@ -69,7 +69,7 @@
     },
     {
       "message": "En el Chillón, el agua anual podría aumentar, pero el Alto Chillón podría perder 13 % de su caudal promedio.",
-      "explanation": "El estudio simuló la oferta de agua por subcuenca hasta 2045 y encontró resultados opuestos dentro del Chillón. El aumento total de la cuenca no evitaría problemas locales de escasez.",
+      "explanation": "El estudio simuló la oferta de agua por subcuenca hasta 2045 y encontró resultados opuestos dentro del Chillón. El aumento total de la cuenca no evitaría una reducción de la disponibilidad de agua en algunas zonas.",
       "quote": "las subuencas que experimentarán mayor déficit hídrico serán Alto Chillón y Medio bajo Chillón, con la disminución del caudal promedio anual en 13% y 1.0%, respectivamente; por otro lado las subcuencas de Quisquichaca y Medio Alto Chillón presentarán los mayores incrementos en el caudal promedio anual con 15.0% y 2.0%, respectivamente.",
       "figure": {
         "value": "13 %",
@@ -114,5 +114,6 @@
       "interest": 4
     }
   ],
-  "limits": "Son proyecciones basadas en modelos y escenarios de emisiones, no mediciones del futuro. El estudio señala que falta comparar la oferta proyectada con la demanda futura de agua."
+  "limits": "Son proyecciones basadas en modelos y escenarios de emisiones, no mediciones del futuro. El estudio señala que falta comparar la oferta proyectada con la demanda futura de agua.",
+  "checker": "gpt-6.1-terra"
 }

@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "Hacia 2050, Rioja podría recibir hasta 14 % menos lluvia al año, sobre todo en su zona suroeste.",
-      "explanation": "Se proyectó la lluvia para 2036–2065 y se comparó con 1981–2010. La reducción podría afectar la disponibilidad de agua en esa zona.",
+      "explanation": "Se analizaron registros diarios de lluvia de estaciones meteorológicas y se compararon las proyecciones de 2036–2065 con el periodo de referencia 1981–2010. Las lluvias disminuirían en verano, otoño y primavera, mientras que en invierno aumentarían en el norte de la provincia.",
       "quote": "Los cambios proyectados en la precipitación anual para el año 2050 (Figura 5.1) indican posibles reducciones de precipitación en un rango de -3 % y -14 %.",
       "figure": {
         "value": "-14 %",
@@ -66,7 +66,7 @@
     },
     {
       "message": "Hacia 2050, la temperatura máxima en invierno podría subir hasta 3,1 °C al sur de Pardo Miguel, Awajún y Nueva Cajamarca.",
-      "explanation": "El modelo proyectó las temperaturas máximas de la provincia para mediados de siglo. El mayor aumento se concentraría en esos distritos durante el invierno.",
+      "explanation": "El modelo proyectó las temperaturas máximas de la provincia para mediados de siglo. El mayor aumento se concentraría al sur de los distritos de Pardo Miguel, Awajún y Nueva Cajamarca durante el invierno.",
       "quote": "Así, los mayores incrementos se esperarían en el invierno, con aumentos de hasta +3.1 °C al sur de los distritos de Pardo Miguel, Awajún y Nuevo Cajamarca.",
       "figure": {
         "value": "+3,1 °C",
@@ -110,7 +110,7 @@
     },
     {
       "message": "En la estación Rioja, la lluvia acumulada en días extremadamente lluviosos aumentó 48 % entre 1964 y 2021.",
-      "explanation": "El estudio calculó la tendencia de la lluvia acumulada en días extremadamente lluviosos con los registros de la estación Rioja.",
+      "explanation": "Se analizaron los registros diarios de lluvia de la estación meteorológica Rioja y se comparó la precipitación de los días más extremos a lo largo de la serie histórica. En ese periodo, la lluvia también aumentó en el conjunto del año, el verano y el otoño.",
       "quote": "Los extremos históricos de precipitación indican que los días extremadamente lluviosos (R99p) han incrementado en +48 % en el periodo 1964-2021.",
       "figure": {
         "value": "+48 %",
@@ -133,5 +133,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las proyecciones corresponden al escenario de altas emisiones SSP585 y al periodo 2036–2065; no describen con certeza lo que ocurrirá. El estudio no calcula directamente los efectos sobre la agricultura, el agua o la salud."
+  "limits": "Las proyecciones corresponden al escenario de altas emisiones SSP585 y al periodo 2036–2065; no describen con certeza lo que ocurrirá. El estudio no calcula directamente los efectos sobre la agricultura, el agua o la salud.",
+  "checker": "gpt-6.1-terra"
 }

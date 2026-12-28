@@ -73,7 +73,7 @@
   "findings": [
     {
       "message": "En febrero y marzo, el mar frente a Paita y Chicama estuvo mucho más caliente de lo normal.",
-      "explanation": "Se midió la temperatura del mar entre diciembre de 2016 y junio de 2017 frente a ambos lugares. El calentamiento fue especialmente fuerte durante el verano de 2017.",
+      "explanation": "Se midió la temperatura del mar entre diciembre de 2016 y junio de 2017 frente a Paita y Chicama. El calentamiento fue especialmente fuerte durante el verano de 2017.",
       "quote": "Sin embargo, las anomalías térmicas máximas se registraron en la ZC frente a Paita (+5,4 °C) en febrero, seguida de la ZO frente a Chicama (+4,5 °C) en marzo.",
       "figure": {
         "value": "+5,4 °C",
@@ -97,7 +97,7 @@
     },
     {
       "message": "En febrero y marzo, aguas cálidas del norte llegaron hasta Paita y Chicama y cambiaron las condiciones del mar costero.",
-      "explanation": "La llegada de aguas del norte cambió la temperatura y la salinidad del mar frente a Paita y Chicama.",
+      "explanation": "Compararon mediciones de temperatura y salinidad tomadas entre diciembre de 2016 y junio de 2017 frente a Paita y Chicama con datos satelitales del viento. El debilitamiento del viento del sureste favoreció el avance hacia el sur de esas aguas y una fuerte separación de las capas superficiales.",
       "quote": "La advección de las aguas del norte modificó la estructura termohalina local, registrando ATS hasta Paita dentro de las 20 mn y sobre los 15 m de profundidad, durante febrero y marzo. Mientras las AES alcanzaron Chicama durante febrero y marzo sobre 20 m.",
       "figure": null,
       "kind": "observado",
@@ -118,5 +118,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las observaciones cubren solo Paita y Chicama, hasta 100 millas náuticas y entre diciembre de 2016 y junio de 2017. Las corrientes se calcularon a partir del balance geostrófico, por lo que no son mediciones directas."
+  "limits": "Las observaciones cubren solo Paita y Chicama, hasta 100 millas náuticas y entre diciembre de 2016 y junio de 2017. Las corrientes se calcularon a partir del balance geostrófico, por lo que no son mediciones directas.",
+  "checker": "gpt-6.1-terra"
 }

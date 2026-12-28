@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Madre de Dios, las cuencas reciben en promedio unos 1 600 milímetros de lluvia al año o más, sobre todo de octubre a abril.",
-      "explanation": "Se calcularon lluvias mensuales y anuales para las cuencas entre 1981 y 2015. Esto marca cuándo aumenta la presión sobre ríos, cultivos y caminos.",
+      "explanation": "Se estimó la lluvia media de cada cuenca y su variación mensual entre 1981 y 2015. Las mayores cantidades de lluvia se concentran en el sur de la región y los meses más secos son junio, julio y agosto.",
       "quote": "Las cuencas de la región Madre de Dios, presentan una precipitación promedio multianual por encima de 1600 mm/anual, siendo las cuencas CO, CP, IAL, IAA las menos húmedas",
       "figure": {
         "value": "1 600 mm",
@@ -47,7 +47,7 @@
     },
     {
       "message": "En Madre de Dios, el agua disponible cae entre junio y septiembre, aunque el balance estimado cubre la demanda durante todo el año.",
-      "explanation": "El estudio calculó el agua disponible mes a mes restando la evaporación estimada a la lluvia. La escasez relativa de la estación seca importa para planificar el uso del agua.",
+      "explanation": "El estudio calculó el agua disponible mes a mes restando a la lluvia una estimación del agua que se evapora y que liberan las plantas. La escasez relativa de la estación seca importa para planificar el uso del agua.",
       "quote": "Y, de menor disponibilidad hídrica, se presentan en los meses de Junio, Julio, Agosto y Septiembre. La Tabla 5, presentan la disponibilidad hídrica medio anual en las cuencas de la región Madre de Dios, con valores por encima de 80 mm/mes. Además, se observa que las cuencas satisfacen la demanda hídrica a lo largo de todo el año.",
       "figure": {
         "value": "80 mm/mes",
@@ -94,5 +94,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los resultados son estimaciones hechas con mapas de lluvia y temperatura, no mediciones directas de caudales. La disponibilidad hídrica incluye escurrimiento superficial y recarga subterránea, por lo que no equivale exactamente al agua que puede extraerse."
+  "limits": "Los resultados son estimaciones hechas con mapas de lluvia y temperatura, no mediciones directas de caudales. La disponibilidad hídrica incluye escurrimiento superficial y recarga subterránea, por lo que no equivale exactamente al agua que puede extraerse.",
+  "checker": "gpt-6.1-terra"
 }

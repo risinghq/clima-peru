@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En la estación de Puno, entre las cuencas del Coata y el Ilave, las lluvias extraordinarias alcanzaron hasta 78 milímetros al día.",
-      "explanation": "Se calcularon umbrales de lluvia diaria con datos de estaciones de ambas cuencas. Ese valor es el extremo superior de las lluvias extraordinarias en la estación de Puno y sirve para reconocer lluvias inusualmente intensas.",
+      "explanation": "Se revisaron los registros diarios de lluvia de nueve estaciones ubicadas dentro y alrededor de las cuencas, y se compararon mediante percentiles. La estación de Puno, situada en la zona de intercuenca, tuvo los índices más extremos.",
       "quote": "Las precipitaciones extraordinarias oscilan entre los 35 mm/día a 78 mm/día. La estación de Puno ubicado en la zona de intercuenca presenta los índices más extremos con precipitaciones extraordinarias de hasta 78 mm/día.",
       "figure": {
         "value": "78 mm/día",
@@ -47,7 +47,7 @@
     },
     {
       "message": "En Lampa, estación referencial de la cuenca del Coata, las lluvias superaron los 10 milímetros durante 70 días al año.",
-      "explanation": "Se contaron los días de cada año que superaron los umbrales de lluvia en las estaciones estudiadas. Lampa fue el punto con más días de lluvia intensa, una señal útil para vigilar desbordes y daños.",
+      "explanation": "Se contaron los días de cada año que superaron los umbrales de lluvia en las estaciones estudiadas. Lampa tuvo el mayor máximo de días de lluvia intensa en un año entre las estaciones estudiadas, una señal útil para vigilar desbordes y daños.",
       "quote": "La estación meteorológica de Lampa, referencial a la del río Coata, presenta mayor frecuencia e intensidad de precipitaciones con registros superiores a 20 mm y 10 mm en 28 y 70 días por año",
       "figure": {
         "value": "70 días/año",
@@ -70,5 +70,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio identifica umbrales, pero no analiza si las lluvias o temperaturas cambiaron con el tiempo. Sus resultados dependen de las estaciones disponibles y no representan con igual detalle las zonas altas de la cuenca del Ilave."
+  "limits": "El estudio identifica umbrales, pero no analiza si las lluvias o temperaturas cambiaron con el tiempo. Sus resultados dependen de las estaciones disponibles y no representan con igual detalle las zonas altas de la cuenca del Ilave.",
+  "checker": "gpt-6.1-terra"
 }

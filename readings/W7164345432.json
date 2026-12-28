@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "Las sequías repentinas duran más en el centro y sur de la cuenca del Pacífico peruana.",
-      "explanation": "El análisis de 1981 a 2015 calculó que estas sequías duraron más que las olas de calor, sobre todo en esas zonas. Esto implica una presión más prolongada sobre el agua y las actividades que dependen de ella.",
+      "explanation": "El análisis de 1981 a 2015 calculó que estas sequías duraron más que las olas de calor, sobre todo en esas zonas.",
       "quote": "Flash droughts lasted substantially longer (16–26 days) than heatwaves (3–17 days), indicating sustained moisture deficits once drought conditions are triggered.",
       "figure": {
         "value": "16–26 días",
@@ -78,7 +78,7 @@
     },
     {
       "message": "En el Perú, las olas de calor fueron más severas durante los grandes fenómenos de El Niño de 1982–83 y 1997–98.",
-      "explanation": "Los autores compararon la intensidad anual de las olas de calor entre 1981 y 2015. Los picos coincidieron principalmente con esos dos episodios de El Niño.",
+      "explanation": "Los autores compararon la intensidad máxima de las olas de calor de cada año entre 1981 y 2015. Los picos coincidieron principalmente con esos dos episodios de El Niño.",
       "quote": "In contrast, heatwave severity shows stronger interannual variability, with the highest peaks occurring during major El Niño episodes (particularly in 1982-83, and 1997-98).",
       "figure": null,
       "kind": "observado",
@@ -94,5 +94,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio identifica la coincidencia temporal entre calor y sequía, pero no demuestra dependencia estadística, causalidad ni el papel de la interacción entre suelo y atmósfera."
+  "limits": "El estudio identifica la coincidencia temporal entre calor y sequía, pero no demuestra dependencia estadística, causalidad ni el papel de la interacción entre suelo y atmósfera.",
+  "checker": "gpt-6.1-terra"
 }

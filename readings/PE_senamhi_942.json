@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En las partes altas de Chancay-Huaral, las lluvias son más intensas entre diciembre y mayo.",
-      "explanation": "Se calcularon promedios de lluvia por zonas y estaciones para 1969–2012. Esto marca cuándo y dónde se recarga principalmente el agua de la cuenca.",
+      "explanation": "Se compararon los promedios espaciales de lluvia por temporada y para toda la serie entre 1969 y 2012. La precipitación aumenta con la altura, según las relaciones calculadas para la cuenca.",
       "quote": "las lluvias están concentradas en las partes altas y son más intensas en DEF y MAM.",
       "figure": null,
       "kind": "observado",
@@ -48,7 +48,7 @@
     },
     {
       "message": "En Chancay-Huaral, Vichaycocha, Baños y Carac serían las subcuencas que más agua aportan entre diciembre y abril.",
-      "explanation": "El modelo calculó los caudales mensuales de los principales afluentes de la cuenca. Identificó a esas subcuencas como las mayores aportantes durante la temporada húmeda.",
+      "explanation": "El modelo calculó los caudales mensuales de los principales afluentes de la cuenca. Identificó a las subcuencas Vichaycocha, Baños y Carac como las mayores aportantes durante la temporada húmeda.",
       "quote": "siendo los mayores aportantes para el periodo húmedo (Diciembre – abril) las subcuencas Vichaycocha, Baños y Carac, con regímenes que varían de 4 – 10 m3/s",
       "figure": {
         "value": "4–10 m³/s",
@@ -71,5 +71,6 @@
       "interest": 3
     }
   ],
-  "limits": "La escasez de datos sobre reservorios y otras variables hace que los resultados deban usarse como referencia, no como valores exactos. El estudio no permite estimar con precisión el efecto de cada reservorio sobre los caudales."
+  "limits": "La escasez de datos sobre reservorios y otras variables hace que los resultados deban usarse como referencia, no como valores exactos. El estudio no permite estimar con precisión el efecto de cada reservorio sobre los caudales.",
+  "checker": "gpt-6.1-terra"
 }

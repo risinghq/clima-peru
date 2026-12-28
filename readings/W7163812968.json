@@ -103,7 +103,7 @@
     },
     {
       "message": "En Tacna, el calor invernal aparece como la causa más probable de dos fuertes caídas en la cosecha de aceituna.",
-      "explanation": "El análisis apunta al calor del invierno como factor principal de las caídas de 2016 y 2024. En la simulación, reducir el calor de la temporada de crecimiento apenas recuperó la cosecha.",
+      "explanation": "El análisis apunta al calor del invierno como factor principal de las caídas de 2016 y 2024. En la simulación, ajustar la temperatura de la temporada de crecimiento al promedio de los años sin caídas apenas recuperó la cosecha.",
       "quote": "The Tacna data flatly contradict this in the present climate: KDD35 is exactly zero across the record, the heat-side coefficient of the primary model is small and statistically insignificant, and the counterfactual analysis shows that heat restoration alone recovers essentially none of the 2016/2024 collapses.",
       "figure": null,
       "kind": "observado",
@@ -145,5 +145,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis cubre un solo huerto y ocho campañas útiles; sus resultados no se pueden trasladar sin recalibración a otras zonas o variedades. Las proyecciones son estimaciones de sensibilidad: no incluyen cambios de variedades, adaptación ni cambios en la forma de las temperaturas."
+  "limits": "El análisis cubre un solo huerto y ocho campañas útiles; sus resultados no se pueden trasladar sin recalibración a otras zonas o variedades. Las proyecciones son estimaciones de sensibilidad: no incluyen cambios de variedades, adaptación ni cambios en la forma de las temperaturas.",
+  "checker": "gpt-6.1-terra"
 }

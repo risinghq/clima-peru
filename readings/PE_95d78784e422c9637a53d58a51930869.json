@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "La salinidad del mar varía más cerca de Tumbes y Paita que frente al resto de la costa peruana.",
-      "explanation": "Se compararon promedios mensuales de 1960 a 2008 al norte y al sur de 6°S. La variación es mayor en el norte.",
+      "explanation": "Se analizaron datos del Instituto del Mar del Perú tomados entre 1960 y 2008, organizados en cuadrículas y promedios mensuales para tres zonas de la costa. Las aguas tropicales, asociadas con lluvias abundantes, llegan a la costa en el norte, mientras las subtropicales, más afectadas por la evaporación, predominan hacia el sur.",
       "quote": "En toda el área de estudio, el rango de la fluctuación anual de los promedios patrón de la SSM fue de 32,92 a 35,62 ups (± 2,70 ups en el año); con variación mensual de -0,1 a 0,1 ups al sur de 6°S; y de -0,3 a 0,3 ups al norte de 6°S, la mayor variación se da en la zona norte (Tumbes y Paita).",
       "figure": {
         "value": "−0,3 a 0,3 ups",
@@ -66,7 +66,7 @@
     },
     {
       "message": "Las aguas más saladas se acercan a la costa peruana en verano y se encuentran sobre todo al sur de Paita.",
-      "explanation": "Los mapas y promedios mensuales ubicaron esas aguas principalmente al sur de 6°S y compararon su posición entre estaciones. En verano austral llegan más cerca de la costa.",
+      "explanation": "Los mapas y promedios mensuales ubicaron las aguas más saladas principalmente al sur de 6°S y compararon su posición entre estaciones. En verano austral llegan más cerca de la costa.",
       "quote": "Alta salinidad superficial corresponde a las aguas de la región subtropical (alta evaporación), que se presentan principalmente al sur de los 6°S con valores de 35,1 hasta 35,60 ups. Estas aguas tienen mayor aproximación a la costa durante el verano austral.",
       "figure": {
         "value": "35,1 hasta 35,60 ups",
@@ -93,5 +93,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio describe cambios de salinidad hasta 2008, pero no permite predecir cómo será el mar en el futuro. Tampoco demuestra que la salinidad, por sí sola, haya causado cambios en la pesca o en otros recursos."
+  "limits": "El estudio describe cambios de salinidad hasta 2008, pero no permite predecir cómo será el mar en el futuro. Tampoco demuestra que la salinidad, por sí sola, haya causado cambios en la pesca o en otros recursos.",
+  "checker": "gpt-6.1-terra"
 }

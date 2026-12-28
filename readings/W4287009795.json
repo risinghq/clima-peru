@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En Lima Metropolitana, la temperatura media bajó medio grado por década durante las dos últimas décadas observadas.",
-      "explanation": "Se analizaron registros diarios y mensuales de varias estaciones entre 1991 y 2013.",
+      "explanation": "Se analizaron registros diarios de varias estaciones y una serie de temperatura media reconstruida a partir de registros mensuales y datos de otras estaciones.",
       "quote": "A thermal cooling trend was found in ML during the last two decades (1991–2013) at a rate of −0.5 ◦C/decade",
       "figure": {
         "value": "−0,5 °C por década",
@@ -65,7 +65,7 @@
     },
     {
       "message": "Durante El Niño de 1982–1983, casi ocho de cada diez noches de Lima fueron más cálidas de lo habitual.",
-      "explanation": "La proporción de noches cálidas aumentó durante el fenómeno extraordinario de El Niño de 1982–1983.",
+      "explanation": "Contaron, entre 1965 y 2013 en Lima Metropolitana, cuántas noches superaron el umbral de calor definido para cada índice. Estas variaciones tuvieron una relación moderada o fuerte con cambios en la temperatura superficial del mar en la región Niño 1+2.",
       "quote": "ML registers less than 10% of TX90p and TN90p per year, these percentages increased until 74 and 79% of TX90p and TN90p, respectively, during the extraordinary El Nino event of 1982–1983.",
       "figure": {
         "value": "79 %",
@@ -87,5 +87,6 @@
       "interest": 4
     }
   ],
-  "limits": "El análisis se basa en pocas estaciones, y la lluvia extrema se estudió principalmente con una estación. Las asociaciones con el océano no demuestran por sí solas que este cause los cambios observados."
+  "limits": "El análisis se basa en pocas estaciones, y la lluvia extrema se estudió principalmente con una estación. Las asociaciones con el océano no demuestran por sí solas que este cause los cambios observados.",
+  "checker": "gpt-6.1-terra"
 }

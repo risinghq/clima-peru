@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "Tras iniciarse el aislamiento, el sistema eléctrico peruano redujo casi 10 % sus emisiones promedio de gases de efecto invernadero.",
-      "explanation": "Se calcularon las emisiones del sistema eléctrico nacional con el consumo de combustibles de 2019 a 2021 y se compararon antes y después del aislamiento. La caída fue pequeña, pero alcanzó a todo el sistema eléctrico del país.",
+      "explanation": "Se calcularon las emisiones del sistema eléctrico interconectado nacional con el consumo de combustibles de 2019 a 2021 y se compararon antes y después del aislamiento. La caída fue pequeña.",
       "quote": "existe una disminución del 9.62% en la media de la emisión de CO2 equivalente después de iniciado el aislamiento social",
       "figure": {
         "value": "9,62 %",
@@ -42,5 +42,6 @@
       "interest": 3
     }
   ],
-  "limits": "Al ser un estudio no experimental, no permite separar por completo el efecto del aislamiento de otros cambios en el sistema eléctrico. El efecto encontrado fue pequeño."
+  "limits": "Al ser un estudio no experimental, no permite separar por completo el efecto del aislamiento de otros cambios en el sistema eléctrico. El efecto encontrado fue pequeño.",
+  "checker": "gpt-6.1-terra"
 }

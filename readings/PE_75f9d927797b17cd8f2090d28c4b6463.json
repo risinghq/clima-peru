@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En Kayra, Cusco, las lluvias tienden a bajar de febrero a noviembre durante El Niño, pero suben en enero y diciembre.",
-      "explanation": "Se compararon lluvias de la estación Kayra con los registros de El Niño entre 1964 y 2014. Esto marca meses con mayor riesgo de cambios en el agua disponible.",
+      "explanation": "Compararon los registros históricos de lluvia y temperatura de la estación Kayra con el índice de El Niño, durante el periodo analizado. La relación entre el índice y la lluvia fue inversa y estadísticamente significativa.",
       "quote": "En relación al comportamiento de la precipitación este tiende a disminuir de forma general en presencia de El Niño, específicamente de febrero a noviembre y se manifiesta un incremento en enero y diciembre.",
       "figure": null,
       "kind": "observado",
@@ -46,7 +46,7 @@
     },
     {
       "message": "En Kayra, Cusco, la temperatura máxima aumentó con la intensidad de El Niño y alcanzó su valor más alto en octubre.",
-      "explanation": "Se compararon temperaturas de Kayra con la intensidad mensual de El Niño durante 1964–2014. El vínculo fue más marcado para la temperatura máxima, un dato relevante para actividades sensibles al calor.",
+      "explanation": "Se compararon temperaturas de Kayra con la intensidad de El Niño durante 1964–2014. El vínculo fue más marcado para la temperatura máxima.",
       "quote": "en cuanto a la temperatura máxima esta se incrementa conforme aumente la magnitud de El Niño, siendo máxima para octubre.",
       "figure": null,
       "kind": "observado",
@@ -85,5 +85,6 @@
       "interest": 2
     }
   ],
-  "limits": "Es un estudio correlacional y no experimental: no permite afirmar que El Niño cause por sí solo esos cambios. Los datos provienen de la estación Kayra, por lo que no representan necesariamente toda la provincia."
+  "limits": "Es un estudio correlacional y no experimental: no permite afirmar que El Niño cause por sí solo esos cambios. Los datos provienen de la estación Kayra, por lo que no representan necesariamente toda la provincia.",
+  "checker": "gpt-6.1-terra"
 }

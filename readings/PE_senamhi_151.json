@@ -100,7 +100,7 @@
     },
     {
       "message": "En seis de cada diez series de registros de Bolivia y Perú faltan lluvias pequeñas.",
-      "explanation": "Compararon los registros diarios y detectaron que las lluvias débiles no se anotaban o se acumulaban hasta la siguiente lectura. Esto puede cambiar el número de días lluviosos y la duración de las sequías registradas.",
+      "explanation": "Al analizar los registros diarios, detectaron que faltaban lluvias débiles. Una posible causa es que no se midieran y se acumularan hasta la siguiente lectura. Esto puede cambiar el número de días lluviosos y la duración de las sequías registradas.",
       "quote": "A large fraction of about 60–65% of the Bolivian and Peruvian time series is affected by small PRCP gaps.",
       "figure": {
         "value": "60–65 %",
@@ -125,7 +125,7 @@
     },
     {
       "message": "En una estación de Puno faltan mediciones de temperaturas cercanas a cero, lo que puede sesgar los extremos.",
-      "explanation": "En la estación Progreso, revisaron los datos y el termómetro junto con el observador, y encontraron una lectura equivocada bajo cero. El error afecta los cálculos de frío y de temperaturas extremas.",
+      "explanation": "En la estación Progreso, revisaron los datos y el termómetro y hablaron con el observador. Descubrieron que durante muchos años leía el lado incorrecto de la varilla cuando su centro estaba bajo cero. El error afecta los cálculos de frío y de temperaturas extremas.",
       "quote": "In Bolivia and Peru, approximately 10–20% of the station records are affected by missing temperature intervals.",
       "figure": {
         "value": "10–20 %",
@@ -147,5 +147,6 @@
       "interest": 2
     }
   ],
-  "limits": "Los datos peruanos no cubren todo el territorio de Puno, Cusco y Junín. Los casos y porcentajes no permiten estimar la calidad de todas las estaciones del Perú."
+  "limits": "Los datos peruanos no cubren todo el territorio de Puno, Cusco y Junín. Los casos y porcentajes no permiten estimar la calidad de todas las estaciones del Perú.",
+  "checker": "gpt-6.1-terra"
 }

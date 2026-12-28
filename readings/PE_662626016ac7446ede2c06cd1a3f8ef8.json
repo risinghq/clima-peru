@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "Los glaciares de los Andes peruanos perdieron casi la mitad de su superficie entre 1990 y 2020.",
-      "explanation": "Las imágenes satelitales muestran que el área cubierta por glaciares se redujo un 42 % entre 1990 y 2020.",
+      "explanation": "Determinaron la pérdida al clasificar series de imágenes Landsat de los Andes peruanos, usando señales de la superficie y filtros para comparar los mapas en el tiempo. También estudiaron cómo se relacionan los glaciares con las lagunas glaciares y los bofedales, y simularon posibles cambios futuros bajo distintos escenarios climáticos.",
       "quote": "Los GTA reducidos de 2429.38 km2 a 1409.11 km2 entre 1990 y 2020, lo que representa una pérdida del 42% del área total del glaciar.",
       "figure": {
         "value": "42 %",
@@ -45,5 +45,6 @@
       "interest": 5
     }
   ],
-  "limits": "El estudio no calcula cuánta agua se perdió ni demuestra por sí solo que el retroceso se deba a una causa específica."
+  "limits": "El estudio no calcula cuánta agua se perdió ni demuestra por sí solo que el retroceso se deba a una causa específica.",
+  "checker": "gpt-6.1-terra"
 }

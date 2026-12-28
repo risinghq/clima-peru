@@ -112,7 +112,7 @@
   "findings": [
     {
       "message": "En Lima se recuperaron mediciones del tiempo de 1754, entre las más antiguas de América Latina.",
-      "explanation": "Los autores recuperaron observaciones meteorológicas antiguas de Lima. Las más antiguas encontradas datan de 1754.",
+      "explanation": "Revisaron fuentes de 20 países y reunieron registros de temperatura, lluvia y presión atmosférica, junto con sus datos de contexto. La mayoría de las observaciones tiene registro diario, lo que permite seguir cambios del tiempo con más detalle.",
       "quote": "The earliest observations retrieved are from Lima in 1754, and the latest from La Havana in 1905.",
       "figure": {
         "value": "1754",
@@ -133,5 +133,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las observaciones son escasas y no siempre siguieron los mismos métodos. El conjunto no es exhaustivo y conserva las unidades originales de muchas fuentes."
+  "limits": "Las observaciones son escasas y no siempre siguieron los mismos métodos. El conjunto no es exhaustivo y conserva las unidades originales de muchas fuentes.",
+  "checker": "gpt-6.1-terra"
 }

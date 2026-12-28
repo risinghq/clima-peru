@@ -67,7 +67,7 @@
   "findings": [
     {
       "message": "En Manu, el centro propuesto podría generar casi toda la electricidad que necesita con paneles solares, según el diseño.",
-      "explanation": "El diseño calculó que los paneles producirían 15 571,8 kilovatios-hora al año, entre el 100 % y el 116 % de la demanda anual estimada, si el centro se construye y funciona como fue planteado.",
+      "explanation": "La propuesta calculó la producción de los módulos solares y la comparó con el consumo anual previsto para el centro en Manu. Al sustituir electricidad de la red, el sistema reduciría la huella de carbono de su funcionamiento.",
       "quote": "The photovoltaic generation system contributes up to 100–116% of the annual energy requirements, producing approximately 15,571.8 kWh per year through 62 photovoltaic modules.",
       "figure": {
         "value": "15 571,8 kWh/año",
@@ -110,5 +110,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los resultados son estimaciones de un diseño no construido y pueden cambiar cuando el centro opere. El estudio analiza un solo sitio y no permite trasladar directamente sus cifras a otros parques."
+  "limits": "Los resultados son estimaciones de un diseño no construido y pueden cambiar cuando el centro opere. El estudio analiza un solo sitio y no permite trasladar directamente sus cifras a otros parques.",
+  "checker": "gpt-6.1-terra"
 }

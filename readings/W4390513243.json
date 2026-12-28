@@ -35,7 +35,7 @@
   "findings": [
     {
       "message": "El agro peruano podría reunir al menos 185 400 empleos ambientales, aunque sus condiciones laborales impiden llamarlos verdes.",
-      "explanation": "El cálculo combinó datos de agricultura orgánica y prácticas sostenibles. Los bajos ingresos y la informalidad impiden considerar verdes a muchos de esos puestos.",
+      "explanation": "Se estimó a partir de datos de producción, productividad e indicadores laborales del sector agropecuario. Las categorías se superponen y el sector presenta carencias de trabajo decente, como baja afiliación a pensiones e ingresos reducidos.",
       "quote": "Las estimaciones sugieren que en el sector agropecuario podría haber por lo menos 185.400 empleos ambientales, aproximadamente el 3,7% del empleo del sector. Respecto de los empleos verdes, los déficits de trabajo decente que se detectan sugieren referir los mismos como empleos ambientales.",
       "figure": {
         "value": "185 400 empleos",
@@ -72,5 +72,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las cifras de empleos ambientales son aproximadas y algunas categorías pueden superponerse. El modelo estima efectos ante aumentos de demanda, pero no demuestra cuántos empleos verdes nuevos se crearán ni descuenta los empleos que podrían perderse."
+  "limits": "Las cifras de empleos ambientales son aproximadas y algunas categorías pueden superponerse. El modelo estima efectos ante aumentos de demanda, pero no demuestra cuántos empleos verdes nuevos se crearán ni descuenta los empleos que podrían perderse.",
+  "checker": "gpt-6.1-terra"
 }

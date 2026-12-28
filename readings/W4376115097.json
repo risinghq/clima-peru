@@ -75,7 +75,7 @@
   "findings": [
     {
       "message": "En Ucayali, el 5,62% del territorio ofrece condiciones muy favorables para el shihuahuaco.",
-      "explanation": "El modelo ubicó las zonas de mayor aptitud con datos del clima, el suelo y el relieve de 1970 a 2000. Ese espacio es una referencia para orientar la búsqueda y el seguimiento de la especie.",
+      "explanation": "El modelo ubicó las zonas de mayor aptitud con datos del clima de 1970 a 2000 y datos del suelo y el relieve. Ese espacio es una referencia para orientar la búsqueda y el seguimiento de la especie.",
       "quote": "The current distribution of Dipteryx spp. with high habitat suitability stretched across 5.62% (5869 km2) of the Ucayalino territory",
       "figure": {
         "value": "5,62 %",
@@ -121,7 +121,7 @@
     },
     {
       "message": "Hacia 2100, el hábitat más favorable para el shihuahuaco podría reducirse en más de 4% en Ucayali.",
-      "explanation": "El modelo comparó la distribución actual con cuatro escenarios de clima futuro hasta 2100. La proyección advierte una reducción del espacio más favorable para esta especie.",
+      "explanation": "Se usaron variables del clima, el relieve y el suelo, junto con mapas de WorldClim, SoilGrids y SRTM, para comparar la distribución actual con proyecciones de MaxEnt. Las variables que más influyeron fueron la temperatura máxima, las lluvias y la diferencia de temperatura entre el día y la noche.",
       "quote": "More than 4% of the high species distribution reported a decrease for the year 2100.",
       "figure": {
         "value": "más de 4 %",
@@ -143,5 +143,6 @@
       "interest": 4
     }
   ],
-  "limits": "El modelo estima la aptitud del hábitat bajo ciertos escenarios climáticos, pero no demuestra que la especie ocupará todas esas zonas. Tampoco permite separar el efecto del clima del de la tala y otras actividades humanas."
+  "limits": "El modelo estima la aptitud del hábitat bajo ciertos escenarios climáticos, pero no demuestra que la especie ocupará todas esas zonas. Tampoco permite separar el efecto del clima del de la tala y otras actividades humanas.",
+  "checker": "gpt-6.1-terra"
 }

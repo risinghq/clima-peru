@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En la cordillera andina del Perú, casi una quinta parte del área es propensa a movimientos de tierra por lluvias intensas.",
-      "explanation": "El mapa analizó registros de lluvias y movimientos de tierra en las montañas del Perú hasta 2021. Esa zona concentra una parte importante del territorio que requiere atención preventiva.",
+      "explanation": "El mapa se elaboró con datos de lluvias de 1981 a 2020 y registros de movimientos de tierra hasta 2021. Esa zona concentra una parte importante del territorio que requiere atención preventiva.",
       "quote": "Un total del 19.54% de las áreas montañosas (cordillera andina) eran áreas propensas a movimientos en masa producto de lluvias intensas.",
       "figure": {
         "value": "19,54 %",
@@ -73,5 +73,6 @@
       "interest": 4
     }
   ],
-  "limits": "El mapa estima susceptibilidad, no predice cuándo ocurrirá un deslizamiento ni cuánto daño causará. Los registros por departamento pueden reflejar diferencias en la cobertura y el reporte de eventos."
+  "limits": "El mapa estima susceptibilidad, no predice cuándo ocurrirá un deslizamiento ni cuánto daño causará. Los registros por departamento pueden reflejar diferencias en la cobertura y el reporte de eventos.",
+  "checker": "gpt-6.1-terra"
 }

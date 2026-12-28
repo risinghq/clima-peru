@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "El frente del glaciar Gajap retrocedió 514 metros en 55 años, en el sur de la Cordillera Blanca.",
-      "explanation": "Se midió el retroceso del glaciar entre 1948 y 2003 mediante controles topográficos.",
+      "explanation": "Compararon controles topográficos del frente glaciar entre 1948 y 2003, usando planos escaneados y convertidos a datos digitales. El seguimiento buscaba conocer el agua que aportan los glaciares al valle y el peligro de que se vaciaran de golpe las lagunas represadas por morrenas.",
       "quote": "para el glaciar Gajap, obteniendo un retroceso total, entre 1948 -2003 (55 años), de 514.00 m con un promedio en este período de 9.35 m/año.",
       "figure": {
         "value": "514 m",
@@ -54,7 +54,7 @@
     },
     {
       "message": "Pastoruri tuvo el retroceso promedio más rápido de tres glaciares de la Cordillera Blanca: 440 metros en 23 años.",
-      "explanation": "El frente del glaciar se controló entre 1980 y 2003 con mediciones topográficas.",
+      "explanation": "Lo determinaron siguiendo con mediciones del terreno el borde de cada glaciar y digitalizando sus planos para calcular con más precisión cuánto se movió. El seguimiento buscaba conocer el agua que aportan al valle y el peligro de que se vaciaran de golpe lagunas retenidas por sedimentos.",
       "quote": "Para el glaciar Pastoruri, entre 1980-2003 (23 años), fue de 440.00 m con valor promedio de 19.13 miaño en este período",
       "figure": {
         "value": "19,13 m/año",
@@ -100,5 +100,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio mide el retroceso del hielo, pero no demuestra qué lo causó ni calcula cuánta agua dejarán de aportar los glaciares. Tampoco proyecta su evolución futura."
+  "limits": "El estudio mide el retroceso del hielo, pero no demuestra qué lo causó ni calcula cuánta agua dejarán de aportar los glaciares. Tampoco proyecta su evolución futura.",
+  "checker": "gpt-6.1-terra"
 }

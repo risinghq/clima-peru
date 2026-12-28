@@ -39,7 +39,7 @@
   "findings": [
     {
       "message": "En la Cordillera Blanca, los lagos glaciares tendrían entre 1,15 y 1,29 kilómetros cúbicos de agua; 124 lagos medidos reúnen 0,9.",
-      "explanation": "Midieron 124 lagos y calcularon el volumen de los 830 lagos de la Cordillera Blanca. La mayor parte del agua está en lagos grandes, relevantes para la gestión hídrica.",
+      "explanation": "Midieron la profundidad con una embarcación equipada con GPS, estación total y ecosonda, y relacionaron esas mediciones con el área, el largo y el ancho de los lagos. Las estimaciones varían mucho porque las formas y profundidades de los lagos son muy distintas.",
       "quote": "Volumes of the 124 lakes with bathymetries amount to 0.9 km3 while the volume of all glacial lakes of the Cordillera Blanca ranges between 1.15 and 1.29 km3. The small difference in volume of the large lake sample as compared to the smaller sample of bathymetrically surveyed lakes is due to the large size of the measured lakes.",
       "figure": {
         "value": "1,15–1,29 km³",
@@ -82,5 +82,6 @@
       "interest": 3
     }
   ],
-  "limits": "El volumen de 706 lagos se estimó con ecuaciones, no mediante mediciones directas. Los caudales corresponden a posibles desbordes y no predicen cuándo ocurrirán ni cuánto daño causarían."
+  "limits": "El volumen de 706 lagos se estimó con ecuaciones, no mediante mediciones directas. Los caudales corresponden a posibles desbordes y no predicen cuándo ocurrirán ni cuánto daño causarían.",
+  "checker": "gpt-6.1-terra"
 }

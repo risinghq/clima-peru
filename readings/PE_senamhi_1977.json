@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "Entre diciembre y marzo, la nubosidad diurna supera el 80 % en Arequipa; el Coropuna muestra un patrón similar.",
-      "explanation": "Analizaron imágenes satelitales y datos de estaciones para comparar la nubosidad durante 2015–2016. Esto coincide con meses de menor radiación solar en el glaciar.",
+      "explanation": "Analizaron imágenes satelitales de 2015 a 2017 y datos de estaciones para comparar la nubosidad. Esto coincide con meses de menor radiación solar en el glaciar.",
       "quote": "Arequipa, during the day, has more clouds between December to March above 80%. At night the cloudiness diminish significantly, hourly there are more clouds in the afternoon. The NC has a similar pattern, and there is a difference among the oriental and occidental side.",
       "figure": {
         "value": "más de 80 %",
@@ -76,5 +76,6 @@
       "interest": 3
     }
   ],
-  "limits": "La nubosidad estimada por satélite todavía no había sido validada en la región. En julio, la estimación pudo ser poco precisa porque casi no hubo nubes."
+  "limits": "La nubosidad estimada por satélite todavía no había sido validada en la región. En julio, la estimación pudo ser poco precisa porque casi no hubo nubes.",
+  "checker": "gpt-6.1-terra"
 }

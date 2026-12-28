@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En la costa de Lambayeque, la cantidad de lluvia varía mucho de un año a otro.",
-      "explanation": "Pimentel tuvo una variabilidad de lluvia entre años de 222 %. Estos cambios complican la seguridad del agua y aumentan el riesgo de inundaciones y sequías.",
+      "explanation": "Compararon los cambios de la lluvia anual entre 22 estaciones del Servicio Nacional de Meteorología y el producto PISCO, durante 1981-2016. En la costa, esos cambios fueron muy irregulares y el estudio los relaciona con El Niño y La Niña, mientras PISCO tendió a suavizar los valores extremos.",
       "quote": "Los valores más extremos son: Pimentel (222%), Ferreñafe (210%), Jayanca (208%), Tinajones (160%), Sipán (157%), Lambayeque (153%), Reque (145%) y Cayaltí (145%).",
       "figure": {
         "value": "222 %",
@@ -50,7 +50,7 @@
     },
     {
       "message": "En las partes altas de Cajamarca, la lluvia es mucho más estable de un año a otro que en la costa de la cuenca.",
-      "explanation": "Las estaciones de la sierra tuvieron una variabilidad de lluvia entre años menor de 50 %, y varias estuvieron por debajo de 35 %. Esto hace más predecible el aporte de agua desde las cabeceras.",
+      "explanation": "Varias estaciones de la sierra tuvieron una variabilidad de lluvia entre años menor de 50 %, y varias estuvieron por debajo de 35 %. Esto hace más predecible el aporte de agua desde las cabeceras.",
       "quote": "Para SENAMHI, las estaciones de sierra presentan CV notablemente bajos: Chotano Lajas (23%), Chugur (22%), Querocotillo (27%), Quebrada Shugar (25%), Quilcate (25%), Chancay Baños (30%), Incahuasi (35%) y Cochabamba (35%).",
       "figure": {
         "value": "23 %",
@@ -74,7 +74,7 @@
     },
     {
       "message": "En la cuenca Chancay-Lambayeque, las lluvias tienden a repartirse más parejamente al subir a zonas más altas.",
-      "explanation": "La concentración de la lluvia disminuyó de forma marcada en las zonas más altas de la cuenca.",
+      "explanation": "Compararon cuánto se concentraban las lluvias diarias en 22 estaciones y en registros de PISCO, entre 1981 y 2016, según la altura de cada lugar. La relación coincide en ambas fuentes y apunta a la influencia del relieve sobre la distribución de la lluvia.",
       "quote": "A medida que la altitud aumenta, la concentración de lluvias disminuye drásticamente en ambas fuentes, resultado consistente con estudios en otras regiones montañosas que demuestran el control orográfico sobre la distribución de precipitaciones",
       "figure": null,
       "kind": "observado",
@@ -96,5 +96,6 @@
       "interest": 3
     }
   ],
-  "limits": "El trabajo no permite afirmar que la altitud o la longitud causen por sí solas los cambios de lluvia. PISCO no reproduce con precisión los extremos ni algunos resultados locales, especialmente en Chotano Lajas."
+  "limits": "El trabajo no permite afirmar que la altitud o la longitud causen por sí solas los cambios de lluvia. PISCO no reproduce con precisión los extremos ni algunos resultados locales, especialmente en Chotano Lajas.",
+  "checker": "gpt-6.1-terra"
 }

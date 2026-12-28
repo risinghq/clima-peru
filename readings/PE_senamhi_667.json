@@ -51,7 +51,7 @@
   "findings": [
     {
       "message": "En Candarave, en la costa sur, la lluvia de enero dejó un superávit de 82 % frente al promedio del mes.",
-      "explanation": "Se compararon las lluvias registradas en estaciones de la costa sur con su promedio de enero. El exceso concentrado en pocos días elevó el total mensual.",
+      "explanation": "Se compararon las lluvias registradas en estaciones de la costa sur con su promedio de enero. Las lluvias diarias influyeron en el total mensual.",
       "quote": "Cabe indicar que, en la costa sur, donde las normales climáticas del mes de enero no superan los 6mm, los acumulados diarios incidieron en el acumulado del mes con superávit del orden de 82 % en Candarave.",
       "figure": {
         "value": "82 %",
@@ -95,7 +95,7 @@
     },
     {
       "message": "En la sierra central, el lado oriental recibió lluvias desde septiembre, mientras el occidental siguió escaso hasta diciembre.",
-      "explanation": "Se compararon los registros de lluvia de estaciones de ambos lados de la sierra central entre septiembre y diciembre de 2019. En ese periodo, las lluvias fueron más frecuentes en el lado oriental y escasas en el occidental.",
+      "explanation": "Se compararon los registros de lluvia de estaciones de ambos lados de la sierra central entre septiembre y diciembre de 2019. En el lado oriental, las lluvias se hicieron más frecuentes en noviembre y diciembre; en el occidental fueron escasas durante ese periodo.",
       "quote": "El sector oriental de la sierra central, presentó lluvias desde la quincena de septiembre del 2019, las cuales se hicieron más frecuentes en los meses de noviembre y diciembre. En tanto, en este mismo periodo el sector occidental presentó lluvias escasas e inferiores al umbral del percentil 90.",
       "figure": null,
       "kind": "observado",
@@ -117,5 +117,6 @@
       "interest": 3
     }
   ],
-  "limits": "Desde el 16 de marzo de 2020, alrededor del 65 % de las estaciones convencionales dejó de operar, lo que afectó la cantidad y calidad de las observaciones. La Amazonia tenía una menor densidad de estaciones, por lo que sus resultados son menos representativos."
+  "limits": "Desde el 16 de marzo de 2020, alrededor del 65 % de las estaciones convencionales dejó de operar, lo que afectó la cantidad y calidad de las observaciones. La Amazonia tenía una menor densidad de estaciones, por lo que sus resultados son menos representativos.",
+  "checker": "gpt-6.1-terra"
 }

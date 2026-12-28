@@ -81,7 +81,7 @@
   "findings": [
     {
       "message": "En la cuenca alta del río Santa, la nieve aportó entre 16% y 47% del agua de deshielo y lluvia, según promedios semanales estimados para 2008-2018.",
-      "explanation": "El modelo calculó semanalmente el aporte de nieve, hielo y lluvia entre 2008 y 2018. La nieve es especialmente importante al inicio de la temporada seca.",
+      "explanation": "El modelo calculó por horas el aporte de nieve, hielo y lluvia entre 2008 y 2018. La nieve es especialmente importante al inicio de la temporada seca.",
       "quote": "We find that under present conditions (2008-2018) snowmelt is an important contributor to runoff, comprising 16% to 47% of inputs (the range in weekly average as a proportion of all snow melt (on and off-glacier), ice melt and rain contributions) into the catchment",
       "figure": {
         "value": "16–47 %",
@@ -104,5 +104,6 @@
       "interest": 4
     }
   ],
-  "limits": null
+  "limits": null,
+  "checker": "gpt-6.1-terra"
 }

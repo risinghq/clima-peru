@@ -54,7 +54,7 @@
   "findings": [
     {
       "message": "En la cuenca amazónica que llega a Tamshiyacu, el inicio de la temporada de mayor caudal se retrasó 12 días por década.",
-      "explanation": "El inicio de la temporada de mayor caudal se retrasó entre 1984 y 2024, lo que cambia el momento en que el agua está más disponible para la población y los ecosistemas.",
+      "explanation": "Compararon los registros de escorrentía y el momento de la temporada de mayor caudal en la cuenca que aporta agua a la estación de Tamshiyacu. También hallaron una reducción significativa del caudal durante la temporada de menor flujo, lo que indica una vulnerabilidad persistente de la cuenca.",
       "quote": "revealing a significant delay in the onset of the high-runoff season (12 days/decade) and a significant decrease in low-flow season discharge (−116.3 m³ s⁻¹ yr⁻¹).",
       "figure": {
         "value": "12 días por década",
@@ -77,7 +77,7 @@
     },
     {
       "message": "En la Amazonía occidental, la sequía de los ríos entre 2022 y 2024 duró dos años seguidos, el periodo más largo registrado.",
-      "explanation": "Calcularon la duración de la sequía con los caudales de la cuenca. Una sequía tan prolongada aumenta la presión sobre el agua disponible y las actividades que dependen de ella.",
+      "explanation": "Calcularon la duración de la sequía con los caudales de la cuenca. Una sequía tan prolongada aumenta la presión sobre el agua disponible.",
       "quote": "The drought's impacts were unprecedented: the drought lasted a record 24 months (SRI-6), TWS anomalies reached their lowest level on record (below −15 cm), and discharge collapsed below 10,000 m³ s⁻¹ by August 2024.",
       "figure": {
         "value": "24 meses",
@@ -100,7 +100,7 @@
     },
     {
       "message": "En la Amazonía occidental, el agua almacenada cayó a su mayor déficit registrado durante la sequía de 2022 a 2024.",
-      "explanation": "Compararon el agua almacenada en la cuenca durante ese periodo con todo el registro disponible. La pérdida redujo la reserva natural de agua que sostiene ríos y ecosistemas.",
+      "explanation": "Analizaron las anomalías del agua almacenada junto con la lluvia, el caudal y sus índices históricos en la cuenca. La falta persistente de lluvias agravó una vulnerabilidad que ya venía acumulándose.",
       "quote": "The drought's impacts were unprecedented: the drought lasted a record 24 months (SRI-6), TWS anomalies reached their lowest level on record (below −15 cm), and discharge collapsed below 10,000 m³ s⁻¹ by August 2024.",
       "figure": {
         "value": "−15 cm",
@@ -122,5 +122,6 @@
       "interest": 4
     }
   ],
-  "limits": "Los resultados corresponden a la cuenca que aporta agua a la estación de Tamshiyacu, no a toda la Amazonía. El texto no permite afirmar cuánto durarán estas tendencias ni atribuirlas a una causa específica más allá de los déficits persistentes de lluvia."
+  "limits": "Los resultados corresponden a la cuenca que aporta agua a la estación de Tamshiyacu, no a toda la Amazonía. El texto no permite afirmar cuánto durarán estas tendencias ni atribuirlas a una causa específica más allá de los déficits persistentes de lluvia.",
+  "checker": "gpt-6.1-terra"
 }

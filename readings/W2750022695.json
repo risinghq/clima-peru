@@ -61,7 +61,7 @@
   "findings": [
     {
       "message": "En la cuenca Chancay-Huaral, la temperatura media anual podría subir hasta 4,3 °C si las emisiones siguen altas.",
-      "explanation": "Se compararon 31 modelos climáticos para 2051–2080 con dos escenarios de emisiones.",
+      "explanation": "Se analizaron proyecciones de varios modelos climáticos para la cuenca Chancay-Huaral durante el periodo futuro estudiado. También se prevé un aumento de las lluvias, aunque los resultados varían mucho entre modelos.",
       "quote": "On average, GCMs indicate increased annual mean temperatures by 3.1 °C (RCP4.5) and by 4.3 °C (RCP8.5)",
       "figure": {
         "value": "4,3 °C",
@@ -86,7 +86,7 @@
     },
     {
       "message": "En la cuenca Chancay-Huaral, el caudal podría crecer hasta 31 % en diciembre durante la temporada de lluvias.",
-      "explanation": "El modelo proyectó los caudales mensuales con datos corregidos de 31 modelos climáticos. El mayor aumento se concentraría entre noviembre y abril.",
+      "explanation": "Para estimar el caudal, compararon proyecciones corregidas de temperatura y lluvia de varios modelos climáticos y las usaron en un modelo de caudales para el periodo futuro. Aunque el promedio anual subiría, algunos modelos apuntan a una baja del caudal en la temporada seca.",
       "quote": "The largest increases in monthly discharge are projected to occur in the wet season (November − April) − with up to 31% increase of December multi-model mean.",
       "figure": {
         "value": "31 %",
@@ -110,7 +110,7 @@
     },
     {
       "message": "Aunque el caudal anual podría aumentar en Chancay-Huaral, algunos modelos prevén menos agua durante la temporada seca.",
-      "explanation": "Se compararon los caudales futuros de 31 modelos. La señal promedio es de aumento, pero no coincide entre todos los modelos, sobre todo en la época seca.",
+      "explanation": "Se compararon los caudales futuros calculados con datos de 31 modelos climáticos. La señal promedio es de aumento, pero no coincide entre todos los modelos, sobre todo en la época seca.",
       "quote": "Despite the larger annual discharge for the mean multi-model result, discharges in the dry season may decrease according to some GCMs, showing the need for an adapted future water management.",
       "figure": null,
       "kind": "proyectado",
@@ -131,5 +131,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las proyecciones varían mucho entre modelos, por lo que no fijan un caudal futuro exacto. El modelo tampoco incorporó el sistema de lagunas reguladas ni toda el agua subterránea de la cuenca."
+  "limits": "Las proyecciones varían mucho entre modelos, por lo que no fijan un caudal futuro exacto. El modelo tampoco incorporó el sistema de lagunas reguladas ni toda el agua subterránea de la cuenca.",
+  "checker": "gpt-6.1-terra"
 }

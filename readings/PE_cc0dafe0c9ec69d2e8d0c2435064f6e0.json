@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En la cuenca Sibinacocha, el área glaciar perdió más de un tercio mientras subieron las temperaturas.",
-      "explanation": "Se compararon mapas de glaciares y registros climáticos de 1984 a 2020. El retroceso modifica otros ecosistemas de alta montaña.",
+      "explanation": "Se compararon mapas de glaciares y registros climáticos de 1984 a 2020. El retroceso está relacionado con cambios en otros ecosistemas de alta montaña.",
       "quote": "Se determina que, los ecosistemas glaciares son importantes en la cuenca Sibinacocha debido a la función de regulación sobre otros ecosistemas, y su retroceso observado (-35%) se puede explicar mediante el incremento de la temperatura mínima anual (+0.91°C), de la temperatura media anual (+0.78°C), y de la temperatura máxima estacional (+1.01°C).",
       "figure": {
         "value": "-35 %",
@@ -50,7 +50,7 @@
     },
     {
       "message": "En Sibinacocha, el área de los cuerpos de agua aumentó tras el represamiento de la laguna en 1996.",
-      "explanation": "Se compararon sus áreas año por año y se revisó su relación con el retroceso glaciar y la laguna represada. El cambio afecta la disponibilidad y el almacenamiento de agua en la cuenca.",
+      "explanation": "Se delimitaron anualmente las coberturas mediante un modelo de clasificación aplicado en Google Earth Engine y se contrastaron con datos de campo. La pérdida de hielo glaciar también generó escorrentía y nuevos cuerpos de agua.",
       "quote": "Consecuentemente, se observó la variación anual de los ecosistemas cuerpos de agua en +14%. Esto se desarrolla principalmente por el incremento del volumen de la laguna Sibinacocha a partir del represamiento de la laguna en 1996.",
       "figure": {
         "value": "+14 %",
@@ -96,5 +96,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las correlaciones y regresiones no prueban que la temperatura haya causado por sí sola los cambios. El aumento del agua también estuvo ligado al represamiento de la laguna en 1996 y el clima fue estimado con un modelo."
+  "limits": "Las correlaciones y regresiones no prueban que la temperatura haya causado por sí sola los cambios. El aumento del agua también estuvo ligado al represamiento de la laguna en 1996 y el clima fue estimado con un modelo.",
+  "checker": "gpt-6.1-terra"
 }

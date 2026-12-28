@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En el área del Lago Titicaca, la pérdida de agua aumentó junto con la temperatura mensual durante 2023.",
-      "explanation": "Se compararon las temperaturas y la pérdida de agua mensual calculada para Puno durante 2023. Esto ayuda a anticipar cuándo aumentará la demanda de agua, aunque no demuestra una causa directa.",
+      "explanation": "Se compararon las temperaturas y la pérdida de agua mensual calculada para Puno durante 2023. La relación observada no demuestra una causa directa.",
       "quote": "La Figura 1 muestra una alta correlación (R2 = 0,9626) entre la temperatura atmosférica media mensual y la evapotranspiración, indicando que el 96,26 % de la variabilidad en la evapotranspiración puede explicarse por las variaciones en la temperatura.",
       "figure": null,
       "kind": "observado",
@@ -82,5 +82,6 @@
       "interest": 2
     }
   ],
-  "limits": "El estudio solo analizó datos mensuales de 2023 en Puno. Sus correlaciones no prueban que la temperatura o la humedad causen cambios en la pérdida de agua."
+  "limits": "El estudio solo analizó datos mensuales de 2023 en Puno. Sus correlaciones no prueban que la temperatura o la humedad causen cambios en la pérdida de agua.",
+  "checker": "gpt-6.1-terra"
 }

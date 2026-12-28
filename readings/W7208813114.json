@@ -54,7 +54,7 @@
     },
     {
       "message": "En Puno, el promedio de las temperaturas mínimas de tres días fue la principal señal en un modelo para anticipar heladas.",
-      "explanation": "El modelo comparó 57 variables meteorológicas y ordenó cuáles pesaban más en sus pronósticos. La temperatura mínima reciente destacó por encima de la temperatura media y otros datos del tiempo.",
+      "explanation": "El modelo comparó 57 datos, incluidos datos meteorológicos y de estacionalidad, y ordenó cuáles pesaban más en sus pronósticos. La temperatura mínima reciente destacó por encima de la temperatura media y otros datos del tiempo.",
       "quote": "El análisis de interpretabilidad con valores SHAP indicó que la temperatura mínima de la media móvil de 3 días fue el predictor con mayor impacto (media |SHAP| = 1,274), seguida por la temperatura media diaria y la temperatura mínima, lo que resalta la importancia física de la acumulación de aire frío en los días previos a los eventos de helada por irradiación.",
       "figure": null,
       "kind": "observado",
@@ -74,5 +74,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio usó datos de reanálisis y no mediciones directas de las estaciones del Servicio Nacional de Meteorología e Hidrología, por lo que puede no representar todos los efectos locales. La herramienta solo fue evaluada para alertas de uno a tres días, no para pronósticos de 15 a 30 días."
+  "limits": "El estudio usó datos de reanálisis y no mediciones directas de las estaciones del Servicio Nacional de Meteorología e Hidrología, por lo que puede no representar todos los efectos locales. La herramienta solo fue evaluada para alertas de uno a tres días, no para pronósticos de 15 a 30 días.",
+  "checker": "gpt-6.1-terra"
 }

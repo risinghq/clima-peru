@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En Perú, una temperatura mínima más alta se relacionó con menos casos agudos acumulados en posibles brotes de 2007 a 2016.",
-      "explanation": "El análisis incluyó 84 posibles brotes con casos confirmados entre 2007 y 2016. La relación fue inversa, por lo que una noche más cálida no implicó más casos en este grupo.",
+      "explanation": "El análisis incluyó 84 posibles brotes con casos confirmados entre 2007 y 2016. La relación fue inversa: una temperatura mínima promedio más alta en la semana de inicio se relacionó con menos casos confirmados acumulados hasta la semana de mayor número de casos.",
       "quote": "Es decir, por cada incremento en 1°C de la temperatura mínima en la SE de inicio de un posible brote de casos agudos de Bartonelosis, el promedio de número de casos agudos confirmados acumulados desde la SE de inicio a la SE pico del brote disminuyen en 22% (IRR=0.88, IC95%: 0.78 – 1.00),",
       "figure": {
         "value": "22 %",
@@ -67,5 +67,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio encontró asociaciones, no permite afirmar que la temperatura o la lluvia causen los brotes. No incluyó la cantidad de mosquitos y sus autores señalan que incorporarla permitiría estimar mejor la relación."
+  "limits": "El estudio encontró asociaciones, no permite afirmar que la temperatura o la lluvia causen los brotes. No incluyó la cantidad de mosquitos y sus autores señalan que incorporarla permitiría estimar mejor la relación.",
+  "checker": "gpt-6.1-terra"
 }

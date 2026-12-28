@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "Una tormenta dejó más de 120 milímetros de lluvia estimada en el sur de Ucayali.",
-      "explanation": "Las imágenes satelitales calcularon el acumulado durante la tormenta del 14 de noviembre de 2003. Fue una lluvia intensa y concentrada en una zona de la selva baja.",
+      "explanation": "Los datos satelitales permitieron estimar la lluvia acumulada asociada a la tormenta del 14 de noviembre de 2003. Fue una lluvia intensa y concentrada en una zona de la selva baja.",
       "quote": "La figura 4, presenta la estimación de precipitación (NASA/TRMM) en la cual es evidente formarse una idea del acumulado de precipitación en la zona de ocurrencia del CCM, donde presenta un núcleo con acumulado máximo mayor a 120 mm, sobre el sur de Ucayali región de máxima formación del CCM;",
       "figure": {
         "value": "más de 120 mm",
@@ -75,5 +75,6 @@
       "interest": 2
     }
   ],
-  "limits": "El estudio analiza un solo caso, ocurrido el 14 de noviembre de 2003. La lluvia no se midió en tierra: el acumulado proviene de una estimación satelital y de un reporte verbal."
+  "limits": "El estudio analiza un solo caso, ocurrido el 14 de noviembre de 2003. La lluvia no se midió en tierra: el acumulado proviene de una estimación satelital y de un reporte verbal.",
+  "checker": "gpt-6.1-terra"
 }

@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En las cuencas altas de Locumba y Caplina, las sequías extremas serían más frecuentes con aire entre diez y doce grados y mar entre veinticuatro y veintiséis.",
-      "explanation": "El modelo combinó registros de sequía, temperatura del aire y temperatura del mar en las cuencas altas. Ese patrón identifica las condiciones en que la sequía extrema apareció con mayor frecuencia.",
+      "explanation": "El modelo combinó registros de sequía y temperatura del aire en las cuencas altas con la temperatura superficial del mar en la zona 1+2. Ese patrón identifica las condiciones en que la sequía extrema apareció con mayor frecuencia.",
       "quote": "Finalmente se procedió a estimar la probabilidad de ocurrencia conjunta bajo condiciones de sequía extrema, encontrándose que estas ocurren con mayor frecuencia bajo condiciones de temperaturas medias del aire entre 10°C a 12|°C, y temperaturas superficiales del mar en la zona 1+2 entre 24°C a 26°C.",
       "figure": {
         "value": "10–12 °C",
@@ -70,5 +70,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no demuestra que esas temperaturas causen las sequías. Sus resultados se limitan a las cuencas altas de Locumba y Caplina y no son una proyección futura."
+  "limits": "El estudio no demuestra que esas temperaturas causen las sequías. Sus resultados se limitan a las cuencas altas de Locumba y Caplina y no son una proyección futura.",
+  "checker": "gpt-6.1-terra"
 }

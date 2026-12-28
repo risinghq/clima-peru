@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Loreto, la lluvia anual es mucho mayor cerca del Napo y el Amazonas que en Pampa Hermosa, al sur.",
-      "explanation": "El atlas comparó promedios de lluvia de estaciones entre 1965 y 1984. La diferencia marca zonas con disponibilidades de agua muy distintas.",
+      "explanation": "Se usaron datos de lluvia de 58 estaciones de Loreto, complementados con información de zonas vecinas. Para las dos décadas estudiadas, se completaron los datos que faltaban con métodos estadísticos. La diferencia se relaciona con los desplazamientos de una zona donde se encuentran corrientes de aire cerca del ecuador.",
       "quote": "La precipitación media anual aumenta de Sur a Norte. En la región de confluencia del río Napo con el Amazonas, se presenta un núcleo máximo de precipitación de 3,500 mm y en Pampa Hermosa una baja precipitación con un núcleo de 1000 mm.",
       "figure": {
         "value": "3 500 mm",
@@ -87,5 +87,6 @@
       "interest": 3
     }
   ],
-  "limits": "El atlas describe promedios y patrones de 1965 a 1984; no permite afirmar que el clima haya cambiado después ni pronosticar lluvias futuras. Algunas series tuvieron interrupciones y fueron completadas con métodos estadísticos."
+  "limits": "El atlas describe promedios y patrones de 1965 a 1984; no permite afirmar que el clima haya cambiado después ni pronosticar lluvias futuras. Algunas series tuvieron interrupciones y fueron completadas con métodos estadísticos.",
+  "checker": "gpt-6.1-terra"
 }

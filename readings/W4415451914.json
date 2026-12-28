@@ -49,7 +49,7 @@
   "findings": [
     {
       "message": "En Iquitos, las temperaturas mínimas de junio a agosto mostraron una tendencia al alza entre 2004 y 2024.",
-      "explanation": "Los datos de junio a agosto muestran una tendencia clara al aumento de la temperatura mínima entre 2004 y 2024.",
+      "explanation": "Aplicaron una prueba estadística a los registros diarios de seis variables climáticas durante la estación de estiaje en Iquitos. En ese periodo, las horas de sol también disminuyeron y la lluvia no mostró una tendencia clara.",
       "quote": "The results revealed a statistically significant increasing trend in minimum temperature at a rate of 0.055 ◦C year−1.",
       "figure": {
         "value": "0,055 °C/año",
@@ -71,5 +71,6 @@
       "interest": 3
     }
   ],
-  "limits": "El rendimiento de CAR 3010 se midió en 2004; los autores dicen que sigue siendo incierto bajo las condiciones de 2020–2024. El estudio tampoco evaluó la calidad del grano ni la resistencia a enfermedades."
+  "limits": "El rendimiento de CAR 3010 se midió en 2004; los autores dicen que sigue siendo incierto bajo las condiciones de 2020–2024. El estudio tampoco evaluó la calidad del grano ni la resistencia a enfermedades.",
+  "checker": "gpt-6.1-terra"
 }

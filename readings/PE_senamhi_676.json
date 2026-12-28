@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Acomayo, Cusco, la lluvia anual mostró una tendencia a bajar 22,68 milímetros por década entre 1965 y 2018.",
-      "explanation": "Se analizaron los acumulados anuales de lluvia registrados en la estación de Acomayo durante ese periodo. Esto señala una posible menor disponibilidad de agua, aunque el rango calculado incluye valores cercanos a cero y un ligero aumento.",
+      "explanation": "Se analizaron los acumulados anuales de lluvia registrados en la estación de Acomayo durante ese periodo. El rango calculado incluye valores cercanos a cero y un ligero aumento.",
       "quote": "El valor de la tendencia es de -22.68 mm/década nos indica que existe evidencia del decrecimiento de los acumulados de precipitación total anual a lo largo del periodo comprendido entre 1965 al 2018.",
       "figure": {
         "value": "-22,68 mm por década",
@@ -46,7 +46,7 @@
     },
     {
       "message": "En Pampa Blanca, Arequipa, las noches se calentaron 0,12 °C por década entre 1966 y 2018.",
-      "explanation": "Se revisó la temperatura mínima media anual registrada en la estación durante ese periodo. El aumento sostenido puede cambiar las condiciones que enfrentan cultivos y personas durante la noche.",
+      "explanation": "Se revisó la temperatura mínima media anual registrada en la estación durante ese periodo.",
       "quote": "La tendencia es de +0.12°C/década indica que existe evidencia de un aumento progresivo de la temperatura mínima media anual a lo largo del periodo comprendido entre 1966 al 2018.",
       "figure": {
         "value": "+0,12 °C por década",
@@ -90,5 +90,6 @@
       "interest": 3
     }
   ],
-  "limits": "Estos resultados describen tendencias en estaciones concretas y no permiten generalizarlas automáticamente a todo el país. Los autores advierten que las tendencias, sobre todo en periodos cortos, pueden deberse a la variabilidad natural y no necesariamente al cambio climático."
+  "limits": "Estos resultados describen tendencias en estaciones concretas y no permiten generalizarlas automáticamente a todo el país. Los autores advierten que las tendencias, sobre todo en periodos cortos, pueden deberse a la variabilidad natural y no necesariamente al cambio climático.",
+  "checker": "gpt-6.1-terra"
 }

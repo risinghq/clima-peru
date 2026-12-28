@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En Puerto Esperanza cayó una lluvia intensa, pero en Puerto Maldonado apenas hubo llovizna durante el friaje.",
-      "explanation": "Las estaciones midieron 50 milímetros en 12 horas en Puerto Esperanza y solo 4 milímetros en Puerto Maldonado. El frente frío produjo lluvias muy distintas entre ambas localidades.",
+      "explanation": "Se revisaron los registros de las estaciones de Puerto Esperanza y Puerto Maldonado mientras el sistema frontal avanzaba entre ambas. Puerto Maldonado recibió primero el aire frío y allí descendió con mayor fuerza la temperatura mínima frente a las demás estaciones.",
       "quote": "las precipitaciones más intensas ocurren delante del sistema frontal (Puerto Esperanza) con un acumulado de 50 mm en solamente 12 horas. En Puerto Maldonado, las precipitaciones fueron muy ligeras (lloviznas), acumulando solamente 4 mm.",
       "figure": {
         "value": "50 mm",
@@ -73,5 +73,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio analiza un solo friaje, ocurrido en julio de 2000, por lo que no permite afirmar que todos los friajes produzcan los mismos efectos. El reporte atribuye principalmente la neumonía al frío, pero no demuestra por sí solo una relación causal."
+  "limits": "El estudio analiza un solo friaje, ocurrido en julio de 2000, por lo que no permite afirmar que todos los friajes produzcan los mismos efectos. El reporte atribuye principalmente la neumonía al frío, pero no demuestra por sí solo una relación causal.",
+  "checker": "gpt-6.1-terra"
 }

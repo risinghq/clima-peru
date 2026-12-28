@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En el Valle de Pisco, las lagunas quedaron cerca del 40 % de su capacidad entre 1987 y 1990.",
-      "explanation": "El informe revisó el almacenamiento de agua durante cuatro años de escasez en la cuenca. Esto redujo el agua disponible para las áreas de cultivo.",
+      "explanation": "El informe revisó el almacenamiento de agua durante distintos meses entre 1987 y 1990. La escasez redujo el agua disponible para las áreas de cultivo.",
       "quote": "el volumen almacenado en el sistema de lagunas descendió hasta niveles cercanos al 40 % de su capacidad total",
       "figure": {
         "value": "40 %",
@@ -46,7 +46,7 @@
     },
     {
       "message": "En el Valle de Pisco subieron las temperaturas máximas y bajaron mucho las mínimas entre 1987 y 1990.",
-      "explanation": "El informe comparó las temperaturas del valle y encontró cambios en ambos extremos diarios. Estas alteraciones afectaron las etapas de crecimiento de algunos cultivos.",
+      "explanation": "El informe comparó las temperaturas del valle y encontró cambios en ambos extremos diarios.",
       "quote": "las anomalías térmicas evidenciaron incrementos en las temperaturas máximas y descensos significativos en las mínimas",
       "figure": null,
       "kind": "observado",
@@ -66,7 +66,7 @@
     },
     {
       "message": "La falta de agua y el clima redujeron la siembra programada y el rendimiento de los cultivos en el Valle de Pisco.",
-      "explanation": "El informe relacionó la escasez de agua y las condiciones meteorológicas con menos superficie programada para la siembra y menor producción por hectárea. El golpe a los ingresos fue especialmente fuerte en frijol y pallar.",
+      "explanation": "El informe relacionó la escasez de agua con una menor superficie sembrada y con una menor producción por hectárea de frijol y pallar.",
       "quote": "Estas condiciones meteorológicas, sumadas a la falta de agua, ocasionaron una reducción de la superficie total de siembra programada y una disminución en los rendimientos por hectárea de los principales cultivos, afectando los ingresos agrícolas",
       "figure": null,
       "kind": "observado",
@@ -85,5 +85,6 @@
       "interest": 4
     }
   ],
-  "limits": "El informe describe un periodo específico, de 1987 a 1990, por lo que no permite afirmar que los mismos cambios ocurran siempre. Tampoco separa cuánto del daño se debió a la falta de agua y cuánto a las variaciones de temperatura."
+  "limits": "El informe describe un periodo específico, de 1987 a 1990, por lo que no permite afirmar que los mismos cambios ocurran siempre. Tampoco separa cuánto del daño se debió a la falta de agua y cuánto a las variaciones de temperatura.",
+  "checker": "gpt-6.1-terra"
 }

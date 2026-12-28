@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En Carhuaquero, las variaciones de generación solar asociadas al tiempo atmosférico persistían entre cinco y seis días.",
-      "explanation": "Las variaciones de generación asociadas al tiempo atmosférico persistían aproximadamente entre cinco y seis días.",
+      "explanation": "Lo calcularon con la correlación entre la producción diaria y la de días posteriores, usando siete desfases y un ajuste de decaimiento. La variabilidad fue mayor en la estación seca que en la de transición.",
       "quote": "The fitted exponential decay yields a characteristic time constant of τ = 5.51 days, indicating that weather-induced production anomalies persist approximately 5–6 days.",
       "figure": {
         "value": "5,51 días",
@@ -48,7 +48,7 @@
     },
     {
       "message": "En Carhuaquero, la generación solar diaria fue desde casi nada hasta 6,10 megavatios-hora durante el año medido.",
-      "explanation": "Registraron la producción de cada día durante un ciclo anual completo. La amplitud de los valores refleja cambios marcados entre días nublados y despejados.",
+      "explanation": "Registraron la producción de cada día durante un ciclo anual completo. La amplitud de los valores podría estar relacionada con cambios entre días nublados y despejados.",
       "quote": "Observed values span from 0.05 to 6.10 MWh/day (range: 6.05 MWh/day).",
       "figure": {
         "value": "6,10 MWh/día",
@@ -70,5 +70,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no identifica cuánto aporta cada variable meteorológica porque no incluyó radiación, temperatura ni lluvia. Como solo analiza un año y una planta, sus resultados no representan necesariamente otros años o lugares."
+  "limits": "El estudio no identifica cuánto aporta cada variable meteorológica porque no incluyó radiación, temperatura ni lluvia. Como solo analiza un año y una planta, sus resultados no representan necesariamente otros años o lugares.",
+  "checker": "gpt-6.1-terra"
 }

@@ -55,7 +55,7 @@
   "findings": [
     {
       "message": "En la Amazonía peruana, los cultivos ganaron terreno frente a los pastos después de 1970, aunque los pastos siguieron dominando.",
-      "explanation": "Compararon censos agrícolas de 1961, 1972, 1994 y 2012 en las provincias amazónicas. Esto indica un cambio gradual en el uso de la tierra, sin que los cultivos superaran a los pastos.",
+      "explanation": "Compararon censos agrícolas de 1961, 1972, 1994 y 2012 en las provincias amazónicas. Esto indica un cambio en el uso de la tierra, sin que los cultivos superaran a los pastos en el conjunto de la Amazonía peruana.",
       "quote": "Peru has a decreasing trend of CPR during 1960–1970, followed by an increase in the later censuses of 1994 and 2012.",
       "figure": null,
       "kind": "observado",
@@ -84,7 +84,7 @@
     },
     {
       "message": "En la Amazonía peruana, más de nueve de cada diez hectáreas de pasto eran naturales en todos los censos revisados.",
-      "explanation": "Revisaron la superficie de pastos registrada en los censos agrícolas del Perú. Los pastos naturales ocupaban más superficie que los sembrados.",
+      "explanation": "Reunieron y armonizaron los datos de pastos de los censos agrícolas del Perú realizados entre 1950 y 2012, separando los naturales de los sembrados y comparándolos entre países amazónicos.",
       "quote": "For example, Peru and Bolivia have over 94% of their pasture lands with natural pastures across all censuses.",
       "figure": {
         "value": "94 %",
@@ -123,5 +123,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los datos registran la superficie agrícola en cada censo, pero no permiten seguir los cambios brutos entre cultivos, pastos sembrados y pastos naturales. Los autores también advierten que faltan evaluaciones de calidad y que las fechas y definiciones no son siempre comparables."
+  "limits": "Los datos registran la superficie agrícola en cada censo, pero no permiten seguir los cambios brutos entre cultivos, pastos sembrados y pastos naturales. Los autores también advierten que faltan evaluaciones de calidad y que las fechas y definiciones no son siempre comparables.",
+  "checker": "gpt-6.1-terra"
 }

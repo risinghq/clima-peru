@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En Huánuco, el río Higueras podría tener faltantes de agua en julio, agosto y septiembre hacia 2054–2070.",
-      "explanation": "El caudal y la demanda urbana se proyectaron para la cuenca del río Higueras bajo dos escenarios climáticos. En Huánuco, el faltante más grande aparecería en agosto y complicaría el abastecimiento.",
+      "explanation": "Para estimarlo, combinaron proyecciones climáticas, un modelo hidrológico y la demanda urbana en la cuenca del río Higueras, comparando distintos escenarios. El estrés hídrico pasaría de bajo a moderado o alto, sobre todo bajo uno de ellos, mientras crece la población urbana.",
       "quote": "Results show water surpluses during the short term, whereas deficits emerge in August and September during the medium-term (up to 0.31 m3/s) and intensify during July–September in the long term, reaching 1.10 m3/s in August under RCP8.5.",
       "figure": {
         "value": "1,10 m³/s",
@@ -89,5 +89,6 @@
       "interest": 3
     }
   ],
-  "limits": "Son proyecciones, no mediciones futuras. Dependen del crecimiento anual de la población, la demanda por persona y los escenarios climáticos usados."
+  "limits": "Son proyecciones, no mediciones futuras. Dependen del crecimiento anual de la población, la demanda por persona y los escenarios climáticos usados.",
+  "checker": "gpt-6.1-terra"
 }

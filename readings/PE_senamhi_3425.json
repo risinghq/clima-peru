@@ -47,7 +47,7 @@
   "findings": [
     {
       "message": "En Chiquián, la temperatura máxima subió más de seis grados en cuatro décadas, aunque el alza se frenó un poco.",
-      "explanation": "Compararon registros de temperatura de 1965 a 2006 en Chiquián. El aumento señala un calentamiento excepcional para esa zona de Áncash.",
+      "explanation": "Compararon registros de temperatura observados en Chiquián durante el periodo analizado, aunque la serie tenía una interrupción. Las temperaturas mínimas variaron mucho y tendieron a bajar.",
       "quote": "El comportamiento de la temperatura máxima en esta región es bastante alarmante, porque en los 42 años de este análisis subió más de 6 °C, aunque parece que en los últimos años, después del 2000, hay una ligera atenuación de este incremento.",
       "figure": {
         "value": "> 6 °C",
@@ -94,5 +94,6 @@
       "interest": 4
     }
   ],
-  "limits": "Los autores advierten que las proyecciones son solo una aproximación por la información histórica limitada y las incertidumbres de los modelos. El análisis de temperaturas extremas observadas se restringió por la escasez de datos."
+  "limits": "Los autores advierten que las proyecciones son solo una aproximación por la información histórica limitada y las incertidumbres de los modelos. El análisis de temperaturas extremas observadas se restringió por la escasez de datos.",
+  "checker": "gpt-6.1-terra"
 }

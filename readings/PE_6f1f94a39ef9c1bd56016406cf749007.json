@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Puno, una temperatura máxima más alta se asoció con una mayor producción de alpacas entre 1995 y 2019.",
-      "explanation": "El análisis comparó registros anuales de temperatura y producción durante 24 años. La relación fue positiva para las zonas alpaqueras de Puno.",
+      "explanation": "El análisis comparó registros anuales de temperatura y producción de 1995 a 2019, con 24 datos para cada variable. La relación fue positiva para las zonas alpaqueras de Puno.",
       "quote": "cambios climáticos en la temperatura máxima afecta de forma directa la producción de camélidos sudamericanos en 0,18 por ciento",
       "figure": {
         "value": "0,18 %",
@@ -46,7 +46,7 @@
     },
     {
       "message": "En Puno, los años con más lluvias se asociaron con una menor producción de alpacas entre 1995 y 2019.",
-      "explanation": "El estudio relacionó los registros anuales de lluvia con la producción de alpacas durante 24 años. La asociación fue negativa para la ganadería alpaquera.",
+      "explanation": "El estudio relacionó los registros anuales de lluvia con la producción de alpacas entre 1995 y 2019, usando 24 datos para las distintas variables. La asociación fue negativa para la ganadería alpaquera.",
       "quote": "mayores precipitaciones pluviales y temperaturas mínimas, afectan de forma negativa en la producción de alpacas -0,06 y -0,02",
       "figure": {
         "value": "−0,06",
@@ -69,7 +69,7 @@
     },
     {
       "message": "En Puno, temperaturas mínimas más altas se asociaron con una menor producción de alpacas entre 1995 y 2019.",
-      "explanation": "El análisis comparó las temperaturas mínimas anuales con la producción registrada durante 24 años. La asociación fue negativa en la crianza de alpacas.",
+      "explanation": "El análisis comparó las temperaturas mínimas anuales con la producción registrada entre 1995 y 2019. La asociación fue negativa en la crianza de alpacas.",
       "quote": "mayores precipitaciones pluviales y temperaturas mínimas, afectan de forma negativa en la producción de alpacas -0,06 y -0,02",
       "figure": {
         "value": "−0,02",
@@ -91,5 +91,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio usa 24 datos anuales y sus resultados no permiten afirmar que el clima sea la única causa de los cambios en la producción. La proyección futura depende de factores externos e internos favorables."
+  "limits": "El estudio usa 24 datos anuales y sus resultados no permiten afirmar que el clima sea la única causa de los cambios en la producción. La proyección futura depende de factores externos e internos favorables.",
+  "checker": "gpt-6.1-terra"
 }

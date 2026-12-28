@@ -55,11 +55,11 @@
   "findings": [
     {
       "message": "En el valle del Chillón, una mezcla con 70% de estiércol de vaca dio el mayor rendimiento de metano entre las probadas.",
-      "explanation": "Entre las mezclas probadas, la que combinó estiércol de vaca con residuos orgánicos dio el mayor rendimiento de metano.",
+      "explanation": "Compararon varias mezclas mediante cálculos y midieron el resultado de la elegida en un biodigestor pequeño alimentado con residuos orgánicos y estiércol bovino. El resultado se relaciona con un mejor equilibrio de nutrientes, mayor estabilidad microbiana y los efectos de combinar ambos materiales.",
       "quote": "The chosen ratio of 30% organic waste and 70% cattle manure proved to be the most efficient among the mixtures tested, achieving 63.75 L CH4/kg organic matter and exceeding the typical range of 30 to 60 L/kg reported for small-scale biodigesters without advanced controls.",
       "figure": {
         "value": "63,75 L por kilo",
-        "meaning": "biogás producido por kilo de materia orgánica"
+        "meaning": "metano producido por kilo de materia orgánica"
       },
       "kind": "observado",
       "zones": [
@@ -101,5 +101,6 @@
       "interest": 3
     }
   ],
-  "limits": "El trabajo prueba el diseño en un caso del valle del Chillón, por lo que no confirma el mismo rendimiento en otras regiones o escalas. Los autores señalan que aún falta evaluar su efecto en las cadenas agrícolas y en la economía local."
+  "limits": "El trabajo prueba el diseño en un caso del valle del Chillón, por lo que no confirma el mismo rendimiento en otras regiones o escalas. Los autores señalan que aún falta evaluar su efecto en las cadenas agrícolas y en la economía local.",
+  "checker": "gpt-6.1-terra"
 }

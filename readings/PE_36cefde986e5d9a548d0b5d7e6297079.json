@@ -35,7 +35,7 @@
   "findings": [
     {
       "message": "En Urubamba y Kcayra, la temperatura podría subir casi medio grado entre 2016 y 2045 frente a 1971–2000.",
-      "explanation": "Se compararon mediciones locales de 1965–2012 con proyecciones de tres modelos climáticos. El cambio podría aumentar el calor que enfrentan las familias y los cultivos del valle.",
+      "explanation": "Se usaron mediciones locales de 1965–2012 y datos de tres modelos climáticos para estimar los cambios futuros frente a 1971–2000. El cambio podría aumentar el calor que enfrentan las familias y los cultivos del valle.",
       "quote": "Los resultados de la RE sugieren para el 2016-2045 un clima cálido-seco con el aumento de la temperatura local en promedio de 0,4 °C y la reducción de precipitación de 40% en SON, DEF y MAM, trimestres correspondientes al crecimiento y desarrollo de los cultivos de secano de papa y maíz en Urubamba y granja Kcayra.",
       "figure": {
         "value": "0,4 °C",
@@ -57,5 +57,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las proyecciones corresponden al escenario de emisiones altas RCP8.5 y dependen de que el modelo estadístico siga siendo válido en el futuro. Los modelos no coinciden en cuánto cambiará la lluvia en todas las estaciones."
+  "limits": "Las proyecciones corresponden al escenario de emisiones altas RCP8.5 y dependen de que el modelo estadístico siga siendo válido en el futuro. Los modelos no coinciden en cuánto cambiará la lluvia en todas las estaciones.",
+  "checker": "gpt-6.1-terra"
 }

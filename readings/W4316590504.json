@@ -80,7 +80,7 @@
   "findings": [
     {
       "message": "En el glaciar Quelccaya, los incendios aportan 42 % del hollín que cae, el doble que en Huascarán.",
-      "explanation": "Compararon mediciones de nieve con cálculos para 2014–2019 en ambos glaciares. Esto muestra que el humo pesa más en Quelccaya que en Huascarán.",
+      "explanation": "Compararon mediciones de nieve y hielo con cálculos para 2014–2019. Las mediciones abarcaron cinco años en Huascarán y dos en Quelccaya. Esto muestra que el humo pesa más en Quelccaya que en Huascarán.",
       "quote": "Consistent with these results, we find that the contribution of smoke BC to the total BC flux on Quelccaya is double that on Huascarán (42% vs. 20%).",
       "figure": {
         "value": "42 %",
@@ -104,7 +104,7 @@
     },
     {
       "message": "En glaciares peruanos estudiados, el hollín de incendios podría hacer que la nieve refleje hasta 1,1 % menos luz solar.",
-      "explanation": "El hollín de incendios podría reducir la luz solar que refleja la nieve en los glaciares peruanos estudiados.",
+      "explanation": "Combinaron un modelo de transporte del aire con mediciones en nieve y hielo de cuatro sitios de montaña del Perú y uno de Bolivia. Analizaron el período de 2014 a 2019. Estimaron que el humo de incendios aportó entre 20 % y 70 % del hollín depositado, según el lugar, y que el efecto dependió del tamaño de los granos de nieve.",
       "quote": "The corresponding broadband albedo reductions from smoke BC deposition range from 0.04% to 1.1%, temporally averaged (table S2).",
       "figure": {
         "value": "1,1 %",
@@ -127,5 +127,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no calcula cuánto hielo se derrite por el hollín. La forma accidentada de los Andes y los inventarios de incendios y combustibles introducen incertidumbre."
+  "limits": "El estudio no calcula cuánto hielo se derrite por el hollín. La forma accidentada de los Andes y los inventarios de incendios y combustibles introducen incertidumbre.",
+  "checker": "gpt-6.1-terra"
 }

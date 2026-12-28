@@ -39,7 +39,7 @@
   "findings": [
     {
       "message": "Entre 1962 y 2020, los glaciares de los Andes peruanos perdieron más de la mitad de su superficie.",
-      "explanation": "Se compararon imágenes y fotografías aéreas de las cordilleras peruanas. Esto reduce la reserva de agua congelada disponible para las cuencas.",
+      "explanation": "Se compararon imágenes y fotografías aéreas de las cordilleras peruanas. La pérdida de superficie glaciar reduce la reserva de agua congelada disponible para las cuencas.",
       "quote": "Los resultados muestran que la superficie y volumen en año 1962 (2.349,20 km2 y 69.564 hm3) y en año 2020 (1.049 km2 y 31.686 hm3), ocupando mayor masa glaciar en los Andes Centrales y Andes del Norte. Y a la vez, presenta al año 2020 una evidencia de disminución significativa en superficie (55 %) y volumen (54 %)",
       "figure": {
         "value": "55 %",
@@ -81,5 +81,6 @@
       "interest": 4
     }
   ],
-  "limits": "El cálculo del volumen glaciar se hizo con un modelo y no mide directamente el agua disponible en cada cuenca. La relación entre población y reserva por habitante no demuestra por sí sola que una cause la otra."
+  "limits": "El cálculo del volumen glaciar se hizo con un modelo y no mide directamente el agua disponible en cada cuenca. La relación entre población y reserva por habitante no demuestra por sí sola que una cause la otra.",
+  "checker": "gpt-6.1-terra"
 }

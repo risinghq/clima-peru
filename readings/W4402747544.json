@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "Una aplicación muestra datos de nieve y clima del Huascarán y permite explorar cómo se relacionan.",
-      "explanation": "La aplicación mostró 58 lecturas de abril y mayo de 2023, tomadas de repositorios meteorológicos, y simuló las conexiones de sensores. Los datos revelaron relaciones entre la profundidad de la nieve, la temperatura y el viento, y podrían ayudar a gestionar el agua de montaña.",
+      "explanation": "Reunió datos de repositorios meteorológicos tomados entre abril y mayo de 2023 y simuló la interacción con sensores para probar la aplicación en el Huascarán. La profundidad de la nieve, la temperatura y la velocidad del viento estaban relacionadas, lo que ofrece una primera referencia sobre las condiciones atmosféricas de la alta montaña.",
       "quote": "The analysis of 58 readings, obtained between April and May 2023, showed correlations between variables such as snow depth, temperature, and wind speed , which served to validate the operation of the AR-IoT technology implemented.",
       "figure": {
         "value": "58 lecturas",
@@ -53,5 +53,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las interacciones con sensores fueron simuladas, no medidas directamente en el nevado. Las 58 lecturas solo ofrecen una primera aproximación y no permiten afirmar cambios de largo plazo."
+  "limits": "Las interacciones con sensores fueron simuladas, no medidas directamente en el nevado. Las 58 lecturas solo ofrecen una primera aproximación y no permiten afirmar cambios de largo plazo.",
+  "checker": "gpt-6.1-terra"
 }

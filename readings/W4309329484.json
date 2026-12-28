@@ -68,7 +68,7 @@
   "findings": [
     {
       "message": "El mapa mundial de biomasa tiende a sobreestimar la biomasa de los bosques de la Amazonía peruana.",
-      "explanation": "Compararon el mapa de 2017 con 299 parcelas del inventario forestal en cuatro zonas amazónicas. Usarlo sin ajustes puede inflar los cálculos de biomasa y carbono.",
+      "explanation": "Compararon el mapa de 2017 con 299 parcelas del inventario forestal en cuatro zonas amazónicas. Usar el mapa sin ajustes puede inflar los cálculos de biomasa.",
       "quote": "Our results show that the selected global biomass map tends to overestimate AGB values across the Peruvian Amazonia.",
       "figure": null,
       "kind": "observado",
@@ -85,5 +85,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis cubrió solo los paneles 1 y 2 del inventario, no toda la Amazonía ni todo el país. En algunas zonas hubo pocas parcelas, por lo que sus resultados podrían cambiar cuando avance el inventario."
+  "limits": "El análisis cubrió solo los paneles 1 y 2 del inventario, no toda la Amazonía ni todo el país. En algunas zonas hubo pocas parcelas, por lo que sus resultados podrían cambiar cuando avance el inventario.",
+  "checker": "gpt-6.1-terra"
 }

@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En La Yarada, un modelo podría anticipar hasta 300 días la pérdida de agua de un cultivo de referencia.",
-      "explanation": "Probaron el modelo con registros diarios de La Yarada y calcularon pronósticos de hasta 300 días. Esto puede apoyar la planificación del riego en esta zona seca.",
+      "explanation": "Usaron registros diarios de temperatura, humedad, viento, presión y radiación solar de una estación local, y compararon dos formas de calcular la evapotranspiración con una red neuronal. La forma que primero pronostica las variables del clima funcionó mejor para plazos largos, aunque la precisión disminuye cuanto más se aleja el día previsto.",
       "quote": "The results indicate that using the approaches proposed in this study makes it possible to forecast up to 300 days of daily ETo in advance within a reasonable range of time.",
       "figure": {
         "value": "300 días",
@@ -65,5 +65,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio solo probó el modelo en La Yarada, Tacna, y no demuestra que funcione igual en otras zonas áridas. También señala que la precisión disminuye para pronósticos de más de 300 días."
+  "limits": "El estudio solo probó el modelo en La Yarada, Tacna, y no demuestra que funcione igual en otras zonas áridas. También señala que la precisión disminuye para pronósticos de más de 300 días.",
+  "checker": "gpt-6.1-terra"
 }

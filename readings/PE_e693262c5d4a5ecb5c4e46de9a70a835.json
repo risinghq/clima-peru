@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "Las especies peruanas de Senecio se reparten en diez grupos según la altura y el clima de los lugares donde crecen.",
-      "explanation": "Los investigadores compararon 4 342 registros de herbario con la altura y variables del clima de cada localidad. Esto permite distinguir los ambientes donde se concentra cada grupo de especies.",
+      "explanation": "Los investigadores usaron 4 342 registros de herbario para analizar la relación de cada especie con la altura y las variables del clima promedio de los lugares donde crece. Esto permite distinguir los ambientes donde se concentra cada grupo de especies.",
       "quote": "Un Análisis de Componentes Principales (ACP) reveló la correlación de cada especie con la altitud media, variables climáticas medias e Índice de Termicidad medio de las localidades de una especie, estableciendo 10 grupos ordenados por pisos bioclimáticos.",
       "figure": {
         "value": "10 grupos",
@@ -45,5 +45,6 @@
       "interest": 3
     }
   ],
-  "limits": "El texto no permite saber qué especies o lugares cambiarían en 50 o 100 años. Tampoco indica cuánto cambiaría su distribución."
+  "limits": "El texto no permite saber qué especies o lugares cambiarían en 50 o 100 años. Tampoco indica cuánto cambiaría su distribución.",
+  "checker": "gpt-6.1-terra"
 }

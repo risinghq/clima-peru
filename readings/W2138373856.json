@@ -50,7 +50,7 @@
   "findings": [
     {
       "message": "Los glaciares de la Cordillera Blanca perdieron casi una cuarta parte de su superficie entre 1970 y 2003.",
-      "explanation": "Compararon fotografías aéreas de 1970 con imágenes satelitales de 2003 en toda la cordillera. Hay menos hielo disponible para el agua que baja hacia los valles.",
+      "explanation": "Compararon un inventario basado en fotografías aéreas de 1970 con imágenes satelitales de 2003 que cubrían cerca del 90 % de la cordillera. Para las zonas fuera de las imágenes, estimaron la superficie de los glaciares usando la pérdida observada en la zona cubierta.",
       "quote": "Glaciers of the Cordillera Blanca lost 22.4% of their area from 1970 to 2003, with no significant difference between glaciers on the eastern and western side of the divide;",
       "figure": {
         "value": "22,4 %",
@@ -74,7 +74,7 @@
     },
     {
       "message": "Los glaciares pequeños y bajos de la Cordillera Blanca perdieron hielo más rápido que los grandes.",
-      "explanation": "Relacionaron la pérdida de hielo con el tamaño y la altura de los glaciares. Las comunidades podrían perder antes las reservas de hielo más pequeñas.",
+      "explanation": "Relacionaron la pérdida de hielo con el tamaño y la altura de los glaciares.",
       "quote": "Small low-lying glaciers, with a large proportion of their area in the ablation zone, lost ice at higher rates than larger glaciers;",
       "figure": null,
       "kind": "observado",
@@ -94,5 +94,6 @@
       "interest": 3
     }
   ],
-  "limits": "El inventario de 1970 podría haber sobreestimado el área glaciar hasta en 10 %. El estudio no calcula cambios de volumen porque usó las mismas elevaciones de 1970 para ambos años."
+  "limits": "El inventario de 1970 podría haber sobreestimado el área glaciar hasta en 10 %. El estudio no calcula cambios de volumen porque usó las mismas elevaciones de 1970 para ambos años.",
+  "checker": "gpt-6.1-terra"
 }

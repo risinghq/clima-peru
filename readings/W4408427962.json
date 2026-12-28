@@ -55,7 +55,7 @@
   "findings": [
     {
       "message": "En los bosques de turba del Perú, tres cuartas partes de las emisiones por incendios están ligadas a la agricultura.",
-      "explanation": "Se compararon las emisiones de gases producidas por incendios en alteraciones de bosques de turba entre 2020 y 2021. La cifra vincula la mayor parte de este daño con actividades agrícolas.",
+      "explanation": "Se estimaron las emisiones de gases producidas por incendios en alteraciones de bosques de turba durante 2020 y 2021. La cifra vincula la mayor parte de este daño con actividades agrícolas.",
       "quote": "Fire-related emissions accounted for half of emissions and were predominantly linked to agriculture, comprising 80% in Indonesia, 75% in Peru, and 95% in DRC.",
       "figure": {
         "value": "75 %",
@@ -76,5 +76,6 @@
       "interest": 4
     }
   ],
-  "limits": "Son estimaciones basadas en imágenes satelitales, factores de emisión y mil eventos muestreados por país; no son mediciones directas de cada incendio. El estudio no permite saber cómo cambian estas emisiones fuera de 2020 y 2021."
+  "limits": "Son estimaciones basadas en imágenes satelitales, factores de emisión y mil eventos muestreados por país; no son mediciones directas de cada incendio. El estudio no permite saber cómo cambian estas emisiones fuera de 2020 y 2021.",
+  "checker": "gpt-6.1-terra"
 }

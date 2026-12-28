@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En las zonas bajas de Tacna y Moquegua llovió más de 20 milímetros, algo muy poco usual para la región.",
-      "explanation": "El reporte registró lluvias superiores a ese valor el 21 de febrero de 2020 y las comparó con el comportamiento habitual. Fue un evento excepcional para la zona baja del sur peruano.",
+      "explanation": "El reporte analizó la humedad del aire, los vientos y el movimiento de una burbuja fría sobre el sur peruano, y comparó la cantidad de agua en el aire con el promedio climático de la costa de Tacna. La humedad y la inestabilidad del ambiente favorecieron las precipitaciones cuando ese sistema avanzó desde Bolivia.",
       "quote": "Tacna y Moquegua fueron las que presentaron precipitaciones superiores a los 20mm (percentil 99), siendo poco usual para la región.",
       "figure": {
         "value": "20 mm",
@@ -48,7 +48,7 @@
     },
     {
       "message": "Una burbuja fría que avanzó desde Bolivia ayudó a disparar la lluvia intensa en Tacna y Moquegua.",
-      "explanation": "El reporte siguió su desplazamiento desde el sur de Bolivia y relacionó su avance con el inicio de las lluvias. La combinación con aire húmedo e inestable favoreció el evento.",
+      "explanation": "El reporte siguió el desplazamiento de la burbuja fría desde el sur de Bolivia y relacionó su avance con el inicio de las lluvias. La combinación con aire húmedo e inestable favoreció el evento.",
       "quote": "una burbuja fría ciclónica presente al extremo sur de Bolivia (ver figura 3) se desplazó paulatinamente hacia el noroeste propiciando advección de vorticidad ciclónica sobre la región sur de Tacna y Moquegua a su paso, el cual fue el disparador para la ocurrencia de lluvias en la región en mención",
       "figure": null,
       "kind": "observado",
@@ -69,5 +69,6 @@
       "interest": 3
     }
   ],
-  "limits": "El reporte describe un evento puntual y no permite afirmar que estas lluvias se volverán más frecuentes. La humedad se estimó con un modelo numérico, no con una medición directa en cada lugar."
+  "limits": "El reporte describe un evento puntual y no permite afirmar que estas lluvias se volverán más frecuentes. La humedad se estimó con un modelo numérico, no con una medición directa en cada lugar.",
+  "checker": "gpt-6.1-terra"
 }

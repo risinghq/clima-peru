@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Pisco, los vientos extremos de la corriente costera superaron los 12 metros por segundo y fueron clasificados como fuertes.",
-      "explanation": "El equipo analizó datos atmosféricos y observaciones de aviones entre 2004 y 2014, y fijó ese umbral para Pisco. Esto identifica cuándo el viento costero puede ser especialmente fuerte.",
+      "explanation": "El equipo analizó datos atmosféricos y observaciones de estaciones meteorológicas en aeropuertos entre 2004 y 2014, y fijó ese umbral para Pisco. Esto identifica cuándo el viento costero puede ser especialmente fuerte.",
       "quote": "En primer lugar, el método POT (Peak Over Threshold) permitió determinar casos extremos de velocidad del viento superiores a 12 m.s -1 en la estación Pisco (14.8°S) con una categoría fuerte a lo largo de la costa.",
       "figure": {
         "value": "12 m/s",
@@ -44,5 +44,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no describe con detalle toda la estructura vertical del jet porque usa un reanálisis de resolución limitada. Tampoco analiza los eventos extremos de viento del verano."
+  "limits": "El estudio no describe con detalle toda la estructura vertical del jet porque usa un reanálisis de resolución limitada. Tampoco analiza los eventos extremos de viento del verano.",
+  "checker": "gpt-6.1-terra"
 }

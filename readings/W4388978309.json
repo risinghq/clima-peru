@@ -42,7 +42,7 @@
     },
     {
       "message": "En el Perú, las inundaciones golpean más a los asentamientos urbanos poco desarrollados que a las familias rurales aisladas.",
-      "explanation": "La comparación encontró más casos en asentamientos urbanos menos desarrollados. La falta de servicios básicos aparece ligada a una mayor exposición.",
+      "explanation": "La predicción se obtuvo al entrenar un modelo con datos de hogares peruanos y comparar sus condiciones de vivienda y acceso a servicios. El acceso a agua potable, alumbrado y drenaje se menciona entre las condiciones que pueden hacer más susceptibles a las familias rurales. Tener computadora se asoció con una menor probabilidad de verse afectado por inundaciones.",
       "quote": "Inundações são mais comuns em assentamentos urbanos menos desenvolvidos do que em famílias rurais isoladas.",
       "figure": null,
       "kind": "observado",
@@ -59,7 +59,7 @@
     },
     {
       "message": "En el Perú, los deslizamientos afectan más a comunidades rurales alejadas de ciudades y mercados, sobre todo en lugares altos.",
-      "explanation": "El análisis halló mayor afectación en comunidades rurales ubicadas a mayor altitud y más lejos de ciudades y mercados. El aislamiento puede complicar la llegada de ayuda.",
+      "explanation": "El análisis halló mayor afectación en comunidades rurales ubicadas a mayor altitud y más lejos de ciudades y mercados.",
       "quote": "Comunidades rurais são mais afetadas por deslizamentos, especialmente aquelas localizadas em altitudes mais elevadas e maiores distâncias das cidades e mercados.",
       "figure": null,
       "kind": "observado",
@@ -77,5 +77,6 @@
       "interest": 4
     }
   ],
-  "limits": "El análisis identifica asociaciones útiles para predecir qué familias podrían verse afectadas, pero no demuestra que la pobreza, la distancia o los servicios causen esos desastres. No permite afirmar que las predicciones funcionen igual fuera del Perú o para otros peligros."
+  "limits": "El análisis identifica asociaciones útiles para predecir qué familias podrían verse afectadas, pero no demuestra que la pobreza, la distancia o los servicios causen esos desastres. No permite afirmar que las predicciones funcionen igual fuera del Perú o para otros peligros.",
+  "checker": "gpt-6.1-terra"
 }

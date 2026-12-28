@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "La cuenca del Chicama tiene un déficit anual de agua y no cubre la demanda hasta el punto de control de Salinar.",
-      "explanation": "El balance comparó la lluvia, la evaporación y el caudal medio entre 1969 y 1999. Esto indica una falta de agua superficial para los usos de la cuenca.",
+      "explanation": "El balance comparó la lluvia con el agua que se evapora y la que liberan las plantas, con datos de 1969 a 1999. Al considerar también el caudal medio medido, el estudio indica una falta de agua superficial para los usos de la cuenca.",
       "quote": "A nivel muiltianual la cuenca hasta el punto de control (Salinar) presenta una precipitción media areal de 583,2 mm y una evapotranpiración media areal de 843,7 mm, lo que significa un déficit de 260,5 mm.",
       "figure": {
         "value": "260,5 mm",
@@ -64,5 +64,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio describe condiciones históricas de 1969 a 1999; no permite afirmar cómo cambiará el agua en el futuro. Analiza el balance superficial y no la disponibilidad de agua subterránea."
+  "limits": "El estudio describe condiciones históricas de 1969 a 1999; no permite afirmar cómo cambiará el agua en el futuro. Analiza el balance superficial y no la disponibilidad de agua subterránea.",
+  "checker": "gpt-6.1-terra"
 }

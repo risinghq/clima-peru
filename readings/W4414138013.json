@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En Punta Hermosa, más de 10 mm de lluvia en un evento se asociaron de forma consistente con el inicio de huaicos.",
-      "explanation": "Analizaron lluvias y huaicos ocurridos en 2017 y 2023 mediante datos horarios y mapas de inundación. Esta cantidad sirve como señal de alerta para la zona.",
+      "explanation": "Compararon lluvias estimadas por hora con los huaicos registrados en Punta Hermosa durante dos periodos de 2017 y 2023. Los eventos sin huaico quedaron por debajo de la curva de referencia, aunque hubo un caso extremo sin huaico observado que podría ser actividad no registrada o una falsa alarma.",
       "quote": "The regression curve serves to describe the lower bound of rainfall conditions that historically led to mudflows, and supports the establishment of a practical threshold–where cumulative rainfall exceeding 10 mm is consistently associated with mudflow initiation in the study area.",
       "figure": {
         "value": "10 mm",
@@ -88,5 +88,6 @@
       "interest": 4
     }
   ],
-  "limits": "Los umbrales se basan principalmente en dos eventos y en lluvias estimadas por una cuadrícula, no en mediciones horarias directas. No constituyen todavía un sistema operativo de pronóstico en tiempo real."
+  "limits": "Los umbrales se basan principalmente en dos eventos y en lluvias estimadas por una cuadrícula, no en mediciones horarias directas. No constituyen todavía un sistema operativo de pronóstico en tiempo real.",
+  "checker": "gpt-6.1-terra"
 }

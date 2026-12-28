@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En el río Motupe, la obra simulada desviaría casi la mitad del caudal durante una avenida de diseño.",
-      "explanation": "El modelo calculó que la estructura desviaría 417,5 de 905,8 metros cúbicos por segundo en una avenida de 25 años. Es la capacidad de referencia de la obra antes de considerar el lecho móvil.",
+      "explanation": "Lo estimaron con un análisis de lluvias y caudales ajustado a marcas de agua, junto con un modelo del río, y compararon tres formas de mover sedimentos. El sedimento que viaja suspendido sería el escenario más desfavorable, porque reduciría el caudal desviado en un 14%.",
       "quote": "En condiciones de lecho fijo, la estructura logra derivar 417.5 m3/s de los 905.8 m3/s que la cuenca produce para el tiempo de retorno de diseño.",
       "figure": {
         "value": "417,5 m³/s",
@@ -70,5 +70,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las cifras corresponden a simulaciones de una alternativa de obra y a una avenida con período de retorno de 25 años. No permiten asegurar el desempeño de la estructura en otros eventos ni después de construirla."
+  "limits": "Las cifras corresponden a simulaciones de una alternativa de obra y a una avenida con período de retorno de 25 años. No permiten asegurar el desempeño de la estructura en otros eventos ni después de construirla.",
+  "checker": "gpt-6.1-terra"
 }

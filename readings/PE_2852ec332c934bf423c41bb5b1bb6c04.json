@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En la ruta Trujillo-Lima, mejores hábitos de conducción y operación podrían ahorrar hasta 5,76 galones por viaje.",
-      "explanation": "Se analizaron tres ómnibus con datos de peso, velocidad, ubicación, clima y conducción. El ahorro calculado señala cuánto podrían bajar el gasto y las emisiones por viaje.",
+      "explanation": "Se analizaron tres ómnibus con datos de peso, velocidad, ubicación, clima y conducción. El ahorro calculado señala cuánto podrían reducir el consumo de combustible por viaje.",
       "quote": "El modelo matemático obtenido por regresión lineal múltiple permitió cuantificar la influencia de cada una de las variables y estimar que las mejores condiciones conductuales y operacionales consiguen ahorros de hasta 5.76 galones por viaje en la ruta Trujillo – Lima",
       "figure": {
         "value": "5,76 galones por viaje",
@@ -52,7 +52,7 @@
       "explanation": "El cálculo aplicó el ahorro estimado a una cuarta parte de los buses matriculados entre 2010 y 2018. El resultado proyecta un menor consumo y menos emisiones a escala nacional.",
       "quote": "Sí esta mejora se consiguiera en el 25% de la flota vehicular matriculada en el Perú entre el 2010 y 2018 se alcanzaría un ahorro de combustible de 878,201.69 galones y una reducción de 9´348,688 Kg CO2eq al año.",
       "figure": {
-        "value": "9´348,688 kg de CO2 equivalente",
+        "value": "9 348 688 kg de CO₂ equivalente",
         "meaning": "Emisiones reducidas cada año"
       },
       "kind": "proyectado",
@@ -67,5 +67,6 @@
       "interest": 3
     }
   ],
-  "limits": "El modelo se construyó con datos de solo tres ómnibus y no demuestra que el ahorro se logre en toda la flota. La proyección nacional supone que la mejora se aplica a 25% de los buses matriculados entre 2010 y 2018."
+  "limits": "El modelo se construyó con datos de solo tres ómnibus y no demuestra que el ahorro se logre en toda la flota. La proyección nacional supone que la mejora se aplica a 25% de los buses matriculados entre 2010 y 2018.",
+  "checker": "gpt-6.1-terra"
 }

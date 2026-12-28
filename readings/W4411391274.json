@@ -83,7 +83,7 @@
   "findings": [
     {
       "message": "Durante El Niño, se estimaron menos nutrientes en los primeros 200 metros del mar peruano.",
-      "explanation": "La disminución estimada de nutrientes se concentró principalmente en los primeros 200 metros del mar peruano durante El Niño.",
+      "explanation": "Las estimaciones se obtuvieron con una red neuronal entrenada con datos marinos de 2003 a 2021 y comprobada con mediciones independientes. La estratificación intensa se relacionó con el consumo de fosfatos y nitratos, mientras que los silicatos disminuyeron en toda la columna de agua.",
       "quote": "The estimated nutrients from CANYON-PU under these settings are shown in Figures 9g–l revealing a general depletion of nutrients, primarily in the upper 200 m, when the El Niño event was active.",
       "figure": {
         "value": "200 m",
@@ -106,5 +106,6 @@
       "interest": 3
     }
   ],
-  "limits": "El modelo sobreestima los nutrientes cerca de la superficie y pierde precisión por debajo de 400 a 500 metros. La aplicación con planeadores marinos no pudo compararse con mediciones directas de nutrientes."
+  "limits": "El modelo sobreestima los nutrientes cerca de la superficie y pierde precisión por debajo de 400 a 500 metros. La aplicación con planeadores marinos no pudo compararse con mediciones directas de nutrientes.",
+  "checker": "gpt-6.1-terra"
 }

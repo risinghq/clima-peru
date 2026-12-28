@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "La temperatura del mar y la clorofila varían juntas en ciclos de poco más de tres años frente a la costa peruana.",
-      "explanation": "Entre 2003 y 2021, la temperatura superficial del mar y la clorofila compartieron ciclos de 3,4 años en el norte y centro y de 3,3 años en el sur. Este ritmo se relaciona principalmente con El Niño y La Niña.",
+      "explanation": "Analizaron series diarias de satélite y las compararon con mediciones tomadas en el mar frente a la costa, separando el norte-centro del sur. La coincidencia se vinculó principalmente con El Niño y La Niña.",
       "quote": "El período común de variabilidad interanual fue de 3,4 años en Z1 y 3,3 años en Z2, asociándose principalmente al fenómeno El Niño-Oscilación del Sur (ENSO).",
       "figure": {
         "value": "3,4 años",
@@ -57,5 +57,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los resultados describen asociaciones entre las variables, pero no demuestran que el viento sea la causa directa de los cambios en la clorofila o la temperatura. El estudio analiza dos sectores del mar peruano y no permite generalizar estos ciclos a todo el país."
+  "limits": "Los resultados describen asociaciones entre las variables, pero no demuestran que el viento sea la causa directa de los cambios en la clorofila o la temperatura. El estudio analiza dos sectores del mar peruano y no permite generalizar estos ciclos a todo el país.",
+  "checker": "gpt-6.1-terra"
 }

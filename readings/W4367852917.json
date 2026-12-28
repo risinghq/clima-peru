@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "En los Andes del sur, por encima de 1500 metros, noviembre tiene la temperatura máxima promedio más alta.",
-      "explanation": "Se analizaron registros de 1964 a 2018 en Arequipa, Moquegua y Tacna. Esto cambia el momento de mayor calor esperado en las zonas altas.",
+      "explanation": "Se reunieron y ajustaron datos de temperatura y lluvia de 119 estaciones de Arequipa, Moquegua y Tacna. Con ellos se elaboraron mapas climáticos, que se evaluaron mediante validación cruzada. En las zonas altas, el periodo con las temperaturas máximas promedio más altas no coincide con el de las zonas bajas, donde ocurre durante el verano austral.",
       "quote": "As for the areas above 1500 m.a.s.l. (western slopes and altiplano), the warmer months are September, October and November, the warmest being November with an average of 20.1 °C",
       "figure": {
         "value": "20,1 °C",
@@ -84,5 +84,6 @@
       "interest": 3
     }
   ],
-  "limits": "La lluvia estimada en las lomas no pudo verificarse directamente porque solo había dos estaciones allí. Estas superficies describen el clima observado y no proyectan cómo cambiará en el futuro."
+  "limits": "La lluvia estimada en las lomas no pudo verificarse directamente porque solo había dos estaciones allí. Estas superficies describen el clima observado y no proyectan cómo cambiará en el futuro.",
+  "checker": "gpt-6.1-terra"
 }

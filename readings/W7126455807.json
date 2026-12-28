@@ -91,7 +91,7 @@
   "findings": [
     {
       "message": "En cuencas de Amazonas, el cambio de uso del suelo podría reducir los caudales mínimos hasta 39% y elevar los máximos más de 5%.",
-      "explanation": "Los escenarios de cambio de uso del suelo proyectan caudales mínimos menores y máximos mayores en las cuencas estudiadas de Amazonas.",
+      "explanation": "Compararon escenarios de uso del suelo entre 2020 y 2050 con un modelo hidrológico en las cuencas de Leimebamba y Molinopampa. La expansión agrícola aceleraría la escorrentía y reduciría el aporte de agua subterránea, sobre todo en las subcuencas altas.",
       "quote": "LULC’s future scenarios project significant impacts on flow regimes, highlighting reductions of up to 39% in minimum flows and increases in more than 5% in maximum flows.",
       "figure": {
         "value": "39 %",
@@ -163,5 +163,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las proyecciones usan un clima estático y simplifican los cambios sociales y ambientales. El caudal se calibró con una sola estación de medición."
+  "limits": "Las proyecciones usan un clima estático y simplifican los cambios sociales y ambientales. El caudal se calibró con una sola estación de medición.",
+  "checker": "gpt-6.1-terra"
 }

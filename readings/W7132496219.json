@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "El mar peruano produce más vida cerca de Puerto Pizarro, Chicama, Chimbote, Callao y Pisco.",
-      "explanation": "El modelo calculó la producción entre 1988 y 2021 con observaciones y datos satelitales. Esas zonas concentran los mayores valores y son relevantes para la vida marina y la pesca.",
+      "explanation": "El modelo usó observaciones de 1988 a 2021 y datos satelitales para calcular la producción. Esas zonas concentran los mayores valores y son relevantes para la vida marina y la pesca.",
       "quote": "La PPI promedio es de 40 molC m-2y -1, concentrada en tres zonas cerca de la costa: Puerto Pizarro, entre Chicama y Chimbote, y desde Callao hasta Pisco.",
       "figure": {
         "value": "40 molC m² al año",
@@ -109,5 +109,6 @@
       "interest": 3
     }
   ],
-  "limits": "La producción fue calculada con un modelo que combina datos satelitales y observaciones, no medida continuamente en todo el mar. El estudio no permite afirmar por sí solo cómo cambiarán las pesquerías o la producción en el futuro."
+  "limits": "La producción fue calculada con un modelo que combina datos satelitales y observaciones, no medida continuamente en todo el mar. El estudio no permite afirmar por sí solo cómo cambiarán las pesquerías o la producción en el futuro.",
+  "checker": "gpt-6.1-terra"
 }

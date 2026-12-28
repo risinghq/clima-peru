@@ -72,7 +72,7 @@
   "findings": [
     {
       "message": "El árbol Polylepis weberbaueri crecería en zonas altas del sur del Perú y Bolivia.",
-      "explanation": "El modelo comparó el clima, la altura y otras características del terreno para estimar dónde crecería cada especie. Esto señala que conservar sus bosques requiere enfocarse en las partes altas de los Andes del sur.",
+      "explanation": "El modelo usó datos del clima y la altura para estimar dónde crecería cada especie.",
       "quote": "The predicted distribution model for P. sericea indicated that the species could be located in a variety of habitats along the Andean Cordillera, while P. weberbaueri was restricted to the high elevations of southern Peru and Bolivia.",
       "figure": null,
       "kind": "proyectado",
@@ -89,5 +89,6 @@
       "interest": 3
     }
   ],
-  "limits": "El modelo estima dónde podrían estar las especies, pero no confirma que allí existan todos los bosques. Tampoco calcula cuánto cambiaría su distribución en el futuro."
+  "limits": "El modelo estima dónde podrían estar las especies, pero no confirma que allí existan todos los bosques. Tampoco calcula cuánto cambiaría su distribución en el futuro.",
+  "checker": "gpt-6.1-terra"
 }

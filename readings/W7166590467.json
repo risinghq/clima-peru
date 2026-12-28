@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En Lima, las conexiones de acero desmontables emitirían 62 % menos que las soldadas permanentes al reutilizarse tres veces.",
-      "explanation": "El cálculo comparó una conexión desmontable con una soldada durante tres reutilizaciones. La mayor reducción provino de evitar fabricar acero nuevo.",
+      "explanation": "El cálculo comparó una conexión desmontable reutilizada tres veces con una soldada de un solo uso. La mayor reducción provino de evitar fabricar acero nuevo.",
       "quote": "Over three reuse cycles, DST connections achieved a total LCA GWP of 410 kg CO₂ eq, 62% lower than welded permanent connections (1,080 kg CO₂ eq)",
       "figure": {
         "value": "62 %",
@@ -71,5 +71,6 @@
       "interest": 3
     }
   ],
-  "limits": "El análisis solo cubrió edificios de hasta cinco pisos. Las emisiones podrían variar hasta ±15 % porque se usaron datos europeos sobre la producción de acero, y la pérdida de capacidad tras tres desmontajes aún no se probó físicamente."
+  "limits": "El análisis solo cubrió edificios de hasta cinco pisos. Las emisiones podrían variar hasta ±15 % porque se usaron datos europeos sobre la producción de acero, y la pérdida de capacidad tras tres desmontajes aún no se probó físicamente.",
+  "checker": "gpt-6.1-terra"
 }

@@ -92,7 +92,7 @@
   "findings": [
     {
       "message": "En el Perú, las semanas más cálidas se asociaron con más consultas por diarrea infantil durante las tres semanas siguientes.",
-      "explanation": "Se compararon semanalmente las temperaturas y las consultas de menores de cinco años en 194 provincias entre 2005 y 2015. Esto señala una mayor presión sobre la atención infantil en semanas más cálidas.",
+      "explanation": "Se compararon semanalmente las temperaturas y las consultas de menores de cinco años en 194 provincias entre 2005 y 2015. Esto señala una mayor presión sobre la atención infantil en las semanas siguientes a las más cálidas.",
       "quote": "Nationally, an increase of 1 °C in temperature across the 3 weeks prior to diarrhea cases was associated with a 3.8% higher rate of childhood clinic visits for diarrhea",
       "figure": {
         "value": "3,8 %",
@@ -156,5 +156,6 @@
       "interest": 4
     }
   ],
-  "limits": "El análisis relaciona datos de provincias y no permite probar que el calor o El Niño causen cada caso. Midió consultas en clínicas, no todos los episodios de diarrea, y no incluyó lluvias ni sequías directamente."
+  "limits": "El análisis relaciona datos de provincias y no permite probar que el calor o El Niño causen cada caso. Midió consultas en clínicas, no todos los episodios de diarrea, y no incluyó lluvias ni sequías directamente.",
+  "checker": "gpt-6.1-terra"
 }

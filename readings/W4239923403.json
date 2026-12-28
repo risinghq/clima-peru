@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "Aunque Perú produce bioetanol, en 2019 las importaciones cubrieron casi todo el consumo interno.",
-      "explanation": "En 2019, el 96 % del bioetanol consumido en Perú llegó del extranjero, pese a que el país también lo produce.",
+      "explanation": "La autora revisó registros de importaciones y consumo entre 2010 y 2019, con datos del Ministerio de Energía y Minas y de la Superintendencia Nacional de Aduanas y de Administración Tributaria. Los principales importadores adquirían bioetanol de Estados Unidos. Según la autoridad de competencia, el bioetanol importado de ese país tenía precios subvaluados, por lo que impuso derechos compensatorios.",
       "quote": "Al 2019, el 96 % del consumo interno lo cubrían importaciones de bioetanol.",
       "figure": {
         "value": "96 %",
@@ -47,7 +47,7 @@
     },
     {
       "message": "En Perú, el bioetanol habría reducido ligeramente algunos contaminantes ligados al uso y la transformación de energía.",
-      "explanation": "Para 2016 se estimó una reducción pequeña de algunos contaminantes ligados al uso y la transformación de energía gracias al bioetanol.",
+      "explanation": "Se estimó para 2016, usando factores de emisión del Ministerio del Ambiente y datos de consumo y emisiones del Ministerio de Energía y Minas. La mayor disminución correspondió a los óxidos de azufre, mientras que el material particulado no cambió.",
       "quote": "El impacto del uso del bioetanol combustible es positivo en la reducción de contaminantes asociados al uso y transformación de energía, aunque poco significativo.",
       "figure": null,
       "kind": "observado",
@@ -65,5 +65,6 @@
       "interest": 2
     }
   ],
-  "limits": "La política habría reducido los gases de efecto invernadero, pero el estudio no puede calcular cuánto porque desconoce el ciclo de vida del bioetanol importado. Además, la falta de metas cuantificables impide saber si se cumplieron las expectativas originales."
+  "limits": "La política habría reducido los gases de efecto invernadero, pero el estudio no puede calcular cuánto porque desconoce el ciclo de vida del bioetanol importado. Además, la falta de metas cuantificables impide saber si se cumplieron las expectativas originales.",
+  "checker": "gpt-6.1-terra"
 }

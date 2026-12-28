@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En el corredor Javier Prado, cambiar buses de combustible por eléctricos podría reducir cuatro quintas partes de las emisiones por ruta.",
-      "explanation": "El estudio calculó las emisiones de ambos tipos de bus para una ruta del corredor. La diferencia orienta decisiones sobre el cambio de flota.",
+      "explanation": "El estudio calculó las emisiones de ambos tipos de bus para rutas del corredor. La diferencia orienta decisiones sobre el cambio de flota.",
       "quote": "Las emisiones se presentan en dióxido de carbono equivalente (CO2eq), por ello se estimó que los buses de GNV y diésel generaron 16 901,50 kgCO2eq por ruta; mientras que el uso de buses eléctricos reduciría en 80,4%.",
       "figure": {
         "value": "80,4 %",
@@ -54,7 +54,7 @@
     },
     {
       "message": "En el corredor Javier Prado de Lima, los buses eléctricos podrían gastar casi tres cuartas partes menos energía en cada recorrido.",
-      "explanation": "Se comparó la energía usada por buses de gas y diésel con la de buses eléctricos en una ruta. El resultado señala una diferencia importante en el consumo del transporte público.",
+      "explanation": "Se comparó la energía usada por buses de gas y diésel con la que usarían buses eléctricos en rutas del corredor. El resultado señala una diferencia importante en el consumo del transporte público.",
       "quote": "De igual manera, la energía generada por los buses de GNV y diésel genera 0,238 TJ por ruta, mientras que los buses eléctricos reducirían en 74,9% el consumo de energía.",
       "figure": {
         "value": "74,9 %",
@@ -76,5 +76,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio calcula escenarios para buses eléctricos; no mide una flota eléctrica operando en la avenida. Sus resultados corresponden a este corredor y no permiten estimar el efecto en todo Lima."
+  "limits": "El estudio calcula escenarios para buses eléctricos; no mide una flota eléctrica operando en la avenida. Sus resultados corresponden a este corredor y no permiten estimar el efecto en todo Lima.",
+  "checker": "gpt-6.1-terra"
 }

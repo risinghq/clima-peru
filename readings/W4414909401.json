@@ -62,7 +62,7 @@
   "findings": [
     {
       "message": "En la costa central y la selva alta del norte del Perú, la tasa de dengue subió hasta 53 veces tras ciertas condiciones del clima.",
-      "explanation": "Se compararon casos semanales y condiciones del clima entre 2001 y 2022 en seis zonas. El mayor salto se observó en estas dos áreas, aunque partían de niveles distintos.",
+      "explanation": "Se compararon casos semanales y condiciones del clima entre 2001 y 2022 en seis zonas. El mayor salto se observó en la costa central y la selva alta del norte del Perú, aunque partían de niveles distintos.",
       "quote": "The Central Coast and North-High Rainforest zones experienced the most significant increases, with incidence rates rising 53-fold from baseline levels (0.13 cases and 2.4 cases per 100,000, respectively).",
       "figure": {
         "value": "53 veces",
@@ -84,7 +84,7 @@
     },
     {
       "message": "En la costa norte del Perú hubo 56 casos de dengue por cada 100 000 habitantes cuando coincidieron ciertas condiciones del clima.",
-      "explanation": "Se analizaron los casos semanales y la lluvia, humedad y temperatura entre 2001 y 2022. La costa norte tuvo la mayor presencia promedio de dengue y sus casos se dispararon cuando coincidieron esos umbrales.",
+      "explanation": "Se analizaron los casos semanales y la lluvia, humedad y temperatura entre 2001 y 2022. La costa norte tuvo la mayor presencia promedio de dengue y sus casos se dispararon tras registrarse esas condiciones del clima en distintas semanas.",
       "quote": "The North Coast had the highest average dengue incidence, with rates surging sevenfold when climatic thresholds were met (56 cases per 100,000 inhabitants).",
       "figure": {
         "value": "56 casos por cada 100 000 habitantes",
@@ -105,7 +105,7 @@
     },
     {
       "message": "En seis zonas del Perú, ciertas condiciones del clima podrían ayudar a anticipar aumentos del dengue con semanas de anticipación.",
-      "explanation": "El análisis buscó condiciones semanales que aparecían hasta 20 semanas antes de los aumentos de dengue entre 2001 y 2022. Esto podría ayudar a detectar señales de alerta, aunque no asegura que ocurra un brote.",
+      "explanation": "Compararon promedios semanales del clima y las tasas semanales de dengue en distritos agrupados por zona climática, y calcularon con una técnica de comparación el desfase entre ambos. Luego usaron un modelo para identificar las condiciones climáticas vinculadas con aumentos del dengue. La temperatura del aire apareció con frecuencia entre las combinaciones de condiciones vinculadas con los aumentos, aunque la relación varió según la zona.",
       "quote": "This study identified distinct climatic thresholds that were met within a 20-week window preceding elevated dengue incidence rates in the six climate zones with the highest dengue prevalence in Peru.",
       "figure": {
         "value": "20 semanas",
@@ -128,5 +128,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las estaciones meteorológicas no representan por completo las diferencias climáticas locales. El análisis tampoco consideró medidas de control, condiciones sociales ni otros factores que influyen en el dengue."
+  "limits": "Las estaciones meteorológicas no representan por completo las diferencias climáticas locales. El análisis tampoco consideró medidas de control, condiciones sociales ni otros factores que influyen en el dengue.",
+  "checker": "gpt-6.1-terra"
 }

@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En Piura, un mayor crecimiento de la temperatura máxima se relaciona con una menor producción de limón a largo plazo.",
-      "explanation": "Compararon producción y temperaturas trimestrales entre 2000 y 2020. El resultado señala una relación de largo plazo que puede afectar el rendimiento del cultivo.",
+      "explanation": "Analizaron los cambios trimestrales de la producción y la temperatura en Piura durante 2000-2020, mediante un modelo estadístico que separa los efectos de corto y largo plazo. La producción cae con fuerza en el tercer y cuarto trimestre de cada año.",
       "quote": "Al estimar el efecto de las variables explicativas sobre la producción piurana de limón se tiene que, en el largo plazo, está inversamente relacionada con la tasa de crecimiento de la temperatura máxima (-0.125)",
       "figure": {
         "value": "−0,125 %",
@@ -53,5 +53,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio encuentra asociaciones en series económicas y climáticas, pero no demuestra que una variable cause por sí sola los cambios en la producción. Sus resultados se refieren a Piura y al periodo 2000–2020; no permiten proyectar el futuro."
+  "limits": "El estudio encuentra asociaciones en series económicas y climáticas, pero no demuestra que una variable cause por sí sola los cambios en la producción. Sus resultados se refieren a Piura y al periodo 2000–2020; no permiten proyectar el futuro.",
+  "checker": "gpt-6.1-terra"
 }

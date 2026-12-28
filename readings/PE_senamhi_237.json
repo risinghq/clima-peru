@@ -35,7 +35,7 @@
   "findings": [
     {
       "message": "En Ate, Lima, el óxido nítrico impide que el ozono se acumule durante el día, incluso cuando hay gases que lo forman.",
-      "explanation": "Midieron ozono y óxido nítrico en tres estaciones entre 2012 y 2017. Esto explica por qué el ozono no se acumula pese a las emisiones urbanas.",
+      "explanation": "Midieron ozono entre 2012 y 2017 y óxido nítrico entre 2015 y 2017 en tres estaciones. Esto explica por qué el ozono no se acumula pese a las emisiones urbanas.",
       "quote": "The maximum ozone concentration of 19.3 ppbv reached at 13:00 LT is lower than the NO concentration at the same time (28.8 ppbv), which illustrates the strong inhibitory effect of NO.",
       "figure": {
         "value": "19,3 partes por mil millones",
@@ -78,5 +78,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las mediciones de gases orgánicos y benceno fueron campañas exploratorias, no un monitoreo continuo de toda Lima. El riesgo de cáncer fue calculado para un escenario residencial y no demuestra casos reales en la población."
+  "limits": "Las mediciones de gases orgánicos y benceno fueron campañas exploratorias, no un monitoreo continuo de toda Lima. El riesgo de cáncer fue calculado para un escenario residencial y no demuestra casos reales en la población.",
+  "checker": "gpt-6.1-terra"
 }

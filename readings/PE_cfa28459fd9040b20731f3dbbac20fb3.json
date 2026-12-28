@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En las 24 regiones del Perú, el agua almacenada sube de diciembre a mayo y baja de junio a noviembre cada año.",
-      "explanation": "Se analizaron datos satelitales mensuales de 2004 a 2016 en las 24 regiones. Esto identifica el ciclo anual del agua almacenada en el país.",
+      "explanation": "Se compararon series mensuales del satélite GRACE durante varios años en las regiones del país. Durante El Niño fuerte de 2015/2016, se observaron picos más intensos de agua almacenada, especialmente evidentes en regiones del norte como Tumbes y Piura.",
       "quote": "El análisis de las series de tiempo de los datos GRACE muestran que el agua total alamacenada tiene un ciclo de carga y recarga anual, en todas las 24 regiones del Perú. Aumenta de diciembre a mayo y disminuyen de junio a noviembre.",
       "figure": {
         "value": "24 regiones",
@@ -87,5 +87,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio no separa cuánto del agua almacenada corresponde a lluvia, suelo, aguas superficiales o agua subterránea. Tampoco contrasta los resultados con mediciones directas en pozos, lagos o lagunas."
+  "limits": "El estudio no separa cuánto del agua almacenada corresponde a lluvia, suelo, aguas superficiales o agua subterránea. Tampoco contrasta los resultados con mediciones directas en pozos, lagos o lagunas.",
+  "checker": "gpt-6.1-terra"
 }

@@ -59,7 +59,7 @@
     },
     {
       "message": "En el Perú, las zonas de transición hacia la llanura amazónica concentran el mayor riesgo de erosión por la lluvia.",
-      "explanation": "El mapa combinó la cantidad de lluvia con la concentración de su poder erosivo en todo el país. Allí se ubican las áreas donde el suelo queda más expuesto a ser removido.",
+      "explanation": "El mapa combinó la cantidad de lluvia con la concentración de su poder erosivo en todo el país. En las zonas de transición hacia la llanura amazónica se ubican las áreas donde el suelo queda más expuesto a ser removido.",
       "quote": "The high-risk areas are found mainly in the region 8 and 9, only some areas were identified in region 7, due to their high rates of precipitation and ED.",
       "figure": null,
       "kind": "observado",
@@ -77,7 +77,7 @@
     },
     {
       "message": "En la Amazonía central del Perú, aumentó el poder erosivo de la lluvia en dos temporadas, pero bajó en el norte y sur de la selva baja.",
-      "explanation": "El estudio comparó las tendencias estacionales de la erosividad entre 2000 y 2020. El cambio no fue igual en toda la Amazonía, por lo que el riesgo varía según la zona y la temporada.",
+      "explanation": "El estudio comparó las tendencias estacionales de la erosividad entre 2000 y 2020. El cambio no fue igual en toda la Amazonía, por lo que el poder erosivo de la lluvia varía según la zona y la temporada.",
       "quote": "The seasonal periods of SON and DJF show an increase in the central low and high Amazon regions with positive annual changes greater than 50 M Jmmha−1h −1, while in the southern and northern low Amazon regions the change is negative at rates of 80 M Jmmha−1h −1.",
       "figure": null,
       "kind": "observado",
@@ -95,5 +95,6 @@
       "interest": 3
     }
   ],
-  "limits": "El producto subestima las tormentas extremas en algunas regiones, lo que puede reducir la erosividad calculada. La escasez de estaciones limita la corrección, especialmente en la región 8."
+  "limits": "El producto subestima las tormentas extremas en algunas regiones, lo que puede reducir la erosividad calculada. La escasez de estaciones limita la corrección, especialmente en la región 8.",
+  "checker": "gpt-6.1-terra"
 }

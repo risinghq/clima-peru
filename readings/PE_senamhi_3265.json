@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En el Rímac, usar toda la historia de caudales máximos eleva hasta 39 % las estimaciones de crecidas frente a usar registros más recientes.",
-      "explanation": "El informe comparó los caudales máximos registrados entre 1920–2014 con los de 1956–2014. Esto puede encarecer o sobredimensionar las obras contra inundaciones.",
+      "explanation": "Compararon los caudales máximos del Rímac registrados durante todo el periodo histórico con los de la etapa posterior al quiebre detectado en mil novecientos cincuenta y cinco. La serie completa tenía relación entre mediciones consecutivas y una tendencia descendente, mientras la reciente cumplía las condiciones para calcular crecidas con mayor confianza.",
       "quote": "los caudales máximos presenta sobrestimaciones de 26% hasta 39% para tiempos de retorno de 5 y 1000 años, con respecto a los caudales máximos del período 1956-2014, respectivamente",
       "figure": {
         "value": "39 %",
@@ -51,7 +51,7 @@
     },
     {
       "message": "En el río Rímac, los caudales máximos podrían seguir bajando durante las próximas décadas.",
-      "explanation": "El informe ajustó los caudales máximos de ventanas de 20 años y proyectó su comportamiento hasta 2050. La baja prevista cambiaría la referencia usada para diseñar obras frente a crecidas.",
+      "explanation": "El informe ajustó los caudales máximos de ventanas de 20 años y proyectó su comportamiento hasta 2050. Recomienda considerar los caudales estimados para diseñar obras frente a crecidas.",
       "quote": "Según estos resultados obtenidos se verifica una tendencia decreciente de los caudales máximos del río Rímac para el horizonte proyectado 2020 - 2050.",
       "figure": null,
       "kind": "proyectado",
@@ -72,5 +72,6 @@
       "interest": 3
     }
   ],
-  "limits": "El informe atribuye la caída observada a las obras de regulación y trasvase y a un clima de menor aporte pluviométrico, pero no separa cuánto corresponde a cada causa. La proyección no permite saber cómo cambiará cada crecida concreta."
+  "limits": "El informe atribuye la caída observada a las obras de regulación y trasvase y a un clima de menor aporte pluviométrico, pero no separa cuánto corresponde a cada causa. La proyección no permite saber cómo cambiará cada crecida concreta.",
+  "checker": "gpt-6.1-terra"
 }

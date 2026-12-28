@@ -39,7 +39,7 @@
   "findings": [
     {
       "message": "En la cuenca del Vilcanota, casi ocho de cada diez litros del caudal corresponden al flujo de base, alimentado en parte por acuíferos profundos.",
-      "explanation": "El estudio calculó el balance hídrico de la cuenca entre 1985 y 2015. Esto muestra la importancia del agua subterránea para el abastecimiento durante la época seca.",
+      "explanation": "El estudio calculó el balance hídrico de la cuenca entre 1985 y 2015. Esto muestra la importancia del agua subterránea para mantener el caudal durante la época seca.",
       "quote": "The baseflow is the main component of the long-term streamflow (78% of it, on average) with an important contribution from deep aquifers that sustains the dry-season baseflow.",
       "figure": {
         "value": "78 %",
@@ -82,5 +82,6 @@
       "interest": 3
     }
   ],
-  "limits": "El reparto entre agua superficial y subterránea se estimó con un modelo y filtros indirectos, no con mediciones directas. Por eso no permite asegurar que el mismo patrón ocurra en toda la cordillera."
+  "limits": "El reparto entre agua superficial y subterránea se estimó con un modelo y filtros indirectos, no con mediciones directas. Por eso no permite asegurar que el mismo patrón ocurra en toda la cordillera.",
+  "checker": "gpt-6.1-terra"
 }

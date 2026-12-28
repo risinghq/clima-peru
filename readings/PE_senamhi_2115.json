@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Sicuani, la temperatura podría subir 1,6 °C en promedio entre 2030 y 2039.",
-      "explanation": "Compararon el promedio de 2030-2039 con los registros de Sicuani de 1971-2000. El cambio puede aumentar la demanda de agua de cultivos y ecosistemas.",
+      "explanation": "Compararon los datos de temperatura del modelo ECHAM 5 para 2030-2039 con los registros de la estación de Sicuani entre 1971 y 2000. Las mayores diferencias aparecen en septiembre y abril, seguidos de junio.",
       "quote": "De las Tablas 11 y 12 se observa que los datos de temperatura sufren un incremento de 1.6°C para el escenario 2030-39.",
       "figure": {
         "value": "1,6 °C",
@@ -47,7 +47,7 @@
     },
     {
       "message": "En Pampas, Apurímac y Urubamba, podría llover más en verano y menos durante los meses secos hacia 2030-2039.",
-      "explanation": "Compararon las lluvias simuladas por varios modelos con sus periodos de referencia. El agua se concentraría más en la época húmeda y escasearía más en la seca.",
+      "explanation": "Compararon las lluvias simuladas por varios modelos con sus periodos de referencia. Las lluvias se concentrarían más en la época húmeda y serían menores en la seca.",
       "quote": "De acuerdo a los modelos climáticos se espera que la precipitación en el horizonte 2030-39 aumente durante los meses de verano y disminuya paro los meses secos",
       "figure": null,
       "kind": "proyectado",
@@ -65,7 +65,7 @@
     },
     {
       "message": "En las cuencas Pampas, Apurímac y Urubamba, las sequías podrían durar menos y afectar menos territorio entre 2012 y 2059.",
-      "explanation": "Simularon las lluvias futuras con tres modelos y las compararon con las sequías de 1970-2008. El resultado proyecta sequías de menor duración, magnitud y extensión que las históricas.",
+      "explanation": "Simularon las lluvias futuras con tres modelos y compararon las sequías obtenidas con las de 1970-2008. El resultado proyecta sequías de menor duración, magnitud y extensión que las históricas.",
       "quote": "Para el horizonte simulado se esperaría una reducción en la duración, magnitud y extensión espacial de las sequías",
       "figure": null,
       "kind": "proyectado",
@@ -82,5 +82,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las cifras futuras son simulaciones bajo el escenario A1B, no predicciones seguras. Los autores piden tomar con mucha precaución los resultados de Angostura y revisar los datos del río Paucartambo."
+  "limits": "Las cifras futuras son simulaciones bajo el escenario A1B, no predicciones seguras. Los autores piden tomar con mucha precaución los resultados de Angostura y revisar los datos del río Paucartambo.",
+  "checker": "gpt-6.1-terra"
 }

@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "Con una tormenta de cien años, el caudal del río Lurín podría cuadruplicarse cerca de Antapucro en unas cuatro horas.",
-      "explanation": "El modelo calculó que, durante una tormenta de seis horas, el caudal subiría de 27,7 a 117,4 metros cúbicos por segundo. La crecida sería muy rápida para quienes viven cerca del río.",
+      "explanation": "El modelo simuló una tormenta de seis horas y comparó el caudal calculado cerca de la estación hidrométrica de Antapucro durante la crecida. Esta rapidez es típica de una cuenca de montaña o pie de monte. El estudio señala que se podrían producir flujos cargados de sedimentos.",
       "quote": "Por ejemplo, para el periodo de retorno de 100 años, la tormenta de 6 horas de duración provoca que, en las inmediaciones de la estación hidrométrica de Antapucro, el caudal pase de 27.7 a 117.4 m3s-1 entre la hora 5.7 y 9.3 de la simulación (~ 3.6 horas), ver Figura 20.",
       "figure": {
         "value": "117,4 metros cúbicos por segundo",
@@ -89,5 +89,6 @@
       "interest": 4
     }
   ],
-  "limits": "El modelo TREX no representa la erosión en cárcavas ni en bancos, la formación de barras o la evolución de meandros. Por eso, estos resultados no permiten calcular con precisión todos los cambios futuros del cauce."
+  "limits": "El modelo TREX no representa la erosión en cárcavas ni en bancos, la formación de barras o la evolución de meandros. Por eso, estos resultados no permiten calcular con precisión todos los cambios futuros del cauce.",
+  "checker": "gpt-6.1-terra"
 }

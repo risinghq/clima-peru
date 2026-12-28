@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En la cuenca del Mantaro, un modelo pudo anticipar heladas entre seis horas y dos días antes.",
-      "explanation": "Se probaron varios modelos con datos meteorológicos de cinco años y pronósticos de hasta 48 horas. Esto abre una ventana de alerta para agricultores y autoridades locales.",
+      "explanation": "Compararon modelos de inteligencia artificial con datos de temperatura, humedad y radiación recogidos durante cinco años por el Instituto Geofísico del Perú y el Servicio Nacional de Meteorología e Hidrología. Los probaron en condiciones simuladas de inversión térmica y del fenómeno de El Niño; la actualización continua de los datos y las redes neuronales profundas podrían mejorar las predicciones a más plazo.",
       "quote": "Los resultados mostraron que Random Forest y Extra Trees fueron los modelos más precisos para predecir heladas en un horizonte de 6 a 48 horas.",
       "figure": {
         "value": "48 horas",
@@ -71,5 +71,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio no demuestra que las alertas reduzcan pérdidas en cultivos, porque no evaluó su uso en campo. Los escenarios de inversión térmica y El Niño fueron simulados, no observados durante una emergencia real."
+  "limits": "El estudio no demuestra que las alertas reduzcan pérdidas en cultivos, porque no evaluó su uso en campo. Los escenarios de inversión térmica y El Niño fueron simulados, no observados durante una emergencia real.",
+  "checker": "gpt-6.1-terra"
 }

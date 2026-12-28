@@ -79,7 +79,7 @@
   "findings": [
     {
       "message": "En Ayacucho, la superficie urbana fue en promedio 5,82 °C más caliente que la rural durante la noche.",
-      "explanation": "Las imágenes tomadas entre 1986 y 2016 muestran una diferencia promedio de 5,82 °C entre la superficie urbana y la rural durante la noche.",
+      "explanation": "Lo determinaron al comparar imágenes Landsat de Ayacucho tomadas entre 1986 y 2016, con mediciones de temperatura de la superficie, vegetación y forma urbana. El aumento se relacionó con más superficies impermeables y menos vegetación; los barrios densos retienen más calor porque dificultan la ventilación y el enfriamiento.",
       "quote": "This change is characterized by the appearance of persistent thermal hotspots, with a temperature difference between urban and rural areas reaching an average of 4.31 ◦C (during the day) and 5.82 ◦C (during the night), a trend strongly correlated with the increase in impervious surfaces and loss of vegetation.",
       "figure": {
         "value": "5,82 °C",
@@ -103,7 +103,7 @@
     },
     {
       "message": "En las zonas más densas e irregulares de Ayacucho, la superficie llegó a estar 3,53 °C más caliente durante la noche que en las menos densas.",
-      "explanation": "Las zonas de Ayacucho con alta densidad de edificios y trazado irregular tuvieron temperaturas mínimas nocturnas de superficie hasta 3,53 °C mayores que las zonas menos densas.",
+      "explanation": "Compararon imágenes Landsat de Ayacucho tomadas entre 1986 y 2016, combinando la temperatura de la superficie con indicadores de vegetación y rasgos de la forma urbana. El calor nocturno se relacionó con edificios que bloquean la salida del calor y reducen la circulación del aire.",
       "quote": "It was demonstrated that urban morphology plays a decisive role as the main determinant of thermal variation, with districts characterized by high building density, irregular layout, and low sky visibility factor presenting significantly higher LST, with minimum nighttime temperatures up to 3.53 ◦C warmer than less dense areas.",
       "figure": {
         "value": "3,53 °C",
@@ -145,5 +145,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las imágenes de 30 metros no permiten ver diferencias de calor en patios individuales ni calles angostas. La topografía andina y la falta de datos sobre contaminación del aire también pueden afectar las estimaciones."
+  "limits": "Las imágenes de 30 metros no permiten ver diferencias de calor en patios individuales ni calles angostas. La topografía andina y la falta de datos sobre contaminación del aire también pueden afectar las estimaciones.",
+  "checker": "gpt-6.1-terra"
 }

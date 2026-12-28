@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En la sierra oriental del norte, algunas sequías moderadas podrían durar el doble y aumentar de intensidad.",
-      "explanation": "Se compararon lluvias observadas entre 1981 y 2019 con proyecciones hasta 2100. Esto anticipa una mayor presión sobre el agua en esa zona.",
+      "explanation": "Se compararon lluvias observadas entre 1981 y 2019 con proyecciones hasta 2100.",
       "quote": "3.1. Subregión SI_1OR, sequías moderadas se intensificarían de 1.0 hasta 1.2; y su duración de 1.5 meses se extendería hasta 3.0 meses. También sequías moderadas más intensas en el orden 1.4 se intensificarían hasta 1.6; y su duración de 3.0 meses se extendería hasta 4.5 meses.",
       "figure": {
         "value": "3,0 meses",
@@ -78,7 +78,7 @@
     },
     {
       "message": "En la sierra sur occidental, algunas sequías extremas podrían durar 15 meses, aunque perderían algo de intensidad.",
-      "explanation": "Se compararon eventos históricos con proyecciones de lluvia para distintos escenarios climáticos. La sequía sería menos intensa, pero permanecería durante más tiempo.",
+      "explanation": "Se compararon la intensidad y la duración de las sequías históricas con las proyectadas para distintos escenarios climáticos, usando datos de lluvia. La sequía sería menos intensa, pero permanecería durante más tiempo.",
       "quote": "Sequias extremas de intensidad 3.2 se atenúan hasta 2.9, y su duración se alarga de 12.5 meses hasta 15.0 meses.",
       "figure": {
         "value": "15,0 meses",
@@ -104,5 +104,6 @@
       "interest": 4
     }
   ],
-  "limits": "Son proyecciones para 2025–2100 bajo dos escenarios climáticos, no predicciones seguras. En varias zonas la dispersión de los resultados impidió establecer una tendencia clara."
+  "limits": "Son proyecciones para 2025–2100 bajo dos escenarios climáticos, no predicciones seguras. En varias zonas la dispersión de los resultados impidió establecer una tendencia clara.",
+  "checker": "gpt-6.1-terra"
 }

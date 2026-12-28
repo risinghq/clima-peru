@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "En la cuenca Coata, las temperaturas máximas mostraron una tendencia al alza durante 48 años.",
-      "explanation": "Se revisaron registros meteorológicos durante 48 años. El aumento fue claro en las temperaturas máximas de la cuenca.",
+      "explanation": "Analizaron series históricas de temperaturas extremas de estaciones meteorológicas seleccionadas por la longitud, la calidad y la consistencia de sus datos, después de corregirlas y comprobar su homogeneidad. Las pruebas estadísticas detectaron cambios anuales significativos en cada estación, mientras que las temperaturas mínimas no cambiaron de forma significativa.",
       "quote": "La tendencia en temperaturas máximas presenta cambios significativos a nivel anual para los periodos analizados en cada estación de la cuenca Coata de 48 años con incremento promedio de 0.05ºC/año.",
       "figure": {
         "value": "0,05 °C/año",
@@ -109,5 +109,6 @@
       "interest": 4
     }
   ],
-  "limits": "El análisis identifica relaciones entre clima y rendimiento, pero no demuestra que una variable climática sea la única causa de los cambios agrícolas. La tendencia regional de las lluvias no fue significativa."
+  "limits": "El análisis identifica relaciones entre clima y rendimiento, pero no demuestra que una variable climática sea la única causa de los cambios agrícolas. La tendencia regional de las lluvias no fue significativa.",
+  "checker": "gpt-6.1-terra"
 }

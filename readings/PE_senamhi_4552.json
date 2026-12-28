@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En Perú, los sistemas de alerta ante heladas eran los más inoperativos: solo uno funcionaba y 16 no funcionaban en 2023.",
-      "explanation": "El diagnóstico comparó el estado de los sistemas según el peligro que vigilan. La mayoría de los sistemas ante heladas no podía brindar el servicio de alerta.",
+      "explanation": "El diagnóstico comparó el estado de los sistemas según el peligro que vigilan. La mayoría de los sistemas ante heladas tenía restringido el servicio de alerta.",
       "quote": "SAT ante heladas: 1 operativo y 16 inoperativos",
       "figure": {
         "value": "16 sistemas",
@@ -49,7 +49,7 @@
     },
     {
       "message": "En Lima Metropolitana, cinco de los doce sistemas de alerta no funcionaban en 2023.",
-      "explanation": "El estudio encontró 7 sistemas operativos y 5 inoperativos. La población que accedía al servicio de alerta temprana alcanzaba a 47 002 personas.",
+      "explanation": "Revisaron la matriz nacional de 2023 y ubicaron cada sistema por distrito y tipo en Lima Metropolitana. Los sistemas eran automatizados o comunitarios y se concentraban en Chaclacayo, Lurigancho-Chosica y Carabayllo.",
       "quote": "Se registraron siete (7) SAT operativos y cinco (5) en estado de inoperatividad:",
       "figure": {
         "value": "5 sistemas",
@@ -73,5 +73,6 @@
       "interest": 4
     }
   ],
-  "limits": "La base de 2023 era información sin control de calidad y tuvo registros duplicados, errores de ubicación y datos omitidos. Lima provincias no fue incluida por falta de información."
+  "limits": "La base de 2023 era información sin control de calidad y tuvo registros duplicados, errores de ubicación y datos omitidos. Lima provincias no fue incluida por falta de información.",
+  "checker": "gpt-6.1-terra"
 }

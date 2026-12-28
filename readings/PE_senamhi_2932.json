@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Urubamba, las temperaturas más altas se asociaron con más maíz, pero la lluvia no mostró una relación clara.",
-      "explanation": "Se compararon temperaturas, lluvias y producción de maíz entre 1980 y 2021. La producción siguió más de cerca a la temperatura que a la lluvia.",
+      "explanation": "Se analizaron registros de temperatura, lluvia y cosecha de maíz de Urubamba entre 1980 y 2021, y se proyectaron sus cambios hasta 2040. Los datos de cosecha provinieron del ministerio agrario y los del clima, del servicio meteorológico nacional.",
       "quote": "Los resultados evidencian que existe una correlación directa entre la temperatura y la producción de maíz amiláceo en cambio en la precipitación no existe una correlación.",
       "figure": null,
       "kind": "observado",
@@ -65,5 +65,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las proyecciones dependen del modelo econométrico y de las tendencias observadas hasta 2021. El estudio no permite afirmar que la temperatura sea la única causa de los cambios en la producción."
+  "limits": "Las proyecciones dependen del modelo econométrico y de las tendencias observadas hasta 2021. El estudio no permite afirmar que la temperatura sea la única causa de los cambios en la producción.",
+  "checker": "gpt-6.1-terra"
 }

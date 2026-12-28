@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "En un poblado rural de Arequipa, un sistema geotérmico y solar fue diseñado para mantener las viviendas a 15 °C durante heladas extremas.",
-      "explanation": "El trabajo analizó las condiciones del lugar y simuló un sistema de calefacción sin electricidad. La propuesta busca proteger a las familias durante las heladas, pero el texto no confirma su funcionamiento real.",
+      "explanation": "El trabajo analizó las condiciones del lugar y simuló un sistema de calefacción para una zona sin electricidad. La propuesta busca proteger a las familias durante las heladas, pero el texto no confirma su funcionamiento real.",
       "quote": "This study analyzes and researches the geographical and meteorological conditions of the region, for validating, through theory and simulations, whether the proposed system can supply the thermal energy required to maintain the indoor temperature at a minimum of 15 °C under extreme conditions.",
       "figure": {
         "value": "15 °C",
@@ -54,5 +54,6 @@
       "interest": 3
     }
   ],
-  "limits": "El texto no informa si el sistema fue instalado ni si alcanzó la temperatura prevista en viviendas reales. Tampoco permite saber cuánto costaría o cuánta energía produciría."
+  "limits": "El texto no informa si el sistema fue instalado ni si alcanzó la temperatura prevista en viviendas reales. Tampoco permite saber cuánto costaría o cuánta energía produciría.",
+  "checker": "gpt-6.1-terra"
 }

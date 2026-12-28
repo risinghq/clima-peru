@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Arequipa, los ríos llevaron menos agua durante el periodo agrícola de 1987 a 1991.",
-      "explanation": "El boletín registró mensualmente las condiciones hidrológicas y reportó una disminución en la descarga de los ríos. Esto podía reducir el agua disponible para la agricultura.",
+      "explanation": "El boletín registró mensualmente las condiciones climáticas y reportó una disminución en la descarga de los ríos. Esto podía reducir el agua disponible para la agricultura.",
       "quote": "En el documento se informa la disminución en descarga de ríos, el incremento de productividad en el cultivo de arroz, las heladas y falta de lluvias mensuales.",
       "figure": null,
       "kind": "observado",
@@ -89,7 +89,7 @@
     },
     {
       "message": "En 1987, en Chivay, el frío de hasta -3,8 °C y la falta de riego retrasaron el crecimiento de los cultivos.",
-      "explanation": "El boletín registró las temperaturas y el riego en Chivay durante setiembre y octubre. Los agricultores tuvieron que espaciar los riegos mientras los cultivos crecían más lentamente.",
+      "explanation": "El boletín registró las temperaturas en Chivay durante setiembre y octubre. Los agricultores tuvieron que espaciar los riegos mientras los cultivos crecían más lentamente.",
       "quote": "Retraso en el crecimiento de los cultivos en setiembre y octubre, ocasionaron las bajas temperaturas que alcanzaron hasta -3.8 °C en Chivay. Además, la escasez de agua de riego motivó el distanciamiento de los riegos.",
       "figure": {
         "value": "−3,8 °C",
@@ -112,5 +112,6 @@
       "interest": 3
     }
   ],
-  "limits": "El boletín describe asociaciones entre el tiempo, el agua y los daños agrícolas, pero no permite atribuir cada pérdida únicamente al clima. Tampoco permite generalizar estos resultados a otros departamentos."
+  "limits": "El boletín describe asociaciones entre el tiempo, el agua y los daños agrícolas, pero no permite atribuir cada pérdida únicamente al clima. Tampoco permite generalizar estos resultados a otros departamentos.",
+  "checker": "gpt-6.1-terra"
 }

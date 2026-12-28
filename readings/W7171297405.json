@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "En Lima, el panel solar vertical produjo 20,8 % menos electricidad al año que el panel inclinado de una sola cara.",
-      "explanation": "Se compararon tres paneles durante todo 2022 en un techo de Lima. La orientación vertical dejó menos energía disponible para la red o el consumo.",
+      "explanation": "Durante un año en un techo de Lima, compararon tres configuraciones y registraron cada cinco minutos la luz que recibía cada cara de los paneles de dos caras y la cara frontal del panel de una sola cara, así como la temperatura y la electricidad generada. La configuración vertical perdió más energía porque una mayor parte de la luz llegaba a su cara trasera, menos eficiente, y su estructura también le producía sombra.",
       "quote": "In contrast, the vertical east–west bifacial module received a total incident reference yield comparable to that of the monofacial configu­ration but delivered an annual DC energy yield of 2.82 kWh/kW/day, corresponding to a 20.8% reduction.",
       "figure": {
         "value": "20,8 %",
@@ -102,5 +102,6 @@
       "interest": 3
     }
   ],
-  "limits": "Se evaluó un solo panel de cada tipo, por lo que los resultados no representan a todos los paneles ni a todas las instalaciones. La ventaja por menor suciedad no se midió porque los paneles se limpiaron cada 7–10 días."
+  "limits": "Se evaluó un solo panel de cada tipo, por lo que los resultados no representan a todos los paneles ni a todas las instalaciones. La ventaja por menor suciedad no se midió porque los paneles se limpiaron cada 7–10 días.",
+  "checker": "gpt-6.1-terra"
 }

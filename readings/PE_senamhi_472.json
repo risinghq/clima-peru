@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "Perú ya tiene caudales mensuales estimados para miles de subcuencas, incluso donde no hay mediciones de ríos.",
-      "explanation": "Los caudales se estimaron para 3 954 subcuencas, incluidas algunas sin mediciones. Esta información puede ayudar a vigilar sequías y conocer el agua disponible en esas cuencas.",
+      "explanation": "Se delimitaron regiones de calibración y se ajustó un modelo hidrológico con series de caudales de cuencas con mediciones. Luego se usaron esos ajustes para estimar caudales en cuencas sin mediciones de ríos. La base cubre desde enero de 1981 hasta la fecha del informe y, en su versión operativa, contribuirá al seguimiento de sequías hidrológicas y a entender el balance del agua en la superficie.",
       "quote": "En este trabajo se generó satisfactoriamente una base de datos de caudales mensuales a escala de 3954 subcuencas a nivel nacional, aplicando un esquema de regionalización de parámetros del modelo hidrológico GR2M.",
       "figure": {
         "value": "3 954 subcuencas",
@@ -65,7 +65,7 @@
     },
     {
       "message": "En la selva peruana, las lluvias alcanzaron duraciones menores que en los Andes, pero fueron más intensas.",
-      "explanation": "Se analizaron registros de lluvia por hora en estaciones de todo el país. El contraste importa para anticipar crecidas rápidas y diseñar obras que soporten lluvias fuertes.",
+      "explanation": "Se analizaron registros de lluvia por hora en estaciones de todo el país. El contraste importa para diseñar obras que soporten lluvias fuertes.",
       "quote": "Se observa que las regiones de los Andes han alcanzado mayores duraciones que la Selva, pero esta presenta intensidades superiores con respecto a las regiones de los Andes.",
       "figure": null,
       "kind": "observado",
@@ -84,5 +84,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las simulaciones no permiten saber con exactitud qué personas serían afectadas ni reemplazan las mediciones locales. El sistema de alertas usa solo la lluvia antecedente y la susceptibilidad del terreno, por lo que no considera todos los factores que pueden activar un huaico."
+  "limits": "Las simulaciones no permiten saber con exactitud qué personas serían afectadas ni reemplazan las mediciones locales. El sistema de alertas usa solo la lluvia antecedente y la susceptibilidad del terreno, por lo que no considera todos los factores que pueden activar un huaico.",
+  "checker": "gpt-6.1-terra"
 }

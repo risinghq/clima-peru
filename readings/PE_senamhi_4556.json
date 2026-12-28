@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En gran parte de San Martín aumentaron los periodos de lluvia continua, salvo en Moyobamba.",
-      "explanation": "Se revisaron registros de lluvia de estaciones del departamento entre 1964 y 2023. Esto señala cambios en la duración de los periodos lluviosos, aunque no iguales en todo San Martín.",
+      "explanation": "Se revisaron registros de lluvia de estaciones del departamento. Esto señala cambios en la duración de los periodos lluviosos, aunque no iguales en todo San Martín.",
       "quote": "c. Días húmedos consecutivos (CWD): Se presentan tendencias positivas en gran parte de la región cercanas a +45 %, a excepción de la provincia de Moyobamba.",
       "figure": {
         "value": "+45 %",
@@ -113,7 +113,7 @@
     },
     {
       "message": "Hacia 2050, San Martín podría recibir hasta 20 % menos lluvia en otoño, invierno y primavera.",
-      "explanation": "La proyección compara la lluvia futura con el periodo 1981–2010 bajo altas emisiones. La reducción sería estacional y contrastaría con un aumento de hasta 20 % en verano.",
+      "explanation": "Se usaron registros de estaciones meteorológicas, revisados con controles de calidad, para analizar las tendencias históricas. Para las proyecciones se usaron modelos climáticos y se comparó el periodo futuro con 1981–2010 bajo un escenario de altas emisiones. En verano, la lluvia aumentaría sobre todo en la zona oriental y en las provincias del sur.",
       "quote": "En cuanto a los cambios estacionales (Figura 5.2), se prevé que las estaciones de otoño, invierno y primavera experimenten disminuciones en los acumulados de lluvia: llegarían a los -20 % en gran parte del territorio de San Martín durante la estación primavera.",
       "figure": {
         "value": "−20 %",
@@ -137,5 +137,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las proyecciones corresponden a un escenario de altas emisiones y al periodo 2036–2065, por lo que no describen con certeza un único futuro. El estudio no calcula por sí mismo los efectos concretos en cultivos, salud o disponibilidad de agua."
+  "limits": "Las proyecciones corresponden a un escenario de altas emisiones y al periodo 2036–2065, por lo que no describen con certeza un único futuro. El estudio no calcula por sí mismo los efectos concretos en cultivos, salud o disponibilidad de agua.",
+  "checker": "gpt-6.1-terra"
 }

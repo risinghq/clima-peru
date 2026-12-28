@@ -67,7 +67,7 @@
   "findings": [
     {
       "message": "El Perú reúne 38 tipos de clima, desde desiertos cálidos hasta glaciares, distribuidos por todo su territorio.",
-      "explanation": "El mapa nacional clasificó los climas con información meteorológica, satelital y mapas temáticos recopilada entre 2017 y 2020. Permite reconocer la variedad climática de cada zona del país.",
+      "explanation": "El mapa nacional clasificó los climas con información meteorológica de 1981 a 2010, información satelital y mapas temáticos. Permite reconocer la variedad climática de cada zona del país.",
       "quote": "Presenta una gama de 38 climas distribuidos en el vasto territorio nacional, con climas extremos como el de muy lluvioso y cálido todo el año, el desierto cálido y el glaciar.",
       "figure": {
         "value": "38 climas",
@@ -84,5 +84,6 @@
       "interest": 4
     }
   ],
-  "limits": "El mapa describe condiciones climáticas promedio y no permite afirmar cómo cambiarán en el futuro. Tampoco mide por sí solo los efectos del cambio climático."
+  "limits": "El mapa describe condiciones climáticas promedio y no permite afirmar cómo cambiarán en el futuro. Tampoco mide por sí solo los efectos del cambio climático.",
+  "checker": "gpt-6.1-terra"
 }

@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En el lago Palcacocha, tres tamaños de avalancha simulados produjeron olas que desbordaron la morrena y podrían amenazar a Huaraz.",
-      "explanation": "Simularon tres tamaños de avalancha con el nivel actual del lago y todos produjeron olas que desbordaron la morrena.",
+      "explanation": "Usaron simulaciones hidrodinámicas en tres dimensiones del lago Palcacocha y compararon distintos modelos de turbulencia, resolución de la malla y formas de representar la avalancha. La mayor incertidumbre provino de cómo se describió la avalancha, y tratarla como agua que entra al lago dio, por lo general, picos y volúmenes de desborde más altos que representarla como entrada de masa y movimiento.",
       "quote": "Three different scenarios of avalanche size were simulated for the current lake conditions, and all resulted in significant overtopping of the lake-damming moraine.",
       "figure": null,
       "kind": "proyectado",
@@ -47,5 +47,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las simulaciones no permiten determinar un nivel óptimo de reducción ni asegurar que el desborde se evitará. Tampoco incorporan toda la incertidumbre del tamaño y comportamiento de la avalancha."
+  "limits": "Las simulaciones no permiten determinar un nivel óptimo de reducción ni asegurar que el desborde se evitará. Tampoco incorporan toda la incertidumbre del tamaño y comportamiento de la avalancha.",
+  "checker": "gpt-6.1-terra"
 }

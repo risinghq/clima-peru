@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "Si la temperatura sube en Piuray, la lluvia podría aumentar cerca de 30 milímetros por cada grado, según los escenarios evaluados.",
-      "explanation": "El estudio calculó el cambio de la lluvia bajo escenarios de aumento de temperatura de 1,5 y 2 grados. La estimación sirve para anticipar cambios en el agua disponible, pero tiene un margen de error importante.",
+      "explanation": "El estudio calculó el cambio de la lluvia bajo escenarios de aumento de temperatura de 1,5 y 2 grados. La estimación tiene un margen de error importante.",
       "quote": "Para los escenarios de cambio climático del IPCC de 1.5 °C y 2 °C la precipitación aumentaría en 29.95 mm por cada grado centígrado de incremento de temperatura con un error de 49.01 mm de precipitación.",
       "figure": {
         "value": "29,95 mm",
@@ -47,5 +47,6 @@
       "interest": 3
     }
   ],
-  "limits": "La calidad del agua se evaluó durante un solo año, por lo que no permite describir tendencias de largo plazo. La proyección de lluvia reporta un error de 49.01 mm y solo considera los escenarios de 1.5 °C y 2 °C."
+  "limits": "La calidad del agua se evaluó durante un solo año, por lo que no permite describir tendencias de largo plazo. La proyección de lluvia reporta un error de 49,01 mm y solo considera los escenarios de 1,5 °C y 2 °C.",
+  "checker": "gpt-6.1-terra"
 }

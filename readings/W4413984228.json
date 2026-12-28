@@ -73,7 +73,7 @@
   "findings": [
     {
       "message": "Con medidas preventivas, las pérdidas agrícolas por inundaciones podrían bajar hasta 96,64% en el valle de Chancay-Lambayeque.",
-      "explanation": "Compararon daños agrícolas con y sin obras y otras medidas, usando datos de lluvias y caudales del valle. La diferencia indica cuánto podrían disminuir las pérdidas en inundaciones frecuentes.",
+      "explanation": "Compararon daños agrícolas con y sin obras y otras medidas, usando datos sobre el clima y el agua de la zona y modelos basados en registros históricos. La diferencia indica cuánto podrían disminuir las pérdidas en inundaciones con un período de retorno de 10 años.",
       "quote": "Losses in the agricultural sector can be reduced by up to 96.64% for a 10-year payback period.",
       "figure": {
         "value": "96,64 %",
@@ -120,5 +120,6 @@
       "interest": 4
     }
   ],
-  "limits": "El análisis calcula daños evitados bajo escenarios de inundación, pero no demuestra que las medidas funcionen igual ante todos los cambios futuros del clima. Los autores piden mejorar los datos locales y modelar escenarios más detallados."
+  "limits": "El análisis calcula daños evitados bajo escenarios de inundación, pero no demuestra que las medidas funcionen igual ante todos los cambios futuros del clima. Los autores piden mejorar los datos locales y modelar escenarios más detallados.",
+  "checker": "gpt-6.1-terra"
 }

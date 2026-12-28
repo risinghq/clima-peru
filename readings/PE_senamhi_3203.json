@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En la cuenca del río Jequetepeque, casi toda la lluvia cae entre octubre y abril.",
-      "explanation": "Compararon registros de lluvia de 19 estaciones entre 1969 y 1999 y calcularon su distribución mensual. La disponibilidad de agua se concentra en una parte del año.",
+      "explanation": "Compararon registros de lluvia de estaciones entre 1969 y 1999 y calcularon su distribución mensual. La disponibilidad de agua se concentra en una parte del año.",
       "quote": "El periodo lluvioso se inicia en el mes de octubre y termina en abril del año siguiente; siendo en este periodo donde se produce el 92oÁ de la precipitación total delaño.",
       "figure": {
         "value": "92 %",
@@ -48,7 +48,7 @@
     },
     {
       "message": "El mayor faltante de agua está en el valle del río Jequetepeque, donde se concentra la actividad agropecuaria.",
-      "explanation": "Ubicaron el déficit por subcuencas y lo compararon con las zonas de actividad agropecuaria. El valle queda más expuesto porque recibe poca lluvia.",
+      "explanation": "Ubicaron el déficit por subcuencas. En el valle se registra poca lluvia.",
       "quote": "Al analizar los resultados obtenidos, cabe resaltar que e! mayor déficit del recurso hídrico, ocurre principalmente en las zona delvalle (subcuenca O1), donde se desarrolla la mayor actividad agropecuaria de la cuenca y en la cual no se registra aportes pluviométricos importiantes.",
       "figure": null,
       "kind": "observado",
@@ -68,5 +68,6 @@
       "interest": 4
     }
   ],
-  "limits": "El estudio usa datos de 1969–1999 y calcula el balance de agua superficial. No permite saber cómo cambiará el déficit en el futuro ni cuánto agua subterránea hay disponible."
+  "limits": "El estudio usa datos de 1969–1999 y calcula el balance de agua superficial. No permite saber cómo cambiará el déficit en el futuro ni cuánto agua subterránea hay disponible.",
+  "checker": "gpt-6.1-terra"
 }

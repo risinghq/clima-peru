@@ -43,7 +43,7 @@
   "findings": [
     {
       "message": "En la cordillera Carabaya, las condiciones climáticas propias de la tundra podrían casi desaparecer hacia 2070 si las emisiones siguen altas.",
-      "explanation": "El modelo proyectó una reducción de 99,2 % de la zona con condiciones climáticas propias de la tundra para 2070 bajo el escenario de emisiones altas. Esa zona sirve como referencia para evaluar los cambios en los ecosistemas de altura.",
+      "explanation": "Aplicaron el modelo bioclimático de Holdridge a datos climáticos reducidos de escala y validados con mediciones observadas en la cordillera Carabaya, comparando el clima de referencia con proyecciones de emisiones altas. El desplazamiento hacia mayores altitudes se relacionaría con condiciones más cálidas.",
       "quote": "El CC generaría cambios significativos en todos los ecosistemas de la cordillera Carabaya, los cambios más dramáticos se darían bajo el escenario RC-P8.5 afectando aquellos ecosistemas presentes en las HLZ Nival, Tundra y Páramo que se reducirían en 96.1%, 92.7% y 33.9% para el 2050, y 98.8%, 99.2% y 71.7% para el 2070 respectivamente.",
       "figure": {
         "value": "99,2 %",
@@ -69,7 +69,7 @@
     },
     {
       "message": "En la cordillera Carabaya, la zona con clima propicio para el bosque montano podría más que duplicarse si las emisiones siguen altas.",
-      "explanation": "El cálculo proyectó que la zona con condiciones climáticas propias de este bosque aumentaría 131,6 % bajo el escenario de emisiones altas. Esto apunta a posibles cambios en la distribución de los ecosistemas de montaña.",
+      "explanation": "Lo calcularon con el modelo de Holdridge, comparando el clima proyectado para la cordillera Carabaya con el registrado entre 1961 y 1990. El calentamiento favorecería la aparición de zonas propias de climas más cálidos y desplazaría la tundra y el páramo hacia mayores alturas.",
       "quote": "Por otro lado, la HLZ Bosque húmedo-Montano Subtropical aumentaría en un 86.8% y 131.6% para los escenarios RCP-4.5 y RCP-8.5 respectivamente.",
       "figure": {
         "value": "131,6 %",
@@ -119,5 +119,6 @@
       "interest": 4
     }
   ],
-  "limits": "Las proyecciones dependen de una sola base climática y de pocos registros, especialmente en las zonas altas. No permiten saber con precisión cómo cambiarán el agua, la biodiversidad o la vida de las personas."
+  "limits": "Las proyecciones dependen de una sola base climática y de pocos registros, especialmente en las zonas altas. No permiten saber con precisión cómo cambiarán el agua, la biodiversidad o la vida de las personas.",
+  "checker": "gpt-6.1-terra"
 }

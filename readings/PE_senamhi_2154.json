@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "Si el clima se calienta, la papa podría rendir más y subir hasta 3 700 metros en Shullcas, pero con más riesgo de heladas.",
-      "explanation": "El modelo comparó rendimientos de papa y clima entre 1997–2003 con un escenario de 2015–2039. Esto abre nuevas zonas de cultivo, aunque aumenta la exposición a heladas.",
+      "explanation": "El modelo comparó rendimientos de papa y clima entre 1997–2003 con un escenario de 2015–2039. Esto podría abrir nuevas zonas de cultivo, aunque desplazar la papa a mayores alturas podría aumentar su exposición a heladas.",
       "quote": "Bajo un escenario de clima futuro (2015-2039) el rendimiento promedio del cultivo de papa blanca presenta una tendencia a incrementarse. El rendimiento promedio de 12 t/ha a 15 t/ha tiende a ganar mayores áreas hacia las partes más bajas; asimismo, las condiciones climáticas tienden a favorecer el desplazamiento del cultivo entre los 3400 a 3700 msnm y lograr mayores rendimientos (15 t/ha a 18 t/ha), incluso con posibilidades de registrar valores superiores a 18 t/ha.",
       "figure": {
         "value": "18 t/ha",
@@ -47,7 +47,7 @@
     },
     {
       "message": "En Shullcas, el maíz podría rendir hasta 1,6 toneladas por hectárea, pero su área de cultivo no crecería.",
-      "explanation": "El modelo comparó el rendimiento observado con un escenario climático futuro para la subcuenca. La mejora sería pequeña y no ampliaría las zonas aptas para sembrar maíz.",
+      "explanation": "El estudio comparó el rendimiento estimado para 1997-2003 con el estimado para un escenario climático futuro en la subcuenca. La mejora sería pequeña y no ampliaría las zonas aptas para sembrar maíz.",
       "quote": "Ante un escenario de cambio climático futuro (2015 a 2039) el rendimiento promedio tiende a incrementarse ligeramente en la zona, más no la frontera agrícola. Los mayores valores de rendimiento de maíz amiláceo a futuro (1,5 t/ha a 1,6 t/ha) se aprecian entre los 3300 a 3400 msnm.",
       "figure": {
         "value": "1,6 t/ha",
@@ -69,5 +69,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las proyecciones dependen de supuestos sobre lluvias, variedades y tecnología, que el modelo mantiene constantes. No aseguran el rendimiento real de cada parcela ni predicen con certeza la lluvia futura."
+  "limits": "Las proyecciones dependen de supuestos sobre lluvias, variedades y tecnología, que el modelo mantiene constantes. No aseguran el rendimiento real de cada parcela ni predicen con certeza la lluvia futura.",
+  "checker": "gpt-6.1-terra"
 }

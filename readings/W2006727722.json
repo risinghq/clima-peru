@@ -37,7 +37,7 @@
   "findings": [
     {
       "message": "Las lluvias de El Niño destruyeron unas pocas iglesias coloniales de la costa norte del Perú.",
-      "explanation": "El trabajo revisó iglesias construidas en los siglos XVII y XVIII y los daños causados por fenómenos naturales. Para esas iglesias, las lluvias de El Niño fueron un problema menor frente a los terremotos.",
+      "explanation": "El trabajo revisó iglesias construidas en los siglos XVII y XVIII y los daños causados por fenómenos naturales. Los terremotos fueron el principal fenómeno natural que impulsó cambios en la arquitectura de esas iglesias.",
       "quote": "Though El Niño rains accomplished the destruction of a few churches, seismic activity, which the Spanish builders failed to consider initially, was the main natural phenomenon that drove the changes in the architectural configurations of these churches.",
       "figure": null,
       "kind": "observado",
@@ -54,5 +54,6 @@
       "interest": 2
     }
   ],
-  "limits": "El texto no indica cuántas iglesias fueron destruidas por las lluvias de El Niño ni precisa qué lugares resultaron afectados. Tampoco permite afirmar que esas lluvias causaran la mayoría de los cambios arquitectónicos."
+  "limits": "El texto no indica cuántas iglesias fueron destruidas por las lluvias de El Niño ni precisa qué lugares resultaron afectados. Tampoco permite afirmar que esas lluvias causaran la mayoría de los cambios arquitectónicos.",
+  "checker": "gpt-6.1-terra"
 }

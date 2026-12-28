@@ -119,7 +119,7 @@
   "findings": [
     {
       "message": "Si las emisiones siguen altas, hacia fines de siglo llovería más en las cuencas del Santa y Vilcanota-Urubamba, sobre todo en los días muy húmedos.",
-      "explanation": "Hacia fines de siglo, la lluvia total aumentaría un 12 % y la acumulada en los días muy húmedos, alrededor de un 75 %. Esto apunta a más riesgo de inundaciones y deslizamientos.",
+      "explanation": "Usaron un modelo climático de alta resolución para estudiar el clima pasado en las dos regiones peruanas con más glaciares y emplearon sus resultados corregidos para ajustar a escala local varios modelos mundiales. La mayor evaporación y la pérdida de agua de las plantas intensificarían las sequías meteorológicas. Los glaciares perderían masa más rápido, incluso si aumentara la lluvia.",
       "quote": "Projections under the high emissions scenario suggest substantial increases in temperature of 3.6 °C and 4.1 °C in the two regions, accompanied by a 12% precipitation increase by the late 21st century. Crucially, significant increases in precipitation extremes (around 75% for total precipitation on very wet days) occur",
       "figure": {
         "value": "75 %",
@@ -145,7 +145,7 @@
     },
     {
       "message": "Si las emisiones siguen altas, los meses de sequía casi se duplicarían hacia fines de siglo en las cuencas del Santa y Vilcanota-Urubamba.",
-      "explanation": "Los modelos calcularon sequías considerando la lluvia y el agua que se pierde por el calor entre 2062 y 2100. Para las comunidades, esto significa una presión mayor sobre el agua disponible.",
+      "explanation": "Los modelos calcularon sequías considerando la lluvia y el agua que podría perderse por evaporación y transpiración entre 2062 y 2100. Para las comunidades, esto podría significar una presión mayor sobre el agua disponible durante la época seca.",
       "quote": "Under RCP8.5, the average number of drought months will almost double in both regions, to 174.0 in the Rio Santa and 211.3 in the Vilcanota-Urubamba by the late 21st century.",
       "figure": {
         "value": "211,3 meses",
@@ -194,5 +194,6 @@
       "interest": 3
     }
   ],
-  "limits": "La sequía podría estar sobreestimada porque se usó evaporación potencial, que puede ser mayor que la real cuando llueve poco. El estudio no proyecta directamente las sequías hidrológicas ni sus efectos sociales y económicos."
+  "limits": "La sequía podría estar sobreestimada porque se usó evaporación potencial, que puede ser mayor que la real cuando llueve poco. El estudio no proyecta directamente las sequías hidrológicas ni sus efectos sociales y económicos.",
+  "checker": "gpt-6.1-terra"
 }

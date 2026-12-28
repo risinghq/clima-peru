@@ -32,7 +32,7 @@
   "findings": [
     {
       "message": "Perú reúne registros de agua de 489 sitios y 19 regiones entre 2000 y 2021 para seguir de dónde viene y cómo se mueve el agua.",
-      "explanation": "El conjunto reúne mediciones y datos de ubicación de aguas de distintos tipos en 489 puntos del país. Esto facilita comparar fuentes y recorridos del agua entre regiones y años.",
+      "explanation": "Revisaron la relación entre dos señales naturales del agua de lluvia en cada zona y la compararon con el patrón mundial, descartando los valores que se apartaban demasiado. Así redujeron posibles errores antes de incorporar los datos.",
       "quote": "The dataset is publicly available through the WSIPeruDB Zenodo repository33 and includes stable isotope data and associated metadata from 489 water collection points across 19 regions of Peru, covering the period from 2000 to 2021.",
       "figure": {
         "value": "489 sitios",
@@ -50,5 +50,6 @@
       "interest": 3
     }
   ],
-  "limits": "El conjunto no demuestra por sí solo que el clima haya cambiado ni cuánto agua hay disponible. En varios puntos solo se incorporó la información del sitio, no las mediciones completas."
+  "limits": "El conjunto no demuestra por sí solo que el clima haya cambiado ni cuánto agua hay disponible. En varios puntos solo se incorporó la información del sitio, no las mediciones completas.",
+  "checker": "gpt-6.1-terra"
 }

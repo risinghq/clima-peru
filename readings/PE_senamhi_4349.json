@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En Moquegua, la falta de agua retrasó las siembras y obligó a espaciar los riegos durante la campaña agrícola 1987-1988.",
-      "explanation": "El informe registró escasez de agua, riegos más espaciados y terrenos en preparación esperando lluvias. La campaña agrícola comenzó con retraso.",
+      "explanation": "El informe registró escasez de agua, riegos más espaciados y terrenos en preparación esperando lluvias. Las siembras de la campaña agrícola estaban retrasadas.",
       "quote": "La escacez de agua en el Departamento de Moquegua se viene acentuando y poniendo en peligro la producción de la presente Campaña Agrícola; motivo por el cual se viene alargando la frecuencia de riego en los cultivos de pan llevar de 15 a 16 días y alfalfa de 65 a 75 días. Cabe anotar que por este motivo se vienen atrazando las siembras de la Campaña Agrícola 87/88 encontrándose los terrenos en preparación y a la espera de lluvias.",
       "figure": null,
       "kind": "observado",
@@ -43,7 +43,7 @@
     },
     {
       "message": "En Carumas, las heladas afectaron 15 hectáreas de papa; la mitad estaba en floración y sufrió pérdidas parciales.",
-      "explanation": "Se revisaron los daños tras heladas de cuatro horas ocurridas los días 23, 24 y 25 de febrero. La mitad del área estaba en floración y comenzaba a formar tubérculos, etapas sensibles para la cosecha.",
+      "explanation": "Se revisaron los daños tras heladas de aproximadamente cuatro horas diarias ocurridas los días 23, 24 y 25 de febrero. La mitad del área estaba en floración y comenzaba a formar tubérculos.",
       "quote": "Se han presentado Heladas Meteorologicas en el Distrito Político de Carumas en las partes altas del Anexo de Cambrune, en la madrugada de los días 23, 24 y 25 del presente mes con una duración aproximada de cuatro horas diarias, siendo afectadas 15 hectáreas del cultivo de Papa en diferentes estados fenológicos, de los cuales el 50% que se encontraba en floración e inicio de tuberización ha sufrido una pérdida parcial",
       "figure": {
         "value": "15 hectáreas",
@@ -65,5 +65,6 @@
       "interest": 3
     }
   ],
-  "limits": "El informe usa un número mínimo de estaciones y reportes de zonas concretas. No permite asumir que los mismos daños ocurrieron igual en todo Moquegua."
+  "limits": "El informe usa un número mínimo de estaciones y reportes de zonas concretas. No permite asumir que los mismos daños ocurrieron igual en todo Moquegua.",
+  "checker": "gpt-6.1-terra"
 }

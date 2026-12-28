@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "El pico de 790 metros cúbicos por segundo registrado en 1973 parece estar sobreestimado en el río Zarumilla.",
-      "explanation": "Contrastó ese registro con tres simulaciones y con los caudales observados entre 2011 y 2015. La duda cambia la lectura del riesgo de una crecida extrema en la cuenca.",
+      "explanation": "El estudio contrastó ese registro con tres simulaciones y con los caudales estimados a partir de los niveles del río registrados entre enero y abril de 2011 a 2015.",
       "quote": "Aparentemente el valor del pico ocurrido el día 7 de febrero de 1973 está sobrevalorado puesto que ninguno de los modelos pudo acercarse al valor de 790 m3/s además tampoco se observó un valor similar en el periodo 2011-2015 donde el caudal máximo no superó los 300 m3/s.",
       "figure": {
         "value": "790 m³/s",
@@ -45,5 +45,6 @@
       "interest": 3
     }
   ],
-  "limits": "La validación tuvo datos de caudal solo entre enero y abril, y no hubo lluvia observada del lado ecuatoriano. Por eso no permite asegurar pronósticos precisos para toda la cuenca ni confirmar el pico de 1973."
+  "limits": "La validación tuvo datos de caudal solo entre enero y abril, y no hubo lluvia observada del lado ecuatoriano. Por eso no permite asegurar pronósticos precisos para toda la cuenca ni confirmar el pico de 1973.",
+  "checker": "gpt-6.1-terra"
 }

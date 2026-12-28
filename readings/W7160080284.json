@@ -23,7 +23,7 @@
   "findings": [
     {
       "message": "En un análisis que incluye a Perú, más robots industriales se asociaron con mayores emisiones industriales.",
-      "explanation": "La comparación encontró una relación positiva entre la cantidad de robots industriales y las emisiones industriales. Esto no demuestra que los robots causen el aumento de emisiones.",
+      "explanation": "La comparación encontró una relación positiva entre la cantidad estimada de robots industriales y las emisiones de dióxido de carbono por persona, sin contar las relacionadas con el uso de la tierra y los bosques. Esto no demuestra que los robots causen el aumento de emisiones.",
       "quote": "La correlación entre el stock robótico y las emisiones de CO₂ industriales es positiva, indicando que predomina el \"efecto escala\" de la producción sobre la eficiencia técnica (Hipótesis 2).",
       "figure": null,
       "kind": "observado",
@@ -38,5 +38,6 @@
       "interest": 3
     }
   ],
-  "limits": "El estudio encuentra una asociación, no demuestra que los robots causen más emisiones. En Perú, el número de robots fue estimado con un método indirecto y las emisiones excluyen el cambio de uso del suelo y la silvicultura."
+  "limits": "El estudio encuentra una asociación, no demuestra que los robots causen más emisiones. En Perú, el número de robots fue estimado con un método indirecto y las emisiones excluyen el cambio de uso del suelo y la silvicultura.",
+  "checker": "gpt-6.1-terra"
 }

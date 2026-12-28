@@ -24,8 +24,8 @@
   "date": "2026-12-26",
   "findings": [
     {
-      "message": "La reserva estimada de carbono de los árboles del parque Mora, en Lima, fue de 336.16 toneladas por hectárea en verano.",
-      "explanation": "Se estimó el carbono almacenado usando la biomasa, la altura y el diámetro de los árboles de distintos parques. En el parque Mora, la estimación fue de 336.16 toneladas de carbono por hectárea en verano.",
+      "message": "La reserva estimada de carbono de los árboles del parque Mora, en Lima, fue de 336,16 toneladas por hectárea en verano.",
+      "explanation": "La estimación se calculó a partir de la biomasa de los árboles, usando su diámetro y altura mediante una ecuación. En el parque Mora, la reserva fue mayor en verano que en invierno.",
       "quote": "El stock de carbono almacenado del arbolado urbano a partir de la biomasa estimada con la ecuación alométrica (Método A: Y=0.25 D2 * H) en el parque Mora fue de 336.16 t C/ha para la estación de verano y 174.47t C/ha en el invierno",
       "figure": {
         "value": "336,16 toneladas de carbono por hectárea",
@@ -47,5 +47,6 @@
       "interest": 3
     }
   ],
-  "limits": "Las cifras son estimaciones basadas en la altura y el diámetro de los árboles, no mediciones directas de carbono. El trabajo solo estudió parques de seis distritos de Lima y no permite generalizar a toda la ciudad."
+  "limits": "Las cifras son estimaciones basadas en la altura y el diámetro de los árboles, no mediciones directas de carbono. El trabajo solo estudió parques de seis distritos de Lima y no permite generalizar a toda la ciudad.",
+  "checker": "gpt-6.1-terra"
 }

@@ -31,7 +31,7 @@
   "findings": [
     {
       "message": "La temperatura promedio subió 2,40 grados en Puerto Maldonado entre 1970 y 2017, sobre todo durante la época seca.",
-      "explanation": "Se revisaron los registros de temperatura de 1970 a 2017 en la estación de Puerto Maldonado. El aumento fue mayor en los meses secos, cuando el calor puede sentirse con más fuerza.",
+      "explanation": "Se revisaron los registros de temperatura de 1970 a 2017 en la estación de Puerto Maldonado. El aumento fue mayor en los meses secos.",
       "quote": "Para el periodo 1970 – 2017 se observó un incremento significativo de la temperatura media anual y en todos los meses del año (P-value < 0,05) (Tabla 1) en 2,40°C. Los meses con mayor incremento fueron agosto (+3,38 °C), junio (+3,14 °C) y setiembre (+2,71 °C) los cuales son meses de época seca.",
       "figure": {
         "value": "2,40 °C",
@@ -52,5 +52,6 @@
       "interest": 4
     }
   ],
-  "limits": "Los datos provienen de una sola estación meteorológica, por lo que no describen necesariamente todo Madre de Dios. El análisis identifica tendencias, pero no demuestra que una causa específica las haya provocado ni permite proyectar el clima futuro."
+  "limits": "Los datos provienen de una sola estación meteorológica, por lo que no describen necesariamente todo Madre de Dios. El análisis identifica tendencias, pero no demuestra que una causa específica las haya provocado ni permite proyectar el clima futuro.",
+  "checker": "gpt-6.1-terra"
 }

@@ -25,7 +25,7 @@
   "findings": [
     {
       "message": "En Tumbes, un cálculo estima una extracción máxima de 151 toneladas de conchas negras a 22,31 °C.",
-      "explanation": "La tesis relacionó los registros anuales de extracción con la temperatura máxima en el santuario y calculó el punto más alto de la curva. Es una referencia para manejar el recurso durante un evento de El Niño.",
+      "explanation": "La tesis relacionó los registros anuales de extracción con el promedio anual de la temperatura máxima en el santuario y calculó el punto más alto de la curva. Es una referencia para manejar el recurso durante un evento de El Niño.",
       "quote": "En base a esta función estimada se pudo obtener que la temperatura máxima para obtener la mayor cantidad de extracción seria de 22.31 C° y en base a esa temperatura se podría extraer 151 TM.",
       "figure": {
         "value": "151 toneladas",
@@ -72,5 +72,6 @@
       "interest": 4
     }
   ],
-  "limits": "El modelo no incluye biomasa ni salinidad y usa datos anuales, por lo que no permite fijar una cuota real ni atribuir por sí solo todos los cambios a la temperatura. Tampoco prueba que la lluvia, el caudal o la temperatura del mar reduzcan la extracción."
+  "limits": "El modelo no incluye biomasa ni salinidad y usa datos anuales, por lo que no permite fijar una cuota real ni atribuir por sí solo todos los cambios a la temperatura. Tampoco prueba que la lluvia, el caudal o la temperatura del mar reduzcan la extracción.",
+  "checker": "gpt-6.1-terra"
 }

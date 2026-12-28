@@ -43,7 +43,7 @@
     },
     {
       "message": "En Lima, la caída estimada de partículas gruesas durante la cuarentena fue cerca de 10% menor al descontar el efecto del tiempo.",
-      "explanation": "Se compararon las partículas PM10 antes y durante la cuarentena, primero con las mediciones directas y luego descontando el efecto del tiempo atmosférico. Parte de la caída aparente se explicó por esas condiciones del tiempo.",
+      "explanation": "Se analizaron mediciones de seis estaciones y se compararon los periodos previo y de aislamiento, con y sin ajustar el efecto del tiempo atmosférico mediante modelos que también consideraron el calendario. En esa comparación, las series ajustadas y las observadas sí presentaron diferencias notorias.",
       "quote": "Sin embargo, la magnitud real del impacto de la cuarentena cuando se analizaron las concentraciones de PM10 sin la influencia de la meteorología en el periodo pre-cuarentena versus cuarentena fue ~10% menor de lo que inicialmente se había estimado en el análisis de los datos observados.",
       "figure": {
         "value": "~10 %",
@@ -66,5 +66,6 @@
       "interest": 3
     }
   ],
-  "limits": "Solo se estudiaron seis estaciones de Lima Metropolitana y el periodo del 19 de marzo al 30 de abril de 2020. Por eso, los resultados no se pueden extender directamente a todo el Perú ni a otras épocas."
+  "limits": "Solo se estudiaron seis estaciones de Lima Metropolitana y el periodo del 19 de marzo al 30 de abril de 2020. Por eso, los resultados no se pueden extender directamente a todo el Perú ni a otras épocas.",
+  "checker": "gpt-6.1-terra"
 }

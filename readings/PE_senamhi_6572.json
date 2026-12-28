@@ -27,7 +27,7 @@
   "findings": [
     {
       "message": "En la carretera Chota-Samangay, un talud alcanzó una probabilidad calculada de deslizamiento de hasta 98 %.",
-      "explanation": "El análisis probabilístico comparó tres secciones del talud bajo distintos escenarios de lluvia. Esto identifica al talud 1 como el tramo más vulnerable para la seguridad vial.",
+      "explanation": "El análisis probabilístico comparó tres secciones de cada uno de dos taludes bajo distintos escenarios de lluvia. Esto identifica al talud 1 como el tramo más vulnerable para la seguridad vial.",
       "quote": "El análisis probabilístico mediante el método de Rosenblueth permitió identificar una mayor probabilidad de falla en el Talud 1, con valores comprendidos entre 91 % y 98 %",
       "figure": {
         "value": "98 %",
@@ -50,7 +50,7 @@
     },
     {
       "message": "En Quinuamayo, el talud 2 resultó estable en los cálculos, mientras que el talud 1 mostró alta inestabilidad.",
-      "explanation": "La investigación modeló tres secciones del talud 2. Sus valores de estabilidad se mantuvieron por encima del umbral usado por los autores.",
+      "explanation": "Compararon tres secciones de cada talud mediante modelos de flujo de agua y de resistencia del suelo, usando mediciones de campo y ensayos de laboratorio. El análisis probabilístico relacionó el resultado con la variación de las propiedades geotécnicas e hidráulicas, además de la lluvia.",
       "quote": "El Talud 2 mantuvo factores de seguridad superiores a 1.25, con un valor mínimo de 1.693.",
       "figure": {
         "value": "1,693",
@@ -72,5 +72,6 @@
       "interest": 3
     }
   ],
-  "limits": "Los resultados se basan en dos taludes y en datos de la estación Chotano Lajas, por lo que no representan todas las lluvias del distrito. El estudio no considera la actividad sísmica ni la intervención humana directa."
+  "limits": "Los resultados se basan en dos taludes y en datos de la estación Chotano Lajas, por lo que no representan todas las lluvias del distrito. El estudio no considera la actividad sísmica ni la intervención humana directa.",
+  "checker": "gpt-6.1-terra"
 }
