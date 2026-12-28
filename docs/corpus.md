@@ -83,8 +83,15 @@ as `W7214418029.pdf`, and import the folder:
 uv run clima pdfs FOLDER
 ```
 
-The same rules apply to these files. One that is too short, or that does not
-hold the title near its start, is reported and left out.
+One that does not hold the title near its start is reported and left out. A file
+may be shorter than a downloaded one, because a person chose it.
+
+Many reports from before 2000 are scans, with no text inside or a garbled one.
+When [Tesseract](https://github.com/tesseract-ocr/tesseract) is installed with
+its Spanish data, the command reads the page images of these files and keeps the
+cleaner of the two texts. Tesseract reads prose well and makes mistakes in the
+digits of old tables, so check each number of a finding from a scan against its
+page before you publish it.
 
 A paper with no readable copy keeps an empty file, so it is not tried again. To
 retry them all, delete the empty files:

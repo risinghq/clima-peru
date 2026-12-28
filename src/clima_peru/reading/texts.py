@@ -14,6 +14,7 @@ import msgspec
 import pypdfium2 as pdfium  # pyright: ignore[reportMissingTypeStubs]
 
 from clima_peru.reading.dspace import file_addresses, files_address, item_address
+from clima_peru.reading.scans import can_read_scans, common_share, is_garbled, read_scan
 
 
 EUROPE_PMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
@@ -25,6 +26,8 @@ MISSING_CERTIFICATE = Path(__file__).with_name("sectigo-dv-r36.pem")
 
 # Shorter than this is a cover page, a scan or a notice.
 MIN_CHARACTERS = 6_000
+# A person chose the PDFs they saved, so a complete one-page sheet counts.
+MIN_SAVED_CHARACTERS = 1_500
 # How many of the title's words the opening must hold to be the same paper.
 TITLE_SHARE = 0.6
 OPENING = 6_000
@@ -65,12 +68,12 @@ def fetch_text(client: httpx2.Client, title: str, copies: Sequence[str]) -> str 
 
 
 def read_pdf(pdf: bytes, title: str) -> str | None:
-    """The body of a PDF, without its references, when it is the paper with this title."""
-    return _body(_pdf_text(pdf), title)
+    """The body of a PDF a person saved, without its references, when it has this title."""
+    return _body(_pdf_text(pdf, scans=can_read_scans()), title, MIN_SAVED_CHARACTERS)
 
 
-def _body(text: str, title: str) -> str | None:
-    if len(text) < MIN_CHARACTERS or not _is_same_paper(text, title):
+def _body(text: str, title: str, shortest: int = MIN_CHARACTERS) -> str | None:
+    if len(text) < shortest or not _is_same_paper(text, title):
         return None
 
     return _without_references(text)
@@ -165,18 +168,20 @@ def _blocks(part: ElementTree.Element) -> Iterator[str]:
             yield " ".join(separator.join(block.itertext()).split())
 
 
-def _pdf_text(body: bytes) -> str:
+def _pdf_text(body: bytes, *, scans: bool = False) -> str:
+    """The text layer, or with `scans` the text on the page images when that is cleaner."""
     with _pdfium:
         try:
             document: Any = pdfium.PdfDocument(body)
         except pdfium.PdfiumError:
             return ""
         try:
-            pages = [page.get_textpage().get_text_bounded() for page in document]
+            layer = "\n".join(page.get_textpage().get_text_bounded() for page in document)
+            seen = read_scan(document) if scans and is_garbled(layer) else ""
         finally:
             document.close()
 
-    return "\n".join(pages).replace("\r\n", "\n").replace("\x00", "")
+    return max(layer, seen, key=common_share).replace("\r\n", "\n").replace("\x00", "")
 
 
 def _is_same_paper(text: str, title: str) -> bool:

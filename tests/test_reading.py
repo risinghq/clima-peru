@@ -1,18 +1,22 @@
 """Where the text of a study comes from, and when a study is read again."""
 
 from collections.abc import Sequence
+from io import BytesIO
 from pathlib import Path
 
 import httpx2
 import msgspec
 import pytest
 
+from PIL import Image, ImageDraw, ImageFont
+
 from clima_peru.paper import Paper
 from clima_peru.reading import library
 from clima_peru.reading.finding import Finding, Reading, Source
 from clima_peru.reading.interpret import Interpretation
 from clima_peru.reading.judge import Verdict
-from clima_peru.reading.texts import MAX_BYTES, fetch_text
+from clima_peru.reading.scans import can_read_scans
+from clima_peru.reading.texts import MAX_BYTES, fetch_text, read_pdf
 
 from .conftest import GLACIER, glacier_paper
 
@@ -54,6 +58,27 @@ def repository(request: httpx2.Request) -> httpx2.Response:
     if address == f"{FILES}/tesis.pdf.txt/content":
         return httpx2.Response(200, text=BODY)
     return httpx2.Response(404)
+
+
+def scan(lines: Sequence[str]) -> bytes:
+    """A PDF that holds only the image of a typed page."""
+    page = Image.new("L", (1700, 2200), "white")
+    font = ImageFont.load_default(size=36)
+    ImageDraw.Draw(page).multiline_text((100, 100), "\n".join(lines), "black", font)
+    pdf = BytesIO()
+    page.save(pdf, "PDF", resolution=200)
+    return pdf.getvalue()
+
+
+@pytest.mark.skipif(not can_read_scans(), reason="needs Tesseract")
+def test_a_scanned_report_is_read_from_its_page_images() -> None:
+    pdf = scan([TITLE, *["El hielo de la cordillera se redujo a la mitad en 1987."] * 30])
+
+    text = read_pdf(pdf, TITLE)
+
+    assert text is not None
+    assert text.count("se redujo a la mitad en 1987") >= 25
+    assert read_pdf(pdf, "Calidad del aire urbano") is None
 
 
 @pytest.mark.parametrize("page", [HANDLE, EMPTY_HANDLE])
