@@ -1,5 +1,5 @@
 import "./method.css";
-import { createMemo, Errored, For, Loading } from "solid-js";
+import { createMemo, Errored, Loading } from "solid-js";
 
 import { readOverview, type Overview } from "../api.ts";
 import { count, findings, studies } from "../format.ts";
@@ -9,34 +9,6 @@ import { usePageTitle } from "../page-title.ts";
 import { CheckedExample } from "../paper/checked-example.tsx";
 import { useView } from "../section/camera.ts";
 import { PLACES } from "../section/places.ts";
-
-const LIMITS = [
-  {
-    name: "Nadie revisó cada hallazgo",
-    about: "Las comprobaciones atrapan muchos errores, no todos.",
-  },
-  {
-    name: "Un hallazgo no es todo el estudio",
-    about: "Cuenta una parte. Antes de citarlo, lee el original.",
-  },
-  {
-    name: "Un estudio no cierra el tema",
-    about: "Otro puede encontrar algo distinto, con otros datos o en otro lugar.",
-  },
-  {
-    name: "Faltan estudios",
-    about:
-      "Solo buscamos en dos catálogos abiertos. Pueden faltar informes y trabajos hechos desde otros países.",
-  },
-  {
-    name: "Más hallazgos no es más cambio",
-    about: "Una región con muchos hallazgos se investigó más. Su clima no cambia más por eso.",
-  },
-  {
-    name: "A veces solo leímos el resumen",
-    about: "Pasa cuando no pudimos abrir el texto completo. La página del estudio lo dice.",
-  },
-];
 
 /** What was read so far, in one sentence. */
 function Read(props: { overview: Overview }) {
@@ -52,27 +24,22 @@ function Read(props: { overview: Overview }) {
 const READING =
   "Un modelo de inteligencia artificial lee los estudios y escribe lo que encontraron.";
 
-function Limits() {
-  return (
-    <section class="page method-limits">
-      <h2>Lo que puede fallar</h2>
-      <ul>
-        <For each={LIMITS}>
-          {(limit) => (
-            <li>
-              <h3>{limit.name}</h3>
-              <p>{limit.about}</p>
-            </li>
-          )}
-        </For>
-      </ul>
-    </section>
-  );
-}
-
 function Notes() {
   return (
     <div class="page method-notes">
+      <section>
+        <h2>Lo que puede fallar</h2>
+        <p>
+          Nadie revisó los hallazgos uno por uno. Las comprobaciones atrapan muchos errores, no
+          todos. Cuando no pudimos abrir un estudio completo, el modelo leyó solo el resumen, y la
+          página del estudio lo dice.
+        </p>
+        <p>
+          También faltan estudios, porque solo buscamos en dos catálogos abiertos. Por eso, una
+          región con más hallazgos es una región más investigada, no una donde el clima cambie más.
+          Antes de citar un hallazgo, lee el estudio original.
+        </p>
+      </section>
       <section>
         <h2>De dónde salen los estudios</h2>
         <p>
@@ -137,7 +104,6 @@ export function MethodPage() {
           </p>
         </div>
         <CheckedExample />
-        <Limits />
         <Notes />
       </Sheet>
     </article>

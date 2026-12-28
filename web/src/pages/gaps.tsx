@@ -1,17 +1,16 @@
 import "./gaps.css";
 import { Skeleton } from "@risinghq/ui/solid/elements";
-import { createMemo, Errored, For, Loading, Show } from "solid-js";
+import { createMemo, Errored, Loading } from "solid-js";
 
-import { readEvidence, type Evidence, type OpenPoint } from "../api.ts";
+import { readEvidence, type Evidence } from "../api.ts";
 import { CoverageTable } from "../evidence/coverage-table.tsx";
-import { OpenPoints } from "../evidence/open-points.tsx";
+import { OpenQuestions } from "../evidence/open-questions.tsx";
 import { count } from "../format.ts";
 import { REGIONS, TOPICS } from "../labels.ts";
 import { Failure } from "../layout/failure.tsx";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
 import { usePageTitle } from "../page-title.ts";
-import { THEMES } from "../questions/themes.ts";
 import { useView } from "../section/camera.ts";
 import { PLACES } from "../section/places.ts";
 
@@ -23,23 +22,6 @@ const emptyPairs = ({ regions }: Evidence) =>
     (total, region) => total + Object.keys(regions[region] ?? {}).length,
     0,
   );
-
-function ByTheme(props: { points: OpenPoint[] }) {
-  const pointsOf = (theme: string) => props.points.filter((point) => point.theme === theme);
-
-  return (
-    <For each={THEMES}>
-      {(theme) => (
-        <Show when={pointsOf(theme.slug).length}>
-          <div class="gaps-theme">
-            <h3>{theme.name}</h3>
-            <OpenPoints points={pointsOf(theme.slug)} />
-          </div>
-        </Show>
-      )}
-    </For>
-  );
-}
 
 function Gaps(props: { evidence: Evidence }) {
   return (
@@ -53,13 +35,10 @@ function Gaps(props: { evidence: Evidence }) {
         </p>
         <CoverageTable evidence={props.evidence} />
       </section>
-      <section class="gaps-section" data-split>
-        <h2>Donde los estudios no coinciden</h2>
-        <OpenPoints points={props.evidence.disputed} />
-      </section>
       <section class="gaps-section">
-        <h2>Lo que falta saber</h2>
-        <ByTheme points={props.evidence.missing} />
+        <h2>Preguntas abiertas</h2>
+        <p>Elige un tema y abre una pregunta para ver qué falta investigar.</p>
+        <OpenQuestions evidence={props.evidence} />
       </section>
     </>
   );
