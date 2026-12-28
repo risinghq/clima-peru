@@ -6,9 +6,10 @@ import { createMemo, For, Show } from "solid-js";
 import { readStudy, type QuestionLink, type StudyDetail } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { FindingRow } from "../findings/finding-row.tsx";
+import { datedContextOf, figureNotSaid } from "../findings/not-said.ts";
 import { Quote } from "../findings/quote.tsx";
-import { longDate, sentences, shorten, shortList } from "../format.ts";
-import { FINDING_KINDS, STUDY_KINDS } from "../labels.ts";
+import { longDate, shorten, shortList } from "../format.ts";
+import { STUDY_KINDS } from "../labels.ts";
 import { PageTitle } from "../layout/page-hero.tsx";
 import { RecordPage } from "../layout/record-page.tsx";
 import { usePageTitle } from "../page-title.ts";
@@ -89,7 +90,7 @@ function Finding(props: { each: StudyDetail["findings"][number]; detail: StudyDe
     <section class="study-finding" id={props.each.id}>
       <div class="study-finding-words">
         <h2>{finding().message}</h2>
-        <Show when={finding().figure}>
+        <Show when={figureNotSaid(finding())}>
           {(figure) => (
             <p class="study-figure">
               <span>{figure().value}</span> {figure().meaning}
@@ -97,13 +98,11 @@ function Finding(props: { each: StudyDetail["findings"][number]; detail: StudyDe
           )}
         </Show>
         <p>{finding().explanation}</p>
-        <div class="study-finding-when">
-          {sentences([FINDING_KINDS[finding().kind], finding().place, finding().period])}
-        </div>
+        <div class="study-finding-when">{datedContextOf(finding())}</div>
         <AnsweredBy questions={props.each.questions} />
       </div>
       <div class="study-finding-proof">
-        <Quote text={finding().quote}>
+        <Quote finding={finding()}>
           Así lo dice {props.detail.source === "full" ? "el estudio" : "el resumen del estudio"}.
         </Quote>
         <CopyButton text={copied()} label="Copiar con su cita" />

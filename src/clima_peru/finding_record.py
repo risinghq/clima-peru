@@ -7,7 +7,7 @@ from collections import Counter
 import msgspec
 
 from clima_peru.reading.finding import CheckedFinding, Reading
-from clima_peru.units import in_plain_units
+from clima_peru.units import in_plain_form
 
 
 class FindingRecord(msgspec.Struct, frozen=True):
@@ -33,20 +33,20 @@ def records_of(reading: Reading) -> list[FindingRecord]:
         repeat = f"-{seen[key]}" if seen[key] > 1 else ""
         finding_id = f"{study.id}-{key}{repeat}"
         records.append(
-            FindingRecord(finding_id, study.id, study.year, study.kind, _in_plain_units(finding))
+            FindingRecord(finding_id, study.id, study.year, study.kind, _in_plain_form(finding))
         )
 
     return records
 
 
-def _in_plain_units(finding: CheckedFinding) -> CheckedFinding:
+def _in_plain_form(finding: CheckedFinding) -> CheckedFinding:
     figure = finding.figure
     if figure:
-        figure = msgspec.structs.replace(figure, value=in_plain_units(figure.value))
+        figure = msgspec.structs.replace(figure, value=in_plain_form(figure.value))
 
     return msgspec.structs.replace(
         finding,
-        message=in_plain_units(finding.message),
-        explanation=in_plain_units(finding.explanation),
+        message=in_plain_form(finding.message),
+        explanation=in_plain_form(finding.explanation),
         figure=figure,
     )

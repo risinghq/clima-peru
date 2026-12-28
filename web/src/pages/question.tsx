@@ -51,7 +51,7 @@ function Proofs(props: { detail: AnswerDetail; cited: string[] }) {
                     <span>{place() + 1}</span>
                     {card().finding.message}
                   </p>
-                  <Quote text={card().finding.quote}>
+                  <Quote finding={card().finding}>
                     <a href={`/estudios/${card().study_id}#${id}`}>{card().title}</a>.{" "}
                     {card().authors}, {card().year}.
                   </Quote>
