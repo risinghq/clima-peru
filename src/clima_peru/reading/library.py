@@ -18,7 +18,8 @@ from clima_peru.reading.texts import fetch_text, open_client, read_pdf
 
 
 DOWNLOADS = 16
-READERS = 24
+# With more at once the model's account answers 429 and studies time out.
+READERS = 12
 # An abstract shorter than this says what was studied, not what was found.
 MIN_ABSTRACT = 500
 

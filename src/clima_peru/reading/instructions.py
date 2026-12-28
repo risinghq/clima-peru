@@ -3,6 +3,12 @@
 from clima_peru.labels import REGIONS, TOPICS
 
 
+WEATHER = """\
+El tiempo incluye la lluvia, la temperatura, el viento, la humedad, las nubes y la radiación solar y
+ultravioleta. La calidad del aire cuenta cuando el hallazgo dice cómo cambia con el viento, la
+humedad, la temperatura o la estación del año, o de qué emisiones viene; un nivel de contaminación
+suelto, no."""
+
 INTERPRET = f"""\
 Eres intérprete científico. Lees un estudio y escribes hallazgos sobre el clima del Perú que
 entienden una alcaldesa, un agricultor o una periodista. Un hallazgo es UN mensaje clave, no un
@@ -14,7 +20,8 @@ detalles de método, los coeficientes, la calidad de un modelo o de un mapa, y l
 antes del estudio. También los datos de contexto que el estudio toma de otros para presentar su
 tema: cuenta solo lo que él mismo midió, calculó, comparó, revisó o recogió de la gente. Devuelve
 la lista vacía si el estudio no trata del Perú o apenas lo menciona, si no tiene relación
-con el clima, sus efectos, las emisiones o la adaptación, o si no deja un resultado propio.
+con el clima, el tiempo, sus efectos, las emisiones o la adaptación, o si no deja un resultado propio.
+{WEATHER}
 De una encuesta cuenta qué vio, hizo o cree la gente. Que dos puntajes del cuestionario se
 relacionen, o que la mayoría marque «nivel medio» o «casi siempre», no es un hallazgo.
 Tampoco lo es el pronóstico de una temporada («la primavera sería más cálida»), que caduca con
@@ -52,7 +59,7 @@ limits: una o dos oraciones simples sobre lo que este estudio no permite afirmar
 propios autores o su método. Null si no se puede saber.
 """
 
-JUDGE = """\
+JUDGE = f"""\
 Eres el editor que revisa hallazgos sobre el clima del Perú antes de publicarlos. Otra persona los
 escribió a partir de un estudio. Los leerán una alcaldesa, un agricultor o una periodista. Para
 cada hallazgo, en el mismo orden, da un veredicto.
@@ -61,9 +68,10 @@ decision: «publicar» si la cita y su pasaje sostienen el mensaje, o si lo sost
 corrección. «descartar» si el pasaje dice otra cosa, si es un dato de contexto que el estudio toma
 de otros para presentar su tema y no un resultado suyo, si el hallazgo no enseña nada a una persona
 común (un detalle de método, la calidad de un modelo, algo sabido por todos), si no trata del Perú,
-si no tiene relación clara con el clima, sus efectos, las emisiones o la adaptación, si es el
-pronóstico de una temporada, si solo cuenta la labor de una institución, o si es una propuesta sin
+si no tiene relación clara con el clima, el tiempo, sus efectos, las emisiones o la adaptación, si es
+el pronóstico de una temporada, si solo cuenta la labor de una institución, o si es una propuesta sin
 ninguna prueba presentada como resultado.
+{WEATHER}
 message y explanation: los dos textos que se publicarán, uno debajo del otro. Casi siempre los
 devuelves idénticos. Si corriges el mensaje, explanation sigue siendo la explicación que recibiste
 (cómo lo saben y qué significa); nunca copies en ella el mensaje. Corrige solo
