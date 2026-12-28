@@ -17,6 +17,7 @@ from clima_peru.openalex import Work, fetch_candidates
 from clima_peru.paper import Paper
 from clima_peru.reading.library import (
     download_texts,
+    import_pdfs,
     judge_readings,
     load_readings,
     read_papers,
@@ -52,6 +53,10 @@ def fetch() -> None:
 
 def texts() -> None:
     download_texts(_papers(), TEXTS)
+
+
+def pdfs(folder: Path) -> None:
+    import_pdfs(_papers(), folder, TEXTS)
 
 
 def read() -> None:
@@ -103,6 +108,9 @@ def main() -> None:
     commands = parser.add_subparsers(required=True)
     commands.add_parser("fetch", help="list the papers there are").set_defaults(run=fetch)
     commands.add_parser("texts", help="download the open full texts").set_defaults(run=texts)
+    importing = commands.add_parser("pdfs", help="take the text of PDFs saved by hand")
+    importing.add_argument("folder", type=Path, help="holds one <study id>.pdf per study")
+    importing.set_defaults(run=pdfs)
     commands.add_parser("read", help="write findings with a model").set_defaults(run=read)
     judging = commands.add_parser("judge", help="judge old findings again with a model")
     judging.add_argument("--before", required=True, metavar="DAY", help="such as 2026-12-26")

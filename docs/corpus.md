@@ -61,7 +61,17 @@ start, so a cookie page or another paper is not taken for the study. The texts
 stay in `data/texts` and are not published.
 
 Some publishers and repositories turn programs away with an error or a bot
-check. Their studies are read from the abstract.
+check. Their studies are read from the abstract until a person opens the site in
+a browser and saves the PDFs. SENAMHI's repository is one of them: its files are
+open, and its check lets a browser through. Name each file after its study, such
+as `W7214418029.pdf`, and import the folder:
+
+```sh
+uv run clima pdfs FOLDER
+```
+
+The same rules apply to these files. One that is too short, or that does not
+hold the title near its start, is reported and left out.
 
 A paper with no readable copy keeps an empty file, so it is not tried again. To
 retry them all, delete the empty files:

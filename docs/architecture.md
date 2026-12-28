@@ -8,6 +8,7 @@ the API and the site.
 OpenAlex ------ clima fetch --> data/candidates.json.gz
 LA Referencia - clima fetch --> data/repositories.json.gz
 open copies --- clima texts --> data/texts/
+saved PDFs ---- clima pdfs ---> data/texts/
                                    |
                               clima read ----> readings/<study>.json
                                                     |

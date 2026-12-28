@@ -14,7 +14,7 @@ from clima_peru.paper import Paper
 from clima_peru.reading.codex import ModelError
 from clima_peru.reading.finding import Reading, Source
 from clima_peru.reading.interpret import Interpretation, interpret, judge_again
-from clima_peru.reading.texts import fetch_text, open_client
+from clima_peru.reading.texts import fetch_text, open_client, read_pdf
 
 
 DOWNLOADS = 16
@@ -40,6 +40,22 @@ def download_texts(papers: Sequence[Paper], texts: Path) -> None:
             return f"{len(text):,} characters"
 
         _run_all(missing, download, DOWNLOADS)
+
+
+def import_pdfs(papers: Sequence[Paper], pdfs: Path, texts: Path) -> None:
+    """Keep the text of each PDF that a person saved as `<study id>.pdf`."""
+    texts.mkdir(parents=True, exist_ok=True)
+    saved = [each for each in papers if _pdf_file(pdfs, each).exists()]
+
+    def convert(paper: Paper) -> str:
+        text = read_pdf(_pdf_file(pdfs, paper).read_bytes(), paper.title)
+        if text is None:
+            return "not readable as this study"
+
+        _text_file(texts, paper).write_text(text)
+        return f"{len(text):,} characters"
+
+    _run_all(saved, convert, workers=1)
 
 
 def read_papers(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
@@ -125,6 +141,10 @@ def _run_all(papers: Sequence[Paper], job: Callable[[Paper], str], workers: int)
             except (ModelError, OSError, TimeoutExpired, httpx2.HTTPError) as error:
                 outcome = f"failed: {error}"
             print(f"[{done}/{len(papers)}] {paper.id} {outcome}", flush=True)
+
+
+def _pdf_file(pdfs: Path, paper: Paper) -> Path:
+    return pdfs / f"{paper.id}.pdf"
 
 
 def _text_file(texts: Path, paper: Paper) -> Path:

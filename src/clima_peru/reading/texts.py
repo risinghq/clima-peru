@@ -58,10 +58,22 @@ def open_client() -> httpx2.Client:
 def fetch_text(client: httpx2.Client, title: str, copies: Sequence[str]) -> str | None:
     """The body of the first readable copy, without its references."""
     for text in _texts(client, copies):
-        if len(text) >= MIN_CHARACTERS and _is_same_paper(text, title):
-            return _without_references(text)
+        if body := _body(text, title):
+            return body
 
     return None
+
+
+def read_pdf(pdf: bytes, title: str) -> str | None:
+    """The body of a PDF, without its references, when it is the paper with this title."""
+    return _body(_pdf_text(pdf), title)
+
+
+def _body(text: str, title: str) -> str | None:
+    if len(text) < MIN_CHARACTERS or not _is_same_paper(text, title):
+        return None
+
+    return _without_references(text)
 
 
 def _texts(client: httpx2.Client, copies: Sequence[str]) -> Iterator[str]:
