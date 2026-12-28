@@ -44,30 +44,61 @@
     "url": "https://doi.org/10.1007/s00704-017-2263-x",
     "open_url": "https://hdl.handle.net/20.500.12542/43"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En las cuencas del Pacífico peruano se identificaron seis respuestas del agua muy sensibles al clima y al uso del suelo.",
-      "explanation": "Las trayectorias del agua en las cuencas señalaron seis respuestas hidrológicas muy sensibles a ambos cambios. Allí, la disponibilidad de agua puede variar por el clima y por cómo se usa la tierra.",
-      "quote": "Our analysis further reveals that six hydrological catchment responses can be characterized by high sensitivity to climate variability and land use changes.",
+      "message": "Entre 1970 y 2008, la temperatura subió en las cuencas estudiadas del Pacífico peruano, más en Moche y el alto Santa.",
+      "explanation": "Se analizaron registros de 26 cuencas durante 39 años. El calentamiento fue mayor en algunos sectores de La Libertad y Áncash.",
+      "quote": "Trend tests indicate that a long-term increase in temperature time series is significant in all catchments with a mean value of + 0.02 °C/year2 (~ a mean warming of 0.2 °C per decade). There is an area covering Moche (no. 6) and Santa up (no. 7) catchments with a mean warming above of 0.3 °C per decade.",
+      "figure": {
+        "value": "0,2 °C por década",
+        "meaning": "calentamiento medio de las cuencas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna",
+        "nieve"
+      ],
+      "regions": [
+        "ancash",
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuencas de Moche y Santa",
+      "period": "1970–2008",
+      "interest": 4
+    },
+    {
+      "message": "En las cuencas centrales del Pacífico peruano, los ríos llevaron menos agua, en un periodo asociado al uso agrícola y a cambios en el suelo.",
+      "explanation": "El caudal disminuyó de forma significativa en las cuencas centrales. Los autores lo relacionan principalmente con la extracción para agricultura y cambios en la cobertura del suelo.",
+      "quote": "The runoff time series presented a significant decrease over central catchments with a change point in the years 1987 and 1989, which is mainly related to the intensive water exploitation for agricultural activities and land cover change.",
       "figure": null,
       "kind": "observado",
       "zones": [
         "costa",
-        "valles"
+        "valles",
+        "nieve"
       ],
-      "regions": [],
+      "regions": [
+        "ancash",
+        "lima"
+      ],
       "topics": [
         "agua",
-        "riesgos"
+        "agricultura"
       ],
-      "place": "cuencas de drenaje del Pacífico peruano",
+      "place": "cuencas centrales del drenaje del Pacífico",
       "period": "1970–2008",
-      "interest": 3
+      "interest": 4
     }
   ],
-  "limits": "El periodo analizado termina en 2008, así que no permite afirmar qué ocurrió después. El método identifica sensibilidad al clima y al uso del suelo, pero no cuantifica por separado cuánto aportó cada uno."
+  "limits": "El estudio no separa con certeza cuánto del cambio proviene del clima y cuánto de la actividad humana, porque faltan datos sobre el uso del agua. Sus resultados también dependen de suponer que el almacenamiento de agua de las cuencas se mantiene estable en periodos largos."
 }

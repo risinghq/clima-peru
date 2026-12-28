@@ -36,10 +36,82 @@
     "url": "https://hdl.handle.net/20.500.12542/4199",
     "open_url": "https://hdl.handle.net/20.500.12542/4199"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El texto no informa resultados concretos de las variables climáticas, los cultivos ni las medidas evaluadas. Por eso no permite afirmar cómo cambió el clima o qué ocurriría en Cachachi hacia 2050."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Cachachi, cuatro de cada diez campesinos dicen que las lluvias llegan más tarde.",
+      "explanation": "Una encuesta preguntó a pobladores rurales qué cambios climáticos notaron en los últimos años. Esto puede alterar las fechas de siembra y cosecha que usan las familias.",
+      "quote": "Según la encuesta realizada en Cachachi, el 100% de la población percibe que el clima ha cambiado en su localidad durante los últimos 5 a 10 años. Dentro de estos cambios, la mayor parte de la población reconoce que las lluvias son más tardías (40.26%)",
+      "figure": {
+        "value": "40,26 %",
+        "meaning": "Percibe lluvias más tardías"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "distrito de Cachachi",
+      "period": "últimos 5 a 10 años",
+      "interest": 3
+    },
+    {
+      "message": "En Cachachi, la mitad de los campesinos dice que las sequías o los veranillos retrasan el crecimiento de sus cultivos.",
+      "explanation": "La encuesta recogió qué daños atribuyen los pobladores a las sequías y los veranillos. El principal efecto señalado afecta directamente el desarrollo de los cultivos anuales.",
+      "quote": "La mayor parte de la población informo sobre los efectos adversos de las sequias y/o veranillos que producen en sus cultivos, como el retraso en el crecimiento vegetativo (51.22%), la caída de hojas (17.68%), la caída de los frutos recién cuajados (12.20%), el daño mecánico en hojas (rompe) (12.80%) y el daño mecánico en los frutos (heridas) (6.10%), como se muestra en la figura 105.",
+      "figure": {
+        "value": "51,22 %",
+        "meaning": "Reporta retraso del crecimiento"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "distrito de Cachachi",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En Cachachi, tres de cada diez agricultores no conocen prácticas para cuidar los suelos agrarios.",
+      "explanation": "Una encuesta preguntó qué acciones usan las familias para proteger sus suelos. La respuesta revela una brecha de conocimiento sobre medidas de cuidado.",
+      "quote": "Según la encuesta, las principales acciones que la población toma para cuidar los suelos agrarios son: la siembra de leguminosas (5.88%), el riego con agua de calidad (45.59%), el multicultivo (asociación de cultivos) (5.15%), la adecuada disposición de los residuos sólidos después de una aplicación (6.62%), el control de plagas y enfermedades con productos naturales (2.21%), el uso de controladores biológicos (2.21%) y usos de controlado de maquinaria pesada (2.21%).Además, una parte de la población no tiene conocimiento sobre estas prácticas (30.15%).",
+      "figure": {
+        "value": "30,15 %",
+        "meaning": "No conoce prácticas de cuidado"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cajamarca"
+      ],
+      "topics": [
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "distrito de Cachachi",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Las encuestas describen lo que la población percibe o declara, pero no prueban por sí solas que el clima haya causado cada daño. Las proyecciones al 2050 dependen de un escenario de emisiones altas y no indican exactamente qué ocurrirá en cada parcela."
 }

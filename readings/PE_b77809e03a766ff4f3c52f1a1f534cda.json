@@ -20,17 +20,20 @@
     "url": "https://hdl.handle.net/20.500.12542/1048",
     "open_url": "https://hdl.handle.net/20.500.12542/1048"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la cuenca del río Tumbes, un sistema web combina lluvia satelital y de una estación para generar caudales diarios y alertas.",
-      "explanation": "El sistema usa estimaciones de lluvia del satélite y una estación automática para calcular el caudal diario en El Tigre. Así, las autoridades pueden vigilar inundaciones aun donde faltan estaciones de lluvia.",
-      "quote": "Para ello se ha creado el modelo Sacramento (SAC-SMA). Es un modelo hidrológico que permite generar descargas diarias en la estación El Tigre. Este modelo recibe las estimaciones de lluvia mejoradas del satélite y de la estación automática.",
-      "figure": null,
-      "kind": "solucion",
+      "message": "En el río Tumbes, las crecidas de 2006 y 2008 llegaron al máximo en 16 y 13 horas; en 2010 subieron aún más rápido.",
+      "explanation": "Se revisaron los registros horarios de la estación automática en las inundaciones de 2006, 2008 y 2010. La rapidez deja poco tiempo para reaccionar ante una crecida.",
+      "quote": "Los hidrogramas horarios registrados en la estación automática muestran que en inundaciones recientes tales como en el 2006 y 2008, el tiempo al pico fue de 16 y 13 horas respectivamente, mientras que en el 2010 fue mucho mas rápido.",
+      "figure": {
+        "value": "16 horas",
+        "meaning": "Tiempo promedio de concentración del río"
+      },
+      "kind": "observado",
       "zones": [
         "costa"
       ],
@@ -38,13 +41,34 @@
         "tumbes"
       ],
       "topics": [
-        "agua",
+        "riesgos",
+        "agua"
+      ],
+      "place": "río Tumbes, estación El Tigre",
+      "period": "2006–2010",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca Puyango-Tumbes, el satélite calcula menos lluvia de la que cae, sobre todo a mayor altitud; sus datos deben corregirse.",
+      "explanation": "Compararon la lluvia del satélite con estaciones ubicadas a distintas alturas y luego probaron una corrección. Sin ese ajuste, las alertas podrían calcular menos lluvia de la que realmente cayó.",
+      "quote": "Los datos del satélite TRMM 3B42 V6 para la cuenca Puyango-Tumbes no deben ser usados de manera directa. Primero se deben corregir adecuadamente, porque se ha demostrado que estos datos subestiman la precipitacion observada. Se ha observado que la subestimación es directamente proporcional a la altitud, a mayor altitud la subestimación es mayor.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "tumbes"
+      ],
+      "topics": [
+        "tiempo",
         "riesgos"
       ],
-      "place": "cuenca del río Tumbes",
-      "period": null,
+      "place": "cuenca Puyango-Tumbes",
+      "period": "2004–2006",
       "interest": 3
     }
   ],
-  "limits": "El texto no informa cuánto mejoraron las alertas ni con qué frecuencia fueron acertadas. Tampoco demuestra que el sistema reduzca los daños por inundaciones."
+  "limits": "El estudio trabajó principalmente con datos archivados del satélite y solo esperaba que la metodología funcionara con datos en tiempo casi real. Las curvas usadas para relacionar el nivel y el caudal corresponden a 2006 y 2007, porque no había información más reciente."
 }

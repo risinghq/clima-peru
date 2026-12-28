@@ -69,18 +69,18 @@
     "url": "https://doi.org/10.1002/2016jd025943",
     "open_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/2016JD025943"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la Cordillera Blanca y Vilcanota, el nivel donde se congela el agua está cerca de cinco mil metros.",
-      "explanation": "Lo calcularon con datos de estaciones, radares y registros climáticos en ambas cordilleras. Esta altura influye en si la precipitación cae como nieve o lluvia sobre los glaciares.",
-      "quote": "The mean annual FLH lies at 4900 and 5010 m asl, for the Cordillera Blanca and Vilcanota, respectively.",
+      "message": "En época de lluvias, el aire empieza a congelarse a unos 150 metros más de altura en Vilcanota que en la Cordillera Blanca.",
+      "explanation": "Compararon datos del aire, lluvias y radares en ambas cordilleras. Esto ayuda a entender por qué sus glaciares terminan a distintas alturas.",
+      "quote": "During the wet season, the FLH in the Cordillera Vilcanota lies ~150 m higher compared to the Cordillera Blanca, which is in line with the higher glacier terminus elevations.",
       "figure": {
-        "value": "4900 m",
-        "meaning": "altura media anual de congelación"
+        "value": "150 m",
+        "meaning": "Diferencia durante la época de lluvias"
       },
       "kind": "observado",
       "zones": [
@@ -94,10 +94,53 @@
         "glaciares",
         "tiempo"
       ],
-      "place": "Cordillera Blanca y Cordillera Vilcanota",
-      "period": null,
+      "place": "cordilleras Blanca y Vilcanota",
+      "period": "1980–2015",
       "interest": 3
+    },
+    {
+      "message": "Si las emisiones bajan mucho, los glaciares de Áncash y Cusco podrían perder al menos la mitad de su área hacia fines de siglo.",
+      "explanation": "Compararon la altura de congelamiento actual con proyecciones climáticas para 2071–2100. El cálculo supone que la relación entre esa altura y los glaciares se mantiene.",
+      "quote": "Based on this relation, even under the most optimistic scenario, at least half of the current glacier area will vanish by the end of this century.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash",
+        "cusco"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "cordilleras Blanca y Vilcanota",
+      "period": "2071–2100",
+      "interest": 4
+    },
+    {
+      "message": "Si las emisiones siguen altas, solo quedarían hielos en las cumbres más altas de Áncash y Cusco hacia fines de siglo.",
+      "explanation": "Los modelos calcularon cuánto subiría el nivel de congelamiento bajo un escenario de emisiones altas. En ese caso, los glaciares podrían quedar solo por encima de unos 5 800 metros.",
+      "quote": "Under the most pessimistic scenario, glaciers may only remain at the highest summits above approximately 5800 m asl.",
+      "figure": {
+        "value": "5 800 m",
+        "meaning": "Altura sobre la que quedarían glaciares"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash",
+        "cusco"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "cordilleras Blanca y Vilcanota",
+      "period": "2071–2100",
+      "interest": 4
     }
   ],
-  "limits": "La proyección de la extensión futura de los glaciares supone una relación estrecha entre el nivel de congelamiento y su extensión. El estudio no calcula directamente cuánto hielo se perderá en cada glaciar."
+  "limits": "Las proyecciones describen el área glaciar de cada cordillera, no el futuro de cada glaciar. Suponen que la relación entre el nivel de congelamiento y la extensión glaciar se mantendrá y no incorporan todos los cambios posibles en lluvias y dinámica del hielo."
 }

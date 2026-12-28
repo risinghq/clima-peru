@@ -104,10 +104,49 @@
     "url": "https://doi.org/10.1038/s43017-020-0040-3.",
     "open_url": "https://hdl.handle.net/20.500.12542/302"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "La revisión advierte que estos efectos no son iguales en todos los eventos de El Niño. Tampoco permite asegurar cómo cambiarán bajo el calentamiento global."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En la costa del Perú, las lluvias fuertes de El Niño llegan sobre todo entre febrero y abril.",
+      "explanation": "La revisión relacionó el calentamiento costero con lluvias intensas y ubicó su mayor impacto en esos meses.",
+      "quote": "The rainfall impacts on the coast of Ecuador and Peru occur mainly in the rainy months of February, March and April, when regional SSTs are seasonally at their highest and the threshold for deep convection is more likely to be reached.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "costa del Perú",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Según el tipo de El Niño, la costa peruana puede sufrir lluvias torrenciales o quedar con lluvias casi normales.",
+      "explanation": "Los autores compararon eventos cuyo calentamiento se concentró en distintas partes del Pacífico. En la costa peruana, esa diferencia cambió mucho el resultado de las lluvias.",
+      "quote": "For example, during the 1997–98 EP El Niño, torrential rain inundated the coastal zone of Peru and Ecuador, while near-normal conditions prevailed for the 2015–16 event, which was a mix of an EP and CP El Niño44,45,115 (Fig. 3b,c, stars).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "el-nino",
+        "riesgos",
+        "agua"
+      ],
+      "place": "costa del Perú",
+      "period": "1997–2016",
+      "interest": 4
+    }
+  ],
+  "limits": "La revisión no permite predecir con exactitud qué tipo de El Niño ocurrirá ni cuánto lloverá en cada localidad. Los autores señalan que otras variaciones del clima pueden reforzar o contrarrestar sus efectos."
 }

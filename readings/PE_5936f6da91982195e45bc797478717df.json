@@ -28,10 +28,39 @@
     "url": "https://hdl.handle.net/20.500.12542/1064",
     "open_url": "https://hdl.handle.net/20.500.12542/1064"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El resultado describe una sequía teórica equivalente al 40% de la lluvia normal o histórica. No permite predecir cuándo ocurrirá la próxima sequía ni extender las conclusiones a todo el Perú."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En el Pacífico norte del Perú, una sequía con 40% de la lluvia normal tendría un periodo de retorno de 2 a 10 años en zonas bajas y de 25 a 30 en las altas.",
+      "explanation": "Se calcularon periodos de retorno con lluvias de 44 estaciones en once cuencas del Pacífico norte. La sequía definida afecta con mayor frecuencia a las zonas bajas, donde la gestión del agua enfrenta más repeticiones.",
+      "quote": "La sequía analizada corresponde a una sequía teórica equivalente al 40% de precipitación normal o histórica, por lo que se concluye que en el área de estudio los episodios de sequías en la zona baja (áreas emplazadas de 0 a 1500 msnm) son más recurrentes y más severos con periodos de retorno en el orden de 2 a 10 años; en la zona media (áreas entre 1500 a 3000 msnm) se presenta con periodos de retorno de 15 a 25 años y en la zona alta (áreas sobre los 3000 msnm) su recurrencia es más distante, con períodos de retorno de 25 a 30 años.",
+      "figure": {
+        "value": "2 a 10 años",
+        "meaning": "Repetición estimada en zonas bajas"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "cajamarca",
+        "la-libertad",
+        "lambayeque"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "once cuencas del Pacífico norte",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El resultado se refiere a una sequía teórica equivalente al 40% de la lluvia normal o histórica, no a todas las sequías posibles. La precisión de los mapas depende de la calidad del mapa de lluvia anual."
 }

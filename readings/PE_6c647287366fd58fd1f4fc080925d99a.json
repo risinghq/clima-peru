@@ -16,10 +16,30 @@
     "url": "https://hdl.handle.net/20.500.12542/1350",
     "open_url": "https://hdl.handle.net/20.500.12542/1350"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El texto solo describe el contenido y los objetivos del compendio; no presenta resultados propios, cifras ni citas de sus estudios."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "El mapa climático del Perú identifica 38 tipos de clima, desde zonas áridas hasta zonas muy lluviosas y glaciares.",
+      "explanation": "Se analizaron datos de 504 estaciones y promedios climáticos de 1981 a 2010. El mapa ayuda a planificar actividades y obras según cada territorio.",
+      "quote": "El Mapa de Clasificación Climática del Perú presenta 38 climas, once tipos de climas más respecto a la versión anterior.",
+      "figure": {
+        "value": "38 tipos de clima",
+        "meaning": "Tipos de clima identificados"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Perú",
+      "period": "1981–2010",
+      "interest": 3
+    }
+  ],
+  "limits": "El mapa describe condiciones promedio de 1981–2010 y no predice por sí solo cómo cambiará el clima. Los resultados de salud solo corresponden a las zonas y periodos estudiados; no permiten generalizar a todo Piura o Lima."
 }

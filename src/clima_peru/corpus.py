@@ -44,8 +44,10 @@ EXCLUDED_SOURCES = {"Emerald expert briefings"}
 # Issues of a serial forecast, not studies. It looks at titles without accents.
 BULLETIN = re.compile(
     r"^(?:boletin|comunicado|pronostico|condicion(?:es)? termicas?|resumen y tendencia"
-    r"|monitoreo (?:y umbrales|de (?:las temperaturas|lluvia|sequias))|sistema de monitoreo"
-    r"|precipitacion y temperaturas extremas|informe tecnico (?:senamhi|enfen|n[°º.]))",
+    r"|tendencia climatica para|vigilancia sinoptica|sistema de monitoreo"
+    r"|monitoreo (?:y umbrales|veranillos|de (?:las temperaturas|lluvia|sequias))"
+    r"|precipitacion y temperaturas extremas|informe tecnico (?:senamhi|enfen|n[°º.])"
+    r"|comite multisectorial .*informe tecnico)",
     re.IGNORECASE,
 )
 # What tells the issues of a serial apart.

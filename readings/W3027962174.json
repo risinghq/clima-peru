@@ -18,10 +18,81 @@
     "url": "http://repositorio.senamhi.gob.pe/handle/20.500.12542/122",
     "open_url": "http://repositorio.senamhi.gob.pe/handle/20.500.12542/122"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": null
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Hacia 2030, las temperaturas máximas y mínimas subirían en la cuenca del Mayo, sobre todo durante la primavera.",
+      "explanation": "El estudio proyectó cambios anuales de temperatura para toda la cuenca y aumentos mayores en primavera. El calor adicional puede sentirse con más fuerza en esa estación.",
+      "quote": "La temperatura máxima y mínima anual se incrementarían hacia el 2030 con valores de +1,2 °C y +0.7 °C, respectivamente. Estacionalmente, los mayores cambios se presentarían en primavera con valores de hasta +2 °C en la máxima y +1,2 °C en la mínima.",
+      "figure": {
+        "value": "+1,2 °C",
+        "meaning": "Aumento anual de la temperatura máxima"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin",
+        "amazonas"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "cuenca del río Mayo",
+      "period": "hacia 2030",
+      "interest": 3
+    },
+    {
+      "message": "Para 2030, la lluvia anual cambiaría poco en la cuenca del Mayo, pero podría disminuir hasta 7 % en verano y bajar también en invierno y primavera.",
+      "explanation": "El estudio comparó las lluvias proyectadas con los promedios actuales de la cuenca. La reducción estacional podría alterar la disponibilidad de agua en distintos momentos del año.",
+      "quote": "La precipitación acumulada a nivel anual no presentarían variaciones importantes hacia el 2030 con respecto a la climatología actual. A nivel estacional, las deficiencias serían entre -3% y -7% en verano, entre -2 a -4% en invierno y primavera, mientras en otoño se presentarían incrementos hasta un +3%.",
+      "figure": {
+        "value": "−7 %",
+        "meaning": "Mayor déficit de lluvia en verano"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin",
+        "amazonas"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Mayo",
+      "period": "hacia 2030",
+      "interest": 4
+    },
+    {
+      "message": "En Pacaysapa, las lluvias anuales se duplicaron en los últimos cuarenta años, mientras que en Tabalosos aumentaron un 50 %.",
+      "explanation": "El estudio revisó registros de lluvia de más de cuatro décadas y comparó sus cambios con los promedios locales. El aumento fue especialmente marcado en esas dos localidades.",
+      "quote": "Las lluvias anuales están incrementándose en la cuenca en los últimos cuarenta años, principalmente en Pacaysapa (100%) y Tabalosos (50%).",
+      "figure": {
+        "value": "100 %",
+        "meaning": "Aumento de lluvia anual en Pacaysapa"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Pacaysapa y Tabalosos",
+      "period": "últimos cuarenta años",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones incorporan incertidumbres por la variabilidad climática y los métodos usados. El estudio no permite estimar con precisión los daños futuros en cada actividad o localidad."
 }

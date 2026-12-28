@@ -24,10 +24,59 @@
     "url": "https://hdl.handle.net/20.500.12542/1076",
     "open_url": "https://hdl.handle.net/20.500.12542/1076"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "Son proyecciones, no mediciones del clima futuro. Sus resultados dependen de los modelos y de los escenarios de concentración de dióxido de carbono analizados."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En el altiplano de Puno, las lluvias podrían aumentar en la época lluviosa si las emisiones siguen altas.",
+      "explanation": "Un modelo regional proyectó las lluvias de 2071 a 2100 bajo dos escenarios de emisiones. Con emisiones altas, el aumento sería más notorio en primavera y verano; con emisiones bajas, seguirían parecidas a las actuales.",
+      "quote": "En el futuro 2071 – 2100, el modelo HadRM3 fue el que proyectó la precipitación, simulando en un escenario extremo A2 incrementos de hasta 2mm/día principalmente en la época lluviosa (SON y DEF), y en un escenario moderado B2 similares al patrón actual.",
+      "figure": {
+        "value": "2 mm/día",
+        "meaning": "Aumento máximo de lluvia proyectado"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "Altiplano peruano",
+      "period": "2071–2100",
+      "interest": 4
+    },
+    {
+      "message": "En el altiplano de Puno, la temperatura podría subir entre dos y cuatro grados, y más al norte del lago.",
+      "explanation": "Los dos modelos que mejor reprodujeron el clima observado calcularon la temperatura futura para dos escenarios de emisiones. El calentamiento sería importante para la vida y las actividades del altiplano, especialmente al norte del lago Titicaca.",
+      "quote": "Y la media de los modelos HadRM3 y el ETA CSS fueron los que proyectaron la temperatura, en los escenarios A2 y B2 simularon incrementos entre 2ºC a 4ºC, más aún localizadamente al norte de lago simularon incrementos de hasta 6ºC.",
+      "figure": {
+        "value": "6 °C",
+        "meaning": "Aumento máximo de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "Altiplano peruano, al norte del lago Titicaca",
+      "period": "2071–2100",
+      "interest": 4
+    }
+  ],
+  "limits": "Son proyecciones y no predicciones exactas. Los autores las describen como una primera aproximación y advierten que los modelos tienen dificultades para representar la lluvia en los Andes y la transición hacia la Amazonía."
 }

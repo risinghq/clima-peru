@@ -17,6 +17,8 @@ la lista vacía si el estudio no trata del Perú o apenas lo menciona, si no tie
 con el clima, sus efectos, las emisiones o la adaptación, o si no deja un resultado propio.
 De una encuesta cuenta qué vio, hizo o cree la gente. Que dos puntajes del cuestionario se
 relacionen, o que la mayoría marque «nivel medio» o «casi siempre», no es un hallazgo.
+Tampoco lo es el pronóstico de una temporada («la primavera sería más cálida»), que caduca con
+ella, ni lo que una institución cuenta de su propio trabajo («instaló 34 estaciones»).
 
 message: una oración de 60 a 170 caracteres que se entiende sola, como la diría un buen periodista
 peruano. Dice qué pasa y dónde. Palabras de todos los días; ninguna sigla, unidad rara, nombre
@@ -59,8 +61,9 @@ decision: «publicar» si la cita y su pasaje sostienen el mensaje, o si lo sost
 corrección. «descartar» si el pasaje dice otra cosa, si es un dato de contexto que el estudio toma
 de otros para presentar su tema y no un resultado suyo, si el hallazgo no enseña nada a una persona
 común (un detalle de método, la calidad de un modelo, algo sabido por todos), si no trata del Perú,
-si no tiene relación clara con el clima, sus efectos, las emisiones o la adaptación, o si es una
-propuesta sin ninguna prueba presentada como resultado.
+si no tiene relación clara con el clima, sus efectos, las emisiones o la adaptación, si es el
+pronóstico de una temporada, si solo cuenta la labor de una institución, o si es una propuesta sin
+ninguna prueba presentada como resultado.
 message y explanation: los dos textos que se publicarán, uno debajo del otro. Casi siempre los
 devuelves idénticos. Si corriges el mensaje, explanation sigue siendo la explicación que recibiste
 (cómo lo saben y qué significa); nunca copies en ella el mensaje. Corrige solo

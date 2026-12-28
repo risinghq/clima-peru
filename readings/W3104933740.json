@@ -18,10 +18,55 @@
     "url": "http://repositorio.senamhi.gob.pe/handle/20.500.12542/123",
     "open_url": "http://repositorio.senamhi.gob.pe/handle/20.500.12542/123"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El texto no precisa cuánto aumentará o disminuirá el caudal. Tampoco permite saber cuándo desaparecerían exactamente los glaciares."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En los alrededores de Recuay aumentaron las lluvias intensas acumuladas, elevando la probabilidad de huaicos e inundaciones.",
+      "explanation": "El estudio comparó las lluvias acumuladas en uno y cinco días entre 1965 y 2006. En el sur de la cuenca, cerca de Recuay, ese patrón aumenta el riesgo de desastres por lluvias fuertes.",
+      "quote": "Lo cual indica que la región sur de la cuenca, en los alrededores de Recuay, presenta más probabilidad de ocurrencia de inundaciones, deslizamientos de tierra, huaicos, etc.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "alrededores de Recuay",
+      "period": "1965–2006",
+      "interest": 4
+    },
+    {
+      "message": "Hacia 2030, la cuenca alta del Santa podría calentarse hasta 0,7 °C, con el mayor aumento en las zonas altas.",
+      "explanation": "Las proyecciones compararon el clima futuro con el clima actual. El mayor calentamiento se concentraría en la parte alta de la cuenca.",
+      "quote": "La temperatura máxima y mínima se incrementaría hasta en 0,55 °C en la cuenca, siendo la cuenca alta la que presentaría el mayor incremento de hasta 0,7 °C.",
+      "figure": {
+        "value": "0,7 °C",
+        "meaning": "mayor aumento de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "nieve"
+      ],
+      "regions": [
+        "ancash",
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "cuenca alta del río Santa",
+      "period": "2030",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones dependen del escenario de altas emisiones y tienen incertidumbres por la escasez de datos y los métodos de regionalización. Las tendencias de temperatura se analizaron solo con estaciones de Recuay y Chiquián."
 }

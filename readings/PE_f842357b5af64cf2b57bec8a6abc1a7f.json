@@ -16,19 +16,16 @@
     "url": "https://hdl.handle.net/20.500.12542/1082",
     "open_url": "https://hdl.handle.net/20.500.12542/1082"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "Durante los eventos de El Niño, los ríos del Titicaca tendieron a llevar menos agua; en 1982/83 el déficit llegó a 50%.",
-      "explanation": "Se compararon los caudales anuales de cuatro ríos peruanos durante diez eventos entre 1959 y 2006. El episodio de 1982/83 fue el más seco, aunque el análisis no halló una relación única con El Niño.",
-      "quote": "El evento más severo en términos deficitarios fue el ocurrido en 1982/83, donde la anomalía fue del orden del 50% en la región. Asimismo al aplicar el test no paramétrico de Mann-Kendal a los valores anuales de caudales estos resultan no significativos, lo que indicaría que no existe un relación univoca o dependencia entre fenómeno El Niño y la respuesta de los caudales.",
-      "figure": {
-        "value": "50 %",
-        "meaning": "Déficit máximo de agua registrado"
-      },
+      "message": "Durante los años de El Niño, cuatro ríos que alimentan el Titicaca solían llevar menos agua, aunque hubo excepciones.",
+      "explanation": "Se compararon los caudales mensuales y anuales de cuatro ríos entre 1960 y 2005. Esto advierte que la disponibilidad de agua en el altiplano puede variar según la intensidad del evento.",
+      "quote": "Ante la ocurrencia de un evento El Niño, los caudales medios anuales de los ríos evaluados tienen un comportamiento predominante deficitario, aunque depende de la intensidad del evento El Niño.",
+      "figure": null,
       "kind": "observado",
       "zones": [
         "puna"
@@ -40,14 +37,38 @@
         "agua",
         "el-nino"
       ],
-      "place": "vertiente del Titicaca",
-      "period": "1959–2006",
+      "place": "vertiente del lago Titicaca",
+      "period": "1960–2005",
       "interest": 4
     },
     {
-      "message": "El nivel del lago Titicaca no baja siempre junto con los ríos, porque guarda agua de años previos y recibe regulación del Desaguadero.",
-      "explanation": "Se compararon los niveles mensuales del lago con los caudales de los ríos que lo alimentan entre 1959 y 2006. El lago puede amortiguar los cambios de un año seco, algo importante para anticipar su nivel real.",
-      "quote": "sin embargo los niveles mensuales del lago presentan características diferentes, esto debido a que el lago que actúa como un reservorio natural y que depende también de los aportes de los años anteriores, además que este se encuentra regulado por el río Desaguadero.",
+      "message": "De los eventos de El Niño estudiados en la vertiente del Titicaca, el de 1982-83 tuvo el mayor déficit de caudal: cerca de la mitad de lo habitual.",
+      "explanation": "El estudio comparó diez eventos de El Niño y encontró la mayor anomalía negativa en 1982/83. Fue el episodio de escasez más fuerte entre los años revisados.",
+      "quote": "El evento más severo en términos deficitarios fue el ocurrido en 1982/83, donde la anomalía fue del orden del 50% en la región.",
+      "figure": {
+        "value": "50 %",
+        "meaning": "anomalía negativa del agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "agua",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "vertiente del lago Titicaca",
+      "period": "1982–1983",
+      "interest": 4
+    },
+    {
+      "message": "El nivel del lago Titicaca no permite saber por sí solo si El Niño trajo poca agua ese año.",
+      "explanation": "Se compararon los niveles mensuales del lago con los caudales de los ríos y los eventos de El Niño. El lago conserva agua de años previos y también recibe la influencia de la evaporación, las lluvias y el río Desaguadero.",
+      "quote": "Los niveles del lago Titicaca, no guardan una relación directa ante la ocurrencia de un evento El Niño, ya que estos dependen de otros factores (evaporación, lluvias sobre el espejo de agua, aportes de los ríos en años anteriores y otros) y, desde hace algunos años se encuentran influenciados por el sistema regulado del río Desaguadero.",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -61,9 +82,9 @@
         "el-nino"
       ],
       "place": "lago Titicaca",
-      "period": "1959–2006",
+      "period": "1960–2005",
       "interest": 3
     }
   ],
-  "limits": "El estudio no permite afirmar que cada evento de El Niño cause un déficit de caudales, porque el análisis no encontró una relación clara o dependencia única. Tampoco permite predecir por sí solo el nivel mensual del lago."
+  "limits": "El estudio analiza estaciones puntuales y diez eventos entre 1960 y 2005; no permite afirmar que El Niño siempre reduzca los caudales ni proyectar el comportamiento futuro del lago."
 }

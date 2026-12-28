@@ -28,18 +28,18 @@
     "url": "https://doi.org/10.21704/ac.v80i2.1482",
     "open_url": "https://hdl.handle.net/20.500.12542/1035"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En Urubamba y Kcayra haría más calor y llovería mucho menos en ciertos meses entre 2016 y 2045.",
-      "explanation": "El análisis proyectó el clima local comparándolo con 1971–2000. La menor lluvia coincidiría con el crecimiento del maíz y la papa de secano.",
-      "quote": "The results of the SR suggest that for 2016-2045 a warm-dry climate with an average increase in local temperature of 0.4 ° C and a 40% reduction in rainfall in SON, DEF and MAM, quarters corresponding to growth and development of rain fed potato and corn crops in Urubamba and Kcayra farm.",
+      "message": "En Urubamba y Kcayra, la temperatura podría subir casi medio grado entre 2016 y 2045 frente a 1971–2000.",
+      "explanation": "Se compararon mediciones locales de 1965–2012 con proyecciones de tres modelos climáticos. El cambio podría aumentar el calor que enfrentan las familias y los cultivos del valle.",
+      "quote": "Los resultados de la RE sugieren para el 2016-2045 un clima cálido-seco con el aumento de la temperatura local en promedio de 0,4 °C y la reducción de precipitación de 40% en SON, DEF y MAM, trimestres correspondientes al crecimiento y desarrollo de los cultivos de secano de papa y maíz en Urubamba y granja Kcayra.",
       "figure": {
-        "value": "40 %",
-        "meaning": "reducción proyectada de la lluvia"
+        "value": "0,4 °C",
+        "meaning": "aumento promedio de temperatura local"
       },
       "kind": "proyectado",
       "zones": [
@@ -50,13 +50,12 @@
       ],
       "topics": [
         "tiempo",
-        "agua",
         "agricultura"
       ],
       "place": "Urubamba y granja Kcayra",
       "period": "2016–2045",
-      "interest": 4
+      "interest": 3
     }
   ],
-  "limits": "La proyección corresponde a un escenario de altas emisiones y solo estudia Urubamba y la granja Kcayra. No permite afirmar que el cambio ocurrirá igual en todo Cusco ni que la menor lluvia causará por sí sola pérdidas agrícolas."
+  "limits": "Las proyecciones corresponden al escenario de emisiones altas RCP8.5 y dependen de que el modelo estadístico siga siendo válido en el futuro. Los modelos no coinciden en cuánto cambiará la lluvia en todas las estaciones."
 }

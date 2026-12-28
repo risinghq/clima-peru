@@ -71,38 +71,63 @@
         ]
       }
     ],
-    "citations": 729,
+    "citations": 730,
     "doi": "10.1002/joc.1791",
     "url": "https://doi.org/10.1002/joc.1791",
     "open_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/joc.1791"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "Entre 1975 y 2003, la lluvia promedio de la cuenca amazónica, que incluye parte del Perú, tendió a disminuir, sobre todo desde 1982.",
-      "explanation": "Compararon lluvias de 756 estaciones entre 1964 y 2003 en los países de la cuenca amazónica. El cambio señala una tendencia regional, pero el texto no separa cuánto corresponde al Perú.",
-      "quote": "Mean rainfall in the basin decreases during the 1975–2003 period at an annual rate estimated to be − 0.32%. Break tests show that this decrease has been particularly important since 1982.",
+      "message": "En los Andes amazónicos del Perú, la lluvia cambia de muy abundante a escasa entre pueblos cercanos.",
+      "explanation": "Compararon registros de lluvia de estaciones cercanas en San Gabán y Paucartambo, a distintas alturas. Las necesidades de agua pueden ser muy distintas incluso entre localidades próximas.",
+      "quote": "In Peru, San Gaban (820 m asl; 6000 mm) is 110 km from Paucar- ´ tambo (2030 m asl, with 530 mm). It is situated in a valley behind the Carabaya Mountain Range.",
       "figure": {
-        "value": "− 0,32 %",
-        "meaning": "Descenso anual de la lluvia"
+        "value": "6 000 mm/año",
+        "meaning": "Lluvia anual en San Gabán"
       },
       "kind": "observado",
       "zones": [
         "selva-alta",
-        "selva-baja"
+        "valles"
       ],
-      "regions": [],
+      "regions": [
+        "puno",
+        "cusco"
+      ],
       "topics": [
         "tiempo",
         "agua"
       ],
-      "place": "cuenca amazónica",
-      "period": "1975–2003",
+      "place": "San Gabán y Paucartambo",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En la zona de Antabamba, en el sur andino del Perú, la temporada seca va de mayo a setiembre y la lluviosa de diciembre a marzo.",
+      "explanation": "Revisaron el ciclo mensual de lluvias en estaciones del sur andino. En Antabamba, el agua se reparte de forma muy desigual entre la época seca y la lluviosa; en Quillabamba, la temporada lluviosa dura más.",
+      "quote": "The southern part of the basin displays a clear south tropical regime with a long dry season from May to September, such as Antabamba station (14.37 °S 72.88W; 3900 m asl, Figure 8(a)), with an annual cycle beginning in August and a rainy period from December to March.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [
+        "apurimac",
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Andes del sur del Perú",
+      "period": null,
       "interest": 3
     }
   ],
-  "limits": "El resultado es para toda la cuenca amazónica y no cuantifica el cambio específico del Perú. Tampoco determina cómo afectó este descenso a la hidrología."
+  "limits": "El estudio no permite atribuir estos patrones únicamente al cambio climático ni afirmar que se repitan fuera de las zonas y estaciones analizadas."
 }

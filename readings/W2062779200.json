@@ -36,30 +36,55 @@
     "url": "https://doi.org/10.1080/02626667.2013.862336",
     "open_url": "https://www.tandfonline.com/doi/pdf/10.1080/02626667.2013.862336?needAccess=true&role=button"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la cuenca del Vilcanota, podría haber más agua entre enero y marzo, pero menos disponible durante la época seca.",
-      "explanation": "Usaron un modelo con datos de lluvia y proyecciones de tres modelos climáticos para estimar cambios futuros. Esto podría complicar el abastecimiento de agua en los meses secos.",
-      "quote": "Our results show more total runoff during the rainy season from January to March, and temporary storages indicate that less water will be available in this Andean region, which has an effect on water supply, especially during dry season.",
+      "message": "Si el clima cambia como proyectan los modelos, en Vilcanota podría correr más agua entre enero y marzo.",
+      "explanation": "Aplicaron cambios de lluvia y temperatura de tres modelos climáticos a datos diarios de la cuenca para varios periodos futuros. El aumento se concentraría en los meses lluviosos.",
+      "quote": "We found changes in total runoff for months with the highest discharge (January–March), with the differences likely to become much more marked in 50 years.",
       "figure": null,
       "kind": "proyectado",
       "zones": [
-        "valles"
+        "valles",
+        "puna"
       ],
       "regions": [
         "cusco"
       ],
       "topics": [
-        "agua"
+        "agua",
+        "riesgos"
       ],
       "place": "cuenca del Vilcanota",
-      "period": null,
+      "period": "2070–2100",
+      "interest": 4
+    },
+    {
+      "message": "Si el clima cambia como proyectan los modelos, Vilcanota podría guardar menos agua y sufrir escasez en la época seca.",
+      "explanation": "Las simulaciones incluyeron la nieve, la humedad del suelo y otros depósitos de agua. Menos reserva en la época seca podría dejar menos agua para cultivos, personas y animales.",
+      "quote": "More runoff is to be expected during rainy season, but in total less water will be stored (e.g. as snow, interception, soil moisture, unsaturated runoff and saturated runoff storages), which could lead to water shortages, especially during dry seasons, when agriculture, fauna and humans depend on water supply the most.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "puna",
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "cuenca del Vilcanota",
+      "period": "2010–2100",
       "interest": 4
     }
   ],
-  "limits": "El texto no precisa cuánto disminuirá el agua disponible ni en qué años ocurrirá. Tampoco permite saber cómo cambiará el abastecimiento en otras cuencas del Perú."
+  "limits": "Las proyecciones son inciertas porque los modelos climáticos dieron resultados distintos. El método no cambia la variabilidad diaria ni permite evaluar eventos extremos."
 }

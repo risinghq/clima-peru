@@ -54,18 +54,18 @@
     "url": "https://doi.org/10.1016/j.ejrh.2017.05.011",
     "open_url": "https://www.sciencedirect.com/science/article/am/pii/S2214581816301008?via%3Dihub"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "Entre 2051 y 2080, la cuenca de Chancay-Huaral podría calentarse y recibir más lluvia si las emisiones siguen altas.",
-      "explanation": "Se compararon 31 modelos climáticos para dos escenarios de emisiones en la cuenca. Esto anticipa nuevas condiciones para planificar el agua del valle.",
-      "quote": "On average, GCMs indicate increased annual mean temperatures by 3.1 °C (RCP4.5) and by 4.3 °C (RCP8.5) and precipitation sum by 20% (RCP4.5) and by 28% (RCP8.5).",
+      "message": "En la cuenca Chancay-Huaral, la temperatura media anual podría subir hasta 4,3 °C si las emisiones siguen altas.",
+      "explanation": "Se compararon 31 modelos climáticos para 2051–2080 con dos escenarios de emisiones.",
+      "quote": "On average, GCMs indicate increased annual mean temperatures by 3.1 °C (RCP4.5) and by 4.3 °C (RCP8.5)",
       "figure": {
-        "value": "20 %",
-        "meaning": "Aumento proyectado de la lluvia"
+        "value": "4,3 °C",
+        "meaning": "aumento de temperatura anual"
       },
       "kind": "proyectado",
       "zones": [
@@ -77,6 +77,7 @@
       ],
       "topics": [
         "tiempo",
+        "agricultura",
         "agua"
       ],
       "place": "cuenca del río Chancay-Huaral",
@@ -84,12 +85,12 @@
       "interest": 4
     },
     {
-      "message": "En la cuenca del Chancay-Huaral, el caudal de diciembre podría subir hasta 31 % en promedio, pero bajar en la época seca.",
-      "explanation": "El aumento de diciembre corresponde al promedio de las proyecciones. Algunos modelos también apuntan a una posible baja del caudal en la época seca.",
+      "message": "En la cuenca Chancay-Huaral, el caudal podría crecer hasta 31 % en diciembre durante la temporada de lluvias.",
+      "explanation": "El modelo proyectó los caudales mensuales con datos corregidos de 31 modelos climáticos. El mayor aumento se concentraría entre noviembre y abril.",
       "quote": "The largest increases in monthly discharge are projected to occur in the wet season (November − April) − with up to 31% increase of December multi-model mean.",
       "figure": {
         "value": "31 %",
-        "meaning": "Aumento máximo del caudal en diciembre"
+        "meaning": "aumento del caudal de diciembre"
       },
       "kind": "proyectado",
       "zones": [
@@ -105,8 +106,30 @@
       ],
       "place": "cuenca del río Chancay-Huaral",
       "period": "2051–2080",
+      "interest": 3
+    },
+    {
+      "message": "Aunque el caudal anual podría aumentar en Chancay-Huaral, algunos modelos prevén menos agua durante la temporada seca.",
+      "explanation": "Se compararon los caudales futuros de 31 modelos. La señal promedio es de aumento, pero no coincide entre todos los modelos, sobre todo en la época seca.",
+      "quote": "Despite the larger annual discharge for the mean multi-model result, discharges in the dry season may decrease according to some GCMs, showing the need for an adapted future water management.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "agricultura"
+      ],
+      "place": "cuenca del río Chancay-Huaral",
+      "period": "2051–2080",
       "interest": 4
     }
   ],
-  "limits": "La gran diferencia entre modelos impide tomar estas cifras como un pronóstico único. El estudio no permite afirmar que el caudal de la época seca disminuirá en todos los casos."
+  "limits": "Las proyecciones varían mucho entre modelos, por lo que no fijan un caudal futuro exacto. El modelo tampoco incorporó el sistema de lagunas reguladas ni toda el agua subterránea de la cuenca."
 }

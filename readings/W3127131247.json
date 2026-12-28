@@ -16,10 +16,49 @@
     "url": "http://repositorio.senamhi.gob.pe/handle/20.500.12542/422",
     "open_url": "https://hdl.handle.net/20.500.12542/422"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El texto solo describe proyecciones y modelos previstos; no informa resultados propios sobre impactos, vulnerabilidad o rendimientos en el Perú."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En distintas zonas del Perú, diez de 16 cultivos tendrían menos cosecha hacia 2050.",
+      "explanation": "El equipo proyectó 16 cultivos con tres modelos climáticos y dos escenarios de emisiones. La mayoría de resultados apunta a menores rendimientos, aunque el efecto cambia según el lugar.",
+      "quote": "Los cultivos en los cuales se han proyectado una disminución significativa en el rendimiento (impacto negativo del cambio climático) para los tres modelos climáticos y para los dos escenarios de emisiones, son 10 de los 16 cultivos evaluados:",
+      "figure": {
+        "value": "10 de 16 cultivos",
+        "meaning": "cultivos con menor rendimiento proyectado"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "agricultura"
+      ],
+      "place": null,
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "En Ayacucho, las cosechas de haba, arveja y maíz para harina podrían disminuir hacia 2050.",
+      "explanation": "El estudio comparó los rendimientos actuales con proyecciones climáticas para varios cultivos de seguridad alimentaria. Ayacucho concentra tres descensos significativos, una señal importante para su producción agrícola.",
+      "quote": "De todo el país, el Departamento de Ayacucho sería uno de los más afectados, se ha proyectado al 2050 una disminución significativa de los rendimientos de los cultivos de la seguridad alimentaria: haba, arveja y maíz amiláceo.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "departamento de Ayacucho",
+      "period": "hacia 2050",
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio reconoce que muchos cultivos fueron descartados por falta de datos confiables o información agronómica. Sus proyecciones cambian según el departamento y no permiten afirmar que el cambio climático sea la única causa de los cambios en el rendimiento."
 }

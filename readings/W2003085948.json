@@ -31,15 +31,15 @@
     "url": "https://doi.org/10.1155/2013/152875",
     "open_url": "https://downloads.hindawi.com/journals/amete/2013/152875.pdf"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En Piura y Tumbes, la lluvia mensual se relaciona con la temperatura del mar y podría anticiparse con meses de antelación.",
-      "explanation": "Al comparar la lluvia mensual con la temperatura del mar entre 1965 y 2008, se hallaron relaciones que permiten desarrollar pronósticos con meses de anticipación. Un modelo no lineal mejoró considerablemente las predicciones.",
-      "quote": "In particular, a positive correlation has been found with the two first indices (Niño3.4 and IOD) and a negative one with ATL3 with several months of delay.",
+      "message": "En Piura-Tumbes, la lluvia se relaciona con cambios del Pacífico, el Índico y el Atlántico con meses de anticipación.",
+      "explanation": "Compararon la lluvia mensual de cinco estaciones con la temperatura del mar entre 1965 y 2008. Esto amplía las señales que pueden vigilarse antes de la temporada lluviosa.",
+      "quote": "The most important result is that the rainfall in NW of Peru is influenced by other areas besides ENSO areas, with several months in advance, which are related with known indices like the Indian Dipole Ocean or the equatorial Atlantic Oscillation.",
       "figure": null,
       "kind": "observado",
       "zones": [
@@ -52,12 +52,34 @@
       "topics": [
         "tiempo",
         "agua",
-        "oceano"
+        "el-nino"
+      ],
+      "place": "Piura-Tumbes",
+      "period": "1965–2008",
+      "interest": 4
+    },
+    {
+      "message": "Un modelo que usa la temperatura del mar podría anticipar la lluvia de Piura-Tumbes con varios meses de ventaja.",
+      "explanation": "Probaron un modelo con señales de temperatura del mar observadas meses antes y compararon sus pronósticos con la lluvia registrada. El resultado abre la posibilidad de activar alertas tempranas para las lluvias intensas.",
+      "quote": "With statistical model proposed for prediction of rainfall, we can implement a system of early warning of floods in the NW Peru. The use of SST anomalies of remote areas helped us to make a forecast with several months in advance.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura",
+        "tumbes"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
       ],
       "place": "Piura-Tumbes",
       "period": "1965–2008",
       "interest": 4
     }
   ],
-  "limits": "El texto no indica cuánto mejora exactamente el modelo no lineal ni afirma que sus pronósticos sean siempre acertados."
+  "limits": "Las relaciones encontradas no prueban por sí solas cómo las temperaturas del mar producen la lluvia. Los autores señalan que el mecanismo físico y el desempeño regional deben estudiarse con modelos atmosféricos y climáticos."
 }

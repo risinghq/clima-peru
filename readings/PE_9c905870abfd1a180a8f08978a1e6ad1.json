@@ -36,10 +36,57 @@
     "url": "https://hdl.handle.net/20.500.12542/4200",
     "open_url": "https://hdl.handle.net/20.500.12542/4200"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El texto describe los análisis realizados, pero no informa resultados concretos, cambios observados ni proyecciones específicas para Mañazo."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "Hacia 2050, Mañazo tendría más calor y lluvias cambiantes, con mayor riesgo para los cultivos.",
+      "explanation": "El estudio proyectó la temperatura y la lluvia del distrito hacia 2050. Estos cambios podrían agravar los daños en la producción agropecuaria.",
+      "quote": "Las proyecciones climáticas sugieren que el distrito experimentará un aumento en la temperatura máxima y temperatura mínima y cambios en los patrones de precipitación hacia el 2050.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "tiempo",
+        "agricultura",
+        "riesgos"
+      ],
+      "place": "distrito de Mañazo",
+      "period": "hacia 2050",
+      "interest": 4
+    },
+    {
+      "message": "Casi la mitad de los agricultores de Mañazo atribuye el cambio climático a la contaminación del planeta.",
+      "explanation": "Una encuesta preguntó a agricultores del distrito qué causas relacionaban con el cambio del clima. La respuesta más común apunta a una preocupación por las actividades humanas.",
+      "quote": "la mayoría de los agricultores (44.3%) percibe la contaminación del planeta como la principal causa del cambio climático",
+      "figure": {
+        "value": "44,3 %",
+        "meaning": "Agricultores que señalan la contaminación"
+      },
+      "kind": "observado",
+      "zones": [
+        "puna",
+        "valles"
+      ],
+      "regions": [
+        "puno"
+      ],
+      "topics": [
+        "sociedad",
+        "tiempo"
+      ],
+      "place": "distrito de Mañazo",
+      "period": null,
+      "interest": 2
+    }
+  ],
+  "limits": "El estudio proyecta cambios climáticos, pero no permite saber con precisión cuánto caerá el rendimiento de cada cultivo. La encuesta recoge percepciones locales y no demuestra por sí sola las causas del cambio climático."
 }

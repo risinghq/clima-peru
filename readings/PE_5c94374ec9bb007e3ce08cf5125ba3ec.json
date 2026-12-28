@@ -36,10 +36,100 @@
     "url": "https://hdl.handle.net/20.500.12542/4198",
     "open_url": "https://hdl.handle.net/20.500.12542/4198"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El texto solo describe el alcance del estudio y no presenta resultados concretos, cifras ni citas que permitan sostener un hallazgo."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En varias zonas de Huaytará, el maíz amiláceo rinde menos por la falta de agua y el calor extremo.",
+      "explanation": "La evaluación agroclimática identificó al maíz como especialmente sensible a la sequía y al calor. Esto reduce su productividad donde el agua no alcanza.",
+      "quote": "El maíz amiláceo es uno de los cultivos más afectados debido a su alta demanda hídrica y su sensibilidad a la sequía y el estrés térmico. Esto limita su productividad en varias zonas del distrito, donde la disponibilidad de agua es insuficiente y las temperaturas extremas afectan su desarrollo fisiológico.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "huancavelica"
+      ],
+      "topics": [
+        "agricultura",
+        "agua",
+        "riesgos"
+      ],
+      "place": "distrito de Huaytará",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En Huaytará, la papa y el haba se adaptan bien, mientras el trigo y la alfalfa dependen del agua y de su tolerancia a temperaturas extremas.",
+      "explanation": "El estudio comparó la adaptación agroclimática de los cultivos priorizados del distrito. La papa y el haba ofrecen mejores condiciones, mientras que los otros dos son más variables.",
+      "quote": "La papa y el haba presentan buenas condiciones de adaptación en la zona, lo que las convierte en cultivos estratégicos para la seguridad alimentaria local. Sin embargo, el trigo y la alfalfa muestran una aptitud agroclimática variable, ya que su desarrollo depende de la disponibilidad de agua y la tolerancia a temperaturas extremas.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "huancavelica"
+      ],
+      "topics": [
+        "agricultura",
+        "agua"
+      ],
+      "place": "distrito de Huaytará",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "Todos los agricultores encuestados en Huaytará percibieron cambios de temperatura, más heladas y lluvias menos regulares.",
+      "explanation": "Las encuestas recogieron la percepción de los agricultores rurales sobre los cambios del clima. Para ellos, estas alteraciones ya dificultan la producción agrícola y ganadera.",
+      "quote": "Los agricultores de la zona han confirmado, a través de encuestas y entrevistas, que el clima ha cambiado de manera perceptible en las últimas décadas. El 100% de los encuestados reconoce alteraciones en las temperaturas, un aumento en la frecuencia de heladas y lluvias cada vez más irregulares.",
+      "figure": {
+        "value": "100 %",
+        "meaning": "encuestados que perciben cambios climáticos"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "huancavelica"
+      ],
+      "topics": [
+        "sociedad",
+        "tiempo",
+        "agricultura"
+      ],
+      "place": "distrito de Huaytará",
+      "period": "últimas décadas",
+      "interest": 3
+    },
+    {
+      "message": "En Huaytará, seis de cada diez agricultores creen que la sequía puede prevenirse con reservorios, canales o riego tecnificado.",
+      "explanation": "La encuesta preguntó qué medidas podrían evitar los daños del cambio climático. La respuesta más común fue almacenar y conducir mejor el agua para enfrentar la sequía.",
+      "quote": "se indicó que con un 63% piensa que la sequía se puede prevenir con la construcción de reservorios, represas, canales o sistemas de riego tecnificados",
+      "figure": {
+        "value": "63 %",
+        "meaning": "encuestados que eligieron medidas de agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "huancavelica"
+      ],
+      "topics": [
+        "agua",
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "distrito de Huaytará",
+      "period": null,
+      "interest": 2
+    }
+  ],
+  "limits": "El estudio no cuantifica cuánto cayó el rendimiento de cada cultivo ni separa el efecto del clima de otros factores. Las respuestas de la encuesta describen percepciones de la población entrevistada, no necesariamente de todos los agricultores del distrito."
 }

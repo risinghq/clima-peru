@@ -73,6 +73,7 @@ def test_the_abstract_comes_back_in_order_without_markup() -> None:
         record("Cambio climático en el Perú", is_retracted=True),
         record("Cambio climático en el Perú", type="dataset"),
         record("Boletín climático del Perú n. 11"),
+        record("Vigilancia sinóptica del clima del Perú (junio 2023)"),
     ],
 )
 def test_leaves_out_what_is_not_a_study_of_perus_climate(source: Work) -> None:

@@ -44,49 +44,59 @@
     "url": "https://doi.org/10.1186/s42408-022-00150-7",
     "open_url": "https://hdl.handle.net/20.500.12542/2519"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En el Perú, los índices de peligro de incendio difieren entre regiones; casi todas las diferencias se detectaron con pocos datos.",
-      "explanation": "Compararon cuatro índices diarios entre cada par de regiones y detectaron diferencias en todos los casos. Salvo en un par de regiones amazónicas, bastaron menos de 90 días de datos para detectarlas. Usar los mismos umbrales nacionales puede llevar a interpretar mal el peligro de incendio según el lugar.",
-      "quote": "Significant regional differences in the distributions of daily FDI values were observed in every pair of regions within Peru, and with the exception of a pair of regions within the Amazon, little data (< 90 days) were necessary to detect these differences.",
+      "message": "En Perú, el valor mediano de un índice de condiciones para incendios fue 60 veces mayor en el Bosque Seco que en la Selva Alta.",
+      "explanation": "Compararon datos diarios de 2003 a 2020 en seis regiones bioclimáticas. Un mismo umbral nacional puede indicar riesgos muy distintos según la región.",
+      "quote": "The median FWI was particularly sensitive to changes in location, and this value differed by as much as a factor of 60, ranging from 0.45 in the Selva Alta to 27.79 in the Bosque Seco.",
       "figure": {
-        "value": "< 90 días",
-        "meaning": "Datos necesarios para detectar diferencias"
+        "value": "60 veces",
+        "meaning": "diferencia máxima entre valores medianos"
       },
       "kind": "observado",
-      "zones": [],
+      "zones": [
+        "costa",
+        "selva-alta"
+      ],
       "regions": [],
       "topics": [
         "riesgos",
+        "bosques",
         "tiempo"
       ],
-      "place": "Perú",
-      "period": null,
-      "interest": 3
+      "place": "Bosque Seco y Selva Alta",
+      "period": "2003–2020",
+      "interest": 4
     },
     {
-      "message": "Con igual peligro calculado, las predicciones de focos de calor en dos regiones del Perú diferían hasta 47 puntos porcentuales.",
-      "explanation": "Compararon las predicciones diarias de focos de calor después de considerar la estación y el año. Esto sugiere que otros factores del lugar también pueden influir mucho en la actividad de los incendios.",
-      "quote": "differences in predicted hotspot percentiles were common, differing by as much as 47 percentage points.",
+      "message": "En Perú, con un mismo valor de peligro de incendio, la posición esperada del conteo de puntos calientes podía variar 47 puntos porcentuales entre regiones.",
+      "explanation": "Relacionaron los valores diarios del peligro de incendio con los puntos calientes observados por satélite, controlando la estación y el año. El mismo valor meteorológico no representa igual actividad de incendios en todo el país.",
+      "quote": "After controlling for FDI values and seasonal and annual effects with regressions, differences in predicted hotspot percentiles were common, differing by as much as 47 percentage points.",
       "figure": {
         "value": "47 puntos porcentuales",
-        "meaning": "Diferencia máxima entre predicciones"
+        "meaning": "mayor diferencia esperada de actividad"
       },
       "kind": "observado",
-      "zones": [],
+      "zones": [
+        "costa",
+        "valles",
+        "selva-alta",
+        "selva-baja"
+      ],
       "regions": [],
       "topics": [
         "riesgos",
+        "bosques",
         "tiempo"
       ],
-      "place": "Perú",
-      "period": null,
-      "interest": 4
+      "place": "seis regiones bioclimáticas del Perú",
+      "period": "2003–2020",
+      "interest": 3
     }
   ],
-  "limits": "El estudio no identifica cuáles son los otros factores que explican las diferencias ni prueba un nuevo sistema de predicción. Tampoco permite afirmar que los incendios hayan aumentado en el tiempo."
+  "limits": "Los puntos calientes del satélite son un indicador de actividad del fuego, no una medida directa del tamaño, daño o impacto del incendio. Los resultados dependen de las seis regiones agrupadas y no permiten afirmar que las diferencias se deban a una sola causa."
 }

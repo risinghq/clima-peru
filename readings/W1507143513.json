@@ -88,14 +88,14 @@
     "url": "https://doi.org/10.1002/hyp.10247",
     "open_url": "https://hdl.handle.net/20.500.12542/1026"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "Antes de 2000, El Niño se asociaba con más lluvia en la costa norte y central del Perú; en los años 2000, el ciclo de El Niño y La Niña se asociaba con condiciones más secas.",
-      "explanation": "Se comparó la relación entre El Niño y las lluvias de la costa norte y central del Perú entre 1964 y 2011. Esto cambia cómo se interpretan las lluvias durante El Niño en años recientes.",
+      "message": "En la costa norte y central del Perú, El Niño se vinculó con condiciones más secas en los años 2000.",
+      "explanation": "Analizaron lluvias de 52 estaciones entre 1964 y 2011 y las compararon con distintos tipos de El Niño. El cambio modifica la relación esperada entre El Niño y la lluvia costera.",
       "quote": "Whereas El Niño events before 2000 lead to increased precipitation, in the 2000s, ENSO is associated to drier conditions.",
       "figure": null,
       "kind": "observado",
@@ -103,20 +103,74 @@
         "costa"
       ],
       "regions": [
+        "tumbes",
         "piura",
         "lambayeque",
         "la-libertad",
-        "ancash"
+        "ancash",
+        "lima",
+        "ica"
       ],
       "topics": [
         "tiempo",
         "agua",
         "el-nino"
       ],
-      "place": "costa del Pacífico peruana, del norte al centro",
+      "place": "costa del Pacífico peruano, de la zona norte al centro",
       "period": "1964–2011",
       "interest": 4
+    },
+    {
+      "message": "Dos grandes fenómenos de El Niño marcaron la relación con la lluvia en la costa norte y central del Perú.",
+      "explanation": "El análisis comparó los resultados con y sin los fenómenos de 1982–1983 y 1997–1998. Sin ellos, la relación cambia mucho y ya no aparece tan claramente positiva.",
+      "quote": "It is here shown that the strong positive relationship between precipitation and ENSO over the entire records results mostly from the influence of the strong events of 1982/1983 and 1997/1998.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque",
+        "la-libertad",
+        "ancash",
+        "lima",
+        "ica"
+      ],
+      "topics": [
+        "agua",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "costa del Pacífico peruano, de la zona norte al centro",
+      "period": "1964–2011",
+      "interest": 3
+    },
+    {
+      "message": "En el norte de la costa peruana, una mayor actividad atmosférica tropical se relacionó con más lluvia en los últimos años.",
+      "explanation": "El estudio comparó un indicador de esa actividad con las lluvias de nueve regiones y encontró una relación cada vez más positiva. El vínculo fue más claro en las regiones del norte.",
+      "quote": "Interestingly, the relationship between precipitation and the MJO index has an opposite trend (i. e. positive), which suggests that the MJO activity leads to increased precipitation in recent years, in particular in the northern regions.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "tumbes",
+        "piura",
+        "lambayeque",
+        "la-libertad"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "regiones norteñas de la costa peruana",
+      "period": "2000–2011",
+      "interest": 2
     }
   ],
-  "limits": "Los dos eventos extremos de 1982/1983 y 1997/1998 pueden haber ocultado las tendencias reales. El estudio no permite afirmar que todos los eventos de El Niño produzcan el mismo efecto en toda la costa peruana."
+  "limits": "Las correlaciones no permiten afirmar que un fenómeno haya causado directamente los cambios de lluvia. Los resultados cubren la costa peruana del norte al centro y no representan todo el país."
 }

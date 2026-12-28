@@ -36,34 +36,56 @@
     "url": "https://doi.org/10.1623/hysj.2005.50.6.999",
     "open_url": "https://hdl.handle.net/20.500.12542/2016"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la cuenca de Llanganuco, el derretimiento de los glaciares aumentó durante el último cuarto del siglo XX.",
-      "explanation": "Se analizaron datos hidrológicos de la cuenca desde 1953.",
-      "quote": "The hydrological data (since 1953) of the Llanganuco basin (87.0 km2, 39% glacierized) show an increase of the glacial melting during the last quarter of the 20th century.",
-      "figure": {
-        "value": "1953",
-        "meaning": "inicio de los datos hidrológicos"
-      },
+      "message": "En las cuencas con más hielo de la Cordillera Blanca, el agua de origen glaciar ha aumentado ligeramente junto con el deshielo.",
+      "explanation": "Los caudales medidos en varias cuencas mostraron más agua en las zonas con mayor cobertura de hielo. Ese aumento es temporal y depende de que los glaciares sigan derritiéndose.",
+      "quote": "La légère augmentation, actuellement constatée, de la ressource en eau glaciaire des plus englacés de ces sous-bassins correspond à la fusion accélérée de leurs glaciers, tendance aujourd’hui bénéfique qui s’inversera au fur et à mesure de leur disparition progressive.",
+      "figure": null,
       "kind": "observado",
       "zones": [
-        "nieve"
+        "nieve",
+        "valles"
       ],
       "regions": [
         "ancash"
       ],
       "topics": [
-        "glaciares",
-        "agua"
+        "agua",
+        "glaciares"
       ],
-      "place": "cuenca de Llanganuco",
-      "period": "1953–2000",
+      "place": "Cuencas del río Santa",
+      "period": "1953–2004",
+      "interest": 3
+    },
+    {
+      "message": "En cuatro cuencas de la Cordillera Blanca, el agua de los glaciares podría aumentar por 25 a 50 años y luego disminuir mucho.",
+      "explanation": "Un modelo calculó la futura disponibilidad de agua en cuatro cuencas, considerando el aumento de temperatura y el retroceso del hielo. La etapa de más agua terminaría cuando los glaciares pierdan suficiente superficie.",
+      "quote": "Pour tous ces bassins versants, une légère augmentation de la ressource en eau glaciaire est attendue encore pendant 25–50 ans selon leur englacement actuel. Elle sera suivie, si le changement climatique se poursuit, voire s’accélère, par une dramatique paupérisation de cette ressource",
+      "figure": {
+        "value": "25–50 años",
+        "meaning": "duración del aumento inicial"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve",
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "glaciares"
+      ],
+      "place": "Cordillera Blanca",
+      "period": "2000–2400",
       "interest": 4
     }
   ],
-  "limits": "Las proyecciones ofrecen un rango posible y optimista, por lo que podrían subestimar los cambios si el clima se intensifica. El texto no cuantifica cuánto disminuirá el agua ni en qué año ocurrirá."
+  "limits": "Las proyecciones usan un escenario de calentamiento considerado muy optimista y podrían subestimar la pérdida de agua. El propio estudio califica el modelo de exploratorio y señala que sus parámetros necesitan mejorar."
 }

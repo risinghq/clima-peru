@@ -36,10 +36,59 @@
     "url": "https://hdl.handle.net/20.500.12542/4201",
     "open_url": "https://hdl.handle.net/20.500.12542/4201"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [],
-  "limits": "El texto solo describe los temas y métodos del estudio; no presenta resultados concretos, cifras ni citas que permitan formular un hallazgo."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Quillo, cuatro de cada diez agricultores dicen que la sequía y la falta de alimento dañan a sus animales.",
+      "explanation": "El estudio encuestó a agricultores del distrito sobre los daños del clima en sus crianzas. La respuesta señala una preocupación concreta por conseguir alimento y agua para los animales.",
+      "quote": "Cuando se realizó la pregunta sobre los daños por efecto del cambio climático para las crianzas de los agricultores, el 42% indicó que era por la falta de alimentos y sequías;",
+      "figure": {
+        "value": "42 %",
+        "meaning": "Agricultores que señalan sequía y falta de alimentos"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "sociedad",
+        "riesgos",
+        "agua"
+      ],
+      "place": "distrito de Quillo",
+      "period": "2024",
+      "interest": 3
+    },
+    {
+      "message": "En Quillo, la medida que más agricultores consideran preventiva es construir reservorios o represas contra la sequía.",
+      "explanation": "El estudio preguntó a los agricultores qué daños del clima creen que se pueden prevenir. La respuesta prioriza obras para guardar agua frente a la sequía.",
+      "quote": "un 38% señaló que la sequía se puede prevenir con la construcción de reservorios, represas, u otros;",
+      "figure": {
+        "value": "38 %",
+        "meaning": "Agricultores que priorizan guardar agua"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "distrito de Quillo",
+      "period": "2024",
+      "interest": 3
+    }
+  ],
+  "limits": "Estas respuestas describen lo que creen los agricultores, pero no prueban por sí solas qué causa los daños ni qué medida sería efectiva. El texto proporcionado no incluye los valores numéricos de los escenarios climáticos al 2050."
 }

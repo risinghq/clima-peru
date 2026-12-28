@@ -126,10 +126,30 @@
     "url": "https://doi.org/10.1175/jhm-d-15-0197.1",
     "open_url": "https://hdl.handle.net/20.500.12542/298"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": "El texto menciona los Andes peruanos como una de varias regiones, pero no presenta resultados específicos para el Perú."
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En los Andes peruanos, los satélites subestiman la lluvia de diciembre a febrero y la sobreestiman en la época seca.",
+      "explanation": "Compararon nueve productos satelitales con 147 pluviómetros entre 2000 y 2013. Esto puede distorsionar la lectura de la disponibilidad de agua según la temporada.",
+      "quote": "Over the Peruvian Andes region, SBR products underestimate relative to the gauge precipitation during the wet season (December–February) and overestimate during the dry season (Fig. 5c).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "Andes peruanos",
+      "period": "2000–2013",
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados corresponden a zonas montañosas y no necesariamente se aplican a otras regiones. La calidad de los pluviómetros no fue uniforme y puede haber afectado las comparaciones."
 }

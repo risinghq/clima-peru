@@ -24,18 +24,18 @@
     "url": "https://hdl.handle.net/20.500.12542/1049",
     "open_url": "https://hdl.handle.net/20.500.12542/1049"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En Urubamba, los días seguidos con lluvia llegaron a 24 en 2010, frente a un máximo de 14 en los años anteriores.",
-      "explanation": "Se compararon lluvias diarias de cinco estaciones entre 1964 y 2009 y se revisó 2010. En Urubamba, la lluvia se extendió por más días seguidos, aunque no fue la más intensa de su historia.",
-      "quote": "el resultado más importante es el cambio en la frecuencia de lluvia (CWD) en la estación Urubamba pasando de 14 días como máximo durante 1964-2009 a 24 días el año 2010.",
+      "message": "En Urubamba llovió durante 24 días seguidos en 2010, diez más que el récord anterior de esa estación.",
+      "explanation": "Se compararon lluvias diarias de enero y febrero de 2010 con registros de cinco estaciones entre 1964 y 2009. La lluvia persistente coincidió con muchas personas damnificadas en Urubamba.",
+      "quote": "En la estación Urubamba se presentó un fenómeno histórico para el índice de días consecutivos de lluvias, CWD (valor histórico máximo de 14 entre 1964-2009 y de 24 en 2010).",
       "figure": {
         "value": "24 días",
-        "meaning": "Días seguidos con lluvia en 2010"
+        "meaning": "Lluvia consecutiva en 2010"
       },
       "kind": "observado",
       "zones": [
@@ -51,7 +51,50 @@
       "place": "Urubamba",
       "period": "1964–2010",
       "interest": 4
+    },
+    {
+      "message": "Las lluvias diarias de enero y febrero de 2010 no fueron las más fuertes registradas cerca del Cusco.",
+      "explanation": "Se compararon los máximos diarios de esos meses con las lluvias de las cinco estaciones entre 1964 y 2009. El daño se produjo con lluvias intensas, pero no excepcionales por su fuerza diaria.",
+      "quote": "las intensidades presentadas en esta región ya se han dado anteriormente (considerando el período 1964-2009)",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cerca a la ciudad del Cusco",
+      "period": "1964–2010",
+      "interest": 3
+    },
+    {
+      "message": "En Granja Kcayra, cerca del Cusco, aumentaron los días de lluvia muy intensa y la cantidad de lluvia en los días más húmedos.",
+      "explanation": "Se analizaron registros diarios de 1964 a 2009 y sus cambios a lo largo del tiempo. El aumento fue estadísticamente claro para esos dos indicadores en Granja Kcayra.",
+      "quote": "Granja Kcayra, Urubamba y Sicuani presentan tendencias positivas para todos los índices de extremos analizados, pero son solamente significativos los índices R20 y R99 para la estación Granja Kcayra (0.49 días/década y 0.88 mm/década respectivamente).",
+      "figure": {
+        "value": "0,49 días por década",
+        "meaning": "Aumento de días muy lluviosos"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "Granja Kcayra",
+      "period": "1964–2009",
+      "interest": 3
     }
   ],
-  "limits": "El estudio no permite afirmar que 2010 tuvo las lluvias diarias más intensas de la historia. Tampoco demuestra que el cambio en los días lluviosos causó por sí solo las inundaciones."
+  "limits": "El estudio solo tuvo datos de enero y febrero de 2010, por lo que no pudo calcular todos los extremos de ese año. Tampoco determina si el episodio fue causado por el cambio climático; los autores piden analizar la circulación atmosférica."
 }

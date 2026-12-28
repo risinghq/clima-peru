@@ -24,38 +24,97 @@
     "url": "https://hdl.handle.net/20.500.12542/1070",
     "open_url": "https://hdl.handle.net/20.500.12542/1070"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En años de El Niño fuerte, el caudal aumenta en promedio en el centro y norte de la vertiente del Pacífico y baja en las demás estaciones analizadas.",
-      "explanation": "Se compararon los caudales de 20 ríos entre 1968 y 2006 y se agruparon los años según la intensidad de El Niño. Esto advierte respuestas opuestas entre cuencas para la gestión del agua.",
-      "quote": "En promedio durante los años ENF se observan fuertes aumentos de caudales en la zona centronorte de la VP y descensos en las demás estaciones de caudales analizadas",
-      "figure": null,
+      "message": "Durante El Niño fuerte, los caudales de ríos de la costa norte del Perú aumentaron hasta cerca de 200 %.",
+      "explanation": "Compararon caudales de 20 ríos entre 1968 y 2006 y hallaron el mayor aumento en uno de los ríos de la costa norte. Esto advierte de crecidas excepcionales en esa zona.",
+      "quote": "Se observa claramente los fuertes crecidas durante los años ENF sobre todo en los ríos de la costa norte (PQ-1 a PQ-6), con cambios de hasta aproximadamente +200% en PQ-4",
+      "figure": {
+        "value": "+200 %",
+        "meaning": "Aumento máximo del caudal"
+      },
       "kind": "observado",
       "zones": [
-        "costa",
-        "valles"
+        "costa"
       ],
-      "regions": [],
+      "regions": [
+        "tumbes",
+        "lambayeque",
+        "la-libertad",
+        "ancash"
+      ],
       "topics": [
         "agua",
+        "riesgos",
         "el-nino"
       ],
-      "place": "zona centro-norte de la vertiente del Pacífico",
+      "place": "río Virú",
       "period": "1968–2006",
       "interest": 4
     },
     {
-      "message": "El río Ilave lleva más agua en años de La Niña y menos en años de El Niño; ese patrón no es claro en los ríos Ramis y Huancané.",
-      "explanation": "El análisis de los caudales encontró esa respuesta en el sur del lago Titicaca, pero no con claridad en Ramis y Huancané. La señal del clima cambia incluso entre ríos de una misma vertiente.",
-      "quote": "Un resultado importante de este trabajo es que el río Ilave (sur de la VT) exhibe mayores impactos positivos (negativos) en los años La Niña (El Niño) hecho que no se da claramente en los ríos de la zona norte de la VT (Ramis y Huancané).",
+      "message": "Durante El Niño fuerte, bajaron los caudales de ríos de la costa central y sur del Perú, del Titicaca y del Amazonas.",
+      "explanation": "Revisaron los caudales de ríos del Pacífico, Titicaca y Amazonas durante los años clasificados como El Niño fuerte. La mayor caída ocurrió en un río de la vertiente del Titicaca, lo que implica menor disponibilidad de agua en las zonas afectadas.",
+      "quote": "los ríos del Pacifico central y sur (PQ-7 a PQ-14), así como los ríos del Titicaca y del Amazonas, presentan descensos en sus caudales durante los años ENF con el mayor descenso presentado en TQ-3 de hasta -75%",
+      "figure": {
+        "value": "−75 %",
+        "meaning": "Descenso máximo del caudal"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "puna",
+        "selva-baja"
+      ],
+      "regions": [
+        "lima",
+        "ica",
+        "arequipa",
+        "moquegua",
+        "tacna",
+        "puno",
+        "loreto"
+      ],
+      "topics": [
+        "agua",
+        "el-nino"
+      ],
+      "place": "río Ilave",
+      "period": "1968–2006",
+      "interest": 4
+    },
+    {
+      "message": "En años de La Niña, aumentaron los caudales de los ríos estudiados en el Perú, con algunas bajas en la costa central durante La Niña fuerte.",
+      "explanation": "Compararon los caudales de las 20 estaciones durante años de La Niña fuerte y moderada. El patrón general fue de más agua, aunque la costa central tuvo algunas bajas durante La Niña fuerte.",
+      "quote": "Los años La Niña son las que espacialmente presentan similares condiciones para todo el Perú: anomalías positivas, a excepción de la zona central de la VP que presenta algunas anomalías negativas en la zona central de la VP durante los años LNF.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "valles"
+        "costa",
+        "valles",
+        "puna",
+        "selva-baja"
+      ],
+      "regions": [],
+      "topics": [
+        "agua"
+      ],
+      "place": null,
+      "period": "1968–2006",
+      "interest": 4
+    },
+    {
+      "message": "En Puno, el río Ilave llevó más agua en años de La Niña y menos en años de El Niño, a diferencia de otros dos ríos del Titicaca.",
+      "explanation": "Los autores compararon tres ríos de la vertiente del Titicaca y encontraron un patrón claro solo en el Ilave. Para la gestión del agua, el río del sur de la vertiente responde de manera distinta a los dos ríos estudiados en el norte.",
+      "quote": "Algo relevante de este estudio es que de los ríos evaluados en la VT, el río Ilave (TQ-3) localizado en el sur de la vertiente exhibe comportamientos homogéneos durante los eventos analizados es decir más (menos) caudal durante los años La Niña (El Niño) lo que no se observa con los otros dos ríos localizados en el norte de esta vertiente.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "puna"
       ],
       "regions": [
         "puno"
@@ -64,10 +123,10 @@
         "agua",
         "el-nino"
       ],
-      "place": "río Ilave y ríos Ramis y Huancané",
+      "place": "río Ilave, vertiente del lago Titicaca",
       "period": "1968–2006",
       "interest": 3
     }
   ],
-  "limits": "El análisis describe cambios promedio en los caudales de 20 ríos, pero no permite afirmar que todos los ríos del Perú respondan igual. Tampoco demuestra que El Niño o La Niña sean la única causa de esos cambios."
+  "limits": "El estudio analiza 20 estaciones y no mide directamente lluvias ni temperaturas. Sus resultados describen patrones de caudal, pero no permiten generalizarlos a todos los ríos del país."
 }

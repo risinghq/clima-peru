@@ -52,47 +52,76 @@
     "url": "https://hdl.handle.net/20.500.12542/1052",
     "open_url": "https://hdl.handle.net/20.500.12542/1052"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "La sequía de 2010 fue la más intensa en la cuenca del Amazonas peruano desde los años setenta.",
-      "explanation": "Se compararon caudales y lluvias de las sequías de 1995, 1998, 2005 y 2010. La de 2010 destacó por su intensidad y duración.",
-      "quote": "Durante la primavera y el invierno austral del 2010, en la cuenca del río Amazonas se ha registrado la sequía más aguda desde los años setenta.",
-      "figure": null,
+      "message": "En septiembre de 2010, el Amazonas en Tamshiyacu tuvo su caudal más bajo desde 1970.",
+      "explanation": "Los autores estimaron el caudal en Tamshiyacu y lo compararon con los registros desde 1970.",
+      "quote": "El 5 de septiembre de 2010, el caudal del Amazonas peruano en la estación de Tamshiyacu se estimó en 8300 m3.s–1, que representa una anomalía de –51% del caudal medio histórico de septiembre, el cual es el valor más bajo registrado desde 1970.",
+      "figure": {
+        "value": "−51 %",
+        "meaning": "Déficit frente al caudal promedio de septiembre"
+      },
       "kind": "observado",
       "zones": [
         "selva-baja"
       ],
-      "regions": [],
+      "regions": [
+        "loreto"
+      ],
       "topics": [
         "agua",
         "riesgos"
       ],
-      "place": "cuenca del río Amazonas",
-      "period": "2010",
+      "place": "estación de Tamshiyacu, cerca de Iquitos",
+      "period": "1970–2010",
       "interest": 4
     },
     {
-      "message": "Frente a 2005, en 2010 los ríos del sur del Amazonas peruano sufrieron un estiaje más severo que los del norte.",
-      "explanation": "Se comparó el estiaje de 2010 con el de 2005 en los afluentes amazónicos. La situación fue más severa en los ríos del sur que en los del norte.",
+      "message": "Frente a 2005, la sequía de 2010 fue más severa en los ríos del sur de la Amazonía peruana que en los del norte.",
+      "explanation": "Compararon los caudales de los ríos Ucayali y Marañón durante las sequías de 2005 y 2010. El resultado señala una diferencia importante para el transporte y las comunidades ribereñas.",
       "quote": "En comparación al 2005, el estiaje en el 2010 fue más severo en los afluentes del sur del Amazonas que en los afluentes del norte.",
       "figure": null,
       "kind": "observado",
       "zones": [
         "selva-baja"
       ],
-      "regions": [],
+      "regions": [
+        "loreto",
+        "ucayali"
+      ],
       "topics": [
         "agua",
         "riesgos"
       ],
-      "place": "afluentes del sur y del norte del Amazonas",
+      "place": "afluentes sur y norte del Amazonas peruano",
       "period": "2005–2010",
+      "interest": 3
+    },
+    {
+      "message": "Las sequías de 1995, 2005 y 2010 coincidieron con un Atlántico norte más caliente y menos humedad hacia la Amazonía peruana.",
+      "explanation": "El estudio comparó lluvias, caudales, temperaturas del mar y transporte de humedad durante cuatro sequías. El patrón se asoció con menos lluvias y menores caudales, sobre todo en los ríos del sur.",
+      "quote": "En 1995, 2005 y 2010 estas sequías estuvieron acompañadas de una TSM mayor de lo normal en el Atlántico norte en abril y agosto, con el debilitamiento de los vientos alisios y una reducción en el transporte de vapor de agua hacia la cuenca occidental del Amazonas.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-baja"
+      ],
+      "regions": [
+        "loreto",
+        "ucayali"
+      ],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca amazónica peruana",
+      "period": "1995–2010",
       "interest": 3
     }
   ],
-  "limits": "El trabajo ofrece un panorama inicial y analiza solo las sequías extremas de 1995, 1998, 2005 y 2010. No permite afirmar que todas las sequías amazónicas tengan las mismas causas."
+  "limits": "El trabajo ofrece un panorama inicial y estudia cuatro sequías, por lo que no permite atribuir todas las sequías futuras a las mismas condiciones. La sequía de 1998 tuvo un mecanismo distinto al de 1995, 2005 y 2010."
 }

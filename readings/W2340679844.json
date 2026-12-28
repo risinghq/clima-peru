@@ -18,10 +18,104 @@
     "url": "https://hdl.handle.net/20.500.12542/281",
     "open_url": "https://hdl.handle.net/20.500.12542/281"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-25",
-  "findings": [],
-  "limits": null
+  "date": "2026-12-28",
+  "findings": [
+    {
+      "message": "En Huarmaca, la temperatura media mostró una tendencia al alza de hasta 1,5 °C por cada tres décadas.",
+      "explanation": "Se revisaron registros históricos de temperatura media en estaciones de la cuenca. El cambio indica un calentamiento sostenido en Huarmaca.",
+      "quote": "Así mismo, en lo que respecta al análisis histórico de la temperatura media, la mayoría de las estaciones meteorológicas analizadas vienen mostrando tendencias positivas, con incrementos de hasta 1.5°C/30 años (estación Huarmaca);",
+      "figure": {
+        "value": "1,5 °C",
+        "meaning": "Aumento de temperatura media"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Huarmaca",
+      "period": "30 años",
+      "interest": 3
+    },
+    {
+      "message": "En Paita, el nivel del mar mostró una tendencia al alza y fluctuó más durante los eventos de El Niño.",
+      "explanation": "Se analizaron mediciones históricas del nivel del mar en Paita. Esto señala una presión adicional para la costa cuando ocurre El Niño.",
+      "quote": "Sobre la localidad de Paita (costa norte de Perú), este incremento observado es de 0.24 cm/año, con mayores fluctuaciones producidas durante eventos El Niño.",
+      "figure": {
+        "value": "0,24 cm/año",
+        "meaning": "Aumento anual del nivel del mar"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "mar"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "oceano",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "Paita",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En el Bajo Piura, la temperatura podría subir hasta 1,4 °C en 17 años según los escenarios estudiados.",
+      "explanation": "Las proyecciones compararon dos escenarios de emisiones para distintos puntos de la cuenca. El mayor cambio aparece en primavera y verano en el Bajo Piura.",
+      "quote": "El Bajo Piura presenta los cambios más notorios principalmente en la primavera y verano con valores que oscilan entre 0.8 – 1.4°C/17 años.",
+      "figure": {
+        "value": "1,4 °C",
+        "meaning": "Aumento máximo de temperatura"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Bajo Piura",
+      "period": "hacia 2035",
+      "interest": 4
+    },
+    {
+      "message": "En el Bajo Piura, las lluvias podrían bajar en primavera y verano, pero subir en otoño e invierno.",
+      "explanation": "El estudio proyectó la lluvia por estaciones para los próximos 30 años. El cambio sería distinto según la época, lo que afectaría la disponibilidad de agua durante el año.",
+      "quote": "En lo que respecta a la región del Bajo Piura, se proyecta leves incrementos en otoño e invierno de aproximadamente 10% superior a su valor normal y un descenso de las precipitaciones entre la primavera y el verano de aproximadamente 10% inferior a su valor normal, para los próximos 30 años;",
+      "figure": {
+        "value": "10 %",
+        "meaning": "Cambio estacional de la lluvia"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "agricultura"
+      ],
+      "place": "Bajo Piura",
+      "period": "próximos 30 años",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones de lluvia varían mucho según el lugar y la estación, por lo que no permiten afirmar que aumentará o disminuirá en toda la cuenca. Son escenarios posibles, no pronósticos exactos."
 }

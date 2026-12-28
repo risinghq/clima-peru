@@ -24,21 +24,30 @@
     "url": "https://hdl.handle.net/20.500.12542/3922",
     "open_url": "https://hdl.handle.net/20.500.12542/3922"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En la cuenca del Huallaga, la lluvia podría bajar al centro-sur y subir al centro-norte y noreste, según el escenario climático.",
-      "explanation": "Las simulaciones compararon cambios futuros de lluvia en distintas zonas de la cuenca bajo dos escenarios climáticos. Esto indica que los impactos no serían iguales en todo San Martín.",
-      "quote": "Los escenarios proyectaron incrementos en temperatura y variaciones en precipitación, con tendencias diferenciadas: disminuciones en el centro-sur y aumentos en el centro-norte y noreste de la cuenca, dependiendo del criterio climático aplicado.",
-      "figure": null,
+      "message": "Con emisiones altas, la cuenca del Huallaga podría calentarse hasta 5,8 grados en el futuro.",
+      "explanation": "El estudio comparó escenarios climáticos y encontró aumentos de temperatura en todos los casos evaluados.",
+      "quote": "Para el caso de la temperatura media se presentan tendencias solo de incremento, entre 1.3 a 3.5 para el escenario SSP2-4.5, y entre 2.5 a 5.8 para el escenario SSP5-8.5.",
+      "figure": {
+        "value": "5,8 °C",
+        "meaning": "Aumento máximo proyectado de temperatura"
+      },
       "kind": "proyectado",
       "zones": [
+        "valles",
         "selva-alta"
       ],
       "regions": [
+        "amazonas",
+        "huanuco",
+        "la-libertad",
+        "loreto",
+        "pasco",
         "san-martin"
       ],
       "topics": [
@@ -46,14 +55,44 @@
         "agua"
       ],
       "place": "cuenca del río Huallaga",
-      "period": null,
+      "period": "2069–2099",
       "interest": 4
     },
     {
-      "message": "En las provincias del centro-norte del Huallaga, las inundaciones podrían aumentar o disminuir, pero allí se concentraría el mayor impacto.",
-      "explanation": "El estudio simuló los caudales y las áreas inundables bajo escenarios climáticos futuros. Las provincias del centro-norte podrían experimentar los mayores cambios en inundaciones, tanto aumentos como disminuciones.",
-      "quote": "Asimismo, encontramos que las provincias del centro-norte de la cuenca son las más afectadas por inundaciones, tanto por incrementos como por disminuciones.",
+      "message": "En el Huallaga, la lluvia y los caudales podrían bajar en el centro-sur y subir hacia el centro-norte y noreste, según el escenario.",
+      "explanation": "El estudio simuló varios escenarios y comparó la lluvia y el caudal con el periodo de referencia. El resultado cambia según el lugar y el escenario, por lo que las decisiones sobre agua requieren información local.",
+      "quote": "Los escenarios proyectaron un incremento generalizado en la temperatura y variaciones significativas en la precipitación, con tendencias diferenciadas entre criterios: (i) para los criterios cold-dry y warm-dry, se encontraron tendencias a la disminución de precipitación y caudales, especialmente en el centro-sur de la cuenca, y (ii) para los criterios cold-wet y warm-wet, se encontraron tendencias de incrementos de precipitación y caudales, particularmente en el centro-norte y noreste de la cuenca, con algunas áreas mostrando cambios poco significativos debido a la variabilidad espacial.",
       "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "selva-alta"
+      ],
+      "regions": [
+        "amazonas",
+        "huanuco",
+        "la-libertad",
+        "loreto",
+        "pasco",
+        "san-martin"
+      ],
+      "topics": [
+        "tiempo",
+        "agua",
+        "riesgos"
+      ],
+      "place": "cuenca del río Huallaga",
+      "period": "2035–2065 y 2069–2099",
+      "interest": 4
+    },
+    {
+      "message": "Huallaga, Rioja y Moyobamba podrían inundarse más, según casi todos los escenarios futuros evaluados.",
+      "explanation": "El estudio comparó ocho combinaciones de escenario y modelo climático para cada periodo futuro. Estas provincias aparecen como los principales puntos de atención para ordenar el territorio y reducir riesgos.",
+      "quote": "los resultados destacan que las provincias 15, 17 y 18 (Huallaga, Rioja y Moyobamba, respectivamente) presentan un mayor nivel de concordancia en cuanto al aumento de la superficie de inundación (entre 7 y 8 modelos), lo que significa que, incluso en los modelos seleccionados con criterios “secos”, se observan secciones con un aumento de la extensión de las zonas propensas a inundaciones.",
+      "figure": {
+        "value": "7–8 de 8 modelos",
+        "meaning": "Modelos que proyectan más superficie inundable"
+      },
       "kind": "proyectado",
       "zones": [
         "selva-alta"
@@ -63,12 +102,13 @@
       ],
       "topics": [
         "riesgos",
-        "agua"
+        "agua",
+        "ciudades"
       ],
-      "place": "provincias del centro-norte de la cuenca del río Huallaga",
-      "period": null,
+      "place": "provincias de Huallaga, Rioja y Moyobamba",
+      "period": "2035–2065 y 2069–2099",
       "interest": 4
     }
   ],
-  "limits": "El modelo tuvo limitaciones para representar caudales extremos. Las proyecciones de lluvia cambiaron según el criterio climático aplicado, por lo que no fijan un único resultado."
+  "limits": "Las proyecciones cambian según el modelo, el escenario y la zona, por lo que no permiten saber con precisión cuánto lloverá o se inundará cada localidad. El modelo representa con dificultad los caudales extremos y las crecidas rápidas en algunos afluentes."
 }

@@ -74,70 +74,50 @@
     "url": "https://doi.org/10.1002/joc.6645",
     "open_url": "https://rmets.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/joc.6645"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En verano austral aumentó la lluvia en la mayor parte de los Andes del sur del Perú.",
-      "explanation": "Compararon registros de lluvia de 1965/66 a 2017/18 en estaciones y mapas de la región.",
-      "quote": "Precipitation trends since 1965 exhibit low spatial consistency except for austral summer, when in most of the study area increasing precipitation is observed,",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "valles",
-        "puna"
-      ],
-      "regions": [],
-      "topics": [
-        "tiempo",
-        "agua",
-        "agricultura"
-      ],
-      "place": "Andes del sur del Perú",
-      "period": "1965/66–2017/18",
-      "interest": 4
-    },
-    {
-      "message": "En primavera austral disminuyó la lluvia en estaciones del centro-oeste de los Andes del sur del Perú.",
-      "explanation": "Analizaron tendencias estacionales con datos de estaciones entre 1965/66 y 2017/18.",
-      "quote": "in austral spring, when stations in the central‐western region of the study area register decreasing precipitation.",
-      "figure": null,
-      "kind": "observado",
-      "zones": [
-        "valles",
-        "puna"
-      ],
-      "regions": [],
-      "topics": [
-        "tiempo",
-        "agua",
-        "agricultura"
-      ],
-      "place": "zona central-occidental de los Andes del sur del Perú",
-      "period": "1965/66–2017/18",
-      "interest": 4
-    },
-    {
-      "message": "En los Andes del sur del Perú, las temperaturas máximas subieron más que las mínimas, especialmente en invierno y primavera.",
-      "explanation": "Compararon tendencias de temperaturas máximas y mínimas por estación entre 1965/66 y 2017/18.",
+      "message": "En los Andes del sur, la temperatura de día subió más rápido que la de noche, sobre todo en invierno y primavera.",
+      "explanation": "Compararon temperaturas máximas y mínimas registradas entre 1965 y 2018. El calentamiento diurno fue más marcado en las estaciones secas y frías.",
       "quote": "All seasonal and annual trends in maximum temperature are larger than trends in minimum temperature. Maximum temperature exhibits strong trends in austral winter and spring, whereas minimum temperature trends are strongest in austral winter.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "Andes del sur del Perú",
+      "period": "1965/66–2017/18",
+      "interest": 3
+    },
+    {
+      "message": "En algunas zonas altas del sur, las heladas todavía aparecen en verano durante casi una de cada cinco jornadas.",
+      "explanation": "Analizaron las temperaturas mínimas diarias del periodo 1981–2010. Esto indica que el riesgo de heladas no desaparece durante la temporada de cultivos.",
+      "quote": "Minimum temperatures in region C (CW) are thus close to 0°C even in summer and frost days occur on average on 19.5% (29%—regional median)",
+      "figure": {
+        "value": "19,5 %",
+        "meaning": "Jornadas de verano con helada"
+      },
+      "kind": "observado",
+      "zones": [
         "puna"
       ],
       "regions": [],
       "topics": [
         "tiempo",
-        "agua"
+        "riesgos",
+        "agricultura"
       ],
-      "place": "Andes del sur del Perú",
-      "period": "1965/66–2017/18",
+      "place": "regiones central y central-oeste del altiplano sur",
+      "period": "1981–2010",
       "interest": 4
     }
   ],
-  "limits": "Los autores plantean como hipótesis que los cambios en la lluvia influyen en las tendencias de temperatura, pero el estudio no demuestra esa causa. El fenómeno de El Niño y la Oscilación del Sur también modifican la lluvia y la temperatura."
+  "limits": "La relación entre lluvia, nubes y temperatura es una hipótesis, no una explicación demostrada. Los datos interpolados no se usaron para calcular tendencias y los cambios de lluvia son variables según el lugar."
 }

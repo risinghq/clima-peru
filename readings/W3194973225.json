@@ -36,43 +36,41 @@
     "url": "https://hdl.handle.net/20.500.12542/1050",
     "open_url": "https://hdl.handle.net/20.500.12542/1050"
   },
-  "source": "abstract",
+  "source": "full",
   "reader": "gpt-5.6-luna",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "findings": [
     {
-      "message": "En zonas agrícolas del Perú, el gasto en fungicidas contra el tizón de la papa se estima en 40,7 millones de dólares.",
-      "explanation": "El estudio calculó el gasto actual en fungicidas para las zonas productoras estudiadas. Es una carga importante para agricultores, muchos de ellos de subsistencia.",
-      "quote": "Se estima que en la actualidad el gasto en fungicidas para controlar la enfermedad en la zona de estudio asciende a US$ 40.7 millones.",
+      "message": "En Chaglla, Canchán y Carpish, Huánuco, el alto riesgo de tizón hizo necesarias más de 15 aplicaciones de fungicida por campaña.",
+      "explanation": "El mapa de riesgo estimó esa necesidad en las campañas agrícolas estudiadas. Para los agricultores, implica una carga constante de control durante la siembra.",
+      "quote": "La región papera de Huánuco (Chaglla, Canchán y Carpish) reporta permanentemente alto riesgo de tizón tardío (> a 15 aplicaciones) durante todas las campañas agrícolas.",
       "figure": {
-        "value": "40,7 millones de dólares",
-        "meaning": "Gasto actual en fungicidas"
+        "value": "más de 15 aplicaciones",
+        "meaning": "Aplicaciones necesarias por campaña"
       },
       "kind": "observado",
       "zones": [
         "valles"
       ],
       "regions": [
-        "cajamarca",
-        "huanuco",
-        "la-libertad"
+        "huanuco"
       ],
       "topics": [
         "agricultura",
-        "tiempo"
+        "riesgos"
       ],
-      "place": "zonas productoras de papa de Cajamarca, Huánuco y La Libertad",
+      "place": "Chaglla, Canchán y Carpish",
       "period": "2002–2006",
-      "interest": 4
+      "interest": 3
     },
     {
-      "message": "En zonas paperas del Perú, el gasto en fungicidas contra el tizón subiría a 50,4 millones de dólares con el cambio climático.",
-      "explanation": "El cálculo aplicó un escenario climático futuro a las zonas paperas estudiadas. El aumento encarecería el control de la enfermedad, sobre todo para agricultores de subsistencia.",
-      "quote": "Se espera que por efecto del cambio climático, el gasto en fungicidas se incremente a US$ 50.4 millones, donde la mayoría de agricultores son de subsistencia.",
+      "message": "En Cajamarca, Huánuco y La Libertad, el control del tizón podría encarecerse 23 % con un clima más cálido y húmedo.",
+      "explanation": "El cálculo comparó el gasto promedio de 2002 a 2006 con un escenario climático futuro. El aumento afectaría especialmente a zonas donde predominan agricultores de subsistencia.",
+      "quote": "Se espera que por efecto del cambio climático el gasto en fungicidas se incremente a US$ 50.4 millones, con un gasto adicional de US$ 9.7 millones por campaña, que representa un incremento del 23% en los costos relacionados al control de la enfermedad",
       "figure": {
-        "value": "50,4 millones de dólares",
-        "meaning": "Gasto futuro en fungicidas"
+        "value": "23 %",
+        "meaning": "Aumento proyectado del costo de control"
       },
       "kind": "proyectado",
       "zones": [
@@ -85,12 +83,12 @@
       ],
       "topics": [
         "agricultura",
-        "tiempo"
+        "riesgos"
       ],
-      "place": "zonas productoras de papa de Cajamarca, Huánuco y La Libertad",
-      "period": "2040–2069",
+      "place": "Departamentos de Cajamarca, Huánuco y La Libertad",
+      "period": "hacia 2050",
       "interest": 4
     }
   ],
-  "limits": "El estudio solo analiza zonas productoras de papa de Cajamarca, Huánuco y La Libertad, no todo el Perú. Sus cálculos usan un cultivar susceptible y no permiten estimar el gasto real de cada agricultor."
+  "limits": "La proyección depende de un solo escenario climático y de un cultivo susceptible. No permite afirmar cuánto perderán los agricultores ni qué ocurrirá fuera de los tres departamentos estudiados."
 }
