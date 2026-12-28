@@ -17,6 +17,9 @@ each one, and the site says so.
 3. `judge.py` asks a second model whether the quote supports the message and is
    a result of the study itself. It can pass the finding, correct it or drop it.
    A corrected finding is proven again.
+4. `check.py` gives that second model the whole study, or the opening and the
+   end of a long one. It corrects what an explanation says and the study does
+   not.
 
 The result is `readings/<study id>.json`. A study with no finding worth telling
 keeps a file with an empty list, so it is not read again. A study read from its
@@ -36,7 +39,33 @@ The day is the one the rules changed. A reading holds the day it was last
 judged, so a run that stops can be started again.
 
 A reading keeps the unit of the study. `src/clima_peru/units.py` shows megagrams
-and larger units as tonnes when a finding is published.
+and larger units as tonnes when a finding is published, and writes thousands
+with a space.
+
+## Say each thing once
+
+The page shows the figure, the place and the period under the message.
+`web/src/findings/not-said.ts` leaves out the ones the message already gives.
+
+An explanation must add to its message. `clima read` asks the model again when
+one only repeats it. This does the same for the readings that exist. It keeps
+the old text when the new one is no better or fails the proof, and it changes no
+quote:
+
+```sh
+uv run clima explain
+```
+
+A new explanation can say something the study does not. Check them afterwards:
+
+```sh
+uv run clima check
+```
+
+A reading holds the model that checked it in `checker`. The command takes only
+the readings without one, so a run that stops can be started again. It prints
+each correction. "Not corrected" marks one that failed the proof: read that
+study and correct the explanation by hand.
 
 ## Answer the questions
 

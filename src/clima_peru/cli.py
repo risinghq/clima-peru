@@ -16,7 +16,9 @@ from clima_peru.lareferencia import Record, fetch_records
 from clima_peru.openalex import Work, fetch_candidates
 from clima_peru.paper import Paper
 from clima_peru.reading.library import (
+    check_readings,
     download_texts,
+    explain_readings,
     import_pdfs,
     judge_readings,
     load_readings,
@@ -70,6 +72,14 @@ def judge(before: str) -> None:
     judge_readings(_papers(), TEXTS, READINGS, before)
 
 
+def explain() -> None:
+    explain_readings(_papers(), TEXTS, READINGS)
+
+
+def check() -> None:
+    check_readings(_papers(), TEXTS, READINGS)
+
+
 def answer() -> None:
     build()
 
@@ -119,6 +129,10 @@ def main() -> None:
     judging = commands.add_parser("judge", help="judge old findings again with a model")
     judging.add_argument("--before", required=True, metavar="DAY", help="such as 2026-12-26")
     judging.set_defaults(run=judge)
+    explaining = commands.add_parser("explain", help="rewrite explanations that add nothing")
+    explaining.set_defaults(run=explain)
+    checking = commands.add_parser("check", help="correct explanations the study does not support")
+    checking.set_defaults(run=check)
     commands.add_parser("answer", help="answer the questions with a model").set_defaults(run=answer)
     commands.add_parser("build", help="make the file the API serves").set_defaults(run=build)
 

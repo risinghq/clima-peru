@@ -1,5 +1,7 @@
 """The open data as it stands: a correction by hand must not break it."""
 
+import re
+
 from pathlib import Path
 
 from clima_peru.answering.proof import fault
@@ -12,6 +14,8 @@ from clima_peru.reading.library import load_readings
 
 
 ROOT = Path(__file__).parent.parent
+# Names such as RCP 4.5 keep their point, so only a number with a unit counts.
+ENGLISH_DECIMAL = re.compile(r"\d\.\d+ ?(?:%|°C|mm|km|kg|ha\b|hect|m³|toneladas)")
 
 
 def test_every_finding_has_known_labels() -> None:
@@ -19,6 +23,17 @@ def test_every_finding_has_known_labels() -> None:
         for finding in reading.findings:
             assert set(finding.topics) <= set(TOPICS), reading.study.id
             assert set(finding.regions) <= set(REGIONS), reading.study.id
+
+
+def test_every_number_with_a_unit_is_written_in_spanish() -> None:
+    faults = [
+        f"{record.id}: {found[0]}"
+        for reading in load_readings(ROOT / "readings")
+        for record in records_of(reading)
+        for text in (record.finding.message, record.finding.explanation)
+        if (found := ENGLISH_DECIMAL.search(text))
+    ]
+    assert faults == []
 
 
 def test_every_question_has_one_theme() -> None:

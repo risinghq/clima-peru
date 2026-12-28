@@ -12,8 +12,15 @@ from clima_peru.lareferencia import is_repository_id
 from clima_peru.openalex import fetch_open_copies
 from clima_peru.paper import Paper
 from clima_peru.reading.codex import ModelError
+from clima_peru.reading.explain import is_repeated
 from clima_peru.reading.finding import Reading, Source
-from clima_peru.reading.interpret import Interpretation, interpret, judge_again
+from clima_peru.reading.interpret import (
+    Interpretation,
+    check_reading,
+    explain_repeated,
+    interpret,
+    judge_again,
+)
 from clima_peru.reading.texts import fetch_text, open_client, read_pdf
 
 
@@ -69,7 +76,8 @@ def read_papers(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
         reading = result.reading
         if paper.id in earlier and not reading.findings:
             # Its findings passed every check. A new try with other quotes does not refute them.
-            reading = msgspec.structs.replace(reading, findings=earlier[paper.id].findings)
+            kept = earlier[paper.id]
+            reading = msgspec.structs.replace(reading, findings=kept.findings, checker=kept.checker)
 
         write_reading(readings, reading)
         return f"{len(reading.findings)} findings from the {source} text{_notes(result)}"
@@ -104,6 +112,44 @@ def judge_readings(papers: Sequence[Paper], texts: Path, readings: Path, before:
         return f"{kept} of {len(reading.findings)} findings stay{_notes(result)}"
 
     _run_all(waiting, judge, READERS)
+
+
+def explain_readings(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
+    """Write again the explanations that only repeat their message."""
+    repeating = {
+        each.study.id: each
+        for each in load_readings(readings)
+        if any(map(is_repeated, each.findings))
+    }
+    waiting = [each for each in papers if each.id in repeating and _best_text(each, texts)[0]]
+
+    def explain(paper: Paper) -> str:
+        reading = repeating[paper.id]
+        explained = explain_repeated(paper, _best_text(paper, texts)[0], reading)
+        write_reading(readings, explained)
+
+        left = sum(map(is_repeated, explained.findings))
+        return f"{left} explanations still repeat the message"
+
+    _run_all(waiting, explain, READERS)
+
+
+def check_readings(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
+    """Hold the explanations no model has checked yet against their study."""
+    unchecked = {
+        each.study.id: each
+        for each in load_readings(readings)
+        if each.findings and each.checker is None
+    }
+    waiting = [each for each in papers if each.id in unchecked and _best_text(each, texts)[0]]
+    print(f"{len(unchecked) - len(waiting)} studies have no text here to check against")
+
+    def check(paper: Paper) -> str:
+        result = check_reading(paper, _best_text(paper, texts)[0], unchecked[paper.id])
+        write_reading(readings, result.reading)
+        return f"{len(result.notes)} explanations were wrong{_notes(result)}"
+
+    _run_all(waiting, check, READERS)
 
 
 def _notes(result: Interpretation) -> str:

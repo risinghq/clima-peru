@@ -48,3 +48,5 @@ class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     date: str
     findings: list[CheckedFinding]
     limits: str | None
+    # The model that held the explanations against the whole study, or None until one does.
+    checker: str | None = None

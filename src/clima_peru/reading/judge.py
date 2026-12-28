@@ -1,7 +1,5 @@
 """A second model weighs each finding against the passage it cites."""
 
-import re
-
 from collections.abc import Sequence
 from typing import Annotated, Literal
 
@@ -9,13 +7,12 @@ import msgspec
 
 from clima_peru.paper import Paper
 from clima_peru.reading.codex import ask
+from clima_peru.reading.excerpts import passage_of
 from clima_peru.reading.finding import CheckedFinding, Finding, Interest
 from clima_peru.reading.instructions import JUDGE
 
 
 EFFORT = "low"
-AROUND = 700
-OPENING_WORDS = 6
 
 
 class Verdict(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
@@ -38,7 +35,7 @@ def judge(paper: Paper, text: str, findings: Sequence[Finding], model: str) -> l
     blocks = [
         f"## Hallazgo {number}\nmessage: {each.message}\nexplanation: {each.explanation}\n"
         f"figure: {_figure(each)}\nkind: {each.kind}\nquote: {each.quote}\n"
-        f"pasaje del estudio: {_passage(text, each.quote)}"
+        f"pasaje del estudio: {passage_of(text, each.quote)}"
         for number, each in enumerate(findings, start=1)
     ]
     question = f"Título: {paper.title}\nAño: {paper.year}\n\n" + "\n\n".join(blocks)
@@ -57,13 +54,3 @@ def apply(verdict: Verdict, finding: Finding) -> CheckedFinding:
 
 def _figure(finding: Finding) -> str:
     return f"{finding.figure.value} ({finding.figure.meaning})" if finding.figure else "ninguna"
-
-
-def _passage(text: str, quote: str) -> str:
-    """The quote with the text around it, found by its first words."""
-    opening = re.findall(r"\w+", quote)[:OPENING_WORDS]
-    found = re.search(r"\W+".join(map(re.escape, opening)), text)
-    if found is None:
-        return quote
-
-    return text[max(0, found.start() - AROUND) : found.start() + len(quote) + AROUND]

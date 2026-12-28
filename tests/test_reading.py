@@ -12,7 +12,8 @@ import pytest
 
 from clima_peru.paper import Paper
 from clima_peru.reading import library
-from clima_peru.reading.finding import Finding, Reading, Source
+from clima_peru.reading.check import Correction
+from clima_peru.reading.finding import CheckedFinding, Finding, Reading, Source
 from clima_peru.reading.interpret import Interpretation
 from clima_peru.reading.judge import Verdict
 from clima_peru.reading.scans import can_read_scans
@@ -210,3 +211,37 @@ def test_judging_again_keeps_what_passes_and_its_quote(
     (judged,) = library.load_readings(readings)
     assert judged.findings == [msgspec.structs.replace(good, interest=3)]
     assert asked == [2]
+
+
+def test_checking_corrects_an_explanation_once_and_adds_no_unproven_number(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    first = GLACIER.findings[0]
+    second = msgspec.structs.replace(first, message=f"{first.message} Otra vez.")
+    readings = tmp_path / "readings"
+    readings.mkdir()
+    library.write_reading(readings, msgspec.structs.replace(GLACIER, findings=[first, second]))
+    paper = glacier_paper()
+    (tmp_path / f"{paper.id}.txt").write_text(first.quote)
+
+    supported = "Compararon imágenes de satélite tomadas en distintos años."
+    corrections = {
+        first.message: supported,
+        second.message: "Compararon 7777 imágenes de satélite.",
+    }
+    asked: list[str] = []
+
+    def check(_paper: Paper, _text: str, finding: CheckedFinding, _model: str) -> Correction:
+        asked.append(finding.message)
+        return Correction(
+            errors=["El estudio no lo dice."], explanation=corrections[finding.message]
+        )
+
+    monkeypatch.setattr("clima_peru.reading.interpret.check", check)
+    # The second run finds the reading checked and leaves it alone.
+    for _ in range(2):
+        library.check_readings([paper], tmp_path, readings)
+
+    (checked,) = library.load_readings(readings)
+    assert checked.findings == [msgspec.structs.replace(first, explanation=supported), second]
+    assert asked == [first.message, second.message]

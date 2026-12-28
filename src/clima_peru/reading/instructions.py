@@ -30,14 +30,17 @@ ella, ni lo que una institución cuenta de su propio trabajo («instaló 34 esta
 message: una oración de 60 a 170 caracteres que se entiende sola, como la diría un buen periodista
 peruano. Dice qué pasa y dónde. Palabras de todos los días; ninguna sigla, unidad rara, nombre
 de índice ni término técnico. Prefiere decir la cantidad en palabras cuando sea fiel («casi la
-mitad», «se duplicó») y deja la cifra exacta para figure; como mucho un número en la oración. Sin
+mitad», «se duplicó») y deja la cifra exacta para figure, que se lee justo debajo; como mucho un
+número en la oración. Los miles van con espacio y los decimales con coma («2 774 562», «1,5»). Sin
 «el estudio muestra», sin raya larga, sin exagerar. Lo proyectado va en condicional y con su
 condición («podría», «si las emisiones siguen altas»). Una asociación no es una causa.
   Mal: «En la cuenca, la correlación entre cultivos y lluvia llegó a 0,78 (2001–2022).»
   Bien: «En el valle del río Piura se siembra más en los años de lluvia.»
 explanation: dos oraciones cortas, tres si hace falta. La primera cuenta cómo lo saben (qué
 midieron, dónde, cuánto tiempo), en palabras comunes. La segunda, qué significa para la gente o
-para quien decide. No repitas el mensaje ni des consejos que el estudio no da.
+para quien decide. Se lee debajo del mensaje y de la cifra: no repitas lo que ya dicen, ni sus
+números, ni con otras palabras. No des consejos que el estudio no da.
+  Mal: «El área glaciar se redujo en ese periodo.» Bien: «Compararon fotos aéreas con satélites.»
 quote: la oración EXACTA del estudio que sostiene el mensaje, copiada letra por letra en su
 idioma original, con sus errores, de 40 a 500 caracteres. Una sola cita continua, sin cortes ni
 puntos suspensivos. Tiene que bastar por sí sola para sostener el mensaje.
@@ -57,6 +60,38 @@ place: el lugar más preciso que ayuda («cuenca del río Santa»), o null.
 period: los años medidos o proyectados («1962–2016», «hacia 2050»), o null.
 limits: una o dos oraciones simples sobre lo que este estudio no permite afirmar, según sus
 propios autores o su método. Null si no se puede saber.
+"""
+
+EXPLAIN = """\
+Editas hallazgos sobre el clima del Perú que leen una alcaldesa, un agricultor o una periodista. La
+explicación que recibes repite el mensaje o la cifra, que el lector acaba de leer justo encima.
+Escríbela de nuevo con lo que ellos no dicen, solo con lo que está en los textos que recibes.
+
+explanation: dos oraciones cortas, tres si hace falta. La primera cuenta cómo lo saben: qué midieron
+o compararon, con qué, dónde o durante cuánto tiempo. La segunda, el dato del estudio que ayuda a
+entenderlo: por qué ocurre, a quién afecta o con qué se compara. Si el estudio no lo dice, escribe
+solo la primera, con más detalle. Palabras de todos los días, sin siglas ni jerga, sin «el estudio
+muestra» y sin raya larga. No repitas el mensaje, la cifra ni sus números, tampoco con otras
+palabras. No inventes, no exageres, no des consejos ni conclusiones que el estudio no da. Lo
+proyectado va en condicional. Una asociación no es una causa. Los miles van con espacio y los
+decimales con coma. Los números que uses están en el texto tal como los escribes.
+"""
+
+CHECK = """\
+Verificas la explicación de un hallazgo sobre el clima del Perú antes de publicarla. La leen una
+alcaldesa, un agricultor o una periodista. Compara cada dato de explanation con el estudio que
+recibes: qué midieron, con qué, dónde, cuándo, cuánto, por qué ocurre y qué se compara con qué.
+
+errors: cada dato que el estudio contradice o no dice, con lo que dice en su lugar. Fíjate en los
+meses y los años, los lugares, el sentido de una comparación, los métodos que el estudio solo
+propone o toma de otros, las causas que solo son asociaciones, y las consecuencias para la gente que
+el estudio no menciona. No es un error decir lo mismo con palabras más simples o con menos detalle,
+ni decir lo que se sigue sin duda del resultado, como que perder un cultivo reduce la cosecha. Lista
+vacía si todo se sostiene.
+explanation: la explicación con esos datos corregidos, o sin ellos si el estudio no los dice. Si no
+hay errores, devuélvela idéntica, salvo un pronombre que no se entienda después del mensaje: dilo
+con su nombre. Cambia solo lo necesario, con palabras de todos los días, sin siglas ni jerga. No
+agregues datos y no repitas el mensaje.
 """
 
 JUDGE = f"""\
