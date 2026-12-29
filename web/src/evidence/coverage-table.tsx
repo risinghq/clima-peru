@@ -7,7 +7,7 @@ import { REGIONS, TOPICS } from "../labels.ts";
 import { findingsHref } from "../search/query.ts";
 
 /** Counts from here up share the darkest cell. */
-const STEPS = [1, 3, 10, 30];
+const STEPS = [1, 10, 30, 100];
 
 const levelOf = (total: number) => STEPS.filter((step) => total >= step).length;
 
