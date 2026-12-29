@@ -29,10 +29,9 @@ export const shorten = (text: string, limit: number) =>
     ? text
     : `${text.slice(0, text.lastIndexOf(" ", limit)).replace(/[\s\p{P}]+$/u, "")}…`;
 
-const date = new Intl.DateTimeFormat("es-PE", { dateStyle: "long", timeZone: "UTC" });
-
 /** `2026-12-25` as «25 de diciembre de 2026». */
-export const longDate = (day: string) => date.format(new Date(day));
+export const longDate = (day: string) =>
+  new Date(day).toLocaleDateString("es-PE", { dateStyle: "long", timeZone: "UTC" });
 
 /** A finding ready to paste elsewhere: what it says, who says it and where to check. */
 export const citation = (card: Pick<FindingCard, "authors" | "year" | "title" | "study_id">) =>

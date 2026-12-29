@@ -6,6 +6,7 @@ import { readQuestion, type AnswerDetail, type QuestionLink } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { Quote } from "../findings/quote.tsx";
 import { citation, longDate } from "../format.ts";
+import { useHashScroll } from "../layout/hash-scroll.ts";
 import { PageTitle } from "../layout/page-hero.tsx";
 import { RecordPage } from "../layout/record-page.tsx";
 import { usePageTitle } from "../page-title.ts";
@@ -51,9 +52,11 @@ function Proofs(props: { detail: AnswerDetail; cited: string[] }) {
                     <span>{place() + 1}</span>
                     {card().finding.message}
                   </p>
-                  <Quote finding={card().finding}>
-                    <a href={`/estudios/${card().study_id}#${id}`}>{card().title}</a>.{" "}
-                    {card().authors}, {card().year}.
+                  <Quote text={card().finding.quote} finding={card().finding}>
+                    <span>
+                      <a href={`/estudios/${card().study_id}#${id}`}>{card().title}</a>.{" "}
+                      {card().authors}, {card().year}.
+                    </span>
                   </Quote>
                 </li>
               );
@@ -90,6 +93,7 @@ function Answered(props: { detail: AnswerDetail }) {
   const cited = createMemo(() => citedIn(props.detail));
   const numberOf = (id: string) => cited().indexOf(id) + 1;
   const theme = () => themeNamed(props.detail.theme)!;
+  useHashScroll();
 
   return (
     <>
@@ -105,8 +109,8 @@ function Answered(props: { detail: AnswerDetail }) {
         <div class="question-tools">
           <CopyButton text={asText(props.detail)} label="Copiar respuesta y fuentes" />
           <span>
-            Escrito por una máquina el {longDate(answer().date)}.{" "}
-            <a href="/metodo">Cómo se comprueba</a>
+            El sistema escribió esta respuesta el {longDate(answer().date)}.{" "}
+            <a href="/metodo">Cómo se revisa</a>
           </span>
         </div>
       </div>

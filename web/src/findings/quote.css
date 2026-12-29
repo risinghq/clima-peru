@@ -1,30 +1,60 @@
-/* A slip of the paper: what the study prints, with its figures marked. */
-.quote-slip {
+/* The study's own words, set apart by their type and one large quotation mark, not by a box. */
+.quote {
+  position: relative;
   margin: 0;
-  padding: var(--space-6);
-  background: #fff;
-  color: var(--ink);
-  box-shadow:
-    0 1px 0 oklch(0.8 0.03 60),
-    0 10px 24px -18px oklch(0.25 0.06 25 / 0.5);
+  padding-inline-start: 2.25rem;
+
+  &::before {
+    content: "«";
+    position: absolute;
+    inset-block-start: -0.21em;
+    inset-inline-start: -0.06em;
+    color: var(--quote-sign, var(--accent));
+    font-family: var(--font-display);
+    font-size: 3.25rem;
+    line-height: 1;
+  }
 
   & blockquote {
     margin: 0;
-    font-size: var(--text-lg);
-    line-height: 1.55;
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    line-height: 1.5;
     overflow-wrap: anywhere;
+    text-wrap: pretty;
+  }
+
+  &[data-long] blockquote {
+    font-size: var(--text-lg);
   }
 
   & mark {
     padding-inline: 0.12em;
-    background: var(--sun);
-    color: inherit;
+    background: linear-gradient(var(--sun), var(--sun)) no-repeat;
+    color: var(--ink);
   }
 
   & figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-4);
     margin-top: var(--space-4);
-    color: color-mix(in oklch, var(--ink) 76%, #fff);
     font-size: var(--text-base);
     line-height: 1.45;
+  }
+}
+
+/* The reader followed a link to this finding: the marker passes over its figures again. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-arrived] .quote mark {
+    animation: quote-mark 500ms 250ms var(--ease-out) backwards;
+  }
+}
+
+@keyframes quote-mark {
+  from {
+    background-size: 0 100%;
   }
 }

@@ -51,35 +51,9 @@
   }
 }
 
-.study-figure {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--space-1) var(--space-3);
-
-  & span {
-    color: var(--accent);
-    font-family: var(--font-display);
-    font-size: var(--display-section);
-    font-variant-numeric: lining-nums;
-    line-height: 1.1;
-  }
-}
-
 .study-finding-when {
   color: var(--fg-muted);
   font-size: var(--text-base);
-}
-
-.study-finding-proof {
-  display: grid;
-  align-content: start;
-  justify-items: start;
-  gap: var(--space-4);
-
-  & .quote-slip {
-    width: 100%;
-  }
 }
 
 .study-questions {
@@ -129,19 +103,19 @@
   list-style: none;
 
   & li + li {
-    padding-top: var(--space-4);
-    border-top: 1px solid var(--border);
+    padding-top: var(--space-8);
   }
 
   & p + p {
     margin-top: var(--space-2);
   }
 
-  & blockquote {
-    margin: var(--space-2) 0 0;
-    color: var(--fg-muted);
-    font-size: var(--text-base);
-    overflow-wrap: anywhere;
+  & .quote {
+    margin-top: var(--space-4);
+  }
+
+  & .quote blockquote {
+    font-size: var(--text-lg);
   }
 }
 

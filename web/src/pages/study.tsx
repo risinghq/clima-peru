@@ -11,11 +11,13 @@ import {
   type StudyDetail,
 } from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
+import { Figure } from "../findings/figure.tsx";
 import { FindingRow } from "../findings/finding-row.tsx";
 import { datedContextOf, figureNotSaid } from "../findings/not-said.ts";
 import { Quote } from "../findings/quote.tsx";
 import { longDate, shorten, shortList, SHOWN_NAMES } from "../format.ts";
 import { STUDY_KINDS } from "../labels.ts";
+import { useHashScroll } from "../layout/hash-scroll.ts";
 import { PageTitle } from "../layout/page-hero.tsx";
 import { RecordPage } from "../layout/record-page.tsx";
 import { usePageTitle } from "../page-title.ts";
@@ -116,23 +118,17 @@ function Finding(props: { each: StudyDetail["findings"][number]; detail: StudyDe
     <section class="study-finding" id={props.each.id}>
       <div class="study-finding-words">
         <h2>{finding().message}</h2>
-        <Show when={figureNotSaid(finding())}>
-          {(figure) => (
-            <p class="study-figure">
-              <span>{figure().value}</span> {figure().meaning}
-            </p>
-          )}
-        </Show>
+        <Show when={figureNotSaid(finding())}>{(figure) => <Figure figure={figure()} />}</Show>
         <p>{finding().explanation}</p>
         <div class="study-finding-when">{datedContextOf(finding())}</div>
         <AnsweredBy questions={props.each.questions} />
       </div>
-      <div class="study-finding-proof">
-        <Quote finding={finding()}>
-          Así lo dice {props.detail.source === "full" ? "el estudio" : "el resumen del estudio"}.
-        </Quote>
-        <CopyButton text={copied()} label="Copiar con su cita" />
-      </div>
+      <Quote text={finding().quote} finding={finding()}>
+        <span>
+          {props.detail.source === "full" ? "Del estudio original" : "Del resumen del estudio"}
+        </span>
+        <CopyButton text={copied()} label="Copiar con su cita" isQuiet />
+      </Quote>
     </section>
   );
 }
@@ -149,7 +145,7 @@ function Recommendations(props: { passages: Passage[] }) {
           {([quote, passages]) => (
             <li>
               <For each={passages}>{(passage) => <p>{passage.text}</p>}</For>
-              <blockquote>«{quote}»</blockquote>
+              <Quote text={quote} />
             </li>
           )}
         </For>
@@ -167,10 +163,10 @@ function Limits(props: { detail: StudyDetail }) {
           <p>{props.detail.limits}</p>
         </Show>
         <p>
-          Lo leyó una máquina el {longDate(props.detail.date)},{" "}
+          El {longDate(props.detail.date)} el sistema leyó{" "}
           {props.detail.source === "full"
-            ? "del texto completo"
-            : "solo del resumen, porque el texto completo no es abierto"}
+            ? "el texto completo"
+            : "solo el resumen, porque el texto completo no es abierto"}
           . <a href="https://github.com/risinghq/clima-peru/issues">Avisa si algo está mal</a>.
         </p>
       </div>
@@ -179,6 +175,8 @@ function Limits(props: { detail: StudyDetail }) {
 }
 
 function StudyRead(props: { detail: StudyDetail }) {
+  useHashScroll();
+
   return (
     <div class="page study">
       <Head detail={props.detail} />

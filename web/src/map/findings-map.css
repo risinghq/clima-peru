@@ -11,19 +11,9 @@
     transition: fill 160ms ease-out;
   }
 
-  & circle {
-    fill: var(--bone);
-    pointer-events: none;
-  }
-
   /* The two colours of the sky and the land. */
   & [data-chosen] path {
     fill: var(--sky);
-  }
-
-  /* The small regions of the coast are all dots, so the dots change too. */
-  & [data-chosen] circle {
-    fill: var(--ink);
   }
 
   & a:focus {
@@ -32,6 +22,18 @@
 
   & a:focus-visible path {
     stroke: var(--bone);
+  }
+
+  & a .findings-map-dots {
+    stroke: var(--bone);
+    stroke-linecap: round;
+    stroke-width: 5.2;
+    pointer-events: none;
+  }
+
+  /* The small regions of the coast are all dots, so the dots change too. */
+  & [data-chosen] .findings-map-dots {
+    stroke: var(--ink);
   }
 }
 

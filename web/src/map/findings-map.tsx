@@ -6,7 +6,7 @@ import { findings } from "../format.ts";
 import { REGIONS } from "../labels.ts";
 import { findingsHref } from "../search/query.ts";
 import regions from "./regions.json";
-import { scatter } from "./scatter.ts";
+import { scatter, type Dot } from "./scatter.ts";
 
 const PATHS = Object.entries(regions.paths);
 
@@ -16,6 +16,13 @@ const SUN = [
   { ring: "halo", radius: 303 },
   { ring: "disc", radius: 210 },
 ];
+
+/**
+ * Every dot of a region in one path: a line without length shows only its round ends. An element
+ * for each of the 7,000 dots took the browser half a second to style on a slow phone.
+ */
+const drawDots = (dots: Dot[]) =>
+  dots.map(({ x, y }) => `M${x.toFixed(1)} ${y.toFixed(1)}h0`).join("");
 
 /** Peru with one dot per finding, inside the region it speaks of. A region leads to its findings. */
 export function FindingsMap(props: {
@@ -66,9 +73,7 @@ export function FindingsMap(props: {
                 onClick={(event) => open(event, slug)}
               >
                 <path d={path} />
-                <For each={scatter(slug, countOf(slug))}>
-                  {(dot) => <circle cx={dot.x} cy={dot.y} r="2.6" />}
-                </For>
+                <path class="findings-map-dots" d={drawDots(scatter(slug, countOf(slug)))} />
               </a>
             </g>
           )}

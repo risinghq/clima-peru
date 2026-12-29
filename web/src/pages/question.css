@@ -34,9 +34,18 @@
     padding-bottom: var(--space-10);
     scroll-margin-top: var(--space-6);
 
-    &:target .quote-slip {
-      outline: 4px solid var(--sun);
+    &[data-arrived] .proof-message > span {
+      color: var(--sun);
     }
+  }
+
+  & .quote {
+    --quote-sign: var(--sun);
+  }
+
+  /* Side by side, quotes of two sizes would look like two ranks. */
+  & .quote blockquote {
+    font-size: var(--text-lg);
   }
 }
 
