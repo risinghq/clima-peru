@@ -58,27 +58,6 @@
       "period": "hacia 2080",
       "interest": 3,
       "responses": []
-    },
-    {
-      "message": "En el Perú, las áreas protegidas podrían perder parte del espacio con clima adecuado para el gato andino hacia 2080.",
-      "explanation": "Los autores compararon la ubicación de las áreas protegidas con las condiciones climáticas previstas para el felino. El cambio reduciría la protección de sus posibles hábitats.",
-      "quote": "By 2080 representativeness within protected areas is predicted to decline by 11–15%, depending on the threshold used, with the largest declines in habitat protection predicted for Bolivia (40%) and Peru (25%).",
-      "figure": {
-        "value": "25 %",
-        "meaning": "reducción del hábitat protegido en el Perú"
-      },
-      "kind": "proyectado",
-      "zones": [
-        "puna"
-      ],
-      "regions": [],
-      "topics": [
-        "biodiversidad"
-      ],
-      "place": "áreas protegidas del Perú",
-      "period": "hacia 2080",
-      "interest": 3,
-      "responses": []
     }
   ],
   "limits": "Las proyecciones describen condiciones climáticas adecuadas, no garantizan que el gato andino pueda llegar a esos lugares. El estudio no incluyó a la vizcacha peruana por falta de datos.",
@@ -98,5 +77,17 @@
     }
   ],
   "describer": "gpt-6.1-terra",
-  "labeller": "gpt-6.1-terra"
+  "labeller": "gpt-6.1-terra",
+  "text": "abc6a5e2080040f9",
+  "rules": {},
+  "changes": [
+    {
+      "wrote": "En el Perú, las áreas protegidas podrían perder parte del espacio con clima adecuado para el gato andino hacia 2080.",
+      "outcome": "dropped, the quote is not in the paper"
+    },
+    {
+      "wrote": "En los Andes peruanos y bolivianos, el espacio con clima adecuado para el gato andino podría reducirse hacia 2080.",
+      "outcome": "kept, the reading of 2026-12-29 found nothing"
+    }
+  ]
 }

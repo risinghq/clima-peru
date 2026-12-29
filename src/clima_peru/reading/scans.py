@@ -69,6 +69,7 @@ def _read_image(image: bytes) -> str:
             check=True,
         )
     except subprocess.TimeoutExpired:
-        return ""
+        # The same mark that `excerpts.py` leaves where a text is cut.
+        return "\n[…]\n"
 
     return done.stdout.decode(errors="replace")

@@ -10,6 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 import httpx2
 import msgspec
 
+from clima_peru.paging import demand_whole
+
 
 SEARCH = "https://buscador.lareferencia.info/api/v1/search"
 PAGE_SIZE = 100
@@ -89,7 +91,9 @@ def fetch_records() -> list[Record]:
         with ThreadPoolExecutor(PARALLEL_REQUESTS) as pool:
             pages = [first, *pool.map(fetch, range(2, last_page + 1))]
 
-    return list({each.record.id: each.record for page in pages for each in page.records}.values())
+    records = {each.record.id: each.record for page in pages for each in page.records}
+    demand_whole("LA Referencia", len(records), first.count)
+    return list(records.values())
 
 
 def _fetch_page(client: httpx2.Client, page: int) -> _Page:

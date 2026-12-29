@@ -11,9 +11,10 @@ each one, and the site says so.
 1. `interpret.py` gives the text to a model. It uses the abstract and the open
    full text when there is one, and otherwise an abstract of at least 500
    characters.
-2. `proof.py` drops a finding whose quote is not in the text, or whose numbers
-   are not in the quote. A date may come from elsewhere in the paper. It also
-   drops one whose explanation only repeats the message.
+2. `proof.py` drops a finding whose quote is not in the text or has letters its
+   PDF lost, or whose numbers are not in the quote. A date may come from
+   elsewhere in the paper. It also drops one whose explanation only repeats the
+   message.
 3. `judge.py` asks a model whether the quote supports the message and is a
    result of the study itself. It sees the finding and the passage, not how the
    reader got there. It can pass the finding, correct it or drop it. A corrected
@@ -121,9 +122,16 @@ uv run clima label
 uv run clima build
 ```
 
-Each command skips what is done, so a run that stops can be started again. To
-read a study or answer a question again, delete its file first. Answer the
-questions again after a large batch of studies:
+Each command skips what is done, so a run that stops can be started again. This
+reads chosen studies again:
+
+```sh
+uv run clima read --again W2295383965 PE_senamhi_459
+```
+
+A new reading can drop a finding that an answer cites. The tests name that
+answer. To answer a question again, delete its file. Answer them all again after
+a large batch of studies:
 
 ```sh
 rm answers/*.json
@@ -132,11 +140,68 @@ uv run clima answer
 
 Commit `readings/` and `answers/`. The next deploy publishes them.
 
+## Prove them again
+
+This proves every published quote and number again. It needs `data/texts`, calls
+no model and takes about half a minute:
+
+```sh
+uv run clima prove
+```
+
+It prints each claim that does not hold and exits with an error when there is
+one. Read those studies again. Run it after a change to `proof.py`, because a
+new rule applies to old readings too.
+
+A reading says where it came from:
+
+| Field                                                 | Holds                                     |
+| ----------------------------------------------------- | ----------------------------------------- |
+| `reader`, `judge`, `checker`, `describer`, `labeller` | The model that did each step              |
+| `rules`                                               | A fingerprint of each step's instructions |
+| `text`                                                | A fingerprint of the text that proves it  |
+
+`clima prove` counts the readings made with other rules than today's and the
+texts that changed. The readings from before 2026-12-29 do not hold their rules,
+because they were not recorded. `clima prove --record` writes the fingerprint of
+the text into the readings that hold.
+
+## Measure how often they are right
+
+The proof cannot tell a dull finding from a good one, or see what the reader
+missed. A sample can:
+
+```sh
+uv run clima sample sheet.md
+uv run clima repeat
+uv run clima evaluate
+```
+
+`sample` writes 60 findings and 40 studies without any, each with the passage
+that decides. The ids alone decide the draw, so the same readings give the same
+sample. Someone judges the sheet and writes `evaluation/labels.json`. `repeat`
+reads 80 studies a second time into `evaluation/repeat` and spends model quota.
+`evaluate` works out the rates for all the readings, with a 95 % interval.
+
+Claude Opus 5.6 judged the sample on 2026-12-29. It is not the model that wrote
+the findings, but it is not a person either:
+
+| Rate                                                      | Value | Interval   |
+| --------------------------------------------------------- | ----- | ---------- |
+| Findings whose message and figure are right               | 97 %  | 86 to 99 % |
+| Findings with no fault at all                             | 83 %  | 68 to 92 % |
+| Studies without findings that had one                     | 15 %  | 7 to 30 %  |
+| A second reading agrees on whether there is a finding     | 84 %  | 73 to 91 % |
+| A second reading takes the finding from the same sentence | 36 %  | 24 to 51 % |
+
+A finding corrected later keeps its verdict, so mending the sample does not
+raise the rate. After a change to the instructions, draw and judge a new sample.
+When the numbers change, change `web/src/pages/method.tsx`.
+
 ## Correct one
 
-Edit its JSON file and open a pull request. Leave `quote` as the study has it,
-except for letters its PDF lost, such as "coee" for "coffee". A finding's id
-comes from its quote, so a mended quote needs its new id in the answers that
-cite it. Run `uv run pytest tests/test_published.py` to check that the labels
-exist, that no letter is broken and that every answer still rests on its
-findings.
+Edit its JSON file and open a pull request. Never change `quote`. A finding's id
+comes from it, and `clima prove` refuses one that is not in the study. When the
+quote is the problem, read the study again. Run
+`uv run pytest tests/test_published.py` to check that the labels exist, that no
+letter is broken and that every answer still rests on its findings.

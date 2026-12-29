@@ -70,4 +70,5 @@ export const STUDY_KINDS: Record<string, string> = {
   book: "Libro",
   editorial: "Editorial",
   "data-paper": "Artículo de datos",
+  letter: "Carta",
 };

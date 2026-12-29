@@ -18,12 +18,19 @@ saved PDFs ---- clima pdfs ---> data/texts/
                               clima embed ---> vectors/findings.txt
                                                     |
                               clima build ---> web/dist/data --> Worker
+
+data/texts/ and readings/ -- clima prove ----> the claims that do not hold
+evaluation/ and readings/ -- clima evaluate -> how often the readings are right
 ```
 
-Git holds `readings/`, `answers/` and `vectors/`. `clima build` needs nothing
-else, so a deploy calls no model and downloads no study. `data/` is ignored. The
-commands above fill it, except SENAMHI's part, which a person downloads with a
-browser.
+Git holds `readings/`, `answers/`, `vectors/` and `evaluation/`. `clima build`
+needs only the first three, so a deploy calls no model and downloads no study.
+`data/` is ignored. The commands above fill it, except SENAMHI's part, which a
+person downloads with a browser.
+
+A model does not write the same thing twice, so the readings are kept and not
+rebuilt. What repeats exactly is their proof: the same texts and readings always
+give the same result.
 
 ## What holds at each step
 
@@ -36,6 +43,8 @@ browser.
 - The id of a finding comes from its quote. Correcting the message keeps the id,
   and the answers that cite it stay valid.
 - Every finding has a vector of its current text, or the build stops.
+- A file is written whole or not at all, so a run that stops leaves none cut.
+- A command that fails for some items does the rest and exits with an error.
 
 [Findings](findings.md) explains the first two rules.
 
@@ -59,6 +68,20 @@ These are in `src/clima_peru`.
 | `published.py`      | Shapes what each page shows                                |
 | `export.py`         | Writes findings and references as CSV, BibTeX and RIS      |
 | `site_data.py`      | Writes the files that the Worker reads                     |
+| `files.py`          | Writes a file whole                                        |
+| `jobs.py`           | Runs many items at once and counts the ones that fail      |
+| `paging.py`         | Tells a whole list of records from one cut short           |
+
+These are the parts of `reading/` that are not a step of the reading:
+
+| Module          | Job                                                            |
+| --------------- | -------------------------------------------------------------- |
+| `library.py`    | Chooses which studies each command handles                     |
+| `files.py`      | Keeps the text and the reading of each study                   |
+| `downloads.py`  | Fills `data/texts` from open copies or saved PDFs              |
+| `proof.py`      | Decides whether a text proves a claim                          |
+| `audit.py`      | Proves every reading again                                     |
+| `evaluation.py` | Draws the samples and works out the rates from what was judged |
 
 `reading/codex.py` is the one place that calls a language model. It runs the
 Codex CLI with its shell and the web turned off, because the text of a paper is

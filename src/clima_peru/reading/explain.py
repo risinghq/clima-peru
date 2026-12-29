@@ -9,14 +9,13 @@ import msgspec
 from clima_peru.labels import without_accents
 from clima_peru.numbers import numbers_in
 from clima_peru.paper import Paper
-from clima_peru.reading.codex import ask
+from clima_peru.reading import instructions
+from clima_peru.reading.codex import MODEL, Step
 from clima_peru.reading.excerpts import passage_of
 from clima_peru.reading.finding import CheckedFinding
-from clima_peru.reading.instructions import EXPLAIN
 from clima_peru.reading.proof import YEAR, fault
 
 
-EFFORT = "low"
 # The start of a study tells what it measured.
 OPENING = 2_500
 # Saying how the study knows and what it means takes at least this many words of its own.
@@ -31,6 +30,9 @@ class _Explanation(msgspec.Struct, forbid_unknown_fields=True):
     explanation: Annotated[str, msgspec.Meta(description="Two short sentences")]
 
 
+EXPLAIN = Step(MODEL, "low", instructions.EXPLAIN, _Explanation)
+
+
 def is_repeated(finding: CheckedFinding) -> bool:
     """Whether the explanation adds little to the message, or gives a number read above it."""
     above = f"{finding.message} | {finding.figure.value if finding.figure else ''}"
@@ -40,7 +42,7 @@ def is_repeated(finding: CheckedFinding) -> bool:
     return len(added) < MIN_NEW_WORDS or bool(said & numbers_in(finding.explanation))
 
 
-def explain_again(paper: Paper, text: str, finding: CheckedFinding, model: str) -> CheckedFinding:
+def explain_again(paper: Paper, text: str, finding: CheckedFinding) -> CheckedFinding:
     """The finding with a better explanation, or as it was when the new one is no better."""
     figure = finding.figure.value if finding.figure else "ninguna"
     question = (
@@ -49,7 +51,7 @@ def explain_again(paper: Paper, text: str, finding: CheckedFinding, model: str) 
         f"Inicio del estudio: {text[:OPENING]}\n\n"
         f"Pasaje de la cita: {passage_of(text, finding.quote)}"
     )
-    answer = ask(model, EFFORT, EXPLAIN, question, _Explanation)
+    answer = EXPLAIN.ask(question)
 
     better = msgspec.structs.replace(finding, explanation=answer.explanation)
     return finding if is_repeated(better) or fault(better, paper, text) else better

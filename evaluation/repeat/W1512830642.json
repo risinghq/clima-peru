@@ -1,0 +1,116 @@
+{
+  "study": {
+    "id": "W1512830642",
+    "title": "Forest Restoration Carbon Analysis of Baseline Carbon Emissions and Removal in Tropical Rainforest at La Selva Central, Peru",
+    "year": 2006,
+    "kind": "report",
+    "source": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "authors": [
+      {
+        "name": "Patrick González",
+        "institutions": []
+      },
+      {
+        "name": "B. Kroll",
+        "institutions": []
+      },
+      {
+        "name": "Carlos R. Vargas",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.2172/876495",
+    "url": "https://doi.org/10.2172/876495",
+    "open_url": "https://www.osti.gov/servlets/purl/876495"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En los bosques estudiados de la selva central, los árboles del bosque intacto almacenaban más carbono que los del bosque en recuperación.",
+      "explanation": "Se midieron árboles en parcelas de ambos tipos y se estimó el carbono que guardan sobre el suelo. La diferencia ayuda a valorar la conservación de los bosques intactos junto con la recuperación de los talados.",
+      "quote": "Aboveground carbon density is 120 ± 15 t ha⁻¹ in primary forest and 40 ± 5 t ha⁻¹ in secondary forest.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "pasco"
+      ],
+      "topics": [
+        "bosques"
+      ],
+      "place": "selva central",
+      "period": "2001–2003",
+      "interest": 3,
+      "responses": []
+    },
+    {
+      "message": "En la selva central, la pérdida de bosque cerca de tres áreas protegidas superó a la recuperación entre 1987 y 1999.",
+      "explanation": "Se compararon imágenes satelitales de las zonas visibles alrededor de Yanachaga-Chemillén, San Matías-San Carlos y la Reserva Comunal Yanesha. El balance indica una reducción del bosque disponible para almacenar carbono.",
+      "quote": "In the period 1987-1999, the gross area of deforestation of 32 000 ha exceeded the gross area of reforestation of 12 000 ha (Table 7), leading to net deforestation in the research area of 20 000 ha, proceeding at a rate of 0.005 y-1.",
+      "figure": {
+        "value": "20 000 hectáreas",
+        "meaning": "Pérdida neta de bosque"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "pasco"
+      ],
+      "topics": [
+        "bosques"
+      ],
+      "place": "zona de amortiguamiento de Yanachaga-Chemillén, San Matías-San Carlos y la Reserva Comunal Yanesha",
+      "period": "1987–1999",
+      "interest": 4,
+      "responses": []
+    },
+    {
+      "message": "Reforestar terrenos agrícolas en la selva central podría almacenar más carbono que dejarlos recuperarse solos.",
+      "explanation": "Se calculó el efecto de una propuesta de regeneración natural y siembra de árboles nativos hasta 2035. La estimación compara el proyecto con el crecimiento de bosque que se esperaba sin él.",
+      "quote": "The proposed reforestation project could sequester 230,000 t carbon (min. 140,000 t, max. 310,000 t) above baseline removal in the period 2006-2035.",
+      "figure": {
+        "value": "230 000 toneladas de carbono",
+        "meaning": "Captura adicional estimada con el proyecto"
+      },
+      "kind": "solucion",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "pasco"
+      ],
+      "topics": [
+        "bosques"
+      ],
+      "place": "selva central",
+      "period": "2006–2035",
+      "interest": 3,
+      "responses": []
+    }
+  ],
+  "limits": "Las parcelas de bosque no se eligieron al azar y el cálculo de carbono excluyó las raíces y el suelo. Las proyecciones parten de tendencias pasadas y no prueban que el proyecto propuesto se haya realizado.",
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": null,
+  "labeller": null,
+  "text": "6427b41b21cb5a33",
+  "rules": {
+    "read": "b15a72045298",
+    "judge": "494745fd2cd7",
+    "explain": "2bba363c363f",
+    "check": "dba4f1819a5a"
+  },
+  "changes": []
+}

@@ -3,32 +3,33 @@
     "id": "PE_7c21187652ace031a9061ec62a730971",
     "title": "Adaptation to climate change in the tropical mountains?: effects of intraseasonal climate variability on crop diversification strategies in the Peruvian Andes",
     "year": 2018,
-    "kind": "report",
-    "source": "Grupo de Analisis para el Desarrollo",
+    "kind": "article",
+    "source": "Redalyc (Universidad Autónoma del Estado de México)",
     "authors": [
       {
         "name": "Carmen Ponce",
         "institutions": []
       }
     ],
-    "citations": 0,
+    "citations": 1,
     "doi": null,
-    "url": "https://hdl.handle.net/20.500.12820/489",
-    "open_url": "https://hdl.handle.net/20.500.12820/489"
+    "url": "http://biblioteca.clacso.edu.ar/gsdl/collect/pe/pe-008/index/assoc/D13983.dir/ai36.pdf",
+    "open_url": "http://biblioteca.clacso.edu.ar/gsdl/collect/pe/pe-008/index/assoc/D13983.dir/ai36.pdf"
   },
   "source": "abstract",
-  "reader": "gpt-5.6-luna",
+  "reader": "gpt-6.1-terra",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "findings": [
     {
-      "message": "En las zonas más frías de los Andes peruanos, una mayor variación del clima se asoció con cultivos más resistentes y menos siembra intercalada.",
-      "explanation": "La autora comparó datos agrarios distritales de 1994 y 2012 y controló otras condiciones climáticas y sociales. Esto apunta a una posible adaptación autónoma que puede dejar menos espacio para una práctica de control de plagas.",
-      "quote": "un aumento en la variabilidad climática intraestacional lleva a los agricultores de las áreas más frías (<11˚C durante la temporada de crecimiento) a concentrar su portafolio de cosecha en cultivos más tolerantes y a reducir los cultivos intercalados",
+      "message": "En las zonas más frías de los Andes peruanos, una mayor variación del clima se asoció con menos cultivos mezclados.",
+      "explanation": "Se compararon datos de los censos agrarios de 1994 y 2012 con las condiciones durante la temporada de cultivo. La mezcla de cultivos puede ayudar a controlar plagas y enfermedades.",
+      "quote": "Using agrarian census data from 1994 and 2012 (district panel), the author finds that - controlling for other climate conditions and socio-economic factors - , an increase in intraseasonal climate variability leads farmers in colder areas (<11˚C during the growing season) to concentrate their crop portfolio into more tolerant crops and reduce intercropping (a practice potentially efficient at controlling pest and disease).",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "valles"
+        "valles",
+        "puna"
       ],
       "regions": [],
       "topics": [
@@ -37,19 +38,27 @@
       ],
       "place": "Andes peruanos",
       "period": "1994–2012",
-      "interest": 4,
-      "responses": [
-        "adaptacion"
-      ]
+      "interest": 3,
+      "responses": []
     }
   ],
-  "limits": "El estudio no permite afirmar que estas decisiones aumenten los ingresos o reduzcan las pérdidas de los agricultores. Tampoco identifica medidas públicas que hayan apoyado esa adaptación.",
+  "limits": "La comparación se basa en datos por distrito y no permite establecer por sí sola qué decidió cada agricultor ni demostrar que la variación del clima causó los cambios.",
   "checker": "gpt-6.1-terra",
   "method": {
-    "text": "Compararon datos de censos agrarios por distrito de los Andes peruanos de 1994 y 2012, teniendo en cuenta otras condiciones climáticas y sociales.",
+    "text": "Compararon datos de los censos agrarios de 1994 y 2012 con las condiciones del clima durante la temporada de cultivo en los Andes peruanos.",
     "quote": "Using agrarian census data from 1994 and 2012 (district panel), the author finds that - controlling for other climate conditions and socio-economic factors - , an increase in intraseasonal climate variability leads farmers in colder areas (<11˚C during the growing season) to concentrate their crop portfolio into more tolerant crops and reduce intercropping (a practice potentially efficient at controlling pest and disease)."
   },
   "recommendations": [],
   "describer": "gpt-6.1-terra",
-  "labeller": "gpt-6.1-terra"
+  "labeller": "gpt-6.1-terra",
+  "text": "46371d6174e43d89",
+  "rules": {
+    "read": "b15a72045298",
+    "judge": "494745fd2cd7",
+    "explain": "2bba363c363f",
+    "check": "dba4f1819a5a",
+    "describe": "4e3ece4262f1",
+    "label": "7590d6b94c4b"
+  },
+  "changes": []
 }

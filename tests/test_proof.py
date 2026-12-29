@@ -24,6 +24,8 @@ def fault_of(**changes: Any) -> str | None:
 
 def test_a_quote_broken_by_the_pdf_still_holds() -> None:
     assert fault_of() is None
+    # PDFium marks a word split between lines with a control character.
+    assert fault_of(quote="El área gla\x02ciar se redujo 48% entre 2000 y 2020.") is None
 
 
 @pytest.mark.parametrize(
@@ -31,6 +33,7 @@ def test_a_quote_broken_by_the_pdf_still_holds() -> None:
     [
         ({"quote": "El área glaciar se duplicó entre los años 2000 y 2020."}, "not in the paper"),
         ({"quote": "se redujo 48%"}, "too short"),
+        ({"quote": "El área gla\x1cciar se redujo 48% entre 2000 y 2020."}, "its PDF lost"),
         ({"figure": Figure("49 %", "reducción")}, "lacks 49"),
         ({"message": "El glaciar perdió 50 hectáreas."}, "lacks 50"),
         ({"explanation": "Lo midieron en 300 glaciares."}, "lacks 300"),

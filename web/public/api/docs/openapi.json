@@ -759,6 +759,17 @@
           },
           "date": {
             "type": "string"
+          },
+          "checker": {
+            "description": "The model that held each statement against its findings. Absent when it was not recorded.",
+            "type": "string"
+          },
+          "rules": {
+            "description": "A fingerprint of the model and the instructions of each step. Absent when it was not recorded.",
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object"
           }
         },
         "type": "object",

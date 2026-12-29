@@ -1,0 +1,145 @@
+{
+  "study": {
+    "id": "W4402045524",
+    "title": "Warming-induced cryosphere changes predict drier Andean eco-regions",
+    "year": 2024,
+    "kind": "article",
+    "source": "Environmental Research Letters",
+    "authors": [
+      {
+        "name": "Amen Al‐Yaari",
+        "institutions": [
+          "Institut polytechnique de Grenoble",
+          "Centre National de la Recherche Scientifique",
+          "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+          "Institut des Géosciences de l'Environnement",
+          "Institut de Recherche pour le Développement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Thomas Condom",
+        "institutions": [
+          "Institut des Géosciences de l'Environnement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Fabien Anthelme",
+        "institutions": [
+          "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+          "UMR Botanique et Modélisation de l’Architecture des Plantes et des végétations"
+        ]
+      },
+      {
+        "name": "Sophie Cauvy‐Fraunié",
+        "institutions": [
+          "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+          "Fonctionnement des hydrosystèmes"
+        ]
+      },
+      {
+        "name": "Olivier J. Dangles",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "École Pratique des Hautes Études",
+          "Université de Montpellier",
+          "Pontificia Universidad Católica del Ecuador",
+          "Centre d'Écologie Fonctionnelle et Évolutive",
+          "Institut de Recherche pour le Développement"
+        ]
+      },
+      {
+        "name": "Clémentine Junquas",
+        "institutions": [
+          "Institut des Géosciences de l'Environnement",
+          "Université Grenoble Alpes"
+        ]
+      },
+      {
+        "name": "Pierre Moret",
+        "institutions": [
+          "Travaux et Recherches Archéologiques sur les Cultures, les Espaces et les Sociétés"
+        ]
+      },
+      {
+        "name": "Antoine Rabatel",
+        "institutions": [
+          "Institut des Géosciences de l'Environnement",
+          "Université Grenoble Alpes"
+        ]
+      }
+    ],
+    "citations": 15,
+    "doi": "10.1088/1748-9326/ad6ea6",
+    "url": "https://doi.org/10.1088/1748-9326/ad6ea6",
+    "open_url": "https://doi.org/10.1088/1748-9326/ad6ea6"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "Las zonas con nieve de las yungas peruanas podrían volverse mayormente áridas hacia fines de siglo si las emisiones siguen altas.",
+      "explanation": "Se compararon las proyecciones de la relación entre la precipitación y la posible pérdida de agua por evaporación y por las plantas con las condiciones de 2013 a 2018. El cambio podría afectar los ecosistemas y la disponibilidad de agua para la población.",
+      "quote": "In the Peruvian Yungas in 2090–2100, for instance, both the sub-humid (33%) and semi-arid (66%) classes in 2013–2018 will be largely replaced by the arid class (83%) and only 17% is likely to remain as semi-arid, which is more severe than when considering AI.",
+      "figure": {
+        "value": "83 %",
+        "meaning": "Zona con nieve que sería árida"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "biodiversidad"
+      ],
+      "place": "yungas peruanas",
+      "period": "2090–2100",
+      "interest": 4,
+      "responses": []
+    },
+    {
+      "message": "En la puna húmeda de los Andes centrales podrían desaparecer las zonas húmedas sin nieve si las emisiones siguen altas.",
+      "explanation": "Los autores compararon las condiciones de 2013 a 2018 con proyecciones para fines de siglo. La transformación podría afectar a las comunidades de la puna y a las poblaciones aguas abajo.",
+      "quote": "The humid class in the Central Andean Wet Puna, most populated ecoregion (> 500 000), is projected to disappear by 2100 in the non-snowy zones (figure S5(a)).",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "sociedad"
+      ],
+      "place": "puna húmeda de los Andes centrales",
+      "period": "hacia 2100",
+      "interest": 4,
+      "responses": []
+    }
+  ],
+  "limits": "Las proyecciones climáticas usan un escenario de emisiones altas y no predicen con precisión los cambios en cada localidad. El estudio no evaluó cómo cambiarán las aguas subterráneas ni la demanda de agua.",
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": null,
+  "labeller": null,
+  "text": "3bea1bdeaf672352",
+  "rules": {
+    "read": "b15a72045298",
+    "judge": "494745fd2cd7",
+    "explain": "2bba363c363f",
+    "check": "dba4f1819a5a"
+  },
+  "changes": [
+    {
+      "wrote": "Las zonas con nieve de las yungas peruanas podrían volverse mayormente áridas hacia fines de siglo si las emisiones siguen altas.",
+      "outcome": "corrected: El estudio compara la relación entre la precipitación y la evaporación potencial, no solo la lluvia y la evaporación observada. La precipitación incluye agua en forma líquida y sólida."
+    }
+  ]
+}

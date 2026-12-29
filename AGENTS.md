@@ -14,7 +14,8 @@ only in the apply step of an effect or in an event.
 
 When a rule for choosing studies or checking findings changes, change
 `web/src/pages/method.tsx` too, because it explains the rules to visitors. When
-a message or an explanation changes, run `clima embed`, or the build stops.
+a message or an explanation changes, run `clima embed`, or the build stops. When
+`reading/proof.py` changes, run `clima prove`: old readings must pass it too.
 
 `readings/` and `answers/` are published data. Never change a `quote`: it is the
 study's own sentence, and the finding's id comes from it. `clima read` and

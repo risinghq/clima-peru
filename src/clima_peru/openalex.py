@@ -13,6 +13,8 @@ from concurrent.futures import ThreadPoolExecutor
 import httpx2
 import msgspec
 
+from clima_peru.paging import demand_whole
+
 
 BASE_URL = "https://api.openalex.org"
 PAGE_SIZE = 100
@@ -150,7 +152,9 @@ def _fetch_filter(client: httpx2.Client, work_filter: str) -> list[Work]:
     with ThreadPoolExecutor(PARALLEL_REQUESTS) as pool:
         pages = [first, *pool.map(fetch, range(2, last_page + 1))]
 
-    return [work for page in pages for work in page.results]
+    works = {work.id: work for page in pages for work in page.results}
+    demand_whole(f"OpenAlex, for {work_filter},", len(works), total)
+    return list(works.values())
 
 
 def _fetch_page(client: httpx2.Client, work_filter: str, page: int) -> _Page:

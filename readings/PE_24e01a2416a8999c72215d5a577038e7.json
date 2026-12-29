@@ -4,7 +4,7 @@
     "title": "Estudo dos efeitos de variações do vento no sistema de ressurgência ao longo da costa peruana através da análise de dados e modelagem numérica",
     "year": 2007,
     "kind": "dissertation",
-    "source": "Universidade de São Paulo",
+    "source": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
     "authors": [
       {
         "name": "Enrique Eduardo Lizardo Huaringa Aguirre",
@@ -14,44 +14,62 @@
       }
     ],
     "citations": 0,
-    "doi": "10.11606/T.21.2007.tde-19072007-105527",
-    "url": "https://doi.org/10.11606/T.21.2007.tde-19072007-105527",
-    "open_url": "https://doi.org/10.11606/T.21.2007.tde-19072007-105527"
+    "doi": "10.11606/t.21.2007.tde-19072007-105527",
+    "url": "https://doi.org/10.11606/t.21.2007.tde-19072007-105527",
+    "open_url": "https://teses.usp.br/teses/disponiveis/21/21132/tde-19072007-105527/publico/capa.pdf"
   },
   "source": "abstract",
-  "reader": "gpt-5.6-luna",
+  "reader": "gpt-6.1-terra",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "findings": [
     {
-      "message": "Durante El Niño de 1997-1998, el viento alteró fuertemente el ascenso de aguas profundas en dos zonas de la costa peruana.",
-      "explanation": "Al comparar datos y simulaciones de 1991 a 2000 en dos zonas de la costa peruana, los investigadores encontraron que los cambios del viento alteraron el ascenso de aguas profundas cerca de la costa.",
-      "quote": "Os resultados mostraram que durante a ocorrência do forte evento El Niño 1997-1998, nas radiais de 5 S e 15 S, houve uma drástica alteração do sistema de ressurgência costeira em resposta às variações do vento.",
+      "message": "Durante El Niño de 1997–1998, cambió drásticamente el ascenso de aguas profundas frente a la costa peruana.",
+      "explanation": "Se analizaron datos del mar y del viento y se hicieron simulaciones para el periodo 1991–2000. El resultado ayuda a entender cómo las variaciones del viento pueden alterar la circulación marina cerca de la costa.",
+      "quote": "The results show that during the strong 1997-1998 El Niño, a drastic alteration of the coastal upwelling system ocurred in response to the changes in the wind.",
       "figure": null,
       "kind": "observado",
       "zones": [
-        "mar",
-        "costa"
+        "mar"
       ],
       "regions": [],
       "topics": [
-        "tiempo",
         "oceano",
+        "tiempo",
         "el-nino"
       ],
-      "place": "costa peruana, a 5°S y 15°S",
-      "period": "1991–2000",
-      "interest": 3,
+      "place": "costa peruana",
+      "period": "1997–1998",
+      "interest": 4,
       "responses": []
     }
   ],
-  "limits": "El estudio analizó solo dos transectos y no permite afirmar que el cambio fue igual en toda la costa peruana. Tampoco separa por completo el efecto del viento de otros procesos oceánicos.",
+  "limits": "El texto no precisa cuánto cambió el afloramiento ni describe sus consecuencias para la pesca o las comunidades costeras.",
   "checker": "gpt-6.1-terra",
   "method": {
-    "text": "Analizaron datos recogidos en dos zonas de la costa peruana y simularon la circulación del agua con datos del viento de 1991 a 2000.",
-    "quote": "The numerical simulations were forced with wind products relative to the period of interest (1991-2000)."
+    "text": "Analizaron datos del mar y del viento y simularon la circulación frente a la costa peruana para el período 1991-2000.",
+    "quote": "The objective of the present work was to study the effects of variability in the wind due to the El Niño-Southern Oscillation events in the surface circulation patterns of the Peruvian coast, by means of data analysis and numerical modeling."
   },
   "recommendations": [],
   "describer": "gpt-6.1-terra",
-  "labeller": "gpt-6.1-terra"
+  "labeller": "gpt-6.1-terra",
+  "text": "aa4265278d6be505",
+  "rules": {
+    "read": "b15a72045298",
+    "judge": "494745fd2cd7",
+    "explain": "2bba363c363f",
+    "check": "dba4f1819a5a",
+    "describe": "4e3ece4262f1",
+    "label": "7590d6b94c4b"
+  },
+  "changes": [
+    {
+      "wrote": "Durante El Niño de 1997–1998, el sistema de afloramiento de aguas frente a la costa peruana cambió drásticamente.",
+      "outcome": "publicar, Se explica el afloramiento en lenguaje sencillo. -> Durante El Niño de 1997–1998, cambió drásticamente el ascenso de aguas profundas frente a la costa peruana."
+    },
+    {
+      "wrote": "Analizaron datos del mar y del viento y simularon la circulación frente a la costa peruana entre 1991 y 2000.",
+      "outcome": "dropped, the quote is not in the paper"
+    }
+  ]
 }

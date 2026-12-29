@@ -1,5 +1,6 @@
 """Asks a model through the Codex CLI, with its shell and the web off."""
 
+import hashlib
 import json
 import subprocess
 import tempfile
@@ -9,11 +10,32 @@ from pathlib import Path
 import msgspec
 
 
+# It reads the studies, and is asked apart to judge what it wrote.
+MODEL = "gpt-6.1-terra"
 TIMEOUT_SECONDS = 420
 
 
 class ModelError(RuntimeError):
     """The model gave no usable answer."""
+
+
+class Step[Answer](msgspec.Struct, frozen=True):
+    """One thing a model is asked to do, the same way each time."""
+
+    model: str
+    effort: str
+    instructions: str
+    answer: type[Answer]
+
+    def ask(self, question: str) -> Answer:
+        return ask(self.model, self.effort, self.instructions, question, self.answer)
+
+    @property
+    def rules(self) -> str:
+        """Changes when the model, its effort, its instructions or the form of its answer do."""
+        schema = msgspec.json.schema(self.answer)
+        told = json.dumps([self.model, self.effort, self.instructions, schema], sort_keys=True)
+        return hashlib.sha256(told.encode()).hexdigest()[:12]
 
 
 class _Item(msgspec.Struct):
@@ -67,21 +89,22 @@ def ask[Answer](
                 check=False,
             )
 
-    return _answer_in(done.stdout, done.stderr, answer)
+    return _answer_in(done, answer)
 
 
-def _answer_in[Answer](output: str, errors: str, answer: type[Answer]) -> Answer:
+def _answer_in[Answer](done: subprocess.CompletedProcess[str], answer: type[Answer]) -> Answer:
     events = [
         msgspec.json.decode(line, type=_Event)
-        for line in output.splitlines()
+        for line in done.stdout.splitlines()
         if line.startswith("{")
     ]
     messages = [
         each.item.text for each in events if each.item and each.item.type == "agent_message"
     ]
-    if not messages:
+    # A run that broke may leave a first message that is not the answer.
+    if done.returncode or not messages:
         failures = [str(each.error) for each in events if each.error]
-        raise ModelError((" ".join(failures) or errors or output)[:300])
+        raise ModelError((" ".join(failures) or done.stderr or done.stdout)[:300])
 
     try:
         return msgspec.json.decode(messages[-1], type=answer)

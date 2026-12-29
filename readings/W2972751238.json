@@ -34,86 +34,32 @@
   "reader": "gpt-6.1-terra",
   "judge": "gpt-6.1-terra",
   "date": "2026-12-29",
-  "findings": [
-    {
-      "message": "En Puno, cuatro de cada diez agricultores encuestados tenían dificultades para entender la información sobre el tiempo.",
-      "explanation": "La encuesta recogió las opiniones de pequeños agricultores sobre los pronósticos que recibían. Esta dificultad puede limitar el uso de las alertas para proteger sus cultivos.",
-      "quote": "Although 82% of the farmers reported to be regularly informed about upcoming weather\nevents, only 58% think that the provided forecasts are accurate and informative enough about\ntheir specific area and 42% claimed to have difficulties with understanding the information\n(see Table 1).",
-      "figure": {
-        "value": "42 %",
-        "meaning": "Agricultores con dificultades para entender la información"
-      },
-      "kind": "observado",
-      "zones": [
-        "puna",
-        "valles"
-      ],
-      "regions": [
-        "puno"
-      ],
-      "topics": [
-        "tiempo",
-        "agricultura"
-      ],
-      "place": "altiplano de Puno",
-      "period": "2016",
-      "interest": 4,
-      "responses": [
-        "adaptacion"
-      ]
-    },
-    {
-      "message": "En Puno, recibir información sobre el tiempo se asoció con menores pérdidas de cosecha entre pequeños agricultores.",
-      "explanation": "Los autores compararon las cosechas recordadas por agricultores informados y no informados, junto con otras características de sus hogares y del tiempo. La relación apunta al posible valor de la información para proteger la producción.",
-      "quote": "Empirical estimates confirm that access to currently available meteorological information in the study region is significantly associated with avoided crop loss\nwhich amount to approximately $18 per household and year.",
-      "figure": {
-        "value": "18 dólares",
-        "meaning": "Pérdida anual evitada estimada por hogar"
-      },
-      "kind": "observado",
-      "zones": [
-        "puna",
-        "valles"
-      ],
-      "regions": [
-        "puno"
-      ],
-      "topics": [
-        "tiempo",
-        "agricultura"
-      ],
-      "place": "altiplano de Puno",
-      "period": "2015–2016",
-      "interest": 4,
-      "responses": [
-        "adaptacion"
-      ]
-    }
-  ],
-  "limits": "La encuesta recoge recuerdos y opiniones de los agricultores. La comparación entre quienes recibieron información y quienes no la recibieron no demuestra que esa información causara la diferencia en las cosechas.",
+  "findings": [],
+  "limits": "La encuesta recoge recuerdos de los agricultores y compara hogares en un solo momento. La relación entre recibir información y obtener mejores cosechas no demuestra que los avisos hayan causado la diferencia.",
   "checker": "gpt-6.1-terra",
-  "method": {
-    "text": "Encuestaron a 726 pequeños agricultores en Puno en diciembre de 2016 y calcularon el valor de las alertas de heladas con un modelo basado en esos datos.",
-    "quote": "To that end, we collected primary data in December 2016 through a cross-sectional household survey based on a representative sample of 726 individuals in the region of Puno in south-eastern Peru."
+  "method": null,
+  "recommendations": [],
+  "describer": null,
+  "labeller": null,
+  "text": "103728a80a9414f6",
+  "rules": {
+    "read": "b15a72045298",
+    "judge": "494745fd2cd7",
+    "explain": "2bba363c363f",
+    "check": "dba4f1819a5a"
   },
-  "recommendations": [
+  "changes": [
     {
-      "text": "Mejorar la calidad de los datos, aumentar las estaciones y mejorar los servicios de información del tiempo en Puno.",
-      "quote": "To realize the potential economic bene t of the frost forecast, data quality, station density, and meteorological service provision needs to be improved in the study region."
+      "wrote": "En Puno, casi la mitad de los agricultores encuestados tuvo dificultades para entender la información del tiempo.",
+      "outcome": "dropped, the quote has letters its PDF lost"
     },
     {
-      "text": "Crear servicios fáciles de usar con las comunidades, especialistas y proveedores de información del tiempo.",
-      "quote": "Participatory approaches must therefore be envisaged to develop user-friendly services that involve the target communities, the sec-toral experts, as well as the providers of meteorological services."
+      "wrote": "En Puno, los agricultores informados sobre eventos climáticos tuvieron mejores cosechas de quinua.",
+      "outcome": "dropped, the quote has letters its PDF lost"
     },
     {
-      "text": "Incluir a los hogares más pobres para que tengan acceso a los servicios de información del tiempo.",
-      "quote": "In order to ensure equitable access to the services, attention must be paid to the inclusion of the poorest households as they tend to be more vulnerable than their wealthy counterparts."
-    },
-    {
-      "text": "Facilitar servicios financieros a los pequeños agricultores vulnerables de Puno para ayudarles a recuperarse.",
-      "quote": "Next to improving farmers' preparedness through better access to meteorological services, appropriate nancial mechanisms should be made available in order to strengthen coping mechanisms in the aftermath of an adverse meteorological event."
+      "wrote": "En Puno, casi la mitad de los agricultores encuestados redujo su alimentación tras perder gran parte de su cosecha.",
+      "outcome": "descartar, La pérdida de cosechas y la reducción de alimentos no se vinculan claramente con el clima o el tiempo en el pasaje. -> En Puno, casi la mitad de los agricultores encuestados redujo su alimentación tras perder gran parte de su cosecha."
     }
-  ],
-  "describer": "gpt-6.1-terra",
-  "labeller": "gpt-6.1-terra"
+  ]
 }

@@ -18,7 +18,8 @@ these:
   `SUBJECTS` in `openalex.py` lists them.
 
 It stops with an error when one filter matches more than 10,000 works, because
-numbered pages end there.
+numbered pages end there. It also stops when a catalogue gives over 1 % fewer
+records than it announced, and keeps the last whole list.
 
 OpenAlex gives each address a daily budget, and a full fetch costs more than the
 one without a key. A free key gives ten times as much. Ask for one at
@@ -100,10 +101,9 @@ cleaner of the two texts. Tesseract reads prose well and makes mistakes in the
 digits of old tables, so check each number of a finding from a scan against its
 page before you publish it.
 
-A paper with no readable copy keeps an empty file, so it is not tried again. To
-retry them all, delete the empty files:
+A paper with no readable copy keeps a `.failed` file that says why, so it is not
+tried again. This tries them all again:
 
 ```sh
-find data/texts -size 0 -delete
-uv run clima texts
+uv run clima texts --again
 ```

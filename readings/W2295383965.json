@@ -27,42 +27,27 @@
     "open_url": "http://hdl.handle.net/20.500.11850/110956"
   },
   "source": "full",
-  "reader": "gpt-5.6-luna",
+  "reader": "gpt-6.1-terra",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
-  "findings": [
-    {
-      "message": "En las fincas de café de Cusco, los agricultores valoraron un servicio climático en 21,10 dólares por hectárea al año.",
-      "explanation": "Una encuesta de 63 agricultores comparó servicios climáticos hipotéticos en Cusco durante 2014. Ese valor indica cuánto estimaron que les beneficiaría contar con el servicio.",
-      "quote": "The annual WTP in the coffee (maize) sector for one individual is estimated at $59.02 ($14.80), which translates into a yearly per hectare value of $21.10 ($11.38).",
-      "figure": {
-        "value": "21,10 dólares por hectárea al año",
-        "meaning": "Valor anual del servicio climático"
-      },
-      "kind": "solucion",
-      "zones": [
-        "selva-alta"
-      ],
-      "regions": [
-        "cusco"
-      ],
-      "topics": [
-        "agricultura",
-        "tiempo"
-      ],
-      "place": "La Convención, Cusco",
-      "period": "2014",
-      "interest": 3,
-      "responses": []
-    }
-  ],
-  "limits": "La encuesta fue piloto, con 63 agricultores seleccionados sin muestreo probabilístico, y midió lo que dijeron que pagarían por un servicio hipotético. El valor calculado con predicciones perfectas es un límite superior y no demuestra que el servicio reduzca las pérdidas en la práctica.",
+  "date": "2026-12-29",
+  "findings": [],
+  "limits": "La encuesta utilizó una muestra pequeña y no representativa. Las cifras reflejan preferencias ante servicios hipotéticos, no pagos realizados ni beneficios comprobados en las cosechas.",
   "checker": "gpt-6.1-terra",
-  "method": {
-    "text": "Encuestaron a 63 agricultores en Cusco en mayo y junio de 2014 y compararon sus elecciones entre servicios climáticos hipotéticos.",
-    "quote": "The data were obtained from an in-person survey with farmers in two areas within the region of Cusco in Peru during May-June 2014."
-  },
+  "method": null,
   "recommendations": [],
-  "describer": "gpt-6.1-terra",
-  "labeller": "gpt-6.1-terra"
+  "describer": null,
+  "labeller": null,
+  "text": "ccbd76f80f5bdbb8",
+  "rules": {
+    "read": "b15a72045298",
+    "judge": "494745fd2cd7",
+    "explain": "2bba363c363f",
+    "check": "dba4f1819a5a"
+  },
+  "changes": [
+    {
+      "wrote": "En Cusco, los caficultores consultados valoraron más los avisos del tiempo que los agricultores de maíz.",
+      "outcome": "dropped, the quote is not in the paper"
+    }
+  ]
 }

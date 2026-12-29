@@ -58,94 +58,113 @@ def open_client() -> httpx2.Client:
     return httpx2.Client(timeout=httpx2.Timeout(30, connect=10), verify=certificates)
 
 
-def fetch_text(client: httpx2.Client, title: str, copies: Sequence[str]) -> str | None:
-    """The body of the first readable copy, without its references."""
-    for text in _texts(client, copies):
-        if body := _body(text, title):
-            return body
+def fetch_text(client: httpx2.Client, title: str, copies: Sequence[str]) -> tuple[str | None, str]:
+    """The body of the first readable copy, without its references, or why there is none."""
+    web = _Web(client)
+    rejected = ""
+    for text in _texts(web, copies):
+        rejected = _text_fault(text, title, MIN_CHARACTERS)
+        if not rejected:
+            return _without_references(text), ""
 
-    return None
+    if rejected:
+        return None, rejected
+    if web.refusals:
+        return None, f"no copy opened: {'; '.join(web.refusals)}"
+    return None, "no copy leads to a file"
 
 
 def read_pdf(pdf: bytes, title: str) -> str | None:
     """The body of a PDF a person saved, without its references, when it has this title."""
-    return _body(_pdf_text(pdf, scans=can_read_scans()), title, MIN_SAVED_CHARACTERS)
+    text = _pdf_text(pdf, scans=can_read_scans())
+    return None if _text_fault(text, title, MIN_SAVED_CHARACTERS) else _without_references(text)
 
 
-def _body(text: str, title: str, shortest: int = MIN_CHARACTERS) -> str | None:
-    if len(text) < shortest or not _is_same_paper(text, title):
-        return None
+def _text_fault(text: str, title: str, shortest: int) -> str:
+    """Why a text is not the study, or nothing."""
+    if len(text) < shortest:
+        return "the file is too short or has no text"
+    if not _is_same_paper(text, title):
+        return "the file does not open with the title"
+    return ""
 
-    return _without_references(text)
+
+class _Web:
+    """Opens addresses, and remembers the ones that gave nothing."""
+
+    def __init__(self, client: httpx2.Client) -> None:
+        self._client = client
+        self.refusals: list[str] = []
+
+    def download(self, url: str) -> bytes | None:
+        found = self.open(url)
+        return found and found.body
+
+    def open(self, url: str) -> _Download | None:
+        try:
+            with self._client.stream("GET", url, headers=AGENT, follow_redirects=True) as response:
+                if response.status_code != OK:
+                    return self._refuse(url, str(response.status_code))
+
+                body = bytearray()
+                for chunk in response.iter_bytes():
+                    body += chunk
+                    if len(body) > MAX_BYTES:
+                        return self._refuse(url, "too large")
+                return _Download(str(response.url), bytes(body))
+        except (httpx2.HTTPError, httpx2.InvalidURL, ValueError) as error:
+            # A server may redirect to something that is no address, which is a ValueError.
+            return self._refuse(url, type(error).__name__)
+
+    def _refuse(self, url: str, reason: str) -> None:
+        self.refusals.append(f"{url} {reason}")
 
 
-def _texts(client: httpx2.Client, copies: Sequence[str]) -> Iterator[str]:
+def _texts(web: _Web, copies: Sequence[str]) -> Iterator[str]:
     in_pmc = dict.fromkeys(found[1] for each in copies if (found := PMC_PAGE.search(each)))
     for number in in_pmc:
-        body = _download(client, f"{EUROPE_PMC}/PMC{number}/fullTextXML")
+        body = web.download(f"{EUROPE_PMC}/PMC{number}/fullTextXML")
         if body:
             yield _xml_text(body)
 
     for url in copies:
         if not PMC_PAGE.search(url):
-            yield from _texts_at(client, url)
+            yield from _texts_at(web, url)
 
 
-def _texts_at(client: httpx2.Client, url: str) -> Iterator[str]:
+def _texts_at(web: _Web, url: str) -> Iterator[str]:
     """The text at an address, or those of the files its page leads to."""
-    found = _open(client, url)
+    found = web.open(url)
     if found is None:
         return
     if _is_pdf(found.body):
         yield _pdf_text(found.body)
         return
 
-    for address in _addresses_in(client, found):
-        body = _download(client, address)
+    for address in _addresses_in(web, found):
+        body = web.download(address)
         if body and _is_pdf(body):
             yield _pdf_text(body)
         elif body and address.endswith("/content"):
             yield body.decode(errors="replace")
 
 
-def _addresses_in(client: httpx2.Client, page: _Download) -> Iterator[str]:
+def _addresses_in(web: _Web, page: _Download) -> Iterator[str]:
     """The PDF a page names for search engines, then the files its repository lists."""
     named = PDF_ADDRESS.search(page.body) or PDF_ADDRESS_REVERSED.search(page.body)
     if named:
         yield html.unescape(named[1].decode(errors="replace"))
 
     described = item_address(page.url, page.body)
-    item = _open(client, described) if described else page
+    item = web.open(described) if described else page
     listed = item and files_address(item.url)
-    listing = _download(client, listed) if listed else None
+    listing = web.download(listed) if listed else None
     if listing:
         yield from file_addresses(listing, MAX_BYTES)
 
 
 def _is_pdf(body: bytes) -> bool:
     return body.startswith(b"%PDF-")
-
-
-def _download(client: httpx2.Client, url: str) -> bytes | None:
-    found = _open(client, url)
-    return found and found.body
-
-
-def _open(client: httpx2.Client, url: str) -> _Download | None:
-    try:
-        with client.stream("GET", url, headers=AGENT, follow_redirects=True) as response:
-            if response.status_code != OK:
-                return None
-
-            body = bytearray()
-            for chunk in response.iter_bytes():
-                body += chunk
-                if len(body) > MAX_BYTES:
-                    return None
-            return _Download(str(response.url), bytes(body))
-    except httpx2.HTTPError, httpx2.InvalidURL, ValueError:
-        # A server may redirect to something that is no address, which is a ValueError.
-        return None
 
 
 def _xml_text(body: bytes) -> str:

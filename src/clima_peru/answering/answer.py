@@ -10,7 +10,7 @@ class Statement(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     findings: list[str]
 
 
-class Answer(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+class Answer(msgspec.Struct, frozen=True, forbid_unknown_fields=True, omit_defaults=True):
     slug: str
     question: str
     short: Statement
@@ -21,6 +21,10 @@ class Answer(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     actions: list[Statement]
     writer: str
     date: str
+    # The model that held each statement against its findings, and the rules both ran with. An
+    # answer from before they were recorded lacks them.
+    checker: str | None = None
+    rules: dict[str, str] = {}
 
     def statements(self) -> list[Statement]:
         return [self.short, *self.known, *self.disputed, *self.missing, *self.actions]

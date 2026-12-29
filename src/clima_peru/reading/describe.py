@@ -8,13 +8,12 @@ import msgspec
 
 from clima_peru.finding_record import LINE_HYPHEN
 from clima_peru.paper import Paper
-from clima_peru.reading.codex import ask
+from clima_peru.reading import instructions
+from clima_peru.reading.codex import MODEL, Step
 from clima_peru.reading.excerpts import fitted
 from clima_peru.reading.finding import CheckedFinding, Passage
-from clima_peru.reading.instructions import DESCRIBE
 
 
-EFFORT = "low"
 CUT_WORD = re.compile(r"(?<=[^\W\d_])-\s*\n\s*(?=[^\W\d_])")
 
 
@@ -23,15 +22,16 @@ class Description(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     recommendations: list[Passage]
 
 
-def describe(
-    paper: Paper, text: str, findings: Sequence[CheckedFinding], model: str
-) -> Description:
+DESCRIBE = Step(MODEL, "low", instructions.DESCRIBE, Description)
+
+
+def describe(paper: Paper, text: str, findings: Sequence[CheckedFinding]) -> Description:
     listed = "\n".join(
         f"{number}. {each.message} {each.explanation}"
         for number, each in enumerate(findings, start=1)
     )
     question = f"Título: {paper.title}\nAño: {paper.year}\n\nHallazgos:\n{listed}\n\nEstudio: {fitted(text)}"
-    answer = ask(model, EFFORT, DESCRIBE, question, Description)
+    answer = DESCRIBE.ask(question)
     return msgspec.structs.replace(
         answer,
         method=_in_one_line(answer.method) if answer.method else None,

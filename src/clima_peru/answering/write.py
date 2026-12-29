@@ -1,25 +1,21 @@
 """Writes the answer to a question from the findings that speak of it."""
 
 from collections.abc import Callable, Mapping, Sequence
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import UTC, datetime
 from pathlib import Path
-from subprocess import TimeoutExpired
 
 import msgspec
 
+from clima_peru.answering import instructions
 from clima_peru.answering.answer import Answer, Statement
-from clima_peru.answering.instructions import ANSWER, CHECK
 from clima_peru.answering.proof import fault
 from clima_peru.answering.questions import QUESTIONS, Question
+from clima_peru.files import write_whole
 from clima_peru.finding_record import FindingRecord
-from clima_peru.reading.codex import ModelError, ask
+from clima_peru.jobs import run_jobs
+from clima_peru.reading.codex import MODEL, ModelError, Step
 from clima_peru.reading.finding import Reading
 
-
-WRITER = "gpt-6.1-terra"
-CHECKER = "gpt-5.6-luna"
-EFFORT = "medium"
 
 WRITERS = 6
 # The question and each thing it looks for bring this many findings.
@@ -45,28 +41,23 @@ class _Verdicts(msgspec.Struct, forbid_unknown_fields=True):
     verdicts: list[_Verdict]
 
 
-def write_answers(readings: Sequence[Reading], search: Search, answers: Path) -> None:
+WRITE = Step(MODEL, "medium", instructions.ANSWER, _Draft)
+CHECK = Step("gpt-5.6-luna", "medium", instructions.CHECK, _Verdicts)
+
+
+def write_answers(readings: Sequence[Reading], search: Search, answers: Path) -> int:
     """Write each answer that has no file yet. One that fails is left for the next run."""
     answers.mkdir(parents=True, exist_ok=True)
     by_study = {each.study.id: each for each in readings}
     waiting = [each for each in QUESTIONS if not (answers / f"{each.slug}.json").exists()]
 
-    with ThreadPoolExecutor(WRITERS) as pool:
-        running = {
-            pool.submit(_answer, question, _gather(question, search), by_study): question
-            for question in waiting
-        }
-        for future in as_completed(running):
-            question = running[future]
-            try:
-                answer, notes = future.result()
-            except (ModelError, OSError, TimeoutExpired) as error:
-                print(f"{question.slug} failed: {error}", flush=True)
-                continue
+    def write(question: Question) -> str:
+        answer, notes = _answer(question, _gather(question, search), by_study)
+        body = msgspec.json.format(msgspec.json.encode(answer), indent=2)
+        write_whole(answers / f"{question.slug}.json", body + b"\n")
+        return "\n    ".join([f"{len(answer.known)} known", *notes])
 
-            body = msgspec.json.format(msgspec.json.encode(answer), indent=2)
-            (answers / f"{question.slug}.json").write_bytes(body + b"\n")
-            print("\n    ".join([f"{question.slug} {len(answer.known)} known", *notes]), flush=True)
+    return run_jobs(waiting, write, WRITERS, name=lambda question: question.slug)
 
 
 def load_answers(answers: Path) -> list[Answer]:
@@ -89,7 +80,7 @@ def _answer(
     evidence = "\n\n".join(
         _evidence(number, each, readings[each.study_id]) for number, each in numbered.items()
     )
-    draft = ask(WRITER, EFFORT, ANSWER, f"Pregunta: {question.text}\n\n{evidence}", _Draft)
+    draft = WRITE.ask(f"Pregunta: {question.text}\n\n{evidence}")
 
     notes: list[str] = []
     supported = _supported(draft, numbered, readings, notes)
@@ -112,8 +103,10 @@ def _answer(
         disputed=keep(draft.disputed),
         missing=keep(draft.missing),
         actions=keep(draft.actions),
-        writer=WRITER,
+        writer=WRITE.model,
         date=datetime.now(UTC).date().isoformat(),
+        checker=CHECK.model,
+        rules={"write": WRITE.rules, "check": CHECK.rules},
     )
     return answer, notes
 
@@ -133,7 +126,7 @@ def _supported(
     asked = "\n\n".join(
         _claim(place, each, findings, readings) for place, each in enumerate(proven, start=1)
     )
-    verdicts = ask(CHECKER, EFFORT, CHECK, asked, _Verdicts).verdicts
+    verdicts = CHECK.ask(asked).verdicts
     if len(verdicts) != len(proven):
         message = f"{len(verdicts)} verdicts for {len(proven)} statements"
         raise ModelError(message)

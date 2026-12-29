@@ -11,11 +11,11 @@ import pypdfium2  # pyright: ignore[reportMissingTypeStubs]
 import pytest
 
 from clima_peru.paper import Paper
-from clima_peru.reading import library
+from clima_peru.reading import downloads, library
 from clima_peru.reading.check import Correction
 from clima_peru.reading.describe import Description
+from clima_peru.reading.files import load_readings, write_reading
 from clima_peru.reading.finding import CheckedFinding, Finding, Reading, Source
-from clima_peru.reading.interpret import Interpretation
 from clima_peru.reading.judge import Verdict
 from clima_peru.reading.scans import can_read_scans
 from clima_peru.reading.texts import MAX_BYTES, fetch_text, read_pdf
@@ -113,7 +113,39 @@ def test_a_scanned_report_is_read_from_its_page_images() -> None:
 @pytest.mark.parametrize("page", [HANDLE, EMPTY_HANDLE])
 def test_a_repository_gives_its_own_text_when_the_pdf_is_too_large(page: str) -> None:
     with httpx2.Client(transport=httpx2.MockTransport(repository)) as client:
-        assert fetch_text(client, TITLE, [page]) == BODY
+        text, _ = fetch_text(client, TITLE, [page])
+
+    assert text == BODY
+
+
+def test_a_failed_download_says_why_and_is_tried_again_only_when_asked(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    paper = msgspec.structs.replace(glacier_paper(), copies=["https://repositorio.edu.pe/x"])
+    asked: list[str] = []
+
+    def serve(request: httpx2.Request) -> httpx2.Response:
+        asked.append(str(request.url))
+        return httpx2.Response(403)
+
+    def no_copies(_ids: Sequence[str]) -> dict[str, list[str]]:
+        return {}
+
+    def client() -> httpx2.Client:
+        return httpx2.Client(transport=httpx2.MockTransport(serve))
+
+    monkeypatch.setattr(downloads, "fetch_open_copies", no_copies)
+    monkeypatch.setattr(downloads, "open_client", client)
+
+    downloads.download_texts([paper], tmp_path, again=False)
+    assert "403" in (tmp_path / f"{paper.id}.failed").read_text()
+    tried = len(asked)
+
+    downloads.download_texts([paper], tmp_path, again=False)
+    assert len(asked) == tried
+
+    downloads.download_texts([paper], tmp_path, again=True)
+    assert len(asked) > tried
 
 
 @pytest.mark.parametrize(
@@ -139,17 +171,16 @@ def test_a_study_is_read_once_from_the_best_text_there_is(
     readings = tmp_path / "readings"
     readings.mkdir()
     if read_from:
-        library.write_reading(readings, msgspec.structs.replace(GLACIER, source=read_from))
+        write_reading(readings, msgspec.structs.replace(GLACIER, source=read_from))
 
     asked: list[Source] = []
 
-    def interpret(_paper: Paper, text: str, source: Source) -> Interpretation:
+    def interpret(_paper: Paper, text: str, source: Source) -> Reading:
         # The abstract holds the main results, so it is read along with the full text.
         assert abstract in text
         assert full_text in text
         asked.append(source)
-        reading: Reading = msgspec.structs.replace(GLACIER, source=source)
-        return Interpretation(reading, [])
+        return msgspec.structs.replace(GLACIER, source=source)
 
     monkeypatch.setattr(library, "interpret", interpret)
     library.read_papers([paper], tmp_path, readings)
@@ -157,25 +188,32 @@ def test_a_study_is_read_once_from_the_best_text_there_is(
     assert asked == expected
 
 
-def test_a_second_reading_without_findings_keeps_the_ones_there_were(
+def test_a_second_reading_without_findings_keeps_what_the_new_text_still_proves(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
+    good = GLACIER.findings[0]
+    gone = msgspec.structs.replace(good, quote="Esta oración ya no está en el texto del estudio.")
     paper = glacier_paper()
-    (tmp_path / f"{paper.id}.txt").write_text(BODY)
+    (tmp_path / f"{paper.id}.txt").write_text(f"{BODY} {good.quote}")
     readings = tmp_path / "readings"
     readings.mkdir()
-    library.write_reading(readings, msgspec.structs.replace(GLACIER, source="abstract"))
+    earlier = msgspec.structs.replace(GLACIER, source="abstract", findings=[good, gone])
+    write_reading(readings, earlier)
 
-    def interpret(_paper: Paper, _text: str, source: Source) -> Interpretation:
-        reading: Reading = msgspec.structs.replace(GLACIER, source=source, findings=[])
-        return Interpretation(reading, [])
+    def interpret(_paper: Paper, _text: str, source: Source) -> Reading:
+        return msgspec.structs.replace(
+            GLACIER, source=source, findings=[], reader="another", text="new"
+        )
 
     monkeypatch.setattr(library, "interpret", interpret)
     library.read_papers([paper], tmp_path, readings)
 
-    (kept,) = library.load_readings(readings)
-    assert kept.source == "full"
-    assert kept.findings == GLACIER.findings
+    (kept,) = load_readings(readings)
+    assert (kept.source, kept.text) == ("full", "new")
+    assert kept.findings == [good]
+    # The one who found it is named, not the one who found nothing.
+    assert kept.reader == GLACIER.reader
+    assert any("not in the paper" in each.outcome for each in kept.changes)
 
 
 def test_judging_again_keeps_what_passes_and_its_quote(
@@ -185,13 +223,13 @@ def test_judging_again_keeps_what_passes_and_its_quote(
     borrowed = msgspec.structs.replace(good, quote="Otros autores hallaron 48% entre 2000 y 2020.")
     readings = tmp_path / "readings"
     readings.mkdir()
-    library.write_reading(readings, msgspec.structs.replace(GLACIER, findings=[good, borrowed]))
+    write_reading(readings, msgspec.structs.replace(GLACIER, findings=[good, borrowed]))
     paper = glacier_paper()
     (tmp_path / f"{paper.id}.txt").write_text(f"{good.quote} {borrowed.quote}")
 
     asked: list[int] = []
 
-    def judge(_paper: Paper, _text: str, findings: Sequence[Finding], _model: str) -> list[Verdict]:
+    def judge(_paper: Paper, _text: str, findings: Sequence[Finding]) -> list[Verdict]:
         asked.append(len(findings))
         return [
             Verdict(
@@ -209,7 +247,7 @@ def test_judging_again_keeps_what_passes_and_its_quote(
     for _ in range(2):
         library.judge_readings([paper], tmp_path, readings, before="2026-12-26")
 
-    (judged,) = library.load_readings(readings)
+    (judged,) = load_readings(readings)
     assert judged.findings == [msgspec.structs.replace(good, interest=3)]
     assert asked == [2]
 
@@ -221,7 +259,7 @@ def test_checking_corrects_an_explanation_once_and_adds_no_unproven_number(
     second = msgspec.structs.replace(first, message=f"{first.message} Otra vez.")
     readings = tmp_path / "readings"
     readings.mkdir()
-    library.write_reading(readings, msgspec.structs.replace(GLACIER, findings=[first, second]))
+    write_reading(readings, msgspec.structs.replace(GLACIER, findings=[first, second]))
     paper = glacier_paper()
     (tmp_path / f"{paper.id}.txt").write_text(first.quote)
 
@@ -232,7 +270,7 @@ def test_checking_corrects_an_explanation_once_and_adds_no_unproven_number(
     }
     asked: list[str] = []
 
-    def check(_paper: Paper, _text: str, finding: CheckedFinding, _model: str) -> Correction:
+    def check(_paper: Paper, _text: str, finding: CheckedFinding) -> Correction:
         asked.append(finding.message)
         return Correction(
             errors=["El estudio no lo dice."], explanation=corrections[finding.message]
@@ -243,7 +281,7 @@ def test_checking_corrects_an_explanation_once_and_adds_no_unproven_number(
     for _ in range(2):
         library.check_readings([paper], tmp_path, readings)
 
-    (checked,) = library.load_readings(readings)
+    (checked,) = load_readings(readings)
     assert checked.findings == [msgspec.structs.replace(first, explanation=supported), second]
     assert asked == [first.message, second.message]
 
@@ -255,7 +293,7 @@ def test_describing_asks_again_for_a_miscopied_method_and_drops_unproven_advice(
     bare = msgspec.structs.replace(GLACIER, method=None, recommendations=[], describer=None)
     readings = tmp_path / "readings"
     readings.mkdir()
-    library.write_reading(readings, bare)
+    write_reading(readings, bare)
     paper = glacier_paper()
     advice = GLACIER.recommendations[0]
     (tmp_path / f"{paper.id}.txt").write_text(f"{GLACIER.method.quote}\n{advice.quote}")
@@ -275,7 +313,7 @@ def test_describing_asks_again_for_a_miscopied_method_and_drops_unproven_advice(
     for _ in range(2):
         library.describe_readings([paper], tmp_path, readings)
 
-    (described,) = library.load_readings(readings)
+    (described,) = load_readings(readings)
     assert described.method == GLACIER.method
     assert described.recommendations == [advice]
     assert answers == []
@@ -286,7 +324,7 @@ def test_a_label_two_answers_agree_on_reaches_its_study_and_one_out_of_order_mar
 ) -> None:
     plain = msgspec.structs.replace(POTATO.findings[0], responses=[])
     for each in (GLACIER, msgspec.structs.replace(POTATO, findings=[plain, plain])):
-        library.write_reading(tmp_path, each)
+        write_reading(tmp_path, each)
 
     first: list[dict[str, object]] = [
         {"number": 1, "responses": []},
@@ -302,15 +340,15 @@ def test_a_label_two_answers_agree_on_reaches_its_study_and_one_out_of_order_mar
     def ask(*asked: Any) -> object:
         return msgspec.convert({"labels": answers.pop(0)}, asked[-1])
 
-    monkeypatch.setattr("clima_peru.reading.label.ask", ask)
+    monkeypatch.setattr("clima_peru.reading.codex.ask", ask)
 
     library.label_readings(tmp_path)
-    assert [each.labeller for each in library.load_readings(tmp_path)] == [None, None]
+    assert [each.labeller for each in load_readings(tmp_path)] == [None, None]
 
     # The last run finds every reading labelled and asks nothing.
     for _ in range(2):
         library.label_readings(tmp_path)
     responses = [
-        [each.responses for each in reading.findings] for reading in library.load_readings(tmp_path)
+        [each.responses for each in reading.findings] for reading in load_readings(tmp_path)
     ]
     assert responses == [[[]], [[], ["mitigacion"]]]

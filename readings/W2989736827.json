@@ -43,76 +43,74 @@
     "open_url": "https://www.nature.com/articles/s41598-019-54386-6.pdf"
   },
   "source": "full",
-  "reader": "gpt-5.6-luna",
+  "reader": "gpt-6.1-terra",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "findings": [
     {
-      "message": "Los bosques del Perú almacenan unos 7 mil millones de toneladas de carbono sobre el suelo, con más concentración en la Amazonía.",
-      "explanation": "El equipo calculó el carbono de los bosques de todo el país con imágenes satelitales y mediciones aéreas. La cifra sirve como línea base para vigilar pérdidas y recuperación forestal.",
-      "quote": "The total aboveground carbon stock estimated for Peru is 6.928 Pg with a country-scale uncertainty <1%, a value similar to the one obtained by Asner et al.8 for Peru, of 6.922 Pg.",
+      "message": "Loreto almacena más de la mitad del carbono de la vegetación sobre el suelo del Perú.",
+      "explanation": "Los autores estimaron el carbono de la vegetación con imágenes satelitales y mediciones desde aviones. Esta concentración hace de Loreto un lugar clave para conservar las reservas de carbono del país.",
+      "quote": "Three legal jurisdictions in Peru store more than 78% (5.424 Pg) of country’s total aboveground carbon stocks, with Loreto sheltering 3.613 Pg (52.1%), Ucayali 0.99 Pg (14.2%), and Madre de Dios with 0.82 Pg (11.8%) (Fig. 3).",
       "figure": {
-        "value": "7 mil millones de toneladas",
-        "meaning": "Carbono almacenado sobre el suelo"
+        "value": "52,1 %",
+        "meaning": "Parte del carbono nacional almacenada en Loreto"
       },
       "kind": "observado",
       "zones": [
         "selva-baja"
       ],
-      "regions": [],
-      "topics": [
-        "bosques",
-        "energia"
+      "regions": [
+        "loreto"
       ],
-      "place": "Perú",
-      "period": "2017",
+      "topics": [
+        "bosques"
+      ],
+      "place": "Loreto",
+      "period": null,
       "interest": 4,
       "responses": [
         "mitigacion"
       ]
     },
     {
-      "message": "Las áreas protegidas y sus zonas de amortiguamiento contienen menos de la mitad del carbono sobre el suelo del Perú.",
-      "explanation": "El cálculo ubicó 2,9 mil millones de toneladas de carbono dentro de cinco tipos de áreas protegidas y sus zonas de amortiguamiento. El resto queda fuera de esas áreas y zonas.",
-      "quote": "From the total aboveground carbon stock of 6.928 Pg C estimated for Peru, 2.90 Pg C were found in five types of protected areas, private and regional conservation areas, national protected areas, reserved areas, and buffer zones (Fig. 4, Table 1).",
-      "figure": {
-        "value": "2,9 mil millones de toneladas",
-        "meaning": "Carbono dentro de áreas protegidas"
-      },
+      "message": "Cerca de Iquitos, la expansión del cacao afectó bosques que almacenaban mucho carbono.",
+      "explanation": "Los autores compararon estimaciones de carbono de la vegetación para dos momentos. El cambio de uso del suelo puede liberar parte del carbono almacenado en los árboles.",
+      "quote": "Human-dominated sources of carbon emissions were represented by deforestation along the Iquitos-Nauta road in Loreto (e,f), aggressive cocoa plantation expansion disturbing a high biomass forest near Iquitos (g,h), deforestation, forest degradation and two new large areas of oil palm plantation near the city of Pucallpa, Ucayali (i,j), and expansion of gold mining activities between Boca Colorado and Puerto Maldonado, in Madre de Dios (k,l).",
+      "figure": null,
       "kind": "observado",
       "zones": [
         "selva-baja"
       ],
-      "regions": [],
+      "regions": [
+        "loreto"
+      ],
       "topics": [
         "bosques",
-        "sociedad"
+        "agricultura"
       ],
-      "place": "Perú",
-      "period": "2017",
-      "interest": 4,
+      "place": "cerca de Iquitos",
+      "period": "2012–2017",
+      "interest": 3,
       "responses": [
         "mitigacion"
       ]
     },
     {
-      "message": "Entre 2012 y 2017, el Perú perdió unos 0,1 mil millones de toneladas de carbono sobre el suelo, aunque también hubo ganancias.",
-      "explanation": "El equipo comparó mapas de carbono de 2012 y 2017 y separó los cambios mayores que su margen de error. La estimación identifica pérdidas y ganancias en el país, aunque no permite atribuir cada cambio a una causa concreta.",
-      "quote": "Using this value as a threshold, our present map of carbon changes estimated 0.08 Pg C as a carbon sink and 0.096 Pg C as carbon emissions between 2012 and 2017, while 0.02 Pg C fall between −41.81 and 41.84 Mg C ha−1 (Fig. 6).",
-      "figure": {
-        "value": "0,1 mil millones de toneladas",
-        "meaning": "Carbono emitido entre 2012 y 2017"
-      },
+      "message": "En Madre de Dios, la expansión de la minería de oro afectó reservas de carbono de los bosques.",
+      "explanation": "La comparación de mapas permitió identificar cambios entre Boca Colorado y Puerto Maldonado. La pérdida de vegetación en estas zonas contribuye a las emisiones de carbono.",
+      "quote": "Human-dominated sources of carbon emissions were represented by deforestation along the Iquitos-Nauta road in Loreto (e,f), aggressive cocoa plantation expansion disturbing a high biomass forest near Iquitos (g,h), deforestation, forest degradation and two new large areas of oil palm plantation near the city of Pucallpa, Ucayali (i,j), and expansion of gold mining activities between Boca Colorado and Puerto Maldonado, in Madre de Dios (k,l).",
+      "figure": null,
       "kind": "observado",
       "zones": [
         "selva-baja"
       ],
-      "regions": [],
-      "topics": [
-        "bosques",
-        "residuos"
+      "regions": [
+        "madre-de-dios"
       ],
-      "place": "Perú",
+      "topics": [
+        "bosques"
+      ],
+      "place": "entre Boca Colorado y Puerto Maldonado",
       "period": "2012–2017",
       "interest": 3,
       "responses": [
@@ -120,18 +118,32 @@
       ]
     }
   ],
-  "limits": "Los autores advierten que los dos mapas fueron elaborados de manera independiente y que no se deben interpretar como valores absolutos de emisiones. La comparación deja 0,02 Pg C dentro del margen de incertidumbre.",
+  "limits": "Los autores advierten que los dos mapas de carbono se elaboraron por separado, por lo que las cantidades exactas de emisiones deben tomarse con cautela. En gran parte del país, las diferencias entre mapas fueron demasiado inciertas para atribuirlas a cambios reales.",
   "checker": "gpt-6.1-terra",
   "method": {
-    "text": "Calcularon el carbono sobre el suelo en todo el Perú con mediciones aéreas de 2011 a 2013 e imágenes satelitales de 2017.",
-    "quote": "We are also aware of the temporal differences between the datasets used, with LiDAR from 2011–2013 and Dove images from 2017."
+    "text": "Compararon estimaciones del carbono de la vegetación en el Perú entre 2012 y 2017 para calcular las emisiones y las reservas de carbono.",
+    "quote": "We compared our ACD estimates with results from Asner et al.8 and developed a map of carbon stocks and emissions between 2012 and 2017 at 1-ha resolution."
   },
   "recommendations": [
     {
-      "text": "Limitar las emisiones de carbono y convertir más zonas alteradas en lugares que absorban carbono.",
+      "text": "Limitar las emisiones de carbono y recuperar zonas alteradas para que absorban carbono en el Perú.",
       "quote": "To achieve a net neutral carbon balance, we need not only to limit gross emissions of carbon, but also to transform more disturbed areas into carbon sinks."
+    },
+    {
+      "text": "Investigar cómo extraer datos más fiables de las imágenes de satélite para estimar la altura de los árboles.",
+      "quote": "Using more robust features extracted from Dove mosaic for TCH estimation will be one path for further investigations."
     }
   ],
   "describer": "gpt-6.1-terra",
-  "labeller": "gpt-6.1-terra"
+  "labeller": "gpt-6.1-terra",
+  "text": "43af92302398020a",
+  "rules": {
+    "read": "b15a72045298",
+    "judge": "494745fd2cd7",
+    "explain": "2bba363c363f",
+    "check": "dba4f1819a5a",
+    "describe": "4e3ece4262f1",
+    "label": "7590d6b94c4b"
+  },
+  "changes": []
 }

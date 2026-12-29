@@ -18,6 +18,7 @@ import numpy as np
 
 from numpy.typing import NDArray
 
+from clima_peru.files import write_whole
 from clima_peru.finding_record import FindingRecord
 
 
@@ -111,7 +112,7 @@ def _write(file: Path, vectors: Mapping[str, Vectors]) -> None:
     """One line for each vector, in the order of the keys, so git stores only what changed."""
     lines = (f"{key} {base64.b64encode(vectors[key]).decode()}\n" for key in sorted(vectors))
     file.parent.mkdir(parents=True, exist_ok=True)
-    file.write_text("".join(lines))
+    write_whole(file, "".join(lines).encode())
 
 
 def _embed(prompts: Sequence[str], profile: str | None) -> list[Vectors]:

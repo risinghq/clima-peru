@@ -4,12 +4,9 @@ from collections.abc import Sequence
 
 import msgspec
 
-from clima_peru.reading.codex import ModelError, ask
+from clima_peru.reading import instructions
+from clima_peru.reading.codex import MODEL, ModelError, Step
 from clima_peru.reading.finding import CheckedFinding, Response
-from clima_peru.reading.instructions import LABEL
-
-
-EFFORT = "medium"
 
 
 class _Label(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
@@ -21,12 +18,15 @@ class _Answer(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     labels: list[_Label]
 
 
-def label(findings: Sequence[CheckedFinding], model: str) -> list[CheckedFinding]:
+LABEL = Step(MODEL, "medium", instructions.LABEL, _Answer)
+
+
+def label(findings: Sequence[CheckedFinding]) -> list[CheckedFinding]:
     """The same findings, each with the responses that two answers agree it informs."""
-    first = _responses(findings, model)
+    first = _responses(findings)
     marked = [number for number, responses in enumerate(first) if responses]
     # A mark in a long list at times lands on the wrong finding. The shorter list shows it.
-    second = _responses([findings[number] for number in marked], model) if marked else []
+    second = _responses([findings[number] for number in marked]) if marked else []
 
     agreed = {number: first[number] & again for number, again in zip(marked, second, strict=True)}
     return [
@@ -35,12 +35,12 @@ def label(findings: Sequence[CheckedFinding], model: str) -> list[CheckedFinding
     ]
 
 
-def _responses(findings: Sequence[CheckedFinding], model: str) -> list[set[Response]]:
+def _responses(findings: Sequence[CheckedFinding]) -> list[set[Response]]:
     listed = "\n".join(
         f"{number}. {each.message} {each.explanation}"
         for number, each in enumerate(findings, start=1)
     )
-    labels = ask(model, EFFORT, LABEL, listed, _Answer).labels
+    labels = LABEL.ask(listed).labels
 
     if [each.number for each in labels] != list(range(1, len(findings) + 1)):
         message = f"{len(labels)} labels for {len(findings)} findings, or out of order"

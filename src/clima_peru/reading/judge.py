@@ -6,13 +6,10 @@ from typing import Annotated, Literal
 import msgspec
 
 from clima_peru.paper import Paper
-from clima_peru.reading.codex import ask
+from clima_peru.reading import instructions
+from clima_peru.reading.codex import MODEL, Step
 from clima_peru.reading.excerpts import passage_of
 from clima_peru.reading.finding import CheckedFinding, Finding, Interest
-from clima_peru.reading.instructions import JUDGE
-
-
-EFFORT = "low"
 
 
 class Verdict(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
@@ -30,7 +27,10 @@ class _Verdicts(msgspec.Struct, forbid_unknown_fields=True):
     verdicts: list[Verdict]
 
 
-def judge(paper: Paper, text: str, findings: Sequence[Finding], model: str) -> list[Verdict]:
+JUDGE = Step(MODEL, "low", instructions.JUDGE, _Verdicts)
+
+
+def judge(paper: Paper, text: str, findings: Sequence[Finding]) -> list[Verdict]:
     """One verdict for each finding, in the same order."""
     blocks = [
         f"## Hallazgo {number}\nmessage: {each.message}\nexplanation: {each.explanation}\n"
@@ -39,7 +39,7 @@ def judge(paper: Paper, text: str, findings: Sequence[Finding], model: str) -> l
         for number, each in enumerate(findings, start=1)
     ]
     question = f"Título: {paper.title}\nAño: {paper.year}\n\n" + "\n\n".join(blocks)
-    return ask(model, EFFORT, JUDGE, question, _Verdicts).verdicts
+    return JUDGE.ask(question).verdicts
 
 
 def apply(verdict: Verdict, finding: Finding) -> CheckedFinding:

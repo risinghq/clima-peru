@@ -50,6 +50,14 @@ class Passage(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     quote: str
 
 
+class Change(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+    """What a check did to something a model wrote: dropped it, corrected it or left it."""
+
+    # The message or the passage, as it was before.
+    wrote: str
+    outcome: str
+
+
 class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     study: Study
     source: Source
@@ -66,3 +74,8 @@ class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     describer: str | None = None
     # The model that chose the responses of the findings, or None until one does.
     labeller: str | None = None
+    # The fingerprint of the text that holds every quote here, or None when none was recorded.
+    text: str | None = None
+    # The rules each step ran with. A reading from before they were recorded lacks them.
+    rules: dict[str, str] = {}
+    changes: list[Change] = []

@@ -1,4 +1,5 @@
-// Reads what an address asks for. A value the API cannot use is refused, never guessed.
+// Reads what an address asks for. A malformed value is refused. An unknown topic, region or other
+// filter is let through, and matches no finding.
 
 import type { ExportFormat, Sort } from "../src/search/query.ts";
 import { LONGEST_NAME, LONGEST_QUESTION } from "../src/search/query.ts";
