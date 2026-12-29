@@ -7,7 +7,7 @@ import { Failure } from "../layout/failure.tsx";
 import { useHashScroll } from "../layout/hash-scroll.ts";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
 import { QuestionList } from "../questions/question-list.tsx";
 import { ThemePicture } from "../questions/theme-picture.tsx";
 import { THEMES } from "../questions/themes.ts";
@@ -33,7 +33,10 @@ function Themes(props: { questions: QuestionLink[] }) {
 }
 
 export function QuestionsPage() {
-  usePageTitle(() => "Preguntas");
+  usePageHead(() => ({
+    title: "Preguntas",
+    description: "Lo que la gente pregunta sobre el clima del Perú, respondido con estudios.",
+  }));
   useView(() => PLACES.costa);
   const overview = createMemo(() => readOverview());
 

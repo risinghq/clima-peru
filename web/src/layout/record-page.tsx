@@ -1,9 +1,11 @@
 import "./record-page.css";
 import { LinkButton } from "@risinghq/ui/solid/button";
 import { Skeleton } from "@risinghq/ui/solid/elements";
+import { httpStatus } from "@solidjs/web";
 import { Errored, Loading, Show, type Element, type ParentProps } from "solid-js";
 
-import { NotFound } from "../api.ts";
+import { isNotFound } from "../api.ts";
+import { usePageHead } from "../page-head.ts";
 import { useView } from "../section/camera.ts";
 import { PLACES } from "../section/places.ts";
 import { Failure } from "./failure.tsx";
@@ -12,6 +14,8 @@ import { Sheet } from "./sheet.tsx";
 
 /** The sheet of an address that leads nowhere. */
 export function Nowhere(props: { reason: string }) {
+  httpStatus(404);
+  usePageHead(() => ({ title: "Página no encontrada" }));
   useView(() => PLACES["selva-baja"]);
 
   return (
@@ -27,7 +31,7 @@ export function Nowhere(props: { reason: string }) {
 function Unavailable(props: { error: unknown; onRetry: () => void }) {
   return (
     <Show
-      when={props.error instanceof NotFound}
+      when={isNotFound(props.error)}
       fallback={
         <div class="page nowhere">
           <Failure onRetry={props.onRetry} />
@@ -55,7 +59,7 @@ export function RecordPage(props: RecordPageProps) {
       <PageHero>
         <Errored
           fallback={(error) => (
-            <PageTitle text={error() instanceof NotFound ? props.missing : "Algo falló"} />
+            <PageTitle text={isNotFound(error()) ? props.missing : "Algo falló"} />
           )}
         >
           <Loading>{props.title}</Loading>

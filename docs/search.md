@@ -6,9 +6,10 @@ A search ranks findings by meaning and by words. It runs in the Worker, in
 ## Score
 
 The model `embeddinggemma-2` on Workers AI turns each finding and the question
-into vectors of 512 numbers. A finding's vector covers its message and its
-explanation. The model places Spanish and English in the same space, so a
-question in English finds them too.
+into vectors of 512 numbers. Its name, its size and the words before each text
+are in [`model.json`](../vectors/model.json), which both sides read. A finding's
+vector covers its message and its explanation. The model places Spanish and
+English in the same space, so a question in English finds them too.
 
 The score of a finding adds three things:
 

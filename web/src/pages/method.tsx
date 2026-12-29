@@ -5,7 +5,7 @@ import { readOverview, type Overview } from "../api.ts";
 import { count, findings, studies } from "../format.ts";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
 import { CheckedExample } from "../paper/checked-example.tsx";
 import { useView } from "../section/camera.ts";
 import { PLACES } from "../section/places.ts";
@@ -85,7 +85,10 @@ function Notes() {
 }
 
 export function MethodPage() {
-  usePageTitle(() => "Cómo se hizo");
+  usePageHead(() => ({
+    title: "Cómo se hizo",
+    description: "Cómo se leen los estudios sobre el clima del Perú y cómo revisar cada cita.",
+  }));
   useView(() => PLACES.nieve);
   const overview = createMemo(() => readOverview());
 

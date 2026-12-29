@@ -3,12 +3,14 @@
 Use the pinned tools from `mise.toml`. Run `mise run check` before handing off
 changes. Text on the site is plain Spanish. Code and documentation are English.
 
-Three things live in two places and must agree:
+Two things live in two places and must agree:
 
 - The slugs in `src/clima_peru/labels.py` with the names in `web/src/labels.ts`.
 - The files that `src/clima_peru/site_data.py` writes with the types in
   `web/worker/data.ts`.
-- The site paths in `web/worker/pages.ts` with the routes in `web/src/app.tsx`.
+
+A page runs in the Worker first, so a component reads `window` and `document`
+only in the apply step of an effect or in an event.
 
 When a rule for choosing studies or checking findings changes, change
 `web/src/pages/method.tsx` too, because it explains the rules to visitors. When

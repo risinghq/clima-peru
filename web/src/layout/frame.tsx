@@ -1,7 +1,7 @@
 import "./frame.css";
 import { Site, SiteHeader, SkipLink } from "@risinghq/ui/solid/shell";
 import { useLocation } from "@solidjs/router";
-import { For, Loading, type ParentProps } from "solid-js";
+import { createMemo, For, Loading, type ParentProps } from "solid-js";
 
 import { Sky } from "../section/sky.tsx";
 import { Brand } from "./brand.tsx";
@@ -37,6 +37,8 @@ function PageLinks() {
  */
 export function Frame(props: ParentProps) {
   const location = useLocation();
+  // The header reads its links more than once, and each read would build them again.
+  const links = createMemo(() => (location.pathname === "/" ? undefined : <PageLinks />));
   usePageChange();
 
   return (
@@ -49,7 +51,7 @@ export function Frame(props: ParentProps) {
           data-ground="sky"
           position="static"
           logo={<Brand />}
-          links={location.pathname === "/" ? undefined : <PageLinks />}
+          links={links()}
         />
         <main id="main">
           {/* The sky and the header do not wait for the code of the first page. */}

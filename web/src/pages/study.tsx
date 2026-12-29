@@ -15,15 +15,16 @@ import { Figure } from "../findings/figure.tsx";
 import { FindingRow } from "../findings/finding-row.tsx";
 import { datedContextOf, figureNotSaid } from "../findings/not-said.ts";
 import { Quote } from "../findings/quote.tsx";
-import { longDate, shorten, shortList, SHOWN_NAMES } from "../format.ts";
+import { doiHref, longDate, shorten, shortList, SHOWN_NAMES } from "../format.ts";
 import { STUDY_KINDS } from "../labels.ts";
 import { useHashScroll } from "../layout/hash-scroll.ts";
 import { PageTitle } from "../layout/page-hero.tsx";
 import { RecordPage } from "../layout/record-page.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
 import { findingsHref } from "../search/query.ts";
 import { useView } from "../section/camera.ts";
 import { placeOfZone, PLACES } from "../section/places.ts";
+import { SITE } from "../site.ts";
 import { labelsOf, StudyReference } from "./study-reference.tsx";
 
 const authorNames = (detail: StudyDetail) =>
@@ -54,7 +55,10 @@ const TITLE_ROOM = 200;
 /** The study's own title, over the first zone it speaks of. */
 function Titled(props: { detail: StudyDetail }) {
   const zone = () => labelsOf(props.detail, "zones")[0] ?? "";
-  usePageTitle(() => props.detail.study.title);
+  usePageHead(() => ({
+    title: props.detail.study.title,
+    description: props.detail.findings[0]?.finding.message,
+  }));
   useView(() => placeOfZone(zone()) ?? PLACES.puna);
 
   return <PageTitle text={shorten(props.detail.study.title, TITLE_ROOM)} isPaper />;
@@ -110,8 +114,8 @@ function Finding(props: { each: StudyDetail["findings"][number]; detail: StudyDe
       finding().message,
       `«${finding().quote}»`,
       `${authorNames(props.detail)} (${props.detail.study.year}). ${props.detail.study.title}.`,
-      props.detail.study.doi ?? props.detail.study.url,
-      `${location.origin}/estudios/${props.detail.study.id}#${props.each.id}`,
+      props.detail.study.doi ? doiHref(props.detail.study.doi) : props.detail.study.url,
+      `${SITE}/estudios/${props.detail.study.id}#${props.each.id}`,
     ].join("\n");
 
   return (

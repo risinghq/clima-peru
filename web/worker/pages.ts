@@ -1,143 +1,82 @@
-// The site's pages. All of them are one shell, and this gives each its own title and asks for
-// its code and its data at once, before the shell's script runs.
+// Answers with a page of the site: the shell that Vite built, filled with what the site's own
+// code wrote for the address.
 
-import { apiSearch, parseQuery } from "../src/search/query.ts";
-import { readManifest, readQuestion, readShell, readStudy } from "./data.ts";
-import { filesOf, fontsOf, type Manifest } from "./page-files.ts";
+import { type WrittenPage, writePage } from "../src/entry-server.tsx";
+import { answerApi } from "./api.ts";
+import { readManifest, readShell } from "./data.ts";
+import { fontsOf, type Manifest } from "./page-files.ts";
 
-type Page = {
-  /** The file of the page's component, which Vite builds apart. */
-  component: string;
-  /** The API addresses the page reads first. */
-  data: string[];
-  /** The shell's own words stand when a page has none. */
-  title?: string;
-  description?: string;
-};
+// The browser asks each time, so a deploy shows at once. Cloudflare answers from its own copy,
+// which it drops with each deploy.
+const KEPT_AT_THE_EDGE = { "Cloudflare-CDN-Cache-Control": "public, max-age=86400" };
 
-const FIXED: Record<string, Page> = {
-  // The map under the first screen reads /api/evidence, which would hold back the title here.
-  "/": { component: "home", data: ["/api/overview"] },
-  "/preguntas": {
-    component: "questions",
-    data: ["/api/overview"],
-    title: "Preguntas",
-    description: "Lo que la gente pregunta sobre el clima del Perú, respondido con estudios.",
-  },
-  "/vacios": {
-    component: "gaps",
-    data: ["/api/evidence"],
-    title: "Lo que falta investigar",
-    description: "Qué temas y qué regiones del Perú tienen menos estudios sobre el clima.",
-  },
-  "/datos": {
-    component: "data",
-    data: ["/api/overview"],
-    title: "Datos abiertos",
-    description: "Descarga los hallazgos sobre el clima del Perú en CSV, BibTeX o RIS.",
-  },
-  "/metodo": {
-    component: "method",
-    data: ["/api/overview"],
-    title: "Cómo se hizo",
-    description: "Cómo se leen los estudios sobre el clima del Perú y cómo revisar cada cita.",
-  },
-};
+export async function answerPage(request: Request, env: Env): Promise<Response> {
+  const [shell, manifest] = await Promise.all([readShell(env.ASSETS), readManifest(env.ASSETS)]);
 
-export async function answerPage(url: URL, env: Env): Promise<Response> {
-  const [page, shell, manifest] = await Promise.all([
-    pageAt(url, env),
-    readShell(env.ASSETS),
-    readManifest(env.ASSETS),
-  ]);
-
-  const head = page ? linksOf(page, manifest) : "";
-  const rewriter = new HTMLRewriter().on("head", {
-    element: (element) => void element.append(head, { html: true }),
-  });
-  if (page?.title) name(rewriter, page.title, page.description);
+  const start = Date.now();
+  const page = await write(request, env, manifest);
+  const status = page?.status ?? 500;
+  const canKeep = status === 200 && page?.isWhole;
 
   const answer = new Response(shell.body, {
-    status: page ? 200 : 404,
-    headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache" },
+    status,
+    headers: {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "no-cache",
+      "Server-Timing": `write;dur=${Date.now() - start}`,
+      ...(canKeep && KEPT_AT_THE_EDGE),
+    },
   });
-  return rewriter.transform(answer);
+  return page ? fill(answer, page, manifest) : answer;
 }
 
-/** The page at an address, or null when the site has none there. */
-async function pageAt(url: URL, env: Env): Promise<Page | null> {
-  const path = url.pathname.replace(/(?<=.)\/$/, "");
-  if (Object.hasOwn(FIXED, path)) return FIXED[path]!;
+/** The page's words, or null when its code failed. The browser then tries on its own. */
+async function write(request: Request, env: Env, manifest: Manifest) {
+  /** False when the page holds an answer that a second try could better. */
+  let isWhole = true;
+  const readApi = async (address: string) => {
+    const answer = await answerApi(new URL(address, request.url), env);
+    if (answer.headers.get("Cache-Control") === "no-store") isWhole = false;
+    return answer;
+  };
 
-  if (path === "/hallazgos") {
-    const query = parseQuery(Object.fromEntries(url.searchParams));
-    return {
-      component: "findings",
-      data: [`/api/findings?${apiSearch(query)}`],
-      title: query.text || "Hallazgos",
-      description: "Lo que encontró cada estudio sobre el clima del Perú, con su cita.",
-    };
+  try {
+    return { ...(await writePage(request, manifest, readApi)), isWhole };
+  } catch (error) {
+    console.error("The page was not written.", error);
+    return null;
   }
-
-  const [, collection, id] = path.match(/^\/(preguntas|estudios)\/([\w-]+)$/) ?? [];
-  if (collection === "preguntas") return questionPage(id!, env);
-  if (collection === "estudios") return studyPage(id!, env);
-  return null;
 }
 
-async function questionPage(slug: string, env: Env): Promise<Page | null> {
-  const detail = await readQuestion(env.ASSETS, slug);
-  if (!detail) return null;
-
-  return {
-    component: "question",
-    data: [`/api/questions/${slug}`],
-    title: detail.answer.question,
-    description: detail.answer.short.text,
-  };
-}
-
-async function studyPage(id: string, env: Env): Promise<Page | null> {
-  const file = await readStudy(env.ASSETS, id);
-  if (!file) return null;
-
-  const { study, findings } = file.detail;
-  return {
-    component: "study",
-    data: [`/api/studies/${id}`],
-    title: study.title,
-    description: findings[0]?.finding.message,
-  };
-}
-
-function name(rewriter: HTMLRewriter, title: string, description?: string) {
+function fill(shell: Response, page: WrittenPage, manifest: Manifest): Response {
   const content = (text: string) => ({
     element: (element: Element) => void element.setAttribute("content", text),
   });
 
-  rewriter
-    .on("title", { element: (element) => void element.setInnerContent(`${title} | rising.sh`) })
-    .on('meta[property="og:title"]', content(title));
-  if (description) {
+  const rewriter = new HTMLRewriter()
+    .on("head", {
+      element: (head) => void head.append(fontLinks(manifest) + page.head, { html: true }),
+    })
+    // The words are in the page already, so its styles and fonts come before its code.
+    .on('script[type="module"], link[rel="modulepreload"]', {
+      element: (code) => void code.setAttribute("fetchpriority", "low"),
+    })
+    .on("#app", { element: (app) => void app.setInnerContent(page.body, { html: true }) });
+
+  if (page.title) {
     rewriter
-      .on('meta[name="description"]', content(description))
-      .on('meta[property="og:description"]', content(description));
+      .on("title", { element: (title) => void title.setInnerContent(`${page.title} | rising.sh`) })
+      .on('meta[property="og:title"]', content(page.title));
   }
+  if (page.description) {
+    rewriter
+      .on('meta[name="description"]', content(page.description))
+      .on('meta[property="og:description"]', content(page.description));
+  }
+  return rewriter.transform(shell);
 }
 
-/** What makes the browser ask for the page's files now, not when the script gets to them. */
-function linksOf(page: Page, manifest: Manifest): string {
-  const { scripts, styles } = filesOf(`src/pages/${page.component}.tsx`, manifest);
-  const escape = (address: string) => address.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
-
-  return [
-    ...fontsOf(manifest).map(
-      (file) => `<link rel="preload" as="font" type="font/woff2" crossorigin href="/${file}">`,
-    ),
-    ...styles.map((file) => `<link rel="stylesheet" crossorigin href="/${file}">`),
-    ...scripts.map((file) => `<link rel="modulepreload" crossorigin href="/${file}">`),
-    ...page.data.map(
-      (address) => `<link rel="preload" as="fetch" crossorigin href="${escape(address)}">`,
-    ),
-  ].join("");
-}
+const fontLinks = (manifest: Manifest) =>
+  fontsOf(manifest)
+    .map((file) => `<link rel="preload" as="font" type="font/woff2" crossorigin href="/${file}">`)
+    .join("");

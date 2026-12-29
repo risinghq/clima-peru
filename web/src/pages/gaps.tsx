@@ -10,7 +10,7 @@ import { REGIONS, TOPICS } from "../labels.ts";
 import { Failure } from "../layout/failure.tsx";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
 import { useView } from "../section/camera.ts";
 import { PLACES } from "../section/places.ts";
 
@@ -45,7 +45,10 @@ function Gaps(props: { evidence: Evidence }) {
 }
 
 export function GapsPage() {
-  usePageTitle(() => "Lo que falta investigar");
+  usePageHead(() => ({
+    title: "Lo que falta investigar",
+    description: "Qué temas y qué regiones del Perú tienen menos estudios sobre el clima.",
+  }));
   useView(() => PLACES["selva-baja"]);
   const evidence = createMemo(() => readEvidence());
 

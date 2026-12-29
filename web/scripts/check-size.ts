@@ -7,7 +7,7 @@ import { gzipSync } from "node:zlib";
 
 import { build } from "vite";
 
-import { filesOf, type Manifest } from "../worker/page-files.ts";
+import { type Manifest, SHELL } from "../worker/page-files.ts";
 
 /** Kilobytes of code and style, compressed, that a first visit reads before its page is whole. */
 const BUDGET = 160;
@@ -18,17 +18,32 @@ async function kilobytes(file: string): Promise<number> {
   return gzipSync(await readFile(join(folder, file))).length / 1000;
 }
 
+/** The code and styles a page loads: the shell's, its own, and what these import. */
+function filesOf(page: string, manifest: Manifest): Set<string> {
+  const files = new Set<string>();
+
+  const visit = (source: string) => {
+    const chunk = manifest[source];
+    if (!chunk || files.has(chunk.file)) return;
+
+    files.add(chunk.file);
+    for (const style of chunk.css ?? []) files.add(style);
+    for (const imported of chunk.imports ?? []) visit(imported);
+  };
+  visit(SHELL);
+  visit(page);
+
+  return files;
+}
+
 try {
   await build({ logLevel: "warn", build: { outDir: folder, emptyOutDir: true } });
   const manifest: Manifest = JSON.parse(await readFile(join(folder, "manifest.json"), "utf8"));
-  const shell = manifest["index.html"]!;
 
   const pages = Object.keys(manifest).filter((source) => source.startsWith("src/pages/"));
   const sizes = await Promise.all(
     pages.map(async (page) => {
-      const { scripts, styles } = filesOf(page, manifest);
-      const files = [shell.file, ...(shell.css ?? []), ...scripts, ...styles];
-      const parts = await Promise.all(files.map(kilobytes));
+      const parts = await Promise.all([...filesOf(page, manifest)].map(kilobytes));
       return { page, size: parts.reduce((total, part) => total + part, 0) };
     }),
   );

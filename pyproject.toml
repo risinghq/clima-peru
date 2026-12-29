@@ -14,7 +14,13 @@ dependencies = [
 clima = "clima_peru.cli:main"
 
 [dependency-groups]
-dev = ["basedpyright>=1.40.3", "pytest>=9.2.0", "ruff>=0.17.8"]
+dev = [
+    "basedpyright>=1.40.3",
+    "jsonschema>=4.26.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+    "types-jsonschema>=4.26.0.20261224",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.15,<0.15"]

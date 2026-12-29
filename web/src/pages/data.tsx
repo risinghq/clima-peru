@@ -7,7 +7,7 @@ import { DownloadBuilder } from "../download/download-builder.tsx";
 import { findings } from "../format.ts";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
 import { useView } from "../section/camera.ts";
 import { PLACES } from "../section/places.ts";
 
@@ -39,7 +39,10 @@ function Citing() {
 
 /** Where a researcher takes the data: chooses a part, sees it, and downloads or queries it. */
 export function DataPage() {
-  usePageTitle(() => "Datos abiertos");
+  usePageHead(() => ({
+    title: "Datos abiertos",
+    description: "Descarga los hallazgos sobre el clima del Perú en CSV, BibTeX o RIS.",
+  }));
   useView(() => PLACES.valles);
   const overview = createMemo(() => readOverview());
 

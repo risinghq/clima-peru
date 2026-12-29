@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build && vite build --ssr worker/index.ts --outDir build"
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^6.0.0",
@@ -26,6 +26,7 @@
     "eslint-plugin-solid": "^0.20.1",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
+    "svgo": "^4.1.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "wrangler": "^4.177.0"

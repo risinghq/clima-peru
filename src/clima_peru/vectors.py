@@ -13,6 +13,7 @@ from collections.abc import Iterable, Mapping, Sequence
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import msgspec
 import numpy as np
 
 from numpy.typing import NDArray
@@ -20,11 +21,22 @@ from numpy.typing import NDArray
 from clima_peru.finding_record import FindingRecord
 
 
-# The Worker embeds a visitor's question with the same model, at the same size.
-MODEL = "@cf/google/embeddinggemma-2"
-DIMENSIONS = 512
-# A component is stored in one byte as this many times its value. None is above 0.4.
-SCALE = 300
+class Model(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+    """How a text becomes a vector."""
+
+    name: str
+    dimensions: int
+    # A component is stored in one byte as this many times its value. None is above 0.4.
+    scale: int
+    # The model was trained to tell a document from a question by these words.
+    document_prefix: str
+    question_prefix: str
+
+
+# The Worker reads the same file, because a question must become a vector the same way.
+MODEL = msgspec.json.decode(
+    (Path(__file__).parents[2] / "vectors" / "model.json").read_bytes(), type=Model
+)
 LARGEST = 127
 
 BATCH_SIZE = 32
@@ -50,8 +62,7 @@ def embed_findings(records: Sequence[FindingRecord], file: Path, profile: str | 
     texts = {_key(text): text for text in map(text_of, records)}
     missing = [key for key in texts if key not in known]
 
-    # The model was trained to tell a document from a question by these words.
-    prompts = [f"title: none | text: {texts[key]}" for key in missing]
+    prompts = [MODEL.document_prefix + texts[key] for key in missing]
     fresh = dict(zip(missing, _embed(prompts, profile), strict=True))
     _write(file, {key: known[key] if key in known else fresh[key] for key in texts})
     return len(missing)
@@ -69,14 +80,14 @@ def vectors_of(records: Sequence[FindingRecord], file: Path) -> Vectors:
 
 
 def embed_questions(questions: Sequence[str], profile: str | None) -> Vectors:
-    prompts = [f"task: search result | query: {question}" for question in questions]
+    prompts = [MODEL.question_prefix + question for question in questions]
     return np.stack(_embed(prompts, profile))
 
 
 def similarities(vectors: Vectors, others: Vectors) -> NDArray[np.float32]:
     """The cosine of each vector with each of the others."""
     products = vectors.astype(np.float32) @ others.astype(np.float32).T
-    return products / np.float32(SCALE**2)
+    return products / np.float32(MODEL.scale**2)
 
 
 def nearest(near: NDArray[np.float32], limit: int) -> list[int]:
@@ -86,7 +97,7 @@ def nearest(near: NDArray[np.float32], limit: int) -> list[int]:
 
 
 def _key(text: str) -> str:
-    return hashlib.sha256(f"{MODEL}\n{text}".encode()).hexdigest()[:16]
+    return hashlib.sha256(f"{MODEL.name}\n{text}".encode()).hexdigest()[:16]
 
 
 def _read(file: Path) -> dict[str, Vectors]:
@@ -117,11 +128,11 @@ def _embed(prompts: Sequence[str], profile: str | None) -> list[Vectors]:
 def _ask(prompts: Sequence[str], profile: str | None) -> list[list[float]]:
     """One call to Workers AI, with the account the Cloudflare CLI is logged in to."""
     with tempfile.NamedTemporaryFile("w", prefix="clima-embed-", suffix=".json") as body:
-        json.dump({"input": prompts, "dimensions": DIMENSIONS}, body)
+        json.dump({"input": prompts, "dimensions": MODEL.dimensions}, body)
         body.flush()
         account = ("--profile", profile) if profile else ()
         done = subprocess.run(
-            ["cf", *account, "--quiet", "ai", "run", MODEL, "--body", f"@{body.name}"],
+            ["cf", *account, "--quiet", "ai", "run", MODEL.name, "--body", f"@{body.name}"],
             capture_output=True,
             text=True,
             timeout=CALL_SECONDS,
@@ -137,4 +148,4 @@ def _ask(prompts: Sequence[str], profile: str | None) -> list[list[float]]:
 def _in_bytes(vector: Iterable[float]) -> Vectors:
     row = np.array(vector, dtype=np.float32)
     unit = row / np.linalg.norm(row)
-    return np.clip(np.round(unit * SCALE), -LARGEST, LARGEST).astype(np.int8)
+    return np.clip(np.round(unit * MODEL.scale), -LARGEST, LARGEST).astype(np.int8)

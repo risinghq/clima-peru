@@ -1,9 +1,9 @@
 // Ranks findings by their words and by their meaning, then filters and counts them.
 // docs/search.md explains the score.
 
-import type { Facets } from "../src/api.ts";
+import type { Counts, Facets } from "../src/api.ts";
 import type { Facet, Sort } from "../src/search/query.ts";
-import type { Columns, RowsByWord } from "./data.ts";
+import type { Authors, Columns, FacetColumn, RowsOf } from "./data.ts";
 
 export type Filters = Record<Facet, string[]> & {
   /** Words of one author's name, in any order. Each may be only the start of a word. */
@@ -16,7 +16,7 @@ export type Filters = Record<Facet, string[]> & {
 /** What a question brings to a search: its words, and how close each finding is to it. */
 export type Question = {
   words: string[];
-  rowsByWord: RowsByWord;
+  rowsOf: RowsOf;
   /** Null when the model did not answer. The words then decide alone. */
   similarities: Float32Array | null;
 };
@@ -66,7 +66,7 @@ export function tellingWords(question: string): string[] {
 
 /** The cosine of the question with every finding. */
 export function similaritiesOf(
-  question: number[],
+  question: Float32Array,
   vectors: Int8Array,
   scale: number,
 ): Float32Array {
@@ -83,16 +83,18 @@ export function similaritiesOf(
   return similarities;
 }
 
+/** `authors` is only needed when the filters name one. */
 export function search(
   columns: Columns,
+  authors: Authors | null,
   question: Question | null,
   filters: Filters,
   sort: Sort,
 ): Results {
-  const everything = columns.findings.ids.map((_, row) => row);
+  const everything = columns.findings.studies.map((_, row) => row);
   const found = question ? rank(columns, question) : everything;
 
-  const results = filter(columns, found, filters);
+  const results = filter(columns, studiesThatPass(columns, authors, filters), found, filters);
   // Places already go from the most telling finding to the least, and sorting keeps ties in order.
   if (sort === "interest") results.rows.sort((a, b) => a - b);
   if (sort === "newest") {
@@ -103,10 +105,10 @@ export function search(
 }
 
 /** The findings about the question, best first. */
-function rank({ findings }: Columns, { words, rowsByWord, similarities }: Question): number[] {
-  const held = new Uint8Array(findings.ids.length);
+function rank({ findings }: Columns, { words, rowsOf, similarities }: Question): number[] {
+  const held = new Uint8Array(findings.studies.length);
   for (const word of words) {
-    for (const row of rowsWith(word, rowsByWord)) held[row]!++;
+    for (const row of rowsWith(word, rowsOf)) held[row]!++;
   }
 
   const least = similarities ? leastSimilarity(similarities) : Infinity;
@@ -138,48 +140,70 @@ function leastSimilarity(similarities: Float32Array): number {
 }
 
 /** The findings that hold the word, in singular or plural. */
-function rowsWith(word: string, rowsByWord: RowsByWord): Set<number> {
+function rowsWith(word: string, rowsOf: RowsOf): Set<number> {
   const forms = [word, `${word}s`, `${word}es`, word.replace(/s$/, ""), word.replace(/es$/, "")];
-  // A question may name something every object has, such as "constructor".
-  return new Set(
-    forms.flatMap((form) => (Object.hasOwn(rowsByWord, form) ? rowsByWord[form]! : [])),
+  return new Set([...new Set(forms)].flatMap((form) => [...rowsOf(form)]));
+}
+
+/** Whether each study has a year and an author the filters allow. */
+function studiesThatPass({ studies }: Columns, authors: Authors | null, filters: Filters) {
+  const starts = wordsOf(filters.author);
+  return studies.years.map(
+    (year, study) =>
+      year >= (filters.since ?? -Infinity) &&
+      year <= (filters.until ?? Infinity) &&
+      (!starts.length || authors![study]!.some((name) => isNamed(name, starts))),
   );
 }
 
 /** Values of one facet widen the results; different facets narrow them. */
-function filter({ studies, findings }: Columns, found: number[], filters: Filters): Results {
-  const facets = Object.fromEntries(FACETS.map((facet) => [facet, {}])) as Facets;
-  const wanted = FACETS.filter((facet) => filters[facet].length);
+function filter(
+  { findings }: Columns,
+  passes: boolean[],
+  found: number[],
+  filters: Filters,
+): Results {
+  const facets = FACETS.map((name) => {
+    const column = findings.facets[name];
+    return { name, column, wanted: bitsOf(filters[name], column), seen: new Map<number, number>() };
+  });
+  const active = facets.filter(({ name }) => filters[name].length);
   const rows: number[] = [];
 
-  const starts = wordsOf(filters.author);
-  const passes = studies.years.map(
-    (year, study) =>
-      year >= (filters.since ?? -Infinity) &&
-      year <= (filters.until ?? Infinity) &&
-      (!starts.length || studies.authors[study]!.some((name) => isNamed(name, starts))),
-  );
-
-  const count = (facet: Facet, row: number) => {
-    for (const value of findings[facet][row]!) {
-      facets[facet][value] = (facets[facet][value] ?? 0) + 1;
-    }
+  const count = ({ column, seen }: (typeof facets)[number], row: number) => {
+    const bits = column.rows[row]!;
+    seen.set(bits, (seen.get(bits) ?? 0) + 1);
   };
 
   for (const row of found) {
     if (!passes[findings.studies[row]!]) continue;
 
-    const missed = wanted.filter(
-      (facet) => !findings[facet][row]!.some((value) => filters[facet].includes(value)),
-    );
+    const missed = active.filter(({ column, wanted }) => !(column.rows[row]! & wanted));
     if (!missed.length) {
       rows.push(row);
-      for (const facet of FACETS) count(facet, row);
+      for (const facet of facets) count(facet, row);
     }
     // Another value of the one filter it misses would show it.
     if (missed.length === 1) count(missed[0]!, row);
   }
-  return { rows, facets };
+
+  const counts = facets.map(({ name, column, seen }) => [name, countsOf(column.values, seen)]);
+  return { rows, facets: Object.fromEntries(counts) as Facets };
+}
+
+/** One bit for each of the values that the facet has. */
+const bitsOf = (names: string[], { values }: FacetColumn) =>
+  values.reduce((bits, value, place) => (names.includes(value) ? bits | (1 << place) : bits), 0);
+
+/** How many findings have each value, from how many have each set of values. */
+function countsOf(values: string[], seen: Map<number, number>): Counts {
+  const counts: Counts = {};
+  for (const [bits, times] of seen) {
+    values.forEach((value, place) => {
+      if (bits & (1 << place)) counts[value] = (counts[value] ?? 0) + times;
+    });
+  }
+  return counts;
 }
 
 /** Whether every start begins a word of this one name. */

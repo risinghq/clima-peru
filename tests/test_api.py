@@ -8,6 +8,7 @@ from pathlib import Path
 import pytest
 
 from httpx2 import Client
+from jsonschema import Draft202012Validator, validate
 
 from .conftest import DENGUE_ID, GLACIER_ID, POTATO_ID
 
@@ -175,16 +176,57 @@ def test_the_overview_counts_the_collection(client: Client) -> None:
     assert [each["studies"] for each in body["questions"]] == [2]
 
 
-def test_the_api_documents_itself_with_a_pinned_reference(client: Client) -> None:
+# An unpinned script left this page blank when its publisher changed the format.
+def test_the_reference_page_pins_its_script() -> None:
     page = (DOCS / "docs.html").read_text()
-    paths = json.loads((DOCS / "docs" / "openapi.json").read_text())["paths"]
-
-    # An unpinned script left this page blank when its publisher changed the format.
     assert re.search(r'src="https://[^"]+@\d+\.\d+\.\d+"', page)
-    assert all(each["get"]["description"] for each in paths.values())
-    for path in paths:
-        address = path.format(study_id="W1", slug="agua-de-los-glaciares")
-        assert client.get(address).status_code == 200, address
+
+
+def test_every_answer_is_as_the_reference_says(client: Client) -> None:
+    document = json.loads((DOCS / "docs" / "openapi.json").read_text())
+    # A field that the document does not name is as wrong as one that is missing.
+    for schema in document["components"]["schemas"].values():
+        schema["additionalProperties"] = False
+
+    answers = {
+        "/api/findings": {200: "/api/findings", 400: "/api/findings?page=0"},
+        "/api/findings/export": {
+            200: "/api/findings/export?format=ris",
+            400: "/api/findings/export?format=pdf",
+        },
+        "/api/studies/{study_id}": {200: "/api/studies/W1", 404: "/api/studies/W999"},
+        "/api/studies/{study_id}/cite": {
+            200: "/api/studies/W1/cite",
+            400: "/api/studies/W1/cite?format=csv",
+            404: "/api/studies/W999/cite",
+        },
+        "/api/questions/{slug}": {
+            200: "/api/questions/agua-de-los-glaciares",
+            404: "/api/questions/nada",
+        },
+        "/api/overview": {200: "/api/overview"},
+        "/api/evidence": {200: "/api/evidence"},
+    }
+    documented = {
+        path: {int(status) for status in methods["get"]["responses"]}
+        for path, methods in document["paths"].items()
+    }
+    assert documented == {path: set(statuses) for path, statuses in answers.items()}
+
+    for path, statuses in answers.items():
+        for status, address in statuses.items():
+            answer = client.get(address)
+            assert answer.status_code == status, address
+
+            described = document["paths"][path]["get"]["responses"][str(status)]
+            if "$ref" in described:
+                described = document["components"]["responses"][described["$ref"].split("/")[-1]]
+            media_type = answer.headers["content-type"].partition(";")[0]
+            schema = described["content"][media_type]["schema"] | {
+                "components": document["components"]
+            }
+            body = answer.json() if media_type == "application/json" else answer.text
+            validate(body, schema, cls=Draft202012Validator)
 
 
 def test_the_evidence_counts_topics_by_region_and_names_what_is_missing(client: Client) -> None:
@@ -199,7 +241,7 @@ def test_the_evidence_counts_topics_by_region_and_names_what_is_missing(client: 
 
 def test_each_page_has_its_own_name_and_the_site_has_no_others(client: Client) -> None:
     names = {
-        "/": "Qué sabe la ciencia",
+        "/": "Qué sabe la ciencia del clima del Perú",
         "/hallazgos": "Hallazgos",
         "/preguntas": "Preguntas",
         "/preguntas/agua-de-los-glaciares": "¿Qué pasará con el agua?",
@@ -216,17 +258,29 @@ def test_each_page_has_its_own_name_and_the_site_has_no_others(client: Client) -
         assert client.get(address).status_code == 404
 
 
-def test_a_page_asks_at_once_for_the_code_and_the_data_it_needs(client: Client) -> None:
+def test_a_page_comes_with_its_words_and_asks_for_its_own_code(client: Client) -> None:
     study = client.get("/estudios/W1").text
-    search = client.get("/hallazgos?zona=costa,nieve&q=agua").text
+    search = client.get("/hallazgos?zona=costa,nieve").text
 
-    assert re.findall(r'"modulepreload" crossorigin href="([^"]+)"', study) == [
-        "/assets/study.js",
-        "/assets/quote.js",
-    ]
-    assert '<link rel="stylesheet" crossorigin href="/assets/study.css">' in study
-    assert 'as="fetch" crossorigin href="/api/studies/W1"' in study
-    assert "/api/findings?q=agua&amp;zone=costa&amp;zone=nieve&amp;page=1" in search
+    body = study.partition('<div id="app">')[2]
+    assert "Se recomienda medir el espesor del hielo en estudios futuros." in body
+    assert re.search(r'rel="stylesheet" href="/assets/study.css"', study)
+    assert re.search(r'rel="modulepreload" href="/assets/study.js"', study)
+
+    listed = [each in search for each in ("Retroceso glaciar", "dengue in Piura", "Potato yields")]
+    assert listed == [True, True, False]
+
+
+def test_an_answer_is_kept_unless_the_model_was_away(client: Client) -> None:
+    def kept(address: str) -> str | None:
+        return client.get(address).headers.get("cloudflare-cdn-cache-control")
+
+    for address in ("/api/findings?q=papa", "/hallazgos?q=papa", "/api/studies/W1", "/metodo"):
+        assert kept(address) == "public, max-age=86400", address
+
+    # The sample model fails on this word, so the answer lacks what is near in meaning.
+    for address in ("/api/findings?q=Altiplano", "/hallazgos?q=Altiplano", "/api/studies/W999"):
+        assert kept(address) is None, address
 
 
 def test_a_site_page_answers_head_without_a_body(client: Client) -> None:

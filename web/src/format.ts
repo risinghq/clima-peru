@@ -1,4 +1,5 @@
 import type { FindingCard } from "./api.ts";
+import { SITE } from "./site.ts";
 
 /** `1076` as «1 076», grouped as the numbers inside the findings are. */
 export const count = (value: number) => String(value).replace(/\B(?=(\d{3})+$)/g, "\u00a0");
@@ -35,4 +36,7 @@ export const longDate = (day: string) =>
 
 /** A finding ready to paste elsewhere: what it says, who says it and where to check. */
 export const citation = (card: Pick<FindingCard, "authors" | "year" | "title" | "study_id">) =>
-  `${card.authors} (${card.year}). ${card.title}. ${location.origin}/estudios/${card.study_id}`;
+  `${card.authors} (${card.year}). ${card.title}. ${SITE}/estudios/${card.study_id}`;
+
+/** The address of a DOI, which the data holds bare: `10.1/glaciar`. */
+export const doiHref = (doi: string) => `https://doi.org/${doi}`;

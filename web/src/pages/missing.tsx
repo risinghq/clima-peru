@@ -1,11 +1,8 @@
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Nowhere } from "../layout/record-page.tsx";
 import { Sheet } from "../layout/sheet.tsx";
-import { usePageTitle } from "../page-title.ts";
 
 export function MissingPage() {
-  usePageTitle(() => "Página no encontrada");
-
   return (
     <>
       <PageHero>

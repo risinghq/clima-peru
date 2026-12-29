@@ -11,8 +11,12 @@ mise run build
 mise run deploy
 ```
 
-The build calls no model and downloads no study. It writes the site and the data
-of the API from `readings/`, `answers/` and `vectors/`.
+The build calls no model and downloads no study. It writes three things:
+
+- `web/dist`, the code and styles for the browser
+- `web/build`, the Worker, which holds the pages too
+- `web/dist/data`, the data of the API, from `readings/`, `answers/` and
+  `vectors/`
 
 ## Credentials
 

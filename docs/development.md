@@ -62,11 +62,12 @@ so the last zone can stand in the middle of a wide screen.
 
 ## Change the printed page
 
-`/metodo` shows a real page of a study in `web/src/paper/page.webp`, 1600 pixels
-wide. Only use a paper whose licence allows it, and name its authors and licence
-under the picture. `printed-page.tsx` holds where the marked sentence is on the
-page. Measure it again when you change the picture, and change the quote in
-`checked-example.tsx` with it.
+`/metodo` shows a real page of a study: `page-800.avif` and `page-1200.avif` in
+`web/src/paper`, named by their width in pixels. Only use a paper whose licence
+allows it, and name its authors and licence under the picture.
+`printed-page.tsx` holds where the marked sentence is on the page. Measure it
+again when you change the picture, and change the quote in `checked-example.tsx`
+with it.
 
 ## Redraw the map
 

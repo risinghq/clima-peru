@@ -19,6 +19,7 @@ import {
   type ExportFormat,
   type Query,
 } from "../search/query.ts";
+import { SITE } from "../site.ts";
 import { Sample } from "./sample.tsx";
 
 /** The value of a select that leaves its filter open. */
@@ -45,7 +46,7 @@ const FORMAT_OPTIONS = Object.entries(FORMATS).map(([value, { name }]) => ({ val
 
 /** The same part of the data, for a program. */
 function ForPrograms(props: { query: Query }) {
-  const address = () => location.origin + apiHref(props.query);
+  const address = () => SITE + apiHref(props.query);
 
   return (
     <div class="download-program">

@@ -34,6 +34,11 @@ function holdPlaces() {
   };
 }
 
+/** Tells page-change.css which half of the change is on screen. */
+const showStage = (stage: "leave" | "enter") => {
+  document.documentElement.dataset.pageChange = stage;
+};
+
 /**
  * Changes the page: the old words fade, the camera and the edge of the sheet go to their new
  * place, and the new words appear. docs/design.md says why each part moves.
@@ -41,7 +46,6 @@ function holdPlaces() {
 export function usePageChange() {
   const location = useLocation();
   const preload = usePreloadRoute();
-  const root = document.documentElement;
   let pageChanged = () => {};
   let latest = 0;
 
@@ -59,7 +63,7 @@ export function usePageChange() {
   async function goBack() {
     const travel = holdPlaces();
     const change = nextPage();
-    root.dataset.pageChange = "enter";
+    showStage("enter");
     await change;
     await nextFrame();
     travel();
@@ -67,14 +71,14 @@ export function usePageChange() {
 
   async function follow(address: string, hash: string, go: () => void) {
     const press = ++latest;
-    root.dataset.pageChange = "leave";
+    showStage("leave");
     preload(address, { preloadData: true });
     await Promise.all([wait(FADE_OUT), Promise.race([settled(), wait(PATIENCE)])]);
     if (press !== latest) return;
 
     const travel = holdPlaces();
     const change = nextPage();
-    root.dataset.pageChange = "enter";
+    showStage("enter");
     go();
     await change;
     await nextFrame();

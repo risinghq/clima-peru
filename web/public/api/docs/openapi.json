@@ -234,8 +234,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Request fulfilled, document follows",
-            "headers": {},
+            "description": "La respuesta.",
             "content": {
               "application/json": {
                 "schema": {
@@ -245,35 +244,7 @@
             }
           },
           "400": {
-            "description": "Bad request syntax or unsupported method",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "properties": {
-                    "status_code": {
-                      "type": "integer"
-                    },
-                    "detail": {
-                      "type": "string"
-                    },
-                    "extra": {
-                      "additionalProperties": {},
-                      "type": ["null", "object", "array"]
-                    }
-                  },
-                  "type": "object",
-                  "required": ["detail", "status_code"],
-                  "description": "Validation Exception",
-                  "examples": [
-                    {
-                      "status_code": 400,
-                      "detail": "Bad Request",
-                      "extra": {}
-                    }
-                  ]
-                }
-              }
-            }
+            "$ref": "#/components/responses/BadParameter"
           }
         },
         "deprecated": false
@@ -521,10 +492,19 @@
         ],
         "responses": {
           "200": {
-            "description": "Request fulfilled, document follows",
-            "headers": {},
+            "description": "El archivo, en el formato pedido.",
             "content": {
-              "application/json": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/x-bibtex": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/x-research-info-systems": {
                 "schema": {
                   "type": "string"
                 }
@@ -532,35 +512,7 @@
             }
           },
           "400": {
-            "description": "Bad request syntax or unsupported method",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "properties": {
-                    "status_code": {
-                      "type": "integer"
-                    },
-                    "detail": {
-                      "type": "string"
-                    },
-                    "extra": {
-                      "additionalProperties": {},
-                      "type": ["null", "object", "array"]
-                    }
-                  },
-                  "type": "object",
-                  "required": ["detail", "status_code"],
-                  "description": "Validation Exception",
-                  "examples": [
-                    {
-                      "status_code": 400,
-                      "detail": "Bad Request",
-                      "extra": {}
-                    }
-                  ]
-                }
-              }
-            }
+            "$ref": "#/components/responses/BadParameter"
           }
         },
         "deprecated": false
@@ -584,8 +536,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Request fulfilled, document follows",
-            "headers": {},
+            "description": "La respuesta.",
             "content": {
               "application/json": {
                 "schema": {
@@ -594,36 +545,8 @@
               }
             }
           },
-          "400": {
-            "description": "Bad request syntax or unsupported method",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "properties": {
-                    "status_code": {
-                      "type": "integer"
-                    },
-                    "detail": {
-                      "type": "string"
-                    },
-                    "extra": {
-                      "additionalProperties": {},
-                      "type": ["null", "object", "array"]
-                    }
-                  },
-                  "type": "object",
-                  "required": ["detail", "status_code"],
-                  "description": "Validation Exception",
-                  "examples": [
-                    {
-                      "status_code": 400,
-                      "detail": "Bad Request",
-                      "extra": {}
-                    }
-                  ]
-                }
-              }
-            }
+          "404": {
+            "$ref": "#/components/responses/NotFound"
           }
         },
         "deprecated": false
@@ -660,10 +583,14 @@
         ],
         "responses": {
           "200": {
-            "description": "Request fulfilled, document follows",
-            "headers": {},
+            "description": "La referencia, en el formato pedido.",
             "content": {
-              "application/json": {
+              "application/x-bibtex": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/x-research-info-systems": {
                 "schema": {
                   "type": "string"
                 }
@@ -671,35 +598,10 @@
             }
           },
           "400": {
-            "description": "Bad request syntax or unsupported method",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "properties": {
-                    "status_code": {
-                      "type": "integer"
-                    },
-                    "detail": {
-                      "type": "string"
-                    },
-                    "extra": {
-                      "additionalProperties": {},
-                      "type": ["null", "object", "array"]
-                    }
-                  },
-                  "type": "object",
-                  "required": ["detail", "status_code"],
-                  "description": "Validation Exception",
-                  "examples": [
-                    {
-                      "status_code": 400,
-                      "detail": "Bad Request",
-                      "extra": {}
-                    }
-                  ]
-                }
-              }
-            }
+            "$ref": "#/components/responses/BadParameter"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
           }
         },
         "deprecated": false
@@ -723,8 +625,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Request fulfilled, document follows",
-            "headers": {},
+            "description": "La respuesta.",
             "content": {
               "application/json": {
                 "schema": {
@@ -733,36 +634,8 @@
               }
             }
           },
-          "400": {
-            "description": "Bad request syntax or unsupported method",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "properties": {
-                    "status_code": {
-                      "type": "integer"
-                    },
-                    "detail": {
-                      "type": "string"
-                    },
-                    "extra": {
-                      "additionalProperties": {},
-                      "type": ["null", "object", "array"]
-                    }
-                  },
-                  "type": "object",
-                  "required": ["detail", "status_code"],
-                  "description": "Validation Exception",
-                  "examples": [
-                    {
-                      "status_code": 400,
-                      "detail": "Bad Request",
-                      "extra": {}
-                    }
-                  ]
-                }
-              }
-            }
+          "404": {
+            "$ref": "#/components/responses/NotFound"
           }
         },
         "deprecated": false
@@ -775,8 +648,7 @@
         "operationId": "ApiOverviewReadOverview",
         "responses": {
           "200": {
-            "description": "Request fulfilled, document follows",
-            "headers": {},
+            "description": "La respuesta.",
             "content": {
               "application/json": {
                 "schema": {
@@ -796,8 +668,7 @@
         "operationId": "ApiEvidenceReadEvidence",
         "responses": {
           "200": {
-            "description": "Request fulfilled, document follows",
-            "headers": {},
+            "description": "La respuesta.",
             "content": {
               "application/json": {
                 "schema": {
@@ -812,7 +683,42 @@
     }
   },
   "components": {
+    "responses": {
+      "BadParameter": {
+        "description": "Un valor de la dirección no es válido.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Failure"
+            }
+          }
+        }
+      },
+      "NotFound": {
+        "description": "No hay nada con ese nombre.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Failure"
+            }
+          }
+        }
+      }
+    },
     "schemas": {
+      "Failure": {
+        "properties": {
+          "status_code": {
+            "type": "integer"
+          },
+          "detail": {
+            "type": "string"
+          }
+        },
+        "type": "object",
+        "required": ["detail", "status_code"],
+        "title": "Failure"
+      },
       "Answer": {
         "properties": {
           "slug": {
@@ -997,6 +903,7 @@
           "place",
           "quote",
           "regions",
+          "responses",
           "topics",
           "zones"
         ],

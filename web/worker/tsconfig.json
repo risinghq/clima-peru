@@ -1,7 +1,6 @@
 {
   "extends": "../tsconfig.json",
   "compilerOptions": {
-    "lib": ["ESNext"],
     "types": ["@cloudflare/workers-types", "vite/client"]
   },
   "include": ["."],

@@ -9,11 +9,12 @@ import { citation, longDate } from "../format.ts";
 import { useHashScroll } from "../layout/hash-scroll.ts";
 import { PageTitle } from "../layout/page-hero.tsx";
 import { RecordPage } from "../layout/record-page.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
 import { QuestionList } from "../questions/question-list.tsx";
 import { Citations, Statements } from "../questions/statements.tsx";
 import { themeNamed, type Theme } from "../questions/themes.ts";
 import { useView } from "../section/camera.ts";
+import { SITE } from "../site.ts";
 
 /** The findings in the order the answer first cites them. */
 function citedIn({ answer }: AnswerDetail) {
@@ -32,7 +33,7 @@ function asText(detail: AnswerDetail) {
   return [
     detail.answer.question,
     detail.answer.short.text,
-    `${location.origin}/preguntas/${detail.answer.slug}`,
+    `${SITE}/preguntas/${detail.answer.slug}`,
     ["Estudios:", ...sources].join("\n"),
   ].join("\n\n");
 }
@@ -82,7 +83,10 @@ function Related(props: { theme: Theme; questions: QuestionLink[] }) {
 
 /** The question, over the part of the country its theme is about. */
 function Asked(props: { detail: AnswerDetail }) {
-  usePageTitle(() => props.detail.answer.question);
+  usePageHead(() => ({
+    title: props.detail.answer.question,
+    description: props.detail.answer.short.text,
+  }));
   useView(() => themeNamed(props.detail.theme)!.place);
 
   return <PageTitle text={props.detail.answer.question} />;

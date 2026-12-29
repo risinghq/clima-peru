@@ -2,7 +2,7 @@ import "./study-reference.css";
 import { For, Show } from "solid-js";
 
 import type { StudyDetail } from "../api.ts";
-import { shortList } from "../format.ts";
+import { doiHref, shortList } from "../format.ts";
 import { REGIONS, RESPONSES, TOPICS } from "../labels.ts";
 import { RegionLocator } from "../map/region-locator.tsx";
 import { findingsHref } from "../search/query.ts";
@@ -60,7 +60,7 @@ export function StudyReference(props: { detail: StudyDetail }) {
             <>
               <dt>DOI</dt>
               <dd>
-                <a href={doi()}>{doi().replace("https://doi.org/", "")}</a>
+                <a href={doiHref(doi())}>{doi()}</a>
               </dd>
             </>
           )}

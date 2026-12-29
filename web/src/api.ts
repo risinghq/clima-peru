@@ -1,5 +1,7 @@
 // The API's answers, as src/clima_peru/published.py shapes them.
 
+import { getRequestEvent, markSafeError } from "@solidjs/web";
+
 import { track } from "./unfinished.ts";
 
 export type Author = { name: string; institutions: string[] };
@@ -31,8 +33,8 @@ export type Finding = {
   zones: string[];
   regions: string[];
   topics: string[];
-  place: string;
-  period: string;
+  place: string | null;
+  period: string | null;
   interest: number;
   responses: Response[];
 };
@@ -109,6 +111,8 @@ export type AnswerDetail = {
     disputed: Statement[];
     missing: Statement[];
     actions: Statement[];
+    /** The model that wrote it. */
+    writer: string;
     date: string;
   };
   findings: Record<string, FindingCard>;
@@ -139,31 +143,44 @@ export type Evidence = {
   disputed: OpenPoint[];
 };
 
-export class NotFound extends Error {}
+/** The API has no such record. The browser gets this error from the Worker as it is. */
+const notFound = (path: string) =>
+  markSafeError(Object.assign(new Error(path), { name: "NotFound" }));
+
+/** By its name, because an error that comes from the Worker has lost its class. */
+export const isNotFound = (error: unknown) => error instanceof Error && error.name === "NotFound";
 
 async function fetchText(path: string): Promise<string> {
-  const response = await fetch(`/api${path}`);
-  if (response.status === 404) throw new NotFound(path);
+  const ask = getRequestEvent()?.locals.readApi ?? fetch;
+  const response = await ask(`/api${path}`);
+  if (response.status === 404) throw notFound(path);
   if (!response.ok) throw new Error(`The API answered ${response.status} to ${path}`);
   return response.text();
 }
 
 async function fetchAnswer<Answer>(path: string): Promise<Answer> {
   return JSON.parse(await fetchText(path), (key, value) =>
-    typeof value === "string" && !VERBATIM.has(key) ? joinUnits(value) : value,
+    typeof value === "string" && OUR_WORDS.has(key) ? joinUnits(value) : value,
   );
 }
 
 /** Every answer of this visit. The data only changes when the site is deployed. */
-const answers = new Map<string, Promise<unknown>>();
+const visitAnswers = new Map<string, Promise<unknown>>();
+
+const realFetch = globalThis.fetch;
 
 /** Reads a path once, so a page can be asked for before it is opened. */
 function read<Answer>(
   path: string,
   load: (path: string) => Promise<Answer> = fetchAnswer<Answer>,
 ): Promise<Answer> {
+  // The Worker writes many pages at once, and each request keeps its own answers.
+  const answers = getRequestEvent()?.locals.answers ?? visitAnswers;
   const known = answers.get(path);
   if (known) return known as Promise<Answer>;
+
+  // While Solid takes over a page it already has the answers, and `fetch` never settles.
+  if (globalThis.fetch !== realFetch) return load(path);
 
   const answer = track(load(path));
   answers.set(path, answer);
@@ -171,8 +188,17 @@ function read<Answer>(
   return answer;
 }
 
-// The studies' own words stay as they are.
-const VERBATIM = new Set(["quote", "title"]);
+// The words the models write. Quotes, titles and addresses stay as they are.
+const OUR_WORDS = new Set([
+  "message",
+  "explanation",
+  "value",
+  "meaning",
+  "text",
+  "limits",
+  "question",
+  "short",
+]);
 
 // The models write both 58% and 58 %. The site writes the second. No line breaks inside it,
 // nor inside 39 511.

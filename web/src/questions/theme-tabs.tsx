@@ -46,7 +46,10 @@ export function ThemeTabs(props: { questions: QuestionLink[] }) {
       .map(({ theme, questions }) => ({
         value: theme.slug,
         label: theme.name,
-        content: <ThemePanel theme={theme} questions={questions} />,
+        // Built when its tab opens. The page the Worker writes holds only the first one.
+        get content() {
+          return <ThemePanel theme={theme} questions={questions} />;
+        },
       })),
   );
 

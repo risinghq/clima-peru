@@ -1,7 +1,6 @@
 import "./findings.css";
 import { Button } from "@risinghq/ui/solid/button";
 import { EmptyState, Skeleton } from "@risinghq/ui/solid/elements";
-import { Drawer } from "@risinghq/ui/solid/overlay";
 import { createMemo, Errored, For, isPending, Loading, Show } from "solid-js";
 
 import { listFindings } from "../api.ts";
@@ -12,7 +11,8 @@ import { Failure } from "../layout/failure.tsx";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
 import { NativeSelect } from "../native-select.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
+import { FiltersButton } from "../search/filters-button.tsx";
 import { Filters } from "../search/filters.tsx";
 import {
   apiSearch,
@@ -63,7 +63,10 @@ export function FindingsPage() {
   const search = createMemo(() => apiSearch(query()).toString());
   const results = createMemo(() => listFindings(new URLSearchParams(search())));
 
-  usePageTitle(() => query().text || "Hallazgos");
+  usePageHead(() => ({
+    title: query().text || "Hallazgos",
+    description: "Lo que encontró cada estudio sobre el clima del Perú, con su cita.",
+  }));
   useView(() => "country");
 
   const clear = () => change({ ...EMPTY, text: query().text, sort: query().sort });
@@ -122,9 +125,7 @@ export function FindingsPage() {
                     </Button>
                   </Show>
                   <div class="findings-drawer">
-                    <Drawer title="Filtros" trigger="Filtros">
-                      {filters()}
-                    </Drawer>
+                    <FiltersButton>{filters()}</FiltersButton>
                   </div>
                   <div class="findings-sort">
                     <NativeSelect

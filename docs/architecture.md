@@ -21,8 +21,9 @@ saved PDFs ---- clima pdfs ---> data/texts/
 ```
 
 Git holds `readings/`, `answers/` and `vectors/`. `clima build` needs nothing
-else, so a deploy calls no model and downloads no study. `data/` is ignored and
-can be made again.
+else, so a deploy calls no model and downloads no study. `data/` is ignored. The
+commands above fill it, except SENAMHI's part, which a person downloads with a
+browser.
 
 ## What holds at each step
 
@@ -73,18 +74,33 @@ These are in `web/worker`. The Worker has no database.
 | `api.ts`        | Answers `/api`                                             |
 | `parameters.ts` | Reads and checks the parameters of a search                |
 | `data.ts`       | Reads the files of `clima build`, and keeps the search's   |
+| `meaning.ts`    | Asks the model for the vector of a question                |
 | `search.ts`     | Ranks, filters and counts, as [Search](search.md) explains |
-| `pages.ts`      | Answers a page with its status, title and first requests   |
-| `page-files.ts` | Finds the scripts, styles and fonts of a page              |
+| `timing.ts`     | Times each part of an answer for `Server-Timing`           |
+| `pages.ts`      | Answers a page with its words, status and title            |
+| `page-files.ts` | Finds the first fonts of a page in Vite's manifest         |
 
 An answer that is the same for everyone, such as a study, is one file. A search
-reads three: `findings.json` with what it filters by, `words.json` and
-`vectors.bin`. An instance keeps them in memory, and starts to read them with
-the first page it serves.
+reads what its question needs, and an instance keeps it in memory:
 
-A page is the built `index.html` with links to what it needs first, so the
-browser asks for its code and its data at once. An unknown page gets the site's
-own not-found screen with status 404.
+| File                    | Holds                                       | Read for             |
+| ----------------------- | ------------------------------------------- | -------------------- |
+| `findings.json`         | What each finding is filtered and sorted by | Every search         |
+| `words.txt`, `rows.bin` | Each word, and the findings that hold it    | A question           |
+| `vectors.bin`           | The vector of each finding                  | A question           |
+| `authors.json`          | The authors of each study                   | The filter by author |
+| `cards.bin`             | Each finding as the JSON text of its card   | The page of results  |
+
+The Worker writes each page. `pages.ts` calls
+[`entry-server.tsx`](../web/src/entry-server.tsx), which renders the same
+components as the browser and takes their data straight from `api.ts`. The page
+holds its words and its data, so the browser asks the API for nothing and then
+takes the page over. An unknown page gets the site's own not-found screen with
+status 404.
+
+Cloudflare keeps the pages and the answers, and drops them with each deploy. It
+does not keep an answer that was ranked without the model, or a page that holds
+one.
 
 ## The API
 

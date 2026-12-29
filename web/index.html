@@ -19,6 +19,12 @@
   </head>
   <body>
     <div id="app"></div>
+    <script>
+      // The drawing is wider than a phone, and starts at its middle. Later this would be a jump.
+      for (const sky of document.querySelectorAll(".sky-window")) {
+        sky.scrollLeft = (sky.scrollWidth - sky.clientWidth) / 2;
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

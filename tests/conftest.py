@@ -15,10 +15,10 @@ from clima_peru.paper import Author, Paper, Study
 from clima_peru.published import Collection
 from clima_peru.reading.finding import CheckedFinding, Figure, Passage, Reading
 from clima_peru.site_data import write_site_data
-from clima_peru.vectors import SCALE, Vectors, text_of
+from clima_peru.vectors import MODEL, Vectors, text_of
 
 
-SAMPLE_SERVER = Path(__file__).parent.parent / "web" / "worker" / "sample-server.ts"
+WEB = Path(__file__).parent.parent / "web"
 
 SHELL = """<!doctype html>
 <html><head>
@@ -26,7 +26,7 @@ SHELL = """<!doctype html>
 <meta name="description" content="Todo">
 <meta property="og:title" content="Qué sabe la ciencia">
 <meta property="og:description" content="Todo">
-</head><body></body></html>"""
+</head><body><div id="app"></div></body></html>"""
 
 MANIFEST = {
     "index.html": {"file": "assets/index.js"},
@@ -49,7 +49,7 @@ def subject_vectors(texts: Sequence[str]) -> Vectors:
     """Point each text at the one subject it names."""
     named = [[subject in text.lower() for subject in SUBJECTS] for text in texts]
     axes = np.repeat(np.array(named, dtype=np.int8), AXES_PER_SUBJECT, axis=1)
-    return axes * np.int8(SCALE / AXES_PER_SUBJECT**0.5)
+    return axes * np.int8(MODEL.scale / AXES_PER_SUBJECT**0.5)
 
 
 GLACIER = Reading(
@@ -166,9 +166,19 @@ WATER = Answer(
 )
 
 
+@pytest.fixture(scope="session")
+def sample_server(tmp_path_factory: pytest.TempPathFactory) -> Path:
+    """Build the Worker of web/worker/sample-server.ts, since Bun alone cannot compile the pages."""
+    folder = tmp_path_factory.mktemp("worker")
+    command = ["node_modules/.bin/vite", "build", "--ssr", "worker/sample-server.ts"]
+    options = ["--outDir", str(folder), "--logLevel", "warn"]
+    subprocess.run([*command, *options], cwd=WEB, check=True)
+    return folder / "sample-server.js"
+
+
 # The API only reads, so every test can ask the same one.
 @pytest.fixture(scope="session")
-def client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[httpx.Client]:
+def client(sample_server: Path, tmp_path_factory: pytest.TempPathFactory) -> Iterator[httpx.Client]:
     """Ask the Worker over HTTP, with the files a build would give it."""
     site = tmp_path_factory.mktemp("site")
     (site / "index.html").write_text(SHELL)
@@ -178,7 +188,7 @@ def client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[httpx.Client]:
     vectors = subject_vectors([text_of(each) for each in collection.findings])
     write_site_data(site / "data", collection, vectors)
 
-    command = ["bun", str(SAMPLE_SERVER), str(site)]
+    command = ["bun", str(sample_server), str(site)]
     with subprocess.Popen(command, stdout=subprocess.PIPE, text=True) as server:
         assert server.stdout is not None
         address = server.stdout.readline().strip()

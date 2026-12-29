@@ -1,33 +1,30 @@
 // Reads the files that src/clima_peru/site_data.py writes. A deploy uploads them with this
 // Worker as one version, so what an instance has read stays right for as long as it lives.
 
-import type { AnswerDetail, FindingCard, StudyDetail } from "../src/api.ts";
 import type { ExportFormat, Facet } from "../src/search/query.ts";
 import type { Manifest } from "./page-files.ts";
 
 /** What the filters read. A finding is its place in each list, the most telling one first. */
 export type Columns = {
-  studies: {
-    ids: string[];
-    years: number[];
-    /** The names of the authors, in lower case and without accents. */
-    authors: string[][];
-  };
-  findings: Record<Facet, string[][]> & {
-    ids: string[];
+  studies: { ids: string[]; years: number[] };
+  findings: {
     /** The place of each finding's study in `studies`. */
     studies: number[];
     /** From 1 to 5, as the judge set it. */
     interest: number[];
+    facets: Record<Facet, FacetColumn>;
   };
-  vectors: { model: string; dimensions: number; scale: number };
   export: { entries_per_part: number; csv_header: string };
 };
 
-/** The findings that hold each word. */
-export type RowsByWord = Record<string, number[]>;
+/** Bit n of a finding's row says whether it has value n. */
+export type FacetColumn = { values: string[]; rows: number[] };
 
-type StudyFile = { detail: StudyDetail; cards: Record<string, FindingCard> };
+/** The names of each study's authors, in lower case and without accents. */
+export type Authors = string[][];
+
+/** Gives the findings that hold a word, by their places. */
+export type RowsOf = (word: string) => Uint16Array;
 
 /** Gives back what `read` gave the first time. One that failed is read again. */
 function once<Content>(read: (assets: Fetcher) => Promise<Content>) {
@@ -63,42 +60,60 @@ async function needJson<Content>(assets: Fetcher, path: string): Promise<Content
   return file.json();
 }
 
+/** A file of many entries, each of which is read only when it is asked for. */
+async function needPack(assets: Fetcher, path: string) {
+  const file = await needFile(assets, path);
+  const bytes = await file.arrayBuffer();
+  const [length] = new Uint32Array(bytes, 0, 1);
+
+  const ends = new Uint32Array(bytes, 4, length! + 1);
+  const start = 4 + ends.byteLength;
+  /** Where an entry starts in `bytes`, and how long it is. */
+  const spanOf = (place: number) =>
+    [start + ends[place]!, ends[place + 1]! - ends[place]!] as const;
+  return { bytes, spanOf };
+}
+
 export const readShell = (assets: Fetcher) => needFile(assets, "/");
 export const readManifest = once((assets) => needJson<Manifest>(assets, "/manifest.json"));
+
 export const readColumns = once((assets) => needJson<Columns>(assets, "/data/findings.json"));
-export const readWords = once((assets) => needJson<RowsByWord>(assets, "/data/words.json"));
+export const readAuthors = once((assets) => needJson<Authors>(assets, "/data/authors.json"));
+
 export const readVectors = once(async (assets) => {
   const file = await needFile(assets, "/data/vectors.bin");
   return new Int8Array(await file.arrayBuffer());
 });
 
+export const readWords = once(async (assets): Promise<RowsOf> => {
+  const [list, rows] = await Promise.all([
+    needFile(assets, "/data/words.txt").then((file) => file.text()),
+    needPack(assets, "/data/rows.bin"),
+  ]);
+  const words = list.split("\n");
+
+  return (word) => {
+    const place = words.indexOf(word);
+    if (place < 0) return new Uint16Array();
+    const [start, size] = rows.spanOf(place);
+    return new Uint16Array(rows.bytes, start, size / Uint16Array.BYTES_PER_ELEMENT);
+  };
+});
+
+/** Gives a finding as a list shows it, already in JSON, by its place. */
+export const readCards = once(async (assets) => {
+  const cards = await needPack(assets, "/data/cards.bin");
+  const decoder = new TextDecoder();
+  return (place: number) => decoder.decode(new Uint8Array(cards.bytes, ...cards.spanOf(place)));
+});
+
+// These are the API's answers as they are.
 export const readOverview = (assets: Fetcher) => needFile(assets, "/data/overview.json");
 export const readEvidence = (assets: Fetcher) => needFile(assets, "/data/evidence.json");
-
-export async function readQuestion(assets: Fetcher, slug: string): Promise<AnswerDetail | null> {
-  const file = await readFile(assets, `/data/questions/${encodeURIComponent(slug)}.json`);
-  return file && file.json();
-}
-
-export async function readStudy(assets: Fetcher, id: string): Promise<StudyFile | null> {
-  const file = await readFile(assets, `/data/studies/${encodeURIComponent(id)}.json`);
-  return file && file.json();
-}
-
-/** The findings at these places, as a list shows them. */
-export async function readCards(
-  assets: Fetcher,
-  { studies, findings }: Columns,
-  rows: number[],
-): Promise<FindingCard[]> {
-  const ids = [...new Set(rows.map((row) => studies.ids[findings.studies[row]!]!))];
-  const files = await Promise.all(
-    ids.map((id) => needJson<StudyFile>(assets, `/data/studies/${id}.json`)),
-  );
-
-  const cards = Object.assign({}, ...files.map((file) => file.cards)) as StudyFile["cards"];
-  return rows.map((row) => cards[findings.ids[row]!]!);
-}
+export const readQuestion = (assets: Fetcher, slug: string) =>
+  readFile(assets, `/data/questions/${encodeURIComponent(slug)}.json`);
+export const readStudy = (assets: Fetcher, id: string) =>
+  readFile(assets, `/data/studies/${encodeURIComponent(id)}.json`);
 
 /** The lines or references at these places, read from only the parts that hold them. */
 export async function readEntries(

@@ -54,7 +54,10 @@ function ThemeQuestions(props: { questions: OpenQuestion[] }) {
     props.questions.map((question) => ({
       value: question.slug,
       title: question.question,
-      content: <Details question={question} />,
+      // Built when it opens, as each theme below is.
+      get content() {
+        return <Details question={question} />;
+      },
     })),
   );
 
@@ -70,7 +73,9 @@ export function OpenQuestions(props: { evidence: Evidence }) {
     return THEMES.filter((theme) => byTheme.has(theme.slug)).map((theme) => ({
       value: theme.slug,
       label: theme.name,
-      content: <ThemeQuestions questions={byTheme.get(theme.slug)!} />,
+      get content() {
+        return <ThemeQuestions questions={byTheme.get(theme.slug)!} />;
+      },
     }));
   });
 

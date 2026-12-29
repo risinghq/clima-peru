@@ -2,14 +2,19 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "clima",
   "account_id": "87dbfa4b79d775c28dda68b15f58a0cb",
-  "main": "worker/index.ts",
+  // `mise run build` writes it from worker/index.ts, because Vite has to compile the pages.
+  "main": "build/index.js",
   "compatibility_date": "2026-12-28",
+  // Each page is written with AsyncLocalStorage, so two at once do not mix.
+  "compatibility_flags": ["nodejs_als"],
+  // Cloudflare keeps the answers whose headers allow it, until the next deploy.
+  "cache": { "enabled": true },
   "routes": [{ "pattern": "clima.rising.sh", "custom_domain": true }],
   "assets": {
     "directory": "dist",
     "binding": "ASSETS",
     "not_found_handling": "none",
-    // The home is a file too, and the Worker adds its links to it.
+    // The home's address is also a file: the shell, which the Worker fills.
     "run_worker_first": ["/", "/api/*", "!/api/docs", "!/api/docs/*"],
   },
   "ai": { "binding": "AI" },

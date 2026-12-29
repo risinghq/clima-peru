@@ -7,7 +7,7 @@
     "perf": "error"
   },
   "env": { "browser": true, "es2024": true },
-  "ignorePatterns": ["dist/**"],
+  "ignorePatterns": ["dist/**", "build/**"],
   "rules": {
     "import/no-unassigned-import": ["error", { "allow": ["**/*.css", "@fontsource-variable/*"] }]
   },

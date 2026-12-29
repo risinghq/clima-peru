@@ -1,6 +1,7 @@
 // Reads what an address asks for. A value the API cannot use is refused, never guessed.
 
 import type { ExportFormat, Sort } from "../src/search/query.ts";
+import { LONGEST_NAME, LONGEST_QUESTION } from "../src/search/query.ts";
 import type { Filters } from "./search.ts";
 
 export class BadParameter extends Error {}
@@ -8,9 +9,6 @@ export class BadParameter extends Error {}
 const SORTS: Sort[] = ["relevance", "interest", "newest"];
 const EXPORTS: ExportFormat[] = ["csv", "bib", "ris"];
 const CITATIONS: ExportFormat[] = ["bib", "ris"];
-
-const LONGEST_QUESTION = 300;
-const LONGEST_NAME = 100;
 
 export const readFilters = (search: URLSearchParams): Filters => ({
   zones: search.getAll("zone"),

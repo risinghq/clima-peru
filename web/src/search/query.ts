@@ -5,6 +5,10 @@ export type Sort = "relevance" | "interest" | "newest";
 export type Facet = "zones" | "topics" | "regions" | "kinds" | "responses" | "publications";
 export type ExportFormat = "csv" | "bib" | "ris";
 
+/** The most characters that a question and an author's name can have. */
+export const LONGEST_QUESTION = 300;
+export const LONGEST_NAME = 100;
+
 export type Query = Record<Facet, string[]> & {
   text: string;
   /** An author's name, or part of it. */
@@ -56,14 +60,14 @@ export function parseQuery(params: Params): Query {
   const list = (facet: Facet) => one(FACETS[facet].address).split(",").filter(Boolean);
 
   return {
-    text: one("q").slice(0, 300),
+    text: one("q").slice(0, LONGEST_QUESTION),
     zones: list("zones"),
     topics: list("topics"),
     regions: list("regions"),
     kinds: list("kinds"),
     responses: list("responses"),
     publications: list("publications"),
-    author: one("autor").slice(0, 100),
+    author: one("autor").slice(0, LONGEST_NAME),
     since: yearIn(one("desde")),
     until: yearIn(one("hasta")),
     sort: SORTS[one("orden")] ?? "relevance",

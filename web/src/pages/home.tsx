@@ -6,7 +6,7 @@ import { readEvidence, readOverview, type Overview } from "../api.ts";
 import { studies } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
 import { Sheet } from "../layout/sheet.tsx";
-import { usePageTitle } from "../page-title.ts";
+import { usePageHead } from "../page-head.ts";
 import { ThemeTabs } from "../questions/theme-tabs.tsx";
 import { findingsHref } from "../search/query.ts";
 import { SearchBox } from "../search/search-box.tsx";
@@ -14,11 +14,15 @@ import { useView } from "../section/camera.ts";
 import { SkyZones } from "../section/sky.tsx";
 import { ZoneName } from "../section/zone-name.tsx";
 import { ZONES } from "../section/zones.ts";
+import { WhenNear } from "../when-near.tsx";
 
-/** Apart from the page, because its outlines and data would arrive before the title. */
-const CoverageMap = lazy(() =>
-  import("../evidence/coverage-map.tsx").then((file) => ({ default: file.CoverageMap })),
-);
+/** Apart from the page, because its outlines weigh as much as the rest of the first screen. */
+const CoverageMap = lazy(() => import("../evidence/coverage-map.tsx"), { export: "CoverageMap" });
+
+function Coverage(props: { overview: Overview }) {
+  const evidence = createMemo(() => readEvidence());
+  return <CoverageMap overview={props.overview} evidence={evidence()} />;
+}
 
 function ZoneLinks(props: { overview: Overview | undefined }) {
   return (
@@ -77,10 +81,10 @@ function Questions(props: { overview: Overview }) {
 }
 
 export function HomePage() {
-  usePageTitle(() => "Qué sabe la ciencia del clima del Perú");
+  usePageHead(() => ({ title: "Qué sabe la ciencia del clima del Perú" }));
   useView(() => "home");
   const overview = createMemo(() => readOverview());
-  const evidence = createMemo(() => readEvidence());
+  const mapWait = () => <div class="home-map-wait" aria-busy="true" />;
 
   return (
     <>
@@ -90,9 +94,11 @@ export function HomePage() {
           <Loading fallback={<div class="home-questions" aria-busy="true" />}>
             <Questions overview={overview()} />
           </Loading>
-          <Loading fallback={<div class="home-map-wait" aria-busy="true" />}>
-            <CoverageMap overview={overview()} evidence={evidence()} />
-          </Loading>
+          <WhenNear fallback={mapWait()}>
+            <Loading fallback={mapWait()}>
+              <Coverage overview={overview()} />
+            </Loading>
+          </WhenNear>
         </Errored>
       </Sheet>
     </>
