@@ -34,12 +34,17 @@
   }
 
   & .country {
-    --country-width: max(100cqw, 84rem);
+    --country-width: 84rem;
 
     position: absolute;
     top: calc(var(--sky-height) - var(--country-width) * 326 / 1440);
     left: 0;
     width: var(--country-width);
+
+    /* From here the names of the seven zones fit side by side. */
+    @container (min-width: 62rem) {
+      --country-width: 100cqw;
+    }
   }
 }
 
