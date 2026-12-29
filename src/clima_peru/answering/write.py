@@ -84,22 +84,30 @@ def _gather(question: Question, search: Search) -> dict[str, FindingRecord]:
 def _answer(
     question: Question, findings: Mapping[str, FindingRecord], readings: Mapping[str, Reading]
 ) -> tuple[Answer, list[str]]:
-    evidence = "\n\n".join(_evidence(each, readings[each.study_id]) for each in findings.values())
+    # A model that copies an id made of random letters can write another one. It copies "12" well.
+    numbered = {str(number): each for number, each in enumerate(findings.values(), start=1)}
+    evidence = "\n\n".join(
+        _evidence(number, each, readings[each.study_id]) for number, each in numbered.items()
+    )
     draft = ask(WRITER, EFFORT, ANSWER, f"Pregunta: {question.text}\n\n{evidence}", _Draft)
 
     notes: list[str] = []
-    supported = _supported(draft, findings, readings, notes)
+    supported = _supported(draft, numbered, readings, notes)
     if draft.short not in supported:
         message = f"the short answer does not hold: {'; '.join(notes)}"
         raise ModelError(message)
 
+    def with_ids(statement: Statement) -> Statement:
+        ids = [numbered[number].id for number in statement.findings]
+        return Statement(text=statement.text, findings=ids)
+
     def keep(statements: list[Statement]) -> list[Statement]:
-        return [each for each in statements if each in supported]
+        return [with_ids(each) for each in statements if each in supported]
 
     answer = Answer(
         slug=question.slug,
         question=question.text,
-        short=draft.short,
+        short=with_ids(draft.short),
         known=keep(draft.known),
         disputed=keep(draft.disputed),
         missing=keep(draft.missing),
@@ -139,11 +147,11 @@ def _supported(
     return [each for verdict, each in pairs if verdict.supported]
 
 
-def _evidence(record: FindingRecord, reading: Reading) -> str:
+def _evidence(number: str, record: FindingRecord, reading: Reading) -> str:
     finding = record.finding
     source = "texto completo" if reading.source == "full" else "solo el resumen"
     lines = [
-        f"[{record.id}] {finding.message}",
+        f"[{number}] {finding.message}",
         f"Explicación: {finding.explanation}",
         f"Cifra: {finding.figure.value}, {finding.figure.meaning}" if finding.figure else "",
         f"Tipo: {finding.kind}. Lugar: {finding.place}. Periodo: {finding.period}.",
@@ -160,9 +168,9 @@ def _claim(
     readings: Mapping[str, Reading],
 ) -> str:
     # The checker reads what the writer read, and the quote besides.
-    cited = [findings[each] for each in statement.findings]
+    cited = [(number, findings[number]) for number in statement.findings]
     support = "\n\n".join(
-        f"{_evidence(each, readings[each.study_id])}\nCita: «{each.finding.quote}»"
-        for each in cited
+        f"{_evidence(number, each, readings[each.study_id])}\nCita: «{each.finding.quote}»"
+        for number, each in cited
     )
     return f"{place}. Afirmación: {statement.text}\nHallazgos citados:\n{support}"
