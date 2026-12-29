@@ -62,7 +62,8 @@
       ],
       "place": "río Cunas, provincia de Chupaca",
       "period": "2023–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En La Perla y Yauyos, una inundación futura pondría en riesgo unas 462 viviendas y 147 parcelas agrícolas.",
@@ -86,7 +87,8 @@
       ],
       "place": "Centro Poblado La Perla y Barrio Yauyos, Chupaca",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En un tramo crítico del Cunas, el agua llegaría a casi cinco metros sobre la ribera en el escenario climático.",
@@ -109,9 +111,34 @@
       ],
       "place": "sección crítica 5100.2 del río Cunas",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El escenario usa una trayectoria de emisiones altas y no representa todos los futuros posibles. El modelo mantiene fijo el uso del suelo y no incorpora cambios del cauce, obstrucciones temporales ni todos los flujos laterales de la planicie.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon posibles inundaciones en la cuenca del río Cunas con datos de lluvia de 1974 a 2023 y proyecciones del clima.",
+    "quote": "Historical information was collected from the San Juan de Jarpa and Huayao pluviometric stations, corresponding to the period 1974–2023."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar sistemas de alerta temprana y planificar el territorio en las zonas pobladas y agrícolas expuestas de la subcuenca del Cunas.",
+      "quote": "Territorial planning, early warning systems, and channel dredging are recommended to minimize socioeconomic impacts."
+    },
+    {
+      "text": "Construir diques o reforzar las riberas en las zonas bajas y confluencias de la cuenca del Cunas.",
+      "quote": "These zones exhibit greater flood depths, requiring structural measures such as levees, retention ponds, or bank reinforcement to control overflow events."
+    },
+    {
+      "text": "Reforestar y conservar el suelo en las zonas altas de la cuenca del Cunas para regular el agua que corre por la superficie.",
+      "quote": "Second are headwater areas, where the observed 3.32% increase in peak discharges necessitates upstream interventions including reforestation, check dams, and soil conservation practices to regulate runoff, thereby reducing sediment transport and downstream flood peaks."
+    },
+    {
+      "text": "Dar prioridad al tramo crítico 5100,2 del río Cunas en futuras intervenciones.",
+      "quote": "In particular, the area of the critical section (C.S. 5100.2) requires priority attention in future interventions, as its geographical characteristics and current vulnerability could prove disastrous under future climate scenarios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

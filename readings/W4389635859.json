@@ -67,7 +67,8 @@
       ],
       "place": "Amazonía peruana de tierras bajas",
       "period": "1990–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, la tasa de degradación de pantanos de palmeras subió 15% y la de deforestación se duplicó con creces.",
@@ -91,7 +92,8 @@
       ],
       "place": "Amazonía peruana de tierras bajas",
       "period": "1990–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, el carbono emitido por el daño a pantanos de palmeras entre 1990 y 2018 equivale al 77% de lo emitido por combustibles e industria en Perú en 2021.",
@@ -115,9 +117,36 @@
       ],
       "place": "Amazonía peruana de tierras bajas",
       "period": "1990–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El método estima los cambios a partir de imágenes satelitales y supuestos sobre las transiciones de la vegetación, no confirma por sí solo sus causas. Los autores advierten que la validación en campo fue limitada y que la degradación podría estar sobreestimada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y mapas de turba de la Amazonía peruana entre 1990 y 2018 para calcular el daño y las emisiones de carbono.",
+    "quote": "We used remote sensing data from Landsat, ALOS-PALSAR, and NASA's GEDI spaceborne LiDAR-derived products to map palm swamp degradation and deforestation within a 28 Mha area of the lowland Peruvian Amazon in 1990-2007 and 2007-2018."
+  },
+  "recommendations": [
+    {
+      "text": "Promover la cosecha de frutos sin talar palmeras en la Amazonía peruana, sobre todo donde aumenta el daño a los pantanos.",
+      "quote": "Sustainable tech-niques to harvest the fruits of M. flexuosa, such as climbing, or cutting the racemes with a long-handle saw (Rabelo and França, 2015), should be promoted widely in the region and particularly within areas experi-encing surges in palm swamp degradation."
+    },
+    {
+      "text": "Conservar y restaurar los pantanos de Pastaza-Marañón y el suroeste del Marañón.",
+      "quote": "The Pastaza-Maran˜on ´ and Maran˜on-southwest ´ zones are experiencing fast increases in both degradation and deforestation, and should therefore be targeted for conservation and restoration efforts."
+    },
+    {
+      "text": "Incluir la pérdida y el daño de las turberas en los informes nacionales de emisiones de carbono.",
+      "quote": "The magnitude of emissions calls for the country to account for deforestation and degradation of peatlands in national reporting."
+    },
+    {
+      "text": "Investigar cuánto fruto de palmera se vende en Yurimaguas y otros destinos además de Iquitos.",
+      "quote": "Future studies on the M. flexuosa trade should consider the magnitude of the fruit bound for Yurimaguas, and any other destination, in addition to Iquitos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -75,7 +75,8 @@
       ],
       "place": "Área Metropolitana de Huancayo",
       "period": "2001–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huancayo, el asfalto llegó a calentarse más que el concreto en las vías medidas.",
@@ -98,9 +99,30 @@
       ],
       "place": "Área Metropolitana de Huancayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las temperaturas medidas corresponden a la superficie, no directamente al aire que respiran las personas. Los datos satelitales tienen una resolución de unos 5 kilómetros y no describen cada calle.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon temperaturas superficiales urbanas y rurales del área metropolitana de Huancayo entre 2001 y 2022, con datos de satélites.",
+    "quote": "The present contribution estimates the intensity of the Surface Urban Heat Island (SUHI) during the period 2001 -2022 for the Huancayo Metropolitan Area (AMH), Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Proponer construcciones y pavimentos sostenibles para reducir el aumento de temperatura en Huancayo.",
+      "quote": "Por ello es importante proponer medidas de mitigación como construcciones y pavimentos sostenible que ayuden a mitigar el incremento de temperatura superficial."
+    },
+    {
+      "text": "Considerar las plantaciones vegetales en el diseño y la planificación urbana de Huancayo.",
+      "quote": "Asi como la importancia de considerar la Floresta o plantaciones vegetales en un diseño o zonificación urbana."
+    },
+    {
+      "text": "Considerar los cambios de temperatura según la estación al planificar medidas frente al calor en Huancayo.",
+      "quote": "Los planificación urbana y los formuladores de políticas deberían considerar estas variaciones estacionales al desarrollar estrategias para mitigar los impactos de la ICUS y mejorar la resiliencia urbana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

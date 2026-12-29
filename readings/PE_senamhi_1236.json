@@ -43,7 +43,8 @@
       ],
       "place": "San Martín",
       "period": "1989–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, la temperatura máxima media del mes más cálido en San Martín podría llegar a 37,9 °C hacia 2070.",
@@ -66,7 +67,8 @@
       ],
       "place": "San Martín",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2070, podrían reducirse las zonas aptas para el cacao en las laderas andinas y la Amazonía baja de San Martín.",
@@ -87,9 +89,17 @@
       ],
       "place": "laderas andinas y Amazonía baja de San Martín",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio proyecta condiciones climáticas y zonas aptas, pero no calcula directamente cuánto caerá la cosecha ni los ingresos. Las proyecciones de lluvia son inciertas y no permiten afirmar un descenso uniforme en toda la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las zonas aptas para el cacao en San Martín con datos de presencia, clima, suelo y terreno, para el presente y hasta 2070.",
+    "quote": "Species presence data available for Peru and 35 bioclimatic, soil and terrain variables, were used as predictors."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

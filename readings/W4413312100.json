@@ -176,7 +176,8 @@
       ],
       "place": "bosques amazónicos y andinos del Perú",
       "period": "1979–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes de Perú y Bolivia, los árboles de climas cálidos ganan terreno más rápido entre 1 200 y 2 000 metros.",
@@ -202,7 +203,8 @@
       ],
       "place": "zona de nubes de los Andes orientales",
       "period": "1979–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En parcelas de Perú y Bolivia, la muerte de árboles impulsó el aumento relativo de árboles de climas cálidos.",
@@ -228,9 +230,22 @@
       ],
       "place": "parcelas forestales de Perú y Bolivia",
       "period": "1979–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que todas las especies estén disminuyendo ni que el calentamiento sea la única causa de cada muerte. Solo evaluó árboles de al menos 10 centímetros de diámetro y no midió directamente la fecundidad ni las plántulas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de más de 66 000 árboles en bosques de Perú y Bolivia durante más de 40 años.",
+    "quote": "Using long-term data over 66,000 trees of more than 2,500 species occurring over 3,500 m elevation along the hyperdiverse Amazon-to-Andes elevational gradients in Peru and Bolivia, we assessed community-level shifts in species composition over a 40+ y time span."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar a largo plazo el crecimiento, la muerte, el nacimiento y la reproducción de árboles en los bosques amazónicos y andinos.",
+      "quote": "As warming continues in tropical forests, long-term monitoring of growth, mortality, recruitment, and fecundity will be imperative for understanding the future population and community dynamics of Amazonian and Andean forests."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

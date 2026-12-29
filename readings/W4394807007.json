@@ -70,7 +70,8 @@
       ],
       "place": "bosques secos de Piura y Lambayeque",
       "period": "más de cinco años hasta 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura y Lambayeque, la algarroba pasó de 10 soles por quintal en 2015 a hasta 70 soles en 2022.",
@@ -94,7 +95,8 @@
       ],
       "place": "bosques secos de Piura y Lambayeque",
       "period": "2015–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Piura y Lambayeque, los productores ven la algarrobina como ayuda contra la tala, pero no alcanza para frenarla.",
@@ -118,9 +120,19 @@
       ],
       "place": "bosques secos del norte del Perú",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Fue un estudio transversal con 21 productores, varios de ellos seleccionados por ser reconocidos en sus comunidades. No permite probar que el cambio climático haya causado por sí solo la caída de la producción ni medir una reducción real de la tala.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 21 productores en Piura y Lambayeque durante cuatro días de octubre de 2022 y a 500 consumidores en línea ese año.",
+    "quote": "The second stage was the collection of data through the application of 21 surveys aimed at producers and/or traders of products derived from carob pod, which were conducted for 4 days (from 20 to 23 October 2022) and in the communities of the districts of Chulucanas, Catacaos, Cura Mori, Piura Central, Íllimo, Túcume and Pítipo, belonging to the departments of Piura and Lambayeque, these places were chosen after a descriptive study of the places with the greatest presence of carob trees and producers of products derived from carob pod."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

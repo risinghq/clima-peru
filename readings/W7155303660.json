@@ -54,9 +54,28 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La simulación aún necesita validarse en fincas reales. Los autores señalan que falta comprender mejor el efecto de la sombra y del tipo de árbol sobre los resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la captura de carbono y las emisiones de metano en una finca simulada de 10 hectáreas de la Amazonía peruana, con distintas proporciones de árboles y pastos.",
+    "quote": "The model was tested to estimate carbon sequestration and enteric methane emissions in 10 has of silvopastures with different proportions of forest and pasture, showing an increase in carbon sequestration with a small reduction in the number of animals and similar methane emissions."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar cómo la sombra de los árboles afecta el crecimiento de los pastos y la captura de carbono en la Amazonía peruana.",
+      "quote": "However, we recognize the need to increase the precision of results from the simulation tool, since there are effects that need to be better understood first before modelling i.e. evaluating how shade of trees could potentially impact understory forage productivity and ultimately carbon sequestration on a systems level or estimating how the type of tree could influence methane emissions if the tree component was a legume consumed by livestock versus a timber tree."
+    },
+    {
+      "text": "Investigar cómo el tipo de árbol influye en las emisiones de metano del ganado en la Amazonía peruana.",
+      "quote": "However, we recognize the need to increase the precision of results from the simulation tool, since there are effects that need to be better understood first before modelling i.e. evaluating how shade of trees could potentially impact understory forage productivity and ultimately carbon sequestration on a systems level or estimating how the type of tree could influence methane emissions if the tree component was a legume consumed by livestock versus a timber tree."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

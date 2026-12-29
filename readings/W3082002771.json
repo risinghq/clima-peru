@@ -36,7 +36,8 @@
       ],
       "place": "Perú",
       "period": "hacia el futuro",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El plan nacional de riesgo de desastres no llegó bien a regiones y municipios del Perú, que carecían de herramientas adaptadas a su realidad.",
@@ -52,9 +53,30 @@
       ],
       "place": "Perú",
       "period": "2014–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Es una investigación teórica basada en documentos y en la opinión de nueve expertos; no prueba que los desastres ocurran ni que el modelo propuesto reduzca daños. El propio estudio reconoce que su método no permite predecir con exactitud cuándo y dónde ocurrirá un evento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron documentos y escenarios futuros sobre el Perú, con datos públicos y opiniones de 9 expertos nacionales y extranjeros.",
+    "quote": "Además, se obtuvo información de nueve expertos en el tema toma de decisiones para elegir a las variables de trabajo."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar planes de gestión del riesgo de desastres desde los gobiernos locales y regionales del Perú.",
+      "quote": "Los gobiernos locales y regionales deben tomar acciones urgentes en implementar planes de gestión del riesgo de desastre que permita a la población y la biodiversidad crecimiento y sostenibilidad, así como aseguramiento de la vida en el planeta."
+    },
+    {
+      "text": "Incluir a la ciudadanía y a las empresas en el diseño, ejecución y evaluación de las políticas públicas en el Perú.",
+      "quote": "A los responsables de la implementación de las políticas públicas deben tener en consideración la participación ciudadana y empresa privada, de tal manera que sean actores activos y reactivos en la organización, diseño, ejecución, monitoreo y evaluación."
+    },
+    {
+      "text": "Usar el análisis de escenarios futuros para tomar decisiones sobre riesgos de desastres en el Perú.",
+      "quote": "Que los gobiernos deben aplicar métodos prospectivos que les permita la toma de decisiones en la gestión de riesgo de desastres, generando nuevos conocimientos para solucionar problemas sociales y ambientales a mediano y largo plazo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

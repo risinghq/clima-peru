@@ -81,7 +81,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas estudiadas de Ucayali y Madre de Dios, la falta de agua fue generalmente mayor que en el norte de la Amazonía peruana.",
@@ -104,7 +105,8 @@
       ],
       "place": "Ucayali y Madre de Dios",
       "period": "2000–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una falta de agua de menor intensidad abarcó cerca del 80 % de la Amazonía peruana, según dos estimaciones.",
@@ -130,9 +132,22 @@
       ],
       "place": "Amazonía peruana",
       "period": "2004–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las fuentes de lluvia dieron resultados distintos sobre la extensión y el año más severo. El indicador no considera cuánta lluvia cayó en los meses previos para recargar el suelo, y el efecto sobre los árboles también depende del tipo de suelo y de la especie.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y evaporación para calcular la falta de agua en seis zonas de la Amazonía peruana entre 2000 y 2024.",
+    "quote": "To determine the drought periods characteristic of the Peruvian Amazon region and their extension and intensity in different parts of the region, we evaluated the areal average MCWD from 2000 to 2024 for each of the study areas (Figure 4)."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar más fuentes de datos de lluvia para evaluar las sequías en la Amazonía peruana.",
+      "quote": "In the future, this problem must be revisited to apply a greater variety of datasets."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

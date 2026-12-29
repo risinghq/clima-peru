@@ -53,9 +53,19 @@
       ],
       "place": "valle del Mantaro",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La prueba se hizo en un solo módulo de vivienda, por lo que no permite afirmar que el resultado se repita en todas las casas altoandinas. Tampoco demuestra cuánto durarán los paneles en uso real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Instalaron paneles de cáscara de haba en un módulo de vivienda en los Andes peruanos y midieron la temperatura y la humedad durante varias horas.",
+    "quote": "The research followed an experimental approach, installing the panels in a housing module and recording temperature and humidity parameters with high-precision digital instruments across different time scales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,9 +41,24 @@
       ],
       "place": "Proyecto de Ampliación del Aeropuerto Internacional Jorge Chávez",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio identifica fuentes y propone estrategias, pero no demuestra cuánto reducirían las emisiones en la práctica. Su diseño descriptivo y no experimental no permite atribuir reducciones a una medida específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de consumo de combustible para calcular las emisiones de gases de la ampliación del aeropuerto Jorge Chávez, en Perú.",
+    "quote": "La metodología utilizada fue cuantitativa no experimental descriptiva, empleando el análisis de datos de consumo de combustible y siguiendo los lineamientos del Protocolo de GEI y la Norma Técnica Peruana para la cuantificación de la Huella de Carbono."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar la norma para programas de reducción de emisiones y definir responsabilidades en la gestión de gases de efecto invernadero.",
+      "quote": "Destaca la importancia de implementar la Norma ISO 14064 para programas de reducción de emisiones y definir responsabilidades en la gestión de gases de efecto invernadero (GEI)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

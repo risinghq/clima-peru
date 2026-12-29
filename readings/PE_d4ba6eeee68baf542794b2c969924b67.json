@@ -39,7 +39,8 @@
       ],
       "place": "Cordillera de los Andes del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la mayoría de las cordilleras del sur del Perú crece la superficie de los bofedales y los cuerpos de agua.",
@@ -58,9 +59,17 @@
       ],
       "place": "Cordillera de los Andes del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto cambiaron las superficies ni en qué años ocurrió cada cambio. Tampoco precisa las cordilleras o departamentos donde se observó cada resultado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes de satélite y series de tiempo para evaluar los cambios en ambientes con glaciares de los Andes del sur del Perú.",
+    "quote": "Se utilizaron diferentes índices espectrales y análisis de series de tiempo basado en las imágenes de satélite Landsat y MODIS."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

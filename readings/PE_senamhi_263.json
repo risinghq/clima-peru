@@ -43,7 +43,8 @@
       ],
       "place": "distrito de Vilque",
       "period": "1995–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Vilque, las noches de julio bajan en promedio a 3,6 grados bajo cero y el frío aumenta en las zonas más altas.",
@@ -67,7 +68,8 @@
       ],
       "place": "distrito de Vilque",
       "period": "1995–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Vilque, Ccollpacucho pierde por el agua casi 38 toneladas de suelo por hectárea al año, según una estimación.",
@@ -90,9 +92,22 @@
       ],
       "place": "microcuenca Ccollpacucho",
       "period": "1981–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los caudales no fueron medidos directamente en Vilque: fueron estimados usando información de la cuenca del río Coata. El estudio describe condiciones pasadas y no permite saber cómo cambiarán en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros mensuales de lluvia y temperatura de estaciones de Vilque y sus alrededores entre 1995 y 2018.",
+    "quote": "Los datos hidrometeorológicos utilizados corresponden a la red de estaciones terrenas del SENAMHI en el periodo 1995-2018, así como, la base de datos grillados de PISCO producto índice estandarizado de precipitación, y de pérdida de suelo por erosión hídrica, elaborado por la Dirección de Hidrología."
+  },
+  "recommendations": [
+    {
+      "text": "Complementar la información sobre el agua disponible en Vilque con estudios de demanda para proyectos de aprovechamiento hídrico.",
+      "quote": "El estudio hidrológico realizado cubre la necesidad de información de la oferta hídrica superficial, siendo necesario complementar dicha información con estudios de demanda para incorporarlos en proyectos de aprovechamiento hídrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -51,7 +51,8 @@
       ],
       "place": "Huancayo",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huancayo, combinar depósitos, medidas de bajo impacto y colectores más amplios podría reducir el agua acumulada.",
@@ -75,9 +76,24 @@
       ],
       "place": "Huancayo",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados son simulaciones, no mediciones de inundaciones futuras. Los autores advierten que las proyecciones climáticas tienen una resolución espacial limitada y que el modelo simplifica la infiltración del agua en el suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el drenaje de lluvias en Huancayo con datos locales del clima y de la infraestructura, y con proyecciones climáticas hacia 2070.",
+    "quote": "Local hydrometeorological records and stormwater infrastructure data are combined and collected to model runoff response, peak discharge, ponded volume, and network overload."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar con más detalle los impactos sociales y económicos y los costos y beneficios de las medidas de adaptación propuestas.",
+      "quote": "Future research efforts should focus on incorporating climate datasets with higher spatial resolution, along with more detailed evaluations of socio-economic impacts and a complete cost–benefit analysis of the proposed adaptation options."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,7 +43,10 @@
       ],
       "place": "Lote I, Cuenca Talara",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Bellavista, en el Lote I de Talara, la roca de Pariñas presenta las mejores características para almacenar dióxido de carbono.",
@@ -65,9 +68,28 @@
       ],
       "place": "Bellavista, Lote I, Cuenca Talara",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no permite conocer con certeza la hidrogeología de los yacimientos porque usa mapas de escala muy amplia. Tampoco determina bien la capacidad de sellado: la formación Chacra tiene fallas y fracturas, y faltan mediciones de laboratorio sobre sus propiedades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las propiedades geológicas y del agua subterránea del Lote I de Talara y calcularon el volumen disponible para almacenar dióxido de carbono.",
+    "quote": "La metodología se basa en un análisis cualitativo de las propiedades geológicas e hidrogeológicas del Lote I para almacenar CO2 y un cálculo del volumen disponible para el AGC."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar en laboratorio las propiedades físicas de la roca que sellaría el dióxido de carbono en el Lote I de Talara.",
+      "quote": "Por lo tanto, son necesarios análisis de laboratorio para conocer las propiedades físicas de la roca sello y estudios a una escala menor para reconocer mejor la hidrogeología del Lote I."
+    },
+    {
+      "text": "Realizar estudios más detallados del agua subterránea del Lote I de Talara.",
+      "quote": "Por lo tanto, son necesarios análisis de laboratorio para conocer las propiedades físicas de la roca sello y estudios a una escala menor para reconocer mejor la hidrogeología del Lote I."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

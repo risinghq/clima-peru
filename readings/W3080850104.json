@@ -52,9 +52,22 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El artículo no mide directamente el cambio de temperatura ni cuantifica las emisiones de estas actividades. Sus conclusiones se limitan a los casos andinos estudiados y no se pueden extender automáticamente a otros lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la producción de coca y la minería de oro en Colombia y Perú mediante estudios de casos.",
+    "quote": "Our case studies focus on coca production and gold mining."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar en la región andina los procesos que dañan el ambiente e identificar los recursos y organizaciones que los sostienen.",
+      "quote": "A first step on this path is to reflexively evaluate the treadmills currently active in the region, with an eye on identifying the resources and social organization that sustain them."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

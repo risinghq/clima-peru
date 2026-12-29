@@ -62,7 +62,10 @@
       ],
       "place": null,
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, un diseño de edificios redujo una cuarta parte de la energía para climatización, con pruebas simuladas para la costa y la selva.",
@@ -84,9 +87,19 @@
       ],
       "place": null,
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo se basa en modelación y simulación, con un diseño transversal y no experimental; no demuestra el desempeño de estas soluciones en obras construidas ni su comportamiento a largo plazo. Tampoco permite afirmar que los resultados se repitan en toda la infraestructura peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon distintas mezclas de concreto y diseños de edificios con materiales locales y condiciones climáticas del Perú.",
+    "quote": "Este enfoque permitió la modelización y evaluación de múltiples dosificaciones, en las cuales se integraron subproductos industriales y materiales de 24th LACCEI International Multi-Conference for Engineering, Education, and Technology: “Engineering without Borders: Artificial Intelligence, Knowledge, Innovation, and Alliances for a Future from the Americas”. Hybrid Event, Santiago-Chile, July 15 - 17, 2026 3 origen local como reemplazo parcial del clinker, optimizando así el desempeño ambiental de la mezcla."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

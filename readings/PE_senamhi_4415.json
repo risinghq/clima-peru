@@ -40,7 +40,8 @@
       ],
       "place": "zona sur del departamento de Puno",
       "period": "1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En una zona de Puno, la papa amarga mostró un comportamiento de regular a bueno pese a la sequía.",
@@ -63,9 +64,24 @@
       ],
       "place": "Pucará, Azángaro, Arapa, Taraco y Juliaca",
       "period": "1998",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Es una evaluación parcial de campo y no calcula cuánto cayó la producción ni compara con años normales. El informe atribuye los daños a la falta de lluvias, pero no separa sus efectos de los del fenómeno de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron los cultivos durante recorridos por las zonas norte, noreste y noroeste de Puno en 1998.",
+    "quote": "Con motivo de continuar con las evaluaciones programadas se prosiguio con los : viajes de rutina, esta vez por la Zona Norte, Nor Este y Nor Oeste del departamento de Puno, con las siguientes observaciones:"
+  },
+  "recommendations": [
+    {
+      "text": "Realizar campañas de sanidad vegetal en todo Puno con la participación de las entidades encargadas del agro.",
+      "quote": "Realizar campañas fitosanitarias en todo el departamento de Puno con la OS A TS participación de las entidades encargadas en el Agro."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

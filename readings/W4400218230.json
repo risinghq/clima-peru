@@ -97,7 +97,8 @@
       ],
       "place": "cordillera Urubamba",
       "period": "aproximadamente 1660–2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la mayoría de las cordilleras estudiadas de Perú y Bolivia, los glaciares perdieron más de la mitad de su superficie hasta el 2000.",
@@ -114,9 +115,22 @@
       ],
       "place": "cordilleras de Perú y Bolivia",
       "period": "aproximadamente 1660–2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no incluyó los glaciares que ya habían desaparecido. Las fechas de avance de los glaciares son aproximadas y varían dentro de cada región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la extensión de más de 5 500 glaciares de los Andes durante la Pequeña Edad de Hielo con su extensión en el año 2000, usando huellas dejadas por el hielo.",
+    "quote": "Specifically, we extended year 2000 glacier outlines (RGI Consortium, 2017) to LIA moraine crests and trimlines using the established workflows of Davies et al. (2020), Davies and Glasser, (2012), Meier et al. (2018), Carrivick and Heckmann et al. (2019), Carrivick and Boston et al. (2019), Carrivick et al. (2020, 2022, 2023) and Lee et al. (2021), and in accordance with many other sub‐regional (e.g., Baumann et al., 2009; Weber et al., 2019, 2020) and national‐coverage efforts of LIA glacier extent mapping (e.g., Fischer et al., 2015; Hannesdottir et al., 2020; Martín‐Moreno et al., 2017)."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar las estrategias de conservación y cuidado del ambiente ante la expansión de terrenos descubiertos por los glaciares.",
+      "quote": "Analyzing glacier area change by river basins and by protected areas leads us to suggest that conservation and environmental management strategies should be re‐visited as proglacial areas expand."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

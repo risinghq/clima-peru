@@ -43,7 +43,10 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, una encuesta vinculó el hidrógeno verde con la cooperación entre instituciones frente al cambio climático.",
@@ -59,7 +62,8 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Perú, una encuesta no encontró pruebas concluyentes de que el hidrógeno verde cambie la percepción del cambio climático.",
@@ -75,9 +79,34 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La muestra fue no probabilística y tuvo solo 80 participantes vinculados al sector, por lo que los resultados no representan a toda la población peruana. Al ser una encuesta de un solo momento, no permite afirmar relaciones de causa y efecto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron por internet a 80 personas vinculadas con energía, gobierno y academia en Perú sobre el hidrógeno verde y las políticas climáticas en 2024.",
+    "quote": "This survey aligned with the indicators specified in the consistency matrix and gathered data on the feasibility of mitigation policies, public perception, interinstitutional cooperation, as well as the potential for development, economic benefits, and the environmental impact of GH."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir el hidrógeno verde en la planificación energética y climática del Perú.",
+      "quote": "Considering the emerging influence of GH on mitigation policies, it is proposed that GH be included as an essential component in the country’s energy and climate planning."
+    },
+    {
+      "text": "Priorizar la inversión pública en equipos para producir hidrógeno verde en Perú.",
+      "quote": "First, the development of GH infrastructure is essential; therefore, government institutions should prioritize the creation of ap-propriate infrastructure, such as investment in electrolysis technology."
+    },
+    {
+      "text": "Crear alianzas entre el gobierno, las empresas y la academia para compartir conocimientos y recursos sobre el hidrógeno verde.",
+      "quote": "There-fore, the creation of strategic alliances and collaboration networks is recommended to improve the exchange of knowledge and resources."
+    },
+    {
+      "text": "Realizar campañas amplias y sostenidas para informar sobre el hidrógeno verde en Perú.",
+      "quote": "Given that GH has begun to influence public awareness and perception of CC in Peru, albeit modestly, the implementation of broad and sustained informational campaigns is recommended."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

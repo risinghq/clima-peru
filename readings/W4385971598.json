@@ -45,7 +45,8 @@
       ],
       "place": "zona periférica de la ciudad de Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, tres de cada cuatro encuestados dijeron no saber nada sobre cómo gestionar el riesgo de desastres.",
@@ -68,7 +69,8 @@
       ],
       "place": "zona urbana de Puno",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En San Valentín, Puno, más de 60 viviendas tienen fallas estructurales y algunas ya son inhabitables.",
@@ -91,9 +93,22 @@
       ],
       "place": "urbanización San Valentín, Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica vulnerabilidad social y económica, pero no predice cuándo ocurrirá un desastre ni calcula daños futuros por el cambio climático. Tampoco demuestra que el cambio climático haya causado cada peligro registrado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 256 jefes de hogar en Puno y combinaron 14 indicadores sociales y económicos para elaborar un mapa de vulnerabilidad.",
+    "quote": "El mapeo de la vulnerabilidad socioeconómica a los peligros identificados, se realizó a partir de 14 indicadores, seleccionados bajo una exhaustiva revisión bibliográfica."
+  },
+  "recommendations": [
+    {
+      "text": "Crear conciencia sobre los peligros y la vulnerabilidad en Puno y formar alianzas entre sectores para responder y recuperarse ante desastres.",
+      "quote": "Es esencial que se realice una toma de conciencia de los peligros y vulnerabilidad y trabajar con alianzas estratégicas en diferentes sectores, salud y educación entre las principales, para una adecuada respuesta y recuperación en caso de desastre."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

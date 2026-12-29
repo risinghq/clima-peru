@@ -44,9 +44,19 @@
       ],
       "place": "Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las cifras son estimaciones para un escenario de desborde extremo, no un pronóstico de lo que ocurrirá. El cálculo presenta incertidumbre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon una inundación y usaron el censo peruano de 2007 para calcular la vulnerabilidad en Huaraz y evaluar los efectos de una alerta temprana.",
+    "quote": "Using the flow simulation and the Peru Census 2007, a map of vulnerability was generated indicating that the most vulnerable areas are near the river."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

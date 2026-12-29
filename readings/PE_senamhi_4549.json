@@ -43,7 +43,10 @@
       ],
       "place": "región Lima",
       "period": "campaña agrícola 2022-2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la región Lima, dos de cada tres avisos de daño de marzo de 2023 llegaron en solo tres días.",
@@ -68,7 +71,8 @@
       ],
       "place": "región Lima",
       "period": "marzo de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cochas, un seguro por 21 días secos o más habría pagado en cinco de los 43 años simulados.",
@@ -92,9 +96,33 @@
       ],
       "place": "sector estadístico Cochas, distrito de Gorgor, provincia de Cajatambo",
       "period": "1981-2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El propio estudio advierte que el historial del seguro es corto y no refleja por completo el riesgo climático. La propuesta es un ejemplo: aún recomienda probar otros índices, hacer simulaciones y definir el diseño final.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Evaluar el pago escalonado de las indemnizaciones del seguro propuesto para la región Lima.",
+      "quote": "Complementar esta propuesta con simulaciones de Montecarlo y evaluar el pago escalonado de las indemnizaciones"
+    },
+    {
+      "text": "Evaluar otras medidas del clima y ampliar el análisis a otras regiones del Perú.",
+      "quote": "Evaluar otros índices climáticos y ampliar el análisis a otras regiones del territorio nacional"
+    },
+    {
+      "text": "Probar durante los períodos lluviosos el cálculo propuesto para el seguro en la región Lima.",
+      "quote": "Probar el modelo para los períodos lluviosos."
+    },
+    {
+      "text": "Coordinar el trabajo entre las entidades de clima y agricultura para desarrollar nuevas medidas del clima.",
+      "quote": "Coordinar el trabajo conjunto entre el Senamhi y la Dirección General de Asociatividad, Servicios Financieros y Seguros del Midagri para el desarrollo de nuevos índices climáticos"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

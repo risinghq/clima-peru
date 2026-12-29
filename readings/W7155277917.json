@@ -44,7 +44,8 @@
       ],
       "place": "glaciar Gueshgue, cordillera Blanca",
       "period": "2020–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la parte frontal del glaciar Gueshgue, el hielo perdió más de 50 metros de espesor y abrió una laguna en dos años.",
@@ -68,9 +69,30 @@
       ],
       "place": "frente del glaciar Gueshgue",
       "period": "2020–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El propio informe dice que la reconstrucción de la zona de acumulación no dio buenos resultados. Por eso no permite afirmar con seguridad si todo el glaciar ganó o perdió masa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron los cambios del hielo del glaciar Gueshgue, en la Cordillera Blanca, entre 2019 y 2022 con imágenes de drones y satélites.",
+    "quote": "El glaciar Gueshgue, ubicado en la Cordillera Blanca del Perú, ha sido estudiado por el INAIGEM entre 2019 y 2022 mediante el método geodésico, que utiliza imágenes captadas por drones y satélites para medir los cambios en el hielo."
+  },
+  "recommendations": [
+    {
+      "text": "Complementar las imágenes con mediciones directas en campo, especialmente en las zonas de difícil acceso.",
+      "quote": "El uso de tecnología geodésica ha demostrado ser muy útil para monitorear estos cambios, aunque también se recomienda complementar estos estudios con mediciones directas en campo, especialmente en zonas de difícil acceso."
+    },
+    {
+      "text": "Medir en campo la densidad del hielo y de la nieve para calcular con mayor precisión los cambios del glaciar.",
+      "quote": "Estos valores deberán ser registrados en estudios de medición directa en campañas de campo."
+    },
+    {
+      "text": "Realizar trabajos con fotografías del glaciar Gueshgue en períodos posteriores para conocer la pérdida de hielo.",
+      "quote": "En el estudio realizado en el glaciar Gueshgue, se utilizaron datos previos, y se considera necesario realizar trabajos fotogramétricos para períodos posteriores."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

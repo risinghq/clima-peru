@@ -94,7 +94,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1988–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la vertiente oriental de la Cordillera Blanca, en 2022 ya no quedaban glaciares por debajo de 4 400 metros.",
@@ -117,7 +118,8 @@
       ],
       "place": "vertiente oriental de la Cordillera Blanca",
       "period": "1988–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la vertiente del Pacífico de la Cordillera Blanca, la zona de nieve cayó a su nivel más bajo en 2015-2016, con 165,56 kilómetros cuadrados.",
@@ -140,9 +142,22 @@
       ],
       "place": "vertiente del Pacífico de la Cordillera Blanca",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El método puede sobreestimar glaciares pequeños y subestimar zonas con sedimentos, sombras o pendientes pronunciadas. No permite atribuir cada cambio a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Cartografiaron la nieve acumulada en los glaciares de la Cordillera Blanca entre 1988 y 2023 con imágenes satelitales.",
+    "quote": "In this study, we developed an open-source tool to map the accumulation area of glaciers in the Cordillera Blanca, Peru (1988–2023), using Landsat images, spectral indices, and the Otsu method."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si el calentamiento intensifica el efecto de El Niño sobre la nieve acumulada en la Cordillera Blanca.",
+      "quote": "However, further research is required to confirm this relationship."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

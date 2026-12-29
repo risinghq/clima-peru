@@ -40,9 +40,26 @@
       ],
       "place": null,
       "period": "2004–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa qué departamentos corresponden a las zonas de mayor cosecha. Estas relaciones no demuestran por sí solas que el clima sea la causa de todos los cambios productivos ni prueban qué medidas funcionarían.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos climáticos, económicos y de producción de limón, papa y plátano en las regiones peruanas de mayor cosecha entre 2004 y 2024.",
+    "quote": "En esta investigación se realizó un análisis a las variables climáticas, económicas y productivas en la producción de limón, papa y plátano en las regiones peruanas con mayor volumen de cosecha para los años 2004-2024."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar una política diferenciada para cada cultivo según sus características agrícolas.",
+      "quote": "Se pude concluir que cada cultivo requiere una política diferenciada según la característica agrícola, favoreciendo la ampliación con frutos similares a los de la muestra para eliminar los riesgos climáticos."
+    },
+    {
+      "text": "Investigar la inclusión de datos por departamento sobre sistemas de alerta temprana ante fenómenos climáticos.",
+      "quote": "Además, se propone identificar la inclusión de variables por departamentos de sistemas de alerta temprana ante fenómenos climáticos como El niño."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

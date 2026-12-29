@@ -44,7 +44,8 @@
       ],
       "place": "subcuenca del río Vilcanota",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la subcuenca del Vilcanota, los regantes valoran el agua por su sentido religioso e histórico, además de su uso práctico.",
@@ -64,9 +65,22 @@
       ],
       "place": "subcuenca del río Vilcanota",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que el consumo de los hogares cause por sí solo la vulnerabilidad hídrica. Los valores sociales recogidos corresponden a actores locales de las comisiones de regantes, no necesariamente a toda la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los flujos de agua y las actividades de la población en la subcuenca del Vilcanota, en Cusco.",
+    "quote": "El valor ecológico se halló mediante la integración de los flujos hidrológicos y el metabolismo social encontrando un alto consumo del sector hogares (urbano: 265151,71 m3/h, rural: 163087,50 m3/h)."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar las distintas formas de valorar el agua para mejorar su gestión en la cuenca del Vilcanota.",
+      "quote": "Es entonces necesario incorporar diversos lenguajes de valoración que reconozcan la pluralidad del valor del agua como servicio ecosistémico de la cuenca del río Vilcanota, ubicada en la región Cusco, para mejorar la gestión de los recursos hídricos en un contexto de desigualdad social, presión antrópica, estrés hídrico y cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

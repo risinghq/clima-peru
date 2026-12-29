@@ -44,7 +44,10 @@
       ],
       "place": "Planta de Tratamiento de Aguas Residuales Totora",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si captura el metano, la planta de Totora podría generar electricidad y calor para sus operaciones en Ayacucho.",
@@ -67,9 +70,32 @@
       ],
       "place": "Planta de Tratamiento de Aguas Residuales Totora",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La producción de energía es una propuesta calculada, no una instalación probada en funcionamiento. Las mediciones de metano corresponden a la operación evaluada en 2015 y no permiten saber cómo cambia la emisión en otros años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el gas en los canales de ventilación de los seis tanques de la planta de Totora, en Ayacucho, con datos de operación de 2015.",
+    "quote": "Finalmente en la delimitación temporal, la identificación y evaluación de las instalaciones y procesos del tratamiento de aguas servidas en la PTAR de Totora se realizarán con los datos e información histórica pertinente, enfatizando la generación y emisión del gas de efecto invernadero metano por parte de los tanques Imhoff así como la propuesta de su aprovechamiento energético hasta el año base de 2015."
+  },
+  "recommendations": [
+    {
+      "text": "Recuperar el metano de la planta de Totora para producir energía para sus operaciones.",
+      "quote": "El biogás, caracterizado por su contenido de metano, considerado como un gas con alto contenido energético, calificado como un hidrocarburo limpio, debe ser recuperado indiscutiblemente para su aprovechamiento energético en la planta, a cambio de su descarga directa al aire con los problemas ambientales y las consecuencias que ello implica en la región y el país."
+    },
+    {
+      "text": "Implementar un sistema de gestión ambiental para toda la planta de Totora a cargo de SEDA Ayacucho.",
+      "quote": "Finalmente, en vista de las emisiones de GEI provenientes de los tanques Imhoff, es recomendable que la EPS SEDA Ayacucho implemente un SGA integrado para la PTAR de Totora, considerando las siguientes normas NTP vinculantes:"
+    },
+    {
+      "text": "Asignar recursos y personal para mejorar la operación y el control del tratamiento de aguas residuales en Totora.",
+      "quote": "Atención y suministro de recursos y personal que garanticen una operación y control más eficiente del proceso y la ingeniería del tratamiento de aguas residuales, con una permanente evaluación de parámetros por parte del laboratorio, comprendiéndose que es una planta con gran beneficio social y ambiental, que debería considerarse en la gestión pública para su soporte económico y funcionamiento sostenible, sin que expiren y queden abandonados en el tiempo como algunas plantas de otras localidades."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

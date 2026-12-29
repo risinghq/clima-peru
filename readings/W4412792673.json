@@ -99,7 +99,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, el forraje junto al aliso y el ciprés tuvo menos proteína en invierno que en verano.",
@@ -117,9 +118,17 @@
       ],
       "place": "Amazonía peruana",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a las especies y condiciones agroecológicas evaluadas. No permiten generalizar a toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon árboles y un campo abierto en la Amazonía peruana, durante invierno y verano, con parcelas distribuidas al azar en bloques.",
+    "quote": "A completely randomized block experimental design with a bifactorial arrangement (4A × 2S, where factor A represents tree species and open field and factor S, represents seasonality) was applied."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -56,7 +56,10 @@
       ],
       "place": "valle de Chancay",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Chancay, dejar bajar el agua del suelo por momentos ahorró más de 3000 metros cúbicos por hectárea, con poca merma de arroz.",
@@ -79,9 +82,29 @@
       ],
       "place": "valle de Chancay",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los ensayos se hicieron en valles y condiciones específicas, por lo que no aseguran los mismos resultados en todo el Perú. En la siembra directa, los autores advierten que pueden proliferar malezas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Aplicar fertilizante con nitrógeno en las fases críticas del cultivo de arroz y sembrar directamente en suelo seco en el Perú.",
+      "quote": "Entre las principales recomendaciones se incluye la incorporación del fertilizante nitrogenado en las fases críticas del cultivo y el uso de siembra directa en suelo seco, en lugar del método de trasplante."
+    },
+    {
+      "text": "Crear servicios públicos y privados para difundir las tecnologías de cultivo de arroz en el Perú.",
+      "quote": "2. Implementar servicios de extensión público-privado, considerando el mecanismo de obras por impuestos para difundir tecnologías mencionadas en este documento."
+    },
+    {
+      "text": "Promover organizaciones regionales de agricultores líderes conectadas con redes impulsadas por los gobiernos regionales de los valles arroceros.",
+      "quote": "3. Promover la formación de organizaciones regionales dirigidas por agricultores líderes con capacidad de gestión, integrados a redes de extensión fomentadas por los gobiernos regionales a los cuales pertenecen los valles arroceros."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

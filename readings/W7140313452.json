@@ -93,7 +93,8 @@
       ],
       "place": "provincia de Candarave, cabeceras de la cuenca del río Locumba",
       "period": "2010–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Candarave, las áreas sin desertificación bajaron de casi una cuarta parte a solo 5% del territorio entre 2010 y 2025.",
@@ -117,7 +118,8 @@
       ],
       "place": "provincia de Candarave",
       "period": "2010–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las partes altas de Candarave, las condiciones relacionadas con la desertificación variaron mucho entre 2010 y 2025.",
@@ -141,9 +143,30 @@
       ],
       "place": "zonas altas de la provincia de Candarave",
       "period": "2010–2025",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El índice no fue validado directamente en campo y una superficie desnuda puede deberse a condiciones naturales, salinidad, glaciares o relieve, no necesariamente a degradación. Además, solo se analizaron siete fechas, por lo que no permite distinguir bien entre cambios duraderos y fluctuaciones climáticas de corto plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de Candarave entre 2010 y 2025, con datos de vegetación, humedad, tamaño de partículas del suelo y luz reflejada.",
+    "quote": "This study evaluated the spatial-temporal dynamics of desertification in the province of Candarave (Tacna, Peru) by integrating the Remote Sensing-based Desertification Index (RSDI), constructed from a principal component analysis incorporating four biophysical indicators: vegetation greenness, surface moisture, soil grain size, and fraction of solar radiation reflected (albedo), derived from Landsat 5 and 8 satellite images processed in Google Earth Engine."
+  },
+  "recommendations": [
+    {
+      "text": "Planificar el uso del agua en la cuenca de Candarave según sus variaciones y las necesidades a largo plazo.",
+      "quote": "It also demonstrates the urgency of implementing adaptive water management at the watershed scale, based on integrated water resource planning that considers hydrological variability and long-term sustainability challenges in a context of accelerated climate change."
+    },
+    {
+      "text": "Reforzar la planificación de la conservación de los ecosistemas altoandinos de Tacna.",
+      "quote": "This multitemporal analysis allows us to anticipate the evolution of desertification and highlights the need to strengthen conservation planning in order to reduce the degradation of strategic high Andean ecosystems in the Tacna region."
+    },
+    {
+      "text": "Investigar los cambios en Candarave con datos del agua, del suelo y de las condiciones sociales y económicas.",
+      "quote": "Future studies should incorporate a broader set of indicators, including hydrological and edaphic variables, as well as socioeconomic variables, which were not considered in the present analysis and are essential for a comprehensive assessment of the ecological changes observed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

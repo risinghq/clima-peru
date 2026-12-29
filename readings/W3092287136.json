@@ -40,9 +40,36 @@
       ],
       "place": "zona del río Itaya",
       "period": "2014–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El balance de carbono se midió en tres lugares de la zona del río Itaya, por lo que no basta para calcular las emisiones de toda la Amazonía. Para extender el cálculo se necesita conocer el área afectada y la intensidad de la tala.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada mes las entradas y salidas de carbono del suelo en tres bosques de la región del Itaya, durante cuatro años, entre 2014 y 2018.",
+    "quote": "The second field experiment was to measure the peat C balance in the Itaya region on a monthly basis during four consecutive years (2014-2018)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar la intensidad y la frecuencia de la cosecha de aguajes en los bosques inundables de la Amazonía peruana.",
+      "quote": "It should be further assessed what harvesting intensity are typical, and at what time interval sites are commonly harvested."
+    },
+    {
+      "text": "Incluir la intensidad de cosecha de aguajes en los mapas de suelos y cobertura vegetal de la Amazonía peruana.",
+      "quote": "The intensity of harvesting should ideally be included in such maps, since the intensity of forest degradation had different effects on the peat C balance (Chapter 5)."
+    },
+    {
+      "text": "Medir y comunicar la disponibilidad de nitrógeno y la humedad del suelo en estudios sobre cambios de uso de la tierra en los trópicos.",
+      "quote": "These variables should therefore systematically be measured and reported."
+    },
+    {
+      "text": "Incluir las etapas intermedias de uso de la tierra al investigar cambios de uso y emisiones en los trópicos.",
+      "quote": "In addition, studies considering a LUC transition pathway should include in their design all intermediate land use stages (e.g. degraded forest) susceptible to modify N cycling, since these affect N2O and NO emissions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

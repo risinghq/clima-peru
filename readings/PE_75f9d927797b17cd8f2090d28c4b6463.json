@@ -42,7 +42,8 @@
       ],
       "place": "provincia de Cusco",
       "period": "1964–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Kayra, Cusco, la temperatura máxima aumentó con la intensidad de El Niño y alcanzó su valor más alto en octubre.",
@@ -62,7 +63,8 @@
       ],
       "place": "provincia de Cusco",
       "period": "1964–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Kayra, Cusco, las temperaturas mínimas no mostraron una diferencia clara entre los periodos con El Niño y sin él.",
@@ -82,9 +84,17 @@
       ],
       "place": "provincia de Cusco",
       "period": "1964–2014",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Es un estudio correlacional y no experimental: no permite afirmar que El Niño cause por sí solo esos cambios. Los datos provienen de la estación Kayra, por lo que no representan necesariamente toda la provincia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y temperatura de la estación Kayra, en Cusco, con un indicador de El Niño entre 1964 y 2014.",
+    "quote": "La presente investigación se realizó con la finalidad de analizar la relación entre el fenómeno El Niño y la variabilidad climática en la Provincia de Cusco, 1964 – 2014, para ello se tomaron los datos históricos de precipitación y temperatura brindadas por el Servicio Nacional de Meteorología e Hidrología (SENAMHI) del Perú correspondientes a la estación de Kayra y los datos del Índice Costero El Niño (ICEN) dados por el Instituto Geofísico del Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

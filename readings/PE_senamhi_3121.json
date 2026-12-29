@@ -47,7 +47,8 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En Tacna, casi un tercio de los distritos tiene vulnerabilidad alta ante la sequía y otro tanto, muy alta.",
@@ -71,9 +72,30 @@
       ],
       "place": "departamento de Tacna",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no incluye información sobre la capacidad de adaptación de la población o los sistemas. Sus resultados describen vulnerabilidad, pero no calculan por sí solos el riesgo ni los daños de una sequía específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la vulnerabilidad a la sequía en los distritos del Perú con datos sociales, económicos y ambientales.",
+    "quote": "El presente estudio tuvo por objetivo determinar áreas vulnerables a la sequía en el Perú desde un enfoque multidimensional, utilizando indicadores sociales, económicos y ambientales."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar estudios locales sobre los efectos de la sequía en los distritos más vulnerables del Perú.",
+      "quote": "Priorizar estudios locales de vulnerabilidad a la sequía es fundamental para comprender los impactos específicos que este peligro puede tener en una región, distrito o cuenca."
+    },
+    {
+      "text": "Generar información sobre cómo las poblaciones del Perú hacen frente a la sequía.",
+      "quote": "Sin embargo, para obtener el panorama completo de la vulnerabilidad en sus tres componentes es necesario generar información de capacidad adaptación, como los sistemas o población hacen frente a la sequía para reducir los impactos negativos."
+    },
+    {
+      "text": "Crear un registro nacional de los impactos de la sequía para facilitar la planificación.",
+      "quote": "La creación de un repositorio de impactos de la sequía es crucial por varias razones, ya que proporciona información valiosa que puede utilizarse para la toma de decisiones, la planificación estratégica y la implementación de medidas de mitigación y adaptación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

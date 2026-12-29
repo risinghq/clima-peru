@@ -42,7 +42,8 @@
       ],
       "place": "río Rímac",
       "period": "febrero de 1994",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En febrero de 1994, las lluvias en el norte del Perú superaron lo normal y causaron desbordes e inundaciones.",
@@ -58,7 +59,8 @@
       ],
       "place": "zona norte del Perú",
       "period": "febrero de 1994",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En febrero de 1994, las lluvias en el sur del Perú elevaron los caudales y llenaron reservorios, con impactos en la agricultura y la infraestructura.",
@@ -78,9 +80,22 @@
       ],
       "place": "reservorio Aguada Blanca",
       "period": "febrero de 1994",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe principalmente la situación hidrológica de febrero de 1994 y no permite afirmar que esos patrones se mantuvieran en otros años. Tampoco identifica con precisión qué departamentos abarcan las zonas norte y sur.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales de los ríos con sus promedios históricos y revisaron las reservas de agua en el Perú en febrero de 1994.",
+    "quote": "El informe hidrológico nacional de febrero de 1994 revela un comportamiento variable en las cuencas del Perú: el río Rímac registró un déficit del 4,4% en su caudal (46,33 m³/s) respecto a su media histórica, aunque con reservas en lagunas reguladas que aseguran el abastecimiento de agua para Lima."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los sistemas de almacenamiento de agua para reducir los daños causados por años húmedos.",
+      "quote": "El informe destaca la necesidad de mejorar los sistemas de almacenamiento para mitigar los efectos de años húmedos como 1993/94, donde los excesos de agua causaron daños significativos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

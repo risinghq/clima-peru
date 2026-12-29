@@ -86,7 +86,10 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, cambiar llantas concentra casi dos tercios del impacto ambiental del camión diésel y cerca de la mitad del de gas natural.",
@@ -109,7 +112,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima, pasar una flota de 30 camiones a gas natural podría evitar 2 530 toneladas de dióxido de carbono equivalente en diez años.",
@@ -132,9 +136,32 @@
       ],
       "place": "Lima Metropolitana",
       "period": "hacia 2034",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara un solo camión de cada tipo y solo 38 servicios de una empresa en Lima; sus resultados no representan automáticamente a otras flotas o regiones. No incluye plenamente la fabricación de los vehículos ni un análisis de costos, y la comparación mezcla el combustible con la renovación tecnológica del camión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el consumo de energía y los impactos ambientales de dos camiones con datos de 38 servicios por vehículo en Lima durante 2024.",
+    "quote": "At the service level, the activity-normalized energy intensities (Equation (4)) are 2.209 ± 0.257 MJ/(m3·km) for diesel and 1.237 ± 0.141 MJ/(m3·km) for CNG over n = 38 documented services per vehicle; the 95% confidence intervals of the means—[2.127, 2.291] and [1.192, 1.282]—do not overlap, and Welch’s test rejects the equality of means (t = 20.4; df ≈ 57; p < 0.001)."
+  },
+  "recommendations": [
+    {
+      "text": "Complementar el cambio a gas natural con llantas de baja resistencia al rodaje para reducir el consumo de combustible.",
+      "quote": "A comprehen-sive strategy should complement diesel → CNG substitution with (i) certified retreading programs that extend tire service life, (ii) adoption of low rolling-resistance tires that reduce both fuel consumption and replacement frequency, and (iii) establishment of end-of-life tire recycling chains to recover rubber and steel, an option whose feasibility in the Pe-ruvian context is documented by Aparcana and Salhofer [65] for local recycling chains."
+    },
+    {
+      "text": "Crear programas certificados para renovar las llantas usadas y prolongar su vida útil en la flota.",
+      "quote": "A comprehen-sive strategy should complement diesel → CNG substitution with (i) certified retreading programs that extend tire service life, (ii) adoption of low rolling-resistance tires that reduce both fuel consumption and replacement frequency, and (iii) establishment of end-of-life tire recycling chains to recover rubber and steel, an option whose feasibility in the Pe-ruvian context is documented by Aparcana and Salhofer [65] for local recycling chains."
+    },
+    {
+      "text": "Crear cadenas de reciclaje de llantas al final de su vida útil para recuperar caucho y acero.",
+      "quote": "A comprehen-sive strategy should complement diesel → CNG substitution with (i) certified retreading programs that extend tire service life, (ii) adoption of low rolling-resistance tires that reduce both fuel consumption and replacement frequency, and (iii) establishment of end-of-life tire recycling chains to recover rubber and steel, an option whose feasibility in the Pe-ruvian context is documented by Aparcana and Salhofer [65] for local recycling chains."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

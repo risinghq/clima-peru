@@ -40,7 +40,8 @@
       ],
       "place": "microcuencas Sansare y Marcajay",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Sansare y Marcajay, los canales con piedra, barro vitrificado o revestimiento liso serían las opciones más convenientes.",
@@ -59,9 +60,17 @@
       ],
       "place": "microcuencas Sansare y Marcajay",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no permite saber cuánto aumentaría el flujo de agua en la práctica ni cuánto costaría cada alternativa. Tampoco informa cuánto durarían sus beneficios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron con un modelo el comportamiento del agua y compararon costos y beneficios de sistemas de amunas en Sansare y Marcajay.",
+    "quote": "Se utilizó el modelo hidrológico CUBHIC 2.0 y el método de valoración económica cambios en la productividad, además de un análisis de inversiones con los indicadores VAN, TIR y B/C."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

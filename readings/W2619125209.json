@@ -39,7 +39,10 @@
       ],
       "place": "Perú",
       "period": "2014",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Dos planes de Perú para reducir la pérdida de bosques dejan dudas sobre su eficacia: no explican bien cómo actuar ni cómo coordinarse con otros sectores.",
@@ -57,9 +60,22 @@
       ],
       "place": "Perú",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza dos documentos y siete entrevistas, no la ejecución real de las medidas. La estrategia nacional de REDD+ quedó fuera porque aún se estaba preparando.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a siete informantes clave en Lima entre marzo y abril de 2014 para conocer el proceso de reducción de emisiones por pérdida de bosques.",
+    "quote": "In order to gain more nuanced information on the ongoing REDD+ process in Peru seven semi-structured interviews were done with key informants in Lima during March-April in 2014."
+  },
+  "recommendations": [
+    {
+      "text": "Dar más detalles para evaluar y fortalecer los vínculos con otras iniciativas y mecanismos en Perú.",
+      "quote": "While REDD+ is figured to play an important role in international climate negotiations, the results of this study show that more detail need to be given to assess and strengthen the links to other initiatives and mechanisms in order for REDD+ to achieve efficient, effective and equitable outcomes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -53,7 +53,10 @@
       ],
       "place": "Laguna 513 y ciudad de Carhuaz",
       "period": "2010",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Una crecida podría llegar cerca de Carhuaz en alrededor de media hora a hora y media, según el tamaño de la avalancha.",
@@ -77,7 +80,8 @@
       ],
       "place": "Cuenca del río Chucchún, cerca de Carhuaz",
       "period": "escenarios futuros",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Carhuaz usó el mapa de peligro de la cuenca del Chucchún para definir rutas de evacuación ante emergencias.",
@@ -97,9 +101,24 @@
       ],
       "place": "Cuenca del río Chucchún y ciudad de Carhuaz",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "No permite saber cada cuánto ocurrirá una crecida: los autores dicen que no hay base estadística para calcular periodos de retorno. Tampoco recomienda hacer mapas solo con modelos, porque deben verificarse en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo podrían ocurrir crecidas desde la laguna 513 hacia Carhuaz con imágenes satelitales, datos del terreno y observaciones de campo.",
+    "quote": "Furthermore, they are open access for scientific stud-ies. Based on the calibration and validation of the models with the 2010 event we develop different hazard scenarios for the purpose of generating a hazard map for the town of Carhuaz using results from modelling and field work."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo las suposiciones y los métodos de cálculo influyen en la altura y la velocidad de las crecidas.",
+      "quote": "More research, however, is needed to systemati-cally investigate the influence of scenario definition, choice of model type and parameters on final inundation heights, flow velocities and other hazard parameters."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

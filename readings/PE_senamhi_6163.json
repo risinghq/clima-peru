@@ -64,7 +64,8 @@
       ],
       "place": "estación Túnel Cero, distrito de Sancos",
       "period": "1994–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, la temperatura máxima de Sancos subiría casi tres grados hacia 2050.",
@@ -89,9 +90,31 @@
       ],
       "place": "distrito de Sancos",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen del escenario de emisiones y no son un pronóstico exacto para cada año. El balance hídrico muestra necesidades promedio, no garantiza la disponibilidad de agua en cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Capacitar en riego nocturno por aspersión, cobertizos y cortinas rompeviento contra las heladas en Sancos.",
+      "quote": "Dado que este es el riesgo más recurrente y dañino, especialmente en las zonas altas donde las temperaturas pueden mantenerse bajo cinco grados durante todo el año, se deben fortalecer las capacitaciones en medidas de mitigación como el riego por aspersión nocturno, el uso de cobertizos o la instalación de cortinas rompeviento."
+    },
+    {
+      "text": "Asegurar el riego en Sancos durante la maduración de los cultivos en las épocas secas.",
+      "quote": "Para las épocas secas, especialmente en otoño, debe asegurarse el riego durante la maduración de los cultivos, ya que la precipitación desaparece más rápidamente y puede comprometer el rendimiento final."
+    },
+    {
+      "text": "Cultivar en Sancos solo en zonas aptas y evitar la expansión hacia laderas o sectores altos.",
+      "quote": "La agricultura debe practicarse únicamente en las zonas con aptitud comprobada, evitando la expansión hacia laderas o sectores altos donde la fertilidad del suelo es baja y el riesgo climático es elevado."
+    },
+    {
+      "text": "Reforzar el mantenimiento de terrazas, andenes y zanjas de infiltración en Sancos.",
+      "quote": "Para los veranos más lluviosos se recomienda reforzar el mantenimiento de terrazas, andenes y zanjas de infiltración, que ayudan a controlar la erosión y retener la humedad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

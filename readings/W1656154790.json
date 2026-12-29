@@ -48,7 +48,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "hasta fines del siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En partes de la cuenca del Mantaro, la lluvia podría llevarse más suelo hacia fines de siglo bajo un escenario climático.",
@@ -67,7 +68,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "hasta fines del siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Mantaro, la pérdida de suelo por lluvias podría bajar en promedio bajo un escenario de cambio climático.",
@@ -97,9 +99,22 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "hasta fines del siglo XXI",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones usan un solo escenario climático y mantienen sin cambios el uso y la cobertura del suelo. Los autores señalan que faltan datos detallados de suelos y lluvias para gran parte de la cuenca, lo que añade incertidumbre a las estimaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos la lluvia, la evaporación y la pérdida de suelo en la cuenca del Mantaro hasta fines del siglo XXI.",
+    "quote": "Nesse contexto, objetivou-se avaliar mediante o uso do cenário de mudanças climáticas SRES A1B projetado pelo modelo climático regional Eta-CPTEC e acoplado ao Modelo Climático de Circulação Global (MCG) HadCM3, em primeiro lugar, a variabilidade climática na bacia do rio Mantaro a partir das variáveis precipitação e evaporação, até o final do século XXI."
+  },
+  "recommendations": [
+    {
+      "text": "Cuidar el uso del suelo y proteger su superficie en las laderas de la cuenca del Mantaro para reducir la erosión.",
+      "quote": "Para estas condições, cuidados com o uso do solo e proteção da superfície são fundamentais para redução do risco do solo à erosão, especialmente, nas vertentes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

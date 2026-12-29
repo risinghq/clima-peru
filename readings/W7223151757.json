@@ -50,7 +50,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2004–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La Niña frenó la pérdida de nieve en la Cordillera Blanca, pero el Niño siguiente precedió otra caída fuerte.",
@@ -74,7 +75,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2020–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los cambios de temperatura de la superficie se relacionaron con casi un tercio de las variaciones de cobertura de nieve en la Cordillera Blanca.",
@@ -97,9 +99,22 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2004–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con la temperatura no demuestra que sea la única causa de la pérdida de nieve. El texto también atribuye una influencia dominante a los eventos de El Niño y La Niña.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de dos satélites para medir la cobertura de nieve en la Cordillera Blanca durante 22 años.",
+    "quote": "This study provides the first 22-year comparison of NDSII-1 using Landsat and Sentinel-2 imagery."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar los pronósticos de El Niño y La Niña junto con las tendencias de calentamiento al proyectar los recursos de agua.",
+      "quote": "These findings underscore that accurate water resource projections require integrating ENSO forecasts alongside warming trends."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

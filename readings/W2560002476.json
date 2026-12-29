@@ -56,9 +56,28 @@
       ],
       "place": "departamento de Loreto",
       "period": "2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las cifras se calcularon con información secundaria y no incluyeron mediciones detalladas en campo, imágenes satelitales ni biomasa de las raíces. Por eso, no permiten precisar los niveles reales de deforestación ni todo el carbono almacenado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la biomasa y el carbono de los bosques de las siete provincias de Loreto en 2012 con información de fuentes existentes.",
+    "quote": "Luego de realizada la revisión de la información de fuente secundaria, se procesó la información para los respectivos valores de biomasa, carbono y CO2, que se efectuó de acuerdo con los procedimientos normados por el Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC por sus siglas en inglés) y los respectivos protocolos validados (IPCC, 1996; Brown, 1997; MacDicken, 1997; Palm et al., 1999; Schlegel et al., 2001)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar la deforestación y manejar de forma sostenible los bosques de Loreto.",
+      "quote": "3. Deben evaluarse los parámetros de la deforestación y emprender acciones de manejo sostenible de los bosques en Loreto."
+    },
+    {
+      "text": "Considerar proyectos que aprovechen los servicios ambientales de los bosques de Loreto y la Amazonía peruana.",
+      "quote": "4. Debe considerarse la posibilidad del potencial que tienen los bosques en la Amazonía peruana y en particular en el departamento de Loreto, en sus posibilidades de generar proyectos de aprovechamiento de los servicios ambientales que nuestros bosques prestan a la humanidad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

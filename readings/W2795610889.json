@@ -46,7 +46,10 @@
       ],
       "place": "techos de Ica, Ayacucho y Pucallpa",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La reducción de emisiones en los techos sería distinta en Ica, Ayacucho y Pucallpa según cómo se genera su electricidad.",
@@ -70,9 +73,24 @@
       ],
       "place": "Ica, Ayacucho y Pucallpa",
       "period": "2018",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis calcula el potencial de tres ciudades y no permite afirmar que los resultados se repitan en todo el Perú. Tampoco demuestra qué ocurrirá después de instalar estas soluciones en la práctica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la demanda de agua, electricidad y alimentos con el potencial de los techos en Ica, Ayacucho y Pucallpa, usando datos de clima, consumo y superficie.",
+    "quote": "Hence, they were characterized by their demand and supply through data of incident solar energy, temperature, precipitation and water, electricity and food consumption."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar tecnologías que aprovechen los recursos locales para abastecer de energía, agua y alimentos a las ciudades.",
+      "quote": "Thus, it is imperative to implement technologies of endogenous resources in urban subsystems that can deal with the energy-water–food nexus."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

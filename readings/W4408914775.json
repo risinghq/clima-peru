@@ -41,7 +41,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "1981–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En verano, La Niña del Pacífico central y ciertas fases de la oscilación tropical se asocian con nevadas extremas en la cordillera occidental del sur peruano.",
@@ -61,7 +62,8 @@
       ],
       "place": "Cordillera Occidental de los Andes del sur del Perú",
       "period": "1981–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En invierno, El Niño o La Niña en distintas zonas del Pacífico, junto con la oscilación tropical, se asocian con nevadas extremas en los Andes peruanos.",
@@ -81,9 +83,17 @@
       ],
       "place": "Andes peruanos",
       "period": "1981–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis reúne solo 16 episodios y describe combinaciones atmosféricas, por lo que no permite pronosticar cada nevada ni demostrar que una condición cause por sí sola el evento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios de una reconstrucción atmosférica de los Andes peruanos entre 1981 y 2018.",
+    "quote": "Daily ERA5 reanalysis data from 1981 to 2018 were analysed."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

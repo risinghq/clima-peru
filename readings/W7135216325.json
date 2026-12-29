@@ -64,7 +64,8 @@
       ],
       "place": "Andes del norte y centro",
       "period": "1981–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, las lluvias extremas ligadas a El Niño afectan la costa y el oeste amazónico; el Atlántico sur cálido se asocia con más intensidad en la Amazonía.",
@@ -84,9 +85,17 @@
       ],
       "place": "costa y Amazonía occidental",
       "period": "1981–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no cuantifica cuánto aumentan las lluvias en cada zona ni permite afirmar que el calentamiento oceánico sea la única causa de cada episodio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales de lluvia de Perú entre 1981 y 2025 para definir umbrales locales, medir la intensidad y agrupar episodios extremos.",
+    "quote": "To better identify and interpret these events despite the lack of a universal definition of “extreme” rainfall, the study proposes a data-driven framework that (1) fits probability distributions to monthly precipitation anomalies from the PISCO dataset (1981–2025) at each grid point to define local extreme thresholds, (2) measures event intensity with the Relative Exceedance Index (REI), and (3) uses K-means clustering to detect recurrent spatio-temporal regimes of extremes across the country."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

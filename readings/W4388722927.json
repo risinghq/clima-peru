@@ -73,7 +73,10 @@
       ],
       "place": "Lima",
       "period": "2019–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los techos de Lima, orientar los paneles cerca del norte y separarlos ayudaría a captar más sol y reducir las sombras.",
@@ -93,9 +96,24 @@
       ],
       "place": "Lima",
       "period": "2019–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo usa proyectos estudiantiles simulados, no edificios construidos ni mediciones de electricidad producida. No permite saber el ahorro, el costo, el tiempo de recuperación de la inversión ni las pérdidas por distancia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la luz solar recibida en 65 diseños estudiantiles de edificios de seis pisos en Lima, usando datos climáticos de 2004 a 2018.",
+    "quote": "The climate file of Lima was extracted from a free climate data repository for building simulation with 2004–2018 information."
+  },
+  "recommendations": [
+    {
+      "text": "Orientar los paneles hacia el norte y separarlos en los techos de Lima para captar más sol y reducir las sombras.",
+      "quote": "However, if better performances are expected, efforts are required to obtain more convenient azimuth orientation angles (from NNW to NNE) as well as reduce shading effects by separation and geometry configurations at rooftops."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -110,7 +110,8 @@
       ],
       "place": "valle del Marañón",
       "period": "25 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los bosques secos del Marañón, una mayor diversidad y árboles más grandes se asociaron con una menor conexión con El Niño.",
@@ -129,9 +130,17 @@
       ],
       "place": "bosques secos del valle del Marañón",
       "period": "25 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra asociaciones en los datos, pero no demuestra que El Niño cause por sí solo los cambios observados. Sus resultados corresponden al valle del Marañón y no permiten afirmar que se repitan en todos los bosques del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon durante 25 años los cambios mensuales de la vegetación con señales del océano en el valle del Marañón, en el norte del Perú.",
+    "quote": "We developed a 25-year, pixel-wise time-series modeling framework to assess how ENSO-related oceanic indicators influence vegetation dynamics along the Marañón Valley in northern Peru, a region with the highest ENSO-driven precipitation amplitudes globally."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

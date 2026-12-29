@@ -39,7 +39,8 @@
       ],
       "place": null,
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2030, las lluvias podrían subir hasta 20 % en costa norte y selva sur, y bajar en sierra y selva norte.",
@@ -64,9 +65,26 @@
       ],
       "place": null,
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores consideran estos resultados una aproximación, porque hay pocas observaciones históricas y mucha incertidumbre al proyectar cambios regionales. Los modelos discrepan especialmente sobre las lluvias en la sierra y la selva.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos los cambios de temperatura y lluvia en el Perú hacia 2030, a partir de proyecciones mundiales de altas emisiones.",
+    "quote": "En el presente estudio, el downscaling dinámico se realizó con el modelo regional RAMS, el cual fue forzado por el modelo global del NCAR, por ser el que mejor performance presentó en la simulación de lluvias intensas en la costa norte del Perú, asociadas a la fase cálida del ENOS, evento climático que modula la variabilidad interanual del clima en nuestro país."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la generación de información climática observada en zonas importantes del Perú.",
+      "quote": "La generación de información climática, observada en importantes zonas del país, debe ser prioridad nacional, ya que de ello depende la mejora de nuestro entendimiento sobre los mecanismos y procesos que condicionan el clima de nuestro país y sobre esta base evaluar los posibles impactos de la variabilidad y el cambio climático en los sectores socioeconómicos nacionales."
+    },
+    {
+      "text": "Profundizar los estudios regionales sobre el efecto de la temperatura del lago Titicaca en las temperaturas mínimas.",
+      "quote": "Al respecto, es necesario profundizar con estudios regionales, donde incluso se tome en cuenta la variabilidad interanual y de largo plazo de la temperatura del Lago."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

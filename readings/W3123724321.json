@@ -57,9 +57,28 @@
       ],
       "place": "Orduña, distrito de Santa Lucía, provincia de Lampa",
       "period": "2015–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a un solo prototipo y a mediciones breves, por lo que no demuestra que funcione igual en todas las viviendas altoandinas. Los autores señalan que aún falta definir mejor los rangos de confort para toda la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas dentro y fuera de una vivienda en Orduña, Puno, durante agosto de 2015 y cuatro días de septiembre de 2018.",
+    "quote": "En el segundo cuadro se muestran los resultados de las mediciones que se realizaron después de la segunda intervención, cuyos valores representan las temperaturas promedio de cuatro días de medición en septiembre de 2018."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener cerrada la puerta exterior de la vivienda mejorada y abrir las puertas de los dormitorios de día y cerrarlas de noche.",
+      "quote": "Resulta imprescindible mantener la puerta exterior cerrada durante todo el tiempo, mientras que las Valores de transmitancia térmica Muros Transmitancia térmica, W/m2 °C Soluciones típicas Piedra (30 cm) 3,221 Adobe (42 cm) 1,088 Prototipo 1ª y 2ª etapa Adobe + totora (42 + 4 cm) 0,667 Cubiertas Transmitancia térmica, W/m2 °C Soluciones típicas Tejido de Ichu (6 cm) 1,155 Plancha metálica (0,03 mm) 4,000 Prototipo 1ª etapa Yeso + totora + tierra + plan-cha metálica (2+4+1+0 cm) 1,325 Prototipo 2ª etapa"
+    },
+    {
+      "text": "Investigar qué temperaturas son cómodas para las personas en las zonas frías del altiplano a escala regional.",
+      "quote": "Por último, se reconoce la necesidad de un estudio más sistemático y de ámbito regional, que permita definir con mayor precisión y objetividad los rangos de confort térmico para una zona de características climáticas tan especiales y rigurosas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

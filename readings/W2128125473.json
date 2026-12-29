@@ -59,9 +59,22 @@
       ],
       "place": "lago Titicaca y altiplano",
       "period": "últimos 13 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las fechas de los registros tienen márgenes de incertidumbre. El análisis permite estimar cuándo cambió el nivel del lago, pero no cuánto cambió, y no demuestra que el enfriamiento del Atlántico causara las lluvias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reconstruyeron los cambios del nivel del lago Titicaca con datos de carbono de sus sedimentos y los compararon con registros del Atlántico norte durante el Holoceno.",
+    "quote": "To evaluate the relationship between North Atlantic climate and precipitation variation on the Altiplano, we compared our detrended δ13C record from Lake Titicaca with the Holocene ice-rafted debris record from the North Atlantic (Bond et al., 1997)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo los cambios en el Atlántico pueden afectar el clima hasta el altiplano.",
+      "quote": "Further thermodynamic and atmospheric dynamic studies of this problem are warranted."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

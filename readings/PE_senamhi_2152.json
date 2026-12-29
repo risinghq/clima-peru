@@ -42,9 +42,22 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": "1997–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La serie histórica de clima y rendimientos es corta, por lo que el estudio advierte que podría sobreestimar la capacidad de predicción de sus modelos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos del clima y de cosechas de papa y maíz en la subcuenca del Shullcas, y encuestaron y entrevistaron a pobladores y especialistas.",
+    "quote": "La variabilidad del clima y sus impactos en los cultivos de papa y maíz amiláceo en la subcuenca de Shullcas, Junín, fueron evaluados en una primera fase a través de información primaria (percepción local) proveniente de la población agrícola y especialistas de la zona; seguidamente utilizando técnicas estadísticas (análisis de regresión múltiple y validación cruzada) se evaluó la variabilidad de los rendimientos en función a las variables del clima y finalmente la relación entre los Eventos EL Niño y La Niña en la productividad de los cultivos utilizando el Índice ENOS Multivariado (MEI)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar más el impacto de la variabilidad climática y reunir registros más largos de las cosechas en la subcuenca del Shullcas.",
+      "quote": "En efecto, El Niño y La Niña y los eventos climáticos extremos que forman parte de la variabilidad climática natural, siempre significarán pérdidas o ganancias en la actividad agrícola, lo cual demuestra la necesidad de profundizar las investigaciones respecto al impacto de la variabilidad climática, como un diagnóstico base previo para los estudios del cambio climático; para lo cual se requieren contar con series históricas de mayor longitud de registro histórico, principalmente de rendimiento de cultivos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,9 +58,34 @@
       ],
       "place": "una universidad peruana",
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La encuesta se hizo en una sola universidad y no permite generalizar a todos los universitarios del Perú. Mide opiniones declaradas, no conductas reales, y no demuestra que el género o la carrera causen esas diferencias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 120 estudiantes de dos áreas académicas de una universidad peruana en junio de 2024 y compararon sus respuestas por área y género.",
+    "quote": "En junio del 2024, se realizó una encuesta para explorar las percepciones sobre el calentamiento global y la sostenibilidad a 120 estudiantes de diferentes semestres seleccionados al azar, distribuidos en dos grandes áreas de conocimiento de una universidad peruana, que pudieran influir en las opiniones y actitudes de los encuestado/as."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar los planes de estudio universitarios para incluir más contenidos sobre sostenibilidad.",
+      "quote": "In this regard, it is suggested that academic curricula be adjusted to include more comprehensive content on sustainability, address gender differences in environmental education, and foster collaboration between academic institutions, businesses, and governments as essential steps toward an effective response to climate challenges."
+    },
+    {
+      "text": "Incorporar las diferencias de género en la educación ambiental universitaria.",
+      "quote": "In this regard, it is suggested that academic curricula be adjusted to include more comprehensive content on sustainability, address gender differences in environmental education, and foster collaboration between academic institutions, businesses, and governments as essential steps toward an effective response to climate challenges."
+    },
+    {
+      "text": "Fortalecer la cooperación entre universidades, empresas y gobiernos ante los retos climáticos.",
+      "quote": "In this regard, it is suggested that academic curricula be adjusted to include more comprehensive content on sustainability, address gender differences in environmental education, and foster collaboration between academic institutions, businesses, and governments as essential steps toward an effective response to climate challenges."
+    },
+    {
+      "text": "Desarrollar campañas universitarias que promuevan el consumo responsable.",
+      "quote": "Para ello, se sugiere implementar programas formativos diferenciados según área de conocimiento promover el optimismo informado mediante ejemplos de soluciones, incorporar una perspectiva de género en la educación ambiental y desarrollar campañas que promuevan el consumo responsable."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -89,7 +89,10 @@
       ],
       "place": "este del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la Amazonía occidental, las rutas que podrían ayudar a la vida silvestre a adaptarse coinciden con concesiones de petróleo y gas.",
@@ -112,9 +115,17 @@
       ],
       "place": "Amazonía occidental",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica rutas potenciales, pero no demuestra que las especies las usarán ni que resistirán el cambio climático. Los autores señalan que hacen falta evaluaciones más detalladas para escoger sitios concretos de conservación y restauración.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron con mapas las conexiones entre áreas protegidas de tierras bajas y posibles refugios de altura en toda la Amazonía.",
+    "quote": "We performed a regional-scale assessment of climate resilience and connectivity between lowland protected areas (≤ 500 m elevation) and potential highland refugia (2000–3500 m elevation) throughout the Amazon biogeographic region (6748,755 km 2 ) using least cost path and circuit theory analyses."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

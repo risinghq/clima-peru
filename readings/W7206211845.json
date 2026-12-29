@@ -50,7 +50,8 @@
       ],
       "place": "bahía de Chucuito, lago Titicaca",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la bahía de Chucuito, una parcela quemada tres años antes tenía 23 % más masa vegetal fresca que dos parcelas sin quemar.",
@@ -73,9 +74,17 @@
       ],
       "place": "bahía de Chucuito, lago Titicaca",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Fue una prueba piloto con solo siete parcelas y un sitio por edad de incendio. No midió directamente el carbono almacenado ni las emisiones, y las relaciones con imágenes satelitales son preliminares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la masa vegetal en parcelas y usaron imágenes satelitales en la bahía de Chucuito, Puno, entre septiembre y octubre de 2024.",
+    "quote": "The approach combines destructive biomass sampling using standardized 1 m² quadrants and multi-temporal Sentinel-2 satellite imagery processed through Google Earth Engine to model aboveground biomass across fire-affected sites."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

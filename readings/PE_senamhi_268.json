@@ -62,7 +62,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "2090–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las partes altas del norte del Mantaro, las lluvias de invierno podrían caer hasta 35 % hacia fines de siglo.",
@@ -86,9 +87,17 @@
       ],
       "place": "partes altas del sector norte de la cuenca del Mantaro",
       "period": "2090–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son una aproximación: se basan en series históricas relativamente cortas y en un solo escenario de emisiones. No permiten saber exactamente cómo será el clima año por año.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la lluvia y las temperaturas en la cuenca del Mantaro para 2090-2100 y las compararon con las de 1982-1991, usando un escenario de emisiones.",
+    "quote": "La construcción de los escenarios de precipitación y temperaturas máxima y mínima se basaron en las salidas del modelo japonés de alta resolución en el contexto del escenario de emisión A1B del IPCC."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

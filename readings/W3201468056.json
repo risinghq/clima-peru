@@ -67,9 +67,17 @@
       ],
       "place": null,
       "period": "fines del siglo XXI",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar si en Perú lloverá más o menos en el futuro, porque las proyecciones cambian según la resolución y el modelo. Tampoco ofrece una proyección específica para cada departamento peruano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con tres modelos el clima de Sudamérica con distinto nivel de detalle, incluido Perú, y compararon las simulaciones históricas de 1996 a 2005 con observaciones de lluvia.",
+    "quote": "To abate this problem, we have downscaled three GCMs with the Weather Research and Forecasting (WRF) model to 50 km horizontal resolution over South America, and 10 km resolution for central Chile, Peru and southern Brazil."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

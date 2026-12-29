@@ -65,7 +65,8 @@
       ],
       "place": "lago Titicaca",
       "period": "hace 6 000–3 500 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante la última gran glaciación, el entorno del lago Titicaca fue húmedo y el lago mantuvo aguas altas.",
@@ -85,9 +86,17 @@
       ],
       "place": "lago Titicaca",
       "period": "hace 21 000–18 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los cambios antiguos del lago se deducen de restos de algas, no de mediciones directas de lluvia o del nivel del agua. Algunas muestras tenían pocos restos y dejaron vacíos en el registro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron restos de algas microscópicas en sedimentos de la zona profunda del lago Titicaca para reconstruir los últimos 30 000 años.",
+    "quote": "A composite high-resolution diatom stratigraphy from three piston cores and one box-core in the deep sub-basin of Lake Titicaca reveals large moisture variations during the past 30 kyr in the Altiplano re-gion."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

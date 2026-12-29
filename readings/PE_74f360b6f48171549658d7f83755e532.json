@@ -66,9 +66,20 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no mide cuánto bajan realmente las emisiones, el consumo de agua o los costos. Tampoco demuestra todavía el desempeño de las viviendas instaladas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Diseñaron una solución de vivienda y validaron el interés por un modelo con reúso de aguas grises y paneles solares.",
+    "quote": "The Design Thinking methodology was applied to develop the solution, and the desirability of a business model based on efficient water usage through greywater reuse systems and solar panels—aimed at reducing carbon footprint and energy costs—was validated."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

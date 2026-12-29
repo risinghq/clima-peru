@@ -49,7 +49,10 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, los paneles que siguen al sol dieron una mejora económica pequeña por su mayor costo y el bajo pago por excedentes.",
@@ -68,9 +71,19 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis corresponde a un kit residencial comercial de 5,67 kilovatios instalado en Lima. Sus resultados no necesariamente se aplican a otras ciudades, tamaños de sistema o tarifas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon por hora dos sistemas solares para viviendas en Lima con datos reales del clima, perfiles de consumo eléctrico y datos técnicos de un equipo comercial.",
+    "quote": "Hourly modeling was used, employing actual climate data, electricity demand profiles, and technical parameters from a commercial 5.67 kWp solar kit, considering the efficiency of the modules, inverters, and the annual consumption of the tracker."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -51,7 +51,8 @@
       ],
       "place": "cordillera Vilcanota",
       "period": "1988–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cordillera Vilcanota, las lagunas sin glaciares en su cuenca se mantuvieron estables o se achicaron.",
@@ -73,7 +74,8 @@
       ],
       "place": "cordillera Vilcanota",
       "period": "1985–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Vilcanota, las zonas de hielo más pequeñas perdieron, en general, superficie más rápido en proporción a su tamaño.",
@@ -93,9 +95,17 @@
       ],
       "place": "cordillera Vilcanota",
       "period": "1988–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes permiten medir cambios de superficie, pero no determinar sus consecuencias para el abastecimiento de agua. Los autores señalan que aún se desconoce si el crecimiento de las lagunas cercanas a los glaciares representa un peligro inmediato.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 158 imágenes satelitales de 1975 a 2012 para delimitar glaciares y lagunas en la cordillera Vilcanota, incluido Quelccaya.",
+    "quote": "To remedy this, we have used 158 multi-spectral satellite images spanning almost 4 decades, from 1975 to 2012, to obtain glacial- and lake-area outlines for the understudied Cordillera Vilcanota region, including the Quelccaya Ice Cap."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

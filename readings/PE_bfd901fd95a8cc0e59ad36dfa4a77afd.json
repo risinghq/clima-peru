@@ -49,7 +49,8 @@
       ],
       "place": "Sudamérica",
       "period": "hacia 2034",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú y otros países del cuadrilátero del litio, la mitad de los proyectos mineros están cancelados o suspendidos, en medio de conflictos por el agua y acuerdos.",
@@ -69,9 +70,17 @@
       ],
       "place": "cuadrilátero del litio",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio es documental y correlacional: no demuestra que un tipo de vehículo cause por sí solo más o menos emisiones. Tampoco permite saber cuánto de estos resultados corresponde específicamente a cada país o departamento del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron documentos y datos publicados sobre vehículos y desarrollo sostenible en Argentina, Bolivia, Chile y Perú.",
+    "quote": "Para ello se realizó un análisis documental y se aplicó un estadístico de prueba de hipótesis, en base a los datos encontrados en la literatura relacionada al tema de los países que componen el cuadrilátero del litio: Argentina, Bolivia, Chile y Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

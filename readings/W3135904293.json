@@ -90,7 +90,8 @@
       ],
       "place": "valle Lejiamayu",
       "period": "desde el fin de la Pequeña Edad de Hielo",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El nuevo lago glaciar del valle Lejiamayu podría ser mayor de lo previsto, por lo que convendría revisar las medidas de protección aguas abajo.",
@@ -115,9 +116,24 @@
       ],
       "place": "parte alta del valle Lejiamayu y lago Lejiacocha",
       "period": "futuro",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El cálculo estima un volumen máximo potencial, no confirma cuánto crecerá realmente el lago. El texto solo indica que las medidas deberían revisarse; no demuestra que sean insuficientes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reconstruyeron la extensión del glaciar del valle Lejiamayu desde el último máximo glacial mediante el trazado detallado de las morrenas.",
+    "quote": "Based on detailed mapping of well-preserved moraines, we reconstruct glacier extent during the LGM, the Antarctic Cold Reversal (ACR) and the Little Ice Age (LIA), being 21.34 km2 (LGM), 13.68 km2 (ACR) and 6.84 km2 (LIA)."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar si las medidas actuales bastan para reducir el riesgo de desborde del lago Lejiacocha, aguas abajo.",
+      "quote": "We conclude that previous estimates of future lake volume might have been underestimated and that the sufficiency of the glacial lake outburst flood (GLOF) mitigation measures implemented at downstream located Lake Lejiacocha (4628 m a.s.l.) should be revised in future."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

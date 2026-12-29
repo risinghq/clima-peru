@@ -49,7 +49,8 @@
       ],
       "place": "jurisdicción de la Dirección Regional Senamhi Cajamarca",
       "period": "agosto de 1997–abril de 1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa de La Libertad, la lluvia superó en más de 7600 % lo normal durante El Niño.",
@@ -74,7 +75,8 @@
       ],
       "place": "zona costera de la jurisdicción de Senamhi Cajamarca",
       "period": "1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cajamarca, El Niño arrasó 3 215 hectáreas de cultivos y afectó otras 1 759.",
@@ -99,9 +101,34 @@
       ],
       "place": "Cajamarca",
       "period": "1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis se basa en estaciones de la jurisdicción de Senamhi Cajamarca y no permite generalizar a todo el Perú. No evalúa la evaporación ni permite atribuir cada daño a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura y lluvia de estaciones de Cajamarca y La Libertad entre agosto de 1997 y abril de 1998 con los de otros años y los promedios históricos.",
+    "quote": "El presente estudio pretende detallar el comportamiento de las condiciones meteorológicas de temperatura y precipitación durante el fenómeno “El Niño” 1997-98, para tal fin se evalúa los datos de la red de estaciones meteorológicas de la Dirección Regional Senamhi Cajamarca entre agosto de 1997 hasta abril de 1998 comparándolo con otros años Niño y el promedio histórico."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar en Cajamarca un sistema regional de pronóstico con imágenes de satélite e información de estaciones de control remoto.",
+      "quote": "Implementar un sistema de pronóstico regional en Cajamarca, constando de estaciones de recepción de imágenes de satélites e información de estaciones de control remoto."
+    },
+    {
+      "text": "Instalar estaciones que registren la lluvia en las partes altas de las cuencas donde nacen los ríos San Lucas, Mashcón y Chonta.",
+      "quote": "Instalar estaciones pluviométricas que registren la precipitación en las partes altas de las cuencas, donde se inician los ríos San Lucas, Mashcón y Chonta."
+    },
+    {
+      "text": "Instalar estaciones de observación del clima en el departamento de La Libertad.",
+      "quote": "Instalar estaciones Climatológicas Ordinarias en el departamento de La Libertad."
+    },
+    {
+      "text": "Analizar cómo se comporta la evaporación durante los años de El Niño.",
+      "quote": "Realizar un análisis del comportamiento de la evaporación durante años Niño."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

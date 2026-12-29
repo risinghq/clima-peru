@@ -75,7 +75,8 @@
       ],
       "place": "Taraco",
       "period": "hacia 2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia mediados de siglo, la papa Andina con riego en Juliaca podría rendir entre 30 % y 40 % más.",
@@ -98,7 +99,8 @@
       ],
       "place": "Juliaca",
       "period": "2036–2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Taraco y Juliaca, sembrar papa a inicios de diciembre podría dar mejores rendimientos que hacerlo a mediados de octubre.",
@@ -118,9 +120,24 @@
       ],
       "place": "Taraco y Juliaca",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las proyecciones dependen de los escenarios y de la variación entre modelos climáticos, especialmente en el escenario de mayores emisiones. El estudio no permite saber si las medidas serían económicamente o socialmente viables para las comunidades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los rendimientos futuros de tres variedades de papa en Taraco y Juliaca con un modelo ajustado con datos de campo de 2018 a 2021.",
+    "quote": "This study evaluated the effects of climate change on the yield of three potato varieties (Imilla Blanca, Imilla Negra, and Andina) in Taraco and Juliaca, using the AquaCrop model calibrated and validated with experimental field data collected between 2018 and 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar los calendarios de siembra de papa en el Altiplano peruano.",
+      "quote": "Este hallazgo refuerza la necesidad de ajustar los calendarios agrícolas como medida de resiliencia, en concordancia con revisiones recientes que destacan el papel de la innovación en prácticas culturales frente a escenarios de mayor variabilidad climática (Southern et al., 2025; Lakatos et al., 2023)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

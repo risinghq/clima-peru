@@ -48,7 +48,8 @@
       ],
       "place": "cuencas de los ríos Chillón, Rímac, Lurín y Alto Mantaro",
       "period": "2016–2045",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En años de La Niña, los vientos del noreste y este pueden llevar más humedad a las partes bajas de las cuencas limeñas.",
@@ -68,9 +69,26 @@
       ],
       "place": "franja costera y partes bajas de las cuencas del Rímac, Chillón y Lurín",
       "period": "2000–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones provienen de modelos globales de resolución gruesa y no bastan para gestionar el clima a escala de cuenca. La precipitación tiene una incertidumbre mayor, por lo que las magnitudes deben tomarse con cautela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon simulaciones del clima de 1981-2005 y 2016-2045 en las cuencas del Chillón, Rímac, Lurín y Alto Mantaro.",
+    "quote": "Además, se analiza como estos modelos globales a pesar de su \"gruesa resolución espacial\" proyectan los cambios en la temperatura y precipitación 2016-2045 según el escenario pesimista de alta emisión de gases de efecto invernadero RCP8.5 y moderada emisión RCP4.5, y las incertidumbres asociadas a estos escenarios."
+  },
+  "recommendations": [
+    {
+      "text": "Usar datos de viento más detallados para analizar los fenómenos del clima en la franja costera.",
+      "quote": "Para la franja costera a una distancia de 100 km se recomienda trabajar con datos de viento cuya resolución sean menores a 0.25\"x0.25\", para tener la mayor cantidad de grillas en la región costera a fin de analizar de manera detallada los fenómenos meteorológicos y climáticos."
+    },
+    {
+      "text": "Ampliar la investigación con los modelos que mejor representan los cambios del clima entre estaciones.",
+      "quote": "28. Se recomienda la extensión de esta investigación tomando en cuenta la generación de nuevos análisis exclusivamente con los modelos que mejor aproximen el comportamiento de la variabilidad estacional comparados con la información patrón o de referencia, restringiendo a aquellos potencialmente limitados para representar plausiblemente el clima futuro."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

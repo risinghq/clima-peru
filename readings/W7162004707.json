@@ -58,7 +58,8 @@
       ],
       "place": "Perú",
       "period": "alrededor de 2020",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En el Perú, las personas pobres están más expuestas a varios peligros climáticos a la vez.",
@@ -77,7 +78,8 @@
       ],
       "place": "Perú",
       "period": "alrededor de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En numerosos municipios de los Andes peruanos, mucha gente está expuesta tanto a sequías como a deslizamientos.",
@@ -96,9 +98,34 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las estimaciones indican dónde vive la población expuesta a peligros graves, no cuántas personas sufrirán daños. Los resultados dependen de los límites elegidos para definir esos peligros y no incluyen movimientos posteriores de población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron mapas de pobreza y de cinco peligros con datos de población en América Latina y el Caribe, alrededor de 2020.",
+    "quote": "It uses poverty maps and georeferenced climate data to estimate the number of people exposed in Latin America and the Caribbean, circa 2020, to five main climate hazards: hurricanes, droughts, landslides, heat waves, and floods."
+  },
+  "recommendations": [
+    {
+      "text": "Dirigir las políticas en América Latina y el Caribe a zonas pobres muy expuestas a peligros, sobre todo rurales con sequías.",
+      "quote": "Policies should focus on areas with high hazard exposure and poverty rates, particularly rural areas which are prone to droughts and have high poverty rates."
+    },
+    {
+      "text": "Adaptar las estrategias de cada país a los peligros y niveles de exposición de sus regiones.",
+      "quote": "Country-specific strategies are necessary due to varying exposure levels and hazard types across different regions."
+    },
+    {
+      "text": "Investigar la exposición a peligros climáticos en las ciudades de América Latina y el Caribe.",
+      "quote": "Second, related to the previous point about granularity, it would be of interest to investigate climate exposure rates at the city level."
+    },
+    {
+      "text": "Contar y localizar a las personas vulnerables a peligros climáticos en América Latina y el Caribe.",
+      "quote": "Consequently, a natural next step would be to count and localize the vulnerable population to climate hazards in the region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

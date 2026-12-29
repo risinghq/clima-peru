@@ -40,7 +40,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las heladas fueron el daño ambiental más reportado por las familias encuestadas en el Perú.",
@@ -56,9 +57,30 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La muestra no representa a todo el Perú y da mayor peso a hogares de bajos recursos. Los eventos fueron reportados por las propias familias y solo se registraron si perjudicaron su economía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de encuestas a niños y sus familias en el Perú, Etiopía, India y Vietnam, principalmente de 2013 y 2016.",
+    "quote": "This study primarily utilizes data from Round 4 (2013) and Round 5 (2016), capturing the period when the younger cohort was 12 and 15 years old, and the older cohort was 19 and 22 years old, respectively."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar apoyo psicológico para niños y adolescentes en las respuestas a desastres y al cambio climático.",
+      "quote": "Mental health and well-being should be integrated into disaster response and climate adaptation policies, with a focus on providing psychological support for children and adolescents."
+    },
+    {
+      "text": "Investigar cómo cambian la autoestima y las formas de afrontar daños ambientales durante períodos más largos.",
+      "quote": "Longitudinal studies tracking individuals over extended periods could provide deeper insights into how self-esteem evolves in response to environmental shocks and the long-term psychological adaptations that occur."
+    },
+    {
+      "text": "Examinar cómo la educación, la protección social y las estrategias comunitarias reducen los efectos de los daños ambientales.",
+      "quote": "Examining the role of education, social protection programs, and community resilience strategies in mitigating the effects of environmental shocks would further enhance policy relevance."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

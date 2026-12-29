@@ -62,9 +62,32 @@
       ],
       "place": "plantas La Escalerilla y La Enlozada",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis solo cubrió la operación de las plantas; no incluyó su construcción ni desmantelamiento. Los autores no hicieron análisis de incertidumbre porque faltan datos regionales completos para el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los impactos ambientales por metro cúbico tratado en dos plantas de Arequipa, con datos de operación de 2022 y visitas técnicas.",
+    "quote": "The companies in charge of the operation of both WWTPs provided the average annual data for 2022."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la eficiencia energética, adquirir electricidad renovable y aprovechar el biogás en las plantas de tratamiento.",
+      "quote": "Strategies to further reduce WWTP footprints should include improv-ing energy efficiency, procuring renewable electricity, and valorizing biogas produced in the sludge line."
+    },
+    {
+      "text": "Mejorar la dosificación de productos químicos y la vigilancia de metales pesados en las plantas de tratamiento.",
+      "quote": "We therefore recommend integrating renewable-energy strate-gies, optimizing chemical-dosing protocols, and enhancing heavy-metal monitoring in future operational improve-ments and follow-up studies."
+    },
+    {
+      "text": "Desarrollar datos regionales para evaluar mejor los impactos de las plantas de tratamiento peruanas.",
+      "quote": "Future research must prioritize developing these resources to establish reliable probability distributions and enhance decision-making for Peruvian WWTPs."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

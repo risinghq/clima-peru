@@ -74,7 +74,8 @@
       ],
       "place": "valle del río Santa",
       "period": "1980–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En setiembre, las nubes de lluvias fuertes llegan a cubrir, en promedio, más del 40 % del valle del Santa.",
@@ -97,9 +98,22 @@
       ],
       "place": "valle del río Santa",
       "period": "1980–2018",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que las lluvias pushpa hayan disminuido de forma sostenida desde 1980, porque no encontró una tendencia significativa. Tampoco demuestra que el cambio entre décadas sea causado por el calentamiento climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon observaciones y simulaciones de lluvias en el valle del río Santa, incluidos datos de agosto y setiembre de 1980 a 2018.",
+    "quote": "This study uses observations and convection-permitting model simulations to describe the characteristics of pushpa in the Rio Santa valley (Peru)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los cambios en las lluvias durante el paso de la temporada seca a la lluviosa.",
+      "quote": "Our findings highlight the need to consider rainfall changes outside of peak rainy seasons, particularly in the climate change context, with more research needed for the variable dry-to-wet transition periods when small changes and high variability can have a big impact on agricultural planning."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

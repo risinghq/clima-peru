@@ -45,7 +45,8 @@
       ],
       "place": "costa del Pacífico peruano",
       "period": "1950–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, los valles costeros del centro y sur del Perú podrían perder más de una quinta parte de su caudal en los meses secos.",
@@ -67,9 +68,22 @@
       ],
       "place": "valles costeros centrales y del sur",
       "period": "2036–2065",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones usan solo un escenario de emisiones altas. El texto no permite afirmar que la reducción ocurrirá igual en todos los valles ni que una medida específica resolverá el problema.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reconstruyeron dónde creció el riego en Perú entre 1950 y 2015 y calcularon lluvias y caudales futuros para 2036–2065 con proyecciones del clima.",
+    "quote": "We first reconstruct the spatial evolution of irrigated areas from 1950 to 2015, attributing growth to three distinct phases: early global market demands, state-led hydraulic megaprojects (1960–1990), and the recent neoliberal agro-export boom."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la gestión de la demanda de agua en las zonas de riego del Perú.",
+      "quote": "We conclude that adaptation strategies must urgently pivot from supply-side expansion to demand management to mitigate the collision between anthropogenic water dependency and projected hydro-climatic drying."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

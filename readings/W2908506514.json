@@ -67,7 +67,10 @@
       ],
       "place": "Arequipa",
       "period": "agosto de 2015–julio de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, dejar los paneles solares sin limpiar podría reducir la generación anual hasta en una quinta parte.",
@@ -90,9 +93,28 @@
       ],
       "place": "Lima",
       "period": "agosto de 2017–julio de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación entre tecnologías en Lima no es completamente directa porque un sistema se limpió semanalmente y el otro no. Los autores también advierten que el resultado de los paneles de película delgada puede estar sobreestimado y que falta conocer su desgaste a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el rendimiento de tres sistemas solares en Arequipa, Tacna y Lima durante más de tres años, y de otro en Lima durante más de un año y medio.",
+    "quote": "The three c-Si PV systems were monitored during more than three years while the remaining thin film PV system was monitored for more than one and a half years."
+  },
+  "recommendations": [
+    {
+      "text": "Usar paneles solares de silicio monocristalino y, posiblemente, policristalino en Arequipa y Tacna.",
+      "quote": "The use of sc-Si and presumably, mc-Si PV modules in desert climates, such as that of Arequipa and Tacna, is encouraged."
+    },
+    {
+      "text": "Investigar el rendimiento a largo plazo de distintos tipos de paneles solares en Lima.",
+      "quote": "Anyway, long-term performance of sc-Si, mc-Si, and thin-film PV technologies in Lima requires further research."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

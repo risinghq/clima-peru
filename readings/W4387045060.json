@@ -116,7 +116,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El Niño costero habría recortado el crecimiento económico del Perú en 2017, aunque la economía terminó creciendo.",
@@ -137,7 +138,8 @@
       ],
       "place": "Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, una autoridad contó que muchos distritos no hicieron las obras de preparación ni avisaron bien a sus vecinos pese a las alertas.",
@@ -156,9 +158,34 @@
       ],
       "place": "distritos afectados por el Niño costero",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos de vigilancia pudieron subestimar algunos impactos en la salud porque los servicios y reportes se interrumpieron durante las semanas más graves. La pérdida económica estimada depende del modelo y no separa con certeza todos los factores ajenos al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de salud y economía en Perú durante el Niño costero de 2017, entrevistaron a responsables de la respuesta y revisaron las normas de preparación.",
+    "quote": "Using publicly available climate, health, and economic data, as well as historical literature on global ENSO events, we also assessed the national and sub-national economic impacts of Peru’s 2017 Coastal El Niño, described, and compared the epidemiological data and recorded rates of mandatory-reporting infectious diseases, and analysed the associated government preparedness and response during the event."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los riesgos del cambio climático en ciudades y comunidades con indicadores que puedan revisarse.",
+      "quote": "This can be addressed through local-level climate change risk assessments (i.e., city level, community level) with a framework of auditable indicators and ensure the assignment of a focal point person at the local level that manages adaptation and mitigation plans, response and preparedness, communication, strategies, and effective budget allocation."
+    },
+    {
+      "text": "Designar en cada localidad a una persona responsable de los planes de adaptación, la preparación y la asignación de fondos.",
+      "quote": "This can be addressed through local-level climate change risk assessments (i.e., city level, community level) with a framework of auditable indicators and ensure the assignment of a focal point person at the local level that manages adaptation and mitigation plans, response and preparedness, communication, strategies, and effective budget allocation."
+    },
+    {
+      "text": "Mantener la cooperación entre los gobiernos locales, regionales y nacional y el sector privado a largo plazo.",
+      "quote": "Cooperation mechanisms across local, regional, central government and private sectors should be active in the long term and not only during the emergency response."
+    },
+    {
+      "text": "Basar las políticas frente al Niño en evaluaciones de riesgo locales y medidas eficaces de preparación para emergencias.",
+      "quote": "El Niño-related policies should be based on local-level risk analysis and efficient preparedness measures in the face of emergencies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -106,9 +106,22 @@
       ],
       "place": "valle de San Lorenzo",
       "period": "2017–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No se evaluaron todas las variables en años consecutivos, por lo que el efecto climático no puede separarse con precisión de otros cambios entre campañas. Además, algunas plantas murieron y dejaron evaluaciones incompletas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron 216 árboles de mango con distintas combinaciones de injertos en Tambogrande, Piura, durante las campañas de 2017 a 2019.",
+    "quote": "Tree performance was assessed after 10 years during the 2017–2019 growing seasons in Piura, Peru, under a randomized complete block design (2 × 4 factorial)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la firmeza, la acidez, los sólidos solubles y la materia seca de los mangos producidos con estos injertos.",
+      "quote": "Research analyzing parameters such as fruit firmness, titratable acidity, soluble solids content, and dry matter percentage is recommended."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

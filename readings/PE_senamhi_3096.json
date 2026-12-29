@@ -39,7 +39,8 @@
       ],
       "place": "vertiente del Pacífico peruano y vertiente del Lago Titicaca",
       "period": "1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 1983, la lluvia llegó a superar en quince veces su nivel normal en la costa entre Perú y Ecuador.",
@@ -61,7 +62,8 @@
       ],
       "place": "litoral en el límite entre Perú y Ecuador",
       "period": "1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El río Ramis, en Perú, llevó menos agua de lo normal durante los eventos de El Niño estudiados, sobre todo en 1983.",
@@ -81,9 +83,26 @@
       ],
       "place": "río Ramis",
       "period": "1965–1993",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores señalan que estos resultados deben contrastarse con otras variables hidrometeorológicas. También faltó información de cuencas representativas de Brasil, Bolivia y otros países.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia, temperatura y caudal de países y cuencas de Sudamérica durante seis episodios de El Niño, entre 1965 y 1993.",
+    "quote": "Para el análisis hidrológico se considera, en esta etapa del estudio, los parámetros de Precipitación (P), Temperatura (T) y Caudal (Q) o nivel de agua (1), cuya información es a nivel de País y cuencas seleccionadas, en base a la ocurrencia de eventos hidrológicos extraordinarios, seleccionando para ello los eventos de El Niño ocurridos durante los años 1965, 1972, 1973, 1983, 1987 y 1993, cuyos efectos se dejaron sentir principalmente | en el Perú y Ecuador."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar los resultados con el análisis de otras variables del clima y del agua afectadas por El Niño.",
+      "quote": "Los resultados obtenidos en el presente estudio deben ser contrastados con el análisis de otras variables hidrometeorológicas que son influenciadas por la ocurrencia de Eventos El Niño, asimismo, se debe insistir en lograr información de por lo menos algunas cuencas representativas de Brasil y Bolivia y si fuera posible, de los países integrantes de la AR-IV, que permita completar el análisis."
+    },
+    {
+      "text": "Conseguir datos de algunas cuencas representativas de Brasil y Bolivia para completar el análisis.",
+      "quote": "Los resultados obtenidos en el presente estudio deben ser contrastados con el análisis de otras variables hidrometeorológicas que son influenciadas por la ocurrencia de Eventos El Niño, asimismo, se debe insistir en lograr información de por lo menos algunas cuencas representativas de Brasil y Bolivia y si fuera posible, de los países integrantes de la AR-IV, que permita completar el análisis."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

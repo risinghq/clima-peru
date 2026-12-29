@@ -84,7 +84,8 @@
       ],
       "place": "ladera oriental de los Andes centrales del Perú",
       "period": "verano austral",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En verano, la lluvia alcanza su máximo por la tarde en los Andes centrales peruanos y de madrugada en su ladera oriental.",
@@ -103,9 +104,17 @@
       ],
       "place": "Andes centrales del Perú y ladera oriental",
       "period": "verano austral",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones suelen sobreestimar la intensidad de la lluvia. El texto tampoco permite elegir una configuración válida para todas las zonas, porque hay diferencias importantes en la Amazonía occidental.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon doce simulaciones de lluvia de verano en los Andes centrales peruanos con datos de pluviómetros y tres conjuntos de datos de lluvia.",
+    "quote": "The simulated precipitation is evaluated using rain gauge data and three gridded precipitation datasets."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

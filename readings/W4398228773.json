@@ -49,7 +49,10 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, pagar por conservar bosques podría reducir la deforestación y aumentar los ingresos de quienes reciban pagos.",
@@ -71,9 +74,19 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de una simulación y no demuestran que las políticas produzcan esos efectos en la práctica. Las cifras de ingresos son valores calculados para diez años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon las decisiones de deforestación de propietarios de tierras según multas, pagos y la probabilidad de hacer cumplir las normas.",
+    "quote": "To explore this question, this paper develops a spatially explicit simulation model of landholders’ deforestation decisions based on fines, payments for ecosystem services (PES), and the probability of enforcement that incorporates enforcement costs and deforestation dynamics."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

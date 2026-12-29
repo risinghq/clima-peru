@@ -76,9 +76,30 @@
       ],
       "place": "Amazonía peruana",
       "period": "2041–2060",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones abarcan zonas extensas y no permiten precisar el riesgo en cada localidad. También suponen que factores como la población, la infraestructura y el uso del suelo no cambiarán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos el riesgo de transmisión en el mundo para 2041–2060 y 2061–2080, a partir de datos de enfermedades, mosquitos y primates.",
+    "quote": "This is the first study to include them together with sylvatic vectors and the distribution of primates to analyse the effect of climate change on these diseases."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la vigilancia de mosquitos donde el aumento del riesgo coincida con cambios previstos en su distribución.",
+      "quote": "On the one side, vector surveillance efforts should be prioritised in those areas where the increased dengue or yellow fever transmission risk is seen to coincide with forecasted changes in the distribu-tion of vectors."
+    },
+    {
+      "text": "Vigilar los brotes y hacer campañas para viajeros en zonas donde los mosquitos ya están presentes y se prevé más riesgo.",
+      "quote": "Once the vector is present in the region, if risk is predicted to be higher following environmental changes, we suggest an exhaustive surveillance for the appearance of outbreaks in new areas, and the launching of deep information campaigns focused on people travelling to and from endemic areas."
+    },
+    {
+      "text": "Analizar con mayor detalle la distribución de las enfermedades en las regiones preocupantes.",
+      "quote": "In order to get detailed forecasts, we suggest that fine-scale pathogeo-graphic analyses be made in the regions of concern."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

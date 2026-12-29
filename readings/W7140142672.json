@@ -79,9 +79,22 @@
       ],
       "place": "Perú",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La cercanía entre un desplazamiento y un conflicto no demuestra que el conflicto haya causado o agravado ese desplazamiento. Las diferencias en cómo se registran y agrupan los eventos entre países pueden afectar la comparación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros mundiales de desplazamiento por desastres y conflictos de 2023 según la cercanía de sus ubicaciones.",
+    "quote": "Further, to probe compound crises, we overlaid 2023 conflict- and hazard-induced displacement events using geospatial analysis."
+  },
+  "recommendations": [
+    {
+      "text": "Seguir cómo cambian los episodios de desplazamiento asociados a desastres y conflictos a lo largo del tiempo.",
+      "quote": "Future work should track the temporal evolution of compound events as multi-year, consistently georeferenced displacement data continue to accumulate."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,7 +58,8 @@
       ],
       "place": null,
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las lluvias intensas fueron el peligro más extendido: dos de cada tres distritos analizados del Perú estaban expuestos a ellas.",
@@ -77,7 +78,8 @@
       ],
       "place": null,
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Madre de Dios concentró la mayor vulnerabilidad total del país, seguida por Ucayali, según el índice aplicado a sus distritos.",
@@ -101,7 +103,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "San Martín concentró 16 de los 17 distritos con mayor tasa de deforestación acumulada del Perú.",
@@ -124,9 +127,22 @@
       ],
       "place": null,
       "period": "2001–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La exposición a desastres se midió sin incluir la frecuencia ni la magnitud de cada impacto. Las correlaciones señaladas no fueron verificadas con regresiones y el estudio no ofrece escenarios climáticos precisos para el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la vulnerabilidad de los distritos del Perú con datos sobre población, ecosistemas, servicios municipales, bienes e infraestructura.",
+    "quote": "With regard to subjects, five indicator groups were identified, and measurable variables were chosen: population; species and ecosystems; functions, services, and environmental municipalities’ assets; economic, social and cultural assets; and infrastructure."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la relación entre las distintas variables de vulnerabilidad mediante análisis estadísticos.",
+      "quote": "As it was mentioned, it is required to do future research that using this same framework could be based on running cross-sectional regressions among the multiple variables found on this variable."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

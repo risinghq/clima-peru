@@ -71,7 +71,8 @@
       ],
       "place": "nevado Huascarán",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Una grieta escondida bajo la nieve del Huascarán pasa inadvertida desde la superficie.",
@@ -91,9 +92,17 @@
       ],
       "place": "nevado Huascarán",
       "period": "2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La profundidad de la grieta no pudo confirmarse con el radar. Los resultados sobre el espesor del hielo corresponden a las zonas medidas del Huascarán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron con radar el espesor del hielo entre las cumbres y en la cima sur del Huascarán durante una expedición en 2019.",
+    "quote": "For ice thickness measurements at the Huascarán col and summit areas we used a high-performance GPR system manufactured by Geophysical Survey Systems Inc. (GSSI) with a SIR-4000 control unit and 40 and 900 MHz frequency antennas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

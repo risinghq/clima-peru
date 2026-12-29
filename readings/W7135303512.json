@@ -42,7 +42,8 @@
       ],
       "place": "distritos de la región Piura",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Amotape, Lancones, Huarmaca y otros seis distritos tuvieron los mayores daños viales de Piura durante El Niño de 2017.",
@@ -63,9 +64,22 @@
       ],
       "place": "distritos de la región Piura",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio compara daños y costos entre distritos, pero no permite estimar cuánto daño habrá en futuros fenómenos. La normalización permite ordenar la gravedad relativa, no demuestra por sí sola que una deficiente gestión haya causado los mayores costos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon siete medidas de daños y costos de reconstrucción de carreteras entre los distritos de Piura afectados por El Niño de 2017.",
+    "quote": "La caracterización se realizó mediante el uso de siete parámetros de evaluación para cada distrito: kilómetros (km) dañados, costo de reconstrucción, porcentaje del costo de reconstrucción en relación con el total de Piura, relación de km dañados con relación a los km existentes en el distrito, costo unitario de km reconstruido, gasto per cápita de reconstrucción y costo de reconstrucción con relación a la extensión territorial."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger las carreteras de Sechura, Ayabaca y Tambo Grande para aprovechar mejor los recursos de reconstrucción.",
+      "quote": "El resultado reveló que para maximizar los recursos se debe intentar proteger los distritos que más le cuestan al presupuesto de reconstrucción como lo son Sechura, Ayabaca y Tambo Grande, de otro lado, los distritos con mayor nivel de daño calculado mediante la acumulación de daños normalizada para cada categoría son los distritos de: Amotape, Lancones, Huarmaca, Sechura, Ayabaca, Suyo, Paimas, Tambo Grande y Sullana, distritos en los que los daños y costos de reconstrucción de vías afectadas es particularmente crítica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

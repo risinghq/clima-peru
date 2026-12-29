@@ -41,9 +41,28 @@
       ],
       "place": "provincia de Chota",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no precisa cuántos agricultores fueron observados ni permite saber si las semillas seleccionadas resisten mejor la sequía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Describieron observaciones sobre técnicas de cultivo, producción y recursos de los agricultores en la provincia de Chota, en los Andes del norte del Perú.",
+    "quote": "Observations on agroproduction for the Northern Peruvian Andes, in the Chota Province, are narrated for the reader: growing techniques and throughput, local genetic resources, seed production, food security and Perspectives for the Region."
+  },
+  "recommendations": [
+    {
+      "text": "Destinar inversiones a las personas y la infraestructura de la producción agrícola en la provincia de Chota.",
+      "quote": "It is advised to direct investment for human capital and infrastructure on agroproduction to be deployed in the Province."
+    },
+    {
+      "text": "Conservar los recursos genéticos de los agricultores de la provincia de Chota y del resto del mundo.",
+      "quote": "The genetic resources of the agroproducers here in the Chota Province and around the world should be considered a source of domesticates genetics and pursue its conservations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

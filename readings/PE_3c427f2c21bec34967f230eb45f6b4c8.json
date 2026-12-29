@@ -45,9 +45,26 @@
       ],
       "place": "costa norte del Perú",
       "period": "2003–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que los varamientos pueden subestimar las muertes ocurridas en el mar. La descomposición, el acceso difícil y la falta de análisis limitaron la identificación de muchas causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de animales varados con datos de temperatura y salinidad del mar en la costa norte del Perú entre 2003 y 2016.",
+    "quote": "Spearman correlation was employed in order to determinate association between co-variables (taking into account each stranded species and SSS, SST and SST anomalies)."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar cada mes los varamientos en la costa norte del Perú y examinar los cadáveres frescos o poco descompuestos.",
+      "quote": "Therefore, a monthly monitoring program with compulsory necropsies for fresh and moderately decomposed carcasses is needed in the northern coast of Peru in order to elucidate the magnitude of this problem, and quantify each factor involved in stradings (e.g. climatic conditions, human consumption, interaction with fisheries, infectious diseases, among others)."
+    },
+    {
+      "text": "Crear redes regionales para atender los varamientos hasta que se forme un sistema nacional.",
+      "quote": "Regional Strandings Networks are strongly recommended until a National system is formed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

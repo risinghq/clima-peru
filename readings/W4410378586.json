@@ -86,7 +86,8 @@
       ],
       "place": "bosque nublado montano tropical peruano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Dos helechos que viven sobre árboles en un bosque nublado peruano podrían tolerar condiciones de poca disponibilidad de agua.",
@@ -105,9 +106,17 @@
       ],
       "place": "bosque nublado montano tropical peruano",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Solo se probaron ocho especies en un bosque nublado del Perú. El estudio da indicios tempranos, pero no permite saber cómo responderán todas las epífitas ni otros bosques nublados del mundo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Redujeron experimentalmente la niebla y examinaron rasgos de ocho especies de plantas que viven sobre árboles en un bosque nublado peruano.",
+    "quote": "METHODS: We experimentally reduced the fog in a Peruvian TMCF to examine the ability of eight abundant species of vascular epiphytes in the families Orchidaceae, Bromeliaceae, Ericaceae, Dryopteridaceae, Piperaceae and Clusiaceae to respond to reduced fog immersion via plasticity in morphological and physiological traits."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -40,9 +40,24 @@
       ],
       "place": "Perú",
       "period": "1994–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las estimaciones son preliminares y no permiten explicar por completo cómo deciden los agricultores. El estudio tampoco demuestra que la variabilidad climática sea la única causa de los cambios en la cartera de cultivos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estimaron la tolerancia de 252 cultivos en todo el Perú con datos de censos distritales de 1994 y 2012, y la compararon con la variabilidad del clima.",
+    "quote": "Utilizando datos del censo (paneles distritales de 1994 y 2012), estiman la tolerancia de cultivos para 252 cultivos en diversas condiciones ambientales en todo el país, desde las regiones montañosas de los Andes hasta las regiones costeras y selva amazónica."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las decisiones de los agricultores para comprenderlas de forma más completa.",
+      "quote": "Aunque se necesitan más análisis para modelar por completo las decisiones de los agricultores, nuestras estimaciones preliminares muestran que los agricultores ajustan sus carteras para incluir cultivos más tolerantes cuando enfrentan una mayor variabilidad climática."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

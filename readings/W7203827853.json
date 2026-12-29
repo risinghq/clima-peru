@@ -91,9 +91,17 @@
       ],
       "place": "bosques de producción permanente de Tahuamanu",
       "period": "2004–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El resultado corresponde a los bosques de producción de Tahuamanu y no permite afirmar que ocurra igual en todo el Perú. La evidencia muestra una asociación temporal, pero no identifica por sí sola qué actividades causaron la aceleración.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de los bosques de producción de Tahuamanu entre 2004 y 2025 y ajustaron las áreas calculadas para detectar cambios en el bosque.",
+    "quote": "We processed multitemporal Landsat images in Google Earth Engine to map change trajectories by applying Spectral Mixture Analysis to derive the Normalized Difference Fraction Index (NDFI) integrated with a stratified area estimator."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

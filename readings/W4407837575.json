@@ -98,9 +98,24 @@
       ],
       "place": "Chachapoyas",
       "period": "abril–junio de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El ensayo se realizó en un solo lugar y durante una campaña corta, con riego por goteo. No permite saber si el resultado se mantendrá en otras temporadas, zonas o escalas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos variedades de frijol bajo tres tipos de paneles solares y en una parcela sin paneles, en Chachapoyas, de abril a junio de 2024.",
+    "quote": "The study was based on three agrivoltaic systems (monofacial, bifacial, and semi-transparent photovoltaic systems) and a control plot without shading from solar photo-voltaic modules."
+  },
+  "recommendations": [
+    {
+      "text": "Medir la temperatura de las hojas para investigar cómo el calor bajo distintos paneles solares afecta la productividad de los cultivos.",
+      "quote": "An important recommendation for future research is the inclusion of direct leaf temper-ature measurements."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

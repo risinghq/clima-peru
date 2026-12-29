@@ -40,7 +40,10 @@
       ],
       "place": "valle del Mantaro",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del Achamayo, los agricultores señalan a las heladas y lluvias fuertes como causas de pérdidas.",
@@ -61,7 +64,8 @@
       ],
       "place": "cuenca del río Achamayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Achamayo, los agricultores reportan que menos agua de manantiales afecta a su ganado.",
@@ -82,9 +86,26 @@
       ],
       "place": "cuenca del río Achamayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados sobre pérdidas agrícolas y manantiales recogen percepciones de la población; por sí solos no prueban sus causas. El texto no precisa cuántos agricultores participaron en la tesis sobre pronósticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 158 hogares sobre el clima en la cuenca del Achamayo, en el valle del Mantaro, durante 2010.",
+    "quote": "Figure 2. Responses out of 158 household interviews, conducted during a survey by the International Network on Climate Change in 2010 in the Achamayo watershed, Valle de Mantaro, Peru (Vidal-Merino et al. 2012)"
+  },
+  "recommendations": [
+    {
+      "text": "Promover el intercambio directo de experiencias entre campesinos del valle del Mantaro.",
+      "quote": "For this reason, it is important to promote the direct exchange between campesinos."
+    },
+    {
+      "text": "Promover las distintas formas de afrontar los riesgos del clima en el valle del Mantaro.",
+      "quote": "This is why it becomes important to promote all strategies, to guarantee a holistic risk management."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

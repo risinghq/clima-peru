@@ -40,7 +40,8 @@
       ],
       "place": "cordilleras Blanca y Huaytapallana",
       "period": "1972–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el río Santa no se detectaron cambios en el caudal ni en el aporte del deshielo glaciar.",
@@ -61,9 +62,17 @@
       ],
       "place": "río Santa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto proporcionado no precisa el periodo analizado para el caudal del río Santa. Los resultados no permiten afirmar que el caudal no cambiará en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite y mapas para medir cambios en la altura de los glaciares de las cordilleras Blanca y Huaytapallana entre 1972 y 2018.",
+    "quote": "In order to do this Landsat imagery is used to identify glaciers, alongside repeat DEMs from satellite altimetry and historic maps, used to measure glacier surface elevation changes from 1972-2018."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

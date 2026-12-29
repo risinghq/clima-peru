@@ -39,9 +39,22 @@
       ],
       "place": "valle de Quilcayhuanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio examinó una zona del valle de Quilcayhuanca. Sus autores señalan que se necesitan estudios en otros valles para conocer la distribución y las características de sus reservas subterráneas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron el subsuelo del valle de Quilcayhuanca con mediciones sísmicas y eléctricas y datos de cinco pozos.",
+    "quote": "Seismic and electrical methods were interpreted with borehole data from five piezometers that were installed in a transect that extends outward from the exposed portion of talus."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la ubicación, estructura y espesor de las reservas de agua subterránea en otros valles de la Cordillera Blanca.",
+      "quote": "This research highlights the importance of future aquifer studies in other valleys of the Cordillera Blanca in order to assess their spatial distribution, as well as differences in structure and thickness."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

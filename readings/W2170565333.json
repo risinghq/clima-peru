@@ -70,7 +70,8 @@
       ],
       "place": "cuenca de Querococha",
       "period": "1998–2007",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Querococha, el aporte de agua subterránea en época seca se relaciona con las lluvias de meses y años anteriores.",
@@ -91,7 +92,8 @@
       ],
       "place": "cuenca de Querococha",
       "period": "1998–2007",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Querococha, el caudal de época seca podría caer casi a la mitad si desaparecen sus glaciares.",
@@ -112,9 +114,22 @@
       ],
       "place": "cuenca de Querococha",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las muestras de agua se recogieron de forma intermitente y la comparación con las lluvias abarcó solo cuatro épocas secas. Las estimaciones dependen de supuestos sobre las fuentes de agua y no permiten distinguir variaciones locales dentro de cada subcuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras de agua recogidas en época seca en la cuenca de Querococha, de forma intermitente entre 1998 y 2007.",
+    "quote": "Dry season water samples, collected intermittently between 1998 and 2007, were analyzed for major ions and the stable isotopes of water (δ18O and δ2H)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los procesos del agua subterránea que controlan el sistema de Querococha.",
+      "quote": "Further research is required to as-sess the groundwater processes that control this system."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

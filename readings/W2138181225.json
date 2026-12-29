@@ -58,9 +58,22 @@
       ],
       "place": "selva alta peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las respuestas recogen percepciones de agricultores y no permiten determinar cuánto contribuyó cada cambio al deterioro de sus condiciones de vida.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 51 agricultores locales y colonos de la selva alta peruana sobre sus actitudes y prioridades ante los servicios de la naturaleza.",
+    "quote": "To investigate farmers’ attitudes and priorities to services provided by the ecosystems (ES) we interviewed 51 farmers, both local and colonists."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las distintas percepciones de los agricultores locales y colonos en los esfuerzos de conservación de la Amazonía alta.",
+      "quote": "This should be considered in environmental conservation efforts in the upper Amazon."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

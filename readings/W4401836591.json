@@ -76,7 +76,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una zona altoandina del Perú, los suelos quemados de pinares tenían diferencias químicas, pero no físicas, en las propiedades examinadas.",
@@ -94,9 +95,22 @@
       ],
       "place": null,
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio se realizó en una zona altoandina y en tipos de vegetación específicos, por lo que sus resultados no representan a todos los bosques del Perú. La evaluación tampoco permite saber cuánto durarán los cambios del suelo ni cómo será la recuperación a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la gravedad del fuego, el rechazo del agua y las propiedades del suelo con muestras de zonas quemadas y no quemadas en una zona altoandina del Perú.",
+    "quote": "For this purpose, the severity levels, the degree of hydrophobicity, and the physical and chemical properties of the soil were analyzed by sampling in affected areas ( Pinus radiata D. Don plantation and shrubland) and unaffected areas."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas para acelerar la recuperación de la cobertura vegetal y su calidad física y química en la zona afectada.",
+      "quote": "Likewise, in the study area an adequate regeneration process was evidenced; in fact, it is important to apply mechanisms to accelerate the restoration of the vegetation cover and the physical and chemical quality of the vegetation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

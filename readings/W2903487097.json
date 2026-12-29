@@ -42,7 +42,8 @@
       ],
       "place": null,
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, los cambios del clima no parecen alterar los aprendizajes de Matemática y Comunicación al final del año.",
@@ -58,9 +59,17 @@
       ],
       "place": null,
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos permiten estimar directamente estas relaciones entre abril y noviembre; para marzo y diciembre la asistencia fue estimada. El estudio no permite afirmar que el clima nunca afecte el aprendizaje o la asistencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y temperatura con la asistencia escolar, la presencia docente y los aprendizajes en distintas regiones del Perú.",
+    "quote": "Para esto combina datos climáticos (precipitaciones y temperatura) para diferentes regiones del territorio nacional con información de asistencia escolar, presencia docente y aprendizajes en Matemática y Comunicación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

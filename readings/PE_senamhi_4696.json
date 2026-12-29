@@ -62,7 +62,8 @@
       ],
       "place": "centro poblado Laberinto",
       "period": "2021 y 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El río Madre de Dios se desplaza más en Laberinto; en Puerto Maldonado, el principal riesgo es la inundación.",
@@ -83,9 +84,22 @@
       ],
       "place": "río Madre de Dios entre Laberinto y Puerto Maldonado",
       "period": "1985–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las personas afectadas son estimaciones basadas en datos censales, no un conteo directo. Las mediciones satelitales no permiten conocer por sí solas el nivel absoluto del agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales del río Madre de Dios entre 1985 y 2024 para identificar cambios en la presencia de agua y el cauce.",
+    "quote": "El análisis multitemporal de la dinámica fluvial se desarrolló mediante la identificación anual de la cobertura de agua superficial a partir de imágenes Landsat 5, 7, 8 y 9, para el período 1985–2024."
+  },
+  "recommendations": [
+    {
+      "text": "Crear estaciones virtuales para vigilar el nivel del agua en puntos de interés sin monitoreo.",
+      "quote": "En ese sentido, se propone el uso de los productos y datos derivados de SWOT para la definición de estaciones virtuales de nivel de agua en puntos de interés no monitoreados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

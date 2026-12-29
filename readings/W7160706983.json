@@ -40,9 +40,22 @@
       ],
       "place": "Amazonía peruana y brasileña",
       "period": "1981–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El resultado sobre la cercanía entre extremos se presenta para la Amazonía peruana y brasileña en conjunto; el texto disponible no permite precisar la tendencia para cada zona del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros del caudal de 72 estaciones en la Amazonía peruana y brasileña entre 1981 y 2023.",
+    "quote": "Using streamflow time series from 72 stations, we apply Mann-Kendall and Sen’s slope non-parametric tests to detect spatial-temporal trends in annual maximum and minimum flows, as well as the time Chapter 1 22 intervals between successive low- and high-flow anomalies."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir la relación entre sequías e inundaciones al evaluar y gestionar el riesgo de inundaciones.",
+      "quote": "As both drought and flood occurrences are projected to increase in a warming climate, interactions between them may become more common and need to be accounted for in flood risk assessment and management."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

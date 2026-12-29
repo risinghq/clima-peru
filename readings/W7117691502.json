@@ -62,7 +62,8 @@
       ],
       "place": "Andes y ecosistemas de lomas del Perú",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones bajas, el hábitat de plantas propias de las lomas sudamericanas, incluidas las del Perú, podría subir y el de otras, bajar.",
@@ -83,7 +84,8 @@
       ],
       "place": "ecosistemas de lomas del Perú",
       "period": "2071–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, las plantas de las lomas sudamericanas, incluidas las del Perú, podrían desplazarse más lejos que con emisiones bajas.",
@@ -104,9 +106,26 @@
       ],
       "place": "ecosistemas de lomas del Perú",
       "period": "2071–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que las especies realmente llegarán a esos lugares ni que desaparecerán, porque los modelos no consideran la dispersión ni la conexión entre hábitats. Además, más de 74 % de las especies de la lista quedó fuera por falta de registros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los posibles cambios de hábitat de 149 plantas de las lomas y los Andes, usando registros de presencia y datos ambientales de 1981 a 2010 y proyecciones para 2071 a 2100.",
+    "quote": "Using pecies distribution models, we projected future habitat suitability of plant species across a broader region encompassing the Lomas ecosystem, under two climate scenarios (SSP1-2.6 and SSP3-7.0)."
+  },
+  "recommendations": [
+    {
+      "text": "Adaptar la conservación de las lomas a las características del ecosistema y de sus especies.",
+      "quote": "Conservation strategies must be tailored to the distinct characteristics of Lomas ecosystems and the unique adaptation mechanisms of endemic and non-endemic species."
+    },
+    {
+      "text": "Investigar con experimentos cómo responden las especies de las lomas a las condiciones locales.",
+      "quote": "Experimental studies are vital to grasp their response under local conditions (Flores & Van Meerbeek, 2024) while ensuring holistic conservation measures, including their integration into urban green design, are essential for sustainability (Segar et al., 2022)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

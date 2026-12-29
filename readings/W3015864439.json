@@ -72,7 +72,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la temporada seca de los Andes peruanos, aumentaron los patrones de circulación cálidos y disminuyeron los fríos.",
@@ -91,7 +92,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, los patrones cálidos de la temporada seca suelen seguir a El Niño y los fríos, a La Niña.",
@@ -114,9 +116,17 @@
       ],
       "place": "Andes peruanos",
       "period": "1981–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica asociaciones entre la circulación, la lluvia, la temperatura y El Niño o La Niña, pero no demuestra que una variable cause la otra. Sus resultados describen 1981–2015 y no permiten predecir por sí solos el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios de circulación, temperatura y lluvia en los Andes peruanos durante las temporadas secas de 1981 a 2015.",
+    "quote": "We then establish the relationship between the CTs and surface conditions in the Peruvian Andes (PA) analysing high‐resolution gridded datasets of daily mean temperature and rainfall."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

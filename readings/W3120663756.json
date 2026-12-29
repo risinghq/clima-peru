@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Áncash y Huancavelica, una distancia de siembra de 20 centímetros dio el mayor rendimiento de quinua.",
@@ -64,9 +65,17 @@
       ],
       "place": null,
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite medir cuánto cambió el clima ni proyectar rendimientos futuros, porque no presenta una comparación con escenarios climáticos. Tampoco indica si estos resultados se repiten fuera de las condiciones de campo evaluadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cinco variedades de quinua con dos distancias de siembra en parcelas de Áncash y Huancavelica; midieron las plantas y el peso seco del grano.",
+    "quote": "Los tratamientos fueron conducidos bajo un diseño de Bloques Completos al Azar con un arreglo factorial de cinco variedades con dos densidades de siembra."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

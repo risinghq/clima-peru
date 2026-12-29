@@ -46,7 +46,8 @@
       ],
       "place": "parte baja del cerro Ccamana, distrito de Acoria",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la parte baja del cerro Ccamana, ocho de cada diez edificaciones tienen vulnerabilidad alta ante una inundación por lluvia.",
@@ -69,7 +70,8 @@
       ],
       "place": "parte baja del cerro Ccamana, distrito de Acoria",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la parte baja del cerro Ccamana, una quinta parte del área estudiada tiene peligro medio de inundación por lluvia.",
@@ -93,9 +95,23 @@
       ],
       "place": "parte baja del cerro Ccamana, distrito de Acoria",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio es descriptivo y transversal: muestra la situación evaluada en 2023, pero no permite saber cómo cambiará el riesgo en el futuro. La muestra fue escogida por conveniencia, por lo que los resultados no necesariamente representan todo el distrito.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Mejorar y mantener los canales que evacúan el agua de lluvia en las calles de Acoria.",
+      "quote": "Se recomienda realizar trabajos de mejoramiento, mantenimiento de los canales de evacuación de aguas pluviales en las calles del distrito de Acoria, con el fin de optimizar su capacidad de condición y prevenir afectaciones al interior de las edificaciones."
+    },
+    {
+      "text": "Evaluar los riesgos de desastre de las distintas situaciones de peligro presentes en la zona estudiada.",
+      "quote": "Se recomienda realizar estudios de evaluación de riesgos de desastres para los distintos escenarios de riesgos presentes en el área de estudios, con la finalidad de salvaguardar la integridad de la población y sus bienes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

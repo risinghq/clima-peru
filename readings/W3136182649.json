@@ -66,9 +66,17 @@
       ],
       "place": "Chachapoyas",
       "period": "2001–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de una estación y de datos estimados para una zona con pocas estaciones meteorológicas. La coincidencia entre sequías e incendios no prueba una relación de causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon episodios secos y húmedos en Chachapoyas con datos mensuales de lluvia y temperatura de 1981 a 2019.",
+    "quote": "Monthly data from the Chachapoya’s weather station were obtained for the 1981–2019 period for precipitation, minimum and maximum temperatures."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

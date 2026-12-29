@@ -49,7 +49,8 @@
       ],
       "place": "bosques tropicales húmedos del Perú",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las alertas detectaron 1 416 kilómetros de caminos en la selva, sobre todo en Madre de Dios, Ucayali y Loreto.",
@@ -74,9 +75,17 @@
       ],
       "place": "bosques tropicales húmedos del Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las alertas detectan la pérdida con imágenes ópticas, por lo que las nubes pueden ocultar parte de los claros. El método no determina por sí solo si una pérdida fue legal o ilegal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 500 imágenes satelitales para detectar pérdida de bosque tropical húmedo en el Perú entre el 16 de marzo y el 25 de diciembre de 2017.",
+    "quote": "Between March 16 and December 25 of 2017, 500 Landsat images have been used to detect 137,143 hectares of humid tropical forest cover loss, including deforestation for agricultural expansion and illegal or informal extractive activities, such as the opening of roads for selective logging."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

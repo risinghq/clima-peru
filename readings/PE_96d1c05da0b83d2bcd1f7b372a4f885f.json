@@ -40,7 +40,10 @@
       ],
       "place": "Perú",
       "period": "2016–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, subir 50% el costo del arroz podría aumentar 5% su superficie cultivada frente a lo proyectado para 2030.",
@@ -59,7 +62,8 @@
       ],
       "place": "Perú",
       "period": "2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, el escenario que solo premia cultivos alternativos podría elevar 1,9% el ingreso agrícola en 2030, a diferencia de los otros.",
@@ -78,9 +82,26 @@
       ],
       "place": "Perú",
       "period": "2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no incorpora restricciones de disponibilidad de agua ni impactos de eventos como El Niño y La Niña. Tampoco incluye la inversión pública necesaria para aplicar y mantener las medidas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cambios en la tierra cultivada y las emisiones en las regiones del Perú, con datos de 2016 y proyecciones hasta 2030.",
+    "quote": "La solución es proyectada para el año siguiente de acuerdo a las fuerzas de crecimiento. Las fuerzas de crecimiento incorporadas al modelo son crecimiento poblacional, mejora de rendimientos de categoría de cultivos, y cambio en PBI."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo incluir en los cálculos un límite máximo de emisiones para el Perú.",
+      "quote": "Para profundizar en las variables ambientales, se recomienda incluir una restricción adicional que establezca el presupuesto de carbono del país, definiéndolo como un límite máximo de emisiones."
+    },
+    {
+      "text": "Investigar cómo incluir cultivos que emiten menos gases, como el arroz de secano, en los cálculos del sector agrícola.",
+      "quote": "Como mecanismos adicionales a explorar se recomienda observar la dinámica del sector con la incorporación de nuevas categorías de cultivo con menos intensidad de carbono, por ejemplo, Arroz de Secano."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

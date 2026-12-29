@@ -43,7 +43,10 @@
       ],
       "place": "Hospital El Carmen de Huancayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la obra del Hospital El Carmen de Huancayo no se aprovechan los residuos, aunque sí se separan, almacenan y transportan adecuadamente.",
@@ -62,9 +65,17 @@
       ],
       "place": "Hospital El Carmen de Huancayo",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber cuánto bajarían las emisiones si se aplicaran las mejoras propuestas, porque no las puso a prueba. Tampoco indica el periodo exacto usado para calcular las emisiones anuales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron el manejo de residuos y calcularon las emisiones de cada tipo de desecho en la construcción del Hospital El Carmen de Huancayo.",
+    "quote": "Respecto del cálculo de la huella de carbono se realiza para cada uno de las clases de residuos generados, obteniéndose valores para el caso de los no peligrosos de 21001.30 kg CO₂e/año para el caso de los residuos peligrosos de 1640.07 kg CO₂e/año y en el caso de los residuos de construcción el valor fue de 1513904.00 kg CO₂e/año."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

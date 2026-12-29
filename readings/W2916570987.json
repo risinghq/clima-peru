@@ -47,7 +47,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1973–2014",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Seis departamentos concentran casi todos los terrenos quemados en los Andes peruanos, con mayor peligro en el sur y el norte.",
@@ -69,7 +70,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1973–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si continúan los incendios, podría cambiar el papel de la vegetación de los Andes peruanos en el agua y el clima.",
@@ -89,9 +91,22 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto advierte que existen limitaciones para estimar el peligro de incendios y para informar a la población. No permite saber qué medidas reducirían mejor los incendios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron estadísticas de incendios en los Andes peruanos de 1973 a 2014 para estudiar su distribución y elaborar un mapa de peligro.",
+    "quote": "Taking into account that there are limitations to estimate the fire danger index and aware the population about wildfire occurrences, here wildfire statistics were used to analyze its spatial and temporal trends from 1973 to 2014 and map fire danger for the Peruvian Andes."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la aplicación de estrategias para reducir los incendios y adaptarse a ellos en los Andes peruanos por parte de las entidades del Gobierno.",
+      "quote": "If the government organizations do not prioritize the implementation of strategies to reduce and adapt to wildfires and its occurrence continues, the severity of the fire could intensify on the Andean natural vegetation and its role in climate and hydrological cycle regulation may change dramatically, affecting the socioeconomic development and the welfare of the population."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

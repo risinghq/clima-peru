@@ -96,7 +96,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En seis de cada diez series de registros de Bolivia y Perú faltan lluvias pequeñas.",
@@ -121,7 +122,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una estación de Puno faltan mediciones de temperaturas cercanas a cero, lo que puede sesgar los extremos.",
@@ -144,9 +146,34 @@
       ],
       "place": "estación Progreso",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los datos peruanos no cubren todo el territorio de Puno, Cusco y Junín. Los casos y porcentajes no permiten estimar la calidad de todas las estaciones del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros diarios de lluvia y temperaturas máximas y mínimas de estaciones de Bolivia y de Puno, Cusco y Junín.",
+    "quote": "In order to investigate common data quality issues of manned station observations, data from the Central Andean area are analysed."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la capacitación de quienes toman las mediciones y controlar pronto la calidad de los registros en Bolivia y Perú.",
+      "quote": "Therefore, the most effective way to prevent errors is to strengthen the training of observers and to establish a near real-time quality control (QC) procedure."
+    },
+    {
+      "text": "Identificar y tratar los errores repetidos en los registros antes de aplicar otras pruebas de calidad.",
+      "quote": "As systematically occurring data quality issues may reduce the effectiveness of detec-tion algorithms, we recommend identifying and treating (see Section 5.2) these errors before applying other QC tests."
+    },
+    {
+      "text": "Marcar con un código claro las mediciones de lluvia que faltan y anotar cómo se realizan las observaciones.",
+      "quote": "Missed measurements should be marked by an unambiguous code (e.g. a horizontal line ‘-’)."
+    },
+    {
+      "text": "Corregir con cuidado los registros cuando sea posible y confirmar la corrección con otras fuentes de datos.",
+      "quote": "Whenever possible, corrections should be made in order to maintain the largest possible applicability of the data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -76,7 +76,10 @@
       ],
       "place": "Perú, Colombia e Indonesia",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, Colombia e Indonesia, la mayoría de proyectos forestales tuvo una tendencia de deforestación menor o similar a la nacional y regional.",
@@ -91,9 +94,27 @@
       ],
       "place": "Perú, Colombia e Indonesia",
       "period": "2001–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación de pérdida de bosque no permite atribuir los cambios a los proyectos. Las reducciones de emisiones declaradas por los proyectos pueden ser imprecisas y no fueron verificadas por los autores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Mejorar las cuentas de carbono de los países para evitar contar dos veces las mismas reducciones de emisiones.",
+      "quote": "As part of the Paris Agreement, countries should improve their accounting practices to eliminate double counting across accounting scales."
+    },
+    {
+      "text": "Seleccionar áreas de comparación adecuadas para medir los efectos de los proyectos en las emisiones.",
+      "quote": "Properly selected control areas are needed to estimate project impacts on emissions and assess additionality."
+    },
+    {
+      "text": "Ofrecer más opciones de financiamiento para iniciar proyectos forestales y mantener la reducción de emisiones.",
+      "quote": "More financing options for project establish-ment need to be made available given the long gap between project start and first carbon credit trans-actions, enabling REDD+ projects to start and con-tinue to reduce emissions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

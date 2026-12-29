@@ -131,7 +131,8 @@
       ],
       "place": "margen peruano frente a Ica",
       "period": "hace 25 000 años–actualidad",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante dos periodos de los últimos miles de años, el fondo marino frente a Perú tuvo tan poco oxígeno como hoy, o incluso menos.",
@@ -154,9 +155,17 @@
       ],
       "place": "margen peruano frente a Ica",
       "period": "Holoceno temprano y tardío",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los intervalos sin restos no permiten reconstruir directamente el oxígeno de esas capas. La disolución pudo ocurrir durante el almacenamiento o poco después del depósito.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 168 muestras de dos núcleos de sedimentos recogidos frente a Perú, que abarcan los últimos 25 000 años.",
+    "quote": "We analysed 168 samples from two sediment cores collected offshore Peru from the center of current OMZ; G10 (14.23° S, 76.40° W; 312 m water depth) and G14 (14.38° S, 76.42° W; 390 m water depth) spanning the last 25,000 years, with average resolution of 113 years."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

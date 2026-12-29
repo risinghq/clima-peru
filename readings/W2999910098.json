@@ -55,9 +55,22 @@
       ],
       "place": "sur del Perú",
       "period": "futuro",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo reúne resultados de otros estudios y no presenta mediciones propias continuas ni un modelo de proyección. Por eso no permite saber cuánto aumentará el agua ni cuándo ocurrirá el cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron informes de investigación sobre la disponibilidad de agua en las zonas áridas del sur del Perú y norte de Chile.",
+    "quote": "Metodológicamente se recurre a la revisión exhaustiva de reportes de investigación en la región de estudio."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar los climas antiguos del desierto de Atacama para conocer la disponibilidad futura de agua.",
+      "quote": "A pesar, que la región es catalogada como una de la más árida de la tierra, en las últimas décadas estamos viendo evidencias de cambio climático, por tanto, es imprescindible analizar aspectos paleoclimáticos, que nos puedan mostrar evidencias para concluir sobre el futuro de las disponibilidades hídricas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

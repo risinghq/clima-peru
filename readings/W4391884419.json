@@ -91,7 +91,8 @@
       ],
       "place": "zonas de minería de Madre de Dios",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las zonas mineras de Madre de Dios, casi un tercio de las especies de aves que comen insectos superó el nivel ligado a menos crías.",
@@ -114,9 +115,34 @@
       ],
       "place": "zonas de minería de Madre de Dios",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que el mercurio haya reducido la reproducción; los autores piden investigar esos efectos. No pudo comparar aves que comen peces entre zonas mineras y de control porque no capturó ninguna en el sitio de control.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el mercurio en plumas de aves de cuatro zonas mineras y una zona de control en Madre de Dios, entre julio y octubre de 2019.",
+    "quote": "We conducted avian mist-netting surveys sampling in four sites with active ASGM activity and one control site located in the Southeastern Peruvian Amazon of Madre de Dios, Peru between July–October 2019 (Fig. 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar el mercurio en aves acuáticas y terrestres de la Amazonía para evaluar los riesgos para la biodiversidad.",
+      "quote": "As the Amazon continues to experience an increase in ASGM, ongoing monitoring of both aquatic and terrestrial avian communities is crucial for assessing Hg exposure and its potential risks to regional biodiversity."
+    },
+    {
+      "text": "Investigar cómo afecta la acumulación de mercurio a las aves de Madre de Dios y medir los niveles que causan daños sin matarlas.",
+      "quote": "Efforts to evaluate the role of Hg bioaccumulation in potential declines of avifauna in Madre de Dios, particularly by quantifying sublethal effect thresholds for key focal groups are necessary."
+    },
+    {
+      "text": "Evaluar los riesgos del mercurio en los humedales creados por la minería de oro para preparar planes de manejo.",
+      "quote": "Our finding underscores the need for assessing risk factors associated with mercury contamination in the novel wetlands created by artisanal and small-scale gold mining (ASGM) as part of the development of effective management plans for these water bodies."
+    },
+    {
+      "text": "Usar mediciones de mercurio y estudios de sus efectos para orientar las políticas mineras en la Amazonía.",
+      "quote": "As our understanding of the ecological impacts of ASGM improves, future mercury biomonitoring assessments, coupled with effects studies, should be used to inform public policies regulating and formalizing mining activities throughout the Amazon region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

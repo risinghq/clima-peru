@@ -63,7 +63,8 @@
       ],
       "place": "Perú",
       "period": "2004–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tumbes y Piura, el agua almacenada tuvo picos más intensos durante El Niño fuerte de 2015-2016.",
@@ -84,9 +85,22 @@
       ],
       "place": "Tumbes y Piura",
       "period": "2004–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no separa cuánto del agua almacenada corresponde a lluvia, suelo, aguas superficiales o agua subterránea. Tampoco contrasta los resultados con mediciones directas en pozos, lagos o lagunas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales de satélites sobre el agua almacenada en las 24 regiones del Perú entre 2004 y 2016.",
+    "quote": "Se analizó la variación temporal del agua total almacenada utilizando los datos del satélite GRACE, en el periodo 2004 – 2016, para las 24 regiones del Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger las cuencas hidrográficas del Perú frente al fenómeno El Niño.",
+      "quote": "Se debe poner atención a las diversas cuencas hidrográficas del Perú y protegerlos de los embates del fenómeno El Niño."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

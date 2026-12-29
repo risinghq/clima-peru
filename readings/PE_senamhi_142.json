@@ -62,7 +62,8 @@
       ],
       "place": "Perú",
       "period": "1964–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las zonas más altas del Perú, la temperatura máxima subió más, pero la mínima llegó a enfriarse en varios meses.",
@@ -79,9 +80,17 @@
       ],
       "place": "zonas altas del Perú",
       "period": "1964–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica cambios de temperatura, pero no determina sus causas. Tampoco permite proyectar cómo seguirá cambiando la temperatura en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros mensuales de temperaturas máximas y mínimas de todo el Perú entre 1964 y 2014.",
+    "quote": "This study assessed changes in the maximum and minimum surface air temperatures across Peru during the period 1964–2014."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

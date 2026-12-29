@@ -79,9 +79,30 @@
       ],
       "place": "estación climatológica de Puno",
       "period": "2003–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La mayoría de las series provino de datos reconstruidos, no de estaciones meteorológicas directas, y algunas están muy relacionadas entre sí. Los resultados solo evalúan pronósticos con un mes de anticipación y no permiten asegurar la misma precisión para plazos más largos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pronósticos de temperatura con 7 279 registros diarios de Puno entre 2003 y 2024 y con datos de otros lugares del altiplano.",
+    "quote": "This study quantifies that improvement at the Puno Principal Climatological Station using 7,279 daily records from 2003 to 2024, and replicates it across eleven independent Altiplano series."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar los pronósticos de temperatura del altiplano con el promedio histórico del mes correspondiente.",
+      "quote": "Persistence alone therefore cannot serve as the reference in seasonal climates, and climatology must anchor the comparison."
+    },
+    {
+      "text": "Priorizar que los pronósticos funcionen bien en todas las estaciones del año en un servicio operativo.",
+      "quote": "For an operational service, robustness across seasons should outweigh the lowest average error."
+    },
+    {
+      "text": "Obtener registros de observación de los demás lugares del altiplano y evaluar pronósticos a plazos mayores.",
+      "quote": "Three directions follow: obtaining observational records for the remaining Altiplano sites, evaluating longer forecast horizons, and testing whether the seed instability documented here persists in deeper architectures."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

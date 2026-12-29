@@ -50,9 +50,30 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no cuantifica cuántos puentes fallaron ni cuánto aumentaría su seguridad con las mejoras propuestas. Tampoco informa una validación de las nuevas metodologías en puentes específicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron fallas de puentes peruanos y examinaron las deficiencias del reglamento para diseñarlos, sobre todo en relación con el agua y los sedimentos.",
+    "quote": "El estudio incluye un análisis de fallas estructurales en puentes peruanos, muchas de las cuales han sido provocadas por fenómenos hidráulicos extremos, como los ocasionados por El Niño."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar herramientas que simulen en tres dimensiones el comportamiento del agua para diseñar puentes en el Perú.",
+      "quote": "Para subsanar estas deficiencias, se propone la incorporación de herramientas avanzadas de modelación numérica en 3D, como ANSYS CFX, que permiten una simulación más precisa de escenarios hidráulicos complejos."
+    },
+    {
+      "text": "Actualizar los cálculos de erosión y desgaste alrededor de los puentes, considerando el agua, los sedimentos y las condiciones del cauce.",
+      "quote": "Asimismo, se recomienda actualizar los criterios de cálculo de socavación y erosión, integrando un análisis más detallado de la interacción entre el flujo, la sedimentación y las condiciones geotécnicas del cauce."
+    },
+    {
+      "text": "Fortalecer las investigaciones sobre la estabilidad de los ríos y la respuesta de los puentes ante crecidas extremas.",
+      "quote": "Adicionalmente, se plantea fortalecer los estudios sobre estabilidad fluvial y la respuesta estructural de los puentes ante eventos hidrológicos extremos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

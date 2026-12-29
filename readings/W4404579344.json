@@ -56,9 +56,24 @@
       ],
       "place": "área protegida de Bagua",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuánto duró la prueba ni compara el sistema con otras formas de vigilancia. Tampoco permite afirmar que la reducción se mantenga fuera de la validación experimental.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron sonidos grabados y enviados desde celulares para detectar motosierras y comprobaron el sistema con dispositivos móviles.",
+    "quote": "The results of the experimental validation were obtained by using mobile devices to record and send audio to the detection model."
+  },
+  "recommendations": [
+    {
+      "text": "Usar un sistema que reconozca el sonido de motosierras para detectar la tala ilegal en tiempo real.",
+      "quote": "Therefore, the use of a detection model is proposed as a solution to detect illegal logging in real time through chainsaw sound."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -65,7 +65,8 @@
       ],
       "place": "lago Llaca, Cordillera Blanca",
       "period": "últimas décadas",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si el glaciar Llaca sigue retrocediendo, el lago podría recibir menos agua de deshielo y cambiar la disponibilidad de agua río abajo.",
@@ -86,9 +87,22 @@
       ],
       "place": "lago Llaca, Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no cuantifica cuánto ha crecido el lago, cuánto retrocedió el glaciar ni el tamaño posible de una inundación. Tampoco permite saber cuándo ocurriría un desborde ni cuál sería su causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron imágenes satelitales, vuelos con dron y mediciones de campo para hacer mapas del terreno alrededor del lago Llaca, en la Cordillera Blanca.",
+    "quote": "High-resolution satellite imagery, drone-based surveys, and in situ field measurements were combined with GIS analysis to map key geomorphological features, including the moraine complex, ice-contact zones, and sediment pathways."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar el lago Llaca y tomar medidas para reducir los riesgos río abajo.",
+      "quote": "Vulnerability mapping identified downstream communities, infrastructure, and ecosystems at risk, emphasizing the need for proactive monitoring and risk mitigation strategies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

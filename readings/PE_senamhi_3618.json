@@ -67,7 +67,8 @@
       ],
       "place": "sistema del lago Titicaca, río Desaguadero y lago Poopó",
       "period": "septiembre–noviembre de 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El nivel del lago Titicaca bajó 84 centímetros en un año, una señal de la sequía excepcional del altiplano.",
@@ -90,9 +91,22 @@
       ],
       "place": "lago Titicaca",
       "period": "abril de 2022–abril de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La variabilidad del océano Pacífico por sí sola no explica completamente la sequía. El estudio no determina cuánto aportaron el calentamiento global ni la deforestación amazónica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron los niveles mensuales del lago Titicaca entre 1914 y 2023, medidos en la estación Muelle Enafer, en el lado peruano del lago.",
+    "quote": "We used monthly water level data collected at Muelle Enafer station (3 800 m.a.s.l.) in the Peruvian side of the Lake Titicaca from 1914 to 2023, provided by the National Meteorology and Hydrology Service (SENAMHI) of Perú (Fig. 1a)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los efectos del calentamiento global y la deforestación amazónica en los Andes tropicales del sur y el altiplano.",
+      "quote": "Therefore, we encourage further research about global warming and Amazon deforestation impacts over the southern Tropical Andes and the Altiplano region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

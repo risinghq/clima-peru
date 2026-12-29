@@ -46,9 +46,28 @@
       ],
       "place": "alrededores de Pucallpa",
       "period": "10 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo no incluye cómo se reinvertirían las ganancias ni lo que ocurriría después de los primeros diez años. Tampoco permite saber si la producción de carbón atraería a más agricultores y aumentaría la tala total.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con datos de 80 agricultores dos formas de trabajar una finca cerca de Pucallpa durante diez años.",
+    "quote": "Model parameters are built using existing data that the International Center for Tropical Agriculture (CIAT) and other research institutes have been collecting from pioneer and other types of farmers in the Peruvian Amazon during recent years (White et al 2001b)."
+  },
+  "recommendations": [
+    {
+      "text": "Ofrecer a los agricultores tecnologías accesibles y sostenibles para invertir en actividades que causen menos deforestación.",
+      "quote": "Given the extra accumulated income from charcoal sales, researchers and policy makers will need to provide affordable and sustainable technology options to induce these pioneers to invest these earnings in activities that cause less deforestation."
+    },
+    {
+      "text": "Investigar si los ingresos del carbón pueden atraer a más agricultores y aumentar la tala en los márgenes del bosque.",
+      "quote": "But there is still a need to evaluate whether greater incentives from charcoal production could attract more pioneers and exacerbate land clearing in the forest margins."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

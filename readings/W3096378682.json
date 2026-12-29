@@ -71,7 +71,8 @@
       ],
       "place": "distrito de riego de Ferreñafe",
       "period": "2018–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Ferreñafe, los arroceros más rentables cosecharon más y usaron menos insumos en general que los menos rentables.",
@@ -94,9 +95,28 @@
       ],
       "place": "distrito de riego de Ferreñafe",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio encuestó solo a 65 agricultores elegidos por conveniencia, por lo que sus resultados no se pueden generalizar a todo el Perú. No identifica prácticas de manejo que aumenten el rendimiento de forma confiable.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 65 arroceros en Ferreñafe sobre el manejo de sus cultivos y sus costos durante la campaña 2018-2019.",
+    "quote": "Interviews lasted ∼45 min, where farmers were asked to answer in-depth questions about the previous growing season."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el apoyo técnico a los arroceros de Ferreñafe frente a las plagas, las enfermedades y la escasez de agua.",
+      "quote": "Results from focus group discussions highlighted that rice production has changed in recent decades, and there is a need for improved extension support to cope with increasing pests, disease, and water scarcity."
+    },
+    {
+      "text": "Investigar en más chacras de Ferreñafe qué prácticas permiten aumentar la cosecha sin empeorar el desempeño ambiental.",
+      "quote": "The small sample size in this study is the primary limitation to the generalization of these results, and we suggest that more research and extension efforts are needed working across a large number of farms to identify crop management practices that can reliably increase yield in this region without negatively influencing the SRP performance indicators."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

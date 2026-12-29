@@ -45,7 +45,8 @@
       ],
       "place": "glaciar Huillca, cordillera Blanca",
       "period": "abril de 2016–octubre de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El área de la laguna Vizcachani creció 46 % entre 2018 y 2021 y podría aumentar el peligro en la zona de Puno.",
@@ -70,7 +71,8 @@
       ],
       "place": "laguna Vizcachani, cordillera Apolobamba",
       "period": "2018–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Un posible aluvión en Occoruruni dejaría expuestas a unas 143 personas y 50 viviendas de Koriwara, en Puno.",
@@ -94,9 +96,26 @@
       ],
       "place": "microcuenca Occoruruni, centro poblado Koriwara",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los inventarios usan imágenes y mediciones de periodos distintos, por lo que no permiten atribuir toda la pérdida glaciar a una sola causa. El aluvión de Occoruruni es un escenario modelado y no significa que haya ocurrido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de la laguna Vizcachani, en Puno, y midieron su superficie para seguir sus cambios entre 2018 y 2021.",
+    "quote": "Se generó un mapa multitemporal mediante la comparación de imágenes."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar constantemente los puntos de medición instalados en el glaciar Peck, en Áncash.",
+      "quote": "Con base en los movimientos registrados, se recomienda el monitoreo constante de los hitos instalados en esta zona para conocer la distancia de movimien-to por cada periodo."
+    },
+    {
+      "text": "Vigilar el volumen de la laguna Carhuacocha ante un posible desborde de la laguna Gangrajanca.",
+      "quote": "Aun así, se debe monitorear el volumen de esta laguna, debido a que la laguna Gangrajanca pue-de originar un GLOF (Glacier Lake Outburst Flood – Inundación por desborde violento de lagunas de origen glaciar) que podría depositarse sobre la laguna Carhuacocha, generando un evento GLOF en cadena."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

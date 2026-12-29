@@ -43,7 +43,8 @@
       ],
       "place": "Perú",
       "period": "2013–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Ayacucho, Huancavelica y Pasco, más de la mitad de la población urbana vive en viviendas inadecuadas y queda más expuesta a desastres.",
@@ -68,7 +69,8 @@
       ],
       "place": "Ayacucho, Huancavelica y Pasco",
       "period": "2013–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas más pobres del Perú, el presupuesto participativo no responde eficazmente a las necesidades inmediatas tras los desastres.",
@@ -91,9 +93,26 @@
       ],
       "place": "Ayacucho, Huancavelica y Pasco",
       "period": "2018–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite probar que el cambio climático causó cada emergencia ni medir cuánto de los daños se debe a sus efectos. Además, las cifras de 2024 aún no estaban completas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron estadísticas oficiales y entrevistas sobre el presupuesto público en Ayacucho, Huancavelica y Pasco.",
+    "quote": "Se hizo uso de estadísticas oficiales y entrevista - presupuesto público y INEI."
+  },
+  "recommendations": [
+    {
+      "text": "Asignar más recursos al sector medio ambiente para atender los problemas del cambio climático en zonas pobres.",
+      "quote": "No obstante, tiene que asegurar mayores recursos al sector medio ambiente para efectos de la atención directa de la problemática que genera el cambio climático en las zonas de pobreza."
+    },
+    {
+      "text": "Construir infraestructura resistente y fortalecer la capacidad de respuesta de las comunidades ante eventos climáticos.",
+      "quote": "En este contexto, es necesario construir infraestructura resiliente y potenciar la capacidad de respuesta social, asegurando que las comunidades puedan enfrentar y recuperarse de los desafíos de los eventos climáticos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

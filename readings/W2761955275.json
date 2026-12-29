@@ -47,7 +47,8 @@
       ],
       "place": "cuenca del Chicón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Chicón, la población cree que las sequías serán más frecuentes en el futuro.",
@@ -68,9 +69,17 @@
       ],
       "place": "cuenca del Chicón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados reflejan las percepciones de los pobladores; por sí solos no comprueban cuánto cambió el clima ni permiten pronosticar futuras sequías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron las opiniones de las comunidades de la cuenca del Chicón mediante cuestionarios y un taller, además de revisar literatura, entrevistar a expertos y observar el terreno.",
+    "quote": "The methodological steps are based on literature review, expert interviews, questionnaires to the community, a workshop and field observations."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

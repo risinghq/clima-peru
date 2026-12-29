@@ -124,7 +124,8 @@
       ],
       "place": "turberas de la cuenca Pastaza-Marañón",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las dos turberas estudiadas en Loreto producen menos materia vegetal que los bosques de tierra firme de la región, aunque ambas tienen una producción parecida.",
@@ -147,9 +148,30 @@
       ],
       "place": "cuenca Pastaza-Marañón",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que dos sitios no bastan para representar toda la variedad de turberas de la cuenca. El registro fue corto y no permite sacar conclusiones firmes sobre la estacionalidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la producción vegetal y la descomposición en dos turberas de Loreto, con mediciones de raíces y bolsas de material vegetal durante un año.",
+    "quote": "Fine root productivity was measured over 3-month intervals (fol-lowing Marthews et al., 2014) from April 2018 to April 2019."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo contribuyen las raíces a la acumulación de carbono en la turba.",
+      "quote": "Further research on the contribution of roots to peat carbon accumulation should be a priority."
+    },
+    {
+      "text": "Obtener mediciones más largas en más turberas para evaluar los cambios de producción según la época del año.",
+      "quote": "The absence of any apparent seasonal variation in the other NPP components may prove to be a distinctive feature, given that both climate and water table position often do not vary substantially in PMFB peatlands (Flores Llampazo et al., 2022), but longer records of NPP from more peatland sites are needed in order to properly assess the importance of seasonality in these ecosystems."
+    },
+    {
+      "text": "Desarrollar métodos comunes para medir la producción vegetal de los bosques en turberas tropicales.",
+      "quote": "Finally, our study points to the need for standardised methods for measuring forest NPP in tropical peatland settings."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

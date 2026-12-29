@@ -44,7 +44,10 @@
       ],
       "place": "ciudad de Arequipa",
       "period": "60 días",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Arequipa, casi tres cuartas partes de los usuarios estuvieron satisfechos con la temperatura en edificios con fachadas de micelio, un material hecho de hongos.",
@@ -67,9 +70,24 @@
       ],
       "place": "edificaciones de Arequipa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite saber cuánto durarán los paneles de micelio ni cómo funcionarán tras una exposición prolongada al clima real. Además, el análisis de emisiones fue simplificado y estima una reducción acumulada a diez años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon fachadas en Arequipa con mediciones durante 60 días, consultas a 60 usuarios y cálculos del consumo de energía y las emisiones.",
+    "quote": "Se aplicó un enfoque mixto que incluyó simulación energética con EnergyPlus, monitoreo in situ durante 60 días y evaluación posterior a la ocupación a 60 usuarios, además de un análisis de ciclo de vida para estimar emisiones."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar a largo plazo la duración y el mantenimiento de los materiales de origen biológico en condiciones reales.",
+      "quote": "Sin embargo, aún existen retos vinculados a la durabilidad y al mantenimiento de estos biomateriales en condiciones reales, lo que sugiere la necesidad de desarrollar estudios longitudinales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

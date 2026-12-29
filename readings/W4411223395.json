@@ -109,7 +109,8 @@
       ],
       "place": "cuenca del río Chili",
       "period": "2075–2079",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, el río Chili podría quedar completamente seco durante algunos momentos de 2078 y 2079.",
@@ -130,7 +131,8 @@
       ],
       "place": "río Chili",
       "period": "2078–2079",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, el río Colca, en Arequipa, podría pasar más tiempo con caudales de crecida hacia 2075–2079.",
@@ -154,9 +156,26 @@
       ],
       "place": "río Colca",
       "period": "2075–2079",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Es un escenario de altas emisiones, no una predicción segura. El modelo mantuvo iguales el manejo de reservorios, el consumo agrícola y la red de ríos, aunque podrían cambiar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con simulaciones del clima y del agua las condiciones de Arequipa entre 2015–2019 y 2075–2079, bajo un escenario de emisiones altas.",
+    "quote": "Leveraging the output of an existing hyperresolution Regional Climate Model (RCM) and a state-of-art hydrological model (Coupled Routing of Excessive STorage, CREST), this study examines changes in hydrological conditions in 2075-2079 compared to its semi-current state in 2015-2019 in Arequipa region under the Shared Socioeconomic Pathways 5-8.5 (SSP5-8.5) scenarios."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar en la ciudad de Arequipa más medidas de ahorro de agua y proyectos para trasladarla entre cuencas.",
+      "quote": "The full dry-out events of the Rio Chili in 2078 and 2079 under SSP 585 would be devastating to the local agriculture and economic activities, and the City of Arequipa should consider more water conservation methods, as well as inter-basin water transfer projects in the future to prevent this projection from happening."
+    },
+    {
+      "text": "Investigar cómo podría cambiar el viento Puelche en el futuro y cómo afectaría al agua en Arequipa.",
+      "quote": "It is unclear if the Puelche wind would be more intensive in the Future or its impact on the local hydrology, which will require further investigations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

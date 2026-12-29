@@ -50,7 +50,8 @@
       ],
       "place": null,
       "period": "1948–2008",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si Loreto se calienta 2 °C, sus ingresos podrían ser más de 15 % menores dentro de 50 años.",
@@ -73,9 +74,17 @@
       ],
       "place": "Loreto",
       "period": "2008–2058",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que son simulaciones, no pronósticos, porque relacionan lugares con climas distintos para inferir cambios futuros. Mantienen constantes la educación, la economía, la migración y otros factores que probablemente cambiarán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de clima, ingresos y esperanza de vida de 1 829 distritos del Perú para calcular los posibles efectos del cambio climático entre 1958 y 2058.",
+    "quote": "These estimated relationships were used to simulate the likely effects of both past (1958-2008) and future (2008-2058) climate change."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

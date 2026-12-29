@@ -40,9 +40,30 @@
       ],
       "place": "Mercado Modelo, ciudad de Tacna",
       "period": "enero de 2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El monitoreo duró siete días y se realizó en enero, por lo que no permite describir todo el año ni confirmar cómo cambia la contaminación en invierno. El modelo no puede estimar las reacciones fotoquímicas del aire.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron partículas, gases y condiciones del tiempo en cinco puntos de Tacna y sus alrededores, del 4 al 12 de enero de 2010.",
+    "quote": "El monitoreo de la evaluación de la Calidad del Aire de la Ciudad de Tacna se realizó del dia 04 al 12 de Enero del 2010."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar una estación permanente para vigilar la calidad del aire y medir el ozono en la zona metropolitana de Tacna.",
+      "quote": "Como siguiente paso en la gestión de la calidad del aire, se recomienda la ¡nstalación e implementación de una estación automática permanente de vigilancia de la calidad del aire de la Zona Metropolitana de Tacna incluyendo monitoreo de ozono 03 troposférico."
+    },
+    {
+      "text": "Medir la calidad del aire en invierno en Tacna para preparar el plan de limpieza del aire.",
+      "quote": "Se recomienda realizar el mon¡toreo correspond¡ente a invierno, con el f¡n de conocer el comportamiento de la calidad del aire de la ciudad de Tacna, dentro del ciclo anual, para contar con mejores argumentos técnicos para la elaboración del Plan a Limpiar el Aire de la Zona Metropolitana de Tacna."
+    },
+    {
+      "text": "Usar los resultados para diseñar acciones que ordenen el tránsito de vehículos en Tacna.",
+      "quote": "Tomar en cuenta estos resultados para diseñar, estrategias y acciones con miras a un ordenamiento del tráf¡co veh¡c,t.¡lar."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

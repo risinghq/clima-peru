@@ -56,7 +56,10 @@
       ],
       "place": "instituciones educativas de la sierra norte de Cajamarca",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En cinco colegios de la sierra norte del Perú, cemento, acero, acero galvanizado y tuberías de plástico sumaron nueve de cada diez emisiones de los materiales.",
@@ -79,9 +82,19 @@
       ],
       "place": "instituciones educativas de la sierra norte de Cajamarca",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo cubre la fabricación de los materiales hasta la puerta de la fábrica, pero no incluye su transporte ni su instalación. La muestra comprende cinco instituciones educativas y no permite representar todas las construcciones del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de los materiales de cinco colegios de la sierra norte del Perú con las cantidades de materiales y datos sobre las emisiones de su fabricación.",
+    "quote": "E2.1.-Emisiones de CO₂ por m² construido. Se logran mediante la aplicación de la Base de Datos ambientales específica del MC, multiplicando los valores obtenidos para las emisiones de CO₂ de cada MBC representativo del MC por su peso entre m² de superficie construida a cada uno de ellos , obteniéndose losresultados en kgCO₂eq/m²."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

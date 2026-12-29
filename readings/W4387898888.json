@@ -64,7 +64,8 @@
       ],
       "place": "tres zonas costeras del Perú",
       "period": "2018–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En tres zonas del Perú, el riego inteligente ahorró hasta una quinta parte del agua usada para regar.",
@@ -85,9 +86,24 @@
       ],
       "place": "tres zonas costeras del Perú",
       "period": "2018–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El piloto solo comparó tres campañas y tres zonas, por lo que no permite afirmar que los mismos resultados se repitan en todo el país. Los autores también señalan que el alto costo exige financiamiento y estrategias de adopción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el uso de agua y la producción de parcelas con y sin riego inteligente en tres zonas del Perú durante tres campañas entre 2018 y 2019.",
+    "quote": "This study aims to analyze and compare the results of using this technology between 2018 and 2019 during three agricultural campaigns by measuring water use and yield compared with producers without this technology in three areas of Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar financiamiento, planes y estrategias para que los agricultores adopten el riego inteligente en el Perú.",
+      "quote": "However, its high value makes it necessary for national institutions to incorporate financing, plans, and adoption strategies, for its sustainability over time."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

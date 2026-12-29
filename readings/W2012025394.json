@@ -72,7 +72,8 @@
       ],
       "place": "cuenca del Chorunga",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En parcelas piloto del Chorunga, el riego por goteo redujo a la mitad el agua necesaria para cultivar.",
@@ -92,9 +93,28 @@
       ],
       "place": "cuenca del Chorunga",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La evaluación de las medidas fue breve y no permitió conocer bien sus efectos en los hogares. El estudio tampoco determinó cómo se distribuyeron los beneficios dentro de las comunidades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 55 muestras de agua de manantiales, ríos y zonas cercanas al glaciar en la cuenca del Chorunga y alrededores.",
+    "quote": "Throughout the area, 55 samples were taken: close to the glacier, from streams on the bofedales, which are the highland wetlands, from the springs in the Chorunga catchment, and from the Chorunga and Ocoña Rivers."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar las medidas de adaptación varios años después de aplicarlas en proyectos de este tipo.",
+      "quote": "However, to be able to learn about the effectiveness of the approach, these types of projects should include an evaluation of the measures several years after implementation in terms of their project design and project funding."
+    },
+    {
+      "text": "Evaluar cómo se reparten los beneficios de esos proyectos dentro de la comunidad.",
+      "quote": "This evaluation should include an assessment of the distribution of benefits within the community, as a risk associated with these projects is that only people with better access to power are reached, and the most vulnerable households are marginalized [26]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

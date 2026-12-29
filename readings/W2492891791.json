@@ -38,9 +38,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación de una zona quemada con otra sin quemar no permite asegurar que todas las punas recuperen su carbono en ese plazo. El texto no precisa la ubicación del sitio estudiado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la vegetación y las reservas de carbono en las plantas y raíces de zonas quemadas y sin quemar en una puna del Perú.",
+    "quote": "The study also examined the effect of fire on species richness and carbon stocks by comparing burnt and unburnt areas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

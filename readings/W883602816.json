@@ -37,9 +37,24 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber qué efectos fueron específicamente observados en Perú ni medir cuántas personas resultaron afectadas. Tampoco demuestra que esas normas causen por sí solas los daños.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon investigaciones existentes sobre las experiencias de los hombres ante el cambio climático en Groenlandia, Australia, Perú y Sudáfrica.",
+    "quote": "I have selected four cases/countries where existing research on men’s gendered experiences of climate change are mentioned."
+  },
+  "recommendations": [
+    {
+      "text": "Centrar el debate sobre género y cambio climático en las relaciones de poder en las leyes, las conductas y las instituciones.",
+      "quote": "This approach rather urge for a focus on the structures of power and domination within laws, behaviors and institutions that generates injustices."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

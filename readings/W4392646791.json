@@ -74,9 +74,17 @@
       ],
       "place": "cuenca del Vilcanota-Urubamba",
       "period": "2013–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La nubosidad dejó pocas imágenes de buena calidad entre enero y marzo de casi todos los años. El texto disponible no precisa cuánto cambió cada tipo de cobertura entre estaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Clasificaron la cobertura del suelo con imágenes satelitales cada tres meses, entre 2013 y 2022, en la cuenca del Vilcanota-Urubamba.",
+    "quote": "We applied the Random Forest classification model on Landsat 7 and 8 imagery (30 m/pixel), trained with selecting 10 points for seven land cover classes, to discriminate land cover every 3 months from 2013 to 2022 over an extended area of the VUB system."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

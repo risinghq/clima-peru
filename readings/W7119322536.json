@@ -42,7 +42,8 @@
       ],
       "place": "departamento de San Martín",
       "period": "2011–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En San Martín, un cambio de temperatura se asocia con un aumento inicial de la producción agrícola que se vuelve negativo hacia el cuarto trimestre.",
@@ -63,9 +64,22 @@
       ],
       "place": "departamento de San Martín",
       "period": "2011–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo analiza San Martín entre 2011 y 2020; no permite afirmar que los mismos efectos ocurran en todo el Perú. Tampoco prueba qué medidas de adaptación serían más efectivas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos trimestrales del clima y la producción agrícola de San Martín entre 2011 y 2020 para estimar la relación entre ellos.",
+    "quote": "La metodología aplicada fue de enfoque cuantitativo, tipo aplicada y diseño no experimental, longitudinal y correlacional, utilizando series de tiempo trimestrales obtenidas de SENAMHI y BCRP, con estimaciones econométricas a través de pruebas de raíz unitaria, causalidad de Granger y un modelo VAR(2)."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar políticas de adaptación agrícola y gestión sostenible de recursos en San Martín.",
+      "quote": "En conclusión, los impactos del cambio climático en la agricultura de San Martín son de corto a mediano plazo, con efectos transitorios de la temperatura y la humedad, mientras que las precipitaciones excesivas reducen de manera persistente la productividad; por ello, se recomienda implementar políticas de adaptación agrícola y gestión sostenible de recursos que mitiguen los efectos adversos y garanticen la seguridad alimentaria regional."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -51,9 +51,22 @@
       ],
       "place": "Chile y Argentina",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de áreas con condiciones climáticas adecuadas, no un conteo de guanacos ni una garantía de que la especie estará allí. El modelo no permite separar el efecto del clima de amenazas como la caza, el ganado o la pérdida de hábitat.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las zonas aptas para el guanaco en Sudamérica en 2021 y 2070, usando datos de presencia, temperatura y lluvia.",
+    "quote": "The purpose of this research is focused on modeling the geographic distribution of Lama guanicoe in South America in two time periods, 2021 and 2070, using MaxEnt software to correlate the bioclimatic variables and calculate the change in the distribution area."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar planes de preservación del guanaco que tengan en cuenta el cambio climático en los países donde habita.",
+      "quote": "Conociendo que pasará en el futuro los países deben realizar planes de preservación del guanaco teniendo en cuenta el cambio climático, ya que según este estudio va a afectar la vida de esta especie."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

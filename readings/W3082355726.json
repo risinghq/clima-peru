@@ -79,7 +79,8 @@
       ],
       "place": null,
       "period": "1955–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, la forma de los glaciares cambió 89 % en las cuencas del Atlántico, frente a 57 % en las del Pacífico.",
@@ -100,9 +101,17 @@
       ],
       "place": null,
       "period": "1955–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio compara la forma y la superficie de los glaciares, pero no calcula cuánta agua perdió cada uno. Tampoco permite saber por sí solo cómo cambió el abastecimiento de la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la cobertura de los glaciares de 18 cordilleras del Perú mediante imágenes de 2016 y fotografías aéreas de 1955 y 1970.",
+    "quote": "For this, a comparison was made between glacier coverage in 2016 (using images Sentinel 2), produced by INAIGEM, and the baseline of the glacier coverage of 1955 and 1970 (using aerial photography), from the first inventory of glaciers in Peru, produced by Hidrandina S.A."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

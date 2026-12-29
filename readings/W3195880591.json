@@ -49,7 +49,8 @@
       ],
       "place": "costa peruana",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2015, la variabilidad climática habría cambiado más la probabilidad de pobreza de los pescadores artesanales del norte peruano que la de los del sur.",
@@ -71,9 +72,17 @@
       ],
       "place": "costa peruana",
       "period": "2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio solo analiza tres áreas de la costa peruana y la variabilidad climática ocurrida en 2015. No permite afirmar que los mismos efectos ocurran en todo el país o en otros años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la vulnerabilidad de pescadores artesanales en tres zonas de la costa peruana y estimaron el efecto de la variabilidad climática de 2015 en su pobreza.",
+    "quote": "Second, using the generalized propensity score method, the effect of climate variability that occurred in 2015 on the poverty of artisanal fishers in three areas of the Peruvian coast was estimated."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

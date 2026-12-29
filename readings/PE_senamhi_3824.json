@@ -59,7 +59,8 @@
       ],
       "place": "Sierra Sur del Perú",
       "period": "noviembre–abril",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante La Niña, el sistema de vientos llamado Alta de Bolivia se ubica más al suroeste y se relaciona con más lluvia y caudal en la sierra sur del Perú.",
@@ -84,9 +85,34 @@
       ],
       "place": "Sierra Sur del Perú",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica asociaciones entre la posición del Alta de Bolivia y las condiciones hídricas, pero no demuestra que una cause directamente a la otra. Sus resultados se concentran en la Sierra Sur y en los meses de noviembre a abril.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la posición diaria del sistema de vientos con datos de lluvia y caudal en la sierra sur del Perú, de noviembre a abril.",
+    "quote": "Este estudio presenta un método automatizado para rastrear el AB y analiza su posición en relación con el caudal y la precipitación en la Sierra Sur del Perú (SSP), con énfasis en las sequías durante las fases del El Niño-Oscilación del Sur (ENSO)."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar el sistema de vientos y sus cambios previstos durante su período de mayor actividad.",
+      "quote": "Esto sugiere la implementación de herramientas objetivas y escalables para el monitoreo recurrente del AB y sus variaciones pronosticadas durante el período de mayor actividad."
+    },
+    {
+      "text": "Incorporar la posición y magnitud del sistema de vientos en pronósticos de lluvia y caudal para la sierra sur del Perú.",
+      "quote": "Implementar modelos determinísticos o probabilísticos de pronóstico meteorológico o climático de las precipitaciones o caudal sobre la Sierra Sur del Perú, que incluyan los indicadores de posición y magnitud del Alta de Bolivia."
+    },
+    {
+      "text": "Investigar los cambios futuros del sistema de vientos y sus efectos bajo distintos escenarios de emisiones.",
+      "quote": "Desarrollar estudios que exploren los cambios proyectados del Alta de Bolivia y sus impactos, bajo distintos escenarios de emisiones provenientes del Coupled Model Intercomparison Project Phase 6 (CMIP6), pues los esfuerzos actuales son escasos, subjetivos y limitados a la escala estacional (Barreto Schuler, 2016)."
+    },
+    {
+      "text": "Investigar la relación del sistema de vientos con los riesgos de los glaciares y del agua, y con el potencial de energía solar, eólica e hidroeléctrica.",
+      "quote": "Desarrollar estudios que analicen la relación del Alta de Bolivia con los riesgos glaciologicos e hidrogeológicos; así como con el potencial energético solar, eólica e hidroeléctrica, tomando en cuenta la relación del Alta de Bolivia con la variabilidad de la cobertura nubosa, la actividad convectiva en los Andes y su rol en la organización de la circulación en niveles medio-altos de la troposfera."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

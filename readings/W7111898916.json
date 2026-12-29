@@ -42,9 +42,19 @@
       ],
       "place": "almacén minero en Moquegua",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo evalúa un almacén específico y no permite afirmar que la misma reducción se logre en toda la operación minera. Tampoco demuestra que la energía solar reduzca por sí sola todas las emisiones de la empresa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Implementaron energía solar y midieron los resultados en un almacén minero de Moquegua, comparándolos con los de 2022.",
+    "quote": "Luego, se implementó el proyecto y se midieron los resultados obtenidos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

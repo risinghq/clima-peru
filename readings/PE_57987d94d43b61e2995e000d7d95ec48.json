@@ -44,7 +44,8 @@
       ],
       "place": "cuenca del río Huancané",
       "period": "1961–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Huancané, la temperatura media anual mostró una tendencia a subir cerca de dos centésimas de grado cada año.",
@@ -68,7 +69,8 @@
       ],
       "place": "cuenca del río Huancané",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El caudal promedio anual del río Huancané mostró una tendencia a disminuir en los registros históricos.",
@@ -91,9 +93,30 @@
       ],
       "place": "río Huancané",
       "period": "1957–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las tendencias encontradas no demuestran por sí solas que la variabilidad climática sea la única causa. El estudio tampoco permite saber cuánto disminuirá el agua en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia y caudal de la cuenca del río Huancané y calcularon el caudal a partir de las lluvias.",
+    "quote": "Los datos Históricos de caudales promedios mensuales y anuales, se comparan con los caudales generados, para lo cual se utilizó el modelos Lutz Scholz, a base de la lluvia - escurrimiento."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones de medición del caudal con equipos modernos en las subcuencas.",
+      "quote": "Se debe instalar estaciones hidrométricas a nivel de sub cuencas, con equipos hidrológicos modernos, información que servirá para reajustar los caudales medios mensuales y anuales y obtener mejor estimado del futuro de los recursos hídricos a nivel de cuenca y por ende del País"
+    },
+    {
+      "text": "Informar a los pobladores de cada cuenca sobre la escasez de agua y promover su uso racional y el cuidado de las fuentes.",
+      "quote": "Se debe educar a los pobladores, de cada cuenca haciendo conocer que el recurso hídrico que se utiliza en el abastecimiento de agua potable, agricultura, industria, minería, se va escaseando cada año, como consecuencia de la variabilidad climática y por lo tanto el uso debe ser racional y evitar la contaminación de las fuentes de agua."
+    },
+    {
+      "text": "Analizar cómo cambia el agua disponible en las cuencas y subcuencas del país y difundir los resultados entre sus habitantes.",
+      "quote": "Para tener mayor conocimiento del efecto de la variabilidad climática sobre el recurso hídrico de la cuenca en estudio y de las cuencas de nuestro país, es necesario, analizar el comportamiento del recurso hídrico de cada una de las cuencas, sub cuencas y difundirlo, para conocimiento de los actores de dichas cuencas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

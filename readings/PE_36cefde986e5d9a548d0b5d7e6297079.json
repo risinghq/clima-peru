@@ -54,9 +54,17 @@
       ],
       "place": "Urubamba y granja Kcayra",
       "period": "2016–2045",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden al escenario de emisiones altas RCP8.5 y dependen de que el modelo estadístico siga siendo válido en el futuro. Los modelos no coinciden en cuánto cambiará la lluvia en todas las estaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los posibles cambios de temperatura y lluvia en Urubamba y granja Kcayra con mediciones de 1965-2012 y datos de tres modelos climáticos.",
+    "quote": "Los datos para la RE a escala local fueron los de temperatura máxima, temperatura mínima y precipitación mensual del período 1965-2012, provenientes de las estaciones meteorológicas convencionales de granja Kcayra y Urubamba."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

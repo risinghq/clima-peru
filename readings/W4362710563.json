@@ -88,7 +88,8 @@
       ],
       "place": "selva amazónica peruana",
       "period": "2003–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Tener más bosque húmedo amazónico se asoció con una menor pérdida de bosques en la selva peruana.",
@@ -125,9 +126,17 @@
       ],
       "place": "selva amazónica peruana",
       "period": "2003–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio es no experimental: sus resultados muestran asociaciones y no prueban que el clima haya causado por sí solo la pérdida de bosques. La reforestación no resultó estadísticamente significativa en el modelo, por lo que no permite asegurar que sembrar árboles reduzca la pérdida.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia, temperatura y bosques en 15 regiones de la Amazonía peruana entre 2003 y 2019.",
+    "quote": "El objetivo fue determinar el efecto del cambio climático y la cobertura forestal en la pérdida de bosques en la selva amazónica de Perú, entre los periodos 2003 al 2019, para lo cual se consideró un enfoque cuantitativo, no experimental, descriptivo y longitudinal, se utilizó la información existente en el Instituto Nacional de Estadística e Informática, el Ministerio del Ambiente y Geo-Bosques; se aplicó el modelo econométrico de efectos fijos y aleatorios."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

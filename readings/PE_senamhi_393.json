@@ -48,7 +48,8 @@
       ],
       "place": "sierra y costa sur del Perú",
       "period": "enero de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En febrero, las lluvias extremas llegaron a la costa sur el doce y del veintiuno al veintitrés.",
@@ -80,7 +81,8 @@
       ],
       "place": "sierra y costa sur del Perú",
       "period": "febrero de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La humedad del aire en la costa sur alcanzó un pico inusual a mediados de enero, junto con lluvias extremas.",
@@ -108,9 +110,17 @@
       ],
       "place": "costa sur del Perú",
       "period": "enero de 2020",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El informe describe principalmente enero y febrero de 2020; no permite afirmar que este patrón se repita cada año. Las condiciones atmosféricas se presentan como asociaciones, no como una causa única de las lluvias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros diarios de lluvia y datos de las condiciones del aire y del mar en la sierra y costa sur del Perú durante enero y febrero de 2020.",
+    "quote": "En el siguiente informe se utilizaron datos de análisis del modelo del Global Forecast System (GFS) de viento y relación de mezcla en diversos niveles troposféricos, desde la superficie hasta niveles altos (200hPa ~ 12km aproximadamente); así como agua precipitable, radiación en onda larga, y presión reducida al nivel del mar."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

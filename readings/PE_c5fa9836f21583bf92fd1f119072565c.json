@@ -43,7 +43,10 @@
       ],
       "place": "carretera del aeropuerto a Chachapoyas",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si se cumple la proyección, el tránsito en la vía del aeropuerto a Chachapoyas emitiría más dióxido de carbono en 20 años.",
@@ -65,9 +68,19 @@
       ],
       "place": "carretera del aeropuerto a Chachapoyas",
       "period": "hacia 2045",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no indica las unidades de las cifras, por lo que no permite interpretar su magnitud con precisión. Tampoco permite comparar estas emisiones con las de otras carreteras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de la construcción y el tránsito en la carretera del aeropuerto a Chachapoyas, con un inventario de materiales y maquinaria y datos de tráfico, y proyectaron las emisiones a 10 y 20 años.",
+    "quote": "Además, se determinó la huella de carbono producida durante el funcionamiento de la carretera, para lo que se llevó a cabo el análisis del estudio de tráfico en la carretera Aeropuerto a Chachapoyas, para poder calcular la cantidad de CO2 que emiten en el año 0, y con proyecciones para el cálculo de cantidad de dióxido de carbono que genere en 10 y 20 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

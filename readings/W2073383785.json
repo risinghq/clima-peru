@@ -68,9 +68,17 @@
       ],
       "place": "lago Titicaca",
       "period": "Holoceno temprano",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El cálculo depende de supuestos sobre la temperatura, el viento y otros factores que influyen en la evaporación. Tampoco considera que los cambios de nivel del lago pudieran haber modificado el clima cercano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los cambios del agua del lago Titicaca usando datos propios y de otras fuentes, desde hace 15 000 años hasta el presente.",
+    "quote": "Model inputs, derived from our own isotopic and chemi-cal data, as well as data from other sources, are summarized in Table 1."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

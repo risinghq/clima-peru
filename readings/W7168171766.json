@@ -48,7 +48,8 @@
       ],
       "place": "San Pedro de Saños",
       "period": "1986–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Tras los dos grandes eventos de El Niño, el crecimiento del arbusto bajó moderadamente y se recuperó rápido, sobre todo en San Pedro de Saños.",
@@ -70,9 +71,22 @@
       ],
       "place": "San Pedro de Saños y Singua Chico",
       "period": "1997/98 y 2015/16",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio abarca solo dos lugares y una especie, por lo que no permite generalizar a todos los matorrales andinos. Las mediciones anatómicas se basan en cinco arbustos por sitio y no permiten predecir cuánto resistirá la especie una sucesión futura de eventos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los anillos de arbustos con datos de lluvia y temperatura de 1986 a 2022 en San Pedro de Saños y Singua Chico.",
+    "quote": "Ring‑width chronologies were analysed against temperature, precipitation, evapotranspiration, and Niño 3.4 sea surface temperature anomalies."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar métodos que incluyan medidas de los arbustos y características de la madera y las hojas para comprender mejor los matorrales altoandinos del Perú.",
+      "quote": "To better understand PAS, we need to develop broadly applicable methodologies that consider den‑ drometric, dendro-xylogenesis, and leaf vein traits."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

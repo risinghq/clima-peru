@@ -122,7 +122,8 @@
       ],
       "place": "franja costera del Perú",
       "period": "2000–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Solo 4 % de los oasis de niebla del Perú y Chile está protegido y la mayoría enfrenta amenazas como minería y expansión urbana.",
@@ -143,9 +144,22 @@
       ],
       "place": "oasis de niebla de la costa peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El mapa no distingue bien los oasis de Tillandsia, que fueron trazados manualmente. La baja protección registrada describe la situación estudiada, pero el trabajo no prueba qué medida de conservación sería más efectiva.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 479 imágenes de 2000 a 2020 para ubicar la vegetación de los oasis de niebla del Perú y Chile; también examinaron las amenazas humanas y su protección.",
+    "quote": "Here we redress this using 479 images from the MODIS (MOD13Q1 V6 product) data/algorithm for the period 2000–2020, permitting the mapping of ephemeral vegetation, herbaceous and woody fog oases vegetation."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger con urgencia los oasis de niebla del Perú y Chile.",
+      "quote": "Urgent action is needed to protect these areas, which we estimate support around 1200 ecosystem-specific flowering plant species with approximately 30% endemism in Peru and 67% in Chile."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

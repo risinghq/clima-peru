@@ -80,7 +80,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "1961–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, más de nueve de cada diez hectáreas de pasto eran naturales en todos los censos revisados.",
@@ -120,9 +121,30 @@
       ],
       "place": "Amazonía peruana",
       "period": "1961–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos registran la superficie agrícola en cada censo, pero no permiten seguir los cambios brutos entre cultivos, pastos sembrados y pastos naturales. Los autores también advierten que faltan evaluaciones de calidad y que las fechas y definiciones no son siempre comparables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron y organizaron datos de censos y encuestas agrícolas sobre cultivos y pastos en la Amazonía entre 1950 y 2012.",
+    "quote": "The spatial coverage includes countries within Amazonia and spans censuses and surveys from 1950 to 2012."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la dinámica de los cambios de uso de la tierra en zonas de la Amazonía que ya no están en la frontera forestal.",
+      "quote": "More research is needed to understand land change dynamics within nonforest frontier municipalities."
+    },
+    {
+      "text": "Investigar los posibles errores en los datos ganaderos de zonas de la Amazonía con poca tierra agrícola.",
+      "quote": "Data collection/reporting issues [Monfreda et al., 2008] should be further explored, for example, unrealistically high livestock number per unit of area in municipalities with relatively small agricultural land fractions in central Amazonia, which should be treated accordingly as spurious in the data set."
+    },
+    {
+      "text": "Mejorar los datos con imágenes tomadas a distancia para identificar las ganancias y pérdidas entre cultivos y pastos.",
+      "quote": "However, the data presented here cannot capture gross gains or losses in areas between crops, planted/natural pasture lands needed to explain deforestation drivers, and further refinement using remote sensing data is required."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

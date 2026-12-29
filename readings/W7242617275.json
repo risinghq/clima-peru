@@ -48,9 +48,26 @@
       ],
       "place": "costa peruana",
       "period": "2022/23–2023/24",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La comparación abarca un solo episodio de El Niño. No permite saber qué fracción de plantas dejó de producir frutos en cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cifras de producción nacional de arándanos del Perú entre las campañas 2022/23 y 2023/24 y recalcularon la variación porcentual.",
+    "quote": "Full reading of chapter 15 of the parent book (§15.7 and Table 15.3; level: house book read, archived in libro.txt at headquarters), cross-check with the row of Table 24.4 of chapter 24 and recomputation by program of the percentage variation with the formula printed in the Recomputations Annex of the book itself: (310,000 − 262,000) ÷ 310,000."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar primero la temperatura y el desarrollo del arándano costero cuando crece sin dar fruto en un año cálido.",
+      "quote": "Faced with coastal blueberry that vegetates without fruiting in a hot year, diagnose first temperature and phenology, not plant health: tropicalisation is the documented starting hypothesis [1]."
+    },
+    {
+      "text": "Registrar en cada terreno la proporción de plantas que crecen sin dar fruto durante los años cálidos.",
+      "quote": "Record in your own lot the fraction of plants diverted to vegetative growth in warm years: it is the local variable that the Peruvian figure cannot give you."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

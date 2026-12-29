@@ -71,7 +71,8 @@
       ],
       "place": "bosques altoandinos del sur del Perú",
       "period": "2011–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones intermedias a altas, el sur andino perdería más hábitat de queñua del que ganaría hacia fines de siglo.",
@@ -97,7 +98,8 @@
       ],
       "place": "sur del Perú",
       "period": "2011–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes del sur, el hábitat estable de la queñua se concentraría entre 4 000 y 4 500 metros de altura.",
@@ -123,9 +125,34 @@
       ],
       "place": "bosques altoandinos del sur del Perú",
       "period": "2011–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo estima condiciones favorables, no garantiza que la queñua esté presente o pueda establecerse allí. No incluyó el uso del suelo, el pastoreo, los incendios ni la dispersión de semillas, y usó un solo modelo climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos la distribución posible de la queñua en Arequipa, Moquegua y Tacna, usando registros de presencia y datos de clima y relieve para tres periodos entre 2011 y 2100.",
+    "quote": "In this context, the present study modeled the near-term and future potential distribution of P. rugulosa under the SSP1-2.6, SSP3-7.0, and SSP5-8.5 shared socioeconomic pathways, considering three analysis periods: 2011–2040, 2041–2070, and 2071–2100."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar en campo las condiciones locales antes de decidir acciones de conservación o restauración de la queñua en el sur del Perú.",
+      "quote": "In this regard, the results obtained should be understood as a macroenvironmental baseline for planning, which requires local validation before guiding specific conservation or restoration actions."
+    },
+    {
+      "text": "Considerar la conexión entre bosques de queñua antes de elegir zonas para restaurar en el sur del Perú.",
+      "quote": "The natural regeneration of Polylepis tends to be concentrated near trees or forest edges, highlighting the importance of considering connectivity between patches before prioritizing areas for restoration [69,70]."
+    },
+    {
+      "text": "Comparar varios modelos climáticos para evaluar la incertidumbre de las proyecciones de la queñua en el sur del Perú.",
+      "quote": "Future research should incorporate a multi-GCM ensemble to partition and comprehensively evaluate all sources of climate uncertainty."
+    },
+    {
+      "text": "Investigar la regeneración natural y la disponibilidad de semillas para mejorar la interpretación de las proyecciones de la queñua.",
+      "quote": "Future research could complement this approach by incorporating more detailed biotic variables, such as natural regeneration, seed availability, mycorrhizae, or interactions with dispersing fauna, to improve the ecological interpretation of the projections [76]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

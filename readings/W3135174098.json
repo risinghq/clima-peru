@@ -58,9 +58,28 @@
       ],
       "place": "Lima Metropolitana y Callao",
       "period": "2001–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El aumento de emisiones se calculó frente a un escenario hipotético que conserva la combinación de fuentes de electricidad de 2001. La comparación no mide directamente el efecto de políticas futuras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron datos sobre energía y materiales en Lima y Callao para 2001, 2006 y de 2011 a 2014.",
+    "quote": "Data have been collected for years 2001, 2006, and 2011–2014, and refer to the metropolitan area of Lima, including the provinces of Lima and Callao, an urban agglomeration of 9.7 million inhabitants as of 2014."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar políticas para reducir las emisiones de la generación de electricidad en Lima.",
+      "quote": "Following these results, we strongly encourage policies for the decarbonization of the electricity production sector, as well as for mobility infrastructures, e.g., electric public and transport sector, with a progressive shift toward electric mobility."
+    },
+    {
+      "text": "Impulsar el transporte eléctrico en Lima con un cambio progresivo hacia fuentes de energía renovable.",
+      "quote": "According to these results, we strongly encourage policies for the decarbonization of the electricity production sector, as well as for mobility infrastructures, e.g., electric public and transport sector, with a progressive shift toward electric mobility relying on renewable energy sources."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

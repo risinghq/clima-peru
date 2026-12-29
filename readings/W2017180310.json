@@ -81,7 +81,8 @@
       ],
       "place": "Huascarán y Quelccaya",
       "period": "1964–1984",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La humedad que alimenta las lluvias en Huascarán y Quelccaya proviene sobre todo de la Amazonía y el Atlántico.",
@@ -103,9 +104,17 @@
       ],
       "place": "Huascarán y Quelccaya",
       "period": "1980–1997",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los registros de hielo no permiten separar con facilidad la influencia de la temperatura y la lluvia. Los datos de Quelccaya coincidieron con las simulaciones durante pocos años, lo que impidió evaluar allí su desempeño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon con datos de temperatura del mar las señales del hielo de Huascarán, Quelccaya y Sajama entre 1979 y 1998.",
+    "quote": "We use the ECHAM‐4 and the GISS II atmospheric general circulation models (AGCM) with incorporated stable isotopic tracers and forced with observed global sea surface temperatures (SST) between 1979 and 1998, to simulate the δ18O signal in three tropical Andean ice cores, from Huascarán (Peru), Quelccaya (Peru), and Sajama (Bolivia)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

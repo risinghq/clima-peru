@@ -111,7 +111,8 @@
       ],
       "place": "cuenca del río Utcubamba",
       "period": "1990–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, el caudal mínimo del Utcubamba podría caer casi tres cuartas partes durante la época seca.",
@@ -135,7 +136,8 @@
       ],
       "place": "cuenca del río Utcubamba",
       "period": "2025–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, en la cuenca del Utcubamba más agua podría filtrarse y menos circular lateralmente por el suelo.",
@@ -159,9 +161,26 @@
       ],
       "place": "cuenca del río Utcubamba",
       "period": "2025–2099",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones usan la cobertura de suelo actual y un solo punto de medición, por lo que no representan cambios futuros del territorio ni todos los lugares de la cuenca. El periodo observado para validar el modelo fue corto, de 15 años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 1990 y 2024 en la cuenca del Utcubamba y calcularon con un modelo cómo podría cambiar el agua bajo distintos climas.",
+    "quote": "A multi-temporal land use/land cover (LULC) analysis (1990–2024) was conducted, coupled with hydrological modeling using the SWAT model under historical and future climate scenarios (SSP2–4.5 and SSP5–8.5), including the spatial overlay of the LULC change concentration with key hydrological indicators."
+  },
+  "recommendations": [
+    {
+      "text": "Restaurar las áreas degradadas de la cuenca del Utcubamba con especies de árboles nativos.",
+      "quote": "To ensure long-term water security and socioecological resilience, integrated wa­tershed planning should prioritize the restoration of degraded areas with native forest species, the implementation of localized monitoring, and adaptive strategies that align with sub-basin vulnerabilities."
+    },
+    {
+      "text": "Ampliar la red de estaciones que miden el clima y el agua en la cuenca del Utcubamba.",
+      "quote": "Addressing these challenges will require the expansion of hydrometeorological monitoring networks, the improved integration of dynamic land use scenarios, and the assessment of uncertainties in multiple model inputs."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

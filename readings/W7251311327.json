@@ -100,7 +100,8 @@
       ],
       "place": "bosques secos andinos de Huanta",
       "period": "2018–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La diferencia entre temporadas de verdor disminuyó en casi todos los parches de Huanta, pero el resultado depende mucho de lo ocurrido en 2023.",
@@ -123,9 +124,17 @@
       ],
       "place": "bosques secos andinos de Huanta",
       "period": "2018–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las pruebas por parche individual dieron poca evidencia de tendencias significativas. La relación entre lluvias y vegetación fue exploratoria y no permite afirmar que la lluvia causó los cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron cambios de vegetación en 152 parches de bosque seco de Huanta con 12 observaciones satelitales semestrales de 2018 a 2024.",
+    "quote": "We assessed vegetation change across 152 dry-forest patches in Huanta, Peru, using 12 semiannual Sentinel-2 observations from 2018 to 2024 and four vegetation indices (NDVI, SAVI, MSAVI, and EVI)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

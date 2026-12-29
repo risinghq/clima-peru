@@ -79,9 +79,19 @@
       ],
       "place": "Bosque Moyobamba",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara solo tres bosques primarios de San Martín, por lo que sus resultados no representan todos los bosques del Perú. No demuestra que el diámetro o la altura causen por sí solos el aumento del carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron los árboles y analizaron sus reservas de carbono en parcelas de tres bosques primarios de la región San Martín.",
+    "quote": "El objetivo de este estudio fue analizar la diversidad de árboles y reservas de carbono en tres bosques primarios bajo gradientes altitudinales en la región San Martín, Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

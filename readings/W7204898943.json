@@ -51,7 +51,10 @@
       ],
       "place": "Puno",
       "period": "2024–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Puno, una mayor capacidad de adaptación no se relacionó claramente con más prácticas regenerativas para criar camélidos.",
@@ -71,7 +74,10 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Puno, más adaptación y prácticas regenerativas aparecen junto con mayor deterioro del desempeño de los rebaños.",
@@ -91,9 +97,29 @@
       ],
       "place": "Puno",
       "period": "2024–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge percepciones en un solo momento y no permite afirmar que la adaptación o las prácticas regenerativas causen el deterioro. La muestra no probabilística de 91 productores de Puno y el uso de respuestas declaradas limitan la generalización y no prueban una recuperación ecológica real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Tomar en cuenta la pobreza, el acceso limitado al crédito y las cadenas de valor fragmentadas al diseñar políticas en Puno.",
+      "quote": "Policy design should explicitly account for the socioeconomic constraints documented in this study, extreme poverty, limited access to credit, and fragmented value chains, so that regenerative adoption is supported as an institutionally accompanied transition rather than left as an unaccompanied, reactive response to climate stress."
+    },
+    {
+      "text": "Investigar si las prácticas regenerativas restauran los ecosistemas altoandinos mediante mediciones del suelo, los pastos y el agua.",
+      "quote": "Future studies should integrate biophysical indicators of agroecosystem functionality alongside perception-based measures of adoption, which would allow for a direct assessment of whether regenerative practices produce quantifiable ecological restoration under High Andes conditions and whether the transformability domain of the Resilience Thinking framework becomes empirically observable at the agroecosystem level."
+    },
+    {
+      "text": "Investigar si las prácticas regenerativas mejoran la producción y los ingresos cuando cuentan con condiciones de apoyo favorables.",
+      "quote": "Future research should assess the economic thresholds and enabling policy conditions under which the adoption of regenerative practices in comparable vulnerable contexts yields quantifiable improvements in productive and economic performance, examining whether the ADOP→DES relationship changes direction in favorable institutional envi-ronments and whether the transformability domain of the Resilience Thinking framework becomes accessible when structural barriers are systematically reduced."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

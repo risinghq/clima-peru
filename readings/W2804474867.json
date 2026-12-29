@@ -43,7 +43,8 @@
       ],
       "place": "región de Puno",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, las lluvias excesivas o una sequía aumentarían la dependencia de alimentos traídos de fuera, sobre todo durante la sequía.",
@@ -67,7 +68,8 @@
       ],
       "place": "región de Puno",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, duplicar la producción de papa y quinua podría elevar la cobertura de calorías hasta casi cubrir las necesidades.",
@@ -90,9 +92,22 @@
       ],
       "place": "región de Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis estima la disponibilidad regional de calorías, no cuánto come cada hogar ni cómo se distribuyen los alimentos. La propuesta de duplicar la papa y la quinua es una simulación y no demuestra que pueda aplicarse sin otros cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la cobertura de calorías por persona en Puno para años normales, de lluvias excesivas y de sequía, con datos oficiales y un balance de alimentos.",
+    "quote": "The purpose was to estimate the per capita caloric nutritional coverage and to determine the percentage contribution of food groups to the caloric availability in different climate change situations (normal, flood, drought), based on the Food Balance Sheet developed by FAO."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los resultados al poner en marcha políticas públicas para corregir la falta de calorías y adaptarse al cambio climático en Puno.",
+      "quote": "These results must be considered to implement public policies focused in redress the caloric imbalance and adaptation to climate change in the Puno region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

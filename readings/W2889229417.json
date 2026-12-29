@@ -87,7 +87,8 @@
       ],
       "place": "cuenca del Mantaro",
       "period": "1979–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Mantaro, el aire frío y seco que avanza desde el sur parece favorecer el frío extremo y reducir las nubes.",
@@ -107,7 +108,8 @@
       ],
       "place": "cuenca del Mantaro",
       "period": "1979–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Mantaro, muchos episodios de frío extremo coinciden con ciertas fases de una oscilación atmosférica.",
@@ -130,9 +132,17 @@
       ],
       "place": "cuenca del Mantaro",
       "period": "1979–2010",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite estimar cuántas cosechas se perderían ni probar un sistema de alerta. El análisis se limita al verano austral y al periodo 1979–2010.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron temperaturas mínimas medidas en estaciones y datos meteorológicos de la cuenca del Mantaro durante los veranos de 1979 a 2010.",
+    "quote": "The climatological and large‐scale characteristics of the extreme cold events (ECEs) in the central Peruvian Andes (Mantaro basin (MB)) during austral summer (January–March) are examined using reanalysis, gridded and in situ surface minimum temperature (T min) data for the 1979–2010 period."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

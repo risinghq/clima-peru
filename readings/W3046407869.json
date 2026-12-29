@@ -54,7 +54,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En tres comunidades rurales del Perú, un sistema solar, eólico y diésel generaría casi toda su electricidad con fuentes renovables.",
@@ -69,9 +72,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados proceden de cálculos para tres comunidades y dependen de sus condiciones climáticas, demanda eléctrica y costos considerados. No demuestran el desempeño de sistemas ya instalados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un programa las opciones de electricidad de menor costo para Campo Serio, El Potrero y Silicucho, con datos del clima, la demanda y los costos.",
+    "quote": "While taking into account the meteorological data and load characteristics of the communities along with the diesel fuel’s price and the cost of components, HOMER software is utilized to determine the optimal sizing of the system [resulting in the lowest net present cost (NPC)] considering different scenarios."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

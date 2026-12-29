@@ -44,7 +44,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1941–2010",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Tras las tragedias, comunidades de la Cordillera Blanca pidieron drenar lagunas peligrosas, pero rechazaron delimitar zonas de riesgo.",
@@ -66,7 +67,10 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Ingenieros peruanos desarrollaron formas de drenar lagunas inestables que siguen apareciendo en la Cordillera Blanca.",
@@ -87,9 +91,19 @@
       ],
       "place": "Cordillera Blanca",
       "period": "siglo XXI",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no permite estimar escenarios futuros ni atribuir una cifra exacta de muertes a cada causa. Tampoco demuestra que las obras funcionen igual en todas las comunidades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la historia de los impactos del cambio climático y las respuestas de la población alrededor de la Cordillera Blanca del Perú.",
+    "quote": "This environmental history analysis offers a much needed but barely examined ground‐level study of human impacts and responses to climate change over time."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

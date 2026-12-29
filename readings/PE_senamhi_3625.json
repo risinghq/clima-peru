@@ -40,7 +40,8 @@
       ],
       "place": "centro poblado de Sayán, junto al río Huaura",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Sayán, una crecida muy alta podría bloquear la carretera y dejar al poblado sin entrada ni salida.",
@@ -61,7 +62,8 @@
       ],
       "place": "centro poblado de Sayán",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Sayán, una crecida muy alta aumentaría el riesgo de erosión al correr el agua más rápido.",
@@ -81,9 +83,30 @@
       ],
       "place": "río Huaura en Sayán",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no calcula el riesgo completo: no evalúa a fondo la fragilidad ni la capacidad de recuperación de la población. Sus periodos de retorno no se pudieron aplicar a todos los transectos, por lo que la delimitación se basó en una descripción cualitativa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron datos de la estación hidrológica, imágenes de dron y mediciones del terreno y del río para delimitar las zonas inundables de Sayán.",
+    "quote": "La facilitación para el acceso de información de la estación hidrológica de Sayán, así como el vuelo del dron, la medición del relieve y pendiente del lecho del río durante el trabajo de campo permitieron desarrollar el primer objetivo."
+  },
+  "recommendations": [
+    {
+      "text": "Construir otro puente, asfaltar el camino de tierra y reforzar las riberas en Sayán.",
+      "quote": "Ante esto, es recomendable construirse al menos un puente más, asfaltar el camino-trocha, y reforzar riveras para reducir la inundación a las vías de inundación."
+    },
+    {
+      "text": "Incluir la prevención y reducción del riesgo de inundaciones en los planes municipales de Sayán.",
+      "quote": "Por todo ello, es recomendable que la municipalidad de Sayán incluya la gestión de riesgos ante inundaciones en un PDU y en un PDCL."
+    },
+    {
+      "text": "Dar a conocer a la población de Sayán las zonas en peligro mediante charlas participativas y murales.",
+      "quote": "Por ello, es recomendable que las autoridades den a conocer esta información inicial a las poblaciones por medio de charlas participativas y murales expositivos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

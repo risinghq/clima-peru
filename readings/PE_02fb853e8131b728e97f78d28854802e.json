@@ -45,7 +45,8 @@
       ],
       "place": "Sacaco Chacra, Cuenca Pisco",
       "period": "Mioceno tardío",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "Las aguas de la Cuenca Pisco se enfriaron entre el Mioceno tardío y el Pleistoceno.",
@@ -66,7 +67,8 @@
       ],
       "place": "Cuenca Pisco",
       "period": "Mioceno tardío–Pleistoceno",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Sacaco Chacra hubo eventos de El Niño cada casi tres años durante el Mioceno tardío, y estos habrían causado inundaciones en la cuenca de Pisco.",
@@ -91,9 +93,22 @@
       ],
       "place": "Sacaco Chacra, Cuenca Pisco",
       "period": "5,65–5,45 millones de años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados describen la Cuenca Pisco y no permiten afirmar que esas condiciones ocurrieran de la misma manera en toda la costa peruana. La relación entre El Niño e inundaciones se reconstruye a partir de señales en conchas fósiles, no de mediciones directas de lluvias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recolectaron conchas y dientes de tiburón fósiles en la cuenca Pisco, de depósitos desde el Mioceno tardío hasta el Pleistoceno.",
+    "quote": "En este estudio recolectamos moluscos y dientes de tiburón fósiles en la Cuenca Pisco de diferentes depósitos sedimentarios desde el Mioceno Tardío hasta el Pleistoceno, las edades de estos depósitos se determinaron mediante estratigrafía isotópica de estroncio."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la variación de El Niño bajo distintos escenarios climáticos mediante registros del clima pasado.",
+      "quote": "Por lo tanto, se requiere realizar estudios sobre archivos climáticos que nos permitan el análisis de la variabilidad del ENSO bajo distintos escenarios ya que existe evidencia de la sensibilidad del ENSO ante condiciones climáticas globales promedio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

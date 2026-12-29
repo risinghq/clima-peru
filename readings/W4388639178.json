@@ -60,9 +60,30 @@
       ],
       "place": "cuenca del río Vilcanota",
       "period": "febrero–marzo de 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se probaron solo en febrero y marzo de 2022 y en la estación de Pisac. Los autores señalan que todavía no se puede asegurar que funcionen igual en toda la diversidad de los Andes peruanos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pronósticos del caudal en la cuenca del Vilcanota con datos horarios del río y dos fuentes de lluvia por satélite, entre febrero y marzo de 2022.",
+    "quote": "For this purpose, the lumped GR4H rainfall–runoff model was run forward with 100 ensemble members in four different DA experiments based on IMERG-E and GSMaP-NRT precipitation sources and assimilated real-time hourly discharges at the basin outlet."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar continuamente las curvas que relacionan el nivel y el caudal del río en la estación de Pisac.",
+      "quote": "In case of system output errors, the state–discharge rating curves at the Pisac stream gauge need to be continuously adjusted to reduce observed streamflow error, such as in [64], especially for low and high flows where streamflows are usually interpolated and extrapolated, respectively."
+    },
+    {
+      "text": "Investigar cómo influye dividir la cuenca en partes en la incertidumbre de los pronósticos.",
+      "quote": "In particular, the role of model discretization in uncertainty estimation must be understood in further detail to guide data collection and model development for enhanced decision making."
+    },
+    {
+      "text": "Examinar en la temporada seca los errores relacionados con caudales bajos y el aporte de aguas subterráneas.",
+      "quote": "Hence, the dry season might also be tested in future studies to examine model errors related to uncertainties in low-flow measurements and the contribution of groundwater (baseflow) to surface runoff, such as in [63]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

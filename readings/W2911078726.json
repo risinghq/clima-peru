@@ -103,7 +103,8 @@
       ],
       "place": "frente a la costa central del Perú",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En una simulación de El Niño, aguas más oxigenadas llegaron a la costa peruana desde el norte en cinco a diez meses.",
@@ -129,9 +130,22 @@
       ],
       "place": "de la región ecuatorial a la costa peruana",
       "period": "1958–2008",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo representó bien el cambio entre El Niño y La Niña, pero simuló concentraciones demasiado bajas en el centro de la zona pobre en oxígeno. El análisis no incluyó la diversidad de eventos de El Niño, que podría producir respuestas distintas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon observaciones de oxígeno con un modelo que simula el mar frente al Perú durante El Niño y La Niña, entre 1958 y 2008.",
+    "quote": "In this work, the physical and biogeochemical processes associated with the subsurface oxygen variability during EN and LN in the period 1958–2008 were studied using a regional coupled physical-biogeochemical model and in situ observations."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen los movimientos marinos de pequeña escala en la capa pobre en oxígeno frente al Perú.",
+      "quote": "Nevertheless, a more complete modeling study with an increased spatial resolution would be needed to better understand and quantify the role of submesoscale variability on the OMZ (Thomsen et al., 2016)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -56,7 +56,10 @@
       "topics": [],
       "place": "ecosistema de la Corriente de Humboldt del Norte",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Perú, las respuestas de las comunidades pesqueras necesitan apoyo institucional y adaptarse a la realidad de cada lugar.",
@@ -73,9 +76,32 @@
       ],
       "place": "ecosistema de la Corriente de Humboldt del Norte",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber qué instituciones deberían actuar ni qué medidas concretas funcionarían en cada lugar. Tampoco cuantifica los efectos sociales o ambientales de las adaptaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron tres sistemas marinos del Perú para identificar debilidades y oportunidades de adaptación ante los cambios ambientales.",
+    "quote": "We focus on three marine social-ecological systems to identify weaknesses and leverage points for adaptation and resilience."
+  },
+  "recommendations": [
+    {
+      "text": "Crear reglas e instituciones para adaptar la pesca artesanal y la acuicultura peruanas a futuros cambios ambientales.",
+      "quote": "We find that (1) the Peruvian artisanal fishery and aquaculture sectors urgently need an institutional framework for adaptation to future environmental changes; (2) bottom-up adaptation strategies require institutional support, tailored to socio-ecological specificities; and (3) additional research on socio-ecological tipping points and their effects for human-nature interactions and societal repercussions is necessary."
+    },
+    {
+      "text": "Dar apoyo institucional a las respuestas locales de adaptación, según las condiciones sociales y naturales de cada lugar.",
+      "quote": "We find that (1) the Peruvian artisanal fishery and aquaculture sectors urgently need an institutional framework for adaptation to future environmental changes; (2) bottom-up adaptation strategies require institutional support, tailored to socio-ecological specificities; and (3) additional research on socio-ecological tipping points and their effects for human-nature interactions and societal repercussions is necessary."
+    },
+    {
+      "text": "Investigar los puntos de cambio en los sistemas sociales y naturales y sus efectos en las personas y la naturaleza.",
+      "quote": "We find that (1) the Peruvian artisanal fishery and aquaculture sectors urgently need an institutional framework for adaptation to future environmental changes; (2) bottom-up adaptation strategies require institutional support, tailored to socio-ecological specificities; and (3) additional research on socio-ecological tipping points and their effects for human-nature interactions and societal repercussions is necessary."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

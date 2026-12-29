@@ -104,9 +104,24 @@
       ],
       "place": "valle de Camaná",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio identifica relaciones entre estos factores, pero no demuestra que uno cause por sí solo la adopción o el aumento del rendimiento. Sus resultados corresponden al valle de Camaná y no necesariamente a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron y entrevistaron a 300 agricultores y evaluaron los efectos ambientales del cultivo de arroz en el valle de Camaná durante 24 meses.",
+    "quote": "Using a mixed-methods approach over 24 months, data were collected from 300 farmers through surveys, semi-structured interviews, and environmental assessments using life cycle analysis (LCA)."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el riego y usar abonos orgánicos en medidas para reducir los efectos ambientales del cultivo de arroz.",
+      "quote": "The findings underscore the need for policy interventions that balance socio-economic benefits with environmental sustainability, integrating measures such as optimized irrigation and organic fertilization to mitigate negative environmental impacts."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

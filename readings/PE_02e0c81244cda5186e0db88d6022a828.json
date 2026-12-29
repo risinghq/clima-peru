@@ -44,7 +44,8 @@
       ],
       "place": "terraza marina Pampa del Palo, Ilo",
       "period": "MIS 5e, hace unos 125 mil años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ilo, durante el último interglacial, la diferencia de temperatura del mar entre estaciones fue 40 % mayor que en el Holoceno.",
@@ -67,7 +68,8 @@
       ],
       "place": "Ilo",
       "period": "MIS 5e, hace unos 125 mil años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ilo, las conchas registraron nueve Niños extremos durante el último interglacial, con una frecuencia muy alta frente al Holoceno.",
@@ -91,9 +93,34 @@
       ],
       "place": "Ilo",
       "period": "MIS 5e, hace unos 125 mil años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La fecha exacta de las conchas dentro del último interglacial aún es incierta. Además, el registro reúne ventanas cortas y no permite reconstruir de forma continua todo ese periodo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron diez conchas fósiles de Ilo para reconstruir la temperatura del mar y la actividad de El Niño durante 30,8 años del último interglacial.",
+    "quote": "This work presents a reconstruction of the seasonal variability of the sea surface temperature (SST) and the ENSO activity level in the southern coast of Peru during the MIS 5e period using month-scale δ18O records in ten fossil shells of the bivalve Mesodesma donacium."
+  },
+  "recommendations": [
+    {
+      "text": "Determinar la edad de las conchas fósiles usadas en Ilo para reducir la incertidumbre sobre sus fechas.",
+      "quote": "Intentar datar las conchas de M. donacium usadas para la reconstrucción paleoclimatica usando la técnica uranio-torio (U/Th) u otras para eliminar la incertidumbre asociada a las fechas."
+    },
+    {
+      "text": "Reconstruir la temperatura del mar en distintos lugares del Pacífico suroriental durante el último interglacial.",
+      "quote": "Realizar nuevas reconstrucciones de la TSM a escala mensual en diferentes ubicaciones en el Pacífico Sur-Oriental en el MIS 5e usando M.donacium u otros proxies para observar si registran también un ciclo estacional de TSM mayor y la alta variabilidad interanual por el ENSO."
+    },
+    {
+      "text": "Reconstruir la actividad de El Niño con corales del Pacífico central y occidental durante el último interglacial.",
+      "quote": "También realizar nuevas reconstrucciones en el MIS 5e usando corales en el Pacífico Central y Occidental porque no tenemos un buen conocimiento de los cambios en magnitud del ENSO en escala espacial."
+    },
+    {
+      "text": "Incluir el deshielo de los cascos polares en los modelos climáticos para mejorar las simulaciones de El Niño.",
+      "quote": "La elevada actividad de ENSO encontrada en nuestro registro implica que para realizar simulaciones el ENSO que se acerquen a la realidad, se necesita la inclusión de nuevas forzantes dentro de los modelos climáticos actuales como por ejemplo el deshielo del caso polar que podrían ayudar ajustar dichos modelos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

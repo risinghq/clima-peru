@@ -49,9 +49,24 @@
       ],
       "place": "Piura",
       "period": "1840",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no mide directamente la lluvia ni permite estimar cuánto cambiaron las precipitaciones o las cosechas. Sus fuentes son principalmente periódicos vinculados a las élites, por lo que pueden dejar fuera otras experiencias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron diarios del norte peruano para conocer su postura sobre la libertad de las personas esclavizadas entre 1839 y 1854.",
+    "quote": "Finalmente se desarrolla el capítulo sobre el análisis de la prensa del norte en relación a la esclavitud, recortando los apuntes más importantes que dan cuenta de una prensa en contrucción y opositora -mayoritariamente- a la libertad esclava entre oposiciones directas, abstracción del debate y desviación del tema cuando se habla de libertad."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con mayor profundidad la relación entre la prensa, los hacendados y la esclavitud en el norte peruano.",
+      "quote": "Ciertamente esta hipótesis que busca establecer la existencia de alianzas y pactos -aunque no falten algunos investigadores que consideran a la prensa como supeditada al hacendado y al resto de la élite económica conservadora porque eran sus principales aportantes/lectores- merece profundizarse, pues cuenta con pocas investigaciones sobre prensa-esclavitud en este periodo que den mayor respaldo a lo expuesto."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

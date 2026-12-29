@@ -83,7 +83,8 @@
       ],
       "place": "cuenca de El Pañe",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca de El Pañe, la humedad del suelo estuvo muy relacionada con el verdor de la vegetación y la temperatura de la superficie.",
@@ -103,9 +104,17 @@
       ],
       "place": "cuenca de El Pañe",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a la cuenca de El Pañe y no permiten extrapolarlos a todos los Andes peruanos. Las relaciones encontradas no prueban que los cambios en la vegetación o la temperatura causen cambios en la humedad del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos modelos para calcular el movimiento del agua en la cuenca de El Pañe.",
+    "quote": "In our study, the lumped Témez model and soil and water assessment tool (SWAT) model were used in the El Pañe Basin."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

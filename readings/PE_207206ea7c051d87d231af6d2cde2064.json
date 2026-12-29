@@ -43,7 +43,10 @@
       ],
       "place": "ciudad universitaria de la Universidad Nacional San Luis Gonzaga",
       "period": "2015–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la ciudad universitaria de Ica, las emisiones por electricidad fueron de 247,58 toneladas de gases de efecto invernadero en 2021.",
@@ -66,9 +69,28 @@
       ],
       "place": "ciudad universitaria de la Universidad Nacional San Luis Gonzaga",
       "period": "2021",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo solo considera las emisiones indirectas por electricidad, no toda la huella de carbono de la universidad. La caída de 2020 y 2021 coincide con la cuarentena, por lo que no permite atribuirla a mejoras permanentes en la administración de la energía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones por electricidad en la ciudad universitaria de Ica con recibos de consumo de 2015 a 2021 y un factor de emisión.",
+    "quote": "Se utilizó los valores expresados en kWh de los recibos de luz, se utilizó el software Microsoft Excel para elaborar una base de datos por los años de consumo de luz y con el factor de conversón (0,247) hallamos la Ton de CO2eq."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer metas para reducir los gases que calientan el planeta en la universidad.",
+      "quote": "Conociendo la HC de la universidad y el per cápita de la población se debe establecer metas de reducción de Gases de Efecto Invernadero para los años venideros."
+    },
+    {
+      "text": "Considerar la reforestación en los futuros proyectos de reducción de emisiones de la universidad.",
+      "quote": "Considerar en la toma de decisiones de futuros proyecto de mitigación como, sumideros de carbono (reforestación), aplicación de metodologías como Producción más Limpia, un medio para encaminarnos hacia la meta del desarrollo sostenible."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

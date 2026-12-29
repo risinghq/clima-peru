@@ -123,7 +123,8 @@
       ],
       "place": "río Amazonas en Tamshiyacu",
       "period": "1985–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tamshiyacu, la crecida de 2012 fue la más extrema del periodo y superó el nivel máximo habitual en 1,61 metros.",
@@ -146,7 +147,8 @@
       ],
       "place": "río Amazonas en Tamshiyacu",
       "period": "1985–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Bajo Belén, entre septiembre y diciembre, el río bajo suele complicar el transporte, los cultivos y el acceso al agua.",
@@ -167,7 +169,8 @@
       ],
       "place": "Bajo Belén",
       "period": "septiembre–diciembre",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En El Chino, la sequía de 2023 redujo mucho la pesca y volvió más difícil conseguir agua potable en las quebradas.",
@@ -188,9 +191,30 @@
       ],
       "place": "El Chino, río Tahuayo",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que estos cambios se deban al cambio climático ni que ocurran igual en toda la Amazonía, porque analiza tres comunidades. Las entrevistas se hicieron en mayo y junio, por lo que los recuerdos sobre la temporada de aguas bajas pudieron quedar menos representados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron relatos de 45 personas y elaboraron calendarios de actividades en Bajo Belén, Tamshiyacu y El Chino entre 2023 y 2024.",
+    "quote": "Using storytelling with 45 participants (2023–2024), and co-produced seasonal calendars, we identified risk windows or periods of heightened vulnerability when river levels misalign with local expectations."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir las particularidades sociales, culturales y ambientales de los riesgos de los ríos en las decisiones de gobierno.",
+      "quote": "By reframing hydrological extremes as relational and embedded in local rhythms, the study calls for more inclusive governance that reflects the socio-cultural and ecological specificities of hydrological risks."
+    },
+    {
+      "text": "Crear con las comunidades calendarios que recojan recuerdos de las épocas de río bajo y río alto durante un trabajo de campo más largo.",
+      "quote": "These include (1) designing a longer field-based method where the research group and the community can co-create seasonal calendars that capture salient memories on both vaciante and creciente, and (2) using scenarios where community members can engage with revisiting risk windows and potential new vulnerabilities and impacts in case of unprecedented extremes."
+    },
+    {
+      "text": "Examinar con las comunidades posibles riesgos y daños ante eventos extremos sin precedentes.",
+      "quote": "These include (1) designing a longer field-based method where the research group and the community can co-create seasonal calendars that capture salient memories on both vaciante and creciente, and (2) using scenarios where community members can engage with revisiting risk windows and potential new vulnerabilities and impacts in case of unprecedented extremes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

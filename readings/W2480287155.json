@@ -112,7 +112,8 @@
       ],
       "place": "valle de Kosñipata",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los bosques tropicales del sur del Perú, las hojas fueron muy fáciles de mojar y su rechazo al agua se mantuvo bajo en todo el gradiente.",
@@ -133,7 +134,8 @@
       ],
       "place": "valle de Kosñipata",
       "period": "2013",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En un bosque nublado del sur del Perú, todas las especies examinadas pudieron absorber agua por las hojas.",
@@ -153,9 +155,17 @@
       ],
       "place": "bosque nublado de Esperanza",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Se estudió una sola zona del sur del Perú y las hojas se muestrearon en 2013; no permite afirmar que el patrón ocurra en todo el país ni que el clima lo cause. La prueba de absorción por las hojas se hizo en un solo bosque nublado y no midió plantas en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron las puntas de las hojas y cuánto rechazaban el agua en nueve bosques del sur del Perú, y reunieron datos publicados de otros 17 lugares.",
+    "quote": "We measured variation in two traits, leaf drip tips and leaf water repellency, in a series of nine tropical forest communities occurring along a 3300-m elevation gradient in southern Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

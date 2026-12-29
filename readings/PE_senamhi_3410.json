@@ -43,7 +43,8 @@
       ],
       "place": "ríos de la costa norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chicama, la temperatura del mar en septiembre y octubre anticipó poco sobre El Niño, salvo en 1997/98.",
@@ -64,9 +65,26 @@
       ],
       "place": "estación de Chicama",
       "period": "1925–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Es un informe preliminar: los autores recomiendan incorporar todas las estaciones pluviométricas e hidrométricas y ajustar algunos procedimientos. Por ello, sus resultados no describen necesariamente toda la costa norte ni permiten hacer un pronóstico preciso de cada evento de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias mensuales y caudales de ríos de la costa norte del Perú junto con la temperatura del mar de Chicama.",
+    "quote": "Realiza el análisis de las precipitaciones mensuales en la cuenca del río Chancay-Lambayeque y de las descargas de los ríos Chancay-Lambayeque, La Leche, Zaña, Jequetepeque, Piura y su relación con la temperatura superficial del mar de Chicama."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar el análisis de la costa norte con datos de todas las estaciones de lluvia y de caudal involucradas.",
+      "quote": "El presente trabajo constituye un informe preliminar y sería recomendable ampliar el trabajo con la información de todas las estaciones pluviométricas e hidrométricas involucradas, refinando algunos procedimientos utilizados."
+    },
+    {
+      "text": "Seguir analizando las mayores descargas anuales de las demás estaciones de la costa norte incluidas.",
+      "quote": "Es conveniente seguir analizando la información de descargas máximas anuales de las demás estaciones involucradas en el estudio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

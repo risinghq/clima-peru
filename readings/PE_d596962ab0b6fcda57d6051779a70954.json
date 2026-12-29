@@ -42,7 +42,10 @@
       ],
       "place": "San Juan de Marcona",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Juan de Marcona, el estudio no documentó beneficios directos del parque eólico para los habitantes.",
@@ -62,7 +65,10 @@
       ],
       "place": "San Juan de Marcona",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Juan de Marcona, los impactos del parque eólico en funcionamiento se calificaron como bajos o moderados.",
@@ -83,9 +89,28 @@
       ],
       "place": "San Juan de Marcona",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no mide cuánto disminuyeron realmente las emisiones de gases de efecto invernadero. Sus encuestas y la matriz ambiental describen percepciones e impactos evaluados, pero no prueban que la energía eólica haya causado el desarrollo social o económico de la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a habitantes de Ica y evaluaron los impactos ambientales de un parque eólico en San Juan de Marcona.",
+    "quote": "Los principios valorados en las preguntas fueron puntualizados a partir de la exploración bibliográfica y con la retroacción recogida en los habitantes en los lugares de estudio, situado en la región Ica."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar los parques eólicos para instalarlos por fases y aumentar su capacidad con el tiempo.",
+      "quote": "Para la instalación de parques eólicos se debe diseñarlos de tal forma que se puedan hacer por fases e ir aumentando su capacidad durante los años hasta llegar a la capacidad total solicitada haciendo inversiones de recursos para la disposición de otros aerogeneradores con cambios pequeños en la infraestructura."
+    },
+    {
+      "text": "Promover políticas gubernamentales que incentiven proyectos de electrificación con bajos costos.",
+      "quote": "Es necesario políticas agresivas de las entidades gubernamentales que incentiven proyectos de electrificación con regulaciones de bajo costo y mínimo precios de adquisición de los mecanismos de la infraestructura ya que la energía eólica es una adecuada elección para la ejecución de políticas de amortiguamiento de gases que son causantes del cambio climático, debido a la quema de combustibles fósiles."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

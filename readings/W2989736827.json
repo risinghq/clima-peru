@@ -66,7 +66,10 @@
       ],
       "place": "Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Las áreas protegidas y sus zonas de amortiguamiento contienen menos de la mitad del carbono sobre el suelo del Perú.",
@@ -87,7 +90,10 @@
       ],
       "place": "Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Entre 2012 y 2017, el Perú perdió unos 0,1 mil millones de toneladas de carbono sobre el suelo, aunque también hubo ganancias.",
@@ -108,9 +114,24 @@
       ],
       "place": "Perú",
       "period": "2012–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los autores advierten que los dos mapas fueron elaborados de manera independiente y que no se deben interpretar como valores absolutos de emisiones. La comparación deja 0,02 Pg C dentro del margen de incertidumbre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el carbono sobre el suelo en todo el Perú con mediciones aéreas de 2011 a 2013 e imágenes satelitales de 2017.",
+    "quote": "We are also aware of the temporal differences between the datasets used, with LiDAR from 2011–2013 and Dove images from 2017."
+  },
+  "recommendations": [
+    {
+      "text": "Limitar las emisiones de carbono y convertir más zonas alteradas en lugares que absorban carbono.",
+      "quote": "To achieve a net neutral carbon balance, we need not only to limit gross emissions of carbon, but also to transform more disturbed areas into carbon sinks."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -38,7 +38,8 @@
       ],
       "place": "Altiplano",
       "period": "1970–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las sequías duraron más en la selva alta norte y la costa central que en otras regiones del país.",
@@ -58,7 +59,8 @@
       ],
       "place": "Selva alta norte y costa central",
       "period": "1970–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa sur y el altiplano, las sequías tendieron a intensificarse entre junio y noviembre durante el periodo estudiado.",
@@ -78,9 +80,17 @@
       ],
       "place": "Costa sur y altiplano",
       "period": "1970–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El indicador usado solo considera la lluvia y no la evaporación ni todos los efectos de una sequía. La falta de estaciones en la Amazonía deja mayor incertidumbre sobre esa zona.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las lluvias mensuales de 203 estaciones del Perú entre 1970 y 2014 y agruparon las zonas con sequías similares.",
+    "quote": "La información utilizada en el presente estudio corresponde a los datos de precipitación mensual de 203 estaciones meteorológicas distribuidas a nivel nacional, las cuales fueron elegidas por tener un registro más largo, con un máximo de 15% de data faltante para el periodo de 1970 al 2014."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

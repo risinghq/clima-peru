@@ -61,7 +61,8 @@
       ],
       "place": "norte del Perú",
       "period": "2050 y 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En algunas zonas del Perú, el clima podría dejar de ser favorable para un tábano que transmite enfermedades al ganado.",
@@ -77,9 +78,17 @@
       ],
       "place": "Perú",
       "period": "2050 y 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las áreas con clima favorable no confirman que el insecto esté presente ni que vaya a establecerse allí. Su distribución también depende de factores como la presencia de ganado, la deforestación y su capacidad de desplazarse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la distribución actual y futura del tábano en la región neotropical con datos de presencia, clima y altitud, y proyecciones para 2050 y 2070.",
+    "quote": "Ambas as análises se constituíram na comparação do potencial de distribuição geográfica atual com cada uma das potenciais distribuições geográficas futuras."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

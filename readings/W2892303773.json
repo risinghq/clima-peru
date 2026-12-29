@@ -62,7 +62,8 @@
       ],
       "place": "Madre de Dios",
       "period": "2013–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En San Martín, una alianza política impulsó el control de la deforestación y opciones como el café que sostienen a la gente.",
@@ -83,9 +84,28 @@
       ],
       "place": "región San Martín",
       "period": "2013–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio se basa en entrevistas y casos seleccionados, no en una medición nacional de la deforestación. Sus resultados no prueban que una acción política funcione igual en todas las regiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 576 personas en Perú, Indonesia y México entre fines de 2013 y mediados de 2015, sobre los cambios en el uso de la tierra.",
+    "quote": "We interviewed 8–20 informants at each site, as well as at the regional level, for a total of 576 interviews (149 in Indonesia, 275 in Peru, and 152 in Mexico) conducted between late 2013 and mid-2015."
+  },
+  "recommendations": [
+    {
+      "text": "Reconocer los intereses políticos que influyen en el uso de la tierra para colaborar con la gente local y reducir la deforestación.",
+      "quote": "We suggest that the global environmental community must recognize explicitly these political dimensions of land use governance in order to successfully collaborate with local people to reduce deforestation."
+    },
+    {
+      "text": "Apoyar la organización política para cambiar las leyes y mejorar la coordinación entre posibles aliados.",
+      "quote": "Other types of political organizing are necessary to lobby to change laws and strengthen coordination among members of potential coalitions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

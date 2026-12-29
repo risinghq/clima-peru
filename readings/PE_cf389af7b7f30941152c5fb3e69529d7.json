@@ -45,7 +45,10 @@
       ],
       "place": "bosques naturales de San Martín y Ucayali",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En bosques de San Martín y Ucayali, la guadua superba almacenó más carbono que las otras dos especies nativas.",
@@ -66,7 +69,10 @@
       ],
       "place": "bosques naturales de San Martín y Ucayali",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín y Ucayali, el suelo bajo superba y lynnclarkiae tuvo más carbono que el suelo bajo weberbaueri.",
@@ -87,9 +93,16 @@
       ],
       "place": "suelos de bosques con guadua en San Martín y Ucayali",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "No demuestra que plantar bambú en áreas degradadas alcance el mismo almacenamiento, porque las cifras corresponden a bosques naturales y se estimaron con ecuaciones. Tampoco mide cuánto tiempo permanecerá almacenado el carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

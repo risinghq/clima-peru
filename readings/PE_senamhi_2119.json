@@ -54,7 +54,8 @@
       ],
       "place": "estación Granja Kcayra",
       "period": "1965–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la subcuenca de Santa Teresa, Cusco, el agua que escurre podría disminuir 21 % al año entre 2030 y 2039, contando el agua del suelo.",
@@ -78,7 +79,8 @@
       ],
       "place": "subcuenca del río Santa Teresa",
       "period": "2030–2039",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Santa Teresa, Cusco, la granadilla podría rendir menos en las zonas medias hacia 2039, pero se mantendría en las partes altas.",
@@ -98,9 +100,30 @@
       ],
       "place": "subcuenca de Santa Teresa",
       "period": "2015–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones de agua dependen de datos generados y de una calibración que los autores consideran poco fiable; no aseguran el caudal futuro real. Los cambios en los cultivos son tendencias bajo un escenario, no predicciones exactas para cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el agua futura en Santa Teresa con lluvias y temperaturas proyectadas para 2030-2039.",
+    "quote": "La oferta hídrica ha sido estimada mediante la utilización del modelo hidrológico GR2m con un procedimiento similar al desarrollado en la estimación de la oferta hídrica presente, donde se utiliza como variables de entrada la precipitación proyectada para el periodo 2030-2039 y la evapotranspiración obtenida por el método de Hargreaves Samani, que utiliza como insumo la temperatura máxima y mínima, proyectada por el escenario climático para el mismo periodo."
+  },
+  "recommendations": [
+    {
+      "text": "Capacitar en técnicas de cultivo y fortalecer las organizaciones de productores de Santa Teresa.",
+      "quote": "Entre las técnicas agroambientales de adaptación al cambio climático se destacan la revalorización de los sistemas agroforestales; entre las medidas sociales y económicas se recomiendan la capacitación en técnicas agronómicas y el fortalecimiento de las organizaciones de productores respectivamente."
+    },
+    {
+      "text": "Investigar con más detalle la disminución reciente de las lluvias en la parte alta de la cuenca del Urubamba.",
+      "quote": "Este comportamiento de aparente disminución en la década reciente amerita estudios más detallados, dado que es coherente y consistente con lo encontrado in situ basado en entrevistas realizadas sobre percepción del clima del poblador en algunas localidades de la parte alta de la cuenca (Santo Tomás, Sicuani y Espinar)."
+    },
+    {
+      "text": "Medir durante al menos un año el agua de las cuencas para conocer cómo se comporta.",
+      "quote": "Medir una serie de por lo menos un año de datos observados; lo cual es necesario para realizar una aproximación al comportamiento hídrico de cada cuenca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

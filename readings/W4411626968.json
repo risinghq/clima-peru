@@ -59,9 +59,17 @@
       ],
       "place": "cuenca hidrográfica Ocoña",
       "period": "periodo de retorno de 10 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio estima lluvias, pero no calcula directamente caudales, inundaciones ni daños. Sus autores advierten que el conjunto de datos más adecuado puede cambiar según la zona estudiada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias máximas anuales de tres conjuntos de datos con los registros de la estación Salamanca en la cuenca del río Ocoña.",
+    "quote": "Posteriormente, estos datos fueron procesados en el software ArcGIS, con la correspondiente validación y correlación frente a los registros de precipitaciones proporcionados por la estación meteorológica Salamanca, administrada por el Servicio Nacional de Meteorología e Hidrología (SENAMHI), entidad pública responsable de recolectar y reportar datos meteorológicos e hidrológicos en el Perú [23]."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

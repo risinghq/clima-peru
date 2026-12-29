@@ -51,9 +51,30 @@
       ],
       "place": "Madre de Dios",
       "period": "2000–2009",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que las tasas y emisiones probablemente están subestimadas porque usaron datos conservadores y no incluyeron todo el carbono del suelo y la vegetación. La proyección funciona mejor si las tendencias pasadas continúan y no debe interpretarse como un riesgo exacto para cada píxel.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el riesgo de deforestación en Madre de Dios, con datos de pérdida de bosque y acceso de 2000 a 2006.",
+    "quote": "When Maxent was used to evaluate the correlation between observed deforestation and selected explanatory variables for the years 2000-2006, accessibility and distance to previous deforestation emerged as the most important variables, positively correlating with deforestation likelihood (Table 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Actualizar periódicamente los datos de acceso y deforestación en Madre de Dios para ajustar los mapas de riesgo y las medidas para reducir emisiones.",
+      "quote": "The fact that the human landscape here is rapidly evolving emphasizes the need for periodic updates to access and deforestation data to subsequently update deforestation risk maps and adapt mitigation strategies appropriately."
+    },
+    {
+      "text": "Identificar en Madre de Dios las zonas donde las acciones para evitar la deforestación puedan desplazarla a otros lugares.",
+      "quote": "Such schemes should identify areas of leakage that might result from REDD+ activities."
+    },
+    {
+      "text": "Estimar cuánto podrían reducirse las emisiones en distintos escenarios de desarrollo según el uso del suelo y los cultivos posibles.",
+      "quote": "Additional work is still needed, especially for estimating potential emissions reductions under different development scenarios based on newland designations, opportunity costs, and crop land suitability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

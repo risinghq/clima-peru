@@ -67,9 +67,24 @@
       ],
       "place": "Perú",
       "period": "2000–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis identifica patrones y diferencias entre sectores, pero no demuestra que un sector cause por sí solo el aumento de las emisiones. Solo usa datos de algunos años entre 2000 y 2019.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones de los sectores económicos del Perú con datos públicos del inventario nacional entre 2000 y 2019.",
+    "quote": "Fueron analizados datos públicos del Inventario Nacional de Gases de Efecto Invernadero (INGEI) en el período 2000-2019."
+  },
+  "recommendations": [
+    {
+      "text": "Promover prácticas sostenibles en la agricultura, la actividad forestal, la producción de energía y el manejo de desechos en Perú.",
+      "quote": "Es fundamental implementar medidas que promuevan prácticas sostenibles en la agricultura, silvicultura y otros usos de la tierra, así como en la producción de energía y el manejo de desechos para reducir el impacto negativo en el calentamiento global y el medio ambiente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -39,7 +39,10 @@
       ],
       "place": "una mina del sur del Perú",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Electrificar palas y bombas con energía solar prometía el mayor ahorro entre las propuestas para una mina del sur del Perú.",
@@ -57,9 +60,19 @@
       ],
       "place": "una mina del sur del Perú",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber cuánto se redujeron las emisiones después de aplicar las medidas. Tampoco identifica el departamento ni permite generalizar los resultados a todas las minas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron las emisiones de combustibles y electricidad comprada en las operaciones de una mina del sur del Perú.",
+    "quote": "El fin del trabajo fue reducir la cantidad de carbono mediante la implementación en eficiencia energética en el proceso de minado en una mina del sur del Perú, en sus etapas de perforación, voladura, carguío, procesado del mineral y actividades administrativas, se evaluó la cantidad de carbono aplicando la de ISO:14064-1:2020, en el lineamiento 1 se evaluaron fuentes de combustión interna fijas y móvil y el lineamiento 2 para energía eléctrica importada, los resultados indican que la categoría 1 produjo 119 07.9 tCO2eq, y la categoría 2 produjo 142 233.5 tCO2eq."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

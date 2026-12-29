@@ -53,7 +53,10 @@
       ],
       "place": "Imata, San Juan de Tarucani y Chalhuanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los poblados altos de Arequipa, la calamina con aislante tuvo el menor costo inicial entre los techos comparados.",
@@ -75,7 +78,8 @@
       ],
       "place": "Imata, San Juan de Tarucani y Chalhuanca",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los poblados altos de Arequipa, los techos de teja fueron los que mejor encajaron con el paisaje según los vecinos encuestados.",
@@ -97,9 +101,27 @@
       ],
       "place": "Imata, San Juan de Tarucani y Chalhuanca",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio compara alternativas mediante un modelo de decisión y percepciones de habitantes, no mediante seguimiento prolongado de viviendas. No permite afirmar que un techo reduzca por sí solo las enfermedades, el gasto familiar o la temperatura interior real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Investigar el uso de capas protectoras y productos contra el fuego para mejorar la duración de los techos de ichu.",
+      "quote": "Therefore, it is essential to establish a future line of research focused on the optimization of this traditional technique to enhance its durability through the use of protective layers and fire retardants."
+    },
+    {
+      "text": "Investigar la vida útil y la resistencia a largo plazo de los techos ante condiciones climáticas extremas.",
+      "quote": "For future lines of research, a deeper analysis of the life cycle and long-term resistance of these roofing systems under extreme climatic conditions is suggested; these studies are essential to ensure the industrial scalability of the proposed solutions."
+    },
+    {
+      "text": "Investigar formas de financiación o incentivos para viviendas accesibles en zonas de clima extremo.",
+      "quote": "To ensure the success of these measures, future research could study financing mechanisms or economic incentives from public or private entities to promote accessible housing suitable for extreme climatic contexts such as the high Andean zone."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

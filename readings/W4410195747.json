@@ -81,7 +81,8 @@
       ],
       "place": null,
       "period": "abril–junio de 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En comunidades de Perú, mujeres cuentan que participan poco en reuniones por los roles de género, el machismo y la violencia.",
@@ -105,7 +106,8 @@
       ],
       "place": null,
       "period": "abril–junio de 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, una comunidad se organizó para limpiar el río antes de las crecidas y enfrentar los cambios ambientales.",
@@ -126,9 +128,36 @@
       ],
       "place": "Puno",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Por ser un estudio cualitativo con 48 mujeres seleccionadas intencionalmente, sus resultados no representan a todas las mujeres del Perú. Las entrevistas describen experiencias y percepciones, pero no miden cuánto aumentaron las cargas ni prueban que el clima las haya causado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 48 mujeres de Piura, Puno, Ayacucho y Ucayali entre abril y junio de 2022 y analizaron sus relatos por temas.",
+    "quote": "We conducted an exploratory qualitative study using semi-structured walking interviews with 48 key female community informants across four regions of Peru between April and June 2022 (See Table 1 - Sample Characteristics)."
+  },
+  "recommendations": [
+    {
+      "text": "Preparar los servicios de salud en Perú para atender los efectos de los eventos climáticos en la salud mental de las mujeres.",
+      "quote": "Health systems should prepare for the mental health impacts of climate-related events on women, particularly increased anxiety and depression linked to resource insecurity and caregiving burdens."
+    },
+    {
+      "text": "Preparar planes ante desastres que tengan en cuenta las necesidades de las mujeres en Perú.",
+      "quote": "Policymakers should develop gender-responsive disaster preparedness plans, strengthen women's representation in environmental decision-making bodies, and create culturally appropriate climate communication strategies that integrate Indigenous knowledge systems."
+    },
+    {
+      "text": "Dar más representación a las mujeres en las decisiones ambientales en Perú.",
+      "quote": "Policymakers should develop gender-responsive disaster preparedness plans, strengthen women's representation in environmental decision-making bodies, and create culturally appropriate climate communication strategies that integrate Indigenous knowledge systems."
+    },
+    {
+      "text": "Crear programas de formación para el liderazgo de las mujeres y sistemas comunitarios de vigilancia ambiental en Perú.",
+      "quote": "Implementation of targeted leadership training programs for women and establishing community-based environmental monitoring systems would enhance climate resilience while addressing gender inequities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

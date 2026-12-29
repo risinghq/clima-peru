@@ -143,9 +143,36 @@
       ],
       "place": "bosques amazónicos intactos de áreas naturales protegidas y zonas de amortiguamiento",
       "period": "1990–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a bosques amazónicos intactos dentro de áreas protegidas y zonas de amortiguamiento, no a todos los bosques del Perú. Los autores señalan una incertidumbre de ±53% en la estimación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cuánto carbono absorbieron los bosques amazónicos protegidos y sus zonas de amortiguamiento con datos de 70 parcelas entre 1990 y 2017.",
+    "quote": "En el Perú, basándose en datos de 70 parcelas de monitoreo permanente instaladas al interior del bosque amazónico en áreas naturales protegidas y zonas de amortiguamiento (Fig. 1), se ha estimado un sumidero promedio de 0.52 toneladas de carbono ha-1 año-1 (1990-2017; Fig. 2)."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir el carbono que absorben los bosques intactos en el inventario nacional y los compromisos de reducción de emisiones del Perú.",
+      "quote": "Este servicio de remoción de CO2 atmosférico es necesario incluir en el inventario nacional de gases de efecto invernadero, y en los compromisos nacionales de reducción de emisiones, por dos razones."
+    },
+    {
+      "text": "Ampliar el seguimiento a los bosques altoandinos, manglares y bosques secos del Perú.",
+      "quote": "Actualmente el sistema de parcelas forestales está representado principalmente por el bioma amazónico (selva alta y selva baja) siendo necesario abarcar los bosques altoandinos, los bosques de manglares y los bosques secos, porque son claves para poder entender los efectos del cambio climático."
+    },
+    {
+      "text": "Aumentar el número de parcelas permanentes en el Perú para reducir la incertidumbre al calcular el carbono absorbido.",
+      "quote": "Segundo, sería importante incrementar el número de parcelas permanentes para reducir la incertidumbre (± 53%) en las estimaciones del sumidero de carbono."
+    },
+    {
+      "text": "Incluir datos actuales e históricos del clima en el seguimiento de las parcelas forestales del Perú.",
+      "quote": "Tercero, sería importante incluir en el diseño del sistema de monitoreo datos actuales e históricos del clima proporcionados por el SENAMHI con el fin de evaluar si los cambios en la dinámica de la vegetación están relacionados a la variabilidad o al cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

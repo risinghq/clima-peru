@@ -41,7 +41,8 @@
       ],
       "place": "cuenca alta del río Rímac",
       "period": "1981–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca baja del Rímac, las lluvias tardan más de 280 días en repetirse y son muy escasas durante el año.",
@@ -64,7 +65,8 @@
       ],
       "place": "Campo de Marte, cuenca baja del río Rímac",
       "period": "2000–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Rímac, las lluvias extremas bajaron desde los años noventa, pero las muy fuertes siguieron igual.",
@@ -85,9 +87,30 @@
       ],
       "place": "cuencas alta y media del río Rímac",
       "period": "1990–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no explica todavía qué mecanismos físicos producen las lluvias extremas. Tampoco evalúa qué daños causarían lluvias no extremas ni la vulnerabilidad de la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvia de 17 estaciones en la cuenca del Rímac y sus alrededores entre 1981 y 2012 para dividirla en cinco regiones.",
+    "quote": "En el presente trabajo se dividió la cuenca del río Rímac en cinco regiones homogéneas en precipitación a nivel anual, delimitadas por el método del Vector Regional (MVR), tomando en cuenta los datos disponibles entre 1981 al 2012 de 17 estaciones en la cuenca y sus alrededores."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la red de estaciones de seguimiento del agua y el clima en toda la cuenca del Rímac y la de medición de lluvias en la cuenca baja.",
+      "quote": "- Aun es necesario realizar un análisis más profundo que permita conocer cuáles son los mecanismos físicos que promueven las precipitaciones extremas en la cuenca del río Rímac, se recomienda ampliar la red de estaciones de monitoreo hidrometeorológica en toda la cuenca y la red pluviométrica en la cuenca baja, la cual actualmente limita analizar la gran variedad de microclimas que existen en la capital."
+    },
+    {
+      "text": "Investigar qué causa las lluvias extremas en la cuenca del río Rímac.",
+      "quote": "- Aun es necesario realizar un análisis más profundo que permita conocer cuáles son los mecanismos físicos que promueven las precipitaciones extremas en la cuenca del río Rímac, se recomienda ampliar la red de estaciones de monitoreo hidrometeorológica en toda la cuenca y la red pluviométrica en la cuenca baja, la cual actualmente limita analizar la gran variedad de microclimas que existen en la capital."
+    },
+    {
+      "text": "Analizar en la cuenca del Rímac las lluvias que pueden causar grandes daños aunque no sean extremas y la vulnerabilidad ante ellas.",
+      "quote": "- Los umbrales hallados en el estudio han sido calculados tomando en cuenta el criterio de rareza, sin embargo se requerirá ampliar el estudio para analizar aquellos eventos que, si bien no son extremos, si pueden llegar a causar grandes daños en desmedro de la población y la ciudad, es decir, se requiere realizar un estudio de severidad y vulnerabilidad en la cuenca del río Rímac."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

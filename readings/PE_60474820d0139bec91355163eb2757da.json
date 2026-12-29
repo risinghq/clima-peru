@@ -44,7 +44,8 @@
       ],
       "place": "provincias de Cajabamba y San Marcos",
       "period": "2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cajabamba y San Marcos, mujeres y varones encuestados mostraron una diferencia de solo un punto porcentual al diversificar o balancear su dieta.",
@@ -67,7 +68,8 @@
       ],
       "place": "provincias de Cajabamba y San Marcos",
       "period": "2013",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Cajabamba y San Marcos, ante la falta de agua, 33% de los varones encuestados se van a vivir o trabajar a otro lugar, frente a 2% de las mujeres.",
@@ -91,9 +93,36 @@
       ],
       "place": "provincias de Cajabamba y San Marcos",
       "period": "2013",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La muestra corresponde a beneficiarios de APOMIPE y no representa a toda Cajamarca. El diseño no experimental identifica diferencias y relaciones, pero no demuestra que el género las cause.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron y entrevistaron a 113 personas y realizaron observaciones directas en distritos de Cajabamba y San Marcos.",
+    "quote": "Los instrumentos de recolección de datos fueron entrevistas, encuestas y observación directa, estos se aplicaron al azar en los distritos de acuerdo a la unidad de muestra establecida."
+  },
+  "recommendations": [
+    {
+      "text": "Capacitar y dar seguimiento en temas de género y cambio climático a la población encuestada de Cajabamba y San Marcos.",
+      "quote": "Aplicar un programa de capacitación y seguimiento en temas de género y cambio climático dirigido a la población objeto del presente estudio, para mejorar su accionar frente al cambio climático."
+    },
+    {
+      "text": "Impulsar proyectos para conservar y aprovechar mejor el agua en las zonas altas de Cajabamba y San Marcos.",
+      "quote": "En las zonas altas del ámbito de estudio, el recurso más afectado por el cambio climático es el agua, por tanto se debe impulsar y proponer proyectos que reduzcan su vulnerabilidad, promuevan su conservación y mejorar su aprovechamiento."
+    },
+    {
+      "text": "Proponer proyectos de inversión pública que busquen la igualdad de género y reduzcan los efectos del cambio climático.",
+      "quote": "Proponer proyectos de inversión pública que busquen la igualdad de género y minimicen los efectos del cambio climático."
+    },
+    {
+      "text": "Investigar en otros lugares la relación entre las diferencias de género y las formas de adaptarse al cambio climático.",
+      "quote": "Replicar la presente investigación “Análisis de género en relación con las estrategia de adaptación al cambio climático” en otras ámbitos, a fin de obtener mayor información y comparar los resultado."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,7 +43,8 @@
       ],
       "place": "Bellavista y El Milagro",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, las áreas protegidas cubrirían poco del espacio apto para tres reptiles de Cajamarca y Amazonas.",
@@ -64,9 +65,26 @@
       ],
       "place": "Bellavista y El Milagro",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones señalan lugares potencialmente aptos, pero no garantizan que los reptiles lleguen a ellos ni que sus poblaciones sobrevivan. Los registros disponibles son escasos y el estudio no incluyó depredadores, competidores ni disponibilidad de alimento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las zonas donde podrían vivir tres reptiles de Cajamarca y Amazonas con registros de presencia y datos climáticos de 1950 a 2000 y proyecciones al 2050.",
+    "quote": "El estudio se centra en el análisis del rango geográfico potencial presente, periodo 1950-2000, y de las áreas de distribución potencial, proyectados a partir de los modelos climáticos globales HADGEM2-ES y CCM4, en los escenarios de emisiones de GEI RCP2.6 y RCP8.5, al año 2050 mediante el Modelamiento de Distribución de Especies."
+  },
+  "recommendations": [
+    {
+      "text": "Reestructurar la propuesta del Corredor Regional del Marañón para mejorar la protección de las tres especies.",
+      "quote": "El Corredor Regional del Marañón propuesto podría ser una opción de conservación apropiada para las especies; sin embargo, en su estado no es representativo cuando se comparan áreas prioritarias, por lo cual, debería reestructurarse, es importante puntualizar que no es garantía la realización de esta evaluación para cuando se ejecute su reconocimiento como área de protección."
+    },
+    {
+      "text": "Investigar los depredadores, competidores y alimentos disponibles para las tres especies de reptiles.",
+      "quote": "Se recomienda complementar el estudio considerando aspectos bióticos como el modelamiento de los depredadores o competidores naturales de nuestras especies y teniendo en cuenta los factores alimentarios disponibles para mejorar las tendencias."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

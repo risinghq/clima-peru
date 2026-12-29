@@ -112,9 +112,22 @@
       ],
       "place": "costa del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio usa un modelo regional forzado con vientos ajustados y flujos de calor climatológicos. No incluye el papel de las ondas Kelvin intraestacionales, por lo que no permite atribuir todo el enfriamiento a un solo mecanismo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos tipos de El Niño con datos del océano y cálculos de la circulación frente a Perú entre 1958 y 2008.",
+    "quote": "5-daily mean oceanic outputs from SODA provide the open boundary conditions (OBC) for temperature, salinity, horizontal velocity and sea level over the period 1958–2008."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los cambios en los vientos contribuyen a modificar la temperatura media del mar frente a Perú.",
+      "quote": "Although this is unlikely, it deserves further investigation which is beyond the scope of the present paper."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

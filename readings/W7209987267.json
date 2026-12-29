@@ -44,7 +44,8 @@
       ],
       "place": "glaciar Huillca, cuenca del río Santa",
       "period": "octubre 2021–setiembre 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Cuatro evaluaciones ubicaron a 16 105 personas expuestas a aluviones en Puno, Cusco, Apurímac y Junín.",
@@ -71,7 +72,8 @@
       ],
       "place": "Puno, Cusco, Apurímac y Junín",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En varias cuencas de Áncash, el drenaje ácido está dañando el agua y los ecosistemas acuáticos.",
@@ -92,7 +94,8 @@
       ],
       "place": "Cordillera Blanca, Áncash",
       "period": "2021–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, los glaciares cercanos a ciudades acumularon más hollín, que contribuye a derretir el hielo.",
@@ -112,9 +115,30 @@
       ],
       "place": "glaciares Yanapaccha y Shallap, Cordillera Blanca",
       "period": "2016–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las evaluaciones de aluviones describen escenarios posibles y no predicen cuándo ocurrirá un desastre. El retroceso de Huillca corresponde a un solo glaciar y no permite calcular la pérdida de todos los glaciares del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron cuatro evaluaciones de peligro y riesgo por aluvión en Puno, Cusco, Apurímac y Junín durante 2022.",
+    "quote": "Durante el año 2022, la entidad elaboró cuatro documentos evaluaciones de peligro y riesgo por aluvión en Puno, Cusco, Apurímac y Junín, a escala hidrográfica y distrital."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar una alerta temprana y reubicar viviendas en zonas de muy alto riesgo en la cuenca del Yavero, en Cusco.",
+      "quote": "Las medidas estructurales sugeridas son la implementación de un sistema de alerta temprana (SAT), sistema de estructuras de encauzamiento y protección en ambos márgenes del río Upismayo; además, se debe considerar la limpieza periódica de dicho río, elaborar y ejecutar proyectos de inversión de infraestructura natural para controlar los movimientos de masa en esta UH y reubicar viviendas en zonas de muy alto riesgo."
+    },
+    {
+      "text": "Evaluar el riesgo por aluvión y las viviendas e infraestructuras expuestas en la cuenca del Shullcas, en Junín.",
+      "quote": "Para tomar medidas más precisas, es necesario realizar la evaluación de la vulnerabilidad de las viviendas e infraestructuras, así como la evaluación de riesgo para cuantificar las pérdidas potenciales en caso ocurra un aluvión en la UH Shullcas."
+    },
+    {
+      "text": "Evaluar la estabilidad de las laderas alrededor de las lagunas Ampaycocha, Uspaccocha y Angascocha, en Apurímac.",
+      "quote": "Entre las recomendaciones, este estudio sugiere hacer análisis de estabilidad de taludes del entorno de las lagunas Ampaycocha, Uspaccocha y Angascocha, y estudios de batimetría."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

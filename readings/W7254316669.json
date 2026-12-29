@@ -53,9 +53,36 @@
       ],
       "place": "cordillera Blanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La revisión es cualitativa y reúne registros históricos desiguales, con mayor atención a los aluviones grandes y destructivos. Su comparación entre cordilleras no permite predecir cuándo alcanzará otra región su mayor peligro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon investigaciones publicadas entre 1990 y 2025 sobre aluviones de lagunas glaciares en los Himalayas, los Andes y Alaska.",
+    "quote": "It follows the form of a structured narrative review: literature was identified through a defined search strategy (Web of Science, Scopus, Received 29 July, 2026 Accepted 18 October, 2026 Published online 25 December, 2026 © The Author(s) 2026."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar las laderas sobre las lagunas retenidas por roca en los lugares donde estas predominan, como la cordillera Blanca.",
+      "quote": "Where bedrock dams dominate, surveil‐ lance should shift from the dam to the slopes above the lake."
+    },
+    {
+      "text": "Aumentar la vigilancia en los Andes peruanos y bolivianos y el Karakórum, donde hay alto riesgo y pocos datos.",
+      "quote": "Second, monitoring should redirect toward the data-poorest high-risk regions, the Peruvian and Bolivian Andes and the Karakoram, where process under‐ standing from well-instrumented analogues can help priori‐ tise monitoring and interpret sparse local records, although it cannot replace local observation."
+    },
+    {
+      "text": "Adaptar la evaluación del peligro y las alertas tempranas a la forma en que puede desbordarse cada tipo de laguna.",
+      "quote": "Third, hazard assess‐ ment and early warning should be tailored to each setting’s dominant failure mechanism rather than a single template, including dam-type-specific outburst simulations."
+    },
+    {
+      "text": "Identificar los terrenos y las condiciones de los glaciares que pueden favorecer aluviones extraordinariamente grandes.",
+      "quote": "Fourth, hazard assessment should explicitly target the tail of the distribution, identifying in advance the topographic and glaciological settings that enable outsized events, rather than relying on averages that understate it."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

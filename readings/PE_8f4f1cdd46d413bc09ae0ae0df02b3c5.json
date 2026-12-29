@@ -38,7 +38,8 @@
       ],
       "place": "Región Cusco",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cusco, menos de la mitad de los consejeros encuestados afirmó conocer la estrategia climática regional.",
@@ -58,9 +59,34 @@
       ],
       "place": "Consejo Regional del Cusco",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite medir cuánto cambiaron el clima, el agua o la producción por estas medidas. Sus conclusiones sobre los obstáculos se basan en entrevistas, encuestas y revisión de la implementación regional.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a personas clave y encuestaron a participantes de la estrategia regional frente al cambio climático en Cusco.",
+    "quote": "Se realizó investigación mixta: Cualitativa (entrevistas a profundidad a personajes clave), y para el cuantitativo (encuestas a los actores del proceso), demostrando los factores que intervienen para lograr avances en la implementación de la Estrategia Regional Frente al Cambio Climático, identificando los retos y dificultades, además de los factores que influyeron positivamente en su mínima implementación."
+  },
+  "recommendations": [
+    {
+      "text": "Actualizar el diagnóstico y replantear cómo orientar la inversión pública y privada para aplicar la estrategia climática en Cusco.",
+      "quote": "Para una adecuada implementación de la ERFCC, el Consejo Regional de Cambio Climático CORECC debe actualizar el diagnostico, replanteen, la ruta metodológica que oriente la inversión pública y privada."
+    },
+    {
+      "text": "Restituir la unidad regional de cambio climático para que trabaje con el Consejo Regional de Cambio Climático de Cusco.",
+      "quote": "Los Gerentes regionales y funcionarios, deben restituir la UNIDAD OPERATIVA REGIONAL DE CAMBIO CLIMATICO UORECC presidida por la Gerencia Regional de Recursos Naturales y Gestión del Medio Ambiente, para trabajar junto al Consejo Regional de Cambio Climático CORECC."
+    },
+    {
+      "text": "Implementar sistemas de seguimiento y vigilancia de los avances de la estrategia climática en Cusco.",
+      "quote": "Necesario implementar sistemas de monitoreo, vigilancia, la ausencia de estos documentos generan un vacío en la información para medir y cuantificar, los avances en la implementación de la ERFCC."
+    },
+    {
+      "text": "Profundizar el análisis de la relación entre plagas y enfermedades en el contexto del cambio climático.",
+      "quote": "En el caso de la Estrategia cinco (5) con meta cumplida, se recomienda profundizar el análisis de relación entre plagas y enfermedades en el contexto de cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -89,9 +89,34 @@
       ],
       "place": "Perú",
       "period": "2046–2050",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "Estas cifras aíslan el efecto de la temperatura: no incorporan cambios futuros en lluvias, población, políticas sanitarias ni adaptación. Son escenarios posibles, no predicciones definitivas, y podrían sobreestimar el riesgo si mejoran las viviendas, el control del mosquito o la atención de salud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 526 033 casos de dengue y datos del clima en 15 estados del Perú entre 2016 y 2023, y calcularon posibles casos hasta 2050.",
+    "quote": "Using meteorological and dengue case data from the observational period (2016–2023), we estimated the association between weekly average temperature and weekly dengue incidence."
+  },
+  "recommendations": [
+    {
+      "text": "Reforzar el control de mosquitos y del agua almacenada en hogares de la costa norte y partes de la Amazonía.",
+      "quote": "Accordingly, in high-baseline endemic areas (eg, northern coast and parts of the Amazon), priorities include strengthening year-round integrated vector management and household water-storage control, with rapid outbreak response capacity during peak seasons."
+    },
+    {
+      "text": "Ampliar la vigilancia de mosquitos y casos de dengue en distritos andinos con pocos casos anteriores y capacitar al personal de salud.",
+      "quote": "In regions with the largest projected relative increases, especially Andean/highland-including states, preparedness for seasonal and geographic expansion is critical, including expanded entomological and clinical surveillance in historically low-incidence districts, strengthened clinician awareness and training41 in settings with limited prior dengue experience."
+    },
+    {
+      "text": "Adaptar las políticas contra el dengue a las condiciones ambientales y las formas de transmisión de cada región del Perú.",
+      "quote": "To manage the anticipated increase in dengue risk by the mid-21st century, adaptable, region-specific policies that integrate local environmental conditions and distinct transmission patterns will be essential."
+    },
+    {
+      "text": "Investigar los tipos de virus del dengue para entender mejor las epidemias en el Perú.",
+      "quote": "Future studies should integrate serotype-specific data to more accurately characterise the complexity of dengue epidemics."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

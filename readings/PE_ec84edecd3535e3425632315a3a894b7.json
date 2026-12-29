@@ -45,7 +45,8 @@
       ],
       "place": "Santuario Nacional Los Manglares de Tumbes",
       "period": "1971–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tumbes, durante El Niño de 1982–83 se extrajeron unas 64 toneladas de conchas negras por encima de lo calculado; la extracción no se recuperó después.",
@@ -69,9 +70,31 @@
       ],
       "place": "Santuario Nacional Los Manglares de Tumbes",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El modelo no incluye biomasa ni salinidad y usa datos anuales, por lo que no permite fijar una cuota real ni atribuir por sí solo todos los cambios a la temperatura. Tampoco prueba que la lluvia, el caudal o la temperatura del mar reduzcan la extracción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Regular la extracción de conchas negras en los manglares de Tumbes según la temperatura durante El Niño.",
+      "quote": "Si no, todo lo contrario en primer lugar busca señalar que ante un evento El Niño se debería cuidar el recurso (regular su extracción) ya que como muestra el modelo incremento de temperatura afecta de manera negativa la cantidad de extracción (debido a que afecta al desarrollo del recurso); segundo, la cantidad extraída debería ser regulada en base a la temperatura y tercero, este modelo se debería tomar como un acercamiento al impacto de un evento El Niño, ya que existen variables que faltan incluir como biomasa y salinidad y que las variables deberían estar a nivel mensual."
+    },
+    {
+      "text": "Incluir El Niño entre las amenazas al manglar en el plan de manejo del santuario de Tumbes.",
+      "quote": "Finalmente, se debería incorporar el Fenómeno de El Niño como una de las amenazas sobre el manglar dentro Plan Maestro del SNLMT, lo que permitiría tomar acciones necesarias para contribuir con la conservación; mediante: vedas, estimación de cuotas de extracción, reducir el número de extractores, entre otros; además, de incentivar el desarrollo de investigaciones relacionadas a los impactos del Fenómeno El Niño."
+    },
+    {
+      "text": "Reunir datos climáticos, biológicos y sociales sobre los manglares de Tumbes en una base de datos.",
+      "quote": "El SERNANP-Tumbes debería consolidar una base de datos climáticos, biológicos y sociales; además, de estudios, investigaciones tesis, entre otros, sobre del ecosistema manglar y las actividades que se desarrollan dentro y en los alrededores, para cuando se hagan posteriores estudios se tengan información consolidada y facilite la elaboración de los mismos."
+    },
+    {
+      "text": "Investigar los efectos de heladas, sequías y otros eventos extremos en los ecosistemas del Perú y sus recursos.",
+      "quote": "Basados en el Decreto Supremo Nº 010-2015-MINAM, en el promueve la investigación dentro de las áreas naturales protegidas del estado, se debería replicar este tipo de estudios para estimar los impactos no solo del Fenómeno El Niño, sino también de otros eventos extremos, como: heladas, sequías, entre otros, sobre los ecosistemas y sus recursos, en los diferentes ecosistemas que tiene el país."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

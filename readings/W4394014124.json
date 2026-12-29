@@ -86,9 +86,26 @@
       ],
       "place": "santuario histórico bosque de Pómac",
       "period": "2000–2008",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las imágenes satelitales no permiten confirmar por sí solas que la vegetación recuperada sea bosque primario ni explicar todas sus causas. Los autores señalan que hacen falta estudios complementarios con mayor detalle espacial.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de la cobertura vegetal y el uso del suelo en el santuario de Pómac entre 2000 y 2008.",
+    "quote": "The employed approach was the random forest algorithm and visually interpreted Landsat satellite images for the periods 2000–2002, 2002–2004, and 2004–2008."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar programas de plantación de árboles en las zonas afectadas del santuario de Pómac.",
+      "quote": "The recovery of the primary forest is slow, which is why the immediate action of the authorities is necessary for the implementation of foresta-tion programs in the affected areas determined in this study."
+    },
+    {
+      "text": "Investigar los bosques secos tropicales del Perú con drones y cámaras que recogen imágenes en distintas bandas de luz.",
+      "quote": "Complementary studies are needed to monitor tropical dry forests in Peru based on UAVs and multispectral cameras that allow to collect information quickly and accurately with high spatial resolution."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

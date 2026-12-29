@@ -42,7 +42,8 @@
       ],
       "place": "Santa Rita",
       "period": "1985–1986",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pampa Majes, Arequipa, casi un tercio de las horas de un mes de verano tuvo vientos útiles para generar energía.",
@@ -66,7 +67,10 @@
       ],
       "place": "Pampa Majes",
       "period": "1995–1997",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En La Pampilla, Arequipa, los vientos débiles y moderados ofrecen poco potencial energético, salvo para bombear agua.",
@@ -87,9 +91,36 @@
       ],
       "place": "La Pampilla",
       "period": "1995–1997",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los autores advierten que algunos puntos solo tienen dos o tres años de datos. Recomiendan más estaciones y series históricas para ajustar los resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros horarios de viento de cuatro estaciones de Arequipa, con datos de distintos períodos entre 1977 y 1997.",
+    "quote": "El presente trabajo tuvo como objetivos principales: determinar el potencial eólica en el departamento de Arequipa a través de mapas climáticos de viento entre los periodos 1977-1978 y 1995-1997, así como la determinación de las curvas de duración para su aprovechamiento en aerogeneradores y aerobombas."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar bombas de agua que funcionen con viento en La Pampilla, Arequipa.",
+      "quote": "En La Pampilla, se recomienda la instalación de aerobombas."
+    },
+    {
+      "text": "Instalar más estaciones que registren el viento cada hora en puntos estratégicos de Arequipa.",
+      "quote": "Es necesario contar con más estaciones con información de viento horario, el cual se podría realizar quizás instalando estaciones automáticas (previo convenios con instituciones nacionales o internacionales), en puntos estratégicos del departamento."
+    },
+    {
+      "text": "Ajustar los cálculos del viento en Arequipa con más información de las estaciones climáticas.",
+      "quote": "El período de análisis en algunos casos fue de 2 años y en otros de 3 años por lo que se recomienda realizar un mayor ajuste a todos los cálculos realizados, en base a mayor información proveniente de las estaciones climatológicas."
+    },
+    {
+      "text": "Buscar o crear formas de simular datos horarios de viento con los registros de Arequipa tomados cada 6 horas.",
+      "quote": "En el Departamento de Arequipa existen muchas estaciones con información de viento pero cada 6 horas, lo cual nos permite realizar buenos análisis, recomendándose buscar o elaborar algunos modelos que permitan al menos simular el viento como que si tuviera información horaria."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

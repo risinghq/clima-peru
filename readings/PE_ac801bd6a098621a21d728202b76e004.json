@@ -46,7 +46,10 @@
       ],
       "place": "laboratorio de motores en Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En una prueba de motor en Lima, la mezcla con una quinta parte de biodiésel produjo el humo más opaco al aumentar la carga.",
@@ -68,9 +71,19 @@
       ],
       "place": "laboratorio de motores en Lima",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las pruebas se hicieron en un solo motor y en condiciones de laboratorio, por lo que no permiten afirmar que el resultado se repita en toda la flota. Tampoco midieron directamente gases de efecto invernadero ni efectos en la salud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cuatro combustibles en un motor diésel y midieron la opacidad del humo al variar la velocidad y la carga.",
+    "quote": "Los experimentos se realizaron en condi-ciones estables, en un motor diésel de un cilindro de cuatro tiempos, mediante tres mezclas de com-bustible diésel puro con biodiésel obtenido de acei-te de fritura usado (B10, B20 y B30) y combustible diésel comercial B5."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

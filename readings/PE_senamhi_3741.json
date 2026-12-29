@@ -41,7 +41,8 @@
       ],
       "place": "curso inferior del río Chillón",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una crecida extrema podría desbordar el río Chillón en hasta siete zonas e inundar algunas áreas urbanas.",
@@ -66,9 +67,30 @@
       ],
       "place": "entre la quebrada Torre Blanca y la desembocadura del río Chillón",
       "period": "evento de 500 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no predice cuándo ocurrirá una inundación ni cuántas personas o viviendas serían afectadas. El modelo no representa algunos procesos, como la erosión en cárcavas, la erosión de las orillas y la formación de barras de sedimentos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo fluiría el agua en el río Chillón, usando registros de lluvia de 23 estaciones con al menos 30 años de datos.",
+    "quote": "De las estaciones pluviométricas con las que se cuenta con información de precipitación máxima en 24 horas, se han considerado 23 (Ver Tabla 2 y Figura 2) con influencia directa en la cuenca de estudio y por presentar una longitud no menor de 30 años de datos para poder realizar el análisis de frecuencias respectivo."
+  },
+  "recommendations": [
+    {
+      "text": "Medir el caudal e instalar sensores de nivel en los puentes del Chillón para comparar los datos observados con las simulaciones.",
+      "quote": "Realizar campañas de aforos (en avenidas, transición y estiaje) e instalación de sensores de niveles en los puentes existentes a fin de comparar la información observada con los resultados de la simulación."
+    },
+    {
+      "text": "Crear cada 2 o 3 años una representación digital de la superficie del tramo estudiado del Chillón para identificar cambios en el cauce.",
+      "quote": "Generar un modelo digital de superficie cada 2 o 3 años en el tramo de estudio a fin de estimar zonas de agradación y degradación del cauce."
+    },
+    {
+      "text": "Investigar qué factores influyen más en la simulación del flujo de agua en el Chillón.",
+      "quote": "Realizar un análisis de sensibilidad de los parámetros asociados con la resistencia al flujo y condiciones de borde (hidrograma de ingreso) para conocer qué parámetro o variables presenta mayor influencia en la simulación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -56,9 +56,19 @@
       ],
       "place": "distrito de Jesús",
       "period": "2009",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las imágenes usadas para clasificar los techos son de 2013, por lo que esa clasificación no es completamente precisa. El estudio tampoco puede calcular con exactitud la escorrentía futura porque no conoce el material de las nuevas construcciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el agua de lluvia que correría por techos, pavimentos y áreas verdes en Jesús, Cajamarca, usando la lluvia máxima registrada el 12 de marzo de 2009.",
+    "quote": "For this study, 74.1 mm maximum historical rainfall occurred on March 12, 2009 captured by the San Juan Meteorological station and the area according to the type of roofing material with its respective runoff coefficient is used."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

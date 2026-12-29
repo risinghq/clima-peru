@@ -41,7 +41,8 @@
       ],
       "place": "selva baja y costa norte del Perú",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, el clima podría favorecer un tipo de malaria en zonas de la selva peruana donde antes no había casos.",
@@ -60,9 +61,22 @@
       ],
       "place": "selva del Perú",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones solo valen para el escenario de emisiones muy altas y los modelos seleccionados; cambiarían con escenarios más optimistas. Los umbrales climáticos son referencias y no valores definitivos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y temperatura del Perú de 1981 a 2005 con cálculos del clima para 2036-2065 bajo emisiones altas.",
+    "quote": "A su vez, se emplearon datos del periodo climático 1981-2005 como control para determinar las variaciones entre las condiciones actuales y futuras."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las condiciones de clima que favorecen al dengue y la malaria para obtener valores más precisos.",
+      "quote": "Es indispensable continuar con estudios para mejorar los umbrales y obtener valores más precisos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

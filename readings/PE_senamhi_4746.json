@@ -42,7 +42,10 @@
       ],
       "place": "presa Apu Sullcan, distrito de Paccaritambo",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "El canal de desagüe de la presa Apu Sullcan, en Cusco, podría evacuar una avenida extrema sin desbordarse.",
@@ -62,9 +65,19 @@
       ],
       "place": "aliviadero de la presa Apu Sullcan",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El trabajo evalúa una avenida de diseño con periodo de retorno de 1 000 años, no todas las inundaciones posibles. El texto no informa una validación del modelo con mediciones de campo o un modelo físico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias máximas en 24 horas de 10 estaciones y simularon el paso del agua por el canal de desagüe de la presa Apu Sullcan, en Cusco.",
+    "quote": "En la primera fase del trabajo se realizó el análisis hidrológico de la subcuenca, procesando los datos de Ppmáx24hr de 10 estaciones pluviométricas ubicadas en la periferia de la subcuenca."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

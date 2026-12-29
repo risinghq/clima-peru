@@ -84,7 +84,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "fines de 2016–enero de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Unas ondas marinas habrían sumado 2 °C al calentamiento cerca de la costa norte del Perú entre febrero y marzo.",
@@ -107,9 +108,26 @@
       ],
       "place": "costa norte del Perú",
       "period": "febrero–marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La causa exacta de la relajación del viento a gran escala no quedó resuelta y requiere un estudio más profundo. El modelo reprodujo el patrón de temperatura, pero con menor intensidad que las observaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron mediciones en el mar, imágenes de satélite y simulaciones de la circulación marina frente al norte del Perú y Ecuador durante el fenómeno de 2017.",
+    "quote": "Using in situ measurements, satellite observations, and simulations from an eddy-resolving regional ocean circulation model, we investigated the physical processes triggering this peculiar ‘coastal El Niño.’"
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo interactuaron el mar y la atmósfera durante el fenómeno de 2017 mediante un modelo que los represente juntos.",
+      "quote": "The ocean-atmosphere coupled processes occurring during this event would need to be more fully investigated using a regional coupled ocean-atmosphere model (Oerder et al., 2016, 2018)."
+    },
+    {
+      "text": "Investigar los procesos atmosféricos a gran escala que dan inicio a los fenómenos de El Niño costero.",
+      "quote": "However, a dedicated and more thorough study would be necessary to better understand the atmospheric large-scale mechanisms initiating coastal El Niño events."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

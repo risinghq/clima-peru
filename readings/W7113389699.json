@@ -43,7 +43,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "2017–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, el valor de la producción agrícola fue muy variable y se relacionó con eventos climáticos extremos.",
@@ -64,9 +65,22 @@
       ],
       "place": "Piura",
       "period": "2017–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La investigación describe asociaciones entre el clima y la producción, pero el texto no permite conocer cuánto cambió cada cultivo ni afirmar una causa exacta. Tampoco evalúa qué medidas de adaptación funcionan mejor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de producción de arroz, caña de azúcar y limón con datos del clima en La Libertad, Piura y Lambayeque entre 2017 y 2023.",
+    "quote": "A través de un enfoque cuantitativo-descriptivo, se integran datos de producción con variables climáticas (precipitación, temperatura y el Índice Costero El Niño) y se aplica un modelo teórico basado en una función de producción Cobb-Douglas extendida."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar estrategias de adaptación al clima diferenciadas para la agricultura de la costa norte del Perú.",
+      "quote": "Estas evidencias destacan la necesidad de estrategias diferenciadas de adaptación climática para fortalecer la resiliencia agrícola en la costa norte del Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

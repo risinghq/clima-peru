@@ -148,7 +148,10 @@
       ],
       "place": "bosque Ahuihua",
       "period": "2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En bosques de San Martín y Loreto, una mayor altitud se relacionó con menos carbono almacenado sobre y bajo el suelo.",
@@ -170,9 +173,19 @@
       ],
       "place": "seis bosques de la Amazonía peruana",
       "period": "2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Solo se evaluaron seis sitios, por lo que los resultados no representan a todos los bosques de la Amazonía peruana. La relación con la altitud es asociativa y no prueba una causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron los árboles de seis bosques de San Martín y Loreto y calcularon su biomasa; también analizaron la relación entre altitud y carbono almacenado.",
+    "quote": "Structural measurements were recorded for all the trees and allometric equations were applied to estimate biomass."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

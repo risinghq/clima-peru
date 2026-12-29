@@ -91,9 +91,17 @@
       ],
       "place": "costa peruana",
       "period": "1950–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El resultado proviene de una simulación y no permite asegurar cuándo ocurriría esa transición. El texto señala que hay incertidumbre sobre la evolución futura del clima en la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el clima y las corrientes marinas a escala mundial entre 1950 y 2050, incluida la costa peruana.",
+    "quote": "Here, we present output from a kilometer-scale global coupled climate simulation spanning 1950--2050 featuring both regimes, with a decades-long trend of SST cooling followed by rapid warming."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

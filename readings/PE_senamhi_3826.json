@@ -47,7 +47,8 @@
       ],
       "place": "cuencas de los ríos Chillón, Rímac y Lurín",
       "period": "septiembre 2023–abril 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Obrajillo registró su lluvia diaria más alta el 29 de febrero de 2024, en la cuenca alta del Chillón.",
@@ -71,7 +72,8 @@
       ],
       "place": "estación Obrajillo, cuenca alta del río Chillón",
       "period": "29 de febrero de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Del 25 al 31 de diciembre de 2023 hubo lluvias intensas más frecuentes en Chillón, Rímac y Lurín.",
@@ -92,9 +94,17 @@
       ],
       "place": "cuencas de los ríos Chillón, Rímac y Lurín",
       "period": "25–31 de diciembre de 2023",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El informe describe lo ocurrido entre septiembre de 2023 y abril de 2024; no permite afirmar que el mismo patrón se repetirá en otras temporadas. Algunas estaciones tuvieron datos faltantes o lluvias dentro de lo normal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las lluvias diarias en estaciones de las cuencas del Chillón, Rímac y Lurín entre septiembre de 2023 y abril de 2024, con datos de referencia de 1991 a 2020.",
+    "quote": "Los análisis incluyen datos de estaciones meteorológicas convencionales y automáticas, abarcando un periodo de referencia climático de 1991-2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

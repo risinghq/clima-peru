@@ -43,7 +43,8 @@
       ],
       "place": "cuenca del río Chicllarazo",
       "period": "siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Chicllarazo, las temperaturas máximas podrían subir más de tres grados si las emisiones siguen altas.",
@@ -65,9 +66,30 @@
       ],
       "place": "cuenca del río Chicllarazo",
       "period": "siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son una primera aproximación: había pocos datos observados para ajustar los cálculos. Los modelos discrepan sobre si la lluvia y el agua que escurre aumentarán o disminuirán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua de la cuenca del Chicllarazo usando datos de estaciones entre 2009 y 2016 y proyecciones climáticas para el siglo XXI.",
+    "quote": "Satisfactory results were obtained in the steps of calibration (2009-2012) and validation (2013-2016) of the SWAT from observational data from a single meteorological station (Choccoro) and fluviometric gauge station (Chicllarazo)."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la red de medición de lluvia y agua a lo largo de los Andes del Perú.",
+      "quote": "The results concluded that expanding the hydrometeorological monitoring network along the Andes of Peru is relevant, intending to improve hydrological studies."
+    },
+    {
+      "text": "Investigar las incertidumbres de los cálculos y los escenarios climáticos futuros.",
+      "quote": "However, it is emphasized that the use of the results requires caution due to the uncertainties present in the modeling of future climatic scenarios, being recommended to develop future studies addressing modeling uncertainties and the IPCC climate scenarios."
+    },
+    {
+      "text": "Evaluar datos locales de lluvia en futuras investigaciones sobre el agua en los Andes peruanos.",
+      "quote": "It is recommended for the following hydrological modeling studies in the Peruvian Andes to assess local gridded precipitation PISCO - Peruvian Interpolated data of the SENAMHI’s Climatological and hydrological Observations (AYBAR et al., 2020) and RAIN4PE - Rain for Peru and Ecuador (FERNANDEZ-PALOMINO et al., 2022) as these datasets were interpolated for the Peruvian Andes region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

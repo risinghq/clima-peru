@@ -44,9 +44,24 @@
       ],
       "place": "Perú",
       "period": "2005–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio revisó lo declarado en los documentos de los proyectos y no comprobó en campo si los beneficios se cumplieron. Tampoco permite medir cuánto redujeron realmente las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones y evaluaron 461 proyectos de Brasil, México y Perú registrados entre enero de 2005 y diciembre de 2012.",
+    "quote": "A análise foi realizada a partir dos Documentos de Concepção do Projeto de MDL registrados de janeiro de 2005 a dezembro de 2012, o que corresponde ao primeiro período do PK."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer el seguimiento de los beneficios sociales, ambientales y económicos prometidos por los proyectos en Brasil, México y Perú.",
+      "quote": "No entanto, essas experiências poderiam ser melhoradas, fortalecendo-se me-canismos de monitoramento e controle sobre a implementação dos benefícios para o desenvolvimento sustentável, descritos pelos proponentes dos projetos de MDL."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

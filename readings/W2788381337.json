@@ -54,7 +54,10 @@
       ],
       "place": "costa y sierra del Perú",
       "period": "2007–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la costa y la sierra, el calor extremo se relacionó con menos cereales y más tubérculos.",
@@ -74,7 +77,10 @@
       ],
       "place": "costa y sierra del Perú",
       "period": "2007–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la costa peruana, la producción agrícola podría caer entre 8 % y 19 % si suben las temperaturas.",
@@ -95,9 +101,26 @@
       ],
       "place": "costa del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio excluyó la Amazonía y no permite extender sus resultados a esa zona. Las proyecciones no consideran cambios en las lluvias, inundaciones ni menor acceso al agua por el retroceso de los glaciares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon encuestas a hogares agrícolas de la costa y la sierra del Perú con temperaturas registradas por satélite entre 2007 y 2015.",
+    "quote": "We match microdata from Peruvian farming households for 2007-2015 with high-frequency temperature data obtained from satellite imagery."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las diferencias entre regiones al evaluar los posibles efectos del cambio climático en países en desarrollo.",
+      "quote": "Third, an appraisal of potential effects of climate change in developing countries should allow for regional variation, as warmer temperatures may benefit some regions while harm others."
+    },
+    {
+      "text": "Investigar los costos a mediano y largo plazo de las medidas de adaptación actuales para la productividad de la tierra y el bienestar.",
+      "quote": "Similarly, medium to long run costs of current adaptation in terms of land productivity or other unobserved private costs (e.g. on health, education or well-being) also deserve further attention as well as better and more appropriate data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

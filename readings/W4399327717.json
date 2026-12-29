@@ -62,7 +62,8 @@
       ],
       "place": "comunidades del estudio Young Lives en Perú",
       "period": "primeros 1000 días de vida",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En hogares peruanos, las lluvias extremas se asociaron con mayor inseguridad alimentaria durante el año siguiente.",
@@ -79,7 +80,8 @@
       ],
       "place": "hogares de las comunidades del estudio Young Lives",
       "period": "2006–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, la ayuda de Juntos antes de los cinco años podría compensar parte del daño de lluvias extremas en el control de impulsos.",
@@ -95,9 +97,28 @@
       ],
       "place": "hogares beneficiarios de Juntos en Perú",
       "period": "primeros 1000 días de vida",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La muestra no representa a todo el Perú y excluye principalmente a familias que migraron. Los resultados de Juntos son sugerentes, no concluyentes, porque el programa no fue asignado al azar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon lluvias mensuales con pruebas de habilidades de 1 728 niños de 72 comunidades del Perú, durante sus primeros 1 000 días de vida.",
+    "quote": "We combine the YLS data with gridded data on monthly precipitation to generate monthly, community-level rainfall shock estimates."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar qué explica la relación entre lluvias extremas a temprana edad y el desarrollo de habilidades mentales.",
+      "quote": "Future studies should focus on un-derstanding better the mechanisms behind the relationship between early exposure to rainfall shocks and FCSs formation, allowing for the development of better prevention policies to mitigate the negative ef-fects of these shocks in the context of climatic change and poverty."
+    },
+    {
+      "text": "Fortalecer los esfuerzos internacionales para reducir el calentamiento global.",
+      "quote": "Moreover, the international community must strengthen efforts to reduce global warming and, with it, the severity and persistence of these shocks."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

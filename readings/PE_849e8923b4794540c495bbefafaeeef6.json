@@ -68,7 +68,8 @@
       ],
       "place": "lago Cuchillacocha, cuenca de Quillcay",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El mapa de Quillcay sirve para evacuar y alertar temprano, pero no para decidir con detalle dónde construir en Huaraz.",
@@ -88,9 +89,36 @@
       ],
       "place": "Huaraz y cuenca de Quillcay",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El mapa no sirve para el ordenamiento urbano detallado porque no incluye edificios ni otras obras. Tampoco evalúa terremotos ni todos los posibles detonantes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon avalanchas y desbordes de tres lagos de la cuenca de Quillcay con datos del terreno y de la profundidad de los lagos.",
+    "quote": "For both the avalanche and GLOF modeling, a LIDAR digital elevation model (DEM) from 2010 with 5 m spatial resolution, provided by the Peruvian Ministry of the Environment (Ministerio del Ambiente, MINAM) could be used."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el mapa de peligros de Huaraz y evaluar cómo sus construcciones afectan el recorrido de los desbordes.",
+      "quote": "Future efforts might aim at improving the hazard mapping within the urban area, including a detailed evaluation of the effects of urban infrastructure on the flow behavior of GLOFs."
+    },
+    {
+      "text": "Considerar los lagos Tullparaju y Cuchillacocha al evaluar el peligro de desbordes en la cuenca de Quillcay.",
+      "quote": "Besides the prominent Lake Palcacocha, also the lakes Tullparaju and Cuchillacocha need to be considered when evaluating the GLOF hazard in this catchment."
+    },
+    {
+      "text": "Definir para qué se usarán los mapas de peligros antes o durante su elaboración.",
+      "quote": "The purpose and use of hazard maps should be clearly defined before or during the development process."
+    },
+    {
+      "text": "Incluir la difusión de los mapas de peligro por desborde de lagos glaciares en todo el proceso de planificación.",
+      "quote": "The dissemination of a GLOF hazard map should be an integral part of the complete planning process and represents a major effort on its own."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

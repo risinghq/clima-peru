@@ -43,7 +43,8 @@
       ],
       "place": "cuencas priorizadas del Perú",
       "period": "2036–2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las fuentes de agua de 29 empresas peruanas es incierto cómo cambiará la cantidad de tierra arrastrada por el agua.",
@@ -63,9 +64,17 @@
       ],
       "place": "cuencas de captación de las EPS",
       "period": "2036–2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones tienen incertidumbre por las limitaciones de los modelos climáticos. El análisis solo cubre cuencas priorizadas con puntos de captación de las EPS, no todo el territorio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la tierra arrastrada por el agua en cuencas priorizadas, para 1984-2019 y 2036-2065.",
+    "quote": "Luego se cuantificó la producción de sedimentos utilizando el SDR (Sediment Delivery Ratio), éste expresa el porcentaje de la erosión bruta del suelo por el agua que llega a un punto en particular del sistema de drenaje."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

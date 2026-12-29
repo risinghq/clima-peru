@@ -46,7 +46,8 @@
       ],
       "place": "lomas del cerro Ochiputur",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los arenales de Ochiputur, la vegetación dura poco y cambia mucho entre temporadas.",
@@ -70,9 +71,30 @@
       ],
       "place": "arenales de las lomas del cerro Ochiputur",
       "period": "2014–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir los cambios de vegetación únicamente al cambio climático. El análisis de imágenes no detecta toda la vegetación de los arenales y debe complementarse con trabajo de campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de 2013 a 2022 para estimar la vegetación de las lomas del cerro Ochiputur, en Trujillo.",
+    "quote": "Se evaluaron imágenes satelitales Landsat 8 OLI/ TIRS C2 L1 (path:9, row:66) procedentes de los años 2013 a 2022 extraídas de forma gratuita del Servicio Geológico de los Estados Unidos (o USGS por su acrónimo en inglés)."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir los arenales del cerro Ochiputur en el área de conservación.",
+      "quote": "Asimismo, es perentorio incluir a los arenales dentro del área de conservación por su alto grado de endemismo, su baja resiliencia y su vulnerabilidad ante actividades humanas."
+    },
+    {
+      "text": "Restringir las actividades recreativas y económicas en los arenales del cerro Ochiputur.",
+      "quote": "En consecuencia, es necesario proteger los arenales y aplicar restricciones a la práctica de actividades recreativas y socio-económicas en estos ambientes."
+    },
+    {
+      "text": "Continuar el registro de las plantas de otras lomas de La Libertad.",
+      "quote": "En virtud de su conservación, esperamos que la actualización de su línea base de flora vascular sea un incentivo para tomar medidas para preservar esta área natural y se considera fundamental continuar con el relevamiento de línea base de otras lomas de la región de La Libertad, cuyo conocimiento es aún incipiente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

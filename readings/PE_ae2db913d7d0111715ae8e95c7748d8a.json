@@ -44,9 +44,19 @@
       ],
       "place": "Irrigación Majes",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio estimó las emisiones con ecuaciones y no las midió directamente. Sus resultados corresponden a 24 establos de la irrigación Majes y no permiten generalizar a toda la ganadería del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de manejo, alimentación y producción de 24 establos de la irrigación Majes y calcularon las emisiones de metano del estiércol.",
+    "quote": "Para tal efecto se procesó y analizó información colectada de 24 establos de la Irrigación Majes diferenciados por sistema de producción; dicha información correspondió a las características de manejo, composición de la dieta e indicadores productivos de los animales bajo estudio."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

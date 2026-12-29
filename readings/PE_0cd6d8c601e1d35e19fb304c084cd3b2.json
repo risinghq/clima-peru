@@ -42,7 +42,8 @@
       ],
       "place": "ciudades de Puno, Azángaro e Ilave",
       "period": "últimos 20 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las ciudades de Puno, Azángaro e Ilave, casi seis de cada diez personas dicen haber cambiado hábitos para enfrentar el cambio climático.",
@@ -66,9 +67,20 @@
       ],
       "place": "ciudades de Puno, Azángaro e Ilave",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La encuesta fue transversal y usó una muestra no probabilística, por lo que no permite generalizar a toda la población de Puno. Las respuestas describen percepciones y declaraciones, no mediciones directas del clima ni pruebas de que el cambio climático causó esos hábitos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 208 adultos de Puno, Azángaro e Ilave en julio de 2017 sobre sus ideas y percepciones del clima.",
+    "quote": "La metodología utilizada fue cuantitativa, para ello se aplicó una encuesta a 208 pobladores mayores de edad, de las ciudades de Puno, Azángaro e Ilave."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

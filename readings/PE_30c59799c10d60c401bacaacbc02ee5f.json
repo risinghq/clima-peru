@@ -68,7 +68,8 @@
       ],
       "place": "Ecosistema de Afloramiento Peruano",
       "period": "1982–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El mar frente al Perú se calentó en cuatro periodos aunque el Pacífico ecuatorial estaba en condición neutral.",
@@ -89,9 +90,17 @@
       ],
       "place": "Ecosistema de Afloramiento Peruano",
       "period": "1982–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis no prueba que cada cambio térmico costero sea causado por El Niño o La Niña. Sus resultados describen el periodo 1982–2014 y no permiten proyectar por sí solos el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron temperaturas mensuales de la superficie del mar frente al Perú entre 1982 y 2014 y compararon indicadores de temperatura.",
+    "quote": "Se comparó el ITCP con otros indicadores, como el ONI (NOAA, 2003), ICEN (ENFEN, 2012) y el LABCOS (Quispe & Vásquez, 2015), durante el periodo de estudio (1982-2014) (Tabs. 3, 4 y 5), para lo cual se identificaron los eventos cálidos y fríos con los cuatro indicadores."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

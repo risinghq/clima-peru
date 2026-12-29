@@ -45,7 +45,8 @@
       ],
       "place": "urbanización COVIDUC, distrito de San Sebastián",
       "period": "2016–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cusco, el naranjo floreció en dos temporadas: de abril a junio y de septiembre a noviembre.",
@@ -65,9 +66,30 @@
       ],
       "place": "Cusco",
       "period": "2016–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El experimento se realizó en un solo lugar y con muestreo no probabilístico, por lo que no permite afirmar que todos los naranjos de Cusco tendrán el mismo rendimiento. Tampoco demuestra por sí solo que el cambio climático haya causado el aumento de producción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron cada semana la floración y otras etapas del naranjo y midieron sus frutos y producción en San Sebastián, Cusco, durante 12 años desde 2011.",
+    "quote": "The adaptation test was carried out in the COVIDUC urbanization, located at 3 302 m.a.s.l. in the district of San Sebastián, during the last 12 years, since 2011; the basic climatic characteristics are indicated in the following Figures 1–4 and Table 1."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar más estaciones meteorológicas en la región Cusco para conocer los cambios del clima.",
+      "quote": "The Ministry of the Environment (MINAM) and especially the National Meteorology and Hydrology Service of Peru (SENAMHI), implement a greater number of meteorological stations in the Cusco region, which allow determining the variability of climatic factors and intensify the dissemination of reports in relation to climate variability with scope to producers in the rural sector."
+    },
+    {
+      "text": "Difundir entre los productores rurales de Cusco más informes sobre los cambios del clima.",
+      "quote": "The Ministry of the Environment (MINAM) and especially the National Meteorology and Hydrology Service of Peru (SENAMHI), implement a greater number of meteorological stations in the Cusco region, which allow determining the variability of climatic factors and intensify the dissemination of reports in relation to climate variability with scope to producers in the rural sector."
+    },
+    {
+      "text": "Capacitar a los agricultores de Cusco para reconocer y manejar los riesgos del clima en su entorno.",
+      "quote": "The Cusco Regional Government and local governments must promote and implement in the rural sector, particularly in agricultural areas, adequate adaptation measures; in this context, communities must know the vulnerability factors to which they are exposed; that is, to identify their weaknesses before the occurrence of different events of climatic origin that could occur in their territories; the training granted by these levels of government should be promoted so that farmers are able to know how to administer and manage the risks of climatic origin that exist in their environment."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

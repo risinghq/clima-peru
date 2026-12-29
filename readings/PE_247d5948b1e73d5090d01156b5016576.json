@@ -42,7 +42,8 @@
       ],
       "place": "Perú",
       "period": "2035–2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2035–2065, los glaciares y pantanos del Perú podrían perder más de la mitad de su área.",
@@ -64,9 +65,22 @@
       ],
       "place": "Perú",
       "period": "2035–2065",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de distribuciones potenciales, no mediciones de cambios ya ocurridos. El texto no permite saber qué lugares concretos dentro del Perú perderían área.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cuatro formas de calcular la distribución de biomas en el Perú con datos de 1981 a 2010 y usaron la mejor para proyectarla hacia 2035-2065.",
+    "quote": "Se realizó la evaluación de 4 modelos de clasificación basados en inteligencia artificial: bosques aleatorios, regresión logística, vecinos cercanos y redes neuronales para modelar la distribución espacial de biomas potenciales considerando el período presente (1981-­2010)."
+  },
+  "recommendations": [
+    {
+      "text": "Crear políticas públicas de adaptación y mitigación para los biomas del Perú frente al cambio climático.",
+      "quote": "Estos resultados demuestran la necesidad de generar políticas públicas de adaptación y mitigación de biomas frente a los efectos del cambio climático a nivel nacional."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

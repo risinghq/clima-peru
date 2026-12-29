@@ -63,7 +63,8 @@
       ],
       "place": "ciudad de Iquitos",
       "period": "1984–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el área estudiada de Iquitos, la temperatura siguió más de cerca las variaciones de la temperatura global; el 38 % del territorio estaba alterado.",
@@ -86,9 +87,34 @@
       ],
       "place": "Iquitos, Pebas y Trompeteros",
       "period": "1984–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis correlacional no demuestra que la deforestación sea la única causa de los cambios de temperatura o lluvia. Tampoco permite afirmar efectos directos sobre la salud o los ingresos de la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de temperatura e imágenes de Iquitos, Pebas y Trompeteros para observar cambios en el clima y la vegetación entre 1984 y 2023.",
+    "quote": "Mediante la descarga y procesamiento de imágenes satelitales Landsat 4-5 TM (1984-2002; 2004-2011), 7 ETM+ (2003, 2012) y 8-9 OLI_TIRS (2013-2023), con nula o poca presencia de nubes sobre los cuadrantes de interés, empleando el software QGIS para determinar tanto los cambios en las coberturas vegetales, ocasionadas por la expansión urbana o la aplicación de la frontera agrícola."
+  },
+  "recommendations": [
+    {
+      "text": "Preparar entre autoridades y sociedad civil un plan de expansión urbana de Iquitos que conserve los bosques cercanos.",
+      "quote": "Ante ello, las municipalidades, el gobierno regional, sociedad civil y demás instituciones involucradas en la problemática deberían desarrollar un plan concertado para la expansión urbana de Iquitos, que defina los espacios más adecuados para su crecimiento, que brinden las condiciones y facilidades necesarias para el establecimiento ordenado de futuras poblaciones, y a su vez permita la conservación de bosques naturales periurbanos."
+    },
+    {
+      "text": "Establecer sanciones o sobrecostos para quienes incumplan el plan de expansión urbana de Iquitos.",
+      "quote": "Asimismo, se debería establecer la imposición de sanciones o sobrecostos a aquellos que incumplan sus disposiciones o que decidan afectar espacios fuera de las zonas habilitadas, con el fin de compensar los impactos que generen sobre los ecosistemas, el clima local y las condiciones de vida de los ciudadanos."
+    },
+    {
+      "text": "Impulsar un programa conjunto para valorar y conservar o recuperar los bosques y ecosistemas cercanos a Iquitos.",
+      "quote": "Finalmente, las principales instituciones competentes como MINAM, Ministerio de Educación, Gobierno Regional de Loreto y municipalidades provinciales y distritales deberían implementar un programa en conjunto de sensibilización ambiental, orientado a promover la valoración de los bosques y ecosistemas naturales presentes en los alrededores de la ciudad de Iquitos, que favorezca su conservación y/o recuperación."
+    },
+    {
+      "text": "Promover actividades que aprovechen los bosques en pie y otros ecosistemas amazónicos conservados.",
+      "quote": "De igual manera, las instituciones competentes, pueden difundir y promover el desarrollo de bionegocios y otras actividades que aprovechen el valor de los bosques primarios en pie y otros ecosistemas amazónicos bien conservados, que permita el desarrollo de poblaciones locales, sin degradar las condiciones ambientales de la zona."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

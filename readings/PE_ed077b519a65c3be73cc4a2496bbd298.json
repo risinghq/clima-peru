@@ -39,9 +39,19 @@
       ],
       "place": "región Arequipa",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no cuantifica cuánto aumentaría el producto regional ni detalla qué sectores recibirían más agua. Al ser un estudio no experimental y descriptivo, no demuestra que el modelo cause por sí solo ese aumento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron de forma descriptiva el uso del agua y el producto regional en Arequipa en 2016.",
+    "quote": "El presente trabajo titulado “Efecto del uso del recurso hídrico en el Producto Bruto Interno de la Región Arequipa, 2016”, es un estudio no experimental con diseño descriptivo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

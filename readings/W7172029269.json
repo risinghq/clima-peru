@@ -62,7 +62,10 @@
       ],
       "place": "Ridge Building",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú se usan máquinas que imprimen materiales y robots para reducir desperdicios; un proyecto usó drones para vigilar obras.",
@@ -77,9 +80,34 @@
       ],
       "place": "Ridge Building",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de una sola respuesta institucional de Perú y no representan a toda la construcción del país. No permiten medir cuánto se redujeron las emisiones o los residuos ni afirmar que estas prácticas sean comunes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las respuestas de cuestionarios de instituciones de ingeniería y construcción sostenible de China, Malasia, Sudáfrica y Perú, agrupando sus temas comunes.",
+    "quote": "Based on questionnaire data collected from professional engineering and green building networks associated with the World Federation of Engineering Organizations (WFEO), the study applies thematic analysis to compare national priorities and strategies."
+  },
+  "recommendations": [
+    {
+      "text": "Integrar las políticas de construcción sobre diseño, materiales, energía y manejo de residuos.",
+      "quote": "Firstly, governments should stop separating environmental policies and adopt integrated policy frameworks based on building design, material use, energy systems, and waste-management practices."
+    },
+    {
+      "text": "Apoyar el desarrollo de materiales de construcción que generen menos emisiones mediante financiamiento y compras públicas.",
+      "quote": "Third, low-carbon materials should be developed through targeted policies, such as financial support for research, the establishment of joint ventures, and the encouragement of green procurement."
+    },
+    {
+      "text": "Incorporar metas de menos emisiones, menor consumo de energía y menos residuos de construcción en los planes climáticos nacionales.",
+      "quote": "It is necessary that policymakers ensure that strategies in the construction sector are properly incorporated into national climate action plans, and that these plans include targets to reduce carbon emissions, increase energy efficiency, and minimize waste."
+    },
+    {
+      "text": "Investigar los costos, beneficios y dificultades de financiamiento de la construcción sostenible.",
+      "quote": "Third, the economic and governance features of sustainable construction should be more clearly addressed in future research, including the cost–benefit trade-off, funding challenges, incentives for regulation, and the ability to act on them."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

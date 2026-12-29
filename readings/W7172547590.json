@@ -63,7 +63,8 @@
       ],
       "place": "cuenca del río Urubamba",
       "period": "2004–2026",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las roturas de tuberías de Camisea preocupan a pueblos indígenas del Bajo Urubamba por una posible contaminación del agua y el suelo.",
@@ -84,9 +85,17 @@
       ],
       "place": "Bajo Urubamba",
       "period": "2004–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no cuantifica cuántas personas carecen de gas asequible ni demuestra que las roturas hayan contaminado efectivamente el agua o el suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la longitud de los gasoductos del Perú con la de otros países de la región.",
+    "quote": "The authors prove that infrastructural constraints are the main barrier to the mass introduction of gas: the total length of gas pipelines in Peru is only 925 km, which is significantly inferior to the indicators of other countries in the region."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

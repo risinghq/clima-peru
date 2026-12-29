@@ -47,9 +47,19 @@
       ],
       "place": "zona minera de Madre de Dios",
       "period": "2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las estimaciones no cubren todo Madre de Dios y solo consideran el carbono almacenado en la vegetación sobre el suelo. Los autores excluyeron parte de Huepetuhe del cálculo de emisiones por problemas relacionados con las nubes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el carbono de la vegetación y sus emisiones en Madre de Dios para 2017 y 2018, con imágenes de satélite y mediciones desde el aire.",
+    "quote": "We used satellite remote sensing, airborne LiDAR, and deep learning models to create high-resolution, spatially explicit estimates of aboveground carbon stocks and emissions from gold mining in 2017 and 2018."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

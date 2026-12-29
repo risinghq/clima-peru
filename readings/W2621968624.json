@@ -50,7 +50,10 @@
       ],
       "place": "Country Club El Bosque, sede Chosica",
       "period": "2014",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "El club El Bosque de Chosica podría reducir sus emisiones en 4,57 por ciento con luces eficientes, sensores y un transformador de menor consumo.",
@@ -72,9 +75,28 @@
       ],
       "place": "Country Club El Bosque, sede Chosica",
       "period": "2014",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El inventario corresponde al funcionamiento del club en 2014, no a todas las emisiones del distrito o de Lima. La reducción es una estimación y el estudio no demuestra que las medidas se hayan aplicado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron datos y realizaron encuestas para calcular las emisiones del Country Club El Bosque de Chosica durante 2014.",
+    "quote": "Seguidamente, se elaboraron formatos de recopilación de datos y encuestas para la ejecución de un inventario de emisiones para el año 2014."
+  },
+  "recommendations": [
+    {
+      "text": "Cambiar las luces por otras más eficientes, instalar sensores de movimiento y sustituir el transformador por uno de menor consumo en el club de Chosica.",
+      "quote": "Para la mitigación de huella de carbono en (CCEB) se plantearon ciertas medidas dentro del alcance 2 que consistieron en el reemplazo de luminarias por otras más eficientes, la implementación y uso de sensores de movimiento instalados en las luminarias que reduzcan el gasto energético en las horas de mayor consumo, y la sustitución del transformador eléctrico de la subestación eléctrica por uno de menor consumo, significando una reducción de la Huella de Carbono del 4,57 por ciento si se aplican dichas medidas."
+    },
+    {
+      "text": "Plantar Guadua angustifolia en 12 hectáreas para capturar carbono del club, en ciclos de 6 años.",
+      "quote": "Y finalmente para la neutralización de la huella de carbono en (CCEB), se propone realizar la fijación de las toneladas de CO2 equivalente a través de la plantación de la especie Guadua angustifolia en una extensión de 12 ha en ciclos de neutralización de 6 años."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

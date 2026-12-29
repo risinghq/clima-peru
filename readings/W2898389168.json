@@ -45,7 +45,8 @@
       ],
       "place": "Lima",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima, el suelo calentado a 45 grados terminó con menos materia orgánica que al inicio.",
@@ -68,9 +69,34 @@
       ],
       "place": "Lima",
       "period": "2018",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El experimento se hizo en cajas y con temperaturas extremas, por lo que no permite predecir qué ocurrirá en los suelos de Lima bajo el calentamiento real. Tampoco prueba que la cobertura vegetal funcione igual en otros suelos, especies o condiciones de humedad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon en Lima la supervivencia de lombrices en suelo calentado con luz infrarroja, con y sin pasto, y en suelo a temperatura ambiente.",
+    "quote": "Los tratamientos utilizados fueron: To= Lombrices a temperatura ambiente T1= Lombrices a 40°C de Suelo T2 = Lombrices a 45°C de Suelo T3= Lombrices + Grass a 45°C de Suelo, con 5 repeticiones cada una."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar cómo resisten las lombrices los aumentos graduales de temperatura del suelo.",
+      "quote": "Analizar el efecto de incremento de temperaturas del suelo en forma gradual, a fin de establecer una línea base de soporte de las lombrices."
+    },
+    {
+      "text": "Comparar la supervivencia de distintas lombrices a temperaturas altas para identificar las más resistentes.",
+      "quote": "Comparar la sobrevivencia de diversas lombrices de suelo a temperaturas elevadas, buscando identificar la más resistente y con ello definir las posibilidades de ampliar su dispersión."
+    },
+    {
+      "text": "Evaluar la resistencia de las lombrices al calor con cubiertas de suelo de distintas profundidades.",
+      "quote": "Establecer coberturas de suelos de diferentes profundidades, evaluando la resistencia de las lombrices a las temperaturas."
+    },
+    {
+      "text": "Analizar la supervivencia de lombrices en suelos salinos, áridos y ácidos y su relación con las propiedades del suelo.",
+      "quote": "Analizar la sobrevivencia de Lombrices en diferentes suelos que son actualmente problemas como el caso de suelos salinos, suelos áridos, suelos ácidos; estableciendo la correlación con las propiedades físicas y químicas del suelo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

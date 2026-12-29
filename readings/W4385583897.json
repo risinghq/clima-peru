@@ -84,7 +84,8 @@
       ],
       "place": "cuencas de Sibina Sallma y Halairipampa",
       "period": "2020–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Halairipampa, el agua que sale bajo tierra de bofedales y laderas sostuvo casi tres cuartas partes del río en los meses secos.",
@@ -106,7 +107,8 @@
       ],
       "place": "cuenca de Halairipampa",
       "period": "2019–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cabeceras del Vilcanota, el agua permaneció bajo distintos bofedales entre uno y 30 días, según estimaciones.",
@@ -128,9 +130,30 @@
       ],
       "place": "cabeceras del Vilcanota-Urubamba",
       "period": "2019–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio cubrió una sola época seca y una lluviosa, por lo que no permite afirmar que el patrón se repita todos los años. El modelo no separa cuánto del flujo subterráneo proviene de los bofedales y cuánto de las laderas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron imágenes y mediciones de agua y lluvia en la cuenca del Vilcanota-Urubamba, en el sur del Perú, desde fines de 2019 hasta inicios de 2021.",
+    "quote": "This study aims to understand seasonal water storage and release characteristics of bofedales by combining remote sensing analysis and ground‐based monitoring for the wet and dry seasons of late 2019 to early 2021, using the glacierised Vilcanota‐Urubamba basin (Southern Peru) as a case study."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir los bofedales en los planes locales de manejo del agua y en las acciones de adaptación en las cuencas andinas.",
+      "quote": "These findings highlight the importance of including bofedales in local water management strategies and adaptation interventions including nature‐based solutions that seek to support long‐term water security in seasonally dry and rapidly changing Andean catchments."
+    },
+    {
+      "text": "Mejorar las mediciones en bofedales representativos para comprender su aporte al agua en zonas más amplias.",
+      "quote": "Improved monitoring in representative bofedal sites is, therefore, crucial to enable upscaling our hydrological understanding for relevance in regional, national and international policy."
+    },
+    {
+      "text": "Investigar cómo influyen el clima, el terreno, el agua de deshielo y las actividades humanas en las cuencas.",
+      "quote": "More research is needed to understand the seasonal and interannual interplay of local climate (e.g., changes in the precipitation regime), morphology and deposits (e.g., stratification of permeable and impermeable layers), the role of meltwater and other surface and subsur-face inputs, and human impacts in the catchments (e.g., bofedal manage-ment, irrigation and peat extraction)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

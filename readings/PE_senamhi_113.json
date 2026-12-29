@@ -46,7 +46,8 @@
       ],
       "place": "cuenca del río Jequetepeque",
       "period": "1980–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Yonán, el caudal del río Jequetepeque en febrero fue 45 % menor en 2014–2016 que en 1981–1990.",
@@ -72,9 +73,30 @@
       ],
       "place": "río Jequetepeque, estación Yonán",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir estos cambios al cambio climático ni generalizarlos fuera de la cuenca. Los datos de caudal tienen vacíos de casi 10 años y solo hubo 11 años para calibrar el modelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la pérdida potencial de agua con temperaturas de la cuenca del Jequetepeque y compararon caudales registrados en Yonán en distintos periodos entre 1981 y 2016.",
+    "quote": "A partir de esta serie de tiempo de temperaturas diarias y utilizando el método de Oudin, se estimó la evapotranspiración potencial diaria y mensual para los periodos de calibración y validación."
+  },
+  "recommendations": [
+    {
+      "text": "Supervisar y mantener de forma permanente la estación Yonán y continuar midiendo el caudal del río Jequetepeque.",
+      "quote": "Se exhorta que se realicen trabajos de supervisión y mantenimiento permanente a la estación hidrológica Yonan asi como continuar con los trabajos de aforo del río Jequetepeque para asegurar que la calidad de los datos medidos y registrados por el observador hidrológico sea lo mas cercano a la realidad."
+    },
+    {
+      "text": "Mejorar los pronósticos de lluvia para la cuenca del Jequetepeque.",
+      "quote": "Se insta a que la Subdirección de modelamiento numérico de la atmósfera de SENAMHI continúe trabajando en la mejora de los pronósticos de precipitación con el modelo WRF."
+    },
+    {
+      "text": "Contar con al menos 30 años de información para ajustar el cálculo de caudales en la cuenca del Jequetepeque.",
+      "quote": "Es recomendable contar con un periodo de información de 30 años por lo menos, en este caso para calibración del modelo hidrológico solo se tuvo 11 años de información de caudal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

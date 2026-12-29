@@ -67,7 +67,8 @@
       ],
       "place": "sector La Joya, Puerto Maldonado",
       "period": "1986–2017 y 2003–2015",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Puerto Maldonado, más lluvia en enero se asoció con menor crecimiento del cedro, y más lluvia en junio con mayor crecimiento del añayo caspi.",
@@ -88,9 +89,26 @@
       ],
       "place": "sector La Joya, Puerto Maldonado",
       "period": "1986–2017 y 2003–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La muestra fue pequeña y se tomó solo en el sector La Joya, así que no representa toda la ciudad ni la región. Las asociaciones no prueban que la lluvia o la temperatura causen el crecimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los anillos de crecimiento de árboles de La Joya, en Puerto Maldonado, con datos mensuales de lluvia y temperatura.",
+    "quote": "The chronologies of the species C. alliodora and C. fissilis were correlated with the monthly values of temperature and precipitation, obtained from the National Oceanic and Atmospheric Administration database (NCEP-NCAR Reanalysis); historical data of air temperature and total precipitation (KALNAY et al., 1996; NOAA, 2017)."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar la relación entre el crecimiento de los árboles y el clima en zonas urbanas y bosques nativos.",
+      "quote": "We suggest that further research should focus on increasing potential species in urban areas for dendrochronology studies and also conduct comparative studies of growth and climate relationships in urban areas and native forest."
+    },
+    {
+      "text": "Investigar la influencia del clima en el crecimiento y desarrollo de árboles urbanos en más ciudades del Perú.",
+      "quote": "Although the studies that cover the influence of the climate on the growth and development of trees in urban areas in Peru are nil, it is necessary to start carrying out this kind of studies in more cities of Peru, to demonstrate the ecosystem services that involve trees in urban areas and their relationship with the local climate."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -52,9 +52,30 @@
       ],
       "place": "Perú",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis peruano se limita a la edición impresa de El Comercio y a las piezas seleccionadas sobre el ciclón Yaku. No permite describir la cobertura de todos los medios peruanos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 244 piezas impresas de cuatro diarios de Perú, Brasil, México y España sobre fenómenos extremos ocurridos en 2023.",
+    "quote": "En total se localizan 244 unidades de análisis cuya distribución temporal y el número de contenidos son distintos en función del impacto mediático de los fenómenos."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir en las coberturas testimonios de afectados y distintas fuentes, como expertos, autoridades locales y organizaciones de ayuda.",
+      "quote": "Para mejorar las coberturas se recomienda: incluir una variedad de fuentes, como diferentes expertos, autoridades locales, organizaciones de ayuda y testimonios de los afectados, para ofrecer una visión completa y equilibrada del evento; verificar la información antes de publicarla para evitar la difusión de datos incorrectos o exagerados, dado que la precisión en la cuantificación de los daños materiales y humanos es esencial;"
+    },
+    {
+      "text": "Verificar la información antes de publicarla para evitar datos incorrectos o exagerados sobre los daños.",
+      "quote": "Para mejorar las coberturas se recomienda: incluir una variedad de fuentes, como diferentes expertos, autoridades locales, organizaciones de ayuda y testimonios de los afectados, para ofrecer una visión completa y equilibrada del evento; verificar la información antes de publicarla para evitar la difusión de datos incorrectos o exagerados, dado que la precisión en la cuantificación de los daños materiales y humanos es esencial;"
+    },
+    {
+      "text": "Evitar imágenes o descripciones demasiado gráficas y tratar con sensibilidad a las víctimas y sus familias.",
+      "quote": "Para no caer fácilmente en sensacionalismos, se debería tener mucha más sensibilidad con las víctimas y sus familias, con el fin de respetar la dignidad de las personas afectadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

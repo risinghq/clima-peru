@@ -80,7 +80,10 @@
       ],
       "place": "Regiones Lima e Ica",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En los tramos viales afectados y evaluados en Lima e Ica, los huaicos causaron más cortes que los demás peligros.",
@@ -105,9 +108,17 @@
       ],
       "place": "Infraestructura vial de Lima e Ica",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio ofrece medidas correctivas generales, pero algunos sectores requieren estudios detallados para diseñar obras específicas de prevención o mitigación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron los efectos de El Niño Costero en Lima y parte de Ica; dos brigadas trabajaron 30 días de campo cada una.",
+    "quote": "El trabajo, por la magnitud de los daños, fue realizado por dos brigadas especialistas en riesgo geológico (30 días de campo cada brigada), en Lima-Provincias Norte, Lima-Provincias Sur y parte de Ica (Grupo 6A, 6B); una tercera brigada en Lima Metropolitana (Grupo 6C; con dos brigadas de campo, abarcando los ríos Chillón, quebrada Huayco Loro, Rímac-Santa Eulalia, Lurín, así como ríos y quebradas al sur de Lima)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -71,7 +71,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, agricultores relacionaron el abandono del campo con una menor capacidad para controlar el fuego.",
@@ -90,9 +91,17 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación entre provincias muestra una asociación, pero no demuestra por sí sola que la pérdida de población cause más incendios. Las encuestas recogen indicios sobre los mecanismos posibles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos del clima, del territorio y de censos provinciales con encuestas a agricultores en la Amazonía peruana entre 2000 y 2010.",
+    "quote": "Here, we couple climate, geospatial, and province-level census data, with farmer surveys to examine the climatic, demographic, and land use factors associated with fire frequency in the Peruvian Amazon from 2000 to 2010."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

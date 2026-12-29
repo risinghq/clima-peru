@@ -100,7 +100,8 @@
       ],
       "place": "Cordillera Vilcanota",
       "period": "2000–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El corredor sin hielo de la Cordillera Vilcanota casi duplicó su ritmo de ensanchamiento entre 2005 y 2015.",
@@ -125,7 +126,8 @@
       ],
       "place": "Cordillera Vilcanota, áreas D, E y F",
       "period": "2005–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Cordillera Vilcanota, un estanque se secó por temporadas y las plantas que lo rodeaban murieron.",
@@ -145,9 +147,30 @@
       ],
       "place": "Área F, cuenca del lago Sibinacocha",
       "period": "2005–2015",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las visitas fueron intermitentes y no hubo mediciones directas continuas del nivel del agua dentro de los estanques. Los autores no pueden determinar cuánto de la reducción de anfibios se debió al hongo, a la falta de lluvia, al cambio del hábitat o a la combinación de esos factores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron anfibios y cambios en su hábitat en la cordillera Vilcanota durante más de una década, y revisaron si tenían una infección por hongos.",
+    "quote": "In this study, we report results from over a decade of monitoring these three anuran species, their habitat, and Bd infection status."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger la conexión entre los humedales de la cordillera Vilcanota para ayudar a los anfibios a reproducirse y adaptarse.",
+      "quote": "Preserving the connectivity of wetlands in the Cordillera Vilcanota is therefore essential in ensuring that anurans continue to breed and adapt as climate change continues to reshape the environment."
+    },
+    {
+      "text": "Investigar cómo la lluvia y el deshielo mantienen los hábitats de anfibios altoandinos y cómo les afecta el descenso del agua.",
+      "quote": "Additional research is needed to understand more about the plasticity and genetic variability of these anuran species; the contributions of inflow from precipitation versus glacial melt in sustaining high Andean amphibian habitats; the degree of infiltration and amplification of the seasonal water table drop over time during the dry and wet seasons; whether the drop in water table correlates with increased Bd prevalence and infection; and how perennial to seasonal pond transitions may affect food resources, thermal regime, chemistry, oxygen content, and tadpole development."
+    },
+    {
+      "text": "Investigar la diversidad genética de los anfibios de Vilcanota y los cambios en los microorganismos de su piel.",
+      "quote": "Future investigations into genetic variability, environmental heterogeneity, and determining whether changes in amphibian skin microbiome have been occurring (Harris et al., 2009; Jani & Briggs, 2014) will be essential for assessing how well these anuran species will withstand and survive continued climate‐driven and anthropogenic landscape changes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -55,7 +55,8 @@
       ],
       "place": "costa norte y región sur andina",
       "period": "1982–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 1982-1983 y 1997-1998, las noches en el Perú llegaron a estar hasta 5,5 °C más cálidas de lo normal.",
@@ -87,7 +88,8 @@
       ],
       "place": "litoral peruano",
       "period": "1982–1983 y 1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En otoño e invierno de 2023, la costa norte y central tuvo un calor persistente, con temperaturas más de 3 °C sobre lo normal.",
@@ -115,9 +117,27 @@
       ],
       "place": "costa norte y central",
       "period": "marzo 2023–abril 2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe advierte que los impactos cambian según la intensidad, el lugar del calentamiento y la estación. Sus pronósticos mensuales no anticipan eventos extremos de corta duración.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Reforzar la prevención ante posibles lluvias por El Niño Costero durante el verano de 2027.",
+      "quote": "Considerando que el Comunicado Oficial N°10-2026 del ENFEN mantiene el estado de ―Alerta de El Niño Costero‖ y se proyecta su persistencia hasta febrero 2027 con una magnitud moderada, se recomienda a las autoridades nacionales, regionales y locales reforzar las acciones de prevención prospectiva y correctiva ante potenciales escenarios de incremento de lluvia asociados a El Niño Costero en el verano 2027."
+    },
+    {
+      "text": "Fortalecer la vigilancia y el control de quemas en zonas donde se esperan condiciones secas.",
+      "quote": "En las zonas donde se prevén precipitaciones inferiores o condiciones secas, especialmente durante invierno e inicios de primavera, se recomienda fortalecer la vigilancia territorial, el control de quemas, la sensibilización comunitaria y la coordinación entre autoridades locales, sectores ambientales y sistemas de gestión del riesgo."
+    },
+    {
+      "text": "Dar seguimiento continuo a los avisos y pronósticos del servicio meteorológico y a los comunicados oficiales sobre El Niño.",
+      "quote": "Se recomienda realizar seguimiento continuo a los avisos meteorológicos, pronósticos climáticos mensuales y estacionales del SENAMHI, así como a los comunicados oficiales del ENFEN."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

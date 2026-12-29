@@ -50,9 +50,34 @@
       ],
       "place": "Perú",
       "period": "junio–noviembre de 2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se concentra en los incendios reportados durante 2016, por lo que no demuestra que estos patrones se repitan todos los años. El índice no predice dónde comenzará un incendio y fue desarrollado para bosques de pinos, por lo que requiere ajustes para los bosques peruanos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el peligro de propagación calculado con datos de pronóstico y el área quemada por incendios en Perú entre junio y noviembre de 2016.",
+    "quote": "Con los valores puntuales de FWI a partir de los datos de pronóstico de GFS para las coordenadas de los IF ocurridos durante junio hasta noviembre del 2016, se realizó un análisis estadístico para establecer la correlación entre el FWI y el área de cobertura vegetal afectada por cada IF."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar el cálculo del peligro de incendios a los diferentes tipos de bosques del Perú.",
+      "quote": "Se recomienda ajustar estos para los diferentes tipos de bosques en el Perú."
+    },
+    {
+      "text": "Crear o adaptar medidas más simples del peligro de incendios y compararlas con la medida usada.",
+      "quote": "Desarrollar o adaptar índices más simples para el peligro de IF, tomando como base el análisis de casos de estudio con datos de estación presentado, y compararlos con el FWI."
+    },
+    {
+      "text": "Adaptar las medidas de peligro de incendios por temporada para incorporar la humedad del suelo.",
+      "quote": "Adaptar estos índices para la estimación de peligros de IF a escala estacional incorporando variables que reflejen la humedad del suelo."
+    },
+    {
+      "text": "Analizar cómo varían los vientos entre años con incendios y sin ellos, usando más registros.",
+      "quote": "Realizar un análisis climatológico y de variabilidad interanual de la circulación atmosférica durante la ocurrencia y no ocurrencia de IF."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

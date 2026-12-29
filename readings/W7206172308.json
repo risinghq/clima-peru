@@ -47,7 +47,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, las zonas de amortiguamiento junto a áreas de protección estricta se asocian con menores ingresos y gastos por persona.",
@@ -68,7 +71,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2007–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, las áreas protegidas creadas recientemente no frenaron claramente la deforestación durante sus primeros años.",
@@ -85,9 +89,36 @@
       ],
       "place": "Amazonía peruana",
       "period": "2006–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no mide bien el bienestar dentro de las áreas protegidas porque hay pocos hogares encuestados allí. Los resultados sobre áreas de conservación regional son exploratorios y no permiten conclusiones firmes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de pérdida de bosque y de hogares cerca de áreas protegidas de la Amazonía peruana entre 2001 y 2023.",
+    "quote": "Using causal inference methods, geographic Regression Discontinuity Design (RDD) and staggered Difference-in-Differences (DiD), the analysis integrates high-resolution spatial data on forest loss with georeferenced household information."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la inversión y la vigilancia en áreas protegidas de la Amazonía peruana con mayor presión externa.",
+      "quote": "These contrasts suggest that conservation policy should prioritize management investment and enforcement in areas where external pressures are demonstrably high."
+    },
+    {
+      "text": "Reforzar la protección en zonas de amortiguamiento como Tambopata y compensar a los hogares más afectados.",
+      "quote": "Policy design for BZs should thus pursue a two-track approach: reinforcing the containment function, primarily in BZs near National Reserves such as Tambopata, where illegal extractive activities persist [30], and implementing targeted compensation for the most affected households."
+    },
+    {
+      "text": "Elaborar planes de manejo, mejorar la vigilancia y financiar las áreas de conservación regional.",
+      "quote": "The policy priority is therefore institutional strengthening at the regional government level: developing Master Plans where absent, enhancing deforestation monitoring capacity, and ensuring adequate financing for management operations."
+    },
+    {
+      "text": "Evaluar las áreas de conservación regional con muestras mayores y períodos de seguimiento más largos.",
+      "quote": "Future research employing larger samples and longer post-treatment windows should reassess this category as the RCA network continues to expand."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

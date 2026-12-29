@@ -51,9 +51,19 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado proviene de un modelo de optimización aplicado a las represas analizadas. El texto no precisa cuáles son las represas peruanas ni sus emisiones individuales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de 509 represas de la cuenca amazónica, según sus características geográficas y técnicas, para evaluar el efecto de su ubicación.",
+    "quote": "We analyse a dataset of 509 dams in the Amazon basin, categorized by geographical and technical features, to assess the impact of site selection."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

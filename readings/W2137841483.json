@@ -79,7 +79,8 @@
       ],
       "place": "Cerro Llamoca y valles de Palpa",
       "period": "hace 1 200–750 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cerro Llamoca hubo una sequía marcada hace más de cuatro mil años, tras una época húmeda y fría.",
@@ -98,9 +99,22 @@
       ],
       "place": "Cerro Llamoca",
       "period": "hace 4 600–4 200 años",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los restos del humedal no permiten reconstruir con claridad el clima de hace 6 400 a 5 100 años. La coincidencia entre cambios climáticos y culturales no demuestra por sí sola que unos causaran los otros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron restos microscópicos en una muestra de turba y sedimentos de Cerro Llamoca que abarca los últimos 8 600 años.",
+    "quote": "The 10.5 m long core consists of peat and intercalated sediment layers and was examined for all kinds of microfossils."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se retiene y se libera el arsénico en los humedales de turba.",
+      "quote": "Further research is needed to identify the exact As retention and release mechanisms."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

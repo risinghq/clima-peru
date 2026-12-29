@@ -56,7 +56,8 @@
       ],
       "place": "Arequipa, Lima, Piura y Tarapoto",
       "period": "1981–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las ciudades peruanas estudiadas, una mayor variación estacional de temperatura se asoció con más sensibilización a ácaros del polvo.",
@@ -80,9 +81,26 @@
       ],
       "place": "Lima y Piura",
       "period": "1981–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados no prueban que el clima cause la sensibilización. La muestra provino de clínicas especializadas, incluyó solo cuatro ciudades y no representa a toda la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las pruebas de 188 pacientes de Arequipa, Lima, Piura y Tarapoto con datos del clima de 1981 a 2024.",
+    "quote": "This analysis draws on data from a previously described cross-sectional study of 188 patients with allergic rhinitis and/or asthma recruited from allergy clinics in 4 Peruvian cities between April and May 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen las mascotas, la vivienda y la situación económica en la sensibilización a alérgenos.",
+      "quote": "Variables such as pet ownership, housing characteristics, and socioeconomic status (which were not collected in this study) could be mediating some of the observed associations and should be incorporated in future research."
+    },
+    {
+      "text": "Confirmar en más ciudades la relación entre el clima y la sensibilización a alérgenos.",
+      "quote": "These results should nonetheless be considered hypothesis-generating and require confirmation in studies including more cities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

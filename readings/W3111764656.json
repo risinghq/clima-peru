@@ -39,7 +39,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, los productores de palma aceitera impulsan certificaciones de sostenibilidad, aunque la propuesta de política no fue aprobada.",
@@ -57,9 +60,22 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que las certificaciones hayan reducido la deforestación. Tampoco permite afirmar que la propuesta de 2016 se convirtió en una política oficial, porque no fue aprobada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos documentos sobre el cultivo de palma aceitera en Perú: un plan de 2001 y una propuesta de 2016.",
+    "quote": "Estos momentos están representados por dos documentos: un plan de promoción de 2001 y una propuesta de actualización del plan de 2016."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo los actores políticos pueden influir en las políticas para favorecer la sostenibilidad.",
+      "quote": "Se recomienda profundizar en el estudio sobre cómo los actores políticos pueden influir las políticas en favor de la sostenibilidad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

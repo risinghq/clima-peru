@@ -41,9 +41,19 @@
       ],
       "place": "Chuquibambilla",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El costo corresponde a una evaluación previa a la construcción, no al costo real de una central terminada. El texto no detalla los supuestos económicos usados en la comparación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron en Puno una central solar con mediciones de radiación y programas de simulación, y analizaron los impactos de su construcción y funcionamiento.",
+    "quote": "de SENAMHI que se utilizaron como datos de ingreso a los programas System Advisor Model y GEOSOL V 2.0 cuyos resultados sustentaron la viabilidad técnica y económica, Asimismo utilizando una matriz de significancia se determinó los impactos ambientales de su construcción y funcionamiento."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -65,7 +65,8 @@
       ],
       "place": "laderas urbanas de Cusco y Santiago",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las laderas de Cusco, la ansiedad climática tendió a ser mayor entre personas con educación básica.",
@@ -85,9 +86,30 @@
       ],
       "place": "laderas urbanas de Cusco y Santiago",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio fue transversal y usó respuestas de una muestra no probabilística, por lo que no demuestra que la contaminación cause ansiedad ni representa a todo el Perú. Tampoco midió directamente la contaminación del aire.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 205 vecinos de laderas de Cusco y Santiago sobre la contaminación del aire, sus efectos en la salud y la ansiedad climática.",
+    "quote": "Validated scales were applied to measure risk perception (individual and social), perceived health effects, climate anxiety, and sociodemographic factors."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar acciones comunitarias de prevención y comunicación cercana sobre los riesgos del aire contaminado en las laderas andinas.",
+      "quote": "From an applied perspective, these results suggest that public health interventions and environmental policies should prioritize strategies centered on the local lived experience of risk, addressing perceived symptoms, deploying relatable risk communication, and fostering community-oriented preventive actions."
+    },
+    {
+      "text": "Investigar cómo se relacionan con el tiempo la percepción del riesgo, los síntomas y la ansiedad climática, con mediciones de la contaminación.",
+      "quote": "Finally, future research should adopt longitudinal designs to clarify the directionality of the observed relationships, incorporate objective measures of environmental exposure (such as the physical monitoring of (PM2.5) and expand geographic and sociodemographic diversity through probabilistic sampling across other high-Andean regions."
+    },
+    {
+      "text": "Investigar cómo influyen el apoyo social y el acceso a recursos públicos en la relación entre el riesgo ambiental y la salud mental.",
+      "quote": "Likewise, it is essential to explore contextual mediators and moderators, such as social support networks, community resilience, and access to institutional resources that may buffer or modulate the relationship between risk perception and mental health in environmentally fragile settings."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

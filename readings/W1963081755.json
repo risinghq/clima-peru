@@ -49,9 +49,17 @@
       ],
       "place": "Pisco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis usa datos atmosféricos calculados, pues la red de observaciones directas en la región es escasa. El texto no indica en qué estación el viento cerca de Pisco es más fuerte.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron los vientos costeros de Perú y Chile con datos atmosféricos de alta resolución, con especial atención a Pisco y otros dos lugares.",
+    "quote": "This region lacks a dense network of in situ observations, so the high resolution (0.313°) NCEP Climate Forecast System Reanalysis is used here to present a synoptic climatology of the coastal wind along the Chile/Peru coast."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

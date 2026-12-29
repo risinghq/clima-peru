@@ -56,7 +56,8 @@
       ],
       "place": "cuenca alta del río Santa",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cátac y Huamarín, más de ocho de cada diez hogares reportan menos alimentos disponibles.",
@@ -79,7 +80,8 @@
       ],
       "place": "comunidades de Cátac y Huamarín",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cátac y Huamarín, casi siete de cada diez hogares no pueden comprar alimentos o dudan de poder hacerlo.",
@@ -102,7 +104,8 @@
       ],
       "place": "comunidades de Cátac y Huamarín",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cátac y Huamarín, seis de cada diez hogares no han tomado medidas para adaptarse a los cambios del clima.",
@@ -126,9 +129,25 @@
       ],
       "place": "comunidades de Cátac y Huamarín",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La muestra no fue probabilística, por lo que los resultados no se pueden generalizar a toda la cuenca. Además, el estudio recogió percepciones en un solo momento y no mediciones climáticas directas ni series históricas de productividad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Fortalecer el riego, la asistencia técnica y los cultivos resistentes en las comunidades campesinas estudiadas.",
+      "quote": "Entre las acciones prioritarias destacan: fortalecimiento de sistemas de riego, asistencia técnica para manejo agroecológico, promoción de cultivos resistentes, recuperación de semillas locales, monitoreo de plagas, acceso a información climática y articulación entre gobiernos locales, organizaciones comunitarias y entidades nacionales de agricultura y ambiente."
+    },
+    {
+      "text": "Comparar comunidades altoandinas con distintos niveles de adaptación e incluir análisis de nutrición y datos climáticos.",
+      "quote": "Futuras investigaciones podrían integrar metodologías mixtas, indicadores climáticos, análisis nutricionales y comparaciones entre comunidades altoandinas con distintos niveles de adaptación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

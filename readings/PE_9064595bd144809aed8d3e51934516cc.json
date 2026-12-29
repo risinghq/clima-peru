@@ -42,7 +42,10 @@
       ],
       "place": "comunidad de Sucano",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Sucano, las alertas dependen de ronderos, banderas, campanas y mensajes, por lo que no llegan igual a todas las familias.",
@@ -63,7 +66,10 @@
       ],
       "place": "comunidad de Sucano",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Sucano, las defensas ribereñas provisionales no bastan: los comuneros dicen que apenas resisten crecidas moderadas.",
@@ -83,9 +89,36 @@
       ],
       "place": "comunidad de Sucano",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La investigación es cualitativa y se realizó en una sola comunidad; describe percepciones locales y no permite generalizar a toda la región Puno. Tampoco mide la frecuencia o magnitud de las inundaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a siete comuneros de Sucano sobre la prevención de inundaciones en 2025, con una guía de preguntas.",
+    "quote": "La información se recogió mediante entrevistas semiestructuradas, utilizando una guía diseñada para la variable de estudio."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar planes de prevención de inundaciones en Puno con las comunidades y las autoridades regionales y locales.",
+      "quote": "Dado que la percepción general de los comuneros evidencia una prevención limitada y basada principalmente en prácticas tradicionales, se recomienda que las autoridades regionales y locales desarrollen planes integrales de gestión del riesgo de inundaciones, adaptados al contexto geográfico y cultural de la Región Puno."
+    },
+    {
+      "text": "Construir y mantener defensas ribereñas diseñadas por especialistas en Puno, a cargo de los gobiernos locales.",
+      "quote": "En relación con la infraestructura, se recomienda que los gobiernos locales se impulsen y prioricen las construcciones y los mantenimientos de las obras de las defensas ribereñas que son técnicamente diseñadas, teniendo en cuenta los cambios climáticos y el incremento de los caudales."
+    },
+    {
+      "text": "Instalar sistemas de alerta temprana en Puno que combinen tecnología y vigilancia comunitaria.",
+      "quote": "Respecto al sistema de las alertas, se recomienda implementar loa sistemas de las alertas tempranas modernos, y que son accesibles y sostenibles, que integren tecnología con la vigilancia activa de la comunidad."
+    },
+    {
+      "text": "Capacitar de manera permanente a los comuneros de Puno para prevenir inundaciones y responder a ellas.",
+      "quote": "En cuanto a la capacitación, se recomienda que las instituciones como INDECI, gobiernos locales y ONG especializadas que desarrollen programas permanentes de capacitación que son orientados a la prevención de inundaciones, reducción de inundaciones y respuesta ante inundaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

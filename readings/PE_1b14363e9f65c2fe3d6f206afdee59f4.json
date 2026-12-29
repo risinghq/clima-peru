@@ -42,7 +42,8 @@
       ],
       "place": "zonas sur y este de Lima",
       "period": "2016–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El mantenimiento predictivo y el refuerzo de la red podrían reducir el riesgo en los equipos eléctricos más expuestos de Lima.",
@@ -63,9 +64,34 @@
       ],
       "place": "zonas sur y este de Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Por su diseño no experimental y transversal, la tesis no demuestra que el clima haya causado cada falla. Tampoco permite cuantificar cuánto se reducirían las interrupciones si se aplicaran las medidas propuestas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos técnicos, fallas y condiciones climáticas de la red eléctrica del sur y este de Lima, con registros de interrupciones de 2016 a 2024.",
+    "quote": "Tras el análisis de datos técnicos, históricos de fallas y condiciones climáticas en la hoja de cálculo evaluada, se identificaron los siguientes puntos críticos:"
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar mantenimiento predictivo y vigilancia de transformadores y líneas aéreas en la red de Luz del Sur.",
+      "quote": "Se recomienda a la empresa distribuidora, Luz del Sur, la incorporación progresiva de programas de mantenimiento predictivo y sistemas de monitoreo inteligente en transformadores y líneas aéreas de media tensión."
+    },
+    {
+      "text": "Dar prioridad a los equipos de mayor riesgo al planificar inversiones en la red eléctrica del sur y este de Lima.",
+      "quote": "Establecer un plan de inversión priorizado en función del índice de criticidad obtenido, asignando recursos primero a los componentes de mayor riesgo."
+    },
+    {
+      "text": "Incorporar la evaluación del riesgo climático en los planes de ampliación y modernización de la red eléctrica.",
+      "quote": "Proponer a OSINERGMIN y al MINEM la adopción de metodologías de evaluación de criticidad climática como herramienta obligatoria en los planes de expansión y modernización de la red."
+    },
+    {
+      "text": "Formar a ingenieros y operadores eléctricos en riesgos y preparación ante el cambio climático.",
+      "quote": "Desarrollar programas de formación técnica en análisis de riesgos y resiliencia climática para ingenieros y operadores del sector eléctrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

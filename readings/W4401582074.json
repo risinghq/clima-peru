@@ -49,7 +49,8 @@
       ],
       "place": "Área Regional de Conservación Imiria",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Imiria, las comunidades usan los humedales para pescar y recolectar; en un aguajal hallaron medio metro de turba.",
@@ -73,9 +74,30 @@
       ],
       "place": "región de Imiria",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio recoge percepciones y observaciones cualitativas de tres comunidades, no una medición completa de todas las turberas. Los autores señalan que falta trabajo de campo para confirmar su distribución, espesor y almacenamiento de carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a integrantes de comunidades shipibo y autoridades, y realizaron asambleas y mapas participativos en Imiria, Ucayali, en julio de 2023.",
+    "quote": "We conducted voluntary semi-structured interviews (n = 15) with members of the Shipibo communities."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir las necesidades y perspectivas indígenas en nuevas formas de conservar las turberas de Imiria.",
+      "quote": "Thus, in order to properly address peatland conservation in the Imiria area, it is imperative to explore new ways of conservation, including all relevant actors’ perspectives and needs, particularly Indigenous peoples given the sovereignty of their territories."
+    },
+    {
+      "text": "Investigar cómo afecta la contaminación causada por la producción de coca a la cuenca de Imiria y sus suelos de turba.",
+      "quote": "Furthermore, the use of chemicals in cocaine production leads to water contamination [48,49], which could significantly impact the Imiria Basin and, consequently, peatland soil; however, further research is needed on this matter."
+    },
+    {
+      "text": "Comprobar en campo la distribución, el grosor y la densidad de la turba en las tahuampas de Imiria y cuánto carbono guarda.",
+      "quote": "Nevertheless, no field measures were possible to carry out during fieldwork, so like aguajales, ground truthing is essential to verify distribution, quantify thickness and density, and assess its contribution to carbon storage."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

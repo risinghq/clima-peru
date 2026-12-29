@@ -39,7 +39,10 @@
       ],
       "place": "Perú",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Áncash, tres organizaciones atendieron algunas desigualdades en proyectos de adaptación climática, pero dejaron otras fuera y no siempre mejoraron la vida local.",
@@ -57,9 +60,19 @@
       ],
       "place": "Áncash",
       "period": "aproximadamente 2009–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La tesis se basa en documentos y artículos, no en mediciones directas de los efectos de los proyectos en la población. Por eso no permite estimar cuánto cambiaron la vulnerabilidad o la capacidad de adaptación de las comunidades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron dos políticas y tres proyectos de adaptación en Perú con datos de artículos, documentos del gobierno e informes.",
+    "quote": "The analysis is based on secondary data from research articles, government documents and reports."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

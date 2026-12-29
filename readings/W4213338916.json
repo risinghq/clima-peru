@@ -56,7 +56,8 @@
       ],
       "place": "bosques nublados del norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte del Perú, los bosques nublados se secaron en días soleados tras tres días sin lluvia.",
@@ -75,9 +76,17 @@
       ],
       "place": "bosques nublados del norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones dentro de los bosques abarcaron cinco años. El texto no precisa los años ni los departamentos donde se realizaron.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cinco años de mediciones del tiempo en bosques nublados del norte del Perú con datos de estaciones regionales y mapas climáticos.",
+    "quote": "We compared 5 years of in situ weather data from cloud forests in northern Peru, regional weather stations, and gridded datasets to examine how climatologies reflect (a) forest microclimate buffering and (b) local rainfall in a sparse data region; we also examined spatiotemporal variability and regional trends."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

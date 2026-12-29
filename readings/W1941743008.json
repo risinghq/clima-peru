@@ -57,7 +57,8 @@
       ],
       "place": "valle del río Apurímac-Ene",
       "period": "hacia 2095",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si transportar la cosecha se encarece 38%, podrían abandonarse 28% de las plantaciones del valle del Apurímac-Ene.",
@@ -81,9 +82,30 @@
       ],
       "place": "valle del río Apurímac-Ene",
       "period": "hacia 2095",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo representa algunos sistemas agrícolas del valle y no incluye el crecimiento de la población, la erosión del suelo, la biomasa de los árboles ni la recuperación del bosque secundario. Por eso, sus cifras no permiten predecir la deforestación de toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo cambia el bosque usando datos de cultivos permanentes del valle del Apurímac-Ene e imágenes de 1995 a 2004.",
+    "quote": "In addition, we also use data on land use change for the area of study for the period 1995-2004, which was obtained from satellite images that were provided by the Monitoring Program of the United Nations Office on Drugs and Crime for Peru (Programa de Monitoreo de Cultivos Ilícitos de la Oficina de Naciones Unidas contra la Droga y el Delito)."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar las políticas de transporte regionales y nacionales con el cultivo de árboles y la conservación de los bosques tropicales.",
+      "quote": "Finally, the main policy recommendations of this study emphasize the subordination of transport policy to agroforestry and the conservation of forest ecosystems policies."
+    },
+    {
+      "text": "Considerar en las políticas para la Amazonía cómo las carreteras y caminos rurales afectan al bosque y a la producción sostenible de alimentos.",
+      "quote": "Agroforestry design forest policies should consider the differential impact of the construction of highways and rural roads on the loss of tree cover as well as on sustainable food production, given that deforestation is not accelerated by the mere existence of roads but by the incentives that are presented to settlers to guide their efforts toward clearing new forest areas."
+    },
+    {
+      "text": "Crear modelos con información recogida directamente que incluyan la rotación de cultivos y la recuperación del bosque secundario.",
+      "quote": "We propose, for example, the incorporation of the rotation of crops (including short-cycle crops) and a dynamic of secondary forest recovery, which would create an endogenous variable for the model: the transport infrastructure based on the generation process of populated centers and the control of different areas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

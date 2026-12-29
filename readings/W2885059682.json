@@ -45,7 +45,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": "2000–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El río Tablachaca aporta más de la mitad de los sedimentos suspendidos del Santa, aunque lleva apenas una quinta parte de su agua.",
@@ -69,7 +70,8 @@
       ],
       "place": "cuenca del río Tablachaca",
       "period": "2002–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Por superficie, el Tablachaca transporta casi tres veces más sedimentos que la parte media y alta del río Santa.",
@@ -93,9 +95,31 @@
       ],
       "place": "cuenca del río Tablachaca",
       "period": "1999–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que la minería sea la causa principal de todos los sedimentos. Sus autores señalan que faltan mediciones completas antes y después de las minas durante un ciclo hidrológico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Aplicar programas de conservación de suelos y forestación en la cuenca del Santa, especialmente en Tablachaca.",
+      "quote": "La cuenca del río Santa, especialmente la subcuenca del río Tablachaca requiere una acción inmediata para la legalización de los pequeños mineros ubicados en la cuenca media y alta de la cuenca, programas de conservación de suelos, forestación y concientización de la población acerca de la erosión causada por sus actividades; además de realizar un estudio de riesgos con su respectivo plan de mitigación."
+    },
+    {
+      "text": "Legalizar a los pequeños mineros de las partes media y alta de la cuenca del Santa.",
+      "quote": "La cuenca del río Santa, especialmente la subcuenca del río Tablachaca requiere una acción inmediata para la legalización de los pequeños mineros ubicados en la cuenca media y alta de la cuenca, programas de conservación de suelos, forestación y concientización de la población acerca de la erosión causada por sus actividades; además de realizar un estudio de riesgos con su respectivo plan de mitigación."
+    },
+    {
+      "text": "Vigilar los sedimentos durante todo el año antes y después de las zonas mineras de la cuenca del Santa.",
+      "quote": "El monitoreo debe realizarse durante todas las estaciones del año, antes y después de lugares donde existe actividad minera; A la vez es necesario hacer pruebas de granulometría del lecho así como de los sólidos en suspensión del río Tablachaca y Santa, donde se presenta bancos de sedimentos provenientes de remociones en masa, con el fin de tener cifras sobre la estabilidad del cauce."
+    },
+    {
+      "text": "Analizar los sedimentos de la cuenca del Santa para determinar de dónde provienen.",
+      "quote": "Sería ideal realizar un estudio geoquímico de la cuenca para determinar el origen de los sedimentos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

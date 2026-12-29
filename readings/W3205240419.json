@@ -70,7 +70,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, las zonas de amortiguamiento perdieron 7,6 veces más bosque que las áreas protegidas entre 2001 y 2019.",
@@ -97,7 +98,8 @@
       ],
       "place": "zonas de amortiguamiento de áreas protegidas amazónicas",
       "period": "2001–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La deforestación se concentra cerca de chacras y carreteras en la Amazonía peruana, según los datos reunidos entre 2001 y 2019.",
@@ -121,9 +123,17 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no demuestra que las chacras o carreteras causen por sí solas la deforestación. Sus proyecciones pueden cambiar si cambian las prioridades del Gobierno, el clima o la calidad de las imágenes y los mapas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el riesgo de deforestación en la Amazonía peruana usando datos oficiales de 2001 a 2019 y lo comprobaron con datos de pérdida de bosque de 2020.",
+    "quote": "We used official annual 2001–2019 deforestation data to develop a predictive model and to test the model’s accuracy using near-real-time forest loss data for 2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

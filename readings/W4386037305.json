@@ -65,7 +65,8 @@
       ],
       "place": "cordillera Carabaya",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cordillera Carabaya, la zona con clima propicio para el bosque montano podría más que duplicarse si las emisiones siguen altas.",
@@ -90,7 +91,8 @@
       ],
       "place": "cordillera Carabaya",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Carabaya, la lluvia podría aumentar en el noreste amazónico y caer en el suroeste altiplánico hacia 2050 y 2070.",
@@ -116,9 +118,23 @@
       ],
       "place": "cordillera Carabaya",
       "period": "2050–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de una sola base climática y de pocos registros, especialmente en las zonas altas. No permiten saber con precisión cómo cambiarán el agua, la biodiversidad o la vida de las personas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Ampliar la red de estaciones en zonas de montaña clave para obtener datos más precisos en futuras investigaciones.",
+      "quote": "Para obtener datos más precisos en futuras inves-tigaciones, sería importante contar con una red de esta-ciones más densa en las zonas de montaña clave o la implementación de técnicas de interpolación o modeliza-ción."
+    },
+    {
+      "text": "Evaluar otras bases de datos climáticas para reducir la incertidumbre sobre el clima de la cordillera Carabaya.",
+      "quote": "Por lo tanto, en futuras investigaciones sería relevante considerar estas alternativas de bases de datos climáticas y evaluar su con-tribución para reducir las incertidumbres en los datos me-teorológicos de la cordillera Carabaya."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

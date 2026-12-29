@@ -70,7 +70,10 @@
       ],
       "place": "Lima",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "El amatillo y el eucalipto rojo fueron los árboles que más ayudaron a reducir contaminantes en Lima.",
@@ -90,7 +93,8 @@
       ],
       "place": "Lima",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Una especie de árbol nativo en Lima almacenó unas 1,27 toneladas de carbono por ejemplar.",
@@ -113,9 +117,19 @@
       ],
       "place": "Lima",
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio estima los servicios ambientales con un programa informático; no mide directamente la caída de contaminantes ni sus efectos en la salud. Tampoco permite afirmar que una especie sea mejor en todas las condiciones de Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un programa el aporte de los árboles públicos de Lima a la reducción de contaminantes y gases de efecto invernadero.",
+    "quote": "This study aimed to provide information on the contribution of urban trees in reducing highly incident pollutants, such as CO2, particulate matter (PM 2. 5 and 10), and greenhouse effect gas compounds (GEG) in the city of Lima (Peru), using the I-tree package software tool for estimating ecosystem services."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

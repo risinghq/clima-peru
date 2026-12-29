@@ -45,9 +45,22 @@
       ],
       "place": "mar frente al Perú",
       "period": "2000–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis relaciona el viento y la luz reflejada por las nubes, pero por sí solo no demuestra que el viento cause ese cambio. Los autores señalan que otros factores también influyen en las nubes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios de satélites y del tiempo con 15 modelos en el mar frente al Perú y otras cuatro regiones entre 2000 y 2014.",
+    "quote": "The objective of this study is to apply a simple cloud controlling factor (CCF) 106 framework to evaluate characteristics of clouds and their environment from CMIP6 107 simulations and their comparison against observations over the 2000-2014 period, focusing 108 on five areas characterized by frequent Sc clouds, namely: the Californian, Peruvian, 109 Namibian, Australian and Canarian oceanic regions."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los modelos representan mejor la intensidad de la inversión del aire en la región australiana y si eso mejora la representación de las nubes.",
+      "quote": "Further work could seek to explore whether inversion strength is more reasonably 550 represented by models within the Australian region compared to the other four areas, and if 551 so, whether it is in fact allowing for a better representation of cloud albedo sensitivity to 552 surface wind in that region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

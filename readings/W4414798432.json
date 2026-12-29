@@ -61,7 +61,8 @@
       ],
       "place": "zona sur de Ucayali",
       "period": "2014–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el sur de Ucayali, la deforestación creció principalmente junto a los ríos usados para el transporte.",
@@ -80,9 +81,22 @@
       ],
       "place": "fuentes navegables de Ucayali",
       "period": "2014–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis compara imágenes de dos años y no permite reconstruir los cambios de cada año. Las causas atribuidas no fueron comprobadas por mediciones directas en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de la provincia de Atalaya de 2014 y 2024 para calcular los cambios en las áreas de bosque y otros tipos de terreno.",
+    "quote": "This study determined the variation in deforestation in the province of Atalaya between 2014 and 2024 through supervised classification of satellite images."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo podría avanzar la deforestación en Ucayali según el uso del terreno y la pérdida previa de bosque.",
+      "quote": "Estudios futuros deben desarrollar modelos de predicción espacio temporal de la deforestación en la región Ucayali, estimando la probabilidad de transición de bosque a no bosque según las variables trabajadas en la presente investigación: zona rural, bosques, cuerpos de agua, pastos y cultivos, suelos desnudos y deforestación previa."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -53,7 +53,8 @@
       ],
       "place": "desembarcaderos de Paita, Talara y Sechura",
       "period": "septiembre de 2016–marzo de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa de Piura, barrilete, chiri y langostino ofrecieron oportunidades para la pesca durante El Niño.",
@@ -75,7 +76,8 @@
       ],
       "place": "costa de Piura",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Piura, la pota aumentó sus desembarques entre enero y marzo de 2017, durante El Niño.",
@@ -97,9 +99,22 @@
       ],
       "place": "zona norte de Piura",
       "period": "enero–marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo revisó desembarques entre septiembre de 2016 y marzo de 2017 en tres desembarcaderos. La relación con el calentamiento no demuestra por sí sola que este haya causado cada cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las descargas de pesca artesanal en Paita, Talara y Sechura con los cambios de temperatura del mar entre setiembre de 2016 y marzo de 2017.",
+    "quote": "En el presente estudio se describe la influencia que el “El Niño Oscilación del Sur” 2016 y 2017, influye en principales recursos que sustentan la pesca artesanal en la zona norte, para este estudio se tomo información de las descarga de especies desde setiembre 2016 hasta marzo 2017, para ello se analiza la relación que existe entre el ndice Costero de “El Niño”, parámetro que refleja el cambio en las temperaturas superficiales del mar y que se usa para definir la presencia de El niño a nivel local y las descargas de los recursos."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar la pesca de barrilete, chiri y langostino en Piura cuando hay entrada de agua dulce.",
+      "quote": "Sin embargo, existen especies que aparecen en grandes cantidades de descarga, así tenemos al Barrilete, Chiri y Langostino, especies que pueden ser potenciales desde el punto de vista de la pesca de los recursos, y que se deben impulsar cuando hay entrada de agua dulce."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

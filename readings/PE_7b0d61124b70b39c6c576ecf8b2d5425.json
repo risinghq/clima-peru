@@ -44,7 +44,10 @@
       ],
       "place": "ciudad de Ica",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Ica, casi la mitad de los vehículos analizados usa gasolina y tres de cada diez usan diésel.",
@@ -67,9 +70,30 @@
       ],
       "place": "ciudad de Ica",
       "period": "2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio calcula emisiones, pero no mide directamente la contaminación del aire ni sus efectos en la salud. La estimación usa el parque automotor de 2015 y la proyecta a 2019, por lo que no demuestra cuánto reducirían las medidas propuestas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a conductores de 401 vehículos en Ica y calcularon sus emisiones con datos de uso. Recogieron datos de vehículos livianos en agosto y setiembre de 2019.",
+    "quote": "La información requerida para calcular la huella de carbono de los vehículos livianos, se recogió en 6 puntos de la ciudad, durante las horas: 7.00 a 9.00 am, de 12.00 a 14.00 horas y de 15.00 a 17.00 horas, de lunes a viernes, durante los meses de agosto y setiembre del 2019; siendo los lugares de recojo de información los siguientes:"
+  },
+  "recommendations": [
+    {
+      "text": "Regular el transporte interprovincial con vehículos a gas o eléctricos para reducir las emisiones en Ica.",
+      "quote": "El MTC, y la Municipalidad provincial de Ica, deben regular el transporte local con vehículos MDL de transporte masivo urbano inter urbano, a nivel interprovincial vehículos a gas o eléctricos, para disminuir las emisiones."
+    },
+    {
+      "text": "Promover en Ica los viajes a pie, en bicicleta y en transporte público, así como compartir el vehículo.",
+      "quote": "También se recomienda promover el traslado a pie, en bicicleta y transporte público, y compartir el vehículo."
+    },
+    {
+      "text": "Aplicar incentivos y reducir aranceles e impuestos a los vehículos para impulsar el uso de energía limpia en Perú.",
+      "quote": "Es necesario que el gobierno central, aplique mecanismos de incentivos, baja de aranceles e impuestos vehiculares, para migrar a una matriz energética limpia, en vista de que tenemos oferta de GNV."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

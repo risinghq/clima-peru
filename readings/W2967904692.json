@@ -42,7 +42,10 @@
       ],
       "place": "laguna de Yarinacocha",
       "period": "setiembre de 2014–setiembre de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Un albergue de Yarinacocha generó 14 900,70 kilos de dióxido de carbono equivalente en 2015 y 0,71156 por persona cada noche.",
@@ -65,9 +68,19 @@
       ],
       "place": "laguna de Yarinacocha",
       "period": "2015",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las emisiones se estimaron con factores tomados de la literatura, no con mediciones directas. El albergue representa un solo establecimiento y los datos de turistas corresponden a un periodo específico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 250 visitantes de Yarinacocha entre setiembre de 2014 y setiembre de 2015, y calcularon sus emisiones y las de un albergue en 2015.",
+    "quote": "En el caso de los ecoturistas, se encuestó a un total de 250 en los diferentes puntos de afluencia turística, tales como albergues, restaurantes, comunidades nativas y otros, usando cuestionarios estructurados, con la finalidad de caracterizar las actividades que realizan durante su permanencia, entre setiembre del 2014 y setiembre de 2015."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

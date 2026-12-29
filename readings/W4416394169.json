@@ -73,7 +73,8 @@
       ],
       "place": "cuenca que aporta agua a la estación hidrológica de Tamshiyacu",
       "period": "1984–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía occidental, la sequía de los ríos entre 2022 y 2024 duró dos años seguidos, el periodo más largo registrado.",
@@ -96,7 +97,8 @@
       ],
       "place": "cuenca de la estación hidrológica de Tamshiyacu",
       "period": "2022–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía occidental, el agua almacenada cayó a su mayor déficit registrado durante la sequía de 2022 a 2024.",
@@ -119,9 +121,17 @@
       ],
       "place": "cuenca de la estación hidrológica de Tamshiyacu",
       "period": "2022–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a la cuenca que aporta agua a la estación de Tamshiyacu, no a toda la Amazonía. El texto no permite afirmar cuánto durarán estas tendencias ni atribuirlas a una causa específica más allá de los déficits persistentes de lluvia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de lluvia y caudal de la Amazonía occidental entre 1981 y 2024, y analizaron la sequía y el agua almacenada entre 2022 y 2024.",
+    "quote": "This study follows a three-part methodology: (i) establishing a long-term historical baseline by evaluating trends in precipitation (1981–2024), runoff (1984–2024), and high-runoff season timing (1984–2024); (ii) characterizing recent rainfall anomalies in the 2022–2024 period; and (iii) diagnosing the 2022–2024 drought's hydrological impacts using standardized indices (SRI) and water storage anomalies."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

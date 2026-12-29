@@ -57,7 +57,8 @@
       ],
       "place": "vertiente peruana del Pacífico",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las regiones de la vertiente peruana del Pacífico, el agua que se evapora y liberan las plantas iguala o supera la que escurre.",
@@ -88,9 +89,26 @@
       ],
       "place": "vertiente peruana del Pacífico",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo subestima los caudales máximos durante los periodos lluviosos. Las estimaciones de humedad del suelo y evaporación no fueron calibradas directamente porque no había observaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales diarios en la vertiente peruana del Pacífico entre 1981 y 2016, usando datos de 14 cuencas.",
+    "quote": "This methodology has been designed to obtain the model parameters from a limited number of basins (14) to finally regionalize them to basins without hydrological data based on physical-climatic characteristics."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar una estación de medición de caudal en las cuencas sin datos para ajustar el modelo.",
+      "quote": "In addition, the idea is supported that the best way to handle the problem of rainfall–runoff modeling in uncalibrated basins would be to install a streamgage."
+    },
+    {
+      "text": "Investigar en detalle las aguas subterráneas de la vertiente peruana del Pacífico.",
+      "quote": "Although in SWAT the groundwater routine is very simplistic, these first results suggest the need for detailed groundwater studies in the Pd and to have a better physical interpretability of these parameters."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,7 +57,8 @@
       ],
       "place": "Quelccaya",
       "period": "2020–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Alrededor de Quelccaya, los bofedales ocuparon más superficie al final de la temporada de lluvias.",
@@ -78,9 +79,22 @@
       ],
       "place": "alrededores de Quelccaya",
       "period": "2020–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las nubes y la nieve reciente impidieron obtener imágenes útiles para todos los meses, lo que dificulta establecer causas y efectos. Los bofedales no se mapearon en toda su extensión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y datos mensuales del clima y del agua en Quelccaya y sus alrededores entre 2020 y 2024.",
+    "quote": "TerraClimate dataset provided monthly estimates of climate and water balance variables, which were analyzed to identify the drivers of seasonal land cover transitions."
+  },
+  "recommendations": [
+    {
+      "text": "Usar imágenes tomadas en el mismo mes para vigilar los glaciares año a año.",
+      "quote": "The use of satellite images to monitor the glaciers on an annual basis must be made using images acquired in the same month due to the seasonality effects in the mapped area (see Fig. 3)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

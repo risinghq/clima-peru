@@ -62,7 +62,8 @@
       ],
       "place": "mercado El Pino, Carabayllo",
       "period": "8–14 de septiembre de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En El Pino, se estima que entre 95,7 % y 98,5 % del carbono de los carbohidratos quedó en el líquido residual de la fermentación.",
@@ -85,9 +86,34 @@
       ],
       "place": "mercado El Pino, Carabayllo",
       "period": "2026",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El gas no fue analizado para medir cuánto hidrógeno contenía, por lo que los rendimientos de hidrógeno son estimaciones acotadas. El censo cubrió una sola semana y los rendimientos fueron brutos, sin descontar el gas producido naturalmente por los residuos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon durante 72 horas el gas producido por cuatro mezclas de residuos del mercado El Pino, en Lima, y calcularon el destino del carbono y la energía.",
+    "quote": "Four mixtures reproducing the recorded generation ratios of fruit (F), vegetables (V), and cooked food (A) were fermented in batch reactors in quintuplicate for 72 h: (F + V, V + A, F + A, and F + V + A)."
+  },
+  "recommendations": [
+    {
+      "text": "Calcular el beneficio climático de proyectos de hidrógeno con residuos según el carbono transformado y el destino del líquido residual.",
+      "quote": "Avoided-methane credits from dark fermentation should not be derived from the diverted mass alone; they must be conditioned on the conversion actually demonstrated and on the fate of the residual carbon."
+    },
+    {
+      "text": "Declarar y contabilizar el destino del líquido residual en proyectos de hidrógeno con residuos orgánicos.",
+      "quote": "Third, the fate of the effluent must be declared and accounted: an effluent sent to anaerobic digestion or aerobic composting earns the credit of that second stage, whereas an effluent discharged or landfilled earns none and returns most of the baseline emission."
+    },
+    {
+      "text": "Presentar un intervalo para el beneficio climático cuando no se haya medido la composición del gas.",
+      "quote": "Fourth, when the gas composition has not been measured, the credit should be reported as an interval spanning the admissible compositions, as in Table 12, rather than as a point value, and the interval should be accompanied by the sensitivity ranking of its inputs."
+    },
+    {
+      "text": "Volver a medir la transformación cuando cambie mucho la composición de los residuos utilizados.",
+      "quote": "Sixth, the conversion factor should be re-measured whenever the composition of the feed changes materially, because the response of a mixture is not additive: a stream that loses its fruit fraction can lose almost all of its gas production, and with it the entire basis of the credit."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

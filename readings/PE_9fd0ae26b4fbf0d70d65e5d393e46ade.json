@@ -39,7 +39,8 @@
       ],
       "place": "departamento de Ayacucho",
       "period": "2011–2016",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Ayacucho, la inversión regional fue la parte de la gestión más vinculada con la respuesta al cambio climático.",
@@ -58,9 +59,29 @@
       ],
       "place": "departamento de Ayacucho",
       "period": "2011–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que la gestión regional haya causado los cambios observados. Sus resultados se basan en documentos y en una encuesta a 20 trabajadores, por lo que no necesariamente representan a toda la población ni a otros departamentos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron documentos del Gobierno Regional de Ayacucho y encuestaron a 20 trabajadores sobre la gestión entre 2011 y 2016.",
+    "quote": "Las técnicas utilizadas fueron la revisión documentaria de la gestión del Gobierno Regional de Ayacucho (GRA) y una encuesta a 20 trabajadores de dicha institución."
+  },
+  "recommendations": [
+    {
+      "text": "Crear una unidad en el Gobierno Regional de Ayacucho que ayude a incorporar el cambio climático en sus actividades y proyectos.",
+      "quote": "Para operativizar el proceso de transversalizar las acciones frente al cambio climático desde las competencias del GRA, se propone implementar una “Unidad de Gestión”, dentro de la Gerencia Regional de Planeamiento, Presupuesto y Acondicionamiento Territorial del GRA (GRPPAT)."
+    },
+    {
+      "text": "Asignar en cada dependencia y sector del Gobierno Regional de Ayacucho a un trabajador que sirva de enlace con la nueva unidad.",
+      "quote": "Se propone también que cada dependencia y sector del GRA, asigne la función de enlace técnico con la UGTT a un trabajador, el cual será capacitado por la UGTT y recibirá asistencia técnica para el desarrollo de sus actividades."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

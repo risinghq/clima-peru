@@ -62,7 +62,8 @@
       ],
       "place": "provincia de San Martín",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, la temperatura máxima en invierno podría subir hasta 3,4 grados en la provincia de San Martín.",
@@ -85,7 +86,8 @@
       ],
       "place": "provincia de San Martín",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la provincia de San Martín, las noches podrían ser hasta 3,3 grados más cálidas en invierno hacia 2050.",
@@ -108,9 +110,22 @@
       ],
       "place": "provincia de San Martín",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones para 2036–2065 bajo un escenario de emisiones altas; no describen lo que ocurrirá con certeza ni permiten saber la lluvia de un año concreto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las proyecciones de lluvia y temperatura para 2036-2065 con los datos de 1981-2010 en la provincia de San Martín, bajo emisiones altas.",
+    "quote": "La proyección a futuro contempla el periodo 2036-2065 (centrado al 2050) y los cambios han sido analizados en comparación con el periodo base de referencia 1981-2010."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los riesgos climáticos actuales y futuros en la provincia de San Martín para aplicar medidas frente al cambio climático.",
+      "quote": "Por lo tanto, se sugiere prestar atención y evaluar los riesgos actuales y futuros, considerando esta información para implementar medidas adecuadas de adaptación y mitigación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

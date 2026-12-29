@@ -87,7 +87,10 @@
       ],
       "place": "24 botaderos críticos del Perú",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, cerrar los botaderos críticos podría evitar gases equivalentes a entre 91 y 970 mil toneladas de dióxido de carbono en diez años.",
@@ -105,9 +108,19 @@
       ],
       "place": "24 botaderos críticos del Perú",
       "period": "2019–2028",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio calcula emisiones y reducciones posibles con un modelo, pero no comprueba reducciones logradas en botaderos ya cerrados. Tampoco permite saber qué estrategia se aplicará realmente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de residuos biodegradables en los botaderos más críticos del Perú y estimaron la reducción posible con distintas tecnologías de cierre.",
+    "quote": "Thereafter, the climate change mitigation potential of possible dumpsite closure strategies based on a selection of technologies, including economic feasibility, were estimated."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

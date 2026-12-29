@@ -69,9 +69,22 @@
       ],
       "place": "departamento de Amazonas",
       "period": "hacia 2050 y 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo estima áreas ambientalmente adecuadas, pero no demuestra que allí vivan todas las poblaciones ni que la especie se extinga. Las proyecciones dependen de los escenarios de emisiones y de los modelos climáticos usados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las zonas adecuadas para el colibrí en Amazonas a partir de 161 registros de presencia y ocho variables, y las proyectaron para 2050 y 2070.",
+    "quote": "We modeled its current and future environmental suitability in the department of Amazonas with MaxEnt, using 161 spatially thinned presence records and eight predictors (three bioclimatic variables, elevation, NDVI, vegetation cover, and distances to roads and population centers) selected through Pearson correlation and variance inflation factor analyses."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los bosques de montaña del sur de Amazonas que seguirían siendo adecuados para el colibrí.",
+      "quote": "These results indicate an in situ contraction rather than a range shift and highlight the need to protect the montane forests of southern Amazonas that remain suitable across climate models and scenarios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

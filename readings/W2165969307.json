@@ -76,7 +76,8 @@
       ],
       "place": null,
       "period": "hasta 2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En 2011, Perú tenía menos de diez estudios sobre el clima futuro de sus cuencas, lo que limitaba la planificación local.",
@@ -94,9 +95,27 @@
       ],
       "place": null,
       "period": "hasta 2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La nota reúne análisis y datos de otras fuentes, por lo que no permite atribuir por sí sola los cambios observados al cambio climático. Tampoco demuestra que las medidas propuestas reduzcan efectivamente los daños.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Fortalecer la preparación y la atención después de los desastres en el Perú.",
+      "quote": "En este sentido, es fundamental reforzar las capacidades en preparativos y en el manejo post desastre a la luz del nuevo marco normativo e institucional para la gestión del riesgo del país."
+    },
+    {
+      "text": "Elaborar un plan de inversiones para reducir el riesgo de desastres en los sectores y regiones del Perú.",
+      "quote": "Es necesario desarrollar un plan de inversiones multisectorial e inter territorial que disminuya el riesgo de desastres con actividades de prevención y mitigación, el cual a su vez priorice los sectores y regiones a intervenir."
+    },
+    {
+      "text": "Coordinar las iniciativas de vivienda, ambiente y agricultura en el Perú con reglas obligatorias para el uso del territorio.",
+      "quote": "Es necesario articular las iniciativas de sectores como vivienda, medio ambiente y agricultura con disposiciones de obligado cumplimiento y que cuenten con instrumentos técnicos suficientes para regular y orientar la planificación, la inversión y los patrones de asentamiento urbano y de producción agrícola."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -128,7 +128,8 @@
       ],
       "place": "Cutamalla",
       "period": "250–40 a. C.",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cutamalla, los agricultores dicen que hoy no hay agua suficiente para sembrar, una señal de que el clima sería más seco que antes.",
@@ -149,9 +150,32 @@
       ],
       "place": "Cutamalla",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite medir con precisión cuánto cambió la lluvia ni atribuir todo el abandono de las terrazas al clima. Los autores señalan que aún falta entender mejor la relación entre clima, uso de la tierra y asentamientos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las terrazas y el asentamiento de Cutamalla, en Ayacucho, con excavaciones, imágenes, muestras de suelo y fechas de ocupación.",
+    "quote": "Our approach consists of (1) a resource dependency theoretical framework and (2) the application of a variety of archaeological and geoscientific methods, including archaeological and geomorphological surveys, archaeological excavations, drone surveys, mapping based on satellite imagery and high-resolution digital elevation models (DEMs), geographic information system (GIS) applications, soil testing, phytolith analysis, radiocarbon dating, and calculations of food supply capacity and labor requirements."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo cambiaron el clima, el uso de la tierra y los asentamientos a lo largo del tiempo en Cutamalla y la región.",
+      "quote": "More interdisciplinary research is needed to obtain a reliable picture of climate-land use-settlement dynamics through time and space."
+    },
+    {
+      "text": "Obtener más fechas para precisar cuándo se construyeron, usaron y abandonaron las terrazas de Cutamalla.",
+      "quote": "To establish a more precise chronological framework for terrace construction, use, and abandonment in Cutamalla, further dating will be essential."
+    },
+    {
+      "text": "Combinar el análisis de restos de plantas y granos de almidón para verificar qué se cultivó en las terrazas de Cutamalla.",
+      "quote": "To verify the phytolith data, forthcoming studies should employ a combination of microfossils, encompassing phytoliths and starch grains, covering a wide range of economic taxa (Korstanje and Babot, 2007; Korstanje and Cuenya, 2010)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -70,7 +70,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante el momento más lluvioso y al final de la temporada, El Niño favorece sequías en los Andes del sur del Perú.",
@@ -90,7 +91,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La sequía llega rápido a la vegetación, y los pastizales de mayor altura son especialmente vulnerables en los Andes del sur del Perú.",
@@ -110,9 +112,22 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no permite saber cuánto disminuirán las lluvias ni qué localidades concretas serán afectadas. Tampoco establece cuánto tiempo exacto tardará la sequía en llegar a cada río o cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron cómo las variaciones del clima influyen en la circulación del aire y las sequías en Sudamérica.",
+    "quote": "In this study we explore the effects of large-scale climate variability on the dominant modes of atmospheric circulation over South America, and the subsequent influences on precipitation- and temperature-driven drought."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar las alertas tempranas de sequía al lugar y al momento en los Andes del sur del Perú.",
+      "quote": "We conclude that actionable early warning of drought in the southern Peruvian Andes must be localised in time and space to account for this complexity in drought driving mechanisms."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

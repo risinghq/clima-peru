@@ -52,7 +52,8 @@
       ],
       "place": "Perú",
       "period": "1962–2020",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En el Perú, más de la mitad de los glaciares están en pendientes propensas a avalanchas.",
@@ -73,7 +74,8 @@
       ],
       "place": "Perú",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima, catorce lagunas junto a glaciares podrían seguir creciendo y representar un peligro.",
@@ -97,9 +99,22 @@
       ],
       "place": "departamento de Lima",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El inventario usa imágenes de 2020 y no incluye lagunas menores de 5 000 metros cuadrados. La inclinación y la ubicación de las lagunas ayudan a identificar posibles peligros, pero no determinan por sí solas el riesgo para una población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inventariaron los glaciares y lagunas de las 20 cordilleras glaciares del Perú con imágenes de satélite de 2020.",
+    "quote": "El presente inventario fue elaborado en base a imágenes satelitales Sentinel 2A del año 2020, a una escala de interpretación de 1:25 000 y un área mínima cartografiable de 5000 m2."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar constantemente las nuevas lagunas que se forman en el Perú por la pérdida de superficie glaciar.",
+      "quote": "Este proceso, en algunos casos, origina la formación de nuevas lagunas, que deben ser constantemente monitoreadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

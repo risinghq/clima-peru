@@ -45,7 +45,10 @@
       ],
       "place": "recreo campestre Tío Yacu",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Tío Yacu, la carne de res fue el alimento que más contribuyó a la huella turística durante 2024.",
@@ -68,9 +71,28 @@
       ],
       "place": "recreo campestre Tío Yacu",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se excluyó a los turistas extranjeros y las encuestas dependieron de los recuerdos sobre las distancias recorridas. La muestra fue tomada en días de mayor afluencia y no recoge toda la variación estacional; además, los factores de emisión tienen una incertidumbre de 10 % a 15 %.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 351 visitantes y calcularon las emisiones de las actividades turísticas en Tío Yacu durante 2024.",
+    "quote": "Se aplicaron encuestas a 351 visitantes y se empleó el Greenhouse Gas Protocol Corporate Standard para identificar fuentes emisoras y cuantificar los niveles de CO₂ equivalente."
+  },
+  "recommendations": [
+    {
+      "text": "Adoptar energías limpias y promover alternativas de transporte sostenible en Tío Yacu.",
+      "quote": "Los resultados evidencian la necesidad de adoptar energías limpias, promover alternativas de movilidad sostenible y fortalecer la educación ambiental, acciones que permitirían mejorar el desempeño climático del destino y servir de referencia para otros centros turísticos rurales."
+    },
+    {
+      "text": "Registrar cada año las emisiones de Tío Yacu para dar seguimiento a su huella de carbono.",
+      "quote": "Este trabajo aporta una línea base metodológica replicable mediante el Protocolo GHG e identifica puntos críticos de intervención, recomendándose implementar un sistema de monitoreo anual y promover la incorporación al registro de la Huella de Carbono Perú para mejorar la competitividad del destino."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

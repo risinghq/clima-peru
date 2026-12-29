@@ -42,7 +42,10 @@
       ],
       "place": "Yurimaguas",
       "period": "9 de marzo de 2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Loreto, los suelos saturados hacían que hasta una lluvia débil pudiera elevar rápido los ríos.",
@@ -62,9 +65,17 @@
       ],
       "place": "Cuenca media y baja del Marañón y del Amazonas",
       "period": "Hasta el 9 de marzo de 2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones se basan en la información disponible al 9 de marzo de 2016 y podían cambiar con nuevas lluvias. El informe no permite afirmar que la inundación ocurriría exactamente con esa duración o intensidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los niveles de los ríos amazónicos y las lluvias registradas en estaciones de Loreto durante la creciente, y proyectaron los niveles hasta junio de 2016.",
+    "quote": "El presente informe está referido al análisis de tendencias del comportamiento de los ríos amazónicos durante la creciente y las proyecciones hasta el 31 de junio, asimismo brinda una descripción de los aportes de lluvias registradas en las estaciones climatológicas en la región Loreto."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,9 +41,24 @@
       ],
       "place": "aguajal sector Planchón, distrito Las Piedras",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio describe una sola parcela de una hectárea elegida por juicio, por lo que sus resultados no se pueden generalizar estadísticamente a todos los aguajales de Madre de Dios. Como los datos se recogieron en un solo momento, no permiten afirmar cómo cambió el bosque con el tiempo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron e identificaron plantas en una parcela de una hectárea del aguajal de Planchón y calcularon la biomasa y el carbono con ecuaciones.",
+    "quote": "Se empleó un diseño no experimental-transversal descriptivo, con el establecimiento de una parcela permanente de 1 ha (diseño RAINFOR), donde se midieron e identificaron todos los individuos con DAP ≥ 10 cm."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar y manejar de manera sostenible el aguajal de Planchón con medidas basadas en la evidencia científica generada.",
+      "quote": "Se concluye que, a pesar de la antropización, el aguajal mantiene una diversidad florística notable y servicios ecosistémicos cruciales, requiriendo urgentes medidas de conservación y manejo sostenible basadas en la evidencia científica generada."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

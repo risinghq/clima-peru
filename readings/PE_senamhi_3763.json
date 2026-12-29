@@ -48,7 +48,8 @@
       ],
       "place": "sierra norte y centro-sur de Puno",
       "period": "septiembre de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En septiembre y octubre, el caudal del río Coata y el nivel del lago Titicaca estuvieron muy por debajo de lo normal.",
@@ -71,9 +72,17 @@
       ],
       "place": "río Coata y lago Titicaca",
       "period": "septiembre-octubre de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El monitoreo hidrológico cubre principalmente cuencas con control hidrométrico, así que no describe todos los ríos. Las cifras de almacenamiento corresponden al 5 de octubre de 2023 y no muestran cómo evolucionaron después.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los días seguidos con poca lluvia en septiembre de 2023 con lo habitual entre 1991 y 2020 en la sierra peruana.",
+    "quote": "Las Figuras Nº05 A) y B) muestran un comparativo de los días secos consecutivos entre septiembre 2023 y su respectiva normal climática 1991- 2020, según esto, se han registrado condiciones inusuales en cuanto a la presencia de veranillos en la sierra norte y el centro-sur de Puno (Figura Nº06), principalmente, donde han sido más prolongados (de hasta 30 días) de lo esperado para la temporada (15-19 días)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

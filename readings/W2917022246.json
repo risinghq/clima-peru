@@ -50,7 +50,8 @@
       ],
       "place": "Oxapampa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Oxapampa, la mayor rentabilidad de la granadilla impulsó la tala de bosques y redujo los pastos, la leche y sus derivados.",
@@ -71,9 +72,17 @@
       ],
       "place": "Oxapampa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa los años de las cifras ni permite separar cuánto del cambio se debe al clima y cuánto al manejo agrario. Tampoco cuantifica la tala, la pérdida de pastos ni la caída de la producción ganadera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos anuales del clima y del cultivo en parcelas de Oxapampa, y encuestaron a agricultores y profesionales relacionados con la granadilla.",
+    "quote": "Para tal efecto, serecogió información de las variables climáticas del Servicio Nacional de Meteorología e Hidrología (SENAMHI) delPerú y de las variables relacionadas con el cultivo como: superficie cultivada y rendimiento del cultivo de granadillaen diferentes parcelas productivas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

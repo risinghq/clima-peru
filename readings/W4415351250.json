@@ -51,7 +51,10 @@
       ],
       "place": "cuenca del río Toro, Chanchamayo",
       "period": "2019–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Chanchamayo, las chacras con árboles guardan sobre el suelo casi cuatro veces más carbono por hectárea que los cultivos.",
@@ -74,7 +77,10 @@
       ],
       "place": "cuenca del río Toro, Chanchamayo",
       "period": "2019–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el bosque antiguo de Chanchamayo, los árboles grandes guardan tres cuartas partes del carbono que está sobre el suelo.",
@@ -97,9 +103,24 @@
       ],
       "place": "Pampa Hermosa National Sanctuary",
       "period": "2019–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las parcelas se midieron durante 2019 y 2020, por lo que el estudio no permite saber cuánto tarda en recuperarse el carbono después del cambio de uso. Las cifras son estimaciones y pueden variar porque se usaron ecuaciones generales y una densidad de madera promedio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el carbono sobre el suelo en 61 parcelas de cuatro usos de la tierra en Chanchamayo, con un inventario realizado entre 2019 y 2020.",
+    "quote": "We quantified carbon stocks from trees, crops, dead biomass, and herbaceous plants across 61 sample plots."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los bosques que quedan y restaurar las tierras degradadas con especies de árboles locales.",
+      "quote": "This involves not only protecting existing forest patch-es but also actively promoting sustainable land use practices and restoration efforts that consider lo-cal tree species."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -73,7 +73,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "marzo–abril de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los vientos del norte frente a Perú y Ecuador fueron la principal causa del calentamiento del mar durante el Niño costero de 2023.",
@@ -100,7 +101,8 @@
       ],
       "place": "costa del Perú",
       "period": "marzo–abril de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El Niño costero de 2023 en Perú pudo predecirse con un mes de anticipación, una ventana útil para proteger vidas y viviendas.",
@@ -126,9 +128,24 @@
       ],
       "place": "costa del Perú",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio analiza principalmente el caso de 2023 y no permite saber si estos eventos serán más frecuentes en el futuro. Los autores señalan que la conexión entre la oscilación atmosférica y la variación de los vientos frente a Perú requiere más investigación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron observaciones y usaron modelos del mar y la atmósfera para examinar el Niño costero de 2023 frente a Perú y Ecuador.",
+    "quote": "We have investigated the evolution and coupled mechanisms of the 2023 extreme coastal El Niño using observations and GCM experiments."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la relación entre las variaciones de los vientos frente a Perú y las perturbaciones atmosféricas que influyen en el Niño costero.",
+      "quote": "Further research is necessary to investigate the connection between the MJO and v10 variability off Peru, as both are important forcings of coastal El Niño."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

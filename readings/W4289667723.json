@@ -44,7 +44,10 @@
       ],
       "place": "Estación Experimental Agraria San Bernardo, Tambopata",
       "period": "2003–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En sistemas agroforestales de Madre de Dios, la castaña almacenó más carbono y destacó el pashaco en un sistema de cinco años.",
@@ -67,9 +70,19 @@
       ],
       "place": "Estación Experimental Agraria San Bernardo",
       "period": "2003–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio estima solo el carbono de la biomasa aérea; no mide el carbono bajo el suelo ni demuestra que los agricultores puedan vender bonos. El valor económico usa un precio de 2020 y no equivale necesariamente a un ingreso real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles y frutales de siete sistemas que combinan árboles y cultivos en la estación San Bernardo, Madre de Dios, y calcularon su carbono almacenado.",
+    "quote": "El diámetro de las especies frutales y forestales fue usado como insumo para las ecuaciones alométricas que nos permitió estimar la biomasa y el carbono almacenado en el componente arbóreo de los sistemas agroforestales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

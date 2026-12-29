@@ -58,9 +58,24 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto disponible presenta resultados conjuntos para tres países y no permite precisar cuánto aumentan las emisiones en el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de encuestas a hogares de Ghana, Perú y Filipinas para conocer sus patrones de consumo y las emisiones que generan.",
+    "quote": "This paper explores the consumption patterns of the emerging middle classes and their carbon intensity, using unique micro data from household surveys conducted in Ghana, Peru and the Philippines."
+  },
+  "recommendations": [
+    {
+      "text": "Apoyar con políticas el cambio hacia un consumo que genere menos emisiones de carbono.",
+      "quote": "Second, a positive spillover from existing easy-entry sustainable behaviours to a change in carbon-intensive consumption patterns needs policy support."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

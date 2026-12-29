@@ -68,7 +68,8 @@
       ],
       "place": "Amazonía peruana de tierras bajas",
       "period": "2000–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, las mayores diferencias en pérdida de bosque aparecieron en zonas con usos comerciales superpuestos.",
@@ -98,9 +99,26 @@
       ],
       "place": "Amazonía peruana de tierras bajas",
       "period": "2000–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis no demuestra por qué los traslapes reducen la deforestación: los autores plantean evitar conflictos o manejar varios usos, pero piden más investigación. No permite afirmar que todo traslape sea beneficioso, especialmente cuando genera conflictos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la pérdida de bosque en zonas con uno o dos usos asignados en la Amazonía peruana, con datos del Gobierno de 2000 a 2014.",
+    "quote": "Results are based on propensity score matched difference-in-differences methods using 1-ha resolution forest loss data for 2000–2014, along with Peruvian government land use allocation data."
+  },
+  "recommendations": [
+    {
+      "text": "Atender con rapidez los conflictos causados por usos superpuestos del suelo en la Amazonía peruana.",
+      "quote": "Of course, where overlapping allocation actively causes conflict, it should be addressed expeditiously."
+    },
+    {
+      "text": "Investigar cómo influye evitar conflictos en las decisiones sobre el uso del suelo.",
+      "quote": "While conflict avoidance provides a logical ex-planation for decreased deforestation in overlapping allocations, future research should further investigate land use decision-making in relation to conflict avoidance, e.g., by estimating transactions costs incurred by land users for having to deal with multiple legal claims on land."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

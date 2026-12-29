@@ -67,7 +67,10 @@
       ],
       "place": "nororiente peruano",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Lonya Grande, caficultores cuentan que las lluvias son impredecibles y los meses secos se han alargado.",
@@ -87,9 +90,34 @@
       ],
       "place": "Lonya Grande",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones hacia 2030 tienen alta incertidumbre y no consideran cómo las futuras acciones de adaptación podrían cambiar los resultados. Los relatos de los productores recogen sus percepciones y no permiten medir por sí solos los cambios en las lluvias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 84 productores, cooperativas y asociaciones en Lonya Grande, San Ignacio y Moyobamba.",
+    "quote": "En los distritos productivos de Lonya Grande, San Ignacio y Moyobamba, escogidos por su importancia productiva y por el nivel de impacto esper-ado a partir de los modelos, se llevaron a cabo entrev-istas a cooperativas y asociaciones y a 84 productores."
+  },
+  "recommendations": [
+    {
+      "text": "Iniciar proyectos piloto para cambiar de cultivo en las zonas bajas donde ya no se podrá producir café adecuadamente.",
+      "quote": "En las zonas bajas es necesario establecer procesos de reconversión para aquellos productores que no podrán mantener café en condiciones adecua-das, siendo este un grupo numeroso y de mayor vulnerabilidalidad, se reco-mienda establecer pilotos en los distritos identificados en el presente estudio."
+    },
+    {
+      "text": "Completar la zonificación y asignar derechos de uso para controlar la expansión del café.",
+      "quote": "Es necesario que las autoridades competentes completen los procesos de zo-nificación y asignen derechos de uso que permitan un mayor control de los escenarios de expansión mostrados."
+    },
+    {
+      "text": "Crear información sobre la expansión del café y los bosques cercanos para seguir la deforestación.",
+      "quote": "Es necesario establecer mecanismos de información que den cuenta de la trayectoria de estos procesos y la trazabilidad de la pro-ducción de café; generando estadísticas de los espacios geo-referenciados de las zonas de producción de café y los bosques cercanos."
+    },
+    {
+      "text": "Desarrollar políticas de adaptación que consideren los distintos impactos previstos en el café del norte.",
+      "quote": "Se establecen cuatro posibles grupos de impacto, y cuatro estrategias para ello, es necesario desarrollar po-líticas de adaptación que consideren este aspecto."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

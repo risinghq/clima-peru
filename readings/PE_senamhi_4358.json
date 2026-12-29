@@ -39,7 +39,10 @@
       ],
       "place": "valle Medio y Bajo Piura",
       "period": "1988",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Bajo Piura, el frío y la humedad podrían aumentar el picudo peruano del algodón.",
@@ -60,9 +63,26 @@
       ],
       "place": "valle Bajo Piura",
       "period": "mayo de 1989",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe describe condiciones y resultados de un valle específico; no permite atribuir todo el rendimiento al clima. Tampoco permite generalizar estos resultados a todo Piura o al país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de cultivos, temperaturas y agua en el valle Medio y Bajo Piura durante varios meses de 1988 y 1989.",
+    "quote": "Analiza aspectos agronómicos, como el estado fenológico de los cultivos, el área sembrada y cosechada; meteorológicos, como las temperaturas máximas y mínimas; e hídricos."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar el frijol Castilla como cultivo alternativo en el Bajo Piura.",
+      "quote": "Con estos remdimientos obtenidos y la observación de la adaptación de este cultivo en el Valle es recomendable considerarlo como un cultivo alternativo."
+    },
+    {
+      "text": "Sembrar juntos algodón y maíz choclo en el Bajo Piura.",
+      "quote": "Es recomendable la siembra de Cultivos Asoelados por que el exltivo Maíz - . Choclo es de eorte període vegetative y - genera buemas utilidades."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

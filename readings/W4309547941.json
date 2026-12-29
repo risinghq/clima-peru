@@ -69,7 +69,8 @@
       ],
       "place": "altos Andes de Perú y Bolivia",
       "period": "2050–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes de Perú y Bolivia, las áreas protegidas cubren una parte pequeña del espacio donde podría vivir la reina de los Andes.",
@@ -90,9 +91,22 @@
       ],
       "place": "áreas naturales protegidas de Perú y Bolivia",
       "period": "2050–2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras futuras son proyecciones de condiciones adecuadas, no una medición directa de cuántas plantas habrá. El estudio tampoco demuestra por sí solo que el cambio climático cause la desaparición de poblaciones concretas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo dónde podría vivir la reina de los Andes en Perú y Bolivia, con registros de la planta y datos del clima para el presente, 2050 y 2070.",
+    "quote": "We used ecological niche modeling in the context of multiple climate change scenarios to estimate the potential present and future (2050 and 2070) distribution of the species, analyzing the effects of habitat loss and the importance of natural protected areas across its range."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar con las comunidades locales planes de conservación que tengan en cuenta el cambio climático en los Andes.",
+      "quote": "De esta manera, es necesario diseñar planes y estrategias de conservación incluyendo los efectos de cambio climático, y articular con comunidades locales, que son actores clave en la conservación de especies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

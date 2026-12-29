@@ -56,7 +56,8 @@
       ],
       "place": "stock norte-centro de anchoveta",
       "period": "2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el mar peruano, la flota anchovetera llegó a pescar hasta 70 millas náuticas de la costa en agosto de 2014.",
@@ -81,7 +82,8 @@
       ],
       "place": "litoral norte-centro del Perú",
       "period": "abril–agosto de 2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte y centro del mar peruano, la anchoveta tuvo desde julio hasta diciembre 60% menos grasa corporal que su promedio histórico.",
@@ -110,9 +112,17 @@
       ],
       "place": "stock norte-centro de anchoveta",
       "period": "julio–diciembre de 2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo describe principalmente el stock norte-centro durante un evento de magnitud moderada y no permite extrapolar sus resultados a otros años o intensidades de El Niño. Tampoco demuestra por separado cuánto aportó cada causa a los cambios observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron la distribución y cantidad de anchoveta en el mar peruano mediante cruceros entre 2012 y 2014.",
+    "quote": "Figura 1. Distribución y biomasa de anchoveta registrada en Cruceros de Evaluación de Recursos Pelágicos durante 2012 – 2014."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

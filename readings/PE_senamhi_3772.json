@@ -50,7 +50,8 @@
       ],
       "place": "río Huallaga, tramo Tingo María",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tingo María, todas las crecidas extremas simuladas causarían inundaciones en la ciudad.",
@@ -74,9 +75,25 @@
       ],
       "place": "ciudad de Tingo María",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio simula escenarios de caudal y no estima daños concretos en viviendas, personas o infraestructura. Sus resultados corresponden al tramo analizado alrededor de Tingo María.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Actuar de inmediato y de forma coordinada ante una alerta roja por crecida en Tingo María.",
+      "quote": "El registro del caudal asociado a este nivel de alerta en las estaciones hidrométricas requiere la implementación de acciones inmediatas y coordinadas por parte de los responsables, con el fin de mitigar potenciales impactos adversos en la población."
+    },
+    {
+      "text": "Fortalecer el monitoreo, las alertas tempranas y la planificación urbana en Tingo María.",
+      "quote": "Este resultado pone de manifiesto la alta exposición al peligro por inundación de esta localidad, evidenciando la necesidad de fortalecer los sistemas de monitoreo, alerta temprana y la planificación urbana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

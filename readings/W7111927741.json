@@ -58,9 +58,24 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no da los valores proyectados para 2025 y 2030 ni muestra cómo cambiaría la decisión en un proyecto específico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon métodos y calcularon un valor para evaluar inversiones públicas en el Perú, con información nacional y criterios institucionales.",
+    "quote": "Tomando en cuenta la disponibilidad de información nacional y los puntos de vista institucionales, se seleccionó el costo social del carbono como la mejor metodología para realizar el cálculo del precio social del carbono en el Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Usar en el Perú un precio de 30 dólares de 2021 por tonelada de carbono para evaluar inversiones públicas.",
+      "quote": "Los resultados hacen recomendable utilizar un precio social del carbono de 30 dólares de 2021 por tonelada de carbono."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

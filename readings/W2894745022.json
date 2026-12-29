@@ -48,9 +48,28 @@
       ],
       "place": "Pahual, Paltarumi y Huayllacancha",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Solo se compararon diez variedades en tres localidades de Junín, por lo que no permite afirmar que toleren igual en otras zonas del Perú. Tampoco demuestra que estos rasgos se hereden, pues los autores recomiendan análisis molecular.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon diez variedades de papa nativa en tres localidades de Junín y evaluaron sus hojas, tallos y el daño causado por las heladas.",
+    "quote": "Se evaluaron caracteres morfológicos y severidad de helada."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los rasgos de las hojas y los tallos asociados con la tolerancia a las heladas al mejorar variedades de papa.",
+      "quote": "Se concluye que, las variedades tolerantes a heladas presentaron dos capas empalizadas del parénquima y mayor grosor con relieve áspero en hojas, mayor número de estomas y tallos con pigmentación morada; estos caracteres morfológicos considerar en la mejora genética de la papa."
+    },
+    {
+      "text": "Realizar análisis molecular para estimar cuánto se heredan los rasgos que ayudan a las papas a resistir las heladas.",
+      "quote": "Realizar análisis molecular a fin de estimar la heredabilidad de los caracteres de evasión a heladas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

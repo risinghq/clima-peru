@@ -44,7 +44,10 @@
       ],
       "place": "Ácora, Paucarcolla, Taraco y Ayaviri",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los hatos lecheros estudiados de Puno, casi ocho de cada diez emisiones vienen de la digestión de las vacas.",
@@ -67,9 +70,24 @@
       ],
       "place": "Región Puno",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo recogió información de 16 ganaderos de cuatro distritos, por lo que sus resultados no representan necesariamente a toda la región. Sus autores advierten que las huellas no deben compararse directamente con otros estudios porque usan límites y métodos distintos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de la producción de leche con datos de 16 ganaderos de Ácora, Paucarcolla, Taraco y Ayaviri, en Puno.",
+    "quote": "El trabajo de investigación exploratorio y descriptivo se llevó a cabo en el departamento de Puno con 16 ganaderos, pertenecientes a los distritos de Ácora, Paucarcolla, Taraco y Ayaviri."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la calidad de la alimentación de las vacas lecheras en Puno.",
+      "quote": "Se sugiere mejorar la calidad de la dieta, en consecuencia, la productividad del animal, siendo posible reducir la huella de carbono de leche y al mismo tiempo mejorar los ingresos económicos del ganadero."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

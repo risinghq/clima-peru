@@ -62,7 +62,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima, 58% de universitarios admite tener un conocimiento limitado del cambio climático.",
@@ -84,9 +85,26 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio mide percepciones de estudiantes de dos universidades de Lima, seleccionados a criterio del investigador; no permite generalizar a toda la población ni medir directamente la seguridad alimentaria de los hogares. Tampoco demuestra que el cambio climático haya causado la reducción de compras o de ingresos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 308 alumnos de una universidad pública y otra privada de Lima Metropolitana en 2023, después de talleres de sensibilización.",
+    "quote": "Se realizaron talleres de sensibilización previo a la aplicación de una encuesta, a una muestra de 308 alumnos, compuesta por alumnos de una universidad pública y en una privada de Lima Metropolitana al 2023."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar un plan de acción para fomentar la responsabilidad individual y colectiva de los alumnos y llegar a sus hogares.",
+      "quote": "Es necesario desarrollar un plan de acción para fomentar el sentido de responsabilidad individual y colectiva en los estudiantes con el efecto multiplicador en sus hogares."
+    },
+    {
+      "text": "Realizar talleres de sensibilización para que los estudiantes participen en debates y acciones sobre el cambio climático.",
+      "quote": "Realizar talleres de sensibilización para fomentar la participación de los estudiantes en discusiones, debates informados y acciones relacionadas con el cambio climático así estarán bien informados para involucrarse en y para abogar por políticas y prácticas que aborden la crisis climática."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

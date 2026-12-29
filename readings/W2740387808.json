@@ -51,7 +51,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1960–2002",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Jauja y Huayao aumentaron los días fríos durante la temporada de lluvias.",
@@ -71,7 +72,8 @@
       ],
       "place": "Jauja y Huayao",
       "period": "1960–2002",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cerro de Pasco bajaron las temperaturas máximas anuales mientras subieron las mínimas.",
@@ -90,9 +92,26 @@
       ],
       "place": "Cerro de Pasco",
       "period": "1960–2002",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las tendencias variaron entre estaciones, por lo que no se pueden extender por igual a toda la cuenca. Para contar los días fríos, el estudio usó un umbral de 5 °C, que no implica necesariamente que la temperatura haya bajado de cero.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales y diarios de temperatura de nueve estaciones de la cuenca del río Mantaro entre 1960 y 2002.",
+    "quote": "In this context, a linear trend analysis of observed temperature data (minimum and maximum) has been performed, using monthly and daily data for the1960-2002 period, provided by nine meteorological stations, with altitudes ranging from 3150 masl to 4413 masl."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar cómo la nubosidad, la humedad y la radiación solar pueden afectar las temperaturas de la cuenca del río Mantaro.",
+      "quote": "It is highly recommendable to continue with the assessments of other meteorological variables that can affect the thermal conditions in the river basin, such as cloudiness, humidity and sun radiation."
+    },
+    {
+      "text": "Analizar también las temperaturas medias de la cuenca del río Mantaro.",
+      "quote": "This analysis should also be extended to mean temperatures in the basin, to be able to compare them with results obtained by other investigators for the Andean region (Vuille, 2000.a, 2003)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

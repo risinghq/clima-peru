@@ -46,9 +46,22 @@
       ],
       "place": "Piura",
       "period": "1997–1998 y 2002",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo identifica asociaciones entre el viento y la lluvia, pero no demuestra que el viento sea la causa. Tampoco determina cuál de las ondas atmosféricas fue responsable.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los vientos en días lluviosos y secos de Piura, con datos de lluvia y caudal, entre diciembre de 1997 y abril de 1998 y entre marzo y abril de 2002.",
+    "quote": "Local and synoptic-scale wind data ˜ was composited according to averaged station rainfall data for the 1997–1998 period and instantaneous river discharge data, which served as a good proxy for rainfall, for the 2002 period."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la importancia de las ondas atmosféricas en las lluvias de Piura.",
+      "quote": "A care-ful and detailed study, perhaps decomposing the circulation fields onto the different wave modes, will be necessary to assess the relative importance of these waves in Piura."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

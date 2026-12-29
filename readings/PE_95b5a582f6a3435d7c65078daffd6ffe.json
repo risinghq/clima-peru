@@ -45,7 +45,8 @@
       ],
       "place": "valle del Mantaro",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el valle del Mantaro, los productores lecheros de uno de cada cuatro distritos saben poco sobre el cambio climático.",
@@ -68,9 +69,17 @@
       ],
       "place": "valle del Mantaro",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El índice combina encuestas con una revisión bibliográfica y clasifica distritos; no calcula pérdidas reales de leche. Tampoco prueba que el clima haya causado cada cambio percibido por los productores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la vulnerabilidad de los distritos ganaderos del valle del Mantaro con encuestas y una revisión de estudios.",
+    "quote": "En base a los datos de las encuestas y revisión bibliográfica se obtuvieron los índices de exposición al riesgo, sensibilidad y capacidad adaptativa para luego determinar el índice de vulnerabilidad, donde se observó que el 3.51 por ciento de los distritos presentan vulnerabilidad muy baja, 17.54 por ciento presentan vulnerabilidad baja, 31.58 por ciento presentan vulnerabilidad media, 19.30 por ciento presentan vulnerabilidad alta y el 28.07 por ciento presentan vulnerabilidad muy alta al cambio climático."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

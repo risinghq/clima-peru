@@ -51,7 +51,8 @@
       ],
       "place": "distritos de Chiclayo, Mocupe, San José y Pimentel",
       "period": "enero–mayo de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, algunas bacterias del agua estancada resistieron antibióticos comunes, lo que podría complicar el tratamiento de infecciones.",
@@ -72,9 +73,17 @@
       ],
       "place": "Lambayeque",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No se hicieron pruebas moleculares para confirmar los microorganismos ni sus genes de resistencia. Las aguas no se vigilaron durante varias semanas y no se pudieron estudiar más zonas afectadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras de agua estancada recogidas en cuatro distritos de Lambayeque durante El Niño costero.",
+    "quote": "We have collected randomly 4 ± 1 ml of samples of stagnant water from these districts during the afternoon, after the rain, with protection barriers."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,7 +57,8 @@
       ],
       "place": "región Huancavelica",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Al iniciar las lluvias, Huancavelica podría recibir hasta 12 % más lluvia, pero el cambio seguiría dentro de lo habitual.",
@@ -83,9 +84,22 @@
       ],
       "place": "región Huancavelica",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son una aproximación y no permiten afirmar valores exactos para cada localidad. El diagnóstico histórico de lluvias y extremos se basa en una sola estación, por lo que necesita más puntos de observación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con cuatro modelos los cambios de temperatura y lluvia en Huancavelica para 2016-2045, frente a 1971-2000.",
+    "quote": "Para el presente estudio se utilizaron 4 modelos climáticos globales del CMIP5 (Coupled Model Intercomparison Project Phase 5, Taylor et al, 2012), en dos experimentos: HISTORICAL, para el periodo histórico (1971 – 2000) y escenario RCP 8.5, para el periodo futuro (2016 – 2045), ver Tabla 08."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar la lluvia en otros puntos de observación de Huancavelica para conocer mejor sus cambios.",
+      "quote": "Es importante recalcar que conociendo la alta variabilidad de la precipitación se hace necesario realizar un análisis similar en otros puntos de observación en la región a fin de tener una evaluación más detallada."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

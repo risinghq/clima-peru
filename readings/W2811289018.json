@@ -51,7 +51,10 @@
       ],
       "place": "Campo Geotérmico de Calientes, Tacna",
       "period": "2015–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Una central geotérmica en Tacna habría reducido las emisiones del sistema eléctrico hasta casi 6 por ciento en 2015 y 2016.",
@@ -73,9 +76,24 @@
       ],
       "place": "Campo Geotérmico de Calientes, Tacna",
       "period": "2015–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados son simulaciones y no prueban que la central se haya construido ni que los ahorros se materialicen. La reducción de emisiones solo se calculó para 2015 y 2016.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el funcionamiento del sistema eléctrico nacional con y sin una central geotérmica de 100 megavatios en Tacna.",
+    "quote": "En tal sentido; se ha simulado el despacho económico del Sistema Eléctrico Interconectado Nacional – SEIN - con y sin la participación de una Central Geotérmica de 100 MW propuesta por el “Estudio de Pre-Factibilidad del Campo Geotérmico de Calientes, Tacna – Perú”, desarrollado por la firma West Japan Engineering Company."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar incentivos en el Perú para las tecnologías que aportan beneficios y ahorros al sistema eléctrico.",
+      "quote": "Por lo tanto, de acuerdo con el esquema local vigente y a la normativa, los beneficios y ahorros que una determinada tecnología ofrecen al sistema eléctrico en su conjunto no son objeto de un incentivo particular, aspecto que se considera debería ser materia de consideración, con el fin de lograr el efectivo aporte que la energía geotérmica está en condiciones de brindar al país."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

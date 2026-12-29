@@ -75,7 +75,8 @@
       ],
       "place": "quebrada Devil’s Creek",
       "period": "2021–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, los caudales máximos podrían ser casi seis veces el valor histórico hacia 2051–2080 en Devil’s Creek, Tacna.",
@@ -98,9 +99,17 @@
       ],
       "place": "quebrada Devil’s Creek",
       "period": "2051–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de modelos para dos escenarios de emisiones, no mediciones del futuro. El resultado se refiere a Devil’s Creek y no permite afirmar que ocurrirá igual en todo Tacna.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los caudales máximos de la quebrada Devil’s Creek, en Tacna, con datos de lluvia y temperatura de quince modelos y dos escenarios de emisiones.",
+    "quote": "The methodology used includes the bias correction and downscaling of meteorological variables using the quintiles mapping technique, hydrological modeling, the evaluation of two emission scenarios, and its effect on the maximum flows of the stream."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

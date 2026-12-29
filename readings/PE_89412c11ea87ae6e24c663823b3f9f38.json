@@ -42,7 +42,8 @@
       ],
       "place": null,
       "period": "1971–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre 2036 y 2065, la temperatura máxima subiría en promedio 1,4 °C en 88 localidades del Perú.",
@@ -60,9 +61,22 @@
       ],
       "place": null,
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden al verano austral y a un escenario de emisiones altas; no describen todas las estaciones ni todos los futuros posibles. La lluvia presenta alta variabilidad espacial, por lo que el promedio nacional no permite anticipar el cambio exacto en cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia y temperatura de 216 estaciones del Perú entre 1971 y 2010 para calcular tendencias y proyecciones locales.",
+    "quote": "Los datos locales corresponden a la precipitación y temperatura (1971-2010) de 216 estaciones convencionales distribuidas sobre Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar cuánto difieren las proyecciones climáticas futuras de cada modelo respecto al promedio de todos los modelos considerados.",
+      "quote": "Se recomienda para tal fin el tratamiento de la incertidumbre como evaluar cuantitativamente a través de la desviación estándar las proyecciones futuras del modelo x respecto al promedio de las proyecciones de todos los modelos considerados, diagrama de plumas, diagrama de cajas, multimodelo ensemble, establecimiento de ponderaciones al futuro en función a como se modela el clima histórico, entre otras técnicas, a fin de identificar la ruta más probable o de mayor confianza en las proyecciones futuras."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

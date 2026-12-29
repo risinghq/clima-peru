@@ -54,7 +54,8 @@
       ],
       "place": "distrito de Masisea, provincia de Coronel Portillo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Masisea, los productores relacionaron el aumento del calor con suelos secos, plagas y racimos que no engordan.",
@@ -72,7 +73,8 @@
       ],
       "place": "distrito de Masisea, provincia de Coronel Portillo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Masisea, un mayor rendimiento del plátano estuvo relacionado con las inundaciones y la materia orgánica que el río lleva a las orillas.",
@@ -90,9 +92,17 @@
       ],
       "place": "distrito de Masisea, provincia de Coronel Portillo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las pérdidas económicas se estimaron con porcentajes declarados por los productores y precios promedio, no con una contabilidad detallada de cada chacra. El estudio descriptivo no permite medir por separado cuánto causó cada variable climática.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 66 productores de plátano de Masisea y analizaron datos de temperatura, lluvia y vientos de 31 años.",
+    "quote": "A continuación, presentamos la variabilidad de algunos elementos meteorológicos con datos obtenidos de la estación meteorológica de la Universidad Nacional de Ucayali durante 31 años y también el evento climático de las inundaciones el cual es un dato obtenido del Ministerio de Agricultura, a través de ello se realizó el análisis para conocer el impacto en la producción y rendimiento del cultivo de plátano."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -73,7 +73,8 @@
       ],
       "place": "mar frente al Callao",
       "period": "febrero–abril de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En un experimento frente al Callao, el plancton redujo el dióxido de carbono tras la subida simulada de agua profunda.",
@@ -93,9 +94,17 @@
       ],
       "place": "mar frente al Callao",
       "period": "febrero–abril de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones se hicieron en una sola zona y durante 50 días, por lo que no describen todo el litoral ni otras épocas. El estudio no permite precisar cuánto influyó el Niño costero en las emisiones ni cuánto gas absorbió el plancton en los recipientes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los cambios del agua de mar en recipientes y en el mar frente al Callao durante 50 días, tras añadir agua profunda a los recipientes.",
+    "quote": "Here we report on the temporal dynamics of carbonate chemistry in the mesocosms and surrounding Pacific waters over a continuous period of 50 d with high-temporal-resolution observations (every second day)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

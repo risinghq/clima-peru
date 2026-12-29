@@ -39,7 +39,8 @@
       ],
       "place": "mar frente a la costa peruana",
       "period": "2080–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la bahía de Paracas, los vientos de invierno podrían aumentar aún más si las emisiones siguen altas.",
@@ -59,9 +60,22 @@
       ],
       "place": "bahía de Paracas",
       "period": "2080–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La proyección usa un escenario de emisiones altas y no permite asegurar que esos cambios ocurrirán. La tesis señala que otros modelos globales difieren en sus proyecciones de los vientos frente al Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon simulaciones de los vientos frente al Perú con datos de 31 modelos para 1989 a 2009 y 2080 a 2100.",
+    "quote": "The outputs from thirty one (31) CMIP5 models, for the historical runs from 1989 to 2009 and RCP8.5 scenario from 2080 to 2100, were assembled for the climate change study."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo los vientos futuros afectan la circulación del mar frente al Perú mediante dos simulaciones oceánicas.",
+      "quote": "More precisely we suggest to do two ocean sim-ulations: one forced by ocean boundary conditions from some reanalysis product (e.g. SODA; Carton and Giese (2008)) over the period 1994-2003 (same as our control atmo-spheric run) and by the WRF 7 km control run (1994-2003), and other forced by renalysis ocean boundary conditions plus ocean boundaries anomalies from CMIP5 multi model mean and by the WRF 7 km RCP8.5 simulation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

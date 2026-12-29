@@ -39,7 +39,8 @@
       ],
       "place": "valle del Colca",
       "period": "2008–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una agricultora del Colca cuenta que ahora debe regar la alfalfa con frecuencia para que no se seque.",
@@ -59,7 +60,10 @@
       ],
       "place": "valle del Colca",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Yanque, un agricultor cuenta que ahora termina la cosecha meses más tarde que antes.",
@@ -79,9 +83,22 @@
       ],
       "place": "Yanque",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los testimonios ofrecen una visión parcial de las experiencias del valle y no permiten saber cuán frecuentes son estos cambios en toda la población. Las entrevistas recogen recuerdos y percepciones, no mediciones continuas del clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 60 residentes del valle del Colca en junio y julio de 2019 sobre sus vidas y los cambios en el clima.",
+    "quote": "The data I principally draw on for this chapter is an archive of semi-structured interviews (n = 60), which I conducted in June and July of 2019, the height of that year’s dry season."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las condiciones políticas, históricas y económicas al analizar las experiencias locales del cambio climático.",
+      "quote": "However, as research that highlights local voices on climate change flourishes, it will also be essential for analyses that amplify those voices to foreground the political, historical, economic, and other structural conditions through which locally oriented climate insights are generated."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

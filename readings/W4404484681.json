@@ -47,9 +47,26 @@
       ],
       "place": "mina en Perú",
       "period": "2071–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones de lluvias extremas presentan alta incertidumbre. El resultado corresponde a una sola mina peruana, cuya ubicación precisa no se identifica en el texto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon proyecciones de lluvia con registros diarios de 17 años en una mina del Perú, 20 en una de Chile y 30 en una de Brasil.",
+    "quote": "In particular, the records of daily rainfall from the past 17 years at the Peruvian mine site, 20 years at the Chilean mine site and 30 years at the Brazilian mine site were used."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las condiciones climáticas futuras al planificar el cierre de una mina.",
+      "quote": "Along with other factors it is essential to consider future climate conditions that will affect the study area."
+    },
+    {
+      "text": "Elegir un período futuro que represente la etapa de cierre de la mina para evaluar las obras que permanecerán.",
+      "quote": "Also, the future period must be chosen to represent the closure stage of the operation and to evaluate the remaining infrastructure."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

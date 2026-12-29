@@ -46,9 +46,24 @@
       ],
       "place": "11 regiones homogéneas de precipitación del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los umbrales no representan bien los movimientos en masa de bajo impacto y su rendimiento bajó al validarlos con los eventos de 2020. Los autores señalan incertidumbres en la lluvia estimada, las cuencas analizadas y los registros de deslizamientos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon lluvias asociadas y no asociadas a deslizamientos en 11 regiones del Perú y probaron los resultados con eventos de 2020.",
+    "quote": "Los datos de eventos de ML se relacionaron con las lluvias desencadenantes y no desencadenantes de estos eventos, obteniéndose propiedades de los eventos de lluvia a partir de los cuales se determinaron umbrales de lluvia."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los datos diarios de lluvia y usar más registros de deslizamientos para afinar los umbrales en el Perú.",
+      "quote": "Futuros trabajos se deben de enfocar en tres perspectivas principales: i) mejorar la resolución espacio-temporal de la precipitación grillada; ii) la mejora de la discretización espacial de regiones donde se desarrollan la mayor cantidad de eventos de MM, esto es dependiente de la primera perspectiva de mejorar la resolución temporal-espacial de las lluvias; y iii) incluir más bases de datos de MM para mejorar la certidumbre de los umbrales y aminorar la sensibilidad de los mismos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

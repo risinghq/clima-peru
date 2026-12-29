@@ -40,7 +40,8 @@
       ],
       "place": "Amazonía sur",
       "period": "1981–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los escenarios futuros, las lluvias podrían empezar más tarde en la costa centro-sur, el suroeste andino y la Amazonía.",
@@ -63,7 +64,8 @@
       ],
       "place": null,
       "period": "futuro",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Bajo los escenarios futuros analizados, la temporada de lluvias podría durar menos en la Amazonía centro-norte.",
@@ -82,7 +84,8 @@
       ],
       "place": "Amazonía centro-norte",
       "period": "futuro",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Desde 2070, los cambios en la cantidad de lluvia podrían ser claros en la mayoría de regiones del Perú.",
@@ -102,9 +105,34 @@
       ],
       "place": null,
       "period": "desde 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados tienen un alcance principalmente nacional y regional, no local o de cuenca. Las proyecciones dependen de los escenarios y modelos analizados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros diarios de lluvia de estaciones del Perú entre 1981 y 2019 con proyecciones del clima futuro.",
+    "quote": "Para este propósito, se usó datos de precipitación diaria de estaciones distribuidas a nivel nacional del SENAMHI, así como datos de modelos climáticos del CMIP6."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar y prever el inicio, fin y duración de las lluvias en las investigaciones sobre el clima y el agua en el Perú.",
+      "quote": "Es importante en los estudios climáticos e hidrológicos incorporar la caracterización, análisis de la variabilidad y predicción del inicio, fin y duración de la estación lluviosa ya que son índices de gran importancia para sectores como la agricultura, energía y en la gestión de recursos hídricos."
+    },
+    {
+      "text": "Analizar los cambios futuros en las lluvias extremas en el Perú.",
+      "quote": "Además de las características temporales, es necesario también analizar los cambios futuros en los extremos de precipitación."
+    },
+    {
+      "text": "Investigar cómo influyen los patrones de circulación del aire en el inicio, fin y duración de las lluvias en el Perú.",
+      "quote": "El inicio, fin y duración de la estación lluviosa pueden ser sensibles a los cambios en la circulación atmosférica, por lo que se recomienda realizar investigaciones más enfocadas sobre el rol e influencia de patrones de circulación."
+    },
+    {
+      "text": "Usar otras técnicas para determinar el inicio y fin de las lluvias en localidades con más de una temporada lluviosa.",
+      "quote": "Para estudios a nivel más regional y/o local, se recomienda aplicar otras técnicas para la determinación de inicio y fin en aquellas localidades que cuenten con más de una estación lluviosa como puede ser un régimen bimodal o diferentes distribuciones probabilísticas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

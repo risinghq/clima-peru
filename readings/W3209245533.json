@@ -82,9 +82,26 @@
       ],
       "place": "franja costera peruana",
       "period": "1982–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no prueba que el debilitamiento del viento sea la causa de todos los episodios breves. Tampoco permite proyectar cómo cambiarán estos eventos en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de satélite sobre la temperatura de la superficie del mar frente a Perú y Chile entre 1982 y 2019, y agruparon las olas de calor según su duración.",
+    "quote": "To this end, satellite sea surface temperatures (SST) from 1982 to 2019 are used in the present work to characterized MHWs and their trend in the PCUS with a classification of events by range of duration."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los métodos regionales para detectar y pronosticar las olas de calor marinas en la costa peruana.",
+      "quote": "This MHW could not be anticipated with the classical EN detection methods because it was not associated with equatorial SST anomalies, yet it brought strong precipitations, catastrophic flooding and landslides, pointing out the need for more tailored regional detection and forecasting methods for MHWs."
+    },
+    {
+      "text": "Investigar si los cambios en el viento local causan cambios en las olas de calor marinas breves cerca de la costa de Perú y Chile.",
+      "quote": "A dedicated study examining the causal relationship between the trend of the local wind and the trend of short-lived coastal MHWs is beyond the scope of the present study but we hope it will be addressed in future work."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -62,9 +62,32 @@
       ],
       "place": "Campo Verde",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se compararon parcelas distintas en vez de seguir los mismos terrenos antes y después de la conversión. Los autores señalan que hace falta comprobar los resultados en otras regiones del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono de cuatro bosques intervenidos y seis plantaciones de palma de distintas edades en Ucayali. Calcularon el promedio de carbono durante 30 años de plantación.",
+    "quote": "Time-averaged carbon stocks over the 30-year oil palm rotation were computed from models developed upon the sampled chronosequence (1 to 28 years old)."
+  },
+  "recommendations": [
+    {
+      "text": "Orientar la expansión de la palma aceitera hacia terrenos degradados con poco carbono y conservar los bosques.",
+      "quote": "These results reinforce recommendations to redirect oil palm expansion toward low-carbon degraded lands, sparing disturbed and undisturbed forests."
+    },
+    {
+      "text": "Comprobar en otras regiones del Perú cómo crece la palma aceitera en plantaciones medianas y pequeñas.",
+      "quote": "This finding should be verified in other regions of the country to test whether our results may apply at a national scale."
+    },
+    {
+      "text": "Investigar en los trópicos las pérdidas de carbono al convertir bosques en plantaciones de palma, según el estado del bosque y el manejo de la plantación.",
+      "quote": "More generally, there is a need for more research across the tropics and within tropical regions on C losses associated with conversion of forest to oil palm plantation, considering forest status (undis-turbed, disturbed) and oil palm plantation man-agement (industrial, less intensive)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

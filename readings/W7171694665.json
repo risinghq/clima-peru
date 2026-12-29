@@ -69,7 +69,10 @@
       ],
       "place": "Chanchamayo",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Chanchamayo, un mayor rendimiento del café y el uso de compost se asociaron con menos cambios en el uso del bosque.",
@@ -92,9 +95,30 @@
       ],
       "place": "paisajes cafetaleros de Chanchamayo",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a productores de dos cooperativas y no se pueden generalizar a todo Chanchamayo ni a quienes no pertenecen a cooperativas. Las asociaciones no prueban causas y varios datos fueron declarados por los propios productores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 253 integrantes de cooperativas en Chanchamayo y realizaron entrevistas y talleres participativos.",
+    "quote": "A mixed-methods design combined surveys of 253 cooperative members with interviews and participatory workshops."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar la mejora de la productividad en las fincas con el manejo sostenible de los bosques secundarios y el apoyo técnico local.",
+      "quote": "These findings suggest that reducing forest conversion in the studied coffee landscapes requires policies that integrate productivity improvements within existing farms with sustainable purma management and locally differentiated technical support."
+    },
+    {
+      "text": "Crear incentivos para conservar los bosques, como pagos por servicios ambientales y financiamiento verde.",
+      "quote": "These results highlight the need to move beyond awareness-raising and theoretical environmental training toward policy instruments that create tan-gible incentives for conservation, including ecosystem service pay-ments and green financing mechanisms."
+    },
+    {
+      "text": "Investigar cómo cambian las condiciones de producción y organización y cuándo favorecen la conservación de los bosques.",
+      "quote": "Future research incorporating non-affiliated producers, longitudinal monitoring, and biophysical data should assess how these socio-ecological configurations evolve and under which conditions improvements in production, organization, and insti-tutional support effectively translate into forest conservation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

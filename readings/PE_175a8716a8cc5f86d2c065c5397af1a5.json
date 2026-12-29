@@ -45,7 +45,8 @@
       ],
       "place": "provincia de Padre Abad",
       "period": "2003–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si continúa la expansión, el cacao sumaría 720 hectáreas nuevas por año en Padre Abad hasta 2020.",
@@ -68,9 +69,34 @@
       ],
       "place": "región Ucayali",
       "period": "hacia 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La investigación fue descriptiva y no experimental. No permite atribuir toda la deforestación al cacao ni demostrar que la pérdida de bosque haya causado el aumento de temperatura local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 500 agricultores de cacao en tres distritos de Padre Abad y evaluaron bosques reemplazados por cacao entre 2010 y 2015.",
+    "quote": "La muestra considerada fueron los distritos y caseríos de la provincia de Padre Abad, el estudio constó en evaluar los bosques que fueron deforestados, para cambiarlos por sembríos de cacao los últimos 5 años (2010 – 2015)."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar un plan de siembra de cacao en la selva amazónica del Perú sin afectar los bosques existentes.",
+      "quote": "Desarrollar un plan de siembra de cacao los próximos 50 años en la selva amazónica del Perú, con la finalidad de ampliar las áreas de cultivos sin afectar a los bosques y purmas existentes."
+    },
+    {
+      "text": "Sensibilizar a los agricultores de cacao para que siembren en áreas ya deforestadas.",
+      "quote": "Sensibilizar a los agricultores cacaoteros a la siembra del cultivo de cacao en áreas ya deforestadas."
+    },
+    {
+      "text": "Sancionar desde el Estado a quienes incumplan las leyes ambientales y difundir las sanciones.",
+      "quote": "Que el Estado realice sanciones ejemplares a quienes incumplan las leyes ambientales."
+    },
+    {
+      "text": "Difundir los resultados entre las instituciones que participan en la siembra de cacao en el Perú y Ucayali.",
+      "quote": "Difundir este trabajo de investigación básicamente los resultados, en todas las instituciones involucradas en la siembra de cacao en el Perú y la región Ucayali, con la finalidad de generar conciencia ecológica y ambiental en el manejo y uso sostenible de nuestros bosques y purmas amazónicas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

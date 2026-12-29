@@ -121,7 +121,8 @@
       ],
       "place": "corredor del Marañón",
       "period": "2016–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el corredor del Marañón, las especies de árboles cambian gradualmente, con diferencias marcadas alrededor de 1265 mm de lluvia anual.",
@@ -146,9 +147,17 @@
       ],
       "place": "corredor del Marañón",
       "period": "2016–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no identifica qué otros factores controlan la diversidad amazónica después del umbral de lluvia. Tampoco permite predecir exactamente cómo cambiarán estos bosques en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la diversidad, las especies y su predominio con el clima y el suelo, usando datos de bosques del corredor del Marañón.",
+    "quote": "Methods We modelled species richness, community composition, and species dominance in response to climatic and edaphic factors using floristic data from the first National Forest Inventory in Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -49,9 +49,28 @@
       ],
       "place": "Villa El Salvador",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo corresponde a una sola empresa y únicamente al año 2014, por lo que no permite generalizar sus resultados a todas las madereras ni conocer una tendencia en el tiempo. Las reducciones y la neutralización fueron propuestas, no comprobadas en operación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de una empresa maderera de Villa El Salvador durante 2014, con datos validados y factores de emisión.",
+    "quote": "El presente trabajo se realizó para el periodo del 2014 en una empresa maderera ubicada en el distrito de Villa El Salvador, el cual se caracteriza por albergar una cantidad significativa de empresas dedicadas al rubro de la madera."
+  },
+  "recommendations": [
+    {
+      "text": "Corregir el factor de potencia e instalar condensadores en la empresa maderera de Villa El Salvador.",
+      "quote": "Se hizo énfasis en reducir el alcance 2 utilizando la corrección del factor de potencia y la instalación de condensadores, con esto se lograría reducir 18.37 tCO2eq."
+    },
+    {
+      "text": "Sembrar 3,65 ha de capirona para compensar la totalidad de las emisiones de la empresa maderera.",
+      "quote": "Para la neutralización total de la huella, se propuso realizar la siembra de 3.65 ha de Capirona."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

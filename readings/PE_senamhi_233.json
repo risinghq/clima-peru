@@ -85,7 +85,8 @@
       ],
       "place": null,
       "period": "1981–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La sequía de 1990 afectó a 19 departamentos del Perú, más que los demás episodios estudiados.",
@@ -130,7 +131,8 @@
       ],
       "place": null,
       "period": "1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La sequía de 1992 fue la más severa del periodo y alcanzó 16 departamentos del Perú.",
@@ -172,9 +174,17 @@
       ],
       "place": null,
       "period": "1992",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio mide sequías meteorológicas según el déficit de lluvias de enero a marzo, no todos sus impactos sociales, económicos o agrícolas. Además, excluye las zonas desérticas de los departamentos costeros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon promedios de lluvia con datos mensuales en 20 departamentos del Perú entre enero de 1981 y marzo de 2018.",
+    "quote": "En base al producto PPm y a la geometría de los departamentos en estudio se calcularon los promedios areales de precipitación para cada región y para cada mes desde enero de 1981 hasta marzo del 2018, obteniéndose una serie mensual para cada departamento."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -93,7 +93,10 @@
       ],
       "place": "bosques del flanco oriental de los Andes peruanos",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En suelos de bosques del Cusco, la liberación adicional de carbono tras añadir sustancias no siguió una tendencia clara con la altura.",
@@ -113,9 +116,24 @@
       ],
       "place": "gradiente de elevación del flanco oriental de los Andes peruanos",
       "period": "2012",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El experimento duró siete días y usó materiales añadidos como sustitutos de aportes vegetales; no permite calcular cuánto carbono perderán estos bosques en el futuro. La medición no separó por completo el carbono del suelo del proveniente de biomasa microbiana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Añadieron cuatro sustancias a suelos de diez sitios de bosques de los Andes peruanos y midieron el carbono liberado durante siete días.",
+    "quote": "Ten soils from the elevation gradient (Table 1) were incubated with four 13C labeled substrates for 7 days."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las distintas formas de fósforo en los suelos a diferentes alturas de los Andes peruanos y su papel en la liberación de carbono.",
+      "quote": "However, further information on the different forms of P in soils along this gradient is needed in order to more fully understand the interactions between these limiting macronutrients and their role in regulating priming effects."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

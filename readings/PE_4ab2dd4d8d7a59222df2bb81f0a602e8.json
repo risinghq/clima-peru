@@ -45,7 +45,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1970–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte de la cuenca del Mantaro, aumentó el número de periodos secos de largo plazo entre 1970 y 2010.",
@@ -67,7 +68,8 @@
       ],
       "place": "norte de la cuenca del río Mantaro",
       "period": "1970–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 2030 y 2070 podrían repetirse más las sequías de corto plazo en toda la cuenca del Mantaro, sobre todo al suroeste.",
@@ -91,7 +93,8 @@
       ],
       "place": "suroeste de la cuenca del río Mantaro",
       "period": "2030–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Mantaro podrían aumentar las sequías de largo plazo, aunque las extremas serían menos probables entre 2030 y 2070.",
@@ -115,9 +118,30 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "2030–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza sequías meteorológicas a partir de la lluvia, no sus efectos directos en cultivos, caudales o población. Las proyecciones dependen de los escenarios climáticos evaluados y no son predicciones únicas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon lluvias mensuales de 37 estaciones de la cuenca del Mantaro entre 1970 y 2010 con lluvias previstas para 2030 a 2070 según seis escenarios.",
+    "quote": "Para este fin, se utilizó información observada de precipitación mensual de 37 estaciones con un registro histórico de 1970-2010, así como los datos de precipitación proyectada en base a 6 escenarios de cambio climático (3 GCM x 2 RCP) para estaciones dentro de la CRM para el período 2030-2070."
+  },
+  "recommendations": [
+    {
+      "text": "Generar alertas sobre el peligro y la vulnerabilidad futura ante sequías en la cuenca del Mantaro y en el Perú.",
+      "quote": "Se recomienda generar a través de la investigación, alertas de peligro y vulnerabilidad futura de las sequías bajo escenarios de cambio climático para una mejor toma de decisión en el proceso de aprovechamiento, manejo, operación y control de los recursos hídricos en la CRM y a nivel nacional."
+    },
+    {
+      "text": "Investigar las sequías en otras cuencas altoandinas y zonas del Perú con mayor impacto social y económico.",
+      "quote": "Se recomienda extender la investigación de la caracterización de las sequías en otras cuencas alto-andinas, así como otras del territorio del país con mayor impacto socioeconómico, con la finalidad de conocer y entender la variabilidad espacio-temporal de las sequías bajo diferentes condiciones climáticas."
+    },
+    {
+      "text": "Investigar la relación entre los procesos del océano y la atmósfera y las sequías extremas en el Perú.",
+      "quote": "Se recomienda ampliar investigaciones sobre la relación entre los procesos océano-atmosféricos y sus efectos en los eventos extremos de sequía en el Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

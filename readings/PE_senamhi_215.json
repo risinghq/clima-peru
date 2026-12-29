@@ -57,7 +57,8 @@
       ],
       "place": "Recuay y Chiquián",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Recuay aumentaron los días muy lluviosos y extremadamente lluviosos, en una zona con riesgo potencial de inundaciones y huaicos.",
@@ -77,7 +78,8 @@
       ],
       "place": "Recuay",
       "period": "1965–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2030, Áncash podría calentarse hasta 1,8 °C con respecto al clima actual.",
@@ -97,7 +99,8 @@
       ],
       "place": "Región Ancash",
       "period": "2016–2045, centrado en 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2030, las lluvias anuales en el centro, norte y costa de Áncash podrían aumentar menos de 10 %, dentro de su variación habitual.",
@@ -121,9 +124,22 @@
       ],
       "place": "Región Ancash",
       "period": "2016–2045, centrado en 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son una primera aproximación: no se aplicaron técnicas de reducción de escala y los modelos representan de forma limitada el relieve local. La lluvia futura es más incierta que la temperatura, por lo que estos resultados no permiten estimar cambios precisos para cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de lluvia y temperatura de Áncash de 1965 a 2012 y calcularon posibles cambios para 2016 a 2045 frente a 1971 a 2000.",
+    "quote": "Para determinar la tendencia porcentual de la precipitación y la tendencia de la temperatura en °C/década en las escalas anual y estacional, y su nivel de significancia estadística asociada, en la Región Ancash, se han seleccionado estaciones con series largas, y relativamente completas, teniendo en cuenta la necesidad de detectar cambios del clima en períodos largos mayor a 30 años (1965 – 2012)."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar métodos de cálculo para obtener proyecciones del clima más detalladas a nivel local en Áncash.",
+      "quote": "En este estudio si bien se presenta la información de escenarios a escala espacial de ~50 Km, la recomendación útil es la combinación de técnicas de reducción de escala de tipo dinámica y estadística para llegar a resoluciones espaciales aún mayores que permitan identificar la señal de cambio climático a nivel local, debiéndose implementar en el plazo más próximo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

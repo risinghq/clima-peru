@@ -77,7 +77,8 @@
       ],
       "place": "Madre de Dios",
       "period": "2005–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Madre de Dios, las zonas cercanas a la carretera Interoceánica figuraron entre las más propensas a incendios en las estimaciones.",
@@ -97,9 +98,30 @@
       ],
       "place": "carretera Interoceánica entre Iñapari y Mazuko",
       "period": "2005–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "En 2020, el cálculo identificó más zonas propicias para incendios que las que registraron fuego, especialmente en Madre de Dios. El estudio no incluyó todos los factores que pueden impedir o iniciar un incendio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las zonas propensas a incendios en Madre de Dios, Acre y Pando con datos satelitales, climáticos y de uso del suelo para 2005, 2010, 2016 y 2020.",
+    "quote": "We used a maximum entropy (MaxEnt) model approach based on active fire data from satellites, climatic data, and land use and land cover mapping to spatially quantify the suitability of fire occurrence and its drivers."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer las políticas ambientales para combatir la deforestación y los incendios en la región estudiada.",
+      "quote": "The strengthening of environmental policies to combat deforestation and firefighting is necessary so that the increased risk of fires evidenced in this study will not be aggravated in the future."
+    },
+    {
+      "text": "Basar en la ciencia las nuevas estrategias de manejo del riesgo de incendios en Madre de Dios, Acre y Pando.",
+      "quote": "Therefore, the establishment of new fire risk management strategies should be based on science rather than political interests."
+    },
+    {
+      "text": "Incorporar los factores políticos en futuras investigaciones que calculen el riesgo de incendios.",
+      "quote": "Thus, to improve fire risk assessments and reduce the modeling uncertainties, we strongly suggest that future studies integrate political aspects as part of their set of predictive variables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

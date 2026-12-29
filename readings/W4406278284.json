@@ -79,9 +79,32 @@
       ],
       "place": "áreas naturales protegidas de la Amazonía peruana",
       "period": "2000–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis solo cubre los bosques amazónicos y no todas las áreas protegidas del Perú. El índice no basta por sí solo para explicar la efectividad: los autores piden complementarlo con diagnósticos detallados de cada área.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la pérdida de bosque en 41 áreas protegidas de la Amazonía peruana y sus alrededores con datos nacionales de 2000 a 2022.",
+    "quote": "An Effectiveness Index (EI) was constructed by adding five standardized parameters: (1) the percentage of deforested area (DA%) and (2) its annual rate of change (DAr) between 2000 and 2022 inside each NPA, (3) the difference in DAr between NPAs and their surrounding areas, (4) their corresponding ecoregions, and (5) the entire PAF."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas según los riesgos de cada área protegida de la Amazonía peruana, en especial donde la pérdida de bosque avanza rápido.",
+      "quote": "In general, NPAs have shown moderate effective in containing deforestation, and require risk-specific mitigation strategies, especially in NPAs with low DA% but high DAr."
+    },
+    {
+      "text": "Investigar cómo influyen la ubicación, la categoría de manejo y el entorno social y económico en la eficacia de las áreas protegidas del Perú.",
+      "quote": "It is necessary to explore how the specific characteristics of each NPA, such as its location, management category, and socioeconomic context, in­fluence its effectiveness (Figueroa and Sanchez-Cordero, ´ 2008)."
+    },
+    {
+      "text": "Investigar cómo afecta la presión sobre los alrededores a la eficacia de las áreas protegidas y si su existencia causa esa presión.",
+      "quote": "It would also be valuable to assess how pressure in surrounding areas affects the effectiveness of NPAs and whether this pressure is a consequence of their existence."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

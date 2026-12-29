@@ -65,7 +65,8 @@
       ],
       "place": "cuenca del río Tumilaca",
       "period": "1956–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tumilaca no se detectó una tendencia clara en las lluvias ni en el caudal mensual del río.",
@@ -86,9 +87,17 @@
       ],
       "place": "cuenca del río Tumilaca",
       "period": "1956–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra relaciones estadísticas, pero no demuestra que la temperatura o la lluvia causen por sí solas los cambios del caudal. Además, ambas variables explican solo 30,6 % de su variación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros mensuales de temperatura, lluvia y caudal en la cuenca Tumilaca, con datos de distintos períodos entre 1956 y 2024.",
+    "quote": "Se utilizó información cartográfica e hidrometeorológica a nivel mensual como temperatura media, precipitación mensual de las estaciones: Yacango, Ilabaya, Cairani y Pampa Umalzo, y también caudales medios de la estación hidrométrica Tumilaca."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

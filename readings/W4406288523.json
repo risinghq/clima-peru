@@ -43,7 +43,10 @@
       ],
       "place": "La Joya",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Ninguna planta solar de concentración en La Joya alcanzaría la meta de costo fijada para 2030, aun con las reducciones evaluadas.",
@@ -65,7 +68,10 @@
       ],
       "place": "La Joya",
       "period": "hacia 2030",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las plantas solares evaluadas en Arequipa, abaratar el almacenamiento de calor podría reducir el costo de generación hasta en 20%.",
@@ -87,9 +93,19 @@
       ],
       "place": "La Joya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son cálculos basados en simulaciones, datos climáticos y supuestos económicos; no prueban el desempeño de una planta construida. Tampoco demuestran por sí solos la rentabilidad real de una inversión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el costo de electricidad de cinco plantas solares en Arequipa, con distintas capacidades y entre 0 y 18 horas de almacenamiento de calor.",
+    "quote": "This study focuses on assessing the feasibility of five CSP plant configurations with different capacities (19.9 MWe,50 MWe, 100 MWe, 150 MWe, and 200 MWe) in Arequipa by calculating the LCOE with varying durations of thermal energy storage (TES) from 0 to 18 hours."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

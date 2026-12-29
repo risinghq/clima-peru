@@ -41,9 +41,22 @@
       ],
       "place": "Parque Nacional Huascarán",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto terreno perdieron los bofedales ni precisa los años analizados. La evidencia estadística sugiere una relación con la pérdida de hielo y la reducción del caudal, pero no establece por sí sola la causa de cada cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes de los bofedales del Parque Nacional Huascarán durante 23 años y recogieron relatos de usuarios locales.",
+    "quote": "A 23-year spatio-temporal remote sensing analysis of peatlands showed that the ecosystems are losing area through processes of fragmentation, attrition, and isolation."
+  },
+  "recommendations": [
+    {
+      "text": "Encargar el cuidado futuro de los bofedales a las comunidades locales, en colaboración con el parque nacional y organizaciones no gubernamentales.",
+      "quote": "Interconnections between social and biophysical processes in the PPD model suggest that future peatland stewardship responsibilities should be entrusted to local communities in close collaboration with the national park and non-governmental organizations who could provide technology transfer support."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

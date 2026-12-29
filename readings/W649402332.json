@@ -45,7 +45,8 @@
       ],
       "place": "Perú",
       "period": "2002–2008",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, las centrales de gas habrían usado 28 % menos combustible en 2008 con una tecnología más eficiente.",
@@ -63,9 +64,32 @@
       ],
       "place": "Perú",
       "period": "2008",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no midió directamente emisiones, calidad del aire ni efectos en la salud. Tampoco evaluó las consecuencias sociales y ambientales de desarrollar el sector del gas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el consumo de gas de las centrales eléctricas del Perú con el que habrían tenido con una tecnología más eficiente en 2008.",
+    "quote": "Had all natural gas power plants used combined‑cycle technology as of 2008, gas consumption would have been 28 percent lower, representing a potential savings of around 18 percent of the total natural gas consumed in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Calcular de forma conjunta la demanda de gas natural en el Perú, tomando en cuenta la electricidad y los demás sectores consumidores.",
+      "quote": "Domestic demand for natural gas should be calculated in a rigorous and integrated manner, taking into account the electricity sector as the main consumer, but also the demands by other consumers, including industrial and petrochemical sectors, aggregated residential and commercial consumers, and natural gas for transport."
+    },
+    {
+      "text": "Ajustar gradualmente los precios del gas natural en el Perú para favorecer tecnologías más eficientes y energías renovables.",
+      "quote": "To encourage the supply to the domestic market, further diversify the energy matrix, and enable the use of more efficient and renewable technologies, it is advisable to adjust natural gas prices, which could be done gradually to avoid reduce consumer concerns and potential economic impacts during the adjustment period."
+    },
+    {
+      "text": "Poner precio al gas extraído en el Perú según el valor que tendría en otros usos, aunque se extraiga junto con otros combustibles.",
+      "quote": "However, even when the profitability of a hydrocarbon project was due to the existence of high-priced liquids, the other products extracted from the field should not be treated as sub-products, but should be priced at their opportunity cost."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

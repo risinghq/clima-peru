@@ -49,7 +49,8 @@
       ],
       "place": "Pisco-San Andrés",
       "period": "1987",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las capturas por bote en Pisco cayeron 55 veces en los años noventa y dos mil frente a las décadas anteriores.",
@@ -73,7 +74,8 @@
       ],
       "place": "Pisco-San Andrés",
       "period": "1970–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pisco, las tortugas laúd examinadas en 1987 eran jóvenes: no se hallaron adultas entre ellas.",
@@ -97,9 +99,22 @@
       ],
       "place": "Pisco-San Andrés",
       "period": "1987",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con las medusas es una asociación y no demuestra que ellas causen la presencia o las capturas de tortugas. Los autores también advierten que falta información sobre los tamaños de tortugas en mar abierto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron capturas de tortuga laúd en San Andrés, Pisco, durante El Niño de 1987.",
+    "quote": "Se realizó seguimiento de capturas de tortuga laúd (Dermochelys coriacea) por la flota agallera tortuguera del puerto de San Andrés-Pisco (13°45’S, 76°13’W) en la costa centro sur del Perú, durante el fenómeno El Niño (EN) 1987."
+  },
+  "recommendations": [
+    {
+      "text": "Recoger más información sobre las tallas de las tortugas laúd en zonas oceánicas.",
+      "quote": "There is still a need for more information on size structure in oceanic areas to reduce the bias in the population structure data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

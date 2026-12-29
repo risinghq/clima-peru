@@ -54,9 +54,24 @@
       ],
       "place": "Lima",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto disponible no indica cuántas personas fueron entrevistadas ni permite saber si representan a todos los habitantes de Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a residentes, responsables de políticas y otras personas involucradas en Lima, y analizaron documentos de políticas nacionales y municipales.",
+    "quote": "Based on interviews with Lima residents, policymakers, and stakeholders as well as on a qualitative document analysis of national and city policies we identify and characterize the socio-psychological processes that are critical to understanding why individuals adopt (or not) different adaptive strategies."
+  },
+  "recommendations": [
+    {
+      "text": "Abordar las desigualdades sociales arraigadas en Lima para mejorar la capacidad de adaptación de las personas más vulnerables.",
+      "quote": "The discussion reflects on the need to address institutionalized social inequalities that permeate Lima’s daily urban life in order to enhance the adaptive capacity of the most vulnerable, and on the relationship between residents and authorities on the pathway to urban resilience."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

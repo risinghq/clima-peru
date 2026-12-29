@@ -56,7 +56,8 @@
       ],
       "place": "Andes peruanos",
       "period": "hacia 2070",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Para 2070, casi dos tercios de los bosques de montaña protegidos de los Andes peruanos podrían enfrentar un clima poco adecuado para sobrevivir.",
@@ -77,7 +78,8 @@
       ],
       "place": "áreas protegidas de los Andes peruanos",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Para 2070, casi todos los bosques de montaña de Cordillera Azul y El Sira, en Perú, podrían sufrir cambios graves por el clima.",
@@ -104,9 +106,34 @@
       ],
       "place": "Parque Nacional Cordillera Azul y Reserva Comunal El Sira",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las cifras son proyecciones de condiciones climáticas, no demuestran que el bosque vaya a desaparecer ni predicen el destino de cada especie. Se basan en un escenario de emisiones altas y no consideran que los bosques puedan adaptarse o desplazarse fuera de su distribución actual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con cinco modelos y datos de 17 modelos climáticos dónde el clima sería adecuado para los bosques de montaña de los Andes peruanos en 2070.",
+    "quote": "Consequently, based on the 5 classification models we fitted earlier and the climate data provided by the 17 GCMs, we generated 85 predictions of future montane forest distribution."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar el cambio climático en los planes de conservación y adaptación de las instituciones peruanas.",
+      "quote": "These results highlight the need for Peru’s conservation institutions to incorporate climate change considerations into prevailing conservation plans and adaptation strategies."
+    },
+    {
+      "text": "Prevenir la tala y el deterioro de los bosques de los Andes peruanos para ayudarlos a adaptarse al cambio climático.",
+      "quote": "To adjust to climate change, the adaptive capacity of forest ecosystems in the Peruvian Andes should be enhanced through restorative and preventive conservation measures such as improving forest functions and mitigating deforestation and forest degradation pressures."
+    },
+    {
+      "text": "Restaurar los bosques ya deteriorados de los Andes peruanos para mejorar su funcionamiento.",
+      "quote": "In the case of already disturbed and degraded forest ecosystems, a better strategy to counter the impacts from climatic stressors will be to strengthen ecosystem functioning through restoration and reclamation efforts [82]."
+    },
+    {
+      "text": "Investigar más las relaciones entre las personas, los bosques y el clima en los Andes peruanos.",
+      "quote": "More empirical research is, at the same time, needed to further our understanding of human-forest-climate interactions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

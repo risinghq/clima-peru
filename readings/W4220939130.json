@@ -90,7 +90,8 @@
       ],
       "place": "cuenca aportante de la represa Chaglla",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En la cuenca de Chaglla, los periodos de poco caudal podrían alargarse hasta 40 % en las próximas décadas.",
@@ -114,9 +115,22 @@
       ],
       "place": "cuenca aportante de la represa Chaglla",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de modelos para la cuenca de Chaglla, no mediciones de cambios ya ocurridos ni resultados aplicables a todas las represas del Perú. El estudio no demuestra cuánto mejorarían realmente los resultados de la hidroeléctrica con inversiones de conservación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los cambios en el agua y los sedimentos de la cuenca de Chaglla, usando datos de numerosos escenarios climáticos y observaciones meteorológicas regionales.",
+    "quote": "We use SWAT to model catchment response for a large ensemble of climate trajectories based on latest CMIP 6 data, downscaled using multiple state-of-the-art algorithms and high-resolution regional weather observations (Figure 1 A and B)."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener o restaurar la vegetación natural en las zonas de la cuenca de Chaglla con cambios coincidentes en agua y sedimentos.",
+      "quote": "Those areas could then be targeted for maintaining or restoring natural land cover to increase baseflow and decrease sediment."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

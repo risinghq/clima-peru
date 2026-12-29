@@ -93,7 +93,10 @@
       ],
       "place": "cafetal de Chirinos, San Ignacio",
       "period": "29 días",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Chirinos, un fertilizante con inhibidor alcanzó su mayor emisión de óxido nitroso a los 29 días de aplicarlo.",
@@ -116,9 +119,36 @@
       ],
       "place": "cafetal de Chirinos, San Ignacio",
       "period": "29 días",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El seguimiento duró solo un mes y no permite saber qué ocurre durante todo el ciclo productivo. Los autores tampoco midieron el rendimiento del café ni la eficiencia del uso del nitrógeno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el óxido nitroso y variables del suelo y del clima en cinco tratamientos de fertilización en un cafetal de Chirinos, durante 29 días.",
+    "quote": "N2O flux was measured on nine occasions at 0DAF (days after fertilization), 1DAF, 4DAF, 7DAF, 14DAF, 21DAF, 25DAF, 27DAF, and 29DAF."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar en cafetales húmedos los fertilizantes de nitrato y amonio cuando el suelo está muy húmedo.",
+      "quote": "Therefore, the use of nitrate- and ammonium-based fertilizers should be carefully evaluated or avoided under very humid conditions."
+    },
+    {
+      "text": "Dividir las dosis de fertilizante y evitar aplicarlas antes de lluvias fuertes en cafetales húmedos.",
+      "quote": "Split applications, avoidance of fertilization before heavy rainfall, and extended monitoring of urea and urea + NBPT over a complete production cycle are recommended."
+    },
+    {
+      "text": "Medir las emisiones de urea y urea con inhibidor durante un ciclo completo de producción de café.",
+      "quote": "Split applications, avoidance of fertilization before heavy rainfall, and extended monitoring of urea and urea + NBPT over a complete production cycle are recommended."
+    },
+    {
+      "text": "Evaluar cómo afecta el abono orgánico a la cosecha y al uso del nitrógeno antes de recomendarlo a gran escala.",
+      "quote": "Organic fertilization showed the lowest N₂O emissions and may represent a promising mitigation strategy, although its effects on yield and nitrogen-use efficiency should be assessed before recommending its large-scale adoption."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

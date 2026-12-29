@@ -92,9 +92,36 @@
       ],
       "place": "Juan Guerra, cuenca central del río Huallaga",
       "period": "octubre de 2023–febrero de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El ensayo se hizo en una sola estación, durante una campaña lluviosa, por lo que no permite asegurar los mismos resultados en la época seca ni en otras zonas. La huella asociada a la contaminación se estimó indirectamente y no se confirmó con mediciones de calidad del agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres formas de riego en parcelas de arroz de Juan Guerra, de octubre de 2023 a febrero de 2024.",
+    "quote": "The experiment consisted of three irrigation management treatments for rice cultivation: T1 (traditional flooding): maintaining a 0.15 m floodwater layer with replenishment every 4 days; T2 (optimized flooding): replenishment of the 0.15 m floodwater layers every 7 days; and T3 (intermittent rainfed irrigation): replenishment of the 0.15 m floodwater layers every 14 days."
+  },
+  "recommendations": [
+    {
+      "text": "Integrar medidas contra plagas y enfermedades en el arroz con riego menos frecuente.",
+      "quote": "This underscores the importance of integrating effective phytosanitary management strategies to mitigate potential risks and ensure stable yields."
+    },
+    {
+      "text": "Investigar a largo plazo cómo afecta el riego intermitente a la calidad del arroz y al suelo.",
+      "quote": "Long-term studies are recommended to evaluate the effects of intermittent irrigation strategies on grain quality and soil sustainability."
+    },
+    {
+      "text": "Investigar cómo manejar el calor excesivo en el cultivo de arroz en la región estudiada.",
+      "quote": "Considering the upward trend in precipitation and temperatures estimated under various climate change scenarios for this study region, future research should focus primarily on heat stress management in rice."
+    },
+    {
+      "text": "Evaluar cómo afectan las prácticas de riego a las emisiones de gases que calientan el planeta en el cultivo de arroz.",
+      "quote": "Future research should also assess the impact of irrigation practices on greenhouse gas emissions associated with rice cultivation, aiming to reduce its environmental footprint and contribute to climate change mitigation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

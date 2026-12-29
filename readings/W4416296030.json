@@ -52,7 +52,8 @@
       ],
       "place": null,
       "period": "2008–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, ampliar el riego se asoció con más estrés hídrico: cada 1 % adicional coincidió con 3,79 % más presión.",
@@ -71,9 +72,30 @@
       ],
       "place": null,
       "period": "2008–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Al ser un estudio no experimental basado en fuentes secundarias, no demuestra que un factor cause por sí solo el estrés hídrico. Sus autores piden cautela al inferir por la asimetría y curtosis de los residuos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos sobre el agua, el ambiente, el riego, la población y la economía del Perú entre 2008 y 2022.",
+    "quote": "El presente estudio analiza el impacto del cambio climático, la degradación ambiental, la infraestructura de riego, el crecimiento económico y el crecimiento poblacional sobre el estrés hídrico en el Perú durante el período 2008-2022."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar la expansión del riego en el Perú para evitar que agrave la escasez de agua.",
+      "quote": "A pesar de la importancia de la infraestructura de riego para el desarrollo agrícola, su expansión requiere una evaluación crítica desde un enfoque sostenible, a fin de evitar que contribuya al agravamiento de la escasez hídrica."
+    },
+    {
+      "text": "Reforestar y reducir las emisiones contaminantes en el Perú para aliviar la presión sobre el agua.",
+      "quote": "El cambio climático y el deterioro ambiental contribuyen significativamente al estrés hídrico, enfatizando la urgente necesidad de establecer políticas que mitiguen sus efectos, como la reforestación y la reducción de emisiones contaminantes."
+    },
+    {
+      "text": "Evaluar qué tan eficaces son las políticas públicas para aliviar la presión sobre el agua en zonas vulnerables.",
+      "quote": "En investigaciones futuras, sería pertinente profundizar en el análisis de políticas públicas específicas y evaluar su efectividad para mitigar el estrés hídrico en contextos especialmente vulnerables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

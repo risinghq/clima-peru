@@ -102,7 +102,10 @@
       ],
       "place": "comunidades awajún del distrito de Imaza",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Imaza, Pakuy y Uyunsa mostraron más conciencia del clima que Shushui y Shushunga, donde el cacao depende de la lluvia.",
@@ -123,7 +126,8 @@
       ],
       "place": "comunidades awajún del distrito de Imaza",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En las chacras awajún de Imaza, los árboles de sombra y el manejo de restos se asociaron con mayor resistencia del cacao al clima.",
@@ -144,9 +148,36 @@
       ],
       "place": "comunidades awajún del distrito de Imaza",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que el riego, los árboles de sombra o el manejo de residuos causen por sí solos una mayor productividad o resistencia. Sus resultados corresponden a seis comunidades y combinan mediciones de campo con percepciones de los productores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 120 productores de cacao de seis comunidades awajún de Imaza y realizaron observaciones de campo y talleres participativos.",
+    "quote": "A total of 120 cocoa producers from six Awajún communities (Pakuy, Shushug, Shushui, Shushunga, Uyunsa, and Yangunga) were surveyed using structured questionnaires, field observation, and participatory workshops."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar apoyo técnico para las comunidades indígenas que adapte el riego y otras técnicas a su cultura y entorno.",
+      "quote": "It is necessary to promote decentralized technical assistance programs that adapt modern agrotechnological innovations such as precision irrigation, soil fertility monitoring, and digital traceability to the cultural and ecological contexts of native communities."
+    },
+    {
+      "text": "Diseñar políticas para Imaza que combinen el apoyo técnico con los saberes tradicionales y la participación awajún.",
+      "quote": "Therefore, it is recommended to design differentiated, intercultural public policies that integrate adaptive technical assistance with the valorization of traditional knowledge, promote the active participation of Awajún communities in the cocoa value chain, and strengthen territorial governance toward sustainable rural development."
+    },
+    {
+      "text": "Integrar el manejo del agua y la educación sobre el clima en los programas de producción de cacao en territorios indígenas.",
+      "quote": "These findings highlight the importance of integrating water management and climate education in sustainable cocoa production programs for Indigenous territories (see Table 7)."
+    },
+    {
+      "text": "Reforzar la capacitación sobre el uso de restos, los abonos orgánicos y el manejo de sombra en las chacras awajún.",
+      "quote": "These results highlight the importance of strengthening training in waste valorization, organic fertilization, and shade management to enhance the agroecological sustainability of Awajún cocoa production systems (see Table 9)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

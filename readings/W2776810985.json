@@ -47,7 +47,8 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 1998, la pesca peruana se adaptó rápidamente a una caída prevista de anchoveta y las autoridades estaban más preparadas.",
@@ -67,9 +68,28 @@
       ],
       "place": "costa peruana",
       "period": "1982 y 1998",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Es una revisión que reúne resultados de otros trabajos y no estima por separado cuánto de cada cambio se debe a El Niño. Tampoco permite predecir cuándo ocurrirá el próximo evento fuerte.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información sobre los efectos de El Niño en la pesca, los arrecifes de coral y los manglares.",
+    "quote": "Further, we have provided case studies on the impacts on 1) 昀椀sheries and ocean upwelling, 2) coral reefs, and 3) mangrove ecosystems."
+  },
+  "recommendations": [
+    {
+      "text": "Responder rápidamente con medidas de pesca y protección de hábitats adaptadas a la nueva situación.",
+      "quote": "A rapid response by the authorities in terms of 昀椀shing and habitat conservation, adapting to the needs of the new situation, is essential to recover the populations."
+    },
+    {
+      "text": "Investigar los efectos de El Niño en los arrecifes de coral del Atlántico y los manglares.",
+      "quote": "These environmental e昀昀ects and scenarios associated with El Niño should be studied further in some of the neglected tropical ecosystems, such as the Atlantic coral reefs and mangroves."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

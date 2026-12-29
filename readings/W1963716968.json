@@ -129,7 +129,8 @@
       ],
       "place": "cueva Palestina, Nueva Cajamarca",
       "period": "920–1100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 1325 y 1820, el monzón se fortaleció en la Amazonía alta de San Martín y alcanzó su máximo entre 1400 y 1593.",
@@ -149,9 +150,26 @@
       ],
       "place": "cueva Palestina, Nueva Cajamarca",
       "period": "1325–1820",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La señal de las estalagmitas refleja principalmente la fuerza del monzón y no permite calcular directamente cuánta lluvia cayó. Las fechas de estos periodos varían entre registros y pueden tener incertidumbres cronológicas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la señal química de estalagmitas de la cueva Palestina, en San Martín, para reconstruir los cambios del monzón durante los últimos 1 600 años.",
+    "quote": "The δ18O record is interpreted as a proxy for South American Summer Monsoon (SASM) intensity and allows the reconstruction of its variability during the last 1600 years."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con mayor atención los cambios del monzón de varias décadas, tanto en tiempos recientes como en el pasado.",
+      "quote": "Nevertheless, a stronger focus on studying multidecadal vari-ability of the SASM during both recent and past periods seems warranted in order to enhance our understanding of this unique monsoon system and to better prepare society for future changes associated with anthropogenic climate change."
+    },
+    {
+      "text": "Comparar señales del clima de distintos lugares y usar diferentes fuentes de información para entender los cambios pasados del monzón.",
+      "quote": "This work also reveals that replicating regional climate signals from different sites, and using different proxies is absolutely essential for a comprehensive understanding of past changes in SASM activity."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

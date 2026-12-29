@@ -59,9 +59,22 @@
       ],
       "place": "región Junín",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que la lluvia cause por sí sola la presencia de la especie. Tampoco confirma que el mono use los corredores potenciales ni proyecta cómo cambiarán con el calentamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron 53 sitios en Junín, Cerro de Pasco, Ayacucho y Cusco, y calcularon dónde podría vivir la especie con registros y datos ambientales.",
+    "quote": "Here, we present novel data from surveys at 53 sites in the regions of Junín, Cerro de Pasco, Ayacucho, and Cusco."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la distribución del mono y el intercambio genético entre poblaciones en las zonas intermedias.",
+      "quote": "Further surveys and characterization of the distribution in intermediate areas, combined with studies on gene flow through these areas, are still needed to protect this species."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

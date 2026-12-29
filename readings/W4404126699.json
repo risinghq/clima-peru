@@ -44,9 +44,28 @@
       ],
       "place": "Sector norte del Parque Nacional de Cutervo",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo no incluye todos los depósitos de carbono: faltan raíces, biomasa arbustiva, necromasa y otros componentes del suelo. Tampoco permite conocer la dinámica del carbono en los demás ecosistemas del parque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la vegetación pequeña, las hojas caídas y el suelo, e inventariaron las especies forestales en una parcela del bosque húmedo del Parque Nacional de Cutervo.",
+    "quote": "A través de esta metodología se evaluó la biomasa de tallos leñosos < 5 cm de DAP (diámetro a la altura del pecho), hojarasca y suelo a 30 cm de profundidad, y se hizo un inventario de las especies forestales ≥ 5 cm de DAP en toda la unidad de muestreo (Avellaneda, 2022)."
+  },
+  "recommendations": [
+    {
+      "text": "Formular políticas con sustento científico y asignar presupuesto para reducir las amenazas humanas en los distritos de Cutervo.",
+      "quote": "Los gobiernos locales de los distritos de San Andrés de Cutervo, Santo Tomás, Pimpingos, Santa Cruz de Cutervo, Callayuc y Santo Domingo de la Capilla, en la provincia de Cutervo, deben formular políticas basadas en evidencias científicas, y la asignación sostenible de presupuesto orientadas a mitigar las amenazas de incendios de origen antropogénico, aprovechamiento forestal maderable insostenible, pérdida de cobertura boscosa, actividades pecuarias y existencia de caminos de herradura."
+    },
+    {
+      "text": "Investigar cuánto carbono hay en otros ecosistemas del Parque Nacional de Cutervo, incluidas sus raíces y suelos.",
+      "quote": "A la academia: el estudio del rol de los bosques húmedos frente al cambio climático requiere también del estudio en contenidos de carbono en otros ecosistemas del PNC, que abarcan compartimientos como raíces, hojarasca, biomasa aérea arbustiva, necromasa y suelo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

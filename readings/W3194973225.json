@@ -62,7 +62,8 @@
       ],
       "place": "Chaglla, Canchán y Carpish",
       "period": "2002–2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cajamarca, Huánuco y La Libertad, el control del tizón podría encarecerse 23 % con un clima más cálido y húmedo.",
@@ -87,9 +88,22 @@
       ],
       "place": "Departamentos de Cajamarca, Huánuco y La Libertad",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La proyección depende de un solo escenario climático y de un cultivo susceptible. No permite afirmar cuánto perderán los agricultores ni qué ocurrirá fuera de los tres departamentos estudiados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con datos diarios del clima mapas de riesgo y gasto en fungicidas en Cajamarca, Huánuco y La Libertad, para 2002 a 2006 y un clima futuro.",
+    "quote": "Se utilizó el modelo agroclimático GEOSIMCAST para generar mapas de riesgo con el número de aplicaciones necesarias de fungicidas para controlar la enfermedad en un cultivar susceptible, planteando escenarios actuales basados en superficies climáticas a nivel diario generadas en el interpolador ANUSPLIN, con una resolución espacial de 1 km, para las campañas agrícolas 2002 al 2006 y considerando un escenario climático según la variación del modelo CCCMA (SRESA2_2040-2069)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la relación entre el tizón tardío y los fenómenos climáticos extremos o El Niño y La Niña en la región andina.",
+      "quote": "Se requiere enfatizar en estudios sobre las relaciones entre la presencia de la enfermedad y eventos climáticos extremos o la presencia de fenómenos ENOS en la región andina."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

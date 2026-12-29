@@ -42,7 +42,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, las zonas alrededor de áreas protegidas pierden menos bosque, pero sus familias tienen menores ingresos y gastos.",
@@ -60,9 +63,17 @@
       ],
       "place": "Zonas de amortiguamiento de la Amazonía peruana",
       "period": "2001–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que las áreas protegidas reduzcan la deforestación de inmediato. Tampoco cuantifica cuánto disminuyen los ingresos y gastos de los hogares en las zonas de amortiguamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos sobre deforestación y hogares ubicados dentro y fuera de áreas protegidas en la Amazonía peruana, entre 2001 y 2023.",
+    "quote": "Para ello, se utiliza el método de Regresión Discontinua geográfica y Diferencias en Diferencias escalonadas y se emplean datos espaciales sobre deforestación y hogares georreferenciados para el periodo 2001-2023."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

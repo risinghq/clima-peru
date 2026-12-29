@@ -40,7 +40,8 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Una comunidad de pastores de los Andes peruanos crea humedales y traslada su ganado ante las amenazas al agua.",
@@ -59,9 +60,19 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto disponible describe una sola comunidad y no precisa su ubicación. No permite saber si estas respuestas funcionan igual en otras comunidades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron cómo una comunidad indígena de pastores del Perú percibió y afrontó amenazas al agua, mediante un trabajo etnográfico.",
+    "quote": "Using an ethnographic approach, this study examines how a Peruvian indigenous pastoralist community perceived and responded to climate-change induced water threats with the goal of understanding the mechanisms that enable such responses."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

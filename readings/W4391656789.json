@@ -44,7 +44,10 @@
       ],
       "place": "Lima Centro Sur",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En restaurantes de Lima Centro Sur, el ceviche de pescado tuvo la menor huella ambiental de los platos comparados.",
@@ -68,9 +71,19 @@
       ],
       "place": "Lima Centro Sur",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados corresponden a platos seleccionados de restaurantes de Lima Centro Sur. No permiten afirmar que las mismas huellas se presenten en todos los restaurantes del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estimaron las emisiones de gases que calientan el planeta de los platos más ofrecidos en restaurantes de Lima Centro Sur, incluido un plato vegetariano y otro con pescado.",
+    "quote": "El objetivo general del presente trabajo fue estimar la huella ambiental de los platos más ofrecidos en menús de restaurantes de la zona Centro Sur de la ciudad de Lima incluyendo un plato ovolactovegetariano y otro pescatariano."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

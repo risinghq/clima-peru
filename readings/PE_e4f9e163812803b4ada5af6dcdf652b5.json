@@ -79,7 +79,8 @@
       ],
       "place": null,
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La superficie más favorable para la quina podría subir de 8,08 % a 11,98 % del Perú hacia 2070, según un modelo.",
@@ -101,9 +102,17 @@
       ],
       "place": "Perú",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no incluyen la fragmentación del hábitat, el cambio de uso del suelo ni las especies invasoras. Los autores advierten que los resultados pueden cambiar si cambian los modelos climáticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la distribución actual y futura de la quina en Perú a partir de datos de clima, suelo y relieve.",
+    "quote": "Here, we modeled the present and future spatial distribution of the genus Cinchona using bioclimatic, edaphic and topographic variables using the maximum entropy algorithm (MaxEnt)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

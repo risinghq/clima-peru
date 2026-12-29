@@ -89,7 +89,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1994–2011",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En una zona de los Andes del Perú, El Niño y La Niña se asocian con cambios en cómo baja la temperatura con la altura.",
@@ -108,9 +109,22 @@
       ],
       "place": "Andes peruanos del sur",
       "period": "1994–2011",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre 115 estaciones y el periodo 1994–2011; no permite afirmar que estos cambios sean iguales en todos los Andes ni fuera de ese periodo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo baja la temperatura con la altura en los Andes del Perú y Ecuador, con datos de 115 estaciones meteorológicas entre 1994 y 2011.",
+    "quote": "Maximum and minimum air temperatures were employed from 115 quality checked weather stations, for the period 1994–2011."
+  },
+  "recommendations": [
+    {
+      "text": "Obtener valores precisos de la caída de la temperatura con la altura, adaptados a la región estudiada.",
+      "quote": "In conclusion, this work goes deeper into the need to obtain precise LRs adapted to the study region, and shows that the use of standard LR values can cause significant failures in modelling air temperature in regions of complex terrain, such as the Andes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

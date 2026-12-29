@@ -65,9 +65,36 @@
       ],
       "place": "Perú",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación de 2020 usa datos de una base disponible solo hasta 2013 y supone que la intensidad de las emisiones no cambió desde entonces. Los factores de emisión empleados pueden no reflejar las condiciones de cada región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de la pesca mundial entre 2015 y 2020 con datos de producción, consumo y comercio de productos del mar.",
+    "quote": "This study analyzes the spatial distribution and temporal trends of global seafood production, consumption, and related carbon emissions from 2015 to 2020, using the Eora26 and Food and Agriculture Biomass Input-Output (FABIO) multi-regional input-output databases."
+  },
+  "recommendations": [
+    {
+      "text": "Promover alimentos alternativos sostenibles para animales y mejorar la eficiencia de producción de harina y aceite de pescado.",
+      "quote": "Tailored policies are needed to address both production and consumption, such as promoting sustainable feed alternatives, enhancing production efficiency, and introducing demand-side measures like carbon labeling."
+    },
+    {
+      "text": "Priorizar el cuidado y la recuperación de los ecosistemas en las políticas de pesca mundial.",
+      "quote": "Therefore, future policy must prioritize ecosystem-based management and invest in restoration efforts rather than expanding wild harvests."
+    },
+    {
+      "text": "Incluir las emisiones asociadas al consumo en las políticas para reducir las emisiones del comercio de productos del mar.",
+      "quote": "Policy making must therefore evolve to include consumption-based metrics, which better capture environmental responsibility across the full supply chain and help incentivize the transition to low-carbon trade pathways."
+    },
+    {
+      "text": "Dar apoyo financiero, tecnológico y de formación a los países en desarrollo por parte de los países desarrollados.",
+      "quote": "Developed countries, while managing their own development and mitigation obligations, must also fulfill treaty commitments by offering sustained support through finance, technology, and capacity building."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

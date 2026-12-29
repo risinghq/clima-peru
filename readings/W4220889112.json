@@ -93,7 +93,8 @@
       ],
       "place": "Condorcerro, cuenca del río Santa",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Condorcerro, el agua disponible en promedio durante el año podría aumentar, aunque podría disminuir en la época seca.",
@@ -115,9 +116,22 @@
       ],
       "place": "Condorcerro, cuenca del río Santa",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones tienen un margen amplio de incertidumbre y dependen de escenarios futuros de clima y demanda de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la oferta y la demanda de agua en la cuenca del río Santa bajo distintos escenarios futuros hasta 2050.",
+    "quote": "We developed an integrated model that analyzes different trajectories of water availability including hydro-climatic (water supply) and socio-economic (water demand) variables with consistent multi-descriptor future scenarios until 2050."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la gestión del agua y la infraestructura en la cuenca del río Santa para reducir el riesgo de escasez en época seca.",
+      "quote": "Our results elucidate the need for improvements in water management and infrastructure to counteract diminishing dry-season water availability and to reduce future risks of water scarcity."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

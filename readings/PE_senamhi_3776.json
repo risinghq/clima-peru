@@ -42,7 +42,8 @@
       ],
       "place": "quebrada Sahuanay",
       "period": "periodos de retorno de 2–1000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Sahuanay, el flujo de barro podría extenderse por más de la mitad del área evaluada en el escenario más extremo.",
@@ -64,7 +65,8 @@
       ],
       "place": "quebrada Sahuanay",
       "period": "periodos de retorno de 2–1000 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Sahuanay, el flujo de barro podría bajar a casi 10 metros por segundo durante la lluvia más extrema evaluada.",
@@ -87,9 +89,30 @@
       ],
       "place": "quebrada Sahuanay",
       "period": "periodos de retorno de 2–1000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo simula escenarios con un modelo; no observa un flujo extremo real ni permite saber cuándo ocurrirá. Sus resultados dependen de los supuestos sobre la lluvia, el suelo y el terreno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo se moverían el agua y los sedimentos en Sahuanay, usando datos de lluvia, geología y elevación del terreno.",
+    "quote": "Para ello, se utilizó el modelo FLO-2D, datos hidrometeorológicos, geológicos y un modelo digital de elevación (DEM)."
+  },
+  "recommendations": [
+    {
+      "text": "Dar mantenimiento periódico al canal Sahuanay y construir defensas en sus orillas después de las lluvias.",
+      "quote": "Es importante el mantenimiento periódico del canal Sahuanay y construir defensas ribereñas, como gaviones, una vez finalice la temporada de lluvias, teniendo en cuenta el material y la cantera adecuada para su construcción."
+    },
+    {
+      "text": "Ampliar las canalizaciones de Sahuanay, reconstruir puentes más altos y amplios y retirar las casas del cauce.",
+      "quote": "Además, se deben ampliar las canalizaciones de la quebrada y reconstruir puentes más altos y amplios para prevenir daños por objetos arrastrados de gran tamaño, así como retirar las casas ubicadas en el cauce de la quebrada."
+    },
+    {
+      "text": "Estabilizar a largo plazo la cuenca alta de Sahuanay para reducir los sedimentos que llegan al cauce.",
+      "quote": "A largo plazo, se deben tomar medidas para estabilizar la cuenca alta de la quebrada Sahuanay, disminuyendo así la cantidad de sedimentos que llegan a su cauce."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

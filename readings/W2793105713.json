@@ -47,7 +47,8 @@
       ],
       "place": "Loreto y Ucayali",
       "period": "2030–2040",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Para 2030, casi cuatro de cada diez niños en Perú podrían estar expuestos en el embarazo a temperaturas muy variables.",
@@ -66,9 +67,30 @@
       ],
       "place": "Perú",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones suponen que la distribución geográfica y estacional de los nacimientos seguirá como en 2010. El estudio no identifica todavía los mecanismos concretos por los que el calor afecta la salud infantil.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de temperatura con medidas de salud de niños nacidos en Perú entre 1986 y 2010 y usaron proyecciones de temperatura para 2020 a 2040.",
+    "quote": "We bring together information about historical and forecasted (future) temperatures and information about health outcomes observed at birth and before age 5 from Peruvian children born between 1986 and 2010."
+  },
+  "recommendations": [
+    {
+      "text": "Poner a disposición del público los datos sobre vulnerabilidad al cambio climático que reúnen los gobiernos y las instituciones públicas.",
+      "quote": "Considering the potential benefits of generating geographically disaggregated information on vulnerability to climate change, it is important that governments and public institutions responsible for gathering such information include policies aimed at making these data available for public use."
+    },
+    {
+      "text": "Investigar cómo afecta el cambio climático a la salud, en especial entre las poblaciones más vulnerables.",
+      "quote": "Needless to say, more studies are required in order to understand the potential mechanisms through which climate change affects human health, especially among the most vulnerable populations."
+    },
+    {
+      "text": "Tomar en cuenta las distintas dimensiones de la salud al diseñar políticas frente al cambio climático.",
+      "quote": "Thus, public policies aimed at attenuating the impacts of climate change need to take in consideration the different dimensions through which it may impact human health."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

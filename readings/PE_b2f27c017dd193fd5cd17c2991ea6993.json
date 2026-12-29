@@ -46,9 +46,19 @@
       ],
       "place": "valle de Tumbes",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La encuesta mide la disposición declarada, no la compra efectiva de un seguro. No permite saber qué cobertura o precio aceptarían los agricultores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a agricultores de arroz y banano convencional y orgánico del valle de Tumbes mediante un cuestionario.",
+    "quote": "La principal técnica utilizada fue la encuesta, el cuestionario ha sido aplicado a los agricultores de los tres cultivos importantes del valle Tumbes que son el arroz, banano convencional y banano orgánico."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

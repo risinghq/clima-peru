@@ -44,7 +44,8 @@
       ],
       "place": "distritos de Macusani y Pomata",
       "period": "2019–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Macusani y Pomata, ocho de cada diez criadores dicen que el cambio climático daña mucho la crianza de alpacas.",
@@ -68,7 +69,8 @@
       ],
       "place": "distritos de Macusani y Pomata",
       "period": "2019–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, la estrategia regional frente al cambio climático había avanzado alrededor de una cuarta parte.",
@@ -91,9 +93,36 @@
       ],
       "place": "departamento de Puno y distrito de Macusani",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El trabajo solo estudió familias de Macusani y Pomata, por lo que sus resultados no representan automáticamente a todos los criadores de Puno. Varias conclusiones sobre los daños se basan en percepciones y entrevistas, no en mediciones directas de mortalidad o producción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron y observaron a familias criadoras de alpacas de Macusani y Pomata, en Puno, durante 2019 y 2020.",
+    "quote": "Para ello hicimos uso del método de enfoque mixto, y de técnicas de la entrevista, informantes clave, experiencias de vida, y observación, y se obtuvo de resultados: Más del 83% de los productores se encuentran en alto grado de vulnerabilidad, el 100% perciben el cambio climático real, más del 80% consideran al cambio climático bastante perjudicial, el 65% implementan precarias acciones de adaptación, y el avance de la implementación de la ERCC se encuentra en un 25%."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar capacidades de adaptación y reducir las carencias de las poblaciones vulnerables de Puno.",
+      "quote": "- Al Gobernador de la región de Puno, dar cumplimiento con celeridad al Art. 7, incisos 7.6, 7.9 de la Ley marco sobre el cambio climático, que dispone entre otros, desarrollar capacidades de adaptación y reducir de forma prioritaria las carencias de las poblaciones vulnerables."
+    },
+    {
+      "text": "Implementar, seguir y evaluar de forma permanente la estrategia de adaptación al cambio climático de Puno.",
+      "quote": "- Dar cumplimiento a la ordenanza N° 011-13 del Consejo Regional de fecha 13 de julio del 2013, que encarga la implementación, monitoreo y evaluación permanente de la Estrategia Regional de adaptación al Cambio Climático, a la Gerencia de Recursos Naturales y Gestión del Medio Ambiente"
+    },
+    {
+      "text": "Diseñar y aplicar políticas públicas sobre cambio climático en el distrito de Macusani.",
+      "quote": "- Al gobierno local del distrito de Macusani, dar cumplimiento a los Arts. 4, 5, inciso 5.2., y Art. 6 inciso 6.4. de la Ley MCC, que dispone que los gobiernos locales son autoridades competentes en materia de cambio climático, como tal son responsables de diseñar, implementar, monitorear, evaluar, rediseñar las políticas públicas en materia de cambio climático en el ámbito de sus jurisdicciones."
+    },
+    {
+      "text": "Investigar qué zonas y grupos de personas son vulnerables al cambio climático.",
+      "quote": "- A las universidades, institutos de investigación y a la Escuela Profesional de Antropología, dar cumplimiento al Art. 19 inciso 19.2 de la Ley MCC, que dispone que las universidades públicas, privadas, centros de educación e investigación, promuevan y realicen investigación científica, desarrollo tecnológico, con el objeto de identificar zonas y sectores sociales vulnerables para la mitigación y adaptación al cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

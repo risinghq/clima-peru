@@ -44,7 +44,8 @@
       ],
       "place": "Prusia y Tsachopen, provincia de Oxapampa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pozuzo y Oxapampa, la sequía se alargó y las lluvias se hicieron más intensas.",
@@ -67,7 +68,8 @@
       ],
       "place": "Pozuzo y Oxapampa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre 2000 y 2015, Prusia y Tsachopen hicieron poco o nada para adaptarse, aunque reconocían los cambios del clima.",
@@ -87,9 +89,24 @@
       ],
       "place": "Prusia y Tsachopen, provincia de Oxapampa",
       "period": "2000–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio solo analiza dos comunidades de la provincia de Oxapampa, por lo que sus resultados no se pueden generalizar a toda la selva del Perú. Tampoco demuestra que cada cambio local sea causado únicamente por el cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos del clima y entrevistas a pobladores mayores de 15 años y autoridades de Prusia y Tsachopen.",
+    "quote": "El primero consistió en la obtención de los datos climatológicos de las áreas de estudios y el segundo en la aplicación de entrevistas semiestructuradas a los pobladores mayores de 15 años y a las autoridades de ambas poblaciones."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los saberes tradicionales sobre el medio ambiente en comunidades originarias e introducidas.",
+      "quote": "Quedando como pendiente en futuras investigaciones la recuperación de saberes tradicionales sobretodo dirigido a los aspectos medio ambientales en comunidades originarias e introducidas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

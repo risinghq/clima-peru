@@ -50,9 +50,19 @@
       ],
       "place": "Centro de Investigación y Capacitación Río Los Amigos",
       "period": "2007",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La valorización no incluye el carbono bajo tierra ni el dióxido de carbono capturado cada año. El monto depende de un precio de referencia y no demuestra que ese ingreso se obtenga efectivamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles, arbustos, hierbas y materia vegetal muerta en las formaciones vegetales de la estación biológica Río Los Amigos, en Madre de Dios.",
+    "quote": "En cada formación vegetal se realizó el muestreo de: (i) biomasa arbórea, en parcelas de 4x25 m; (ii) biomasa arbustiva y herbácea, en cuadrantes de 1x1 m, dentro de las parcelas de 4x25 m; y (iii) biomasa muerta (necromasa), incluyendo hojarasca y árboles caídos o de pie muertos, en subcuadrantes de 0.5x0.5 m dentro del cuadrante de 1x1 m."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

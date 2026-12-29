@@ -43,7 +43,8 @@
       ],
       "place": "provincias de Jaén y San Ignacio",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Jaén y San Ignacio, el suelo es el principal freno para el café, por encima del clima.",
@@ -67,7 +68,8 @@
       ],
       "place": "provincias de Jaén y San Ignacio",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En El Limón, Jaén, llovieron en promedio 367 milímetros al año, una cantidad insuficiente para el café.",
@@ -90,9 +92,17 @@
       ],
       "place": "El Limón, provincia de Jaén",
       "period": "1990–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La zonificación indica aptitud potencial, pero no permite asegurar el rendimiento real ni la rentabilidad del café. Usa promedios históricos y no estima cómo cambiarán estas condiciones en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios de temperatura y lluvia de estaciones situadas dentro y alrededor de Jaén y San Ignacio entre 1990 y 2019.",
+    "quote": "Se utilizaron datos diarios de temperatura del aire (máxima y mínima) y precipitación de las estaciones meteorológicas del SENAMHI situados dentro y alrededor de las provincias de Jaén y San Ignacio."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,7 +54,8 @@
       ],
       "place": "Universidad Católica Santo Toribio de Mogrovejo, Chiclayo",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chiclayo, estudiantes de Enfermería mencionaron acciones para cuidar el clima; el estudio señala que falta llevarlas más a la práctica.",
@@ -71,7 +72,11 @@
       ],
       "place": null,
       "period": "2022",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     },
     {
       "message": "En una universidad de Chiclayo, los estudiantes pidieron que el cambio climático entre al plan de Enfermería para prevenir daños en la comunidad.",
@@ -91,9 +96,27 @@
       ],
       "place": "Universidad Católica Santo Toribio de Mogrovejo, Chiclayo",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Solo participaron 15 estudiantes mujeres de un ciclo y una universidad, elegidas por conveniencia; sus opiniones no representan a toda la Enfermería del Perú. El estudio recoge percepciones y no mide enfermedades ni comprueba que el cambio climático las cause.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Incorporar el cambio climático en la formación de Enfermería para atender sus efectos en la salud.",
+      "quote": "Ante ello, es de suma importancia in-cluir este contenido en la formación de los futuros profesionales de enfermería, como ya lo están haciendo otras carreras de ciencias de la salud."
+    },
+    {
+      "text": "Fomentar en las universidades actividades como la reforestación para reducir el cambio climático.",
+      "quote": "Por tal motivo, se sugiere a las universidades fomentar actividades para revertir y miti-gar el CC, puesto que ello favorecerá el desarrollo de actitudes ambientales creando entornos sostenibles, hospitales verdes, reforestación u otras."
+    },
+    {
+      "text": "Incorporar a la vida diaria el ahorro de agua y electricidad, la siembra de plantas y el uso de bicicletas.",
+      "quote": "Los estudiantes identifican ciertas enfermedades relacionadas con el cambio climático principalmente las metaxénicas; además expresan acciones para revertir dichas consecuencias, sin embargo, es necesario implementarlas en su vida cotidiana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

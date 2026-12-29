@@ -62,9 +62,22 @@
       ],
       "place": null,
       "period": "2013–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis no incluyó otros factores que podrían influir tanto en la temperatura como en la extensión del bosque. Tampoco explicó los cambios de temperatura dentro de cada departamento a lo largo del tiempo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos anuales de temperatura, superficie de bosque y emisiones por pérdida de árboles en quince departamentos del Perú entre 2013 y 2021.",
+    "quote": "The present study analyzed the relationship between the average annual temperature and the area of Amazonian forest in the departments of Peru during the period 2013-2021, using a panel data model with random effects."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar en futuras investigaciones los cambios de uso del suelo y los patrones de lluvia y evaporación en los departamentos del Perú.",
+      "quote": "In future research, the incorporation of additional variables, such as changes in land use and precipitation and evapotranspiration patterns, is explicit in order to achieve a more comprehensive understanding of the impacts of variations in the area of Amazonian forest on the climate of the Departments of Peru."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -50,9 +50,24 @@
       ],
       "place": "carretera Oyón-Ambo",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El caso corresponde a una sola carretera y no permite afirmar que los mismos daños ocurran en todas las vías andinas. Tampoco demuestra por sí solo que las medidas de adaptación propuestas reduzcan los daños.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la construcción de la carretera Oyón-Ambo, en Pasco, durante las lluvias extremas vinculadas a El Niño de 2019.",
+    "quote": "This research provides an in-depth analysis of the challenges faced during the construction of the Oyon-Ambo highway in Peru, particularly during the extreme rainfall events associated with the 2019 El Niño phenomenon."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar los planes de ingeniería vial según los daños en zonas expuestas a fenómenos como El Niño.",
+      "quote": "Emphasizing the importance of adaptive risk management in road construction, especially in regions susceptible to natural phenomena like El Niño, the paper underscores the need for responsive reengineering approaches based on specific damage types."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

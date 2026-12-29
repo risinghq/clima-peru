@@ -45,7 +45,8 @@
       ],
       "place": "cuenca del río Puyango-Tumbes",
       "period": "1985–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 1985 y 2015, el caudal bajó en las estaciones de Pindo, Puyango y El Tigre.",
@@ -69,7 +70,8 @@
       ],
       "place": "cuenca del río Puyango-Tumbes",
       "period": "1985–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si el calentamiento sigue alto y se mantiene el uso de suelo de 2015, aumentaría el sedimento en los ríos de Puyango-Tumbes.",
@@ -90,9 +92,17 @@
       ],
       "place": "cuenca del río Puyango-Tumbes",
       "period": "2035–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son escenarios modelados, no mediciones del futuro. La comparación histórica no permite separar por sí sola cuánto corresponde al clima y cuánto al cambio de uso del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo los usos del suelo de 1985, 1995, 2005 y 2015 afectaron el agua de la cuenca Puyango-Tumbes entre 1981 y 2015.",
+    "quote": "El propósito de este estudio fue simular el impacto de diferentes escenarios de cambio de uso y cobertura de la tierra (LULC: 1985, 1995, 2005 y 2015) en el balance hídrico, a través del modelo SWAT, en la cuenca del río Puyango–Tumbes en un período de 35 años (1981–2015)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

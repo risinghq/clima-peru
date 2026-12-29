@@ -69,7 +69,10 @@
       ],
       "place": "represa de Weetacocha, Pamparomás",
       "period": "octubre de 2024–noviembre de 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Pamparomás, la represa podría dar agua para unas 10 hectáreas más de pastos en un año promedio.",
@@ -93,7 +96,8 @@
       ],
       "place": "represa de Weetacocha, Pamparomás",
       "period": "año promedio",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Áncash, rehabilitar Weetacocha costó por agua almacenada cerca de 60 % menos que el promedio de las represas nuevas comparadas.",
@@ -117,9 +121,30 @@
       ],
       "place": "represa de Weetacocha, Áncash",
       "period": "2021–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los efectos de la infiltración y de la recarga de agua bajo la represa aún requieren mediciones más largas, de más de cinco años. La comparación de costos se basa en una muestra limitada de 24 proyectos nuevos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el nivel de agua en la represa de Weetacocha, en Áncash, entre octubre de 2024 y junio de 2025.",
+    "quote": "The monitoring of water levels in the dam after its restoration showed that the expected storage was achieved during the period October 2024–June 2025 (Figure 4)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar redes de seguimiento a largo plazo para medir los efectos de la represa de Weetacocha en el agua.",
+      "quote": "To this end, long‐term mon­itoring networks should be implemented, as the impacts on the hydrological cycle are usually expressed in timescales of more than 5 years of intervention, depending on local hydro­geo­logical characteristics."
+    },
+    {
+      "text": "Investigar los efectos de la represa de Weetacocha en las dos cuencas y en el ambiente, usando trazadores químicos.",
+      "quote": "In the case of Weetacocha, more research should be undertaken across the twin basins in which it is located, especially the use of chemical tracers, to further assess the potential effect of the dam at the basin level, while evaluating environmental impacts through ecosystem services approaches."
+    },
+    {
+      "text": "Integrar los conocimientos históricos y las tecnologías modernas mediante un intercambio horizontal para gestionar el agua.",
+      "quote": "Thus, inte­grating historical knowledge with modern technologies should be approached as a horizontal exchange, evolving into an interdisciplinary framework that encompasses water resource management, climate variability, and socioeconomic sustain­ability (Bajpai et al. 2025)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

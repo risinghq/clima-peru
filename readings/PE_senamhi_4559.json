@@ -62,7 +62,8 @@
       ],
       "place": "provincia de Moyobamba",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, la temperatura diurna subiría hasta 3,4 °C en invierno y primavera en zonas de Moyobamba, Soritor y Jepelacio.",
@@ -85,7 +86,8 @@
       ],
       "place": "provincia de Moyobamba",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, las temperaturas mínimas subirían en toda la provincia de Moyobamba, hasta 2,5 °C en Habana.",
@@ -108,9 +110,22 @@
       ],
       "place": "distrito de Habana",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden a un escenario de altas emisiones y no permiten afirmar que ese futuro ocurrirá exactamente. El estudio tampoco calcula los impactos concretos en cultivos, salud o disponibilidad de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las proyecciones de lluvia y temperatura para 2036–2065 en Moyobamba con los datos de 1981–2010.",
+    "quote": "La proyección a futuro contempla el período 2036-2065 (centrado al 2050) y los cambios han sido analizados en comparación con el periodo de referencia 1981-2010."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los riesgos actuales y futuros en Moyobamba para aplicar medidas frente al cambio climático.",
+      "quote": "Por lo tanto, se sugiere prestar atención y evaluar los riesgos actuales y futuros considerando esta información para implementar medidas adecuadas de adaptación y mitigación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

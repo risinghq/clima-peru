@@ -70,7 +70,8 @@
       ],
       "place": "Huaca Chornancap",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Huaca Chornancap, la erosión lenta podría quitar menos de un cuarto de metro durante el próximo siglo.",
@@ -92,9 +93,17 @@
       ],
       "place": "Huaca Chornancap",
       "period": "hacia 2126",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no permite afirmar que toda la huaca se erosione al mismo ritmo: distingue entre flancos y cima. Tampoco demuestra que la lluvia sea la única causa del deterioro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Obtuvieron datos con fotografías tomadas desde un dron en Huaca Chornancap, Lambayeque, y calcularon medidas de la forma del terreno.",
+    "quote": "We present data from a UAV‐based photogrammetric survey and produce a Digital Surface Model from which we compute selected morphometric parameters."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,9 +42,32 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La muestra no representa a todos los jóvenes australianos. Las elecciones se hicieron ante programas hipotéticos y no demuestran que los participantes pagarían por ellos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 100 estudiantes universitarios de Melbourne y Sídney sobre propuestas hipotéticas para conservar bosques amazónicos del Perú.",
+    "quote": "A choice modelling experiment was designed with a sample of 100 University students from Melbourne and Sydney."
+  },
+  "recommendations": [
+    {
+      "text": "Actualizar el registro de carbono capturado en los bosques de castaña del Perú e incluir el que se captura bajo tierra.",
+      "quote": "However, this information needs to be monitored and updated, including also the carbon sequestration that can be done below ground."
+    },
+    {
+      "text": "Informar a los compradores sobre los beneficios de la castaña para los bosques amazónicos del Perú.",
+      "quote": "This shows that Peru needs to provide more information on the market about this positive relation between the use-values and the non-use values of the Brazil nuts."
+    },
+    {
+      "text": "Apoyar la venta de castaña amazónica que informa a los compradores sobre sus beneficios para los pueblos indígenas.",
+      "quote": "This should be incentivized and supported by the government and indigenous people."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

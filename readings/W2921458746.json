@@ -45,7 +45,8 @@
       ],
       "place": "zonas altas del sur del Perú",
       "period": "1966–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Un seguro ensayado para la oca en Puno dejaría sin cubrir algunas pérdidas moderadas, sobre todo en años sin El Niño ni La Niña.",
@@ -66,9 +67,36 @@
       ],
       "place": "Puno",
       "period": "1977–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El seguro se evaluó mediante simulaciones y registros históricos, no mediante su aplicación a agricultores. Las estaciones de lluvia analizadas estaban en zonas altas, por lo que sus resultados no representan necesariamente la costa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros mensuales de lluvia de 29 estaciones del sur peruano entre 1966 y 2016 y evaluaron un seguro para la oca en Puno.",
+    "quote": "Monthly precipitation data are available for 29 stations distributed across the region over a period of 51 years (1966-2016; Fig. 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Añadir al seguro de oca en Puno una medida de humedad del suelo o de lluvia para cubrir más pérdidas por sequía.",
+      "quote": "To reduce basis risk further, the addition of another index, such as observed soil moisture or precipitation, could be considered."
+    },
+    {
+      "text": "Diseñar seguros para cada cultivo a la menor escala posible en el sur del Perú.",
+      "quote": "Realistically, different insurance products should be developed for each individual crop at the smallest spatial scale feasible to account for the heterogeneity of precipitation and associated losses in a region (Choudhury et al., 2016; World Bank Group, 2005)."
+    },
+    {
+      "text": "Buscar fondos públicos adicionales, inversión privada o una aseguradora externa para apoyar el seguro.",
+      "quote": "With regard to cost, it may be advantageous to draw additional funds from other governmental resources, seek private investments, or use a third-party insurer."
+    },
+    {
+      "text": "Investigar variables locales, como el efecto de los Andes, para mejorar la predicción de lluvias superiores a lo normal.",
+      "quote": "Improving above normal category prediction could take the form of investigating additional local variables, such as quantifying the orographic impact of the Andes and investigating other small-scale perturbations to the climate system."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -78,9 +78,19 @@
       ],
       "place": null,
       "period": "30 días",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La prueba duró solo 30 días y no permite afirmar que el rendimiento sea igual en todas las zonas altoandinas ni durante todo el año. El retiro de agua durante la noche no fue medido directamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron durante 30 días seguidos la temperatura de un calentador solar de agua con cuatro sensores, en condiciones altoandinas del Perú.",
+    "quote": "A prototype featuring a 1.2596 m2 horizontal serpentine CPVC collector was designed and monitored over 30 consecutive days using an Arduino system with four temperature sensors."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

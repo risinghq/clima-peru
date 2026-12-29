@@ -94,7 +94,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2019–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, los ríos con menos cobertura glaciar tienen más especies en cada tramo, pero se parecen más entre sí.",
@@ -115,7 +116,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2019–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si el retroceso glaciar continúa en la Cordillera Blanca, podrían perderse especies adaptadas al frío y reducirse la diversidad entre ríos.",
@@ -136,9 +138,26 @@
       ],
       "place": "Cordillera Blanca",
       "period": "hacia el futuro",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio comparó ríos con distinta cobertura glaciar en un momento concreto, en vez de seguir los mismos ríos durante décadas. Sus resultados no permiten calcular cuándo desaparecerá una especie ni generalizarlos a toda la cordillera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon animales pequeños y condiciones del agua en diez ríos de la Cordillera Blanca, durante las épocas seca y lluviosa.",
+    "quote": "Ten rivers were studied along a gradient of decreasing glacier cover in the Parón, Huaytapallana, and Llanganuco basins, with a specific focus on macroinvertebrates and physicochemical parameters in both the dry and wet seasons."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la investigación a otros valles y cordilleras para conocer la influencia de la geología y los humedales.",
+      "quote": "In particular, future studies need to ex-tend the spatial scale of assessments to other valleys and ranges to quantify the importance of other environmental factors such as geology and wetland influence in tropical mountains (Livingston-Burgess, 2015; Loayza-Muro et al., 2010)."
+    },
+    {
+      "text": "Investigar si la falta de oxígeno y la radiación solar dificultan la llegada de especies a zonas sin glaciares.",
+      "quote": "However, the additional physiological stress caused by lower oxygen availability and higher UV radiation in high-elevation rivers in the Cordillera Blanca could be a constraint for generalist colonization processes in glacially uncovered areas, and should be the focus of future stud-ies (Birrell et al., 2020; Jacobsen, 2008; Loayza-Muro et al., 2013)"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

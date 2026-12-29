@@ -38,7 +38,8 @@
       ],
       "place": null,
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la quebrada Pedregal de Chosica, una lluvia extrema podría afectar a parte de la población que vive en la zona de depósito de sedimentos.",
@@ -61,7 +62,8 @@
       ],
       "place": "quebrada Pedregal, Chosica",
       "period": "evento de 100 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la selva peruana, las lluvias alcanzaron duraciones menores que en los Andes, pero fueron más intensas.",
@@ -81,9 +83,22 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones no permiten saber con exactitud qué personas serían afectadas ni reemplazan las mediciones locales. El sistema de alertas usa solo la lluvia antecedente y la susceptibilidad del terreno, por lo que no considera todos los factores que pueden activar un huaico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon caudales mensuales en cuencas del Perú con datos de lluvia y evaporación, y ajustaron los cálculos con mediciones de ríos.",
+    "quote": "El modelo fue forzado con datos grillados mensuales de precipitación y evapotranspiración potencial del producto PISCO (datos interpolados peruanos de las observaciones climatológicas e hidrológicas del SENAMHI) y fue calibrado y validado con 38 estaciones hidrológicas utilizando la métrica Kling-Gupta (KGE)."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar las rocas de la quebrada Pedregal para comprobar si contienen carbonatos.",
+      "quote": "Para asegurar lo anterior, se debería de realizar ensayos de mineralogía de las rocas sedimentarias de la quebrada Pedregal para verificar la presencia de carbonatos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -64,9 +64,17 @@
       ],
       "place": "páramos del Perú",
       "period": "1985–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que algunos años, sobre todo al inicio de la serie, tienen menos imágenes y probablemente menos incendios detectados. También señalan que el atlas puede subestimar áreas quemadas y no permite analizar con seguridad el tamaño o número de incendios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite de los páramos de Colombia, Venezuela, Ecuador y Perú entre 1985 y 2022 para calcular el área quemada.",
+    "quote": "To address this knowledge gap, we generated a novel burned area database, the Paramo Fire Atlas, spanning from 1985 to 2022 at 30 m resolution, quantifying the fire’s impacts on the Paramo ecosystem across Colombia, Venezuela, Ecuador, and Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

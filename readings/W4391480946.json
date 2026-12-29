@@ -45,9 +45,36 @@
       ],
       "place": "microcuenca de Jeullamayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La investigación evalúa beneficios sociales y recomienda el proyecto, pero no demuestra todavía sus resultados después de ejecutarlo. También señala poca participación de autoridades y poco consenso entre los actores locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los beneficios sociales y ambientales de ampliar la siembra y cosecha de agua de lluvia en Jeullamayo, Ayacucho, con los de no ampliarla.",
+    "quote": "La toma de decisión involucra el análisis de dos escenarios: SCALL sin AbE (sin proyecto) y SCALL con AbE Vol. 4 / N. 3 o 2 Siembra y cosecha de agua de lluvia: una medida de seguridad hídrica desde la adaptación basada en ecosistemas (Ayacucho) (con proyecto)."
+  },
+  "recommendations": [
+    {
+      "text": "Construir y mantener 14 lagunas artificiales para captar e infiltrar agua de lluvia en Jeullamayo.",
+      "quote": "La primera acción es la creación y el mantenimiento de las qochas (figura 2), que consiste en la construcción de 14 qochas o lagunas artificiales en hondonadas o vasos naturales usando cúmulos de tierra y piedra (infraestructura natural)."
+    },
+    {
+      "text": "Construir cercos de piedra para proteger la vegetación en Jeullamayo.",
+      "quote": "La segunda acción es la construcción del cerco de piedra (figura 4), que tiene la finalidad de proteger la vegetación (como el ichu, que fortalece la filtración y captación del agua de lluvia) del consumo animal o humano."
+    },
+    {
+      "text": "Distribuir el agua de riego en Jeullamayo mediante canales rústicos o mangueras.",
+      "quote": "La primera acción es la distribución del agua de riego mediante canales rústicos de riego o incluso con mangueras."
+    },
+    {
+      "text": "Cercar los manantiales de Jeullamayo para protegerlos de los animales.",
+      "quote": "La segunda acción es el fortalecimiento del cuidado de los manantes existentes y nacientes (figura 5), que consiste en cercar los manantes con piedras (pircas), mallas o alambres de púas para que los animales no los dañen, con el propósito de aumentar el caudal de los manantiales para consumo humano y animal (mejora de pastizales)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

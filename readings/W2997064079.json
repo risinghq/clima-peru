@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "2000–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, los periodos de El Niño se asociaron con más dengue al usar un indicador del calor del mar cercano.",
@@ -64,9 +65,22 @@
       ],
       "place": null,
       "period": "2000–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio relaciona el clima con los casos registrados, pero no demuestra que el clima los cause. La vigilancia pasiva puede dejar casos fuera y no se incluyeron los controles contra mosquitos ni las poblaciones del vector.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon casos mensuales de dengue, temperatura, lluvia y datos de población en distritos del Perú, con registros de enero de 2000 a septiembre de 2018.",
+    "quote": "Based on these findings and biologic rationale, we used a multivariate analysis to examine the association between dengue cases and temperature, using the monthly number of confirmed dengue cases, basic demographic variables associated with districts and monthly average temperature and monthly average accumulated precipitation."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se relacionan la edad y el riesgo de dengue en el Perú.",
+      "quote": "Further study of the relationship between age and dengue case risk in Peru may be important and help inform dengue intervention strategies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

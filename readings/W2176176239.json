@@ -64,9 +64,26 @@
       ],
       "place": "Loreto",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Un clima favorable no garantiza que el insecto se establezca ni que aparezcan nuevos focos de la enfermedad. El estudio no incluyó la distribución del parásito ni de los animales que lo alojan.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros del insecto con datos de temperatura y lluvia en Sudamérica y calcularon su posible distribución para 2050.",
+    "quote": "We used a subset of these variables as predictors in the current (average for 1950–2000) and 2050 (average for 2041–2060) projec-tions of L. flaviscutellata climate suitability."
+  },
+  "recommendations": [
+    {
+      "text": "Buscar el insecto con trampas con roedores tras detectar el parásito en personas en Guyana y otros lugares de Sudamérica.",
+      "quote": "In Guyana and elsewhere in South America, the detection of L. amazonensis in human cases should ideally be followed up by vector surveys using rodent-baited traps, such as modified Disney traps [50]."
+    },
+    {
+      "text": "Evaluar el desempeño regional de los modelos climáticos para mejorar las proyecciones de distribución de especies.",
+      "quote": "Future attempts to improve projections of species distributions based on climate models would benefit from assessments of regional performance of GCMs."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

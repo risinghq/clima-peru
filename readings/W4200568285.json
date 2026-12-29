@@ -92,7 +92,8 @@
       ],
       "place": "subcuenca del río Santa",
       "period": "2030–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se cumplen los escenarios climáticos, el caudal del Santa podría subir entre enero y mayo, sobre todo en marzo y abril.",
@@ -113,9 +114,17 @@
       ],
       "place": "subcuenca del río Santa",
       "period": "2030, 2050 y 2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de los escenarios climáticos y de un modelo que subestimó los caudales de invierno. La cobertura de nubes también puede reducir la precisión de la superficie nevada estimada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el caudal por deshielo en la subcuenca del río Santa, usando datos de nieve, lluvia y temperatura de 2005 a 2009.",
+    "quote": "The SRM was used to simulate the runoff of the Santa River sub-basin during the reference period 2005–2009, using the snow cover product MOD10A1 and climatic data of temperature and precipitation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

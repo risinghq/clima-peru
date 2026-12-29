@@ -62,7 +62,8 @@
       ],
       "place": "cuenca del río Urubamba",
       "period": "2090–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Desde fines de los ochenta hasta principios de siglo, predominaron los periodos de lluvias excesivas en la cuenca del Urubamba.",
@@ -85,9 +86,17 @@
       ],
       "place": "cuenca del río Urubamba",
       "period": "1965–2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden solo al escenario de emisiones A1B y deben tomarse como una aproximación. Los autores advierten que las series históricas son cortas y que el modelo y las proyecciones tienen incertidumbres.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia de 1965 a 2006 y calcularon escenarios de clima futuro para la cuenca del Urubamba.",
+    "quote": "Similar a los periodos secos, las lluvias han sido totalizadas en un año desde septiembre a agosto, en el periodo 1965-2006, siguiendo la metodología de Valiente (2001)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

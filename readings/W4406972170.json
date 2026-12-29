@@ -73,7 +73,10 @@
       ],
       "place": "cuatro plantas de harina y aceite de pescado",
       "period": "2019–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Enviar harina de anchoveta de Perú a China puede aportar hasta el 42 % de las emisiones de su producción y transporte.",
@@ -97,7 +100,10 @@
       ],
       "place": "ruta de exportación desde el puerto del Callao hacia China",
       "period": "2019–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Llevar toda la harina de anchoveta de una empresa peruana en barcos de carga a granel podría reducir 12 % las emisiones de su traslado.",
@@ -121,9 +127,28 @@
       ],
       "place": "transporte de harina desde Perú hacia sus destinos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no representa por completo el daño de los plásticos en el mar ni la dinámica de los ecosistemas marinos. Además, los datos provienen de una sola empresa y de 2019 y 2021, por lo que no describen necesariamente a toda la flota peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron los impactos ambientales con datos de 169 barcos y cuatro plantas de una empresa en Perú durante 2019 y 2021.",
+    "quote": "A set of 169 vessels targeting E. ringens were inventoried, 88 % of which are owned by third parties, and four factories belonging to the company were assessed for the years 2019 and 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afectan el cambio climático y los eventos de El Niño a la industria de harina y aceite de pescado en Perú.",
+      "quote": "Finally, although Peruvian fishmeal and fish oil remain as one of the lowest environmental footprint products among animal feed, future work is needed to understand the effects that climate change and El Niño-Southern Oscillation events have on this industry."
+    },
+    {
+      "text": "Dar seguimiento a la flota industrial de anchoveta en Perú para identificar tendencias más fiables en su consumo de combustible.",
+      "quote": "Hence, a more detailed historical tracking of the E. ringens industrial fishing fleet is needed to identify more reliable trends."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

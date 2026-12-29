@@ -41,7 +41,8 @@
       ],
       "place": "estación Tumbes",
       "period": "1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la agricultura peruana, las pérdidas vinieron tanto de inundaciones y huaycos como de plagas y enfermedades.",
@@ -57,7 +58,8 @@
       ],
       "place": null,
       "period": "1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El Niño dañó 51 estaciones peruanas que vigilaban las lluvias y los ríos.",
@@ -76,9 +78,29 @@
       ],
       "place": null,
       "period": "1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite saber cuándo comenzará un próximo Niño: sus autores dicen que los inicios no pudieron pronosticarse. Las pérdidas agrícolas descritas no se atribuyen únicamente a la lluvia, pues también incluyen plagas, enfermedades y otros factores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Rehabilitar y mejorar el sistema de vigilancia del clima en el Perú.",
+      "quote": "La experiencia recogida por el último Niño, indica la necesidad urgente de rehabilitar y repotenciar el actual sistema de Vigilancia, con este fin se ha elaborado el PROYECTO DE REHABILITACION Y REPOTENCIACION DEL SISTEMA DE VIGILANCIA DEL SENAMHI, que tiene un costo estimado de US§ 2 628 75O."
+    },
+    {
+      "text": "Investigar cómo pronosticar el inicio de los episodios de El Niño.",
+      "quote": "Respectoa los inicios de cada evento es necesario manifestar que estos no pudieron ser pronosticados, lo que indica que todavía son necesarios mas estudios al respecto."
+    },
+    {
+      "text": "Analizar y adecuar modelos de pronóstico para cada cuenca del Perú.",
+      "quote": "Existen diversos modelos en operación a nivel mundial, los cuales deben ser analizados para adecuarlos a nuestra realidad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

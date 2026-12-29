@@ -39,7 +39,8 @@
       ],
       "place": "Moyobamba",
       "period": "junio–julio de 1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La escasez de lluvia de marzo de 1988 redujo el agua disponible para los cultivos en todo San Martín.",
@@ -58,7 +59,8 @@
       ],
       "place": "departamento de San Martín",
       "period": "marzo de 1988",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 1988, los vientos fuertes destruyeron cultivos de plátano, cacao y cítricos en las zonas altas de San Martín.",
@@ -79,9 +81,17 @@
       ],
       "place": "zonas altas del departamento de San Martín",
       "period": "agosto–septiembre de 1988",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La evaluación cubre principalmente 1988 y no permite afirmar que estos eventos sean una tendencia permanente. Las comparaciones agrícolas son regionales y no separan todos los efectos del clima de otros factores, como precios o crédito.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas y lluvias con sus valores normales y revisaron la producción agrícola en San Martín entre enero y septiembre de 1988.",
+    "quote": "El documento recopila la evaluación regional del impacto agroclimático de la Región Agraria XIII San Martín durante los meses de enero a septiembre de 1988."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

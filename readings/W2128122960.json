@@ -104,9 +104,24 @@
       ],
       "place": "bosques nublados amazónicos del sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que todos los bosques sean una fuente de carbono. La mortalidad y el cambio de biomasa no se relacionaron claramente con la altura o la pendiente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la respiración de madera muerta en bosques del sur del Perú y probaron muestras con distintas temperaturas y humedades.",
+    "quote": "Methods: This work was based on inventories of fine and coarse WD (FWD and CWD, respectively), above-ground biomass, and field-based and experimental respiration measurements."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar la dinámica de la madera muerta al calcular el ciclo del carbono futuro en los bosques tropicales.",
+      "quote": "Predictions of tropical forest carbon cycles under future climate should incorporate WD dynamics and related feedback."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

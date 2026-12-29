@@ -72,7 +72,8 @@
       ],
       "place": "cuenca alta del río Apurímac",
       "period": "hacia 2050 y 2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, hacia 2080 el caudal de algunos ríos de la cuenca alta del Apurímac podría aumentar más de 90%.",
@@ -96,9 +97,17 @@
       ],
       "place": "cuenca alta del río Apurímac",
       "period": "hacia 2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones cambian según el escenario, el periodo y el lugar, por lo que no describen un cambio igual para toda la cuenca. El modelo reprodujo razonablemente el caudal mensual de 1981–2023, pero no permite asegurar el caudal exacto en cada río.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el caudal y el agua disponible en la cuenca alta del Apurímac con cinco simulaciones del clima para las décadas de 2050 y 2080.",
+    "quote": "This study assessed climate change impacts on streamflow (Q) and water yield (Wy) using the Soil and Water Assessment Tool (SWAT) hydrological model forced with five CMIP6 Global Climate Models (GCMs) under SSP245 and SSP585 scenarios."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

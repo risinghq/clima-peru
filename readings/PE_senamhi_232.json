@@ -67,9 +67,22 @@
       ],
       "place": "Amazonía peruana",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que el resultado podría deberse a limitaciones de los datos de lluvia en los Andes o zonas cercanas. Se necesita más análisis para aclarar la diferencia con la disminución observada en el caudal de los ríos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de lluvia por temporadas en la Amazonía y el nordeste de Brasil entre 1981 y 2016.",
+    "quote": "FIGURE 11 Trends in seasonal (DJF, MAM, JJA, SON) precipitation anomalies for the period 1981–2016."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los datos de lluvia explican la diferencia entre las tendencias de lluvia y de caudal cerca de los Andes.",
+      "quote": "Further analysis is required to assess to what extent this discrepancy is drawback of the CHIRPS dataset over the Andes or regions nearby."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

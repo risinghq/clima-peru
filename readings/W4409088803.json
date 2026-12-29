@@ -76,7 +76,8 @@
       ],
       "place": "tramo periurbano norte del río Chili",
       "period": "1984–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la ribera urbana del río Chili, el área urbana aumentó 52% entre 1984 y 2022, mientras disminuyeron las áreas con vegetación.",
@@ -100,9 +101,22 @@
       ],
       "place": "sección urbana del río Chili",
       "period": "1984–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo usó una sola lluvia promedio para comparar los años y simplificó varios procesos del agua. Por eso, no permite calcular con precisión la inundación de cada lluvia ni proyectar por sí solo el riesgo futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua que escurre en el tramo urbano del río Chili, en Arequipa, con datos de uso del suelo, tipos de suelo y lluvia entre 1984 y 2022.",
+    "quote": "The model needs five variables: rainfall depth, land use/land cover, hydrological soil groups, and biophysical factors; limited by the area of interest."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los beneficios a largo plazo de mantener y restaurar espacios verdes y cuerpos de agua para fortalecer la capacidad de las ciudades ante inundaciones.",
+      "quote": "Future studies could explore the long-term benefits of maintaining and restoring blue– green infrastructures to strengthen urban resilience, while further research on adaptive management strategies could enhance decision-making processes for sustainable urban development and flood risk reduction."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

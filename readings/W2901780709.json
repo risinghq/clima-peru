@@ -65,9 +65,19 @@
       ],
       "place": "cuenca Pastaza-Marañón",
       "period": "siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados dependen del grado de calentamiento y de las condiciones futuras de lluvia. Las características inciertas de las turberas y las diferencias de clima entre lugares también afectan los cálculos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la acumulación de carbono en suelos con y sin turba de la cuenca Pastaza-Marañón, desde hace 12 000 años hasta 2100.",
+    "quote": "Here, we use a process-based peatland biogeochemistry model to quantify the carbon accumulation for peatland and nonpeatland ecosystems in the Pastaza-Marañon foreland basin (PMFB) in the Peruvian Amazon from 12,000 y before present to AD 2100."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

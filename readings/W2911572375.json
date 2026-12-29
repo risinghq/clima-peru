@@ -43,9 +43,19 @@
       ],
       "place": "valle del río Jequetepeque",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no cuantifica cuánto agua falta en cada mes. Tampoco demuestra cuánto mejoraría la gestión al usar el embalse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la demanda de agua en el valle Jequetepeque con datos de dos estaciones meteorológicas y de las áreas cultivadas.",
+    "quote": "En este estudio se consideraron dos estaciones meteorológicas, la estación monte grande para la parte alta del valle Jequetepeque ( Pay Pay, Ventanillas, Tolon, Huabal-Zapotal) y la estación talla ubicada la parte baja de la cuenca ( Talambo, Chepen, Guadalupe, Pueblo nuevo, Pacanga, limoncarro, tecapa ,san pedro San José y Jequetepeque) , para la obtención de los datos climatológicos los cuales son la precipitación, temperatura y evapotranspiración, y con el total de áreas cultivadas con las cuales se calculó la demanda de agua de cada sector."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

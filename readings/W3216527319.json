@@ -37,7 +37,10 @@
       ],
       "place": "Perú",
       "period": "2011–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Al sumar el riesgo climático al ordenamiento territorial, los planes peruanos se volvieron más largos y difíciles de completar.",
@@ -53,7 +56,10 @@
       ],
       "place": "Perú",
       "period": "hasta 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la costa y la sierra del Perú, los municipios carecen de capacidad técnica para aprovechar un mapa de zonas propensas a inundaciones y deslizamientos.",
@@ -72,9 +78,32 @@
       ],
       "place": "costa y sierra del Perú",
       "period": "2011–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Como es una revisión de normas, planes e iniciativas, el estudio no mide directamente cuánto se aplicaron en cada municipio ni prueba qué medidas reducen más los daños. Tampoco permite atribuir cada desastre exclusivamente al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron las directrices de planificación territorial y su relación con las iniciativas sobre cambio climático y gestión del riesgo en Perú.",
+    "quote": "La metodología de estudio consistió en la revisión de las directrices del Plan de Ordenamiento Territorial (POT) y los elementos que lo articulan con las iniciativas de mitigación del cambio climático y gestión de riesgo en el Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger las cabeceras de cuenca y prevenir la contaminación de los cursos de agua en Perú.",
+      "quote": "En consecuencia, uno de los aspectos más urgentes frente a este problema es la adecuada gestión de los recursos hídricos a través de la protección de las cabeceras de cuencas y la prevención de la contaminación de los cursos de agua."
+    },
+    {
+      "text": "Hacer que los planes territoriales en Perú incluyan la gestión del riesgo y el manejo de cuencas.",
+      "quote": "Simultáneamente, es necesaria la incorporación de temas estratégicos como la biodiversidad, los aspectos socioculturales, la gestión del riesgo y el manejo de cuencas, todos ellos orientados hacia un proceso de ordenamiento territorial adaptado al cambio climático."
+    },
+    {
+      "text": "Hacer que las actividades extractivas en Perú reduzcan los daños ambientales pendientes.",
+      "quote": "También es necesario que las actividades económicas extractivas reduzcan los pasivos y que se busquen mecanismos para la conservación de la biodiversidad y una adecuada gestión de recurso hídrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

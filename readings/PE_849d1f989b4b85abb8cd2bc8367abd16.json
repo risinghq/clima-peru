@@ -41,7 +41,8 @@
       ],
       "place": "provincia de Tarma",
       "period": "1989–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En tres distritos de Tarma, la papa fue el cultivo más afectado por variaciones del clima; el olluco, la oca y la mashua resistieron mejor.",
@@ -61,7 +62,8 @@
       ],
       "place": "centros poblados de Tarma, Huaricolca y Huasahuasi",
       "period": "2003–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En centros poblados de Tarma, Huaricolca y Huasahuasi hay inseguridad alimentaria moderada y casi todos gastan menos de 200 soles en alimentos.",
@@ -84,9 +86,31 @@
       ],
       "place": "centros poblados de Tarma, Huaricolca y Huasahuasi",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe asociaciones entre clima y producción, pero no demuestra que el cambio climático sea la única causa de las pérdidas. Sus resultados de seguridad alimentaria corresponden a los centros poblados encuestados, no a toda la provincia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Instalar sistemas de agua y saneamiento en las viviendas de los distritos estudiados.",
+      "quote": "Según los resultados, se debe considerar consejería nutricional, instalación de sistemas de agua y saneamiento en domicilio, promoción de lavado de manos con jabón, vacunación, planificación familiar, atención del recién nacido, entre otras."
+    },
+    {
+      "text": "Organizar concursos en los distritos para cuidar áreas verdes y sembrar o adoptar árboles.",
+      "quote": "Por lo que las autoridades ediles deben organizar concursos en los distritos, que promuevan una cultura del cuidado de áreas verdes, sembrado y/o adopción de un árbol por vecino de su localidad para lograr un acercamiento afectivo entre el individuo y las plantas."
+    },
+    {
+      "text": "Incluir el cambio climático y la gestión de sus riesgos en los proyectos de inversión y desarrollo.",
+      "quote": "Incluir en todos los proyectos de inversión y desarrollo, aspectos relacionados al cambio climático y la gestión de riesgos frente a sus impactos."
+    },
+    {
+      "text": "Investigar la alimentación y la producción de cultivos andinos en los demás distritos de Tarma.",
+      "quote": "Realizar estudios sobre evaluación de la seguridad alimentaria y los procesos productivos de cultivos andinos en los demás distritos de Tarma para combatir la inseguridad alimentaria en Tarma."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

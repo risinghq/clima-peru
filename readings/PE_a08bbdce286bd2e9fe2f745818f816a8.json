@@ -40,7 +40,8 @@
       ],
       "place": "ecosistemas de montaña del Perú",
       "period": "2025–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ayacucho, las evaluaciones de riesgo revisadas suelen mencionar el ambiente solo en la descripción.",
@@ -64,7 +65,8 @@
       ],
       "place": "Ayacucho",
       "period": "2018–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, los gobiernos regionales y locales carecen de información, personal y dinero para evaluar bien los riesgos climáticos.",
@@ -85,7 +87,8 @@
       ],
       "place": "gobiernos regionales y locales del Perú",
       "period": "2025–2026",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, los mapas nacionales usados para evaluar riesgos no tienen suficiente detalle para tomar decisiones locales precisas.",
@@ -106,9 +109,34 @@
       ],
       "place": "ecosistemas de montaña del Perú",
       "period": "2025–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio sistematiza documentos y entrevistas, pero no mide directamente el riesgo ni sus daños en la población. Tampoco permite afirmar que sus resultados representen por igual a todas las regiones del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron documentos sobre riesgos en las montañas del Perú y entrevistaron a 14 representantes del 2 al 18 de septiembre.",
+    "quote": "La investigación se desarrolló a partir de una revisión bibliográfica y entrevistas a actores clave del Sistema Nacional de Gestión del Riesgo de Desastres (Sinagerd), incluyendo entidades rectoras como la PCM, Cenepred y el Minam, gobiernos regionales, así como representantes de la sociedad civil y la cooperación internacional."
+  },
+  "recommendations": [
+    {
+      "text": "Crear un sistema nacional de información para gestionar los riesgos naturales y climáticos.",
+      "quote": "Asimismo, se recomienda desarrollar un enfoque armonizado y coordinado para la evaluación de riesgos en los ecosistemas de montaña, reforzar la capacitación y la cooperación interinstitucional, incorporar la diversidad cultural y promover un sistema de información nacional que contribuya a una gestión eficaz y sostenible de los riesgos naturales y climáticos."
+    },
+    {
+      "text": "Asignar suficiente personal capacitado a los gobiernos regionales y locales para evaluar riesgos.",
+      "quote": "Asignar personal técnico calificado y en número suficiente en los gobiernos subnacionales para realizar evaluaciones de riesgo."
+    },
+    {
+      "text": "Desarrollar pruebas locales para evaluar riesgos climáticos en los ecosistemas de montaña.",
+      "quote": "Desarrollar pilotos locales de evaluación de riesgo en ecosistemas de montaña que incluyan el componente climático, desde la generación de información hasta la formulación de medidas."
+    },
+    {
+      "text": "Crear con participación de distintos actores una forma de evaluar riesgos climáticos en las regiones y localidades.",
+      "quote": "Es necesario construir de manera participativa una metodología funcional para la evaluación de riesgos asociados al cambio climático a nivel subnacional, con enfoque intercultural y ecosistémico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

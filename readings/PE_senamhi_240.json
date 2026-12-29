@@ -45,7 +45,8 @@
       ],
       "place": "cuencas Zarumilla, Puyango-Tumbes y Catamayo-Chira",
       "period": "1981–abril de 2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En cuencas de Perú y Ecuador hubo más periodos secos que húmedos; entre los húmedos, la duración más frecuente fue de 14 meses.",
@@ -71,7 +72,8 @@
       ],
       "place": "cuencas Zarumilla, Puyango-Tumbes y Catamayo-Chira",
       "period": "1981–abril de 2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En 1983, las lluvias anuales más intensas del periodo estudiado se concentraron principalmente en las cuencas bajas de Zarumilla y Tumbes.",
@@ -96,9 +98,30 @@
       ],
       "place": "cuencas bajas de Zarumilla y Puyango-Tumbes",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe anomalías de lluvia, pero no calcula directamente daños, caudales, inundaciones ni efectos sobre la agricultura. Sus resultados llegan hasta abril de 2016 y no permiten afirmar qué ocurrirá en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia de estaciones y satélites en las cuencas Zarumilla, Puyango Tumbes y Catamayo Chira, de enero de 1981 a abril de 2016.",
+    "quote": "La información generada para el presente estudio se sustenta en datos provenientes de estaciones terrenas administrados por SENAMHI e INAMHI, y datos satelitales del CHIRPS (Climate Hazards Group InfraRed Precipitation with Station data), que permiten un merge y genera una base grillada de precipitación de 5km de resolución; a escala diaria, siendo este último el imput el producto grillado del índice estandarizado de precipitación (SPI) a diferentes escalas de tiempo (3, 6 y 12 meses)."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar un sistema de seguimiento de los períodos secos y húmedos en las cuencas binacionales.",
+      "quote": "Implementar un sistema operacional de monitoreo de los períodos secos y húmedos en las cuencas binacionales debido a que los eventos extremos de precipitación tiene gran impacto en la disponibilidad hídrica que sustenta las actividades económicas de estas cuencas."
+    },
+    {
+      "text": "Crear una plataforma de acceso a datos de lluvia y temperatura de las 43 estaciones seleccionadas.",
+      "quote": "Establecer una plataforma de acceso de datos interoperables de precipitación y temperatura de INAMHI y SENAMHI de las 43 estaciones identificadas como idóneas para fines de monitoreo e investigación."
+    },
+    {
+      "text": "Caracterizar el peligro de sequías a partir de los resultados obtenidos.",
+      "quote": "Caracterizar el peligro de sequías basado en los resultados del presente estudio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

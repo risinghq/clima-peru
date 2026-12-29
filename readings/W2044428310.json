@@ -47,7 +47,8 @@
       ],
       "place": "altiplano peruano y boliviano",
       "period": "antes de hace 28 000 años y hace 12 500–11 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el altiplano peruano y boliviano, antiguas etapas de lagos extensos habrían tenido más lluvia que hoy.",
@@ -70,9 +71,17 @@
       ],
       "place": "altiplano peruano y boliviano",
       "period": "antes de hace 28 000 años y hace 12 500–11 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las lluvias antiguas son estimaciones calculadas a partir del balance de agua y calor. El texto no precisa cómo variaron entre las distintas zonas del altiplano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cuánta lluvia habría mantenido los lagos del altiplano peruano y boliviano, a partir del balance de agua y calor.",
+    "quote": "Within the constraints of the heat and water budget, model calculations are used to estimate the precipitation rate that would allow hydrologic equilibrium."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

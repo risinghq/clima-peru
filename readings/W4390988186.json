@@ -93,7 +93,8 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En algunas zonas del mar peruano donde vive el pingüino de Humboldt ha disminuido la producción de organismos microscópicos.",
@@ -111,9 +112,26 @@
       ],
       "place": "mar frente a la costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La coincidencia de presiones y pingüinos no permite medir directamente el daño a sus poblaciones. El análisis no incluyó la contaminación, las enfermedades ni la pesca artesanal, y no pudo determinar si la pesca y las aves coincidían en el tiempo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de pingüinos con datos sobre cambios en el mar, pesca industrial y presencia humana en el hemisferio sur.",
+    "quote": "We provide such an assessment by combining the available penguin occurrence information from Global Biodiversity Information Facility (>800,000 occurrences) with three main stressors: climate-driven environmental changes at sea, industrial fisheries, and human disturbances on land."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar estudios locales sobre cuándo coinciden los pingüinos y las presiones que los afectan, incluida la costa peruana.",
+      "quote": "Local studies should be prioritized to account for the different sources of regional variability (e.g., the temporal dimension of the impact-penguin interactions) that we could not consider in our global assessment."
+    },
+    {
+      "text": "Coordinar la obtención y el intercambio de datos para conocer dónde viven las especies de pingüinos con pocos registros.",
+      "quote": "Moreover, our study highlights some poorly represented species such as the Northern Rockhopper (Eudyptes moseleyi), Snares (Eudyptes robustus), and Erect-crested penguin (Eudyptes sclateri) that need internationally coordinated efforts for data acquisition and data sharing to understand their spatial distribution properly."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

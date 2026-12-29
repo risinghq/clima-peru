@@ -38,9 +38,24 @@
       ],
       "place": null,
       "period": "2009",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no separa cuánto de esas emisiones corresponde exclusivamente a la minería. Tampoco informa el costo exacto de las medidas de reducción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de gases y el costo de reducirlas para examinar la extracción minera en el Perú.",
+    "quote": "Se usaron los métodos de emisiones de dióxido de carbono equivalente y la curva de costo marginal de abatimiento (MACC) de emisiones."
+  },
+  "recommendations": [
+    {
+      "text": "Regular los gases que calientan el planeta y evaluar el costo ambiental de la extracción de recursos agotables en el Perú.",
+      "quote": "En Perú se requiere una adecuada regulación de los contaminantes de GEI y la evaluación del costo ambiental que genera la extracción de recursos agotables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

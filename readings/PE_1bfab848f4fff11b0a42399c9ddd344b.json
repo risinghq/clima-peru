@@ -44,7 +44,10 @@
       ],
       "place": "cuenca baja del río Shanusi, Yurimaguas",
       "period": "a 10 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Seis de cada diez ganaderos encuestados en la cuenca baja del río Shanusi aceptaron gestionar bonos de carbono.",
@@ -67,9 +70,19 @@
       ],
       "place": "cuenca baja del río Shanusi, Yurimaguas",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio encuestó solo a 20 hatos de la cuenca baja del río Shanusi, por lo que sus resultados no representan a toda la Amazonía peruana. La valoración del carbono considera únicamente la biomasa sobre el suelo y es una proyección.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a propietarios de 20 hatos lecheros de la cuenca baja del río Shanusi mediante visitas y entrevistas.",
+    "quote": "El trabajo de campo consistió en la visita de los 20 hatos ganaderos productores de leche de la cuenca baja del rio Shanusi para realizar la entrevista personalizada registrando las respuestas de los propietarios en una ficha de encuesta."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

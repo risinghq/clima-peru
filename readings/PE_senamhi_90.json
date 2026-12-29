@@ -70,7 +70,8 @@
       ],
       "place": "cuenca del Mantaro",
       "period": "2009–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante las lluvias extremas del Mantaro, hubo más humedad de lo normal desde la Amazonía hacia los Andes del centro y sur del Perú.",
@@ -94,9 +95,22 @@
       ],
       "place": "cuenca del Mantaro",
       "period": "1981–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las conclusiones se basan en 40 casos de 2009–2012 y no necesariamente representan todas las lluvias del Perú. Las posibles causas del error del modelo requieren pruebas adicionales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pronósticos de lluvias intensas con datos de estaciones de la cuenca del Mantaro e imágenes de satélite, para 40 casos entre 2009 y 2012.",
+    "quote": "The ability of the WRF-ARW (Weather Research and Forecasting-Advanced Research WRF) model to forecast extreme rainfall in the Central Andes of Peru is evaluated in this study, using observations from stations located in the Mantaro basin and GOES (Geostationary Operational Environmental Satellite) images."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si la forma de representar las nubes permite calcular lluvias extremas en la cuenca del Mantaro.",
+      "quote": "Another element worth exploring is the ability of the microphysical scheme to generate precipitation totals large enough to qualify as extreme events in the Mantaro basin."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

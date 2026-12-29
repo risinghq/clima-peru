@@ -43,7 +43,8 @@
       ],
       "place": "Callao",
       "period": "mayo–setiembre 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La helada más intensa del periodo llegó a 21,5 grados bajo cero en Chuapalca, Tacna, durante junio.",
@@ -67,7 +68,8 @@
       ],
       "place": "Chuapalca, Tacna",
       "period": "junio 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La selva peruana tuvo diez entradas de aire frío entre mayo y setiembre, y dos fueron especialmente severas.",
@@ -96,9 +98,22 @@
       ],
       "place": "Amazonía peruana",
       "period": "mayo–setiembre 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe registra temperaturas en estaciones, pero no calcula daños concretos en la población, la agricultura o la ganadería. La Amazonía tiene una menor densidad de estaciones, por lo que allí la cobertura de las observaciones es más limitada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las temperaturas máximas y mínimas registradas en estaciones de la costa, sierra y selva del Perú entre mayo y setiembre de 2023.",
+    "quote": "Los datos utilizados corresponden a los registros de temperatura máxima y temperatura mínima del aire en los meses de la temporada de bajas temperaturas mayo - setiembre 2022, tomados en las estaciones meteorológicas convencionales de la red del SENAMHI-Perú emplazadas a nivel nacional en las regiones costa, sierra y selva, siendo la región amazónica, más extensa y de mayor uniformidad topográfica, la que presenta una menor densidad de puntos de observación."
+  },
+  "recommendations": [
+    {
+      "text": "Consultar los boletines y avisos meteorológicos disponibles durante la temporada de bajas temperaturas en el Perú.",
+      "quote": "Se recomienda visitar los siguientes enlaces web para acceder a la información y servicios que el Senamhi pone a disposición de la población durante la temporada de bajas temperaturas:"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

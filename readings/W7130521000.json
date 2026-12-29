@@ -70,7 +70,8 @@
       ],
       "place": "provincias de Ayabaca y Huancabamba",
       "period": "2017–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Piura, la señal satelital de vegetación bajó repetidamente en marzo, durante periodos de mar más cálido y lluvias intensas.",
@@ -92,9 +93,17 @@
       ],
       "place": "departamento de Piura",
       "period": "2017–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubrió solo 2017, 2018, 2023 y 2024, por lo que no representa toda la variabilidad de El Niño. La relación con la temperatura del mar no demuestra que esta sea la causa: faltaron datos de lluvia, temperatura del aire, humedad del suelo y uso de la tierra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la vegetación mensual en las provincias de Piura, con imágenes satelitales y datos del mar de 2017, 2018, 2023 y 2024.",
+    "quote": "The researchers employed a machine learning approach to model and predict monthly NDVI behaviour, incorporating spatial and seasonal variables from the Moderate Resolution Imaging Spectroradiometer (MODIS) during two periods of ENSO occurrence on the Peruvian coast (2017; 2023) and the one-year post-occurrence periods (2018; 2024)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

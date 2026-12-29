@@ -46,9 +46,32 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación excluye algunas fuentes de emisiones por falta de información representativa. Los autores también señalan que no hay datos públicos agregados sobre el consumo de electricidad y diésel de las mineras del cobre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron las políticas de emisiones de las empresas mineras que operan en Perú y resumieron sus metas de reducción.",
+    "quote": "La Tabla 10 resume las políticas corporativas respecto de los GEI de las mineras operando en el Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Medir y reducir las emisiones directas e indirectas de la industria del cobre peruana.",
+      "quote": "Debido a lo anterior es que la industria del cobre peruana debe avanzar de forma decidida en medir su huella de carbono y promover acciones y políticas públicas y privadas para mitigar las emisiones de GEI, tanto directas como indirectas."
+    },
+    {
+      "text": "Divulgar información sobre consumos, producción y transporte en toda la cadena de suministro del cobre.",
+      "quote": "Por lo anterior, resulta clave avanzar hacia una mayor apertura de información y divulgación de los consumos, procesos productivos, servicios logísticos, entre muchos otros aspectos, en toda la cadena de valor de la minería del cobre."
+    },
+    {
+      "text": "Volver a evaluar en futuras investigaciones las categorías de emisiones que quedaron fuera del cálculo.",
+      "quote": "Las categorías no reportadas en el presente estudio fueron excluidas debido a la falta de información representativa de la industria, sin embargo, se recomienda evaluar nuevamente su incorporación o exclusión en futuros estudios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

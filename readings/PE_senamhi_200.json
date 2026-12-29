@@ -47,7 +47,8 @@
       ],
       "place": "Puerto Esperanza y Puerto Maldonado",
       "period": "julio de 2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En julio, el Hospital Central de Madre de Dios atendió alrededor de 200 casos de neumonía.",
@@ -70,9 +71,17 @@
       ],
       "place": "Madre de Dios",
       "period": "2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza un solo friaje, ocurrido en julio de 2000, por lo que no permite afirmar que todos los friajes produzcan los mismos efectos. El reporte atribuye principalmente la neumonía al frío, pero no demuestra por sí solo una relación causal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de un modelo sobre la atmósfera durante el friaje en Sudamérica, entre el 8 y el 13 de julio de 2000.",
+    "quote": "Se realizó un análisis físico de la estructura vertical de la troposfera, antes, durante y después del evento Friaje, ocurrido entre el 8 y 13 de julio del año 2000, utilizando las salidas del Modelo Global de CPTEC."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

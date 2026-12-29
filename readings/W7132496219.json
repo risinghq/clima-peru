@@ -50,7 +50,8 @@
       ],
       "place": "mar peruano, especialmente Puerto Pizarro, Chicama-Chimbote y Callao-Pisco",
       "period": "1988–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el mar peruano, la producción de vida marina alcanza sus máximos en primavera y verano y sus mínimos en invierno y otoño.",
@@ -69,7 +70,8 @@
       ],
       "place": "mar peruano",
       "period": "1988–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante los eventos de El Niño estudiados, bajó la producción de vida que alimenta al ecosistema del mar peruano.",
@@ -88,7 +90,8 @@
       ],
       "place": "mar peruano",
       "period": "1988–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La producción de vida que alimenta al ecosistema del mar peruano no mostró una tendencia clara en el periodo estudiado.",
@@ -106,9 +109,17 @@
       ],
       "place": "mar peruano",
       "period": "2002–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La producción fue calculada con un modelo que combina datos satelitales y observaciones, no medida continuamente en todo el mar. El estudio no permite afirmar por sí solo cómo cambiarán las pesquerías o la producción en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con datos de barcos y satélites la producción de vida marina frente al Perú entre 1988 y 2021.",
+    "quote": "Se utilizó un modelo bio-óptico para calcular la producción primaria integrada (PPI) en el Sistema de Afloramiento de Humboldt (3°S – 20°S) dentro de las 200 millas náuticas, usando datos de cruceros de investigación y satelitales desde 1988 hasta 2021."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

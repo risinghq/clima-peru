@@ -45,9 +45,22 @@
       ],
       "place": "costa norte del Perú",
       "period": "2041–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones consideran un escenario en el que las emisiones aumentan durante el siglo. Los autores advierten que existe gran incertidumbre sobre lo que sucederá y que los modelos tienen dificultades para representar las lluvias en los Andes y la Amazonía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con cinco simulaciones el clima de América del Sur entre 1961 y 1990 y un escenario futuro de 2011 a 2100.",
+    "quote": "Para isto utilizam-se cinco modelos globais do IPCC AR4 (CCCMA, GFDL, HadCM3, MIROC e GISS), para o clima do século XX (1961-1990 - 20C3M) e para o cenário futuro SRES_A2 (2011-2100)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con más profundidad cómo se representa la zona de baja presión sobre el continente sudamericano.",
+      "quote": "No entanto, este é um assunto que precisa ser investigado com mais profundidade em estudos de modelagem, uma vez que alguns dos modelos do IPCC AR4 (HadCM3 e GISS) podem estar simulando uma baixa composta (baixa do Chaco mais a baixa do Noroeste Argentino), devido a sua grande extensão sobre o continente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

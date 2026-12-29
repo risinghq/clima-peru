@@ -37,7 +37,8 @@
       ],
       "place": null,
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, faltan métodos para valorar el agua conservada, lo que dificulta evaluar los ahorros y el retorno de las inversiones.",
@@ -53,7 +54,10 @@
       ],
       "place": null,
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "El modelo de fondos de agua de Lima podría fortalecer la protección de las cuencas si se incorpora al mecanismo nacional.",
@@ -77,9 +81,22 @@
       ],
       "place": "cuencas de Lima",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La tesis propone incorporar la experiencia de Aquafondo, pero no demuestra todavía cuánto aumentaría el agua disponible ni cuánto dinero se ahorraría. Tampoco prueba resultados de largo plazo de ese modelo aplicado en otras cuencas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la aplicación de un mecanismo de conservación en Perú y las fortalezas de los fondos de agua, incluido el de Lima.",
+    "quote": "Para desarrollar la investigación se hizo un diagnóstico de la implementación del MERESE en el Perú, se analizaron los factores que condicionan su implementación y se identificaron las fortalezas de los fondos de agua y sus vínculos con el MERESE."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer la capacidad de las instituciones para ampliar el uso de mecanismos de conservación en Perú.",
+      "quote": "Para permitir un uso más generalizado de esos mecanismos, es necesario fortalecer la capacidad institucional porque los mecanismos de mercado y la mayoría de las herramientas económicas solo pueden funcionar con éxito si hay instituciones que los respalden."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

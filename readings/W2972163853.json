@@ -54,7 +54,8 @@
       ],
       "place": "caserío El Tambo",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Familias de Cajamarca cuentan que ahora se siembra en partes altas donde antes el frío impedía cultivar.",
@@ -74,9 +75,19 @@
       ],
       "place": "jalcas de Cajamarca",
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Es un estudio cualitativo basado en relatos de campesinos de Cajamarca, no una medición del clima para toda la región. No permite atribuir estos cambios únicamente al cambio climático ni separar sus causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Conversaron con campesinos de El Tambo, Cajamarca, durante una visita entre fines de 2016 e inicios de 2017.",
+    "quote": "No período entre o controverso Natal de 2016 e o início de ano de 2017, a primeira autora retornou ao caserío El Tambo para iniciar uma pesquisa de caráter qualitativo com os(as) camponeses(as) sobre o tema das mudanças climáticas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

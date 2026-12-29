@@ -43,7 +43,10 @@
       ],
       "place": "San Pedro de Pilas, Yauyos",
       "period": "época seca e inicio de lluvias",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Pedro de Pilas, las emisiones por kilo de leche fueron menores al comenzar las lluvias que en la época seca.",
@@ -65,7 +68,10 @@
       ],
       "place": "San Pedro de Pilas, Yauyos",
       "period": "época seca e inicio de lluvias",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Pedro de Pilas, las vacas liberaron más metano al comenzar las lluvias que durante la época seca.",
@@ -87,7 +93,10 @@
       ],
       "place": "San Pedro de Pilas, Yauyos",
       "period": "época seca e inicio de lluvias",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Pedro de Pilas, no hubo una diferencia clara en las emisiones de óxido nitroso por vaca entre ambas épocas.",
@@ -106,9 +115,19 @@
       ],
       "place": "San Pedro de Pilas, Yauyos",
       "period": "época seca e inicio de lluvias",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son estimaciones basadas en ecuaciones, no mediciones directas de los gases. Solo consideran las emisiones de las vacas y su estiércol, por lo que no representan toda la huella climática de la ganadería ni permiten afirmar que una época cause la otra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 7 productores y midieron sus vacas en San Pedro de Pilas durante la época seca y el inicio de lluvias.",
+    "quote": "La recopilación de información y toma de muestras se desarrolló con 7 productores de ganado bovino durante cada época, a ellos se les aplicó encuestas sobre su sistema productivo y se realizó mediciones en el animal."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

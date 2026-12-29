@@ -54,9 +54,22 @@
       ],
       "place": "distritos del Perú",
       "period": "hasta el 27 de junio de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Muchos casos sin síntomas y la falta de pruebas pueden haber dejado fuera contagios y muertes. Los autores advierten que estas relaciones podrían no mantenerse durante toda la pandemia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los contagios y las muertes por coronavirus con datos del clima, el ambiente y la densidad de población en distritos del Perú hasta el 27 de junio de 2020.",
+    "quote": "We explored the relationship between the cumulative number of infections and mortality cases with climate (temperature, precipitation, solar radiation, water vapor pressure, wind), environmental data (elevation, normalized difference vegetation index or NDVI, particulate matter at 2.5 μm or PM2.5 and NO2 concentration), and population density in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si la relación entre el coronavirus y los factores climáticos y ambientales en el Perú se mantiene con el tiempo.",
+      "quote": "We conclude that environmental and climatic factors do play a significant role in the transmission and case fatality rates in Peru, however further study is required to see if these relationships are maintained over time."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

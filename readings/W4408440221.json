@@ -68,7 +68,8 @@
       ],
       "place": "lago Titicaca y río Desaguadero",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Regular la salida del lago Titicaca reduciría los riesgos actuales, pero sería menos eficaz ante climas futuros.",
@@ -88,9 +89,19 @@
       ],
       "place": "lago Titicaca",
       "period": "1982–2016 y 2036–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados futuros dependen de escenarios de temperatura y lluvia. El texto no permite saber cuál de esos escenarios ocurrirá.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las salidas naturales y reguladas del lago Titicaca con datos del clima de 1982 a 2016 y escenarios futuros.",
+    "quote": "To address this issue, we used an integrated water balance model to evaluate both natural and regulated release options under observed climate conditions (1982–2016) and future scenarios of precipitation and air temperature."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

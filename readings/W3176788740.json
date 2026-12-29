@@ -55,7 +55,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "enero–abril de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Una señal diaria permitió detectar esa franja 11 días antes del máximo de lluvia en el noroeste costero del Perú.",
@@ -78,7 +79,10 @@
       ],
       "place": "Bernal, Piura",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En 2017, el mar estuvo muy cálido y los vientos del norte y del oeste precedieron las lluvias fuertes en la costa norte peruana.",
@@ -104,9 +108,17 @@
       ],
       "place": "costa norte del Perú",
       "period": "febrero–marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se concentra en un solo evento, entre enero y abril de 2017. La señal se probó con datos de una estación costera y no demuestra que siempre anticipe lluvias en todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias, vientos, temperatura del mar y datos atmosféricos cerca de la costa peruana a inicios de 2017.",
+    "quote": "En este estudio se analiza el comportamiento de la segunda banda de la Zona de Convergencia Intertropical (ZCIT) cerca de la costa peruana a inicios de 2017 usando precipitación, vientos superficiales, temperatura superficial del mar y variables atmosféricas en diferentes niveles isobáricos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

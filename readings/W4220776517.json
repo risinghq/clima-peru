@@ -45,7 +45,8 @@
       ],
       "place": "costa peruana",
       "period": "1950–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los vientos frente a la costa peruana son más fuertes entre Lima y Marcona que en las zonas vecinas.",
@@ -66,9 +67,17 @@
       ],
       "place": "entre Lima y Marcona",
       "period": "1950–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis no permite atribuir con certeza los cambios del viento al calentamiento climático. Las relaciones observadas entre viento y temperatura del mar no prueban por sí solas una causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de viento y temperatura del mar entre 1950 y 2019 para conocer las variaciones del ascenso de aguas profundas frente a la costa peruana.",
+    "quote": "Using long-term wind data (1950-2019) and SST data from ERA5, the upwelling components were analyzed to obtain information about decadal trends in the mean state and their variability."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

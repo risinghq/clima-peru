@@ -51,7 +51,8 @@
       ],
       "place": "cabecera de la cuenca del río Mariño",
       "period": "2025–2055",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cabeceras de Abancay, plantar árboles no cambiaría de forma importante el agua disponible al 2050.",
@@ -71,7 +72,10 @@
       ],
       "place": "cuencas de Rontoccocha y Ccayllahuasi",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Si se degradan los pastizales, bosques y bofedales de las cabeceras de Abancay, podría haber más agua en lluvias y menos en época seca.",
@@ -95,9 +99,26 @@
       ],
       "place": "cuencas de Rontoccocha y Ccayllahuasi",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio se concentra en cuatro subcuencas altoandinas que aportan agua a Abancay, por lo que sus resultados no representan a todo el Perú. Los autores señalan que los registros locales fueron escasos y que las simulaciones tienen incertidumbres.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo cambia el agua en la cuenca del río Mariño, usando datos del clima y los caudales de Rontoccocha.",
+    "quote": "Se utilizaron datos hidrometeorológicos del Sistema de Monitoreo Ecohidrológico de Rontoccocha (SMEHR) y del modelo hidrológico SWAT para representar el comportamiento hidrológico de la cuenca."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar las intervenciones previstas para conservar los ecosistemas en la cuenca del río Mariño.",
+      "quote": "Nosotros concluimos que el escenario proyectado del MERESE al 2050 favorable a la forestación no va aportar significativamente a los recursos hídricos en la cuenca de estudio, produciendo que se tengan que reevaluar otras alternativas más eficientes y sostenibles de conservación de ecosistemas."
+    },
+    {
+      "text": "Priorizar en las cabeceras de Abancay medidas que almacenen agua y controlen los sedimentos.",
+      "quote": "Este resultado, nos conduce a reevaluar las intervenciones que se están priorizando por el MERESE como, por ejemplo, priorizar las intervenciones que aporten a la regulación hídrica mediante el incremento en los almacenamientos de agua, asimismo, intervenciones que aporte al control de sedimentos como consecuencia del incremento de la escorrentía superficial."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

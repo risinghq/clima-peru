@@ -98,7 +98,10 @@
       ],
       "place": "Chachapoyas",
       "period": "25 de junio–15 de agosto de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Chachapoyas, una cocina solar podría evitar entre 57 y 61 kilos de dióxido de carbono al mes.",
@@ -121,9 +124,24 @@
       ],
       "place": "Chachapoyas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las pruebas se hicieron en un solo lugar y solo entre junio y agosto de 2024, durante el día. El estudio no demuestra cuánto funcionaría el equipo durante todo el año ni cuánto ahorrarían realmente los hogares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la temperatura y la radiación solar al cocinar cuatro tipos de granos en Chachapoyas, entre el 25 de junio y el 15 de agosto de 2024.",
+    "quote": "Four grain types (Zea mays L., Triticum aestivum, Zea mays var. morochon, and Hordeum vulgare) were tested to assess temperature evolution, exposure time, and incident solar radiation."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si añadir materiales que guardan calor y seguimiento automático permite usar la cocina solar después del atardecer.",
+      "quote": "Future studies should explore the inclusion of phase-change materials and automatic tracking systems to extend usability after sunset and thermal autonomy."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

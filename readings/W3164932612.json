@@ -97,7 +97,8 @@
       ],
       "place": "Perú",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cajamarca y Cusco hay poblaciones de cacao que podrían tolerar tanto la sequía como las condiciones de gran altitud.",
@@ -118,9 +119,36 @@
       ],
       "place": "Cajamarca y Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La aptitud climática no permite saber cuánto producirán las plantas ni la calidad del cacao. El estudio tampoco incorpora de forma directa los futuros cambios en plagas y enfermedades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos las zonas aptas para cacao cultivado y silvestre en Perú, usando 19 700 y 1 200 registros de presencia, respectivamente.",
+    "quote": "Drawing on 19,700 and 1,200 presence points of cultivated and wild cacao, respectively, we modelled their suitability distributions using multiple ensemble models constructed based on both random and target group selection of pseudo‐absence points and different resolutions of spatial filtering."
+  },
+  "recommendations": [
+    {
+      "text": "Dirigir la expansión del cacao en Perú hacia zonas que seguirán siendo aptas o llegarán a serlo.",
+      "quote": "Because cacao cultivation in Peru has been expanding at an annual rate of 9.1% in recent years (MINAGRI, 2018), new expansion efforts should be directed towards areas that will remain or will become suitable into the future rather than the predicted contraction areas in the northern and central Amazon (Figure 3)."
+    },
+    {
+      "text": "Evitar que la expansión del cacao en la Amazonía sur cause deforestación o invada áreas protegidas.",
+      "quote": "However, some of TABLE 2 Overview of general trends in response curves of cultivated and wild cacao suitability (Y-axis) to different climate variables"
+    },
+    {
+      "text": "Investigar cómo afectará el cambio climático a las cosechas de cacao, incluidas las plagas y enfermedades.",
+      "quote": "Because suitability is not necessarily correlated with yield quantity or quality (Ramirez-Villegas et al., 2013), future stud-ies should asses the expected impacts of climate change on cacao yields, also including indirect effects such as altered incidence of pests and diseases (Gateau-Rey et al., 2018)."
+    },
+    {
+      "text": "Incluir los cacaos resistentes identificados en programas de mejoramiento del cultivo a largo plazo.",
+      "quote": "In the longer term, these genotypes should be included in breeding programmes aimed not only at enhancing climate change tolerance but also yield quantity and quality, pest resistance and low heavy metal accumulation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -62,7 +62,10 @@
       ],
       "place": "reservorio Poechos, cuenca del río Chira",
       "period": "12,6 años",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Poechos, el río quedó seco 70 días de 2024 mientras los canales recibían tres veces el agua necesaria para mantener su caudal de referencia.",
@@ -85,7 +88,10 @@
       ],
       "place": "reservorio Poechos, cuenca del río Chira",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Poechos, la regulación redujo en 87% el caudal que el río iguala o supera la mitad del tiempo y elevó los días sin agua de ninguno a 92.",
@@ -109,9 +115,17 @@
       ],
       "place": "cuenca del río Chira",
       "period": "12,6 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La relación con El Niño es una hipótesis preliminar basada en solo 12 veranos y no demuestra una causa. El registro describe Poechos y no permite generalizar sus reglas a todos los reservorios del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron durante 12,6 años las entradas y salidas diarias de agua del reservorio de Poechos, en el norte del Perú, y comprobaron el balance de dos maneras independientes.",
+    "quote": "We read it from 12.6 years of daily gauging of inflow and every outlet of the Poechos reservoir (northern Peru), whose balance closes by two independent routes (r² = 0.979 and 0.977)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

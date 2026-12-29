@@ -71,9 +71,33 @@
       ],
       "place": "Ucayali",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación de emisiones por pérdida de bosque corresponde a un escenario calculado, no a una medición de tala ocurrida. La relación territorial entre cacao y deforestación no permite afirmar que el cultivo haya causado esa pérdida de bosque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Reducir las emisiones por el cambio de uso del suelo y usar los fertilizantes de manera responsable en los cultivos de cacao de Ucayali.",
+      "quote": "Las prácticas de manejo del cultivo para la reducción de emisiones deben ser orientadas a la reducción de las emisiones por el cambio en el uso del suelo y el manejo racional de fertilizantes."
+    },
+    {
+      "text": "Diversificar la producción en las chacras de Ucayali para reducir los riesgos de mercado y de plagas y enfermedades.",
+      "quote": "A su vez, se recomienda la diversificación productiva en la chacra para mitigar los riesgos de mercado y fitosanitarios, dada su alta sensibilidad a las caídas de precio."
+    },
+    {
+      "text": "Identificar cuánto fertilizante conviene usar y cuáles son los insumos más económicos según los suelos de Ucayali.",
+      "quote": "Para lograr mejoras en los medios de vida es necesario identificar los niveles económicamente óptimos de fertilización, así como los insumos más costo eficientes para la región, de acuerdo con las características de sus suelos."
+    },
+    {
+      "text": "Incluir actividades complementarias que generen ingresos en los primeros años de producción de cacao en Ucayali.",
+      "quote": "También, es necesario incluir actividades complementarias que mejoren el flujo de caja en los primeros años productivos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

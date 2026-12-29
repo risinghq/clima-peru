@@ -40,7 +40,8 @@
       ],
       "place": "sector costero entre Lurín y Pucusana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa entre Lurín y Pucusana, los factores sociales elevan la vulnerabilidad y los físicos la reducen.",
@@ -60,9 +61,17 @@
       ],
       "place": "sector costero entre Lurín y Pucusana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El artículo no demuestra que el nivel del mar ya esté subiendo ni calcula daños futuros. Sus resultados dependen de las seis variables usadas y de las trece unidades evaluadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron datos físicos y sociales de la costa entre Lurín y Pucusana para clasificar su vulnerabilidad ante una posible subida del mar.",
+    "quote": "The integration of the six variables in the IVC allowed the study to categorize four different degrees of vulnerability of the coastal sector (very high, high, moderate, low, and very low)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

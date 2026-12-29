@@ -43,7 +43,8 @@
       ],
       "place": "cuenca Crisnejas",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Crisnejas, el riego, la tenencia y el tamaño de la chacra se relacionan con aplicar más prácticas frente al cambio climático.",
@@ -65,9 +66,28 @@
       ],
       "place": "cuenca Crisnejas",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no evalúa los efectos de largo plazo de estas prácticas sobre la reducción de emisiones. Tampoco analiza la producción, el almacenamiento de alimentos, los residuos ni los servicios financieros y de conocimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 340 familias agricultoras de la cuenca Crisnejas y analizaron sus decisiones de aplicar prácticas frente al cambio climático.",
+    "quote": "Se encuestaron 340 UA familiares utilizando un marco de análisis que combina modelos probit multivariados y ordenados para analizar las decisiones de adopción de ACI."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la diversidad agrícola para lograr una agricultura equilibrada en la cuenca Crisnejas.",
+      "quote": "Los resultados indican la necesidad incrementar la agrobiodiversidad para lograr un sistema funcional y equilibrado, desde el punto de vista económico, ecológico y sociocultural y de diseñar cuidadosamente paquetes de estrategias de adaptación/mitigación para abordar los efectos del cambio climático en la agricultura del Perú."
+    },
+    {
+      "text": "Diseñar con cuidado estrategias de adaptación y reducción de emisiones para la agricultura del Perú.",
+      "quote": "Los resultados indican la necesidad incrementar la agrobiodiversidad para lograr un sistema funcional y equilibrado, desde el punto de vista económico, ecológico y sociocultural y de diseñar cuidadosamente paquetes de estrategias de adaptación/mitigación para abordar los efectos del cambio climático en la agricultura del Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

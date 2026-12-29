@@ -95,7 +95,8 @@
       ],
       "place": "Andes altos",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Nueve especies de papa silvestre de Sudamérica podrían ayudar a mejorar la resistencia al tizón tardío en Perú.",
@@ -114,9 +115,26 @@
       ],
       "place": "Sudamérica",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las pruebas se hicieron en invernadero y con un solo tipo del patógeno. Por eso no permiten asegurar que la resistencia funcione igual en campo ni contra todas las variantes de la enfermedad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron en invernadero 508 muestras de papas silvestres y variedades nativas frente a un tipo de tizón tardío.",
+    "quote": "This study assessed 508 accessions (79 wild potato species and 429 landraces from a cultivated core collection) held at the International Potato Center genebank for resistance to LB."
+  },
+  "recommendations": [
+    {
+      "text": "Sembrar las variedades de papa susceptibles al tizón tardío en zonas y temporadas menos húmedas.",
+      "quote": "The high percentage (73%) of potato landraces susceptible to LB in our study suggests the importance of implementing disease control measures, including planting susceptible genotypes in less humid areas and seasons or switching to genotypes identified as resistant."
+    },
+    {
+      "text": "Cambiar a variedades de papa identificadas como resistentes al tizón tardío.",
+      "quote": "The high percentage (73%) of potato landraces susceptible to LB in our study suggests the importance of implementing disease control measures, including planting susceptible genotypes in less humid areas and seasons or switching to genotypes identified as resistant."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

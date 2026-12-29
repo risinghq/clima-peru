@@ -135,7 +135,8 @@
       ],
       "place": "Quistococha",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quistococha, los troncos de aguaje liberan mucho metano, mientras algunos árboles de ambos bosques podrían absorberlo.",
@@ -154,7 +155,8 @@
       ],
       "place": "Quistococha",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quistococha y Maludam, en Malasia, el suelo concentra la mayor parte del intercambio de gases que calientan el planeta.",
@@ -173,9 +175,17 @@
       ],
       "place": "Quistococha",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación incluye un bosque en Perú y otro en Malasia, por lo que no permite generalizar a todos los bosques pantanosos tropicales. Además, el aporte de los troncos se estimó solo con las especies dominantes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron tres gases en el suelo y los troncos de dos bosques pantanosos tropicales, en Quistococha y Maludam.",
+    "quote": "We conducted simultaneous measurements of CO2, CH4 and N2O fluxes from both soil and tree stems using soil and stem chamber in two contrasting tropical peat swamp forests: a nutrient-rich in Quistococha, Peru and a nutrient-poor in Maludam, Sarawak, Malaysia."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

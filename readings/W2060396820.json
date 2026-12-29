@@ -58,7 +58,8 @@
       ],
       "place": "altiplano de Perú y Bolivia",
       "period": "siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el altiplano de Perú y Bolivia, podría caer más lluvia en tormentas intensas y haber periodos secos más largos.",
@@ -76,9 +77,22 @@
       ],
       "place": "altiplano de Perú y Bolivia",
       "period": "siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones de lluvia tienen una incertidumbre considerable. Los modelos representan áreas extensas y presentan sesgos de temperatura y lluvia, por lo que los resultados requieren más pruebas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron proyecciones de varios modelos del clima para el altiplano de Perú y Bolivia durante el siglo XXI.",
+    "quote": "Global climate models in the Coupled Model Intercomparison Project (CMIP3) archive are employed to qualitatively evaluate the direction of change in twenty-first-century projections of the annual cycle, indexes of extremes, and soil moisture."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar las proyecciones del clima del altiplano con modelos de mayor resolución.",
+      "quote": "The results presented here will require further testing with improved, higher resolution climate models."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

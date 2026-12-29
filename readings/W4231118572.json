@@ -44,7 +44,8 @@
       ],
       "place": "Madre de Dios",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Madre de Dios, casi dos tercios del bosque perdido por minería de oro provienen de métodos artesanales, más que de maquinaria pesada.",
@@ -67,9 +68,26 @@
       ],
       "place": "Madre de Dios",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Es una revisión descriptiva de cinco artículos, no una medición original. No permite atribuir toda la pérdida de bosque a una sola causa ni evaluar qué medidas reducirían la deforestación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron cinco artículos científicos sobre la pérdida de bosques en Madre de Dios, publicados entre 2007 y 2019.",
+    "quote": "Para tal propósito se seleccionaron y revisaron los artículos científicos publicados desde 2007 hasta el 2019."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar las políticas de distintos sectores y niveles de gobierno para atender la pérdida de bosques.",
+      "quote": "Ante el problema de la deforestación y degradación tiene que existir un compromiso intersectorial, con la finalidad de articular políticas intersectoriales y en multiniveles."
+    },
+    {
+      "text": "Destinar financiamiento para cumplir los compromisos ambientales y atender las causas de la pérdida de bosques.",
+      "quote": "Es necesario contar con financiamientos destinados a cumplir compromisos ambientales y evitar los impactos negativos en las respectivas regiones con el fin de atender directamente las causas de la deforestación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

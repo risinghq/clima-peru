@@ -94,7 +94,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "1965/66–2017/18",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En algunas zonas altas del sur, las heladas todavía aparecen en verano durante casi una de cada cinco jornadas.",
@@ -116,9 +117,22 @@
       ],
       "place": "regiones central y central-oeste del altiplano sur",
       "period": "1981–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La relación entre lluvia, nubes y temperatura es una hipótesis, no una explicación demostrada. Los datos interpolados no se usaron para calcular tendencias y los cambios de lluvia son variables según el lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias y temperaturas de estaciones y datos distribuidos por zona en los Andes del sur del Perú entre 1965 y 2018.",
+    "quote": "This study evaluates seasonal precipitation and temperature climatologies and trends in the period 1965/66–2017/18 for the southern Peruvian Andes using quality‐controlled and homogenized station data and new observational gridded data."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen las nubes, la reflectividad de la superficie y la humedad del suelo en la temperatura.",
+      "quote": "More profound studies would be needed to determine the effect of cloud cover on temperature, along with possible other effects such as surface albedo and soil moisture."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

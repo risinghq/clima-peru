@@ -56,7 +56,8 @@
       ],
       "place": "región del Cusco",
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cusco, ocho de cada diez encuestados que respondieron esta pregunta vivieron un evento relacionado con el clima en los cinco años previos.",
@@ -80,7 +81,8 @@
       ],
       "place": "región del Cusco",
       "period": "2011–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes del Cusco, más de la mitad de los encuestados espera que el retroceso de los glaciares continúe sin freno.",
@@ -104,9 +106,30 @@
       ],
       "place": "Andes de la región del Cusco",
       "period": "hacia el futuro",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados no se pueden extender a todo el Perú: la muestra se concentró en cinco localidades de Cusco y estuvo sesgada hacia personas jóvenes y con más educación. El estudio tampoco comparó sistemáticamente las percepciones con registros instrumentales del clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 1 316 personas en cinco localidades de Cusco mediante entrevistas cara a cara entre mayo de 2016 y enero de 2017.",
+    "quote": "Based on face-to-face interviews with a large and heterogeneous sample (N = 1316), we explored climate change perceptions in five areas in the Cusco region in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Abordar la escasez de agua y los conflictos por su distribución en las iniciativas de adaptación en Cusco.",
+      "quote": "One specific problem area that participatory adaptation efforts should address is water scarcity and resultant conflicts over the distribution of water."
+    },
+    {
+      "text": "Incluir las opiniones de la población y de especialistas en las iniciativas de adaptación en Cusco.",
+      "quote": "That is, we suggest that adaptation ini-tiatives should consider both local voices and academic experts."
+    },
+    {
+      "text": "Comparar las percepciones de los cambios ambientales con registros del clima y las expectativas de especialistas.",
+      "quote": "To the extent that such instrumental data and predictions are available at the level of towns, future research could close these gaps and thereby help to better understand the extent to which people are capable of accurately perceiving different climate-related events and changes and to identify possible gaps between lay perceptions and expert models."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

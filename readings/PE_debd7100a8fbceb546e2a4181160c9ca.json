@@ -44,7 +44,8 @@
       ],
       "place": "ciudad de Huancayo",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Cerca de Huancayo, el aumento de la temperatura coincidió con el retroceso del hielo del Huaytapallana.",
@@ -66,9 +67,22 @@
       ],
       "place": "Cordillera del Huaytapallana",
       "period": "1986–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La huella ecológica no incluye otros gases de efecto invernadero ni vertidos a los ríos, por lo que el impacto real puede ser mayor. La biocapacidad de Junín se asumió igual a la del Perú y los modelos usados no sirven para pronosticar con otros datos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 383 adultos en Huancayo y compararon datos de consumo y capacidad natural; también relacionaron temperatura y extensión glaciar entre 1986 y 2016.",
+    "quote": "El diseño de investigación fue descriptivo, correlacional; para la recolección de datos de la huella ecológica personal se determinó una muestra de 383 personas mayores de edad con un nivel de confianza del 95 % y error máximo de estimación del 5 %; para su interpretación se relacionó las variables biocapacidad y huella ecológica; luego temperatura y extensión glaciar como dimensiones del cambio climático del periodo 1986-2016, los datos no disponibles se interpolaron a través de modelos de regresión lineal y compuesto."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la capacidad natural, el consumo, la temperatura y la extensión del hielo en Huancayo para mejorar las estimaciones futuras.",
+      "quote": "El estudio ha estado limitado a datos de biocapaciad, huella ecológica, temperatura y extensión glaciar de determinados años y espacios a nivel nacional y regional, pero no existen estudios en el contexto local, por ello se sugiere realizar estudios enfocados de las variables antes citadas en Huancayo para de esta manera tener modelos de estimación que permitan tener mejores aproximaciones a futuro del comportamiento de la huella ecológica y el cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

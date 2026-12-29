@@ -43,7 +43,8 @@
       ],
       "place": "cuenca del río Pativilca",
       "period": "2030–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La cuenca del río Pativilca tiene 24 zonas donde se podrían estudiar centrales que generen electricidad con el agua del río.",
@@ -65,9 +66,36 @@
       ],
       "place": "cuenca del río Pativilca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio estima un potencial teórico y una viabilidad preliminar; no demuestra que las centrales sean rentables, construibles ni ambientalmente aprobables. Las cifras futuras dependen de los escenarios y de las simulaciones, por lo que no son pronósticos seguros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales futuros de la cuenca del río Pativilca usando datos históricos de lluvia y temperatura y proyecciones para 2030–2060 y 2070–2100.",
+    "quote": "Para corregir los sesgos de 14 modelos de circulación general, se aplicó el método de quantile mapping, generando proyecciones de caudal para los periodos 2030–2060 y 2070–2100."
+  },
+  "recommendations": [
+    {
+      "text": "Dar prioridad a las zonas 25, 18, 17 y 66 de la cuenca del Pativilca para desarrollar centrales hidroeléctricas.",
+      "quote": "Las unidades hidrográficas 25, 18, 17 y 66 deben ser consideradas de alta prioridad para el desarrollo hidroenergético inmediato, ya que combinan: − Excelente potencial técnico (pendiente, longitud y altura del cauce) − Hidrología estable o con caudales operables − Alta o muy alta resiliencia climática (+70% a +166%) − Cobertura significativa de población (>30 mil hogares en cada UH, excepto la UH 66) y beneficios económicos sólidos (S/ >9 millones en cada UH, excepto la UH 66)."
+    },
+    {
+      "text": "Evaluar los efectos ambientales y sociales de la central propuesta en la zona 64 antes de construirla.",
+      "quote": "UH 64, aunque resiliente y técnicamente viable, deberá ser evaluada con mayor detalle en términos ambientales y sociales antes de su implementación, considerando que toda intervención en zonas altoandinas requiere validación con mapas de ecosistemas frágiles, uso actual del suelo y proximidad a cabeceras de cuenca."
+    },
+    {
+      "text": "Analizar los efectos sociales y ambientales de la central propuesta en la zona 63 antes de incluirla definitivamente.",
+      "quote": "Se recomienda mayor análisis socioambiental antes de su inclusión definitiva."
+    },
+    {
+      "text": "Considerar la zona 5 del Pativilca para proyectos hidroeléctricos rurales o descentralizados.",
+      "quote": "UH 5 se recomienda como alternativa complementaria para proyectos rurales o descentralizados, especialmente en combinación con programas de electrificación o riego tecnificado."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

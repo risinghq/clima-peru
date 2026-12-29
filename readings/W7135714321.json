@@ -40,9 +40,26 @@
       ],
       "place": "distrito de Matucana, provincia de Huarochirí",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La tesis evalúa el riesgo para un periodo de retorno de cinco años. No permite saber cómo cambiará ese riesgo en escenarios futuros de cambio climático ni indica el porcentaje exacto de manzanas afectadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron el riesgo de movimientos en masa en Matucana con información geológica, topográfica, censal y catastral, considerando un periodo de retorno de 5 años.",
+    "quote": "Para ello, se empleó información geológica, topográfica, censal y catastral mediante herramientas SIG y análisis multi- criterio adaptados al contexto local."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar la gestión del riesgo en la planificación territorial de Matucana.",
+      "quote": "Finalmente, se resalta la necesidad de incorporar la gestión del riesgo en la planificación territorial de Matucana y de consolidar sistemas locales de alerta temprana, educación comunitaria y monitoreo geodinámico."
+    },
+    {
+      "text": "Consolidar sistemas locales de alerta temprana, educación comunitaria y vigilancia de movimientos del terreno en Matucana.",
+      "quote": "Finalmente, se resalta la necesidad de incorporar la gestión del riesgo en la planificación territorial de Matucana y de consolidar sistemas locales de alerta temprana, educación comunitaria y monitoreo geodinámico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

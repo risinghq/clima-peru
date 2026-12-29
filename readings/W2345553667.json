@@ -79,9 +79,17 @@
       ],
       "place": "región Tumbes",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis estima una vulnerabilidad potencial a partir de mapas y distancias; no demuestra que las inundaciones ocurran ni mide daños reales. Tampoco permite saber cuándo sucederían.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la ubicación de establecimientos públicos de salud de cuatro regiones del norte del Perú con puntos de riesgo de activación de quebradas.",
+    "quote": "An exploratory spatial analysis was performed using the geo-referenced points for at-risk areas based on the activation of gullies that were reported by the National Water Authority, and the location of the four regional public health facilities of the Ministry of Health."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

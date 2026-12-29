@@ -81,7 +81,8 @@
       ],
       "place": "unidad minera Shahuindo, Cajamarca",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una planta minera peruana proyectada, el dióxido de carbono sería 12 % más barato que el ácido sulfúrico con un crédito por carbono.",
@@ -104,7 +105,10 @@
       ],
       "place": "planta de tratamiento de Shahuindo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Cajamarca, tratar el agua minera con dióxido de carbono evitaría agregar cloruros y sulfatos y mejoraría su calidad.",
@@ -124,9 +128,26 @@
       ],
       "place": "operación minera Shahuindo",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de cuatro pruebas en recipientes de 20 litros y de una sola operación minera; los autores piden repetirlas en otros lugares. La ventaja económica depende de los precios usados y de que exista un crédito de 100 dólares por tonelada de carbono capturado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Probaron dióxido de carbono en cuatro muestras de agua minera de Cajamarca y compararon sus costos con los de ácidos para una planta proyectada.",
+    "quote": "In this investigation, CO2 was tested as an alternative way to decrease the pH of the HDS effluent, together with an economic analysis comparing the results with the use of strong mineral acids, considering a full-scale 300 m3/h plant."
+  },
+  "recommendations": [
+    {
+      "text": "Repetir las pruebas en otras operaciones mineras del Perú para evaluar los resultados en distintas condiciones.",
+      "quote": "Therefore, this investigation should be replicated in other mining operations within Peru and elsewhere to evaluate the results under other site conditions."
+    },
+    {
+      "text": "Investigar cómo aumentar la eficiencia del tratamiento con dióxido de carbono, ajustando las variables del proceso.",
+      "quote": "Further investigations should focus on how to increase the efficiency of this approach, including an optimization of the variables involved; as Lee et al. [33] recommended, reaching an optimum CO2 injection volume is important."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

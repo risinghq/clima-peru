@@ -88,7 +88,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": "1981–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante las sequías en la cuenca del Santa, el deshielo generalmente compensó la menor llegada de agua de lluvia en la zona central.",
@@ -109,9 +110,26 @@
       ],
       "place": "cuenca del río Santa",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los aportes del deshielo se calcularon con un modelo y no se comprobaron directamente con otro método. El cálculo mantuvo fija la extensión de los glaciares y no representó su retroceso durante el periodo estudiado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los aportes diarios de lluvia, nieve, glaciares y agua subterránea en la cuenca del Santa entre 1981 y 2015, usando datos de temperatura y precipitación.",
+    "quote": "For such analyses, we used the spatially-distributed cryosphere-hydrological model ‘Spatial Processes in Hydrology,’ forced with PISCO and RAIN4PE distributed meteorological data to simulate daily discharge components (rainfall-runoff, snowmelt, glacier melt, baseflow)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo cambiarán las zonas donde el deshielo compensa la falta de lluvia en la cuenca del Santa ante distintos escenarios futuros.",
+      "quote": "Further research that can advance our findings includes the application of future climate projections to better understand how these compensation zones will evolve over time under various socioeconomic and climatic scenarios."
+    },
+    {
+      "text": "Investigar futuras sequías y sus efectos sobre el agua necesaria para los ecosistemas usando distintas escalas y modelos.",
+      "quote": "Additionally, we recommend the use of multiple spatial scales, different models, and dynamic downscaling to better infer future hydrological droughts and their derived impacts on environmental flow requirements."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

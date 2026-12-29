@@ -55,7 +55,10 @@
       ],
       "place": "comunidades nativas de la Amazonía peruana",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Las comunidades amazónicas del Perú tienen acceso muy limitado al mercado regulado de carbono por barreras legales y técnicas.",
@@ -73,7 +76,10 @@
       ],
       "place": "mercado de carbono para comunidades nativas amazónicas",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el mercado voluntario, una misma reducción amazónica puede contarse para el comprador y también para el Perú.",
@@ -91,9 +97,24 @@
       ],
       "place": "territorios comunales amazónicos",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio se basa en documentos y no mide en campo las emisiones reducidas ni los ingresos de las comunidades. Sus resultados no permiten saber cuánto carbono podría reducir cada medida ni cuánto dinero recibiría cada comunidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron el catálogo peruano de 2024 y literatura especializada para identificar medidas compatibles con las comunidades amazónicas.",
+    "quote": "A partir de un análisis documental del Catálogo de Medidas de Mitigación 2024 y de literatura especializada, se identificaron quince medidas compatibles con los sistemas socioproductivos y territoriales comunales, de las cuales cinco fueron priorizadas por su mayor potencial de reducción de emisiones, viabilidad operativa y generación de co-beneficios socioambientales."
+  },
+  "recommendations": [
+    {
+      "text": "Asegurar el acceso de las comunidades nativas amazónicas al mercado regulado de carbono.",
+      "quote": "Superar esta contradicción requiere fortalecer la gobernanza climática intercultural, asegurar el acceso a mecanismos regulados y establecer condiciones habilitantes que permitan incorporar las contribuciones comunales de manera transparente, justa y alineada con los principios del Acuerdo de París."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

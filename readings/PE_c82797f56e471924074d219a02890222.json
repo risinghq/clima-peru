@@ -51,7 +51,8 @@
       ],
       "place": "costa peruana",
       "period": "1994–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Frente al Perú, la biomasa estimada de anchoveta fue menor en el escenario de El Niño y mayor en el de verano favorable.",
@@ -70,9 +71,17 @@
       ],
       "place": "aguas frente al Perú",
       "period": "1994–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que El Niño sea la única causa de los cambios, porque también considera la influencia de las estaciones. Sus autores lo presentan como un primer paso para entender los efectos de los eventos de El Niño de 2014–2016.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos acústicos de 41 recorridos científicos frente al Perú entre 1994 y 2016, usando modelos para identificar la distribución de la anchoveta.",
+    "quote": "We employed data from 41 scientific surveys (1994–2016) and Bayesian hierarchical spatial models to obtain the anchovy's spatial distribution, allowing us to identify spatial structures at specific scales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

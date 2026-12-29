@@ -46,9 +46,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no identifica la cuenca estudiada ni precisa los años de muestreo. Los resultados corresponden a la estación seca y no permiten calcular cuánto cambiará el agua disponible en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de agua de bofedales y aguas superficiales con muestras de deshielo, manantiales y lluvia en los Andes del Perú durante la estación seca.",
+    "quote": "This study uses stable isotope analysis on water samples taken from the bofedales, various surface waters, and precipitation to assess the importance of glacial meltwater in this region during the dry season."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

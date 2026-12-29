@@ -38,7 +38,8 @@
       ],
       "place": null,
       "period": "2003–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La sierra concentró los mayores daños sociales por lluvias, deslizamientos e inundaciones durante 2003–2018.",
@@ -57,7 +58,8 @@
       ],
       "place": null,
       "period": "2003–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, las provincias entre el nivel del mar y 2 000 metros tuvieron los mayores impactos por lluvias, inundaciones y deslizamientos.",
@@ -79,9 +81,22 @@
       ],
       "place": null,
       "period": "2003–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no vincula cada impacto con mediciones concretas de lluvia. Sus autores señalan que incorporar datos de precipitación permitiría enriquecer el análisis.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 69 423 registros de emergencias y sus daños en el Perú entre 2003 y 2018, por lugar y fecha.",
+    "quote": "La base de datos utilizada en la presente investigación, corresponde a las emergencias ocurridas en el Perú durante el Período 2003 – 2018, la cual está conformada por un total de 69 423 datos que describen los impactos generados por las diferentes emergencias ocurridas a nivel de distritos, provincias y departamentos."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir datos de lluvia en futuros análisis de los daños por emergencias en el Perú.",
+      "quote": "Sin embargo, consideramos que el trabajo se puede enriquecer aún más, si en los análisis se pudiera contemplar los datos de precipitaciones, para una próxima investigación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

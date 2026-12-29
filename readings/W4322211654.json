@@ -78,7 +78,8 @@
       ],
       "place": "cordillera Ampato",
       "period": "2000–2020",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En la cordillera Ampato, las lagunas glaciares pequeñas aparecieron en entre el 25 % y el 75 % de las imágenes disponibles.",
@@ -100,9 +101,17 @@
       ],
       "place": "cordillera Ampato",
       "period": "2000–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio estima la permanencia del agua a partir de imágenes satelitales, pero no demuestra que el cambio se deba a una sola causa. Tampoco permite afirmar que todas las lagunas glaciares del Perú tengan el mismo comportamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la presencia de agua en lagunas de la cordillera Ampato con 252 imágenes satelitales tomadas entre 2000 y 2020.",
+    "quote": "This process is based on LANDSAT 7 and 8 normalized difference water index (NDWI) time series data products, comprised of 252 images of the Ampato glacier mountain-range across the calendar years 2000-2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

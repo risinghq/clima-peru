@@ -43,9 +43,22 @@
       ],
       "place": "Lobos de Afuera",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos satelitales más cercanos a la costa no son confiables por la influencia de la topografía costera. Las series ubicadas más al sur no dieron buenos resultados para seguir el paso de las ondas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos satelitales del nivel del mar con mediciones de estaciones de la costa peruana; los datos satelitales abarcaron de 2002 a 2015.",
+    "quote": "La información del nivel medio del mar (NMM) que se utilizó en el presente trabajo se obtuvo de dos fuentes de datos: 1) los satélites JASON-1 y JASON-2, para el periodo 2002-2015; y 2) tres estaciones mareográficas de la costa peruana obtenidas del Sea Level Center de la Universidad de Hawaii (http://uhslc.soest.hawaii.edu/)."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar técnicas para recuperar datos del mar más cercanos a la costa peruana y mejorar el diagnóstico y pronóstico de su temperatura.",
+      "quote": "Frente a esto, se requiere aplicar técnicas que permitan “recuperar” la información que está mas cercana a la costa y, de esta manera, contar con datos más precisos que contribuyan al diagnóstico y pronóstico, básicamente, de la TSM a lo largo de la costa peruana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

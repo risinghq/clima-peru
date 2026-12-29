@@ -65,7 +65,8 @@
       ],
       "place": "valle del río Santa",
       "period": "2000–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el valle del río Santa, las lluvias y el crecimiento de las plantas comenzaron antes en años de El Niño.",
@@ -86,9 +87,17 @@
       ],
       "place": "valle del río Santa",
       "period": "2000–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El verdor de la vegetación se usó como una señal indirecta de la disponibilidad de agua. Los datos de lluvia disponibles no captan bien las diferencias entre lugares del valle.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de vegetación y datos de lluvia del valle del río Santa durante 20 años, desde 2000.",
+    "quote": "By combining a 20 year time series of MODIS Aqua and Terra VIs (from 2000 to today) and datasets of precipitation (both remote-sensing and observations) we explore recent spatial and temporal changes in vegetation and water availability by combining VIs timeseries and derived land surface phenology (LSP) with measures of wet season onset and cessation from rainfall data."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

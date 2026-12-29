@@ -71,7 +71,8 @@
       "topics": [],
       "place": "Estación Experimental Agraria El Porvenir",
       "period": "febrero de 2022–enero de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En San Martín, los espermatozoides descongelados avanzaron más rápido en línea recta en la época seca que en la lluviosa.",
@@ -91,9 +92,26 @@
       "topics": [],
       "place": "Estación Experimental Agraria El Porvenir",
       "period": "febrero de 2022–enero de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio se hizo con solo cuatro toros en un centro de San Martín. No permite afirmar que estos cambios causen más preñeces ni que ocurran igual en otras zonas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 129 muestras de semen de cuatro toros en San Martín durante 24 meses y evaluaron su movimiento después de congelarlas y descongelarlas.",
+    "quote": "Under a completely randomized design, 129 ejaculates were analyzed over 24 months from the 4 bulls available at the AI center (32 ejaculates per bull as mean)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afectan las variaciones ambientales a los toros para desarrollar formas de adaptación en centros de crianza tropicales.",
+      "quote": "It is necessary to analyze the effect of these environmental variations in order to develop adaptation strategies for breeding centers in tropical regions."
+    },
+    {
+      "text": "Investigar la resistencia del semen a la congelación con más animales de cada raza.",
+      "quote": "However, the study of breed cryotolerance could be addressed in a future study with a larger number of animals per breed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

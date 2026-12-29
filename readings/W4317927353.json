@@ -54,9 +54,17 @@
       ],
       "place": "Provincia de Candarave",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación encontrada no demuestra que El Niño sea la causa de las sequías. El modelo estima probabilidades, pero no asegura que una sequía ocurra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias de Candarave en períodos de tres meses con indicadores de El Niño y calcularon la probabilidad de sequías agrícolas.",
+    "quote": "En el artículo se analiza la información de precipitaciones en la Provincia de Candarave, ubicada en el Sur del Perú y se contrasta con diferentes índices del fenómeno ENSO para definir si existe influencia de este fenómeno sobre las temporadas secas en la región y construir un modelo probabilístico usando funciones cópula."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

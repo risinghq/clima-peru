@@ -136,7 +136,10 @@
       ],
       "place": "bosque primario de Pardo Miguel Naranjos",
       "period": "2026",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín, el café con árboles conservó más carbono y diversidad que el café en monocultivo, aunque quedó lejos del bosque primario.",
@@ -157,9 +160,24 @@
       ],
       "place": "distrito de Jepelacio, provincia de Moyobamba",
       "period": "2026",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación fue observacional y cada sistema estuvo representado por un solo sitio. El bosque primario estaba a más de 500 metros de mayor altitud que los cafetales, y los autores advierten incertidumbre en las estimaciones de carbono y su valor económico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono y la diversidad de plantas en 16 parcelas de cafetales y bosque primario de San Martín.",
+    "quote": "To study carbon payments that can profitably improve agroforestry sustainability in the Peruvian Amazon, we selected a total of 16 plots [four plots per agroforestry site (Figure 1)], each plot consisting of 500 m2."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la conservación de bosques y sistemas que combinan cultivos y árboles en la Amazonía peruana.",
+      "quote": "These differences emphasize the important role of forests and agroforestry systems in climate change mitigation and the need to prioritize their conservation to maintain cost-effective carbon sequestration."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

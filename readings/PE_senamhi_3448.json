@@ -42,7 +42,8 @@
       ],
       "place": "Cordillera Blanca, zona de Huaraz",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, el agua de los glaciares podría aumentar primero y luego caer después de alcanzar su máximo.",
@@ -66,9 +67,26 @@
       ],
       "place": "Cordillera Blanca, cuenca del río Santa",
       "period": "1950–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Es una aproximación basada en escenarios climáticos y un modelo de glaciares. No permite cuantificar con precisión la futura falta de agua; los autores señalan que harían falta mejores modelos, escenarios y datos geográficos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron proyecciones de temperatura de 2000 a 2050 en Sudamérica y la Cordillera Blanca, y las relacionaron con el agua proveniente de los glaciares.",
+    "quote": "Los resultados del análisis y salidas del modelamiento regional han sido trasladados a un sistema de base de datos sobre escenarios futuros de la temperatura del aire a 5000 m.s.n.m. para luego ser aplicados como predictores de la disponibilidad hídrica en base al escurrimiento glaciar a través de un modelamiento estadístico que correlaciona ambas variables."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir el clima como factor prioritario en la planificación del desarrollo regional de la cuenca del río Santa.",
+      "quote": "Razón por la cual se hace imprescindible una adecuada planificación de desarrollo regional que considere la variable climática como un factor prioritario para evitar catástrofes similares a las que ocurrieron años atrás en esta región."
+    },
+    {
+      "text": "Incorporar una representación más precisa de la geografía y de la forma de los glaciares al calcular el agua futura de la cuenca.",
+      "quote": "Por otro lado, es necesario considerar también la aplicación de técnicas que incorporen al modelamiento glaciar una geografía más exacta de la cuenca de estudio con el uso de modelos digitales, la geometría de la unidad glaciar (Pouyaud, 2005), todo ello a fin de contribuir a una mejor estimación del comportamiento del recurso glaciar futuro y disponer de una herramienta para la mejor gestión de este recurso en las cuencas glaciares tropicales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

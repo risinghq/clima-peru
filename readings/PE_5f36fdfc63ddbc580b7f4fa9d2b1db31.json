@@ -45,7 +45,8 @@
       ],
       "place": "cuenca del río Coata",
       "period": "1966–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Coata, en Puno, las lluvias muestran una tendencia a disminuir.",
@@ -66,9 +67,17 @@
       ],
       "place": "cuenca del río Coata",
       "period": "1994–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa cuánto cayó el rendimiento de cada cultivo ni permite atribuirle toda la variación únicamente al clima. También presenta una contradicción sobre la disponibilidad de datos de rendimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 48 años de registros de temperatura y lluvia de estaciones meteorológicas de la cuenca del río Coata, en Puno.",
+    "quote": "Para tal efecto se ha trabajado con las series históricas de temperaturas extremas y precipitaciones pluviales de 48 años de las estaciones meteorológicas seleccionadas en base a tres criterios: longitud de las series, estaciones con datos faltantes y por la consistencia."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

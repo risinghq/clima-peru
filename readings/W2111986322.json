@@ -40,7 +40,10 @@
       ],
       "place": "Santo Domingo, Alto Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Alto Piura, aprovechar el gas y el abono de una letrina con biodigestor reduciría su huella de gases de efecto invernadero.",
@@ -60,9 +63,32 @@
       ],
       "place": "Santo Domingo, Alto Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las emisiones se calcularon con supuestos sobre la descomposición de los desechos y la captura del gas. Las fugas de un biodigestor mal operado o mantenido pueden elevar considerablemente sus emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la energía y los gases asociados a cuatro tipos de letrinas en Alto Piura durante 20 años, con cálculos para su construcción y uso.",
+    "quote": "In this study, a Life Cycle Assessment (LCA) is performed on four household sanitation systems found in the region of AltoCPiura, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar qué proporción de la descomposición ocurre con y sin aire en los pozos de las letrinas.",
+      "quote": "Recent research suggests a combination of aerobic and anaerobic decomposition takes place within the pit; however, future research could more precisely determine the ratio of these processes occurring in the pit to allow for more accurate calculation of the associated biogenic emissions over the life of the latrine."
+    },
+    {
+      "text": "Precisar cuánto duran los biodigestores tubulares en zonas rurales de países en desarrollo.",
+      "quote": "Future studies can more precisely determine this technology’s service life and when applied in rural areas of developing countries and allow for more accurate description its potential to mitigate the effects of climate change."
+    },
+    {
+      "text": "Precisar las emisiones de gases de cada tipo de letrina y los materiales que se usan para construirlas.",
+      "quote": "Future research refining the calculation in terms of the actual biogenic emissions associated with each system, and to a lesser extent material inputs, would improve the accuracy of the model."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

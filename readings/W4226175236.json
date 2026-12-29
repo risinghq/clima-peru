@@ -71,9 +71,22 @@
       ],
       "place": "lagunas de Las Huaringas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las huellas de los glaciares no fueron fechadas, por lo que no se sabe exactamente cuándo avanzaron. Los cálculos de la temperatura pasada también dependen de supuestos sobre el clima y la extensión del hielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Cartografiaron las huellas de glaciares en Las Huaringas, en el norte del Perú, con imágenes satelitales y datos de altura del terreno.",
+    "quote": "Mapping was conducted using remotely-sensed optical imagery and a newly created high-resolution (∼2.5 m) digital elevation model (DEM)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cuándo ocurrieron las glaciaciones en Las Huaringas.",
+      "quote": "Further work is required to constrain the timing of glaciations, with evidence of moraines younger than the LLGM up-valley of maximum glacier extents."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,9 +44,19 @@
       ],
       "place": "La Molina",
       "period": "2030–2050",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La estimación corresponde a las condiciones de La Molina y no permite extender el resultado a todo el Perú. Tampoco precisa cuánto cambiaría el rendimiento en otras zonas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron con experimentos de riego suficiente y escaso el efecto de la falta de agua en el rendimiento del maíz amarillo en La Molina, Lima.",
+    "quote": "Experimentos en maíz amarillo, incluyendo condiciones óptimas de riego y de déficit, se llevaron a cabo en La Molina, Lima - Perú y fueron utilizados para evaluar los impactos del estrés hídrico en el rendimiento utilizándose el modelo AquaCrop."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -46,7 +46,8 @@
       ],
       "place": "Andes centrales del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "De noche, las lluvias se concentran en las crestas altas y cerca de las cabeceras de los grandes ríos de los Andes peruanos y el altiplano.",
@@ -65,9 +66,17 @@
       ],
       "place": "Andes centrales del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite calcular cambios futuros ni afirmar que el transporte de humedad sea la única causa de las lluvias. Tampoco mide directamente los daños o beneficios para la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de satélites sobre lluvia y nubosidad en los Andes del Perú y el altiplano a lo largo del día, entre temporadas y entre años.",
+    "quote": "Data obtained from NOAA’s Geostationary Operational Environmental Satellite (GOES) and NASA’s Tropical Rainfall Measuring Mission (TRMM) satellites were used to investigate the relationships between topography, large-scale circulation, and the climatology of precipitation and cloudiness in the Andes—specifically over Peru and the Altiplano Plateau—at diurnal, seasonal, and interannual time scales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

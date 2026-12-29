@@ -76,7 +76,8 @@
       ],
       "place": "Madre de Dios",
       "period": "1999–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Madre de Dios, la pérdida de bosque está afectando a mamíferos y aves, y deja menos especies en la Amazonía.",
@@ -96,9 +97,22 @@
       ],
       "place": "Madre de Dios",
       "period": "2002–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El artículo revisa investigaciones existentes y no presenta mediciones propias de campo. No permite precisar cuánto contribuyó cada actividad ni medir por separado la pérdida de cada especie.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron investigaciones existentes y reunieron datos sobre la pérdida de bosque entre 2002 y 2021 y la conservación de mamíferos y aves en Madre de Dios.",
+    "quote": "Se hizo una revisión sistemática y se analizaron estudios de investigaciones ya existentes, con lo que finalmente se obtuvieron datos estadísticos sobre la progresión de la deforestación en Madre de Dios del 2002-2021 y el estado de conservación actual de mamíferos y aves."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar una minería y una agricultura sostenibles en la Amazonía para reducir sus daños ambientales.",
+      "quote": "Es un problema que se debe solucionar, impulsar una minería y agricultura sostenible es el camino para mitigar los impactos ambientales en la Amazonía."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

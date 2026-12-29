@@ -66,7 +66,8 @@
       ],
       "place": "Punta San Juan",
       "period": "2004–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño de 2014 a 2016, los lobos finos de Punta San Juan mostraron señales distintas a las de los años previos estudiados.",
@@ -90,9 +91,26 @@
       ],
       "place": "Punta San Juan",
       "period": "2014–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber exactamente qué presas cambiaron ni confirmar que los lobos modificaron su conducta. Los autores señalan que harían falta mediciones de las presas y seguimiento de los animales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las señales de los bigotes de lobos finos de Punta San Juan con registros de temperatura del mar durante 12 años.",
+    "quote": "A Kendall’s tau correlation assessed the relationship between ever-changing SSTA and stable isotope values across all 12 years from November 2004 through 2016."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar durante más tiempo la alimentación de los lobos finos para determinar si se adaptan a los cambios del mar.",
+      "quote": "Further long term, trophic-based studies will be necessary to demonstrate the existence of true adaptations."
+    },
+    {
+      "text": "Investigar la red alimentaria de la región para comprobar posibles cambios en los productores y las zonas de alimentación.",
+      "quote": "However, an investigation into the region’s trophic structure would be necessary to support these inferences."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

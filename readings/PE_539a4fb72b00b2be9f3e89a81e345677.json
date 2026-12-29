@@ -53,7 +53,8 @@
       ],
       "place": "cuenca del río Crisnejas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Crisnejas, las familias suelen combinar varias prácticas agrícolas para adaptarse al clima.",
@@ -74,7 +75,10 @@
       ],
       "place": "cuenca del río Crisnejas",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del Crisnejas, casi nueve de cada diez fincas familiares rotan o diversifican sus cultivos.",
@@ -98,9 +102,36 @@
       ],
       "place": "cuenca del río Crisnejas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio se realizó solo en 340 fincas familiares de 15 distritos de la cuenca del Crisnejas, por lo que sus resultados no representan a todo el Perú. Las asociaciones encontradas no prueban que una condición cause directamente otra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 340 jefes de familia sobre sus fincas y prácticas agrícolas en 15 distritos de la cuenca del Crisnejas.",
+    "quote": "By stratified sampling, 340 AU house-hold heads were surveyed across 15 districts in the Crisnejas basin."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la diversidad de cultivos y animales en la agricultura peruana.",
+      "quote": "According to the findings, agrobiodiversity must be increased in Peruvian agriculture to achieve a functional and balanced system from an economic, ecological, and sociocultural perspective, as well as carefully developing adaptation/mitigation strategies to address the impacts of climate change on Peruvian agriculture."
+    },
+    {
+      "text": "Mejorar la planificación de las fincas de la cuenca del Crisnejas, dando especial atención al cuidado del suelo.",
+      "quote": "So, it is imperative that the planning and integration of the various components are improved, with a particular emphasis on improving the soil’s physical, chemi-cal, and biological properties (IAVA) and comple-mentary biodiversity of non-food utility (ICOM), which has a lower value in the basin."
+    },
+    {
+      "text": "Usar herramientas de comunicación para compartir y promover prácticas agrícolas frente al cambio climático en la cuenca del Crisnejas.",
+      "quote": "To combat cli-mate change, communication tools should also be used to share and promote knowledge about CSA."
+    },
+    {
+      "text": "Analizar con más hogares encabezados por mujeres su papel en la adopción de prácticas agrícolas en la cuenca del Crisnejas.",
+      "quote": "To shed more light on evidence of the fe-male role in the adoption of technologies reported in the literature, a more in-depth analysis is need-ed with a larger number of households headed by women."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

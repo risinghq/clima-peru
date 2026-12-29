@@ -42,7 +42,8 @@
       ],
       "place": "Rica Playa",
       "period": "febrero de 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cerro Blanco, Tumbes, el agua alcanzó 1,30 metros y afectó a unas 180 familias.",
@@ -65,9 +66,17 @@
       ],
       "place": "Cerro Blanco",
       "period": "1 de marzo de 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza un solo evento de inundación, ocurrido el 1 de marzo de 2025. Sus simulaciones no permiten estimar por sí solas la frecuencia o el tamaño de futuras inundaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las zonas inundables de la cuenca Puyango-Tumbes usando datos de lluvia de estaciones y satélites del 1 de febrero al 7 de marzo de 2025.",
+    "quote": "En el caso de CMORPH se han evaluado tres grillas las cuales están en las siguientes coordenadas:"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -71,7 +71,8 @@
       ],
       "place": "Chugay y Pataz",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La mayoría de agricultores consultados en Chugay y Pataz no toma medidas frente a los cambios del clima.",
@@ -91,9 +92,36 @@
       ],
       "place": "Chugay y Pataz",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las respuestas provienen de productores seleccionados en cuatro distritos y no representan necesariamente a todas las comunidades altoandinas. Las percepciones sobre el clima no sustituyen mediciones meteorológicas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a productores y reunieron a actores locales en Chugay, Pataz, Yauli y Quilcas durante 2022.",
+    "quote": "La información colectada fue analizada para entender las dinámicas de los sistemas agroalimentarios de los cuatro distritos durante el 2022 para identificar puntos de discusión y elaboración de estrategias de intervención."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer en las comunidades altoandinas las capacidades para manejar pastos y árboles junto al ganado y acceder a los mercados.",
+      "quote": "Muchas comunidades tienen buen potencial en la crianza de ganado, cabría considerar fortalecer capacidades en el manejo de pasturas y silvopastoril, y la inserción al mercado con capacidades de gestión empresarial para que jóvenes, y mujeres puedan verse beneficiados de la contribución que realizan a la adaptación y mitigación al cambio climático."
+    },
+    {
+      "text": "Orientar la tecnología agrícola de Quilcas a apoyar a las mujeres en la producción agropecuaria.",
+      "quote": "En tal sentido, la tecnificación de la agricultura debiera enfocarse en apoyar a las mujeres para manejar de una forma más eficiente en la producción agropecuaria."
+    },
+    {
+      "text": "Conocer mejor los alcances de la siembra y cosecha de agua en las zonas andinas beneficiadas.",
+      "quote": "La tecnología de siembra y cosecha de agua es una buena alternativa que ha sido implementada en la zona andina por el gobierno del Perú en los últimos años; es necesario conocer en más detalle sobre sus alcances a fin de orientar las actividades en las zonas que fueron beneficiadas."
+    },
+    {
+      "text": "Incluir educación nutricional en el currículo escolar de Yauli.",
+      "quote": "Hace falta incursionar en la educación nutricional, que debería ser parte de un currículo escolar para dar sostenibilidad a la alimentación saludable y mantenimiento de los medios de vida locales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

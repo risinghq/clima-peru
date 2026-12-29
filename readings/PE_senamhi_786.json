@@ -83,7 +83,8 @@
       ],
       "place": "zona norte del Perú",
       "period": "enero–20 de febrero de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En cinco ríos del norte, el caudal estuvo entre 41 % y 78 % por debajo de lo habitual en lo que iba de febrero.",
@@ -111,9 +112,17 @@
       ],
       "place": "ríos del Pacífico norte",
       "period": "febrero de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe las condiciones hasta el 20 de febrero de 2020 y no cuantifica las pérdidas económicas ni la producción finalmente cosechada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias y los caudales registrados en estaciones del norte del Perú entre enero y el 20 de febrero de 2020.",
+    "quote": "El Servicio Nacional de Meteorología e Hidrología del Perú-SENAMHI, en el marco de sus competencias realiza el monitoreo de las sequias meteorológicas, hidrológicas y agrícolas de alcance nacional, basado en la red de estaciones meteorológicas e hidrológicas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

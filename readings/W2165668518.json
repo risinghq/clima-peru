@@ -74,7 +74,8 @@
       ],
       "place": "plataforma peruana frente a Callao y Pisco",
       "period": "ca. 1400–1850",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 1820 y 1870, las aguas frente a Callao y Pisco recibieron más nutrientes y aumentó la producción marina.",
@@ -100,7 +101,8 @@
       ],
       "place": "plataforma peruana frente a Pisco y Callao",
       "period": "1820–1870",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Desde 1870, el mar frente a Callao y Pisco mantuvo una alta producción de algas y contó con más nutrientes disponibles.",
@@ -122,9 +124,17 @@
       ],
       "place": "región de afloramiento frente a Perú",
       "period": "desde ca. 1870",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La interpretación del uso de nutrientes supone que las características de las aguas profundas y de las algas fueron parecidas a las actuales. Los autores advierten que no se puede separar por completo el efecto de cambios en las especies de algas y en la composición del agua de origen.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron dos muestras de sedimentos frente a Callao y Pisco para conocer cambios desde la Pequeña Edad de Hielo hasta la actualidad.",
+    "quote": "For this study two sediment cores from the Peruvian shelf covering the time period between the Little Ice Age (LIA) and present were examined for changes in productivity (biogenic opal concentrations (bSi)), nutrient utilisation (stable isotope compositions of silicon (δ30Siopal) and nitrogen (δ15Nsed)), as well as in ocean circulation and material transport (authigenic and detrital radiogenic neodymium (ϵNd) and strontium (87Sr/86Sr) isotopes)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

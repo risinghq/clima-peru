@@ -62,9 +62,17 @@
       ],
       "place": "distrito de San Mateo, provincia de Huarochirí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La metodología solo se considera aplicable bajo las condiciones del área estudiada. El trabajo no demuestra el rendimiento real de una instalación solar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la radiación solar en San Mateo con datos de temperatura y registros de una estación durante 10 meses y datos históricos de 9 años.",
+    "quote": "To develop the models, a 10-month time series was recorded from the company's own automatic weather station, complementing the information with a 9-year record of historical data extracted from the free NASA application (POWER) for the auxiliary measurement points located throughout the district."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

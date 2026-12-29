@@ -77,7 +77,8 @@
       ],
       "place": "Cordillera Vilcanota",
       "period": "1985–2006",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En la cordillera Vilcanota subió la temperatura, mientras las lluvias se mantuvieron casi estables.",
@@ -99,9 +100,22 @@
       ],
       "place": "Cordillera Vilcanota",
       "period": "1965–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras de volumen son estimaciones y tienen una incertidumbre aproximada de 20–30 %. El aumento de humedad no se midió directamente en la zona; los autores dicen que probablemente contribuyó a la pérdida de hielo, pero no prueban por sí solo que la causó.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite, fotografías aéreas y registros climáticos de la cordillera Vilcanota entre 1962 y 2009.",
+    "quote": "For the Cordillera Vilcanota (southern Peruvian Andes), which is the second largest glacierized cordillera in Peru (after the Cordillera Blanca) and also comprises the Quelccaya Ice Cap, we assimilate a comprehensive multi-decadal collection of available glacier and climate data from multiple sources (satellite images, meteorological station data and climate reanalysis), and analyze them for respective changes in glacier area and volume and related trends in air temperature, precipitation and in a more general manner for specific humidity."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener mediciones de largo plazo en la cordillera Vilcanota para entender cómo interactúan el clima y los glaciares.",
+      "quote": "These complex interactions between climate and glaciers also show clearly the need for long-term in situ measure-ments in order to better understand the effective ongoing pro-cesses and to provide a data baseline that allows for reliable projections of future glacier and runoff evolution."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

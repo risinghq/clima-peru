@@ -99,9 +99,26 @@
       ],
       "place": "Andes peruanos",
       "period": "2001–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis abarca bosques de varios países y no ofrece resultados detallados por departamento peruano. Los datos de humedad provienen de observaciones satelitales, no de mediciones directas en cada lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon promedios de humedad del suelo con datos satelitales mensuales de 2001 a 2021 y los plasmaron en mapas de los bosques estudiados de Sudamérica.",
+    "quote": "With VSM data (m3 m−3) taken by remote and passive sensors at a spatial resolution of 0.25◦ × 0.25◦ obtained from the Copernicus Data Store website [28] for the past period from 01/2001 to 12/2021 in a monthly format, after the delimitation of the Biome 1 area for AS, the average of the values per climatic quarter was calculated (DJF = December–January– February, MAM = March–April–May, JJA = June–July–August, and SON = September– October–November) of the entire time series, and with the results a single map was gener-ated for each quarter."
+  },
+  "recommendations": [
+    {
+      "text": "Identificar el tipo de suelo en las parcelas donde se restaure el Bosque Atlántico de Brasil.",
+      "quote": "In Atlantic Forest restoration initiatives (the Brazilian biome that has undergone the greatest alteration in the original use of the soil), it is recommended carry out soil identification in the restoration plot [85]."
+    },
+    {
+      "text": "Reforzar las leyes y las medidas penales para proteger los bosques tropicales de Sudamérica.",
+      "quote": "In addition to scientific and financial support, strengthening the legislative and criminal framework that involves the preservation of tropical forest areas in South America is recommended [57]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

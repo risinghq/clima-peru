@@ -38,7 +38,8 @@
       ],
       "place": "quebrada Torre Blanca, Carabayllo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Torre Blanca, el abanico aluvial está habitado y no se observan zonas naturales donde se depositen los sedimentos.",
@@ -58,7 +59,8 @@
       ],
       "place": "abanico aluvial de la quebrada Torre Blanca, Carabayllo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Torre Blanca, una lluvia extrema con periodo de retorno de 500 años podría arrastrar 25 580,9 toneladas de sedimentos.",
@@ -81,9 +83,22 @@
       ],
       "place": "quebrada Torre Blanca, Carabayllo",
       "period": "evento de 500 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio usa lluvias uniformes sobre la quebrada y simulaciones, no una medición directa de un huaico. El modelo no representa la erosión en cárcavas ni la erosión de las orillas durante el flujo hiperconcentrado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 30 años de lluvias máximas registradas en Chosica y simularon la lluvia y el arrastre de sedimentos en Torre Blanca, Carabayllo.",
+    "quote": "Se ha realizado el análisis de frecuencias de la precipitación máxima en 24 horas de la estación Chosica y se han estimado las magnitudes para distintos periodos de retorno y se ha considerado lluvia uniforme sobre la quebrada Torre Blanca."
+  },
+  "recommendations": [
+    {
+      "text": "Registrar el flujo de agua y los sedimentos cuando se active la quebrada Torre Blanca para comprobar la simulación.",
+      "quote": "Se recomienda registrar las variables de flujo y producción de sedimentos cuando la quebrada se active a fin de usar esos datos en la validación de la simulación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "área del lago Titicaca",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el área del lago Titicaca, los meses con más viento tendieron a perder más agua por evaporación y plantas, según cálculos de 2023.",
@@ -67,7 +68,8 @@
       ],
       "place": "área del lago Titicaca",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En el área del lago Titicaca, la humedad del aire casi no se relacionó con la pérdida de agua estimada durante 2023.",
@@ -90,9 +92,30 @@
       ],
       "place": "área del lago Titicaca",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio usa datos de un solo año, por lo que no permite describir tendencias de largo plazo ni predecir sequías futuras. Las correlaciones no demuestran que la temperatura o el viento causen por sí solos la pérdida de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon promedios mensuales de temperatura, viento y humedad con la pérdida de agua estimada en Puno durante 2023.",
+    "quote": "La recolección de datos para los objetivos fue realizada en un mismo acto, los cuales fueron, los datos de las temperaturas, precipitación, la velocidad del viento y humedad 51 relativa."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar continuamente la relación entre la temperatura y la pérdida de agua en la región de Puno.",
+      "quote": "la Región de Puno, se recomienda enfocar los esfuerzos de monitoreo climático y estudios hidrológicos en la evaluación continua de la relación entre la temperatura atmosférica y la tasa de evapotranspiración."
+    },
+    {
+      "text": "Investigar cómo influyen el sol y el viento en la pérdida de agua y las sequías en Puno.",
+      "quote": "Además, se sugiere llevar a cabo análisis más detallados sobre la influencia de la radiación solar y la velocidad del viento en la evapotranspiración, considerando su impacto en la frecuencia e intensidad de los episodios de sequía en la región."
+    },
+    {
+      "text": "Investigar la relación entre la humedad del aire y la pérdida de agua en el área del lago Titicaca.",
+      "quote": "Por último, se aconseja realizar investigaciones adicionales para explorar la correlación negativa entre la humedad relativa del aire y la evapotranspiración, a fin de comprender mejor esta relación y fortalecer las estrategias de gestión hídrica en el área del Lago Titicaca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

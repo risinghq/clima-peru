@@ -46,7 +46,10 @@
       ],
       "place": "región Piura",
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Piura, el gasto público en el agro aumentó y el valor de los daños agrícolas bajó entre los dos últimos fenómenos de El Niño.",
@@ -71,9 +74,36 @@
       ],
       "place": "región Piura",
       "period": "1997–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La tesis es descriptiva y no permite demostrar que una mayor inversión causó menos daños. En vivienda no hay datos de inversión comparables para 1997-1998, y los autores señalan que los registros oficiales no coinciden plenamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de inversión pública y daños por El Niño en Piura durante 1982-1983, 1997-1998 y 2016-2017.",
+    "quote": "Se plantea hacer una investigación descriptiva de la Inversión Pública en Prevención y los Daños ocasionados por el Fenómeno de El Niño (FEN) en la Región Piura en los años 1982-1983, 1997-1998 y 2016-2017."
+  },
+  "recommendations": [
+    {
+      "text": "Construir grandes presas en Piura para contener las lluvias de El Niño, evitar inundaciones y abastecer tierras agrícolas en sequía.",
+      "quote": "Si bien se ha observado, un óptimo uso de los recursos asignados a Agricultura durante los FEN, se hace necesaria y urgente la construcción de grandes presas que contengan las lluvias provenientes de eventos FEN, esto coadyuva a solucionar dos situaciones: evitará las inundaciones en la cabecera baja del río Piura y abastecerá del líquido elemento a las tierras agrícolas de los campesinos que necesitan de las mismas en los períodos de sequía."
+    },
+    {
+      "text": "Reconstruir viviendas en Piura con criterios de durabilidad, usando los datos recogidos sobre inundaciones.",
+      "quote": "Ante la evidencia de la no optimización del presupuesto asignado a Infraestructura, específicamente Vivienda, se recomienda poner énfasis en las obras de reconstrucción, una vez recogidos los datos sobre inundaciones, a fin de que éstas se construyan con una mirada de durabilidad en el tiempo y no solamente para el período de calma entre FEN consecutivos."
+    },
+    {
+      "text": "Construir nuevos puentes entre Piura y Castilla y dar mantenimiento al cauce del río Piura.",
+      "quote": "Es de necesidad, la construcción de nuevos puentes entre los distritos de Piura y Castilla, del mismo modo dar el mantenimiento al cauce del río y buscar una solución definitiva de salida del río Piura al Océano Pacífico."
+    },
+    {
+      "text": "Educar a la población de Piura para evitar que se asiente en zonas inundables.",
+      "quote": "Se debe educar a la población para evitar que se asiente en zonas inundables o de ser posible hacer las obras de ingeniería que amerite la situación, previa evaluación y análisis de los suelos, todo esto con el fin de minimizar las pérdidas sociales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

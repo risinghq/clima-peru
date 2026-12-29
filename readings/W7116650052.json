@@ -81,7 +81,8 @@
       ],
       "place": "glaciar Yanamarey, Cordillera Blanca",
       "period": "1971–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El glaciar Yanamarey, en Áncash, podría desaparecer en una o dos décadas por el avance del deshielo.",
@@ -101,9 +102,34 @@
       ],
       "place": "glaciar Yanamarey, Cordillera Blanca",
       "period": "próximas una o dos décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No permite afirmar una fecha exacta de desaparición ni que el cambio sea igual en todos los glaciares. Los autores señalan que los modelos tienen problemas en este terreno y que faltan mediciones continuas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de mediciones en el terreno de glaciares de la Cordillera Blanca recogidos durante las últimas décadas.",
+    "quote": "Here, we present a synthesis of recent glacier evolution in the Cordillera Blanca, based on the glaciers that have been monitored with in situ glaciological measurements over the past decades."
+  },
+  "recommendations": [
+    {
+      "text": "Designar glaciares de referencia en otras regiones para ampliar su vigilancia.",
+      "quote": "Expanding reference sites to other regions could help improve geographic coverage and increase the number of glaciers monitored systematically."
+    },
+    {
+      "text": "Unificar los procedimientos de vigilancia de glaciares con estacas y drones.",
+      "quote": "(2) Exploring opportunities to standardize monitoring techniques using stakes and drones."
+    },
+    {
+      "text": "Investigar la formación, evolución y vaciado repentino de las lagunas glaciares de la Cordillera Blanca.",
+      "quote": "However, the processes of its formation, evolution and catastrophic drainage are not fully understood (Wood and others, 2021) and require a more detailed analysis."
+    },
+    {
+      "text": "Combinar mediciones de cambios en el hielo para mejorar las proyecciones de los glaciares de la Cordillera Blanca.",
+      "quote": "Finally, future research should aim to combine complementary datasets (surface mass balance and geodetic mass balance) and benefit from machine learning techniques to strengthen glacier modeling in the Cordillera Blanca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

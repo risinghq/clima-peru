@@ -63,9 +63,22 @@
       ],
       "place": null,
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El documento reúne revisiones y proyecciones, pero no calcula cuántas enfermedades o muertes futuras causará cada peligro en el Perú. Las proyecciones dependen del escenario de emisiones y presentan incertidumbres regionales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información científica nacional e internacional sobre lluvias y temperaturas extremas, y analizaron daños a la salud reportados en el Perú.",
+    "quote": "Además, realiza el análisis de los daños a la salud trazadores frente al cambio climático identificados según peligros reportados a nivel nacional."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer la planificación y el ordenamiento del territorio para evitar ocupaciones en zonas de riesgo en el Perú.",
+      "quote": "Asimismo, es importante tomar en cuenta la necesidad de fortalecer la adecuada planificación y ordenamiento territorial por parte del Estado que considere la variabilidad climática y el cambio climático con la finalidad de evitar la ocupación y el uso desordenado, informal e inadecuado del territorio en condiciones de riesgo (Decreto Supremo N°038-2021-PCM, 2021)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

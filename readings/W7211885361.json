@@ -60,7 +60,8 @@
       ],
       "place": "mar frente a la costa del Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño costero de 2017, el efecto sobre el carbono del mar frente al Perú se extendió mar adentro.",
@@ -78,9 +79,30 @@
       ],
       "place": "mar frente a la costa del Perú",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones disponibles cerca de la costa son escasas. La simulación no representa por completo los movimientos del agua cerca de la costa, lo que puede afectar las estimaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos basados en observaciones con una simulación del océano para analizar el carbono frente al Perú durante El Niño costero de 2017.",
+    "quote": "Using observation‐based p CO 2 products and a forced global physical‐biogeochemical ocean model at ~ 0.5° horizontal resolution, we quantify and decompose the carbon response to the 2017 coastal El Niño."
+  },
+  "recommendations": [
+    {
+      "text": "Dar prioridad a la detección temprana y la predicción de los episodios de El Niño costero.",
+      "quote": "Future work should therefore prioritize the early detection and prediction of coastal El Niño events (Tan et al. 2024)."
+    },
+    {
+      "text": "Mantener la vigilancia de la costa y ampliar la cobertura de satélites para observar los cambios en el mar.",
+      "quote": "Sustained coastal monitoring, enhanced satellite coverage, and high-resolution coupled physical-biogeochemical models are essential for capturing the fine-scale processes that govern these anomalies."
+    },
+    {
+      "text": "Mejorar la simulación de la capa superficial del océano para representar mejor sus cambios de carbono.",
+      "quote": "In addi-tion, the underestimated mixed-layer depth in the model may also contribute to biases in oceanic pCO2 and CO2 flux simu-lations, highlighting the need for improved mixed-layer parameterizations to better represent upper-ocean carbon dynamics (Supporting Information Section S3)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -39,7 +39,8 @@
       ],
       "place": "Andes peruanos",
       "period": "2007–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las temperaturas siguen subiendo, conservar la humedad del suelo podría ayudar a sostener las cosechas en las zonas altas del Perú.",
@@ -57,9 +58,19 @@
       ],
       "place": "Andes peruanos",
       "period": "2007–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El análisis identifica asociaciones, pero no demuestra que la humedad del suelo sea por sí sola la causa de los cambios en las cosechas. Tampoco permite saber qué medida concreta conservaría mejor la humedad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las cosechas anuales con mediciones mensuales de humedad del suelo, temperatura y otras observaciones en Ecuador y Perú entre 2007 y 2018.",
+    "quote": "To do this, we spatially aggregated monthly-average soil moisture, maximum temperature, and SIF observations of croplands with the reported national annual yields from 2007-2018."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

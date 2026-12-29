@@ -64,9 +64,36 @@
       ],
       "place": "Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que el cambio climático haya causado el evento de 2017 ni establecer cómo cambiarán a largo plazo la frecuencia o intensidad de El Niño. Tampoco prueba que una sola institución o medida evite futuros desastres.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron leyes, planes y datos del clima y entrevistaron a autoridades y personas afectadas por El Niño en Piura, La Libertad, Áncash y Lima.",
+    "quote": "This analysis, which expands upon findings from two recent studies of El Niño-related impacts in Peru (French and Mechler, 2017; Venkateswaran et al., 2017), is based on a combination of desk-based research and interview-focused fieldwork."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener la preparación ante desastres en el oeste del Perú, donde El Niño puede llegar sin aviso.",
+      "quote": "Moreover, regardless of continuing uncertainty about climate change’s long-term influence on El Niño, recent events underscore the urgent need for permanent disaster readiness in regions like western Peru where events are recurrent—and may arrive without forewarning—and where exposure and vulnerability to El Niño-related hazards is pervasive."
+    },
+    {
+      "text": "Examinar las leyes y políticas junto con su aplicación al investigar desastres en distintos lugares.",
+      "quote": "A second recommendation concerns the need to examine formal laws and policies in conjunction with the realities of their implementation in varied contexts to understand how institutional development is operationalized on the ground."
+    },
+    {
+      "text": "Involucrar a personas de distintos niveles y sectores del gobierno y la sociedad al investigar desastres.",
+      "quote": "First, we stress that addressing the complexity inherent to multi-level social and institutional systems requires stakeholder engagement and analysis across the various levels and sectors of government and society."
+    },
+    {
+      "text": "Investigar los procesos físicos mundiales y locales y su relación con las condiciones geográficas y sociales de cada lugar.",
+      "quote": "This uncertainty demands continued investigation of both global- and local-scale geophysical processes and their interactions with highly specific geographic and social contexts."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

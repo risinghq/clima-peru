@@ -52,9 +52,22 @@
       ],
       "place": "La Rinconada, distrito de Santa",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre solo 2006–2015 y una comisión de regantes, por lo que no permite generalizar a toda la cuenca. La encuesta recoge percepciones y no demuestra por sí sola que el cambio climático causó cada variación del agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura, lluvia y uso de agua en La Rinconada entre 2006 y 2015. Encuestaron a regantes en enero de 2020.",
+    "quote": "Climate change was modeled between 2006 - 2015, through temperature, precipitation, and historical evapotranspiration versus surface waters based on water availability, and the best regression equations were selected."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir en la planificación del agua las características de cada cuenca, las costumbres de sus habitantes y a todos sus usuarios.",
+      "quote": "It should include the characteristics of each basin, the behaviors, and customs of the inhabitant of the basin, as well as all users involved in the use of the water resource, as well as the authors, mention, that, in the countries of South America, simulation models have been developed to assess the effects of climate change; however, these are not yet articulated with government plans or population needs [14]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

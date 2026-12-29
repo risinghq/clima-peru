@@ -74,7 +74,8 @@
       ],
       "place": null,
       "period": "noviembre 2020 y febrero 2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En localidades de cinco departamentos de la sierra hubo entre 20 y 23 días secos seguidos entre enero y marzo.",
@@ -103,7 +104,8 @@
       ],
       "place": null,
       "period": "enero–marzo 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las lluvias superaron lo normal en zonas de la sierra occidental, pero quedaron por debajo en partes de la sierra oriental.",
@@ -133,7 +135,8 @@
       ],
       "place": null,
       "period": "1 de septiembre de 2020–20 de marzo de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El mar más cálido frente al norte coincidió con lluvias muy intensas en la costa de Piura durante marzo.",
@@ -158,9 +161,17 @@
       ],
       "place": "costa de Piura",
       "period": "primera quincena de marzo de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La pandemia redujo el número de estaciones que reportaron datos, aunque la cobertura aumentó después. El informe describe coincidencias entre el mar, la circulación atmosférica y las lluvias, pero no permite atribuir cada lluvia a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros de lluvia de estaciones de todo el Perú entre setiembre de 2020 y marzo de 2021, incluida su frecuencia e intensidad.",
+    "quote": "En esta sección se analiza el comportamiento de las lluvias, conforme a su ciclo anual, mediante las anomalías porcentuales (%), así como, la intensidad y frecuencia en base a umbrales (percentiles), días secos consecutivos y el índice se sequias (SPI)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

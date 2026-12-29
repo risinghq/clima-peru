@@ -42,9 +42,34 @@
       ],
       "place": "cuenca Vilcanota-Písac",
       "period": "año hidrológico típico",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio estima caudales medios mensuales en el punto de aforo; no permite inferir caudales diarios ni predecir con seguridad una inundación específica. Sus resultados están limitados por los datos faltantes, la distribución desigual de estaciones y una sola estación hidrológica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres formas de calcular el caudal en la cuenca Vilcanota-Písac con registros mensuales de lluvia y temperatura de 1964 a 2022.",
+    "quote": "Para ello, se usó como insumo en común data hidroclimatológica proporcionada por el SENAMHI (Servicio Nacional de Meteorología e Hidrología del Perú)."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la red de estaciones de medición en las cuencas de montaña, dando prioridad a las zonas más altas y alejadas.",
+      "quote": "Finalmente, se recomienda establecer redes de monitoreo más densas en las cuencas de montaña, priorizando las zonas más elevadas y alejadas."
+    },
+    {
+      "text": "Evaluar el uso de datos de estaciones cercanas a la zona analizada, aunque estén fuera de la cuenca.",
+      "quote": "Antes de iniciar el análisis de la información, resulta conveniente evaluar la incorporación de datos provenientes de estaciones meteorológicas ubicadas externas al área en análisis."
+    },
+    {
+      "text": "Usar registros de más de diez años para ajustar los cálculos de caudales mensuales.",
+      "quote": "Con respecto a la calibración de los caudales mensuales, se recomienda trabajar con series históricas superiores a diez años."
+    },
+    {
+      "text": "Comparar las formas de estimar el agua que se evapora y transpiran las plantas, sobre todo donde faltan datos meteorológicos.",
+      "quote": "Asimismo, se sugiere contrastar los métodos utilizados para estimar la evapotranspiración potencial, especialmente en regiones donde los datos meteorológicos disponibles son limitados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

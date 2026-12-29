@@ -44,9 +44,17 @@
       ],
       "place": "Lima Metropolitana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las mediciones de contaminación corresponden a ciertas horas y condiciones, por lo que no permiten afirmar que esos niveles se mantengan todo el día. El texto tampoco permite calcular cuánto de la contaminación proviene de cada tipo de vehículo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Relacionaron datos oficiales sobre el transporte y otros factores que influyen en la contaminación del aire en Lima Metropolitana.",
+    "quote": "Asimismo el diesel empleado en el país contiene CUADRO N* 2 SERVICIO DE TRANSPORTE PUBLICO DE PASAJEROS POBLACION MICROBUS OMNIBUS CAMIONETA AUTO- suB ENATRU EPS suB (PROY. 1990) RURAL MOVIL TOTAL TOTAL"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

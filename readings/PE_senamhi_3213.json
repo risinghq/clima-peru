@@ -44,7 +44,8 @@
       ],
       "place": "reservorios Poechos, Tinajones y Gallito Ciego",
       "period": "2008-09",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía norte y central, cuatro de cada cinco estaciones tuvieron niveles de agua superiores a su promedio histórico en 2008-09.",
@@ -71,9 +72,17 @@
       ],
       "place": "vertiente hidrográfica del Atlántico, zonas norte y centro",
       "period": "2007-08 y 2008-09",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe advierte que en las zonas sur del Pacífico y del Atlántico solo hubo una estación, por lo que no permite generalizar allí. Tampoco permite inferir tendencias climáticas de largo plazo: compara siete años, y solo cuatro en Titicaca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los niveles y caudales anuales de agua de 36 estaciones del Perú entre 2002-03 y 2008-09 para clasificar los años secos y húmedos.",
+    "quote": "Las series analizadas fueron de caudales y niveles de agua observados en 36 estaciones hidrométricas ubicados en los ríos más importantes del territorio nacional."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

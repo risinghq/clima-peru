@@ -56,7 +56,8 @@
       ],
       "place": "Alto de Poclús",
       "period": "febrero de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cuzco, el clima queda dentro de la zona de confort térmico apenas 2,6 % del tiempo del año.",
@@ -79,7 +80,8 @@
       ],
       "place": "Cuzco",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cuzco, captar el sol podría dar confort dentro de las casas durante 40,5 % del año; guardar el calor ampliaría ese periodo.",
@@ -102,9 +104,36 @@
       ],
       "place": "Cuzco",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El monitoreo interior se hizo en una sola vivienda de Alto de Poclús y durante febrero de 2021. Las estrategias se proponen principalmente a partir del clima de Cuzco y no demuestran que funcionen igual en todas las casas mesoandinas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas dentro y fuera de una vivienda en Alto de Poclús durante febrero de 2021.",
+    "quote": "During February 2021, the dry bulb temperature measured by this indoor station with the outdoor temperature taken by the official SENAMHI weather station have been compared."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el aislamiento de paredes, techos y ventanas en las casas de la zona mesoandina.",
+      "quote": "In addition to the measures mentioned above, it is necessary a considerable improvement in the thermal resistance of opaque and glass enclosures to maximize the conservation of the heat captured for as long as possible."
+    },
+    {
+      "text": "Orientar las ventanas al norte para captar el sol durante el invierno en las casas de la zona mesoandina.",
+      "quote": "Indoor Comfort Climate area 9 could be approached to the comfort zone by orienting the windows to the north in the austral winter, which corresponds to the months with the lowest temperature."
+    },
+    {
+      "text": "Usar elementos de sombra en las ventanas durante las horas centrales del día y en verano.",
+      "quote": "Employing shading elements to avoid incident radiation on the openings during the central hours of the day and in the summer is still recommendable (Figure 9)."
+    },
+    {
+      "text": "Recoger información sobre el clima de cada vivienda en las estadísticas de vivienda del Perú.",
+      "quote": "Due to this geographical and climatic diversity, it would be advisable that the statistical studies of housing in Peru collect also information on the type of climate to which each dwelling is exposed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

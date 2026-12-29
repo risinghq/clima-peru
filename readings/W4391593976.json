@@ -43,7 +43,10 @@
       ],
       "place": "Área de Conservación Regional Bosque Nublado Amaru-Huachocolpa-Chihuana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Las especies que más aportan a la vegetación aérea difieren entre dos parcelas de bosque en la reserva de Huancavelica.",
@@ -63,9 +66,17 @@
       ],
       "place": "Área de Conservación Regional Bosque Nublado Amaru-Huachocolpa-Chihuana",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Solo se estudiaron dos parcelas de media hectárea, por lo que los resultados no representan necesariamente toda la reserva. El trabajo valora el carbono almacenado, pero no calcula cuánto carbono captará el bosque en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estimaron con ecuaciones la vegetación aérea en dos parcelas de 0,5 hectáreas de bosque de montaña en Huancavelica.",
+    "quote": "Para ello se estimó la biomasa aérea (usando ecuaciones alométricas) en dos parcelas de 0,5 hectáreas establecidas en bosque de montaña altimontano (P1) y el bosque de montaña montano (P2)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

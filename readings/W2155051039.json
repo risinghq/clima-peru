@@ -36,7 +36,8 @@
       ],
       "place": "sureste del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la puna del sureste del Perú hay menos nubes al comienzo de la estación seca.",
@@ -53,9 +54,17 @@
       ],
       "place": "sureste del Perú",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa los años usados para calcular las tendencias de nubosidad. Tampoco identifica los departamentos donde se hicieron las mediciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron observaciones de campo y satélites con datos atmosféricos para analizar la altura y frecuencia de nubes en el sureste del Perú.",
+    "quote": "The thesis consists of four papers using a combination of field and satellite-based estimations of cloud heights and frequencies with reanalysis data to investigate cloud climatology, trends and variability for a TMCF in SE Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

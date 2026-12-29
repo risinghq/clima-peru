@@ -85,9 +85,32 @@
       ],
       "place": "río Tigre",
       "period": "2019–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las cifras futuras son proyecciones basadas en el comportamiento de la carretera Iquitos-Nauta, no una predicción exacta. Las emisiones son brutas y no incluyen otros gases, la regeneración del bosque ni el carbono de futuros usos del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo la pérdida de bosques y las emisiones con y sin carretera en el tramo Huambé-Marsella, en Loreto, de 2019 a 2064.",
+    "quote": "Utilizando una red neuronal de perceptrones multicapas (MLP), estimamos una deforestación de 80 071,11 ha y emisiones de 35,55 Mt CO2 -eq para el periodo 2019-2064 en el escenario habitual, mientras el escenario con la carretera generaría la mayor pérdida de bosques (303 248,79 ha) y emisiones (135,56 Mt CO2 eq)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar alternativas de transporte para la zona del río Tigre por parte del Estado peruano.",
+      "quote": "Por lo tanto, el estado peruano debe evaluar propuestas alternativas de transporte para la zona."
+    },
+    {
+      "text": "Evitar la carretera del río Tigre y mejorar el transporte fluvial y el servicio de aerotaxi, y conservar y manejar las turberas.",
+      "quote": "Por lo tanto, evitar la construcción de la carretera a lo largo del río Tigre debería compensarse con otras alternativas como la mejora del transporte fluvial, servicio de aerotaxi e impulsando la conservación y manejo sostenible de las turberas, que podrían ser considerados Vol. 29 (1) 2020. 65-87 DOI: https://doi.org/10.24841/fa.v29i1.493 83 Impacto de la construcción de la carretera Iquitos-Saramiriza sobre los bosques y turberas del río Tigre, Loreto, Perú como mecanismos viables de mitigación de las emisiones de gases de efecto invernadero a la atmósfera en el Perú."
+    },
+    {
+      "text": "Establecer medidas de conservación en los varillales del Abanico del Pastaza para proteger su carbono, plantas y animales.",
+      "quote": "Urge establecer medidas de conservación adecuadas en esta zona para proteger el carbono, las plantas y los animales especialistas de hábitats de bajos nutrientes que albergan estos ecosistemas (Díaz-Alván et al., 2017; Draper et al., 2018)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

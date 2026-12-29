@@ -37,9 +37,19 @@
       ],
       "place": "Perú",
       "period": "2004–2016",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis usó un solo registro de proyectos de créditos de carbono. No permite conocer la distribución de todos los proyectos existentes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la ubicación y concentración de proyectos de créditos de carbono verificados en el mundo, con datos de un registro internacional de 2004 a 2022.",
+    "quote": "This study examines the spatiotemporal patterns of verified carbon credit projects from 2004 to 2022, utilizing data from the Gold Standard Foundation (GSF) registry and employing spatial autocorrelation (Moran's I) and hot spot analysis (Getis‐Ord Gi*) in ArcGIS Pro."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

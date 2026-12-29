@@ -47,7 +47,10 @@
       ],
       "place": "cuenca del río Mantaro, Chupaca",
       "period": "2018–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del Mantaro, los registros muestran patrones ligados a heladas, especialmente entre junio y agosto.",
@@ -68,9 +71,34 @@
       ],
       "place": "valle del Mantaro",
       "period": "2018–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que las alertas reduzcan pérdidas en cultivos, porque no evaluó su uso en campo. Los escenarios de inversión térmica y El Niño fueron simulados, no observados durante una emergencia real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon formas de pronosticar heladas con cinco años de datos de temperatura, humedad y radiación de la cuenca del Mantaro.",
+    "quote": "Se analizaron cinco años de datos climáticos históricos del Instituto Geofísico del Perú (IGP) y SENAMHI, incluyendo temperatura, humedad y radiación."
+  },
+  "recommendations": [
+    {
+      "text": "Integrar los pronósticos en un sistema oficial de alerta temprana de heladas en la cuenca del Mantaro.",
+      "quote": "Implementar los modelos de inteligencia artificial desarrollados como parte de un sistema oficial de alerta temprana de heladas en la cuenca del Mantaro, integrándolos en las estrategias de gestión del riesgo agroclimático para facilitar la toma de decisiones preventivas en el sector agrícola."
+    },
+    {
+      "text": "Fortalecer la red de estaciones de la región que registran continuamente temperatura, humedad y radiación.",
+      "quote": "Fortalecer la red de monitoreo meteorológico en la región, priorizando estaciones que registren de forma continua variables clave como temperatura superficial, humedad relativa y radiación, asegurando así datos de alta calidad para mantener la precisión de los modelos"
+    },
+    {
+      "text": "Capacitar a técnicos, agricultores y autoridades locales de la cuenca para interpretar y usar los pronósticos de heladas.",
+      "quote": "Capacitar a técnicos, agricultores y autoridades locales en la interpretación y uso de los pronósticos generados por los modelos de inteligencia artificial, asegurando su correcta aplicación para minimizar los daños provocados por las heladas y optimizar la gestión agroclimática."
+    },
+    {
+      "text": "Actualizar los pronósticos con datos recientes y analizar los patrones del clima pasado en la cuenca del Mantaro.",
+      "quote": "Actualizar periódicamente los modelos predictivos con los datos más recientes y realizar análisis continuos de patrones climáticos históricos, garantizando que los algoritmos se adapten a los cambios derivados de la variabilidad climática y fenómenos extremos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

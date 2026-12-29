@@ -44,7 +44,8 @@
       ],
       "place": "sector Samiria, Reserva Nacional Pacaya Samiria",
       "period": "2014–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Cuando aumentaron los beneficiarios de la taricaya en Samiria, la deforestación anual tendió a bajar junto con más patrullajes comunales.",
@@ -64,9 +65,32 @@
       ],
       "place": "sector Samiria, Reserva Nacional Pacaya Samiria",
       "period": "2014–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio es correlacional y no experimental, por lo que no permite afirmar que el manejo de la taricaya causó por sí solo la reducción de la deforestación. Sus resultados corresponden a 15 grupos del sector Samiria y los registros anteriores a 2017 estaban dispersos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron registros de manejo y vigilancia de 15 grupos de taricaya en el sector Samiria, en la Reserva Nacional Pacaya Samiria, entre 2014 y 2020.",
+    "quote": "El método consistió en la revisión de registros existentes como documentos de manejo de recursos naturales y vigilancia y control de la RNPS entre 2014-2020, así como Planes de Manejo, informes de cierre de temporada, consideraciones mínimas e informe trimestral y anual."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar otros recursos naturales que puedan aprovecharse en la Reserva Nacional Pacaya Samiria para diversificar su uso sostenible.",
+      "quote": "Se sugiere realizar diagnósticos de otros recursos naturales con potencial de aprovechamiento en la Reserva Nacional Pacaya Samiria, esto con el fin de poder otorgar derechos para su manejo sostenible, y de esta manera diversificar el aprovechamiento de los recursos naturales a favor de la población local."
+    },
+    {
+      "text": "Ordenar los registros anteriores de vigilancia y control para apoyar la gestión del área protegida.",
+      "quote": "Se sugiere sistematizar la información de vigilancia y control de años anteriores a la implementación del aplicativo SMART (Herramienta de reporte y monitoreo espacial), con el objetivo de contar con información importante en la gestión del área natural protegida."
+    },
+    {
+      "text": "Fomentar investigaciones sobre los efectos ambientales, económicos y sociales del manejo de recursos en áreas protegidas.",
+      "quote": "Se sugiere al Servicio Nacional de Áreas Naturales Protegidas fomentar trabajos de investigación sobre el impacto ambiental, económico y social con relación al manejo de recursos naturales en áreas naturales protegidas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

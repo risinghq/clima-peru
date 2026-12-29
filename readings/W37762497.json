@@ -43,7 +43,10 @@
       ],
       "place": "Juanjuí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Los agricultores de cacao consultados en Juanjuí no habían encontrado cómo afrontar las inundaciones.",
@@ -63,9 +66,19 @@
       ],
       "place": "Juanjuí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuántos agricultores participaron ni permite saber si sus experiencias representan a todos los productores de Juanjuí.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a agricultores de cacao y personas clave de una cooperativa en Juanjuí y realizaron ejercicios participativos.",
+    "quote": "Interviews and Participatory Rural Appraisal techniques with cacao farmers and key persons at the cacao cooperative ACOPAGRO, in Juanjui, were conducted in order to answer the aims."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

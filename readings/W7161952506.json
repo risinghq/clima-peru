@@ -86,7 +86,10 @@
       ],
       "place": "Chorrillos, Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, el sistema solar podría recuperar su inversión en poco más de seis años bajo las condiciones financieras evaluadas.",
@@ -109,7 +112,10 @@
       ],
       "place": "Chorrillos, Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Chorrillos, la electricidad solar reduciría a casi la mitad el impacto climático frente a la red, aunque fabricar paneles genera otros daños.",
@@ -132,9 +138,32 @@
       ],
       "place": "Chorrillos, Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis representa un solo edificio y usa patrones promedio de consumo, sin captar cambios horarios ni el comportamiento de los usuarios. Tampoco incorpora explícitamente los efectos futuros del cambio climático ni los problemas locales de la red eléctrica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la producción solar de un edificio en Chorrillos con datos de consumo y clima, y evaluaron costos e impactos ambientales.",
+    "quote": "This research achieves comprehensive methodological integration by combining PVsyst-based energy simulation, economic feasibility analysis (NPV, LCOE, discounted cash flows), and life cycle environmental assessment, grounded in measured irradiance, building consumption data, and prevailing Peruvian market conditions."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar la gestión del consumo, mejoras en la envoltura y almacenamiento en futuras mejoras del edificio de Chorrillos.",
+      "quote": "Future improvement cycles should incorporate demand-side management, envelope retrofitting, and storage solutions to progressively close the remaining performance gap."
+    },
+    {
+      "text": "Investigar incentivos y formas de certificación para viviendas en economías emergentes.",
+      "quote": "Future research should investigate incentive mechanisms, performance standards, and certification pathways specifically tailored to the residential sector in emerging economies."
+    },
+    {
+      "text": "Extender la evaluación a edificios comerciales, industriales y rurales, y a otros climas y normas.",
+      "quote": "Future research should extend the proposed framework to diverse building typolo-gies including commercial, industrial, and rural applications, as well as varying climatic conditions and regulatory environments."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

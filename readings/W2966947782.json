@@ -40,7 +40,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín, algunas personas indígenas deforestan mucho en un contexto de migración, actividades ilegales e infraestructura.",
@@ -61,7 +64,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Loreto, las comunidades indígenas suelen deforestar poco, pero la cifra cambia según cómo se mida la pérdida de bosque.",
@@ -80,9 +84,26 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir directamente la baja deforestación a los títulos comunales, porque también influyen la migración, las actividades ilegales y la infraestructura. En Loreto, los métodos usados producen tasas distintas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la situación antes y después de una iniciativa para reducir la deforestación en Perú, San Martín y Loreto, mediante trabajo de campo y entrevistas.",
+    "quote": "In a before-after study of REDD+ in Peru, I examine the effect of REDD+ on Peru and the regions San Martin and Loreto."
+  },
+  "recommendations": [
+    {
+      "text": "Resolver los conflictos por la tierra en Perú para frenar la deforestación.",
+      "quote": "REDD+ needs to improve horizontal linkages outside the Ministry of the Environment and solve conflict over land in order to hinder deforestation in the future."
+    },
+    {
+      "text": "Mejorar la coordinación con entidades fuera del Ministerio del Ambiente en Perú.",
+      "quote": "REDD+ needs to improve horizontal linkages outside the Ministry of the Environment and solve conflict over land in order to hinder deforestation in the future."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,7 +47,8 @@
       ],
       "place": "costa sur, entre Nazca y Tacna",
       "period": "últimos diez mil años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa peruana, las quebradas secas pueden volver a llevar agua con lluvias intensas y poner en riesgo a poblaciones.",
@@ -69,7 +70,8 @@
       ],
       "place": "costa peruana",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, las lluvias pueden formar lagunas temporales donde la gente vuelve a sembrar camote en el desierto.",
@@ -92,9 +94,17 @@
       ],
       "place": "pampas de Congorá, entre Piura y Paita",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo se basa principalmente en observaciones de campo, documentos y una revisión directa de solo 85 sitios. Sus explicaciones sobre las causas y la antigüedad de los cambios ambientales son hipótesis y no permiten atribuir todas las lluvias pasadas a El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron datos de cincuenta años de exploraciones arqueológicas en los desiertos costeros y visitaron 85 lugares.",
+    "quote": "a. Revisión de toda nuestra información de cam-po a través de cincuenta años de exploraciones arqueológicas en los desiertos costeros."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

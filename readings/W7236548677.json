@@ -42,9 +42,34 @@
       ],
       "place": "cuenca del río Piura",
       "period": "1981–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación entre la lluvia acumulada y la lluvia máxima diaria es moderada. El estudio no permite precisar cuándo ocurren las lluvias intensas ni cuánto duran.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia máxima diaria con la lluvia total de febrero a abril en Piura, entre 1981 y 2023.",
+    "quote": "Relationship between seasonal maximum daily precipitation and FMA precipitation in Piura, Peru, from 1981–2023."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si se pueden combinar las dos formas de pronosticar la lluvia estacional para preparar a la población ante inundaciones en el norte del Perú.",
+      "quote": "Future research should investigate whether these sources of information can be combined within a unified forecasting framework to improve seasonal precipitation prediction and provide more robust guidance for flood preparedness in northern Peru."
+    },
+    {
+      "text": "Investigar formas de mejorar los pronósticos de la temperatura del mar cerca de la costa del Perú.",
+      "quote": "Future work should investigate alternative methods for improving Nino 1+2 predictability, including incorporation of ˜ additional oceanic and atmospheric predictors, exploration of coastal precursors, and comparison against alternative statistical forecasting frameworks."
+    },
+    {
+      "text": "Evaluar si los pronósticos propuestos son útiles para los protocolos de acción temprana del Perú.",
+      "quote": "While this study evaluated forecast performance using statistical metrics, future work could explicitly assess the operational value of the proposed forecasting frameworks within the context of Peru’s Early Action Protocols."
+    },
+    {
+      "text": "Repetir la selección de datos y los cálculos sin los años 1983 y 1998 para comprobar si los resultados se mantienen.",
+      "quote": "Future analyses could repeat the predictor-selection and model-fitting procedures while temporarily excluding these two years to determine whether the selected predictors, underlying climate relationships, and overall model performance remain consistent."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

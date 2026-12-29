@@ -44,9 +44,22 @@
       ],
       "place": "cinco colegios de la ciudad del Cusco",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a cinco colegios y no permiten representar a todos los estudiantes del Cusco. La encuesta y la observación describen conocimientos y hábitos, pero no prueban que una cosa cause la otra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 1 000 estudiantes de quinto de secundaria en cinco colegios del Cusco durante 2012 y compararon sus respuestas sobre el calentamiento global.",
+    "quote": "Sin embargo en el instrumento se incorporó un ítem para cruzar la información que permita identificar conceptos básicos sobre el calentamiento global y el manejo de riesgo, siendo esto los resultados obtenidos:"
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en la población estudiantil los hábitos de prevención según los intereses y necesidades de los estudiantes.",
+      "quote": "Es necesario que se continúe investigando sobre la cultura preventiva en base a los intereses y necesidades de los estudiantes en la población estudiantil para la validación de estos hallazgos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

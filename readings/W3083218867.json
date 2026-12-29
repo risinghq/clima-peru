@@ -74,7 +74,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Santa, unas 45 000 personas quedarían expuestas a desbordes de lagunas glaciares durante este siglo.",
@@ -98,9 +99,17 @@
       ],
       "place": "cuenca del río Santa",
       "period": "siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las pérdidas son una primera estimación aproximada y las incertidumbres son altas por la falta de información hidrológica, climática y socioeconómica adecuada. El estudio no permite tomar sus cifras como predicciones exactas para cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la disponibilidad de agua superficial y subterránea para distintos usos en la cuenca del Santa, entre 1981 y 2016 y en escenarios para 2050.",
+    "quote": "Here we present an integrated surface-groundwater assessment model for multiple water sectors under current conditions (1981-2016) and future scenarios (2050) of glacier shrinkage and growing water demand."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

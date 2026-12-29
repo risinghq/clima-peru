@@ -80,7 +80,10 @@
       ],
       "place": "Hualgáyoc, Cajamarca",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la planta minera de Hualgáyoc, los envases de plástico y la electricidad pesan más que la fermentación en varios impactos ambientales.",
@@ -100,9 +103,26 @@
       ],
       "place": "Hualgáyoc, Cajamarca",
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El metano no se midió directamente, y la equivalencia del abono con fertilizante mineral se supuso en el mejor caso. La aplicación en el terreno y sus efectos completos quedaron fuera del análisis.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los impactos ambientales con datos de tres lotes de residuos de comedor recogidos en Hualgáyoc durante 2024.",
+    "quote": "The treated waste corresponds to the organic fraction generated in the dining facility of the mining unit, collected in the district of Hualgáyoc (Cajamarca region, Peru) during 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Medir directamente el metano de la planta de Hualgáyoc y determinar los sólidos volátiles de los residuos.",
+      "quote": "Full generalization to other configurations requires replication with measured data from additional systems; direct methane measurement and experimental determination of substrate volatile solids are identified as priority future work."
+    },
+    {
+      "text": "Aplicar los abonos bajo una capa orgánica en los terrenos de la mina de Hualgáyoc.",
+      "quote": "However, the acidity and salinity of the products (Table 3) require subsurface application under an organic cover layer to buffer effects on the rhizosphere, in line with documented reclamation practices and reported applications of organic amendments in mining contexts."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

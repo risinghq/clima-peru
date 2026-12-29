@@ -59,9 +59,26 @@
       ],
       "place": "valle Chancay-Lambayeque, Ferreñafe",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo evaluó 72 parcelas en un valle costero y usó una estación meteorológica. Sus resultados todavía deben comprobarse en otros valles, más años y otros eventos de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos el rendimiento del arroz usando imágenes y datos del clima de 72 parcelas de Ferreñafe en 2022 y 2023.",
+    "quote": "This study proposes an integrated framework that combines multispectral time series from Sentinel-2, PlanetScope, and unmanned aerial vehicle (UAV) platforms with phenological metrics derived from the Normalized Difference Vegetation Index (NDVI), climate variables aggregated within phenology-defined windows, and machine learning algorithms to predict rice grain yield at the plot level."
+  },
+  "recommendations": [
+    {
+      "text": "Dar prioridad al seguimiento del arroz durante el llenado del grano en los cultivos costeros bajo riego.",
+      "quote": "For irrigated coastal systems, this suggests prioritizing grain-filling monitoring over the more commonly targeted heading period."
+    },
+    {
+      "text": "Evaluar si el método sirve en otros valles arroceros de la costa peruana, como Jequetepeque, Chao y Majes.",
+      "quote": "Future research should extend this protocol to other rice-growing valleys along the Peruvian coast, such as Jequetepeque, Chao, and Majes, to assess the spatial transferability of the proposed framework across contrasting gradients of climate, soil, and management."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

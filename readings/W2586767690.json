@@ -41,9 +41,32 @@
       ],
       "place": "Amazonía occidental del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis no permite determinar por sí solo cómo implementar iniciativas en cada comunidad; para ello se necesita información de los hogares y del contexto local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon zonas de la Amazonía occidental peruana según el carbono almacenado sobre el suelo, la conexión entre bosques y la probabilidad de deforestación.",
+    "quote": "It then innovates by generating models for two additional conservation measures: forest connectivity and deforestation probability."
+  },
+  "recommendations": [
+    {
+      "text": "Promover prácticas de uso del suelo que conecten los bosques en la zona estudiada de la Amazonía occidental peruana.",
+      "quote": "Given the limited area under all three criteria, stakeholders can strengthen efforts by encouraging connectivity-enhancing land use practices, incorporating areas where two criteria are met, or further facilitating nearby community involvement."
+    },
+    {
+      "text": "Incorporar zonas que cumplan dos criterios de conservación en la Amazonía occidental peruana.",
+      "quote": "Given the limited area under all three criteria, stakeholders can strengthen efforts by encouraging connectivity-enhancing land use practices, incorporating areas where two criteria are met, or further facilitating nearby community involvement."
+    },
+    {
+      "text": "Facilitar la participación de las comunidades cercanas a la zona estudiada en la Amazonía occidental peruana.",
+      "quote": "Given the limited area under all three criteria, stakeholders can strengthen efforts by encouraging connectivity-enhancing land use practices, incorporating areas where two criteria are met, or further facilitating nearby community involvement."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

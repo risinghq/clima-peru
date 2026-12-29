@@ -97,7 +97,10 @@
       ],
       "place": "parcela reforestada de CINCIA en Madre de Dios",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Madre de Dios, una hectárea reforestada con biocarbón tendría una captura neta de 1,87 toneladas de dióxido de carbono equivalente en su primer año.",
@@ -120,7 +123,10 @@
       ],
       "place": "parcela reforestada de CINCIA en Madre de Dios",
       "period": "primer año después de plantar",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, prometer carbono por cada árbol puede inflar el total porque el bosque no sostiene indefinidamente todos los árboles plantados.",
@@ -138,9 +144,36 @@
       ],
       "place": "bosques tropicales reforestados de la Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo de crecimiento representa un bosque tropical húmedo de baja altitud y no todos los proyectos de reforestación. No permite asegurar que la captura futura sea permanente, porque incendios, sequías, enfermedades, muerte o cosecha pueden reducirla.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de instalar y mantener durante un año una parcela reforestada en Madre de Dios y estimaron el carbono que acumularían el suelo, los árboles y sus raíces.",
+    "quote": "In this study, we use life cycle assessment (LCA) to empirically derive the carbon footprint of setting up and maintaining a reforestation plot for one year in a tropical forest (“Methods”)."
+  },
+  "recommendations": [
+    {
+      "text": "Pedir que las promesas de captura de carbono se expresen por hectárea y tengan en cuenta los límites del bosque.",
+      "quote": "Although advertising the carbon capture impact of each tree planted may be an effective communication strategy by reforestation platforms, these observations should motivate carbon capture verification bodies to require carbon capture claims per hectare using context-specific models accounting for ecosystem limitations, ideally supplemented by on-site surveys."
+    },
+    {
+      "text": "Reconocer los créditos de carbono en las cuentas de una empresa solo cuando la captura se haya comprobado.",
+      "quote": "While selling future carbon sequestration units can provide reforestation projects with financial inputs to help development and growth, the credits should not be recognised as contributing to a company’s greenhouse gas budget until the carbon has been sequestered and validated."
+    },
+    {
+      "text": "Incluir las emisiones de establecer parcelas reforestadas en las cuentas de carbono.",
+      "quote": "We show that GHG emissions associated with establishing the plot need to be factored into the carbon accounting."
+    },
+    {
+      "text": "Distinguir en la publicidad el carbono ya capturado de los créditos por captura futura.",
+      "quote": "Differentiation between “actual carbon stock increase” and “future carbon credits” should be clarified and marketed differently."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

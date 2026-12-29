@@ -39,7 +39,8 @@
       ],
       "place": "extremo peruano del desierto de Atacama",
       "period": "último periodo entre glaciaciones",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La costa árida del Perú fue más seca durante las glaciaciones y más húmeda entre ellas.",
@@ -56,9 +57,22 @@
       ],
       "place": "costa árida del Perú",
       "period": "últimos 500 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las condiciones antiguas se infirieron a partir de sedimentos marinos, no de mediciones directas de lluvia. Los resultados describen cambios del pasado y no permiten pronosticar por sí solos el clima futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon restos de organismos marinos y terrestres en sedimentos de la costa peruana entre el último periodo entre glaciaciones y una época más reciente.",
+    "quote": "Kapitel 6 behandelt molekulare Fossilien von marinen und terrestrischen Organismen, um Umweltbedingungen im hochproduktiven Küstenauftriebsgebiet von Peru (ODP Site 1229) während des letzten Interglazials im Vergleich zum späten Holozän zu rekonstruieren."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyeron el dióxido de carbono, el hielo y la órbita terrestre en las lluvias tropicales durante periodos entre glaciaciones.",
+      "quote": "Numerical modeling is required to test the sensitivity of past interglacial conditions and notably, the distribution and intensity of tropical rainfall to variable atmospheric CO2 concentrations, glacial ice-­‐volume, and orbital forcing."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -62,7 +62,10 @@
       ],
       "place": "bofedal de Cullhuay, cuenca alta del río Chillón",
       "period": "julio de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Cullhuay, las zonas con más humedad del bofedal también guardan más carbono en el suelo.",
@@ -82,9 +85,32 @@
       ],
       "place": "bofedal de Cullhuay, cuenca alta del río Chillón",
       "period": "julio de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El agua se calculó suponiendo dos metros de suelo y con la humedad observada en julio; no representa la capacidad máxima del bofedal. El carbono solo se midió en los primeros 30 centímetros y el estudio corresponde a un solo bofedal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el carbono y el agua a partir de muestras de suelo tomadas en 45 puntos de tres zonas del bofedal de Cullhuay, en julio de 2023.",
+    "quote": "Sampling points were randomly selected using the random function in Excel, with 15 sampling points per zone, resulting in a total of 45 points across the study area (Figure 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar y gestionar adecuadamente el bofedal de Cullhuay.",
+      "quote": "These potential consequences highlight the importance of conserving and managing the Cullhuay bofedal to maintain its ecological functions and the services it provides to local communities."
+    },
+    {
+      "text": "Investigar cómo la pendiente y las pequeñas formas del terreno influyen en la distribución del agua y el carbono en Cullhuay.",
+      "quote": "Future research should include a detailed assessment of slope and microrelief to better understand their influence on water distribution and carbon storage."
+    },
+    {
+      "text": "Considerar los cambios en las lluvias en futuras investigaciones sobre el bofedal de Cullhuay.",
+      "quote": "Precipitation dynamics were not evaluated in the present study and should be considered in future research."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

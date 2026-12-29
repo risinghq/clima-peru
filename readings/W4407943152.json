@@ -75,7 +75,10 @@
       ],
       "place": "terrazas agrícolas de Chuquibamba, provincia de Condesuyos",
       "period": "2023–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En las terrazas de Chuquibamba, reducir a la mitad el riego por goteo de la papa bajó la rentabilidad y dejó pérdidas.",
@@ -95,9 +98,32 @@
       ],
       "place": "terrazas agrícolas de Chuquibamba, provincia de Condesuyos",
       "period": "2023–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La prueba se hizo en una sola campaña y en una parcela de Chuquibamba, por lo que no permite asegurar que los resultados se repitan en todas las terrazas o años. Los costos de instalar la infraestructura de riego no fueron incluidos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cuatro formas de riego de papa en terrazas de Chuquibamba y calcularon sus costos e ingresos entre septiembre de 2023 y marzo de 2024.",
+    "quote": "The cost of production and the profitability rate for the different proposed treatments were examined, considering the data from the local agricultural market in the province of Chuquibamba, Arequipa."
+  },
+  "recommendations": [
+    {
+      "text": "Invertir en reservorios, filtros y tuberías principales para facilitar el acceso de pequeños agricultores a tecnologías de riego.",
+      "quote": "To do so, it is essential to generate investment in basic infrastructure (e.g., reservoirs, filters, and main pipelines) that allows reducing implementation costs and improving the accessibility and adoption of new technologies adapted to local socioeconomic and cultural conditions."
+    },
+    {
+      "text": "Realizar pruebas de campo que consideren los distintos microclimas de sistemas de terrazas más grandes.",
+      "quote": "This suggests the need to conduct field trials considering the variation in typical microclimates of larger terrace systems."
+    },
+    {
+      "text": "Ampliar la investigación sobre el riego reducido en terrazas a más campañas agrícolas y zonas.",
+      "quote": "Furthermore, as discussed earlier, WP is influenced by the spatial and temporal characteristics of the environment and the season, suggesting that extending the research to include additional campaigns and new study areas would be valuable."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

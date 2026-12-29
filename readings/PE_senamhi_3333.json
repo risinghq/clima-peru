@@ -43,7 +43,8 @@
       ],
       "place": "altiplanicie del Titicaca y vertientes occidentales",
       "period": "1989-1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los ríos del Titicaca llevaron 63 % menos agua de lo normal durante la sequía de 1989-1990.",
@@ -66,7 +67,8 @@
       ],
       "place": "cuenca del Lago Titicaca",
       "period": "septiembre de 1989–mayo de 1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Cajamarca tuvo el mayor porcentaje de daños a los cultivos de la sierra en la campaña 1989-1990: 80 %.",
@@ -89,9 +91,26 @@
       ],
       "place": "departamento de Cajamarca",
       "period": "campaña agrícola 1989-1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "En Puno, los datos no permiten separar cuánto de las pérdidas se debió a sequía, heladas o granizadas. Por eso, el informe no permite atribuir todos los daños agrícolas solo a la sequía. El informe da dos cifras para la falta de agua en la zona del Titicaca: 63 % en el texto y 80 % en las conclusiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales anuales de algunos ríos del Perú y clasificaron los años secos según su intensidad durante el período con datos de cada río.",
+    "quote": "Con la finalidad de- analizar la sequía en el Perú se ha realizado us recuento de estos..eventos- a- través. del tiempo, -haciendo---uso-—de--::. información anual de descargas de algunos ríos importantes (cuadro'No.1); para ello se ha clasificado los años secos y su intensidad de acuerdo” a la descarga media anual de cada río durante su período de información."
+  },
+  "recommendations": [
+    {
+      "text": "Asegurar que funcionen bien los sistemas de observación y comunicación para vigilar el clima y el agua.",
+      "quote": "2.- Asegurar que los sistemas de observación y comunicación vinculados b SE HE 6 la Vigilancia Hidrometeorológica funcionen eficazmente, proporcionando b información técnica precisa y oportuna; asi también continmar > 5£ s por mejorar la. predicción del propio clima y de lo ; e el evento de seguí ad Ce precisar su origen y can ) y uso futuro; asi también ello contribuye a : previsió n y alerta hidcológica."
+    },
+    {
+      "text": "Controlar el uso del suelo para reducir los efectos de la sequía y mantener ecosistemas sanos.",
+      "quote": "1.- El control del uso del suelo es la clave para mejorar los clima: reducir al mínimo los efectos de la sequía, permitiendo manten: microclimas y ecosistemas sanos, y productivos y una satisfactoria producción de alimentos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

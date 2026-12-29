@@ -102,9 +102,26 @@
       ],
       "place": "Pastaza-Marañón Foreland Basin",
       "period": "futuro",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio relaciona los niveles de agua con la presencia de turba, pero no demuestra por sí solo qué proceso causa su formación. Tampoco calcula cuánto carbono se perdería ni cuánto cambiarían los bosques en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el nivel del agua y las especies de árboles en 12 parcelas de Loreto; midieron el agua durante 2,5 años y los árboles en 2017.",
+    "quote": "Here, we use continuous measurements of water table depth over 2.5 years and manual measurements of pore‐water pH and electrical conductivity to understand the ecohydrological controls of these variables across the large peatland complex in northern Peruvian Amazonia."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar imágenes de radar con datos detallados de la elevación del terreno para ubicar los bosques que forman turba en la Amazonía.",
+      "quote": "In particular, approaches that use high resolution products representing the eleva-tion of the terrain, such as SRTM and height above the nearest drain-age, are needed to detect these physiographic features in Amazonia, and should be used in combination with PALSAR images, to map and understand the full distribution of peat-forming wetland ecosystems (e.g. Hastie et al., 2022)."
+    },
+    {
+      "text": "Investigar la producción y descomposición de materia orgánica en aguajales con y sin turba para entender por qué falta en algunos lugares.",
+      "quote": "Studies of the pro-ductivity and decomposition rates of organic matter in palm swamps where peat is absent, as well as where it is present, are required to understand the mechanisms that determine the absence of peat in sites that appear hydrologically suitable."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

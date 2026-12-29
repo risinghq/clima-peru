@@ -63,7 +63,8 @@
       ],
       "place": "provincia de Chanchamayo",
       "period": "2030–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Chanchamayo, los cafetaleros que notaron cambios fuertes fueron 31,3% más propensos a prepararse.",
@@ -87,7 +88,10 @@
       ],
       "place": "provincia de Chanchamayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Chanchamayo, 96% de los socios encuestados dice que su cooperativa aún no aplica medidas frente al cambio climático.",
@@ -111,9 +115,30 @@
       ],
       "place": "provincia de Chanchamayo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden a un escenario de emisiones altas y dependen de modelos climáticos, por lo que no describen un único futuro. Las encuestas a socios de dos cooperativas no representan necesariamente a todos los cafetaleros de la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 253 socios de dos cooperativas y compararon datos de lluvia y temperatura de 1981 a 2016 con proyecciones climáticas en Chanchamayo.",
+    "quote": "In addition, precipitation and temperature data from 1981 to 2016 were analyzed alongside projections from three Coupled Model Intercomparison Project Phase 5 models (Representative Concentration Pathways 8.5)."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el acceso al crédito, la financiación de innovaciones y la asistencia técnica en las zonas cafetaleras como Chanchamayo.",
+      "quote": "Consequently, adaptation policies in coffee-growing regions, such as Chanchamayo, must prioritize improving these structural conditions through enhanced credit access, financing for innovation, and more tar-geted technical assistance."
+    },
+    {
+      "text": "Investigar técnicas de manejo agrícola que ayuden a los cultivos a resistir los eventos climáticos.",
+      "quote": "Further research is required to explore agronomic management techniques that enhance crop resilience to weather events."
+    },
+    {
+      "text": "Investigar variedades de café resistentes al clima y seguir los efectos del cambio climático sobre la producción a largo plazo.",
+      "quote": "Additionally, continued research on climate-resilient coffee varieties, along with longitudinal studies, is necessary to monitor the long-term effects of climate change on coffee productivity."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

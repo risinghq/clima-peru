@@ -90,7 +90,8 @@
       ],
       "place": "La Molina",
       "period": "2021–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con poca agua y más calor, los plantones de café redujeron su fotosíntesis hacia el final de la prueba en La Molina.",
@@ -110,9 +111,22 @@
       ],
       "place": "La Molina",
       "period": "2021–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La prueba se hizo en condiciones controladas y solo con plantones de una variedad de café. No permite afirmar cuánto bajará la cosecha en campo ni que el resultado sea igual para otras variedades o zonas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon plantones de café con dos niveles de agua y dos temperaturas en La Molina, con evaluaciones semanales durante siete semanas.",
+    "quote": "After that period the plants were subjected to different treatments with weekly evaluations for the following seven weeks."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo responden distintas variedades de café al cambio climático.",
+      "quote": "Consequently, it is convenient and necessary to conduct future studies on different cultivars to increase our knowledge of their responses to climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

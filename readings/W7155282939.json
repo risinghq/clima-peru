@@ -44,7 +44,8 @@
       ],
       "place": "zona selva de la provincia Marañón",
       "period": "2003–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2023, la selva de Marañón tenía un bosque muy dividido, con 505 parches y una fragmentación considerada alta.",
@@ -67,9 +68,22 @@
       ],
       "place": "zona selva de la provincia Marañón",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica cambios en la cobertura y su fragmentación, pero no demuestra qué actividades causaron la pérdida de bosque. Tampoco permite medir por sí solo los efectos concretos sobre la biodiversidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 2003, 2013 y 2023 para clasificar los usos del suelo y la cobertura en la zona selvática de Marañón, Huánuco.",
+    "quote": "En este contexto, la presente investigación se llevó a cabo en la zona selva de la provincia Marañón, Huánuco, Perú, con el objetivo de cuantificar la cobertura y uso del suelo en los años 2003, 2013 y 2023, analizar los cambios, determinar la tasa y el grado de fragmentación."
+  },
+  "recommendations": [
+    {
+      "text": "Planificar y manejar de forma sostenible los recursos de la región para reducir la pérdida de bosque y conservarlos.",
+      "quote": "Se concluye que esta investigación aporta información clave sobre las transformaciones del paisaje, permitiendo identificar los patrones de cambio a lo largo de dos décadas y resaltando la necesidad de estrategias de planificación y manejo sostenible para mitigar la perdida de bosque y garantizar la conservación de los recursos naturales en la región."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

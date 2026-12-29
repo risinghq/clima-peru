@@ -55,7 +55,8 @@
       ],
       "place": "departamento de Puno",
       "period": "desde 1960",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, se estimaron pérdidas totales de papa en hasta una quinta parte del área estudiada durante las peores campañas.",
@@ -78,9 +79,34 @@
       ],
       "place": "departamento de Puno",
       "period": "1982–2005",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber cuándo ocurrirá exactamente la próxima sequía. El índice usado para los cultivos puede sobreestimar las áreas afectadas porque no considera bien las condiciones locales, como el riego.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron dos investigaciones técnicas sobre las sequías causadas por la falta de lluvias y las que afectan a los cultivos en Puno.",
+    "quote": "El presente documento está basado en la sistematización de dos estudios técnicos sobre sequías meteorológicas (SENAMHI, 2021a) y sequías agrícolas (SENAMHI, 2021b) para el departamento de Puno, elaborados por el SENAMHI-Perú en el marco del proyecto “Información, gobernanza y acción para la reducción del riesgo de sequías en Perú y Bolivia en un contexto de cambio climático”1 - Pachayatiña/Pachayachay2."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar las lluvias y calcular la falta de agua en Puno para detectar sequías en curso.",
+      "quote": "Se recomienda contar con (1) un sistema operativo del cálculo del SPI a diferentes escalas temporales para detectar una sequía en progreso, (2) un monitoreo sistemá-tico de las anomalías de lluvias para cuantificar los déficits y (3) un seguimiento de la precipitación diaria para detectar el punto de quiebre en el que se declararía una sequía en proceso."
+    },
+    {
+      "text": "Actualizar cada año las tablas sobre la frecuencia de sequías en Puno y entregarlas a los gobiernos regionales.",
+      "quote": "Es necesario que estas tablas de periodos de retorno sean actualizadas anualmente y repartidas a los Gobiernos regionales para su utilización en el planeamiento de riesgos por sequías y toma de decisiones actuales partiendo de cuándo ocurrió la última sequía considerando su intensidad, duración y cobertura."
+    },
+    {
+      "text": "Realizar campañas para que los agricultores de Puno protejan y mejoren sus suelos ante las sequías.",
+      "quote": "De esta manera, deben realizarse campañas de concientización hacia los agricultores para que protejan y mejoren la calidad de sus suelos como una alternativa de protección contra las sequías agrícolas."
+    },
+    {
+      "text": "Investigar las sequías de octubre a diciembre en Puno para conocer cómo afectan a los cultivos desde la siembra.",
+      "quote": "Se requiere ampliar el estudio de sequías meteorológicas a los meses de octubre, noviembre y diciembre para poder conocer con exactitud si estas perjudicaron los cultivos desde el momento de siembra y germinación hasta su periodo vegetativo avanzado."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

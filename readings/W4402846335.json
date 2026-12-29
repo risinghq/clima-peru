@@ -56,7 +56,8 @@
       ],
       "place": "microcuenca de Checquiaraju",
       "period": "1989–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El volumen de hielo de Checquiaraju, en la Cordillera Blanca, habría caído una décima entre 1989 y 2004.",
@@ -79,9 +80,17 @@
       ],
       "place": "microcuenca de Checquiaraju",
       "period": "1989–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo estima el espesor del hielo con una incertidumbre de ±30%, por lo que los volúmenes son aproximados. El trabajo no demuestra cuánto del retroceso se debe específicamente al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y calcularon el volumen de hielo con datos del terreno en la microcuenca de Checquiaraju entre 1989 y 2004.",
+    "quote": "The objective of this work is to determine the area and volume of the glaciers in the Checquiaraju micro-basin with the help of satellite images (Landsat 5) and the GlabTop model."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -49,7 +49,8 @@
       ],
       "place": "cordillera andina",
       "period": "hasta 2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hasta 2021, Lima reunió 545 registros de movimientos de tierra por lluvias intensas, más que cualquier otro departamento.",
@@ -70,9 +71,22 @@
       ],
       "place": "departamento de Lima",
       "period": "hasta 2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El mapa estima susceptibilidad, no predice cuándo ocurrirá un deslizamiento ni cuánto daño causará. Los registros por departamento pueden reflejar diferencias en la cobertura y el reporte de eventos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo dónde podían ocurrir movimientos de tierra por lluvias intensas en el Perú, usando registros de eventos hasta 2021 y datos de lluvias de 1981 a 2020.",
+    "quote": "Para ello, se ha realizado un trabajo sistemático, que ha permitido recopilar datos in situ de los movimientos en masa producto de las lluvias intensas, que han servido para el ajuste y validación de un modelo de predicción de probabilidad de ocurrencia del evento de remoción en masa producto de lluvias intensas mediante técnicas de aprendizaje automático (machine learning) usando el algoritmo de bosques aleatorios (Random Forest)."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar el manejo de la cobertura y el suelo en las zonas montañosas del Perú más propensas a movimientos de tierra.",
+      "quote": "El área de mayor susceptibilidad comprende el 3.76% del área de estudio y se debe priorizar para el manejo de DIRECCIÓN DE HIDROLOGÍA MODELAMIENTO DE SUSCEPTIBILIDAD A MOVIMIENTOS EN MASA PRODUCTO DE LLUVIAS INTENSAS A NIVEL NACIONAL 24 cobertura y suelo para la reducción de movimientos en masa."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

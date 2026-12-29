@@ -58,7 +58,8 @@
       ],
       "place": "lago Titicaca",
       "period": "1982–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre 1982 y 2016, las subidas y bajadas del lago Titicaca estuvieron ligadas a la lluvia y los aportes de los ríos.",
@@ -78,7 +79,8 @@
       ],
       "place": "lago Titicaca",
       "period": "1982–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el lago Titicaca, el riego y el deshielo de nieve y hielo cambiaron poco el nivel del agua entre 1982 y 2016.",
@@ -98,9 +100,22 @@
       ],
       "place": "lago Titicaca",
       "period": "1982–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber con precisión cuánto aporta o pierde el lago por las aguas subterráneas. La lluvia sobre el lago y los procesos de nieve y hielo tienen incertidumbres porque faltan mediciones en varios lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el balance diario de agua del lago Titicaca entre 1982 y 2016, usando datos de lluvia, entradas de ríos, evaporación y salidas del lago.",
+    "quote": "It was implemented in the Water Evaluation and Planning System (WEAP) platform at a daily time step for the period 1982–2016, considering the following terms of the water balance: upstream inflows, direct precipitation and evaporation over the lake, and downstream outflows."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar escenarios futuros de manejo del agua del lago Titicaca ante el cambio climático, junto con las partes interesadas.",
+      "quote": "In the next stage, water management scenarios could be evaluated in the context of climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

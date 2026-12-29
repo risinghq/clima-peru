@@ -45,9 +45,36 @@
       ],
       "place": "región Costa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Es un informe preliminar de 1979. Las opciones propuestas requieren estudios de factibilidad y no demuestran cuánto reducirían las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron los recursos agrícolas y forestales del Perú y calcularon cuánta energía podrían producir.",
+    "quote": "The potential energy from Peruvian agricultural and forestry resources is described quantitatively."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar si varios cultivos en un mismo terreno de la costa pueden generar más residuos para producir energía.",
+      "quote": "The potential of I employing 'such practices to increase available residue for .energy conversion should be assessed and strategies developed for its introduction."
+    },
+    {
+      "text": "Ampliar las plantaciones de eucalipto de la sierra para producir madera para electricidad o calentamiento de agua.",
+      "quote": "These Eucalyptus plantations should be expanded to produce wood that could be used to generate electricity or used for water heating."
+    },
+    {
+      "text": "Medir los residuos de madera disponibles para producir energía en las distintas regiones del Perú.",
+      "quote": "Quantitative biomass inventories need to be made to assess these .biofuel resources."
+    },
+    {
+      "text": "Ampliar la investigación sobre los bosques tropicales de la selva y las consecuencias ambientales de su uso.",
+      "quote": "Research on tropical forests and ..the environmental consequences of their utilization needs to be expanded."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

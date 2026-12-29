@@ -68,9 +68,22 @@
       ],
       "place": "río Amazonas, cerca de Tabatinga",
       "period": "2003–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos satelitales abarcan solo trece años y no ofrecen mediciones diarias. Las relaciones observadas no prueban por sí solas que los cambios en el océano causen los cambios en el río.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de satélites y estaciones de ríos con temperaturas del mar en la cuenca amazónica entre 2003 y 2015.",
+    "quote": "The analysis was made on the monthly and annual scales between 2003 and 2015."
+  },
+  "recommendations": [
+    {
+      "text": "Usar una serie más larga de niveles del río Purus para identificar otros eventos y evaluar la solidez de los resultados.",
+      "quote": "However, it is necessary to have a longer series of water levels for other events to be evidenced and statistical robustness be assessed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

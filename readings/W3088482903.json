@@ -68,7 +68,8 @@
       ],
       "place": "cordillera Huayhuash",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cordillera Huayhuash quedaron huellas de diez aluviones originados en lagunas glaciares.",
@@ -86,9 +87,22 @@
       ],
       "place": "cordillera Huayhuash",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La evaluación de susceptibilidad solo incluyó lagunas de más de 20 000 metros cuadrados y no calculó la magnitud de posibles aluviones. El método podría omitir causas de desborde no documentadas antes en la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de las lagunas de la cordillera Huayhuash y las compararon con registros anteriores del Perú.",
+    "quote": "Using high-resolution satellite images, we undertook qualitative and quantitative analysis of lake type, characteristics and distribution, and placed our findings within the context of existing Peru-wide lake inventories."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar en campo los datos obtenidos por imágenes satelitales en la cordillera Huayhuash.",
+      "quote": "Future work could focus on evaluation of remote sensing-based data through field observations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

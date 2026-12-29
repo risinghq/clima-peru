@@ -81,9 +81,22 @@
       ],
       "place": "distrito de Balsas",
       "period": "2000–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que la temperatura por sí sola cause los brotes. Sus autores señalan que también deben considerarse factores ambientales y de comportamiento, según las condiciones de cada provincia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los casos mensuales de dengue con datos del clima en Amazonas entre 2000 y 2023, considerando retrasos de hasta dos meses y las estaciones del año.",
+    "quote": "Spearman correlations with distributed lags (0 - 2 months) evaluated the association between incidence and climatic data from NASA-POWER, stratified by season."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las condiciones ambientales y de comportamiento de cada provincia para controlar futuros brotes de dengue.",
+      "quote": "However, a comprehensive approach that considers environmental and behavioral factors, tailored to the specific conditions of each province, is essential for effective control of future outbreaks."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

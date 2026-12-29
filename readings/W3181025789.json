@@ -53,9 +53,17 @@
       ],
       "place": "Sistema Integral de Lagunillas",
       "period": "hacia 2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de los escenarios climáticos y de emisiones evaluados. El texto no precisa a qué periodo corresponde la demanda de agua satisfecha.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la disponibilidad de agua en la cuenca del río Cabanillas con tres proyecciones climáticas y dos escenarios de emisiones, hasta 2099.",
+    "quote": "Se usaron los escenarios climáticos regionalizados de tres (3) modelos globales: CANESM2, CNRM-CM5 y MPI-ESM-MR; y dos (2) escenarios de emisión: un escenario intermedio, RCP 4.5; y un escenario pesimista, RCP 8.5."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

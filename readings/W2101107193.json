@@ -73,7 +73,8 @@
       ],
       "place": "Glaciar Artesonraju",
       "period": "abril de 2004–diciembre de 2005",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Artesonraju, las formaciones de hielo en forma de picos duplicaron la pérdida por vapor y redujeron el deshielo entre 10 y 12% frente a una superficie más lisa.",
@@ -96,9 +97,22 @@
       ],
       "place": "lengua del Glaciar Artesonraju",
       "period": "agosto de 2005",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones directas cubrieron solo 15 días y una parte de la lengua glaciar. El método no permite separar por completo la sublimación de la evaporación después del derretimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron durante 15 días cuánto hielo pasaba a vapor en el glaciar Artesonraju y calcularon cómo se repartía la energía usando datos de estaciones meteorológicas.",
+    "quote": "During 15 days in August 2005 sublimation was measured on the tongue of Glaciar Artesonraju (8°58' S, 77°38' W) in the Cordillera Blanca, Perú, using simple lysimeters."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los datos de viento ajustados a la zona mejoran los cálculos de pérdida de hielo del glaciar.",
+      "quote": "Further studies may, e.g., explore downscaled reanalysis wind data for a better parameterisation of fITGG."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

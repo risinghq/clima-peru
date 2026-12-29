@@ -42,7 +42,8 @@
       ],
       "place": "distrito de Yurimaguas",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Yurimaguas, el bosque guarda mucho más carbono sobre el suelo que los pastizales ganaderos.",
@@ -65,9 +66,32 @@
       ],
       "place": "Yurimaguas",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados corresponden a Yurimaguas y no permiten generalizar a toda la Amazonía peruana. Tampoco prueban que instalar sistemas silvopastoriles mejore por sí solo la sostenibilidad, pues el estudio recomienda investigarlo más.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la ganadería en Yurimaguas con estudios de campo y muestras de suelo y de animales del suelo.",
+    "quote": "A través de un método multicriterio, se construyeron indicadores de sostenibilidad, basados en estudios de campo, muestreos de suelo y macrofauna."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar sistemas que combinen árboles y pastos en las zonas ganaderas de la región.",
+      "quote": "Esto resalta la necesidad urgente de implementar prácticas sostenibles, como los sistemas silvopastoriles, para mejorar el bienestar de los ganaderos y conservar el medio ambiente en la región."
+    },
+    {
+      "text": "Investigar cómo los sistemas con árboles y pastos ayudan a recuperar suelos y mejorar la diversidad de seres vivos en zonas ganaderas.",
+      "quote": "Se recomienda realizar estudios adicionales sobre el impacto de los sistemas silvopastoriles en la regeneración de suelos y la mejora de la biodiversidad en áreas ganaderas, ya que este estudio solo abordó una evaluación preliminar."
+    },
+    {
+      "text": "Investigar la adaptación y el costo de cultivar pastos resistentes al calor extremo y la sequía en la zona.",
+      "quote": "Es necesario investigar más a fondo la adaptación de especies forrajeras resistentes a condiciones extremas de temperatura y sequía, así como la viabilidad económica de la adopción de estos cultivos en el contexto local."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

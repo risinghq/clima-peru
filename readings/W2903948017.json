@@ -67,7 +67,10 @@
       ],
       "place": "provincia de Sechura",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "La recuperación de Sechura dependería de que aparezcan semillas de concha y de que los pequeños productores tengan dinero para criarlas de nuevo.",
@@ -89,9 +92,28 @@
       ],
       "place": "Sechura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no permite conocer las consecuencias de largo plazo del Niño costero. Tampoco demuestra qué estrategia de adaptación fue más efectiva.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Documentaron los efectos del Niño costero en la pesca artesanal y la crianza de conchas de la provincia de Sechura.",
+    "quote": "In this work, we document the impacts of this phenomenon on the artisanal fisheries and the scallop aquaculture sector, both of which represent important socio-economic activities for the province of Sechura."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar estrategias de gestión entre localidades y sectores para afrontar fenómenos de esta magnitud en Sechura.",
+      "quote": "Long-term consequences of this coastal El Niño are yet to be studied, though the need to develop trans-local and trans-sectoral management strategies for coping with disturbance events of this scale is emphasized."
+    },
+    {
+      "text": "Investigar las consecuencias a largo plazo del Niño costero en Sechura.",
+      "quote": "Long-term consequences of this coastal El Niño are yet to be studied, though the need to develop trans-local and trans-sectoral management strategies for coping with disturbance events of this scale is emphasized."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

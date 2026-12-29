@@ -40,7 +40,8 @@
       ],
       "place": "Distrito de Huando",
       "period": "2009-10–2014-15",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huando, los agricultores consideran adaptadas al clima ciertas variedades locales de cebada, haba y maíz.",
@@ -60,9 +61,19 @@
       ],
       "place": "Distrito de Huando",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no prueba que las variedades señaladas rindan mejor ni que sean resistentes en todos los terrenos. Para el clima dentro de Huando, el registro directo solo cubre 2014-15; la serie histórica proviene principalmente de estaciones vecinas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios del clima de Huando entre 2014 y 2015 y de estaciones vecinas entre 1995 y 2014.",
+    "quote": "El análisis de los parámetros climáticos, se realizó a nivel decadiario, y para tal fin se utilizó la información recolectada disponible de los parámetros climáticos (temperatura del aire, precipitación, humedad relativa, precipitación, radiación solar, viento y evapotranspiración referencial) de la estación de Huando entre el periodo 2014 a 2015 y de las estaciones vecinas de un periodo promedio de 1995 a 2014."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

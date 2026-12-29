@@ -74,9 +74,19 @@
       ],
       "place": null,
       "period": "2008–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no separa los resultados de Perú de los de los otros tres países ni cuantifica cuánto mejoró la respuesta. Tampoco demuestra que las alertas causaran por sí solas la reducción de daños.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron y entrevistaron a usuarios de sistemas de alertas forestales en Madagascar, Indonesia, Bolivia y Perú entre 2008 y 2016.",
+    "quote": "To better understand the utility of NRT monitoring technologies in improving environmental protection and management, from 2008 to 2016 Conservation International conducted a series of surveys and interviews with users of these systems in four countries where wildfires threaten tropical forest ecosystems: Madagascar, Indonesia, Bolivia and Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

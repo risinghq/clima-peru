@@ -74,7 +74,10 @@
       ],
       "place": "Universidad Nacional de Juliaca, Juliaca",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Los viajes diarios entre casa y la Universidad Nacional de Juliaca concentraron casi tres cuartas partes de sus emisiones.",
@@ -97,9 +100,32 @@
       ],
       "place": "Universidad Nacional de Juliaca, Juliaca",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación del traslado entre casa y universidad tuvo alta incertidumbre porque se basó en una encuesta respondida por solo 20% de la población. No se pudieron contabilizar las emisiones de los residuos sólidos por falta de datos formales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de la Universidad Nacional de Juliaca en 2023 con datos de consumo de energía, transporte y compras, recogidos mediante encuestas y herramientas digitales.",
+    "quote": "Data on energy consumption, transportation, and purchased goods and services were collected using digital tools and surveys, and emissions were calculated in metric tons of CO₂ equivalent (tCO₂e)."
+  },
+  "recommendations": [
+    {
+      "text": "Promover el transporte sostenible en las instituciones de educación superior para reducir sus emisiones.",
+      "quote": "It is recommended that higher education institutions take measures that consider sustainable transportation, improve energy efficiency, and promote green purchasing practices to reduce GHG emis-sions and achieve carbon neutrality."
+    },
+    {
+      "text": "Mejorar el uso de la energía en las instituciones de educación superior para reducir sus emisiones.",
+      "quote": "It is recommended that higher education institutions take measures that consider sustainable transportation, improve energy efficiency, and promote green purchasing practices to reduce GHG emis-sions and achieve carbon neutrality."
+    },
+    {
+      "text": "Promover compras responsables con el ambiente en las instituciones de educación superior.",
+      "quote": "It is recommended that higher education institutions take measures that consider sustainable transportation, improve energy efficiency, and promote green purchasing practices to reduce GHG emis-sions and achieve carbon neutrality."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -50,9 +50,36 @@
       ],
       "place": "zona lago de la cuenca del Titicaca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo evaluó cuatro plantas elegidas de manera discrecional, por lo que sus resultados no representan necesariamente a toda la región Puno. Las comparaciones con otros quesos tienen limitaciones porque los estudios usan métodos y alcances distintos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de gases de la cadena del queso de cuatro plantas de la zona lago de la cuenca del Titicaca, desde la producción hasta la elaboración.",
+    "quote": "Para calcular la HC se utilizó la metodología del panel intergubernamental de expertos sobre el cambio climático (IPCC) a Nivel uno, complementado con un análisis del ciclo de vida del producto (ACV)."
+  },
+  "recommendations": [
+    {
+      "text": "Centrar los esfuerzos para reducir las emisiones de metano de la ganadería en la digestión de las vacas.",
+      "quote": "Es así que, los esfuerzos por reducir las emisiones de CH4 en la fase ganadera deben centrarse en la fermentación entérica y marginalmente en el manejo del estiércol."
+    },
+    {
+      "text": "Investigar mejor las causas de las emisiones de óxido nitroso por el manejo del estiércol.",
+      "quote": "Y, desde el punto de vista teórico, corresponde indagar mejor las causalidades en las emisiones de N2O por gestión del estiércol."
+    },
+    {
+      "text": "Desarrollar un mercado para la mantequilla y el yogur de las plantas de Ácora y Platería.",
+      "quote": "Al respecto, sería importante desarrollar mercado para estos sub productos ya que incrementarían el VA y reducirían el impacto ambiental de la actividad."
+    },
+    {
+      "text": "Vigilar cuánto suero de queso se desperdicia o se aprovecha poco en las plantas de la zona lago del Titicaca.",
+      "quote": "Otra parte de la eficiencia está vinculada a la sub utilización y el desperdicio del suero del queso, tales proporciones deben ser objetos de monitoreo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

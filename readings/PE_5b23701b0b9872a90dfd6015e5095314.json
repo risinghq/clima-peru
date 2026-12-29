@@ -50,7 +50,8 @@
       ],
       "place": "invernadero de la Estación Experimental Agraria Santa Ana, Huancayo",
       "period": "2021–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huancayo, Wankita dio más tubérculos con riego cada 14 días, pero su peso total no fue el mayor.",
@@ -73,7 +74,8 @@
       ],
       "place": "invernadero de la Estación Experimental Agraria Santa Ana, Huancayo",
       "period": "2021–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Huancayo, Canchán fue la papa que menos agua perdió por transpiración cuando se regó cada 21 días.",
@@ -96,9 +98,17 @@
       ],
       "place": "invernadero de la Estación Experimental Agraria Santa Ana, Huancayo",
       "period": "2021–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El ensayo se hizo en invernadero y solo incluyó cinco cultivares en Huancayo. No permite asegurar que las mismas respuestas ocurran en chacras de otros departamentos o bajo otras condiciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cinco variedades de papa con cuatro frecuencias de riego y midieron su crecimiento y producción en un invernadero de Huancayo.",
+    "quote": "Se evaluaron cuatro frecuencias de riego (capacidad de campo, cada 7, 14 y 21 días) y cinco cultivares comerciales de papa (Canchán, Yungay, Wankita, Serranita y Shulay), distribuidos en un diseño completamente al azar con arreglo factorial de 5x4, con cinco repeticiones."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

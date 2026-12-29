@@ -75,7 +75,8 @@
       ],
       "place": "valle de Quilcayhuanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Quilcayhuanca, el caudal en temporada seca podría caer hasta la mitad hacia 2100 si las emisiones siguen altas.",
@@ -99,9 +100,17 @@
       ],
       "place": "valle de Quilcayhuanca",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados dependen de una simulación y de los cambios de clima y cobertura glaciar que se supusieron. El escenario sin glaciares es una simplificación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con una simulación cómo circula el agua entre los glaciares, la superficie y el subsuelo del valle de Quilcayhuanca, usando observaciones del tiempo y otras fuentes de datos.",
+    "quote": "We developed a glacio-hydrological model in the Cold Region Hydrological Modelling platform to explore the complex interactions among the cryosphere, surface water, and groundwater in Peru's Cordillera Blanca, specifically in the Quilcayhuanca valley."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

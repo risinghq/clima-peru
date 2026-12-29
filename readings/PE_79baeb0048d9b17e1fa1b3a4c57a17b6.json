@@ -41,7 +41,8 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, las niñas expuestas a más frío inusual tuvieron peores resultados en pruebas de aprendizaje y pensamiento.",
@@ -63,9 +64,17 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que el frío afecte por igual a todos los niños ni que cause un daño permanente. Tampoco encuentra un efecto promedio en el rendimiento cognitivo o las competencias socioemocionales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la exposición al frío inusual de niños nacidos en distintos meses en zonas de heladas de los Andes peruanos, con datos de Young Lives.",
+    "quote": "La estrategia empírica utiliza las diferencias en la exposición a los niveles de temperatura entre los niños dentro de los grupos, generados por las diferencias en la fecha de nacimiento, en el mes de precisión, en las zonas donde las heladas son generalizadas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

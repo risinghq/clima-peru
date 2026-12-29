@@ -46,9 +46,32 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2003–2030",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las proyecciones dependen de supuestos sobre ventas, retiro de vehículos y combustibles. Para las partículas, el estudio no incorporó mejoras tecnológicas futuras; además, supuso que todo el parque usaría combustibles con menos azufre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las emisiones de vehículos en Lima Metropolitana, usando datos de la flota y combustibles desde 2003 y proyectándolas hasta 2030.",
+    "quote": "Todas las variables mencionadas fueron ingresadas al modelo Long Range Energy Alternatives Planning System (LEAP)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los factores de emisión de los vehículos y combustibles actuales del país, como el gas natural vehicular y el biodiésel.",
+      "quote": "Es importante contar con datos de factores de emisiones nacionales que se ajusten a la realidad del parque automotor y del combustibles del país, por lo que sería recomendable realizar un nuevo estudio de factores de emisiones con las características de los vehículos actuales disponibles en el mercado y los nuevos combustibles más populares como el gas natural vehicular y el biodiesel."
+    },
+    {
+      "text": "Usar información consistente de un año base más reciente para calcular las emisiones vehiculares en Lima Metropolitana.",
+      "quote": "Se puede establecer un año base más reciente usando información consistente."
+    },
+    {
+      "text": "Comparar las proyecciones de emisiones vehiculares en Lima Metropolitana con distintos modelos de cálculo.",
+      "quote": "También se puede aplicar el modelo LEAP y otros modelos para comparar los resultados y realizar un mejor análisis comparativo de las proyecciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

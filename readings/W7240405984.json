@@ -37,9 +37,34 @@
       ],
       "place": "oeste del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no permiten precisar cuánto caería la producción en cada lugar del oeste peruano. El cálculo tampoco incorporó el posible efecto del aumento del dióxido de carbono sobre el crecimiento de los árboles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con datos de modelos climáticos la disponibilidad de agua y la productividad del eucalipto en América del Sur para distintos niveles de calentamiento.",
+    "quote": "Inicialmente, foram determinados os anos em que cada limiar de aquecimento global foi atingido e, posteriormente, calculou-se a disponibilidade hídrica e as produtividades (potencial e atingível) por meio do Modelo de Zona Agroecológica da Food and Agriculture Organization (MZA-FAO) associada a cada limiar."
+  },
+  "recommendations": [
+    {
+      "text": "Elegir variedades de eucalipto más resistentes al calor y a la falta de agua en las plantaciones.",
+      "quote": "Destacam-se a seleção de genótipos mais tolerantes ao estresse térmico e hídrico, ajustes nas práticas de manejo silvicultural, como adequação do espaçamento e da densidade de plantio, desbastes e podas mais frequentes, adoção de práticas de conservação da água no solo e diversificação produtiva por meio de sistemas agroflorestais."
+    },
+    {
+      "text": "Conservar el agua en el suelo de las plantaciones de eucalipto.",
+      "quote": "Destacam-se a seleção de genótipos mais tolerantes ao estresse térmico e hídrico, ajustes nas práticas de manejo silvicultural, como adequação do espaçamento e da densidade de plantio, desbastes e podas mais frequentes, adoção de práticas de conservação da água no solo e diversificação produtiva por meio de sistemas agroflorestais."
+    },
+    {
+      "text": "Ajustar la separación y la cantidad de árboles, y podar y ralear con más frecuencia las plantaciones de eucalipto.",
+      "quote": "Destacam-se a seleção de genótipos mais tolerantes ao estresse térmico e hídrico, ajustes nas práticas de manejo silvicultural, como adequação do espaçamento e da densidade de plantio, desbastes e podas mais frequentes, adoção de práticas de conservação da água no solo e diversificação produtiva por meio de sistemas agroflorestais."
+    },
+    {
+      "text": "Diversificar la producción mediante sistemas que combinan árboles y cultivos.",
+      "quote": "Destacam-se a seleção de genótipos mais tolerantes ao estresse térmico e hídrico, ajustes nas práticas de manejo silvicultural, como adequação do espaçamento e da densidade de plantio, desbastes e podas mais frequentes, adoção de práticas de conservação da água no solo e diversificação produtiva por meio de sistemas agroflorestais."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -74,7 +74,8 @@
       ],
       "place": "zona norte-centro del mar peruano",
       "period": "2003–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La clorofila, una señal de la presencia de organismos marinos microscópicos, disminuyó más en la zona sur del mar peruano.",
@@ -100,7 +101,8 @@
       ],
       "place": "zona sur del mar peruano",
       "period": "2003–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el mar peruano, la temperatura y una señal de vida microscópica variaron en ciclos de poco más de tres años, ligados a El Niño.",
@@ -134,9 +136,17 @@
       ],
       "place": "mar peruano",
       "period": "2003–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe tendencias y asociaciones en imágenes satelitales, pero no demuestra que El Niño sea la causa única de los cambios. Sus resultados cubren 2003–2021 y no permiten afirmar que la tendencia continuará igual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos satelitales de temperatura superficial y clorofila en las zonas norte-centro y sur del mar peruano, de 2003 a 2021.",
+    "quote": "El objetivo principal de este estudio es analizar la variabilidad de la concentración de clorofila-a (Chl-a) y temperatura superficial del mar (TSM) en el ecosistema de afloramiento peruano en la escala de tiempo interanual, utilizando información satelital del sensor MODIS a bordo del satélite Aqua en el periodo de 2003 hasta 2021."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -73,9 +73,30 @@
       ],
       "place": "mar frente a Perú y Chile",
       "period": "2015–2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones no incorporan la capacidad de migración ni la tolerancia de las especies, por lo que no permiten saber cómo cambiará su distribución. Los resultados sobre el oxígeno bajo la superficie varían considerablemente entre modelos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo cambiarían la temperatura, el oxígeno y la acidez del mar en el Pacífico sudoriental, con simulaciones de 2015 a 2100 a tres profundidades.",
+    "quote": "The climate velocity was estimated for temperature, oxy-gen, and pH at the three selected depths (surface, 100, and 200 m) and for two periods (2015–2050, 2015–2100) to evaluate changes between near and far future."
+  },
+  "recommendations": [
+    {
+      "text": "Dar prioridad a la protección del mar entre los archipiélagos y las zonas de afloramiento de Perú y Chile.",
+      "quote": "Thus, the region between the archipelagos and the upwelling systems may be a key zone for the conservation of marine life and deserves priority for protection."
+    },
+    {
+      "text": "Investigar cómo responden las especies marinas clave a los cambios de temperatura, acidez y oxígeno en distintas etapas de su vida.",
+      "quote": "Physiological experiments should be conduc-ted to assess key species’ adaptation [79] and genetic plasticity across various life stages [80]."
+    },
+    {
+      "text": "Investigar cómo afectan juntos el calentamiento, la acidez y la pérdida de oxígeno a la vida marina del Pacífico sudoriental.",
+      "quote": "Future studies should also consider the synergistic effect of the ‘deadly trio’ on SEP habitability based on fauna metabolism."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

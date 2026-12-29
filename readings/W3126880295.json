@@ -57,9 +57,24 @@
       ],
       "place": "El Chorro",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los modelos climáticos discrepan sobre cómo cambiará el viento en el futuro. La comparación de energía corresponde a un panel y una turbina de distintas potencias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron los vientos y la energía disponible en El Chorro con datos de estaciones y cálculos del clima, y calcularon vientos futuros con modelos.",
+    "quote": "This research assesses current surface level wind speed and energy availability using weather station and reanalysis datasets, and evaluates future wind speeds by analyzing global climate models (GCM) from the Coupled Model Intercomparison Project 5 (CMIP5) climate change scenarios to investigate important global warming impacts on wind speeds in a small, Andean community in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con más detalle los escenarios futuros para representar la circulación del aire en la región y la localidad.",
+      "quote": "The prognostic study shows little agreement among the models regarding what change can be expected, yet the results highlight the importance of delving deeper into future scenarios to model regional and local circulations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

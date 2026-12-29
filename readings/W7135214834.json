@@ -61,7 +61,8 @@
       ],
       "place": "Andes peruanos",
       "period": "2016–2023",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Para 2100 podría quedar cerca de un tercio de la superficie glaciar peruana que había en 2020.",
@@ -82,9 +83,17 @@
       ],
       "place": "Andes peruanos",
       "period": "2020–2100",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "La proyección es un cálculo del futuro y presenta un rango de resultados posibles. El texto no precisa qué condiciones de emisiones se usaron.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales e inventarios anuales de más de 2 000 glaciares del Perú para reconstruir y proyectar su evolución entre 2016 y 2100.",
+    "quote": "This study introduces a unified framework that combines high-resolution remote sensing (Sentinel-2, Landsat-8) with machine learning to characterise, monitor, and forecast glacial evolution across Peru from 2016 to 2100."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

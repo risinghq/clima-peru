@@ -39,9 +39,34 @@
       ],
       "place": "valle del Mantaro",
       "period": "2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las encuestas incluyeron a 40 ganaderos que vendían leche a procesadoras; no permiten generalizar los resultados a todos los ganaderos del valle.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 40 ganaderos que vendían leche y a procesadoras de la cuenca lechera del Mantaro.",
+    "quote": "• Encuestas con 40 ganaderos de la cuenca vendiendo su leche a agroindustrias o queserias artesanales"
+  },
+  "recommendations": [
+    {
+      "text": "Regular la cantidad de leche entre las épocas del año en el valle del Mantaro.",
+      "quote": "• Definir una política de regulación de la cantidad de leche entre las épocas del año (precio de la leche?, nuevos productos con un desfase entre la producción y la venta?, etc?)"
+    },
+    {
+      "text": "Fortalecer los acuerdos entre procesadoras y ganaderos del valle del Mantaro para dar confianza a ambas partes.",
+      "quote": "• Necesidad de fortalecer las relaciones contractuales entre procesadoras y ganaderos para generar confianza y asegurar las inversiones"
+    },
+    {
+      "text": "Capacitar a las asociaciones de usuarios de agua del valle del Mantaro para mejorar la distribución y el mantenimiento del riego.",
+      "quote": "• Capacitar a las asociaciones de usuarios de agua para aumentar la calidad de la distribución de agua y mejorar el mantenimiento de las infraestructuras"
+    },
+    {
+      "text": "Promover en el valle del Mantaro forrajes que consuman menos agua.",
+      "quote": "• Promover forrajes que consumen menos agua (ensilaje de maíz, etc.)"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

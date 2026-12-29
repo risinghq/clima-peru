@@ -44,7 +44,8 @@
       ],
       "place": "lago Titicaca",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre junio y setiembre de 2024, el río Amazonas cayó hasta uno de sus niveles más bajos registrados y afectó el transporte en Loreto.",
@@ -68,7 +69,8 @@
       ],
       "place": "río Amazonas",
       "period": "junio–setiembre de 2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En diciembre de 2024, el reservorio Poechos quedó al 7 % de su capacidad útil y disminuyó la disponibilidad de agua para la población y la agricultura de Piura.",
@@ -91,9 +93,23 @@
       ],
       "place": "reservorio Poechos",
       "period": "diciembre de 2024",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "La memoria describe cambios y efectos observados en 2024, pero no permite medir por sí sola cuánto de cada impacto se debió al cambio climático. Tampoco estima las pérdidas económicas totales de cada zona.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Compartir información sobre los ríos entre las entidades públicas para responder más rápido a crecidas, inundaciones y falta de agua.",
+      "quote": "Debemos ampliar la interoperabilidad de la información hidrológica (PHISIS) a través del trabajo conjunto entre el Autoridad Nacional del Agua (ANA), Organismo de Evaluación y Fiscalización Ambiental (OEFA) y el Ministerio de Transportes y Comunicaciones (MTC), a fin de enfrentar los desafíos para una respuesta más rápida ante situaciones críticas originados por eventos de crecidas, inundaciones y déficit hídrico que puedan afectar a las comunidades locales."
+    },
+    {
+      "text": "Comunicar la información climática en términos sencillos a las comunidades rurales e indígenas, con lenguas locales y formatos accesibles.",
+      "quote": "Para ello, es necesario continuar trabajando con el público en general, así como con las comunidades rurales e indígenas, diseñando estrategias de comunicación inclusivas, con uso de lenguas locales y formatos accesibles."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,7 +47,8 @@
       ],
       "place": "depresión de Bayóvar",
       "period": "enero–noviembre de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, la laguna La Niña cubrió en 1998 un 6,6% más que en 2017, cuando el río llevaba menos agua.",
@@ -71,9 +72,17 @@
       ],
       "place": "depresión de Bayóvar",
       "period": "1998 y 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las áreas y el volumen son estimaciones basadas en imágenes de 500 metros. Los autores señalan que imágenes de mayor resolución mejorarían su precisión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 44 imágenes de satélite de la laguna La Niña, en Piura, tomadas entre enero y noviembre de 2017 para calcular su superficie.",
+    "quote": "Se seleccionó una imagen semanal del 4 de enero al 4 de noviembre del 2017, las que fueron captadas entre las 13:14 y 14:55 horas (Tabla 1)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

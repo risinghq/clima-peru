@@ -44,7 +44,8 @@
       ],
       "place": "reserva comunal Tuntanain",
       "period": "2014–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tuntanain, pobladores locales e indígenas vinculan la deforestación con problemas de gestión pública y falta de apoyo agrario.",
@@ -68,9 +69,22 @@
       ],
       "place": "reserva comunal Tuntanain",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que estos factores causen la deforestación en todas las comunidades o regiones. Sus autores recomiendan investigar otros territorios para comprobar si los factores políticos e institucionales se repiten.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron percepciones locales e indígenas para identificar causas de la deforestación y cómo se relacionan entre sí.",
+    "quote": "Para ello se aplicó la metodología Drive Net, el cual ayuda a construir sistemas y procesos interconectados de causas y sus relaciones causales, para luego identificar causas en las cuales intervenir con alta probabilidad de generar cambios en los procesos de deforestación."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en comunidades campesinas andinas y otros lugares si los factores políticos e institucionales impulsan la deforestación.",
+      "quote": "Sin embargo, se recomienda profundizar estudios por ejemplo en territorio de comunidades campesinas andinas e incluso en otras latitudes, a fin de ampliar el conocimiento y corroborar que factores político e institucional son motores de deforestación, permitiendo desarrollar políticas públicas claras para reducir y/o parar la deforestación de la Amazonia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

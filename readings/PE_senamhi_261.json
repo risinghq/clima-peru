@@ -54,7 +54,8 @@
       ],
       "place": "región hidrológica Atlántico 10",
       "period": "1981–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la región del Titicaca, la erosión de moderada a muy alta afectó al 51 % del territorio en 2001.",
@@ -78,9 +79,22 @@
       ],
       "place": "región hidrológica del Titicaca",
       "period": "2001",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son estimaciones de un modelo y no mediciones directas de suelo perdido en cada lugar. El atlas no permite calcular cuánto aumentará la erosión en el futuro ni atribuirla solo al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la erosión anual en el Perú entre 1981 y 2014 con datos de lluvia, relieve, vegetación y suelo.",
+    "quote": "La información básica utilizada en la elaboración del Atlas ha sido aplicada para todo el Perú considerando factores condicionantes como son: las características del suelo, la vegetación del lugar, su topografía y la pluviosidad representada por la lluvia."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar proyectos para controlar la erosión en el Perú.",
+      "quote": "Estos impactos podrían ser más severos en el contexto de la variabilidad y el cambio climático, en ese sentido es fundamental la implementación de proyectos de control y mitigación del fenómeno de la erosión en el Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

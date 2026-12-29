@@ -45,7 +45,8 @@
       ],
       "place": "quebrada Shallap, Cordillera Blanca",
       "period": "1988–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, El Niño coincidió con más calor y pérdida de hielo; La Niña, con menos calor y menor pérdida o equilibrio.",
@@ -67,9 +68,17 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que todos los eventos de El Niño o La Niña produzcan la misma respuesta: en la Isla Rey Jorge encontró respuestas distintas entre eventos. Tampoco demuestra que el ENSO sea la única causa del retroceso glaciar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 1988 a 2019 y datos de temperatura y lluvia en la quebrada Shallap y la isla Rey Jorge.",
+    "quote": "El presente estudio tiene por objetivo determinar los impactos del ENSO en los glaciares de la Isla Rey Jorge (Península de La Antártida) y la Quebrada Shallap (Cordillera Blanca) para el cual se empleó imágenes Landsat de 30 m. de resolución espacial desde 1988 al 2019; así como información meteorológica (temperatura y precipitación) para el análisis de teleconexiones."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

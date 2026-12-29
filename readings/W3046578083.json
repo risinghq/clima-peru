@@ -62,7 +62,10 @@
       ],
       "place": "Tingo María",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En parcelas de jebe y cacao de Tingo María hubo menos calor y un ambiente más favorable.",
@@ -82,9 +85,17 @@
       ],
       "place": "Tingo María",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de una parcela de la Universidad Nacional Agraria de la Selva en Tingo María y no permiten generalizarlos a todo el Perú. Tampoco demuestran por sí solos cuánto se redujeron las emisiones nacionales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono en el suelo y la vegetación de una parcela de jebe y cacao en Tingo María, y evaluaron sus efectos ambientales.",
+    "quote": "Para ello, se determinó el contenido de carbono almacenado en el perfil de suelo del gran paisaje de planicie, terraza baja, a diferentes profundidades, la biomasa y carbono almacenado en la plantación de jebe y cacao y se identificaron los efectos del Sistema Agroforestal (SAF) en algunos servicios ambientales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

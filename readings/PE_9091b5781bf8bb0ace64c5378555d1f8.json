@@ -45,7 +45,8 @@
       ],
       "place": "ELECTROPERU S.A.",
       "period": "2020–2028",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "Para Electroperú, certificar la electricidad renovable costaría menos de un décimo de dólar por megavatio-hora.",
@@ -63,7 +64,10 @@
       ],
       "place": "ELECTROPERU S.A.",
       "period": "2022",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Sin reglas mínimas ni un registro común, los certificados renovables podrían contarse dos veces en el Perú.",
@@ -78,9 +82,28 @@
       ],
       "place": "Perú",
       "period": "2019–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La simulación económica corresponde a Electroperú y no demuestra que todas las empresas generadoras obtendrán el mismo aumento de valor. El estudio propone reglas para el mercado, pero no prueba todavía sus efectos ambientales a escala nacional.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las experiencias de certificación de energía renovable del Perú con las de España, Estados Unidos, Chile y Brasil.",
+    "quote": "Para el desarrollo de la presente tesis de investigación, el grupo de tesis propone un esquema de institucionalidad y gobernanza para el funcionamiento adecuado del mecanismo de los REC, basado en las mejores prácticas de los países desarrollados como España en la Unión Europa y Estados Unidos en Norte América, y por América Latina escogimos a Chile y Brasil, comparando con las experiencias de Perú en la implementación del mecanismo de los REC."
+  },
+  "recommendations": [
+    {
+      "text": "Certificar la producción de energía de Electroperú y asumir el costo para atender a los clientes que soliciten energía renovable.",
+      "quote": "De acuerdo con el análisis y evaluación presentada en capítulos precedentes, se plantea que ELECTROPERU S.A. se adhiera a la certificación de energía renovables según el estándar I-REC, dicho costo ascendería a 0,08 $/MWh (Ver ANEXO 1 de la cotización del Certificadora Internacional), el cual debería ser asumido por ELECTROPERU S.A. como un costo hundido para atender las necesidades de los clientes actuales o futuros, para aquellos clientes que requieran energía renovable."
+    },
+    {
+      "text": "Adoptar en el Perú el estándar internacional propuesto para los certificados de energía renovable.",
+      "quote": "En ese sentido, se propone para el Perú la adhesión al estándar I-REC International es el estándar más adecuado, el cual cumple con todos los principios fundamentales del mecanismo REC que funciona a nivel internacional, además este estándar ya está reconocido para que un consumidor pueda reclamar que está contribuyendo con la sostenibilidad económica, ambiental y social, reduciendo la Huella de Carbono para lograr la neutralidad en carbono."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

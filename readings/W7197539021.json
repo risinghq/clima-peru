@@ -44,7 +44,8 @@
       ],
       "place": "caserío San Antonio de Túcume",
       "period": "2022–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En San Antonio, los techos de calamina transmiten el calor con casi el doble de facilidad que permite la norma.",
@@ -64,9 +65,34 @@
       ],
       "place": "caserío San Antonio de Túcume",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Solo se midieron cinco de las 16 viviendas del caserío. La nueva tipología fue diseñada, pero el estudio no comprobó su funcionamiento mediante una construcción o una prueba posterior.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la temperatura, la humedad y la velocidad del aire en cinco viviendas de San Antonio de Túcume, y compararon sus materiales con normas.",
+    "quote": "Se tiene como población el caserío San Antonio de Túcume, la muestra son las viviendas del caserío, se seleccionó cinco de ellas de manera conveniente, mediante el diagnostico de las viviendas considerando su déficit de confort térmico, materialidad, orientación, etc."
+  },
+  "recommendations": [
+    {
+      "text": "Capacitar a los pobladores de San Antonio en construcción, dando prioridad a la correcta ejecución de los techos.",
+      "quote": "Dicha capacitación debe priorizar la correcta ejecución de las cubiertas, dado que los techos son los elementos más expuestos a la radiación solar, lo que constituye uno de los principales factores que comprometen el confort térmico en las viviendas."
+    },
+    {
+      "text": "Plantar árboles de copa ancha en terrenos vacíos y lugares de encuentro de San Antonio para dar sombra.",
+      "quote": "El cual se enfoque en la plantación de árboles de copa ancha en áreas baldías y zonas de encuentro para proporcionar sombra, lo que reducirá la temperatura y mejorará la calidad de vida de los habitantes."
+    },
+    {
+      "text": "Ubicar las ventanas de las viviendas de San Antonio para favorecer la ventilación y la entrada de luz natural.",
+      "quote": "En cuanto al emplazamiento de edificaciones, es crucial considerar el asolamiento y la orientación de los vientos, así como la adecuada ubicación de ventanas, para maximizar la ventilación cruzada y la entrada de luz natural sin incrementar la temperatura interior."
+    },
+    {
+      "text": "Instalar techos dobles de madera en las viviendas de San Antonio, dejando un espacio de aire entre las cubiertas.",
+      "quote": "Se recomienda implementar un sistema de doble cubierta de madera en los techos, creando un espacio intermedio que actúe como una cápsula de aire."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

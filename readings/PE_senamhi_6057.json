@@ -44,7 +44,8 @@
       ],
       "place": "Arequipa y Lima",
       "period": "julio–noviembre de 2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las Lomas de Lachay, la niebla entrega más agua entre junio y septiembre que durante el verano.",
@@ -66,9 +67,17 @@
       ],
       "place": "Lomas de Lachay",
       "period": "2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La medición de niebla se hizo con solo dos captadores prototipo, por lo que no representa toda la costa. La comparación de radiación ultravioleta fue preliminar y no permite afirmar efectos directos sobre la salud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada mes el agua recogida de la niebla con dos captadores en las Lomas de Lachay, en Lima.",
+    "quote": "Este estudio se reali?a a través del mon¡toreo mensual de la cantiiad de agua colectada en dos captadores prototipo: que los mayores niveles de agua colectada se presentan entre los meses de junio y setiembre (aproximadamente 4 mm/mes en promedio) y los menores niveles de agua colectada, durante el verano (aproximadamente 0.3 mm/mes de promedio))"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

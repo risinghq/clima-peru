@@ -37,9 +37,28 @@
       ],
       "place": null,
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La revisión identifica tendencias y vacíos en la investigación, pero no mide directamente los impactos climáticos ni permite comparar la gravedad de los riesgos entre departamentos. Además, la cantidad de publicaciones puede estar afectada por la baja visibilidad de algunos estudios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron 53 publicaciones sobre las montañas del Perú, entrevistaron a actores clave y analizaron planes y estrategias regionales.",
+    "quote": "Este proceso incluyó, además de la revisión de literatura especializada, la consulta a actores claves mediante entrevistas, así como el análisis de diversos instrumentos de gestión, tales como, los planes de desarrollo reguinal concertado y las estrategias regionales de cambio climático que hasta la fecha del estudio estaban disponibles."
+  },
+  "recommendations": [
+    {
+      "text": "Crear mesas de investigación en distintos ámbitos para acordar una agenda sobre las montañas del Perú y el cambio climático.",
+      "quote": "Por ello, se plantea la necesidad de establecer mesas de investigación multiactor y multinivel, tanto a nivel sectorial y multisectorial, como territorial, que contribuyan a construir una agenda común de investigación con objetivos claros y alineados con las necesidades de gestión climática en los ecosistemas de montaña."
+    },
+    {
+      "text": "Promover la investigación y la publicación sobre riesgos e impactos del cambio climático en las montañas de los departamentos.",
+      "quote": "De esta primera revisión realizada se puede observar una escasa publicación de investigaciones y/o estudios a nivel de los distintos departamentos, en la materia de relacionadas a riesgos e impactos por el cambio climático, lo que indica que, se debe promover con mayor dinamismo el desarrollo de investigaciones y la publicación de las mismas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

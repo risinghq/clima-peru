@@ -37,7 +37,10 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Perú necesitaría coordinar mejor sus compromisos climáticos con sus políticas internas para impulsar la energía eólica.",
@@ -53,9 +56,32 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no presenta cifras sobre el potencial eólico, los costos, el empleo ni las emisiones evitadas. Tampoco permite saber qué regiones concretas enfrentarían mayores restricciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las condiciones económicas, la red eléctrica y las políticas climáticas vinculadas con la energía eólica en Perú.",
+    "quote": "Second, it examines transmission and grid integration constraints, including spatial mismatches between resource availability and demand centres, as well as limited system flexibility."
+  },
+  "recommendations": [
+    {
+      "text": "Acelerar la planificación de la transmisión eléctrica para ampliar la energía eólica en Perú.",
+      "quote": "The analysis concludes that scaling onshore wind requires stronger policy coherence, accelerated transmission planning and stable long-term investment signals."
+    },
+    {
+      "text": "Mejorar la coherencia de las políticas para ampliar la energía eólica en Perú.",
+      "quote": "The analysis concludes that scaling onshore wind requires stronger policy coherence, accelerated transmission planning and stable long-term investment signals."
+    },
+    {
+      "text": "Dar señales estables para la inversión a largo plazo en energía eólica en Perú.",
+      "quote": "The analysis concludes that scaling onshore wind requires stronger policy coherence, accelerated transmission planning and stable long-term investment signals."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

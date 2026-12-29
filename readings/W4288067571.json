@@ -60,7 +60,10 @@
       ],
       "place": "Chachapoyas",
       "period": "enero de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Chachapoyas, el sistema híbrido aumentó 10% la eficiencia eléctrica y produjo calor y electricidad a la vez.",
@@ -82,9 +85,19 @@
       ],
       "place": "Chachapoyas",
       "period": "enero de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las pruebas cubrieron solo 11 días de enero y el horario de 8:00 a 16:00. No permiten saber cómo funcionará el sistema durante todo el año ni en otras zonas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la eficiencia de un sistema que calienta agua y produce electricidad con la de sistemas solares convencionales en Chachapoyas, durante 11 días de enero de 2021.",
+    "quote": "Para comprobar la eficiencia térmica del sistema propuesto, se utilizó un sistema solar térmico convencional, con los mismos componentes, excepto la cubierta del colector (vidrio transparente de 4 mm de diámetro), mientras que para comparar la eficiencia eléctrica se usó un panel fotovoltaico (FV)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

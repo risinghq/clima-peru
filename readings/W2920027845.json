@@ -40,7 +40,10 @@
       ],
       "place": "Perú",
       "period": "2014–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Perú, los agricultores usaron más prácticas para ahorrar agua tras lluvias escasas y variables.",
@@ -57,7 +60,10 @@
       ],
       "place": "Perú",
       "period": "2014–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Perú, las prácticas para cuidar el suelo tendieron a aumentar tras varios años de clima anormal.",
@@ -73,9 +79,19 @@
       ],
       "place": "Perú",
       "period": "2014–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto disponible no detalla qué prácticas específicas usaron los agricultores ni permite saber si los cambios observados se mantuvieron después de 2016.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron encuestas agropecuarias del Perú de 2014 a 2016 junto con datos de lluvia de largo plazo para relacionar el clima con las prácticas agrícolas.",
+    "quote": "I utilize unique cross-sectional data from National Agricultural Survey over the years 2014 to 2016 in conjunction with long-term climate data, constructing georeferenced shocks posed by unusual rainfall levels as well as unusual variation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

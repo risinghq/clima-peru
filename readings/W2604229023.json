@@ -39,9 +39,19 @@
       ],
       "place": "cerca de Iquitos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación se refiere a las emisiones por el cambio de uso del suelo en esa plantación. No permite afirmar cuáles son las emisiones totales del chocolate.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones por deforestación de una plantación de cacao cerca de Iquitos con datos geográficos de pérdida de bosque y otras fuentes publicadas.",
+    "quote": "Using spatially explicit data from Global Forest Watch and other published data sources, we estimate that the land-use change impact of chocolate sourced from this area ranges from 1.1 to 8.5 g CO 2 per gram of chocolate produced, depending on the cacao content of the final product."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

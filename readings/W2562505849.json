@@ -52,9 +52,19 @@
       ],
       "place": "cinco establecimientos de salud de tercer nivel de Lima",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde solo a cinco centros de salud de tercer nivel de Lima, no a todos los hospitales del Perú. Es una estimación de emisiones y no permite atribuirlas a otros establecimientos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de cinco centros de salud de Lima en 2013 con informes sobre consumo de energía y agua y generación de residuos.",
+    "quote": "Reports were obtained on the consumption of energy resources and water as well as on waste generation from the five centers, which contributed to climate change with an emission of 14,462 teq of CO2."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

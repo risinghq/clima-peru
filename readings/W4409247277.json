@@ -88,7 +88,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "1990–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima, las áreas verdes enfrían su entorno, pero no bastaron para frenar el calentamiento de la ciudad.",
@@ -108,7 +109,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "1986–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Carabayllo, la cobertura verde cayó de casi la mitad a una décima parte entre 1986 y 2024.",
@@ -132,9 +134,34 @@
       ],
       "place": "Carabayllo",
       "period": "1986–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las temperaturas son estimaciones de imágenes con píxeles de 30 metros y no siempre reflejan lo que ocurre en cada lugar. El estudio no analiza en profundidad factores sociales, económicos, el viento, la humedad ni la circulación del agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la vegetación y la temperatura del suelo con datos de satélites en Lima Metropolitana entre 1986 y 2024.",
+    "quote": "This study uses remote sensing data to evaluate their performance using the fractional vegetation cover (FVC) and its impact on land surface temperature (LST) in Metropolitan Lima, Peru, between 1986 and 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer las políticas para cuidar y ampliar las áreas verdes de Lima.",
+      "quote": "The results obtained in this study highlight the need to strengthen policies for the management and expansion of green areas as a fundamental strategy for urban adaptation."
+    },
+    {
+      "text": "Elegir para Lima plantas adaptadas al clima árido que necesiten poca agua.",
+      "quote": "Selecting suitable vegetation is also essential, prioritizing native or introduced species with low water requirements that are adapted to arid climates and evaluating their functionality and utility in urban design [87,88]."
+    },
+    {
+      "text": "Proteger y recuperar espacios verdes existentes, como lomas y humedales, en Lima.",
+      "quote": "Likewise, protecting and restoring existing green spaces, such as hills and wetlands, are crucial to maintaining ecological networks that enhance urban connectivity and multifunctionality [78,79]."
+    },
+    {
+      "text": "Investigar cómo el terreno, el agua y el viento influyen en la relación entre vegetación y temperatura del suelo.",
+      "quote": "Future studies should include additional variables in their analyses, such as topography, evapotranspiration, proximity to bodies of water, and wind circulation, to better understand the factors affecting the relationship between FVC and LST."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

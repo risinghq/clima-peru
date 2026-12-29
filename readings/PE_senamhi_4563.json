@@ -51,9 +51,22 @@
       ],
       "place": "cuenca del Alto Mayo",
       "period": "1991–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no calcula cuánto cayó el rendimiento por cada amenaza climática. Sus resultados se refieren a la zona de uso agrario y algunas series climáticas tuvieron interrupciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los datos de lluvias y temperatura de cinco estaciones cafetaleras del Alto Mayo, de agosto de 1991 a julio de 2020.",
+    "quote": "° Representar el comportamiento temporal promedio de la temperatura del aire y las lluvias durante la campaña agrícola (agosto a julio) y a nivel decadal en cinco estaciones representativas que se sitúan en áreas cafetaleras del Alto Mayo: Naranjillo, Rioja, Moyobamba, Soritor y Jepelacio."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar instalar plantaciones de café por encima de los 2 300 metros de altitud en el Alto Mayo.",
+      "quote": "Los menores valores de temperatura media (11 °C a 15 °C) se registran sobre los 2 300 m s. n. m. lugar donde no es muy recomendable instalar plantaciones cafetaleras."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

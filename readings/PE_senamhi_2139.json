@@ -45,7 +45,8 @@
       ],
       "place": "cuenca del Alto Marañón",
       "period": "1969–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hasta Borja, se estima que el lado peruano genera menos de la mitad del agua que escurre por la cuenca del Marañón.",
@@ -68,9 +69,34 @@
       ],
       "place": "punto de control hidrométrico de Borja",
       "period": "1969–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El balance considera solo aguas superficiales y no incluye aguas subterráneas. Tampoco incorpora los efectos de El Niño, La Niña ni del cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Procesaron datos de lluvia, temperatura, viento, sol, humedad y caudales de la cuenca del Marañón entre 1969 y 2010.",
+    "quote": "En el trabajo de gabinete, se realiza el procesamiento automático de la información de Precipitación, Temperatura, Viento, Horas de sol, Humedad relativa y Caudales medios mensuales de la cuenca, con el fin de caracterizar el régimen hidrológico y meteorológico, para ello se seleccionó el período comprendido entre 1969 y 2010, abarcando un total de 41 años."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer la red de medición del tiempo y del agua en las partes altas de las cuencas del Cenepa, Santiago, Tigre y Pastaza.",
+      "quote": "Es necesario e importante que el SENAMHI, como Organismo Rector de las actividades Meteorológicas e Hidrológicas, fortalezca su red hidrometeorológica en la parte alta de las cuencas de Cenepa, Santiago, Tigre y Pastaza, con equipos que registre diversas variables climáticas, asimismo es necesario la realización de campañas de aforos en la estación Borja y en otros puntos de control que se ubican dentro de la cuenca."
+    },
+    {
+      "text": "Medir el caudal en la estación Borja y en otros puntos de control de la cuenca.",
+      "quote": "Es necesario e importante que el SENAMHI, como Organismo Rector de las actividades Meteorológicas e Hidrológicas, fortalezca su red hidrometeorológica en la parte alta de las cuencas de Cenepa, Santiago, Tigre y Pastaza, con equipos que registre diversas variables climáticas, asimismo es necesario la realización de campañas de aforos en la estación Borja y en otros puntos de control que se ubican dentro de la cuenca."
+    },
+    {
+      "text": "Comprobar los resultados mediante mediciones del caudal en ríos que cruzan la frontera.",
+      "quote": "Estos resultados deben ser corroborados con información de campo (medición de caudal) en ríos transfronterizos."
+    },
+    {
+      "text": "Crear alianzas entre instituciones para ampliar la red de observación en la cuenca.",
+      "quote": "Es importante que se realicen alianzas estratégicas con otras Instituciones nacionales e Internacionales, como Gobiernos Regionales, Tratado de Cooperación Amazónica y otras Instituciones locales, con la finalidad de realizar acciones conjuntas que permita incrementar la red observacional."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

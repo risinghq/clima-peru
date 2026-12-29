@@ -116,7 +116,8 @@
       ],
       "place": "bosque seco ecuatorial del norte del Perú",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El algarrobo podría hallar condiciones muy favorables en el centro de Tumbes, Piura y Lambayeque bajo distintos escenarios climáticos.",
@@ -138,9 +139,22 @@
       ],
       "place": "bosque seco ecuatorial del norte del Perú",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo estima hábitat potencial, no la distribución real de la especie. Los autores advierten que no incorpora bien el impacto del clima, el relieve, el ambiente y las actividades humanas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la distribución actual y futura del algarrobo en el bosque seco del norte del Perú con 132 registros de presencia y 10 variables de clima, relieve y suelo, hasta 2100.",
+    "quote": "A total of 132 forest presence records and 10 variables (bioclimatic, topographic, and soil) were processed and selected to obtain the current and future distribution for 2100, using Google Earth Engine (GEE), RStudio, and MaxEnt."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas para frenar la disminución del algarrobo y asegurar su uso sostenible en los bosques secos del Perú.",
+      "quote": "Therefore, it is essential to implement measures that help mitigate the species' population decline and ensure its sustainable use (INIA, 2020)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

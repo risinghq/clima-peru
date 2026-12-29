@@ -103,9 +103,17 @@
       ],
       "place": "frente a Talara",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo sobreestima los nutrientes cerca de la superficie y pierde precisión por debajo de 400 a 500 metros. La aplicación con planeadores marinos no pudo compararse con mediciones directas de nutrientes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los nutrientes del mar peruano con un modelo entrenado con datos marinos recogidos entre 2003 y 2021.",
+    "quote": "Using a neural network approach, the model was trained using extensive biogeochemical data spanning between 2003 and 2021, collected by the Peruvian Institute of Marine Research (IMARPE)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

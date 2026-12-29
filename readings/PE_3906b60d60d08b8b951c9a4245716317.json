@@ -44,7 +44,8 @@
       ],
       "place": "comunidad campesina de Kerapata, cuenca alta de la microcuenca Mariño",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Kerapata, casi nueve de cada diez encuestados dijeron que sus autoridades no hicieron nada frente al cambio climático.",
@@ -67,7 +68,10 @@
       ],
       "place": "comunidad campesina de Kerapata",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Kerapata, casi todos los encuestados recibieron información sobre cómo enfrentar el cambio climático, pero no actuaron a partir de ella.",
@@ -90,9 +94,28 @@
       ],
       "place": "comunidad campesina de Kerapata",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La investigación es transversal y recoge respuestas de una muestra local, por lo que no permite medir cambios a lo largo del tiempo ni generalizar a todo Apurímac. Sus asociaciones no demuestran que una acción humana haya causado los efectos climáticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a pobladores de 40 a 75 años de la comunidad de Kerapata sobre el cambio climático y cómo lo enfrentan.",
+    "quote": "Se aplicó un cuestionario de encuesta y enfocado a los pobladores de 40-75 años de edad se ha llegado a los siguientes resultados: Las acciones que toman la población de la comunidad campesina de Kerapata son: Respecto a la acción preventiva más frecuente en su comunidad para enfrentar el cambio climático es el ordenamiento es un 36.67% mientras que el 63.33% afirman que son otras actividades."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar la quema de árboles en la comunidad de Kerapata.",
+      "quote": "Los pobladores de la comunidad campesina de Kerapata de la microcuenca alta Mariño, tienen que tomar conciencia frente a la presencia de la vulnerabilidad evitando acciones como quema de árboles, para que en un futuro se conviertan en una comunidad segura y con mejorares condiciones de calidad de vida."
+    },
+    {
+      "text": "Gestionar programas y proyectos para enfrentar el cambio climático desde las autoridades de Tamburco.",
+      "quote": "Asimismo las autoridades de la localidad del distrito de Tamburco deben tomar en cuenta los efectos que está produciendo el cambio climático, gestionando la implementación de programas y proyectos regionales (adaptación y mitigación) así mismo la aplicación de estrategias de adaptación nacionales y fortalecimiento de capacidades a través de talleres de capacitación para asegurar la mitigación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

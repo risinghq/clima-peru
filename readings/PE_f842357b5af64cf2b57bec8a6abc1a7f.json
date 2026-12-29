@@ -39,7 +39,8 @@
       ],
       "place": "vertiente del lago Titicaca",
       "period": "1960–2005",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "De los eventos de El Niño estudiados en la vertiente del Titicaca, el de 1982-83 tuvo el mayor déficit de caudal: cerca de la mitad de lo habitual.",
@@ -63,7 +64,8 @@
       ],
       "place": "vertiente del lago Titicaca",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El nivel del lago Titicaca no permite saber por sí solo si El Niño trajo poca agua ese año.",
@@ -83,9 +85,22 @@
       ],
       "place": "lago Titicaca",
       "period": "1960–2005",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza estaciones puntuales y diez eventos entre 1960 y 2005; no permite afirmar que El Niño siempre reduzca los caudales ni proyectar el comportamiento futuro del lago.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros mensuales de cuatro ríos y del lago Titicaca durante diez eventos de El Niño, entre 1959 y 2006.",
+    "quote": "En el presente estudio, se evalúa el comportamiento del régimen hídrico en la vertiente del Titicaca durante la ocurrencia del fenómeno El Niño, teniendo como base la información de caudales medios mensuales de las estaciones hidrológicas ubicadas en los ríos: Ramis, Huancané, Ilave y Coata, así como información de niveles mensuales de la estación ENAFER que registra la variabilidad de los niveles del lago Titicaca, durante el período 1959–2006 durante el cual se presentaron diez eventos."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar continuamente las condiciones del agua y del clima en la vertiente del Titicaca.",
+      "quote": "La ciclicidad en el régimen hídrico de la lago Titicaca durante el período analizado y considerando también la incidencia del proceso del cambio climático, en la periodicidad e intensidad de los eventos extremos (inundación o sequía), hace necesario el monitoreo continuo de las variables hidro-climáticas para conocer las variaciones y efectos del calentamiento global en el clima de la región."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -227,9 +227,19 @@
       ],
       "place": "río Piura",
       "period": "1998–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El caso de Piura compara dos inundaciones y no permite atribuir por separado cuánto aportó cada medida. La clasificación de los cambios incluyó juicio experto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de 45 pares de inundaciones y sequías ocurridas en las mismas zonas del mundo, entre 1947 y 2019.",
+    "quote": "Our comparative analysis is based on a novel dataset of 45 paired events from around the world, of which 26 event pairs are floods and 19 are droughts."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

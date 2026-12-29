@@ -53,9 +53,22 @@
       ],
       "place": "mar frente a Perú y Chile",
       "period": "1979–1992",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones corresponden a horas cercanas al mediodía, por lo que no permiten conocer los cambios durante todo el día. El estudio no determina si la tendencia continuó después de 1992.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de un satélite sobre la radiación ultravioleta reflejada en distintas regiones de la Tierra entre 1980 y 1992.",
+    "quote": "The remainder of this paper discusses the estimation of near-noon LER changes (1980-1992) as a function of latitude and longitude in terms of a time series analysis, including the effects of annual cycles, solar cycle, and ENSO effects."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar mediciones satelitales precisas durante al menos dos ciclos solares para investigar la relación entre el Sol y el tiempo.",
+      "quote": "High-precision measurements over a longer period of at least two solar cycles (about 23 years) would be needed to establish the Sun-weather relationship."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,7 +41,8 @@
       ],
       "place": "subcuenca Bajo Chicama",
       "period": "1934–1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la montaña del Alto Chicama, en julio se consideran muy bajas las temperaturas de 2,6 grados o menos.",
@@ -64,9 +65,26 @@
       ],
       "place": "parte montañosa del Alto Chicama",
       "period": "2001–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio fija umbrales estadísticos, pero no demuestra que una lluvia o temperatura cause daños concretos. Tampoco permite atribuir estos extremos al cambio climático ni explica los mecanismos que los producen.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios de temperatura y lluvia de 8 estaciones dentro y alrededor de la cuenca del río Chicama.",
+    "quote": "El tema se aborda a partir del análisis de consistencia de datos diarios de las temperaturas máximas, mínimas y precipitación registradas en las 8 estaciones meteorológicas y pluviométricas ubicadas dentro y alrededor de la cuenca del río Chicama (ver Tablas 2 y 3)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar qué condiciones atmosféricas provocan temperaturas y lluvias extremas en la cuenca del río Chicama.",
+      "quote": "Se recomienda realizar un estudio de los mecanismos atmosféricos que promueven la ocurrencia de los eventos extremos para las variables temperatura del aire y precipitación pluvial en la cuenca del río Chicama."
+    },
+    {
+      "text": "Comparar los daños por eventos extremos reportados en la región con los registros meteorológicos.",
+      "quote": "Este estudio se puede complementar analizando información de los eventos extremos reportados por INDECI (Instituto Nacional de Defensa Civil) de los daños generados en la Región y comparándolo con la base de datos de SENAMHI."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

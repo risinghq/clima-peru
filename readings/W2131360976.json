@@ -74,7 +74,8 @@
       ],
       "place": "costa del Perú",
       "period": "últimos 20 000 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La actividad de El Niño fue débil frente al Perú durante la época medieval y hace varios miles de años.",
@@ -93,9 +94,17 @@
       ],
       "place": "costa del Perú",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El registro se basa en señales conservadas en sedimentos, no en mediciones directas de los eventos antiguos. El intervalo entre eventos muy fuertes no permite predecir cuándo ocurrirá el próximo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron sedimentos marinos frente a la costa del Perú, acumulados durante los últimos 20 000 años, para reconstruir la actividad de El Niño.",
+    "quote": "Here we present a high‐resolution marine sediment record from the El Niño region off the coast of Peru spanning the last 20,000 years."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

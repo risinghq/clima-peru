@@ -61,7 +61,8 @@
       ],
       "place": "zona urbana de la ciudad de Ica",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la quebrada Cansas, los flujos de agua y sedimentos podrían golpear viviendas e infraestructura en zonas críticas.",
@@ -83,7 +84,8 @@
       ],
       "place": "quebrada Cansas",
       "period": "2017–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Un flujo de agua podría tardar cerca de una hora en llegar a la ciudad de Ica desde el inicio del tramo estudiado.",
@@ -108,9 +110,34 @@
       ],
       "place": "ciudad de Ica",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La quebrada Cansas no tiene mediciones hidrométricas permanentes, por lo que sus modelos no pudieron validarse completamente. El estudio no incorpora proyecciones de cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon inundaciones en el río Ica y la quebrada Cansas con datos de caudales, lluvia y terreno, incluidos eventos de 2017 y 2023.",
+    "quote": "Adicionalmente, en el caso de la quebrada Cansas, se simuló los caudales líquidos y de sedimentos (flujos hiperconcentrados) mediante la implementación de modelos precipitación-escorrentía, utilizando para ello los datos del producto PISCO horario (PISCOp_h)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones para medir el nivel y el caudal del agua en puntos estratégicos de la quebrada Cansas y el río Ica.",
+      "quote": "Se recomienda la instalación de estaciones hidrométricas en puntos estratégicos tanto en la quebrada Cansas como en el río Ica."
+    },
+    {
+      "text": "Instalar medidores de lluvia de alta precisión en la quebrada Cansas para seguir las precipitaciones locales.",
+      "quote": "Además, es fundamental contar con pluviómetros de alta precisión ubicados en la quebrada Cansas para monitorear las precipitaciones locales con mayor detalle y complementar el análisis hidrometeorológico."
+    },
+    {
+      "text": "Mejorar las alertas por crecidas en las zonas críticas identificadas para reducir el riesgo para la población.",
+      "quote": "Aprovechar los resultados del modelamiento para mejorar los sistemas de alerta hidrológica, especialmente en las zonas críticas identificadas, con el fin de reducir el riesgo para la población."
+    },
+    {
+      "text": "Incorporar proyecciones de cambio climático en los análisis de lluvia y caudales de la región.",
+      "quote": "Incorporar proyecciones de cambio climático en los estudios de precipitación y caudales, considerando escenarios de aumento de eventos extremos en la región."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

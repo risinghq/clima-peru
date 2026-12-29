@@ -61,7 +61,8 @@
       ],
       "place": "laguna Pacucha",
       "period": "último máximo glacial",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la laguna Pacucha, las sequías antiguas bajaron el nivel del agua sin cambiar mucho la vegetación.",
@@ -82,9 +83,17 @@
       ],
       "place": "laguna Pacucha",
       "period": "Holoceno medio",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las temperaturas y la vegetación antiguas se reconstruyeron a partir de sedimentos y polen; no son mediciones directas de aquella época. Los resultados corresponden a la zona de la laguna Pacucha.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reconstruyeron la vegetación de los últimos 24 mil años a partir del polen en sedimentos de la laguna Pacucha, en los Andes peruanos.",
+    "quote": "Methods Vegetation assemblages were reconstructed for the last 24 cal. kyr bp (thousand calibrated 14C years before present), based on pollen analysis of sediments from Lake Pacucha."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

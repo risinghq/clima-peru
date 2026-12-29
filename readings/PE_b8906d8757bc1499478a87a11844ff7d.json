@@ -46,9 +46,36 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las correlaciones no demuestran que las carreteras causen por sí solas la deforestación ni que las instituciones sólidas la reduzcan directamente. El texto no precisa cuánto cambia la deforestación por cada carretera o mejora institucional.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Construyeron una medida de la solidez de las instituciones locales con datos sobre servicios públicos y acceso a mercados en el Perú.",
+    "quote": "El contexto expuesto motivó el estudio Carreteras y Deforestación ¿Las instituciones locales importan? en el cual se construye un índice que permite aproximar la solidez de la institucionalidad."
+  },
+  "recommendations": [
+    {
+      "text": "Dar recursos a los gobiernos locales y regionales para que brinden servicios públicos a la población.",
+      "quote": "Facilitar los recursos financieros a los gobiernos sub-nacionales que les permitan brindar servicios públicos a los ciudadanos."
+    },
+    {
+      "text": "Crear alertas para identificar carreteras clandestinas y deforestación junto a las vías.",
+      "quote": "Diseñar sistemas de alerta temprana, sobre la base de los sistemas de información espacial, para la identificación de carreteras clandestinas, procesos de deforestación en el margen de las carreteras."
+    },
+    {
+      "text": "Crear sistemas de información compartidos entre los gobiernos nacional, regional y local para vigilar carreteras y deforestación.",
+      "quote": "Establecer sistemas de información espacial integrados y consistenciados entre los ámbitos nacional, regional y local, con información fiable, organizada y pública, para mejorar el monitoreo sobre la relación entre desarrollo de carreteras y deforestación."
+    },
+    {
+      "text": "Crear un sistema para seguir y evaluar el fortalecimiento de las instituciones locales.",
+      "quote": "Diseñar un sistema de monitoreo y evaluación del proceso de fortalecimiento institucional local."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

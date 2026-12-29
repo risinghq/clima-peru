@@ -63,7 +63,10 @@
       ],
       "place": "parcelas de papa de Puno y Cajamarca",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La papa de las parcelas estudiadas en Perú dejó por tonelada comercial el 57 % de las emisiones de la papa española.",
@@ -87,9 +90,28 @@
       ],
       "place": "sistemas de producción de papa en Perú",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados peruanos provienen solo de ocho productores de Puno y Cajamarca, por lo que no representan a toda la producción del país. El cálculo excluye procesamiento, almacenamiento y transporte fuera de la parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones de cultivos de papa en Perú y España con datos de campo y evaluaron el costo de reducirlas.",
+    "quote": "Nuestro estudio responde a estas preguntas comparando la producción de patata en dos sistemas productivos bien diferenciados y a partir de datos reales de campo."
+  },
+  "recommendations": [
+    {
+      "text": "Reducir la cantidad de fertilizante nitrogenado en las parcelas de papa estudiadas en España.",
+      "quote": "Comparando estas dos propuestas, sería mu-cho más factible realizar reducciones de la dosis de fertilizante nitrogenado."
+    },
+    {
+      "text": "Investigar más opciones para reducir los gases que calientan el planeta.",
+      "quote": "Por lo que se recomienda en futuras investi-gaciones, considerar un abanico más amplio de opciones de mitigación de GEI."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

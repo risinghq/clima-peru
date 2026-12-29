@@ -65,9 +65,22 @@
       ],
       "place": "nevados Allin Capac y Chichi Capac, cordillera del Carabaya",
       "period": "1975–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes permiten medir cambios en la superficie glaciar, pero no calculan directamente cuánta agua almacenan los glaciares. La relación con la temperatura, las lluvias y El Niño no demuestra por sí sola que una sola causa explique todo el retroceso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite de 1975 a 2015 para calcular el área glaciar de los nevados Allin Capac y Chichi Capac.",
+    "quote": "Se estimó el área cubierta por glaciares utilizando el método de clasificación supervisada para imagen Landsat 2 e índice de diferencia normalizada de nieve para imágenes Landsat 5 y Landsat 8."
+  },
+  "recommendations": [
+    {
+      "text": "Plantear medidas para conservar los nevados del Carabaya y asegurar la disponibilidad de agua en el futuro.",
+      "quote": "Los glaciares del Carabaya son una fuente importante de recurso hídrico, por ello es necesario plantear estrategias de adaptación, conservación y planificación de los nevados a fin de asegurar la disponibilidad del recurso hídrico en el futuro."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

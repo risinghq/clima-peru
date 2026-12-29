@@ -73,7 +73,8 @@
       ],
       "place": "Cordillera Vilcanota",
       "period": "futuro cercano",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los glaciares de la cordillera Vilcanota han perdido cerca de un tercio de su superficie desde los años ochenta.",
@@ -97,7 +98,8 @@
       ],
       "place": "cordillera Vilcanota",
       "period": "desde la segunda mitad de los años 1980 hasta 2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El retroceso glaciar en Vilcanota ya creó lagunas nuevas y elevó otras, aumentando el riesgo de deslizamientos.",
@@ -119,7 +121,8 @@
       ],
       "place": "cordillera Vilcanota",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con el retroceso glaciar actual, el río Vilcanota podría haber pasado su máximo caudal y tener menos agua después.",
@@ -140,9 +143,22 @@
       ],
       "place": "río Vilcanota",
       "period": "hacia el futuro cercano",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no cuantifica cuánto bajará el caudal mínimo futuro. Además, señala que el río Vilcanota aún carece de estudios hidrológicos profundos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información sobre las condiciones actuales y las perspectivas del agua en la zona de Cusco, con atención al río y la cordillera Vilcanota.",
+    "quote": "Here we present a comprehensive review, the current conditions and perspectives for water resources in the Cusco area with focus on the Vilcanota River, Cordillera Vilcanota, Southern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar un cálculo del balance entre oferta y demanda de agua en la zona de Cusco que considere los riesgos y los cambios futuros.",
+      "quote": "Our conclusions suggest to focus on an integrative risk-oriented supply-demand water balance model scheme in order to capture the complexity of recent and future water distribution."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

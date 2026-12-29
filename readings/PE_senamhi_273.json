@@ -49,9 +49,17 @@
       ],
       "place": "zona norte del Perú",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio revisa solo la temporada de lluvias 2016-2017, por lo que no permite afirmar que esos resultados se repitan todos los años. Tampoco verifica los pronósticos ensamblados del modelo europeo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los pronósticos de lluvia con los registros observados en el Perú durante la temporada de lluvias 2016-2017.",
+    "quote": "Se desarrolló en lenguaje R un script para realizar la verificación de los pronósticos estacionales representados en mapas y gráficos, para esto fue necesario la recopilación de los pronósticos generados en el último periodo lluvioso, así como los registros observados."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

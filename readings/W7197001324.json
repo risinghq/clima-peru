@@ -66,9 +66,34 @@
       ],
       "place": "lomas costeras del Perú",
       "period": "hacia 2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La niebla, que aporta buena parte de la humedad de las lomas, no fue representada directamente y la resolución de un kilómetro puede ocultar diferencias pequeñas. Las proyecciones deberían comprobarse con mediciones de campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos dónde podría vivir la begonia en las lomas costeras del Perú, usando registros de presencia y datos climáticos hasta 2065.",
+    "quote": "This study evaluates the impact of climate change on the endemic species Begonia octopetala in the coastal hills ecosystem of Peru up to the 2065 horizon, using an ensemble modeling approach that integrates machine learning algorithms and statistical methods (MaxEnt, Random Forest, BIOCLIM, and GLM)."
+  },
+  "recommendations": [
+    {
+      "text": "Identificar y proteger refugios climáticos para la begonia en las lomas costeras del Perú.",
+      "quote": "Se recomienda priorizar la identificación, delimitación y protección de refugios climáticos dentro del ecosistema de lomas costeras, especialmente en aquellas áreas que mantienen condiciones de idoneidad bajo el escenario SSP1-2.6, dado su potencial para sostener poblaciones remanentes de Begonia octopetala en escenarios futuros."
+    },
+    {
+      "text": "Incorporar datos más detallados sobre la niebla para mejorar las proyecciones en las lomas costeras.",
+      "quote": "Asimismo, es necesario incorporar variables microclimáticas de mayor resolución espacial, particularmente aquellas asociadas a la dinámica de la niebla, con el fin de mejorar la precisión de los modelos de distribución en estos ecosistemas."
+    },
+    {
+      "text": "Comprobar las proyecciones en campo y observar cómo responde la begonia a cambios de temperatura y humedad.",
+      "quote": "Este enfoque debe complementarse con estudios de campo orientados a validar las proyecciones, incluyendo monitoreo fenológico y evaluación de la respuesta de la especie frente a variaciones térmicas e hídricas."
+    },
+    {
+      "text": "Investigar cómo influyen el suelo, el terreno y las relaciones entre seres vivos en la distribución de la begonia.",
+      "quote": "Finalmente, se sugiere que futuras investigaciones integren variables edáficas y geomorfológicas, así como interacciones bióticas, con el fin de avanzar hacia modelos de nicho ecológico más integrales que representen de manera más realista las restricciones ecológicas de la especie."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

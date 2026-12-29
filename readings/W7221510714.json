@@ -50,7 +50,8 @@
       ],
       "place": "ladera sur del volcán Chachani",
       "period": "19 y 22 de febrero de 2026",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En la cuenca del Chullo, cerca de Arequipa, llovió más en los siete días previos al 22 de febrero que antes de la otra tormenta.",
@@ -73,9 +74,17 @@
       ],
       "place": "cuenca del canal Chullo",
       "period": "febrero de 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La lluvia del día exacto cambia según el producto y las estaciones están fuera de la cuenca. El estudio no midió directamente la humedad del suelo, el caudal ni el volumen de los lahares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia, imágenes de satélite y recorridos del aire para dos tormentas en Arequipa, el 19 y el 22 de febrero de 2026.",
+    "quote": "We combined European Centre for Medium-Range Weather Forecasts Reanalysis v5 (ERA5) backward trajectories with Lagrangian moisture accounting, vapour-transport diagnostics, Geostationary Operational Environmental Satellite 19 (GOES-19) cloud tops, Climate Hazards Group Infrared Precipitation with Station data (CHIRPS), and Integrated Multi-Satellite Retrievals for GPM (IMERG) precipitation contrasted with Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI) rain gauges and catchment curve number runoff."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

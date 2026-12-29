@@ -45,7 +45,8 @@
       ],
       "place": "Altiplano de Puno",
       "period": "1992–2009",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se duplicara la producción de papa y quinua en Puno, la oferta de alimentos podría cubrir 95% de las calorías necesarias.",
@@ -68,9 +69,30 @@
       ],
       "place": "Región de Puno",
       "period": "null",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La duplicación de la producción es una simulación, no una prueba de que esa medida pueda alcanzarse en la práctica. El estudio calcula disponibilidad de calorías regionales, pero no demuestra que cada persona reciba esos alimentos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la disponibilidad de alimentos por persona en Puno con datos de cultivos, crianza de animales y población entre 1992 y 2009.",
+    "quote": "El trabajo se ha llevado a cabo considerando los datos de todos los cultivos, crianzas y la población de la región de Puno, utilizando el modelo “Hoja de balance de alimentos: HOBALI”, desarrollado por la FAO, que se adapta de acuerdo con la disponibilidad de información y la particularidad de cada país y/o región."
+  },
+  "recommendations": [
+    {
+      "text": "Usar tecnología y conocimientos ancestrales en Puno para prevenir y afrontar los efectos del cambio climático.",
+      "quote": "Recurrir a la tecnología y conocimientos ancestrales para prevenir y adaptarnos a las adversidades del cambio climático, para evitar pérdidas económicas y superar la inseguridad alimentaria."
+    },
+    {
+      "text": "Aumentar el apoyo del Estado a la producción en Puno, dando prioridad a la educación, la salud y la alimentación.",
+      "quote": "Brindar un mayor apoyo del Estado a la actividad productiva, en un contexto del desarrollo rural integrado, priorizando la educación, la salud y la alimentación, para garantizar nuestra seguridad y soberanía alimentaria y nutricional."
+    },
+    {
+      "text": "Aplicar políticas públicas en Puno para reducir la falta de calorías y la dependencia alimentaria y adaptarse al cambio climático.",
+      "quote": "Por lo tanto, estos datos que reflejan la situación de inseguridad alimentaria de la población de la Región Puno y ponen en riesgo la seguridad y soberanía alimentaria, deben considerarse para implementar políticas públicas enfocadas en corregir el desequilibrio calórico, la dependencia alimentaria y sobre todo la adaptación al cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

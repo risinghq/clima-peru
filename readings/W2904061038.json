@@ -156,9 +156,26 @@
       ],
       "place": "mar peruano",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El registro de observaciones de los últimos 50 años es demasiado corto para establecer si los dos tipos de El Niño corresponden a regímenes distintos. El texto también señala que las teorías actuales todavía no explican por completo esa diferencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron avances de investigaciones de científicos franceses y peruanos sobre El Niño y sus efectos en la costa del Perú durante los últimos 5 años.",
+    "quote": "Este artículo revisa los recientes avances en nuestro entendimiento del ENOS y sus impactos en la circulación oceánica y el ciclo hidrológico a lo largo de la costa del Perú, llevado a cabo en colaboración entre científicos franceses y peruanos en los últimos 5 años."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar mejor los mecanismos de los dos tipos de El Niño.",
+      "quote": "Este tema requiere una mayor investigación de los mecanismos de los dos tipos de El Niño, con el fin de proponer un paradigma que representa tal bimodalidad."
+    },
+    {
+      "text": "Investigar mejor cómo los dos tipos de El Niño transmiten sus efectos a otras zonas.",
+      "quote": "En paralelo es también importante comprender mejor los distintos patrones de teleconexión asociados a los dos tipos de El Niño, lo cual servirá de base para la interpretación de la variabilidad de los ciclos hidrológicos y biogeoquímicos y de los ecosistemas marinos del Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

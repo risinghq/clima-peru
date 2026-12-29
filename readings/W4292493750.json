@@ -87,7 +87,8 @@
       ],
       "place": "cabeceras del río Ucayali",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las zonas inundables del alto Ucayali están entre las áreas prioritarias para ampliar la protección del paiche.",
@@ -107,9 +108,34 @@
       ],
       "place": "alto Ucayali",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no incluyen los posibles cambios en las lluvias ni permiten saber si el paiche se adaptará a nuevas temperaturas. Tampoco distinguen todos los hábitats locales que necesita el pez.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos dónde habría condiciones favorables para el paiche en la cuenca amazónica, usando registros del pez, datos de temperatura y proyecciones hasta 2070.",
+    "quote": "The present and future (2070) distribution of the giant bony‐tongue fish Arapaima spp. (Arapaimidae) was modelled accounting for climate and habitat requirements, and with a consideration of dam presence (already existing and planned constructions) and hydroperiod (high‐ and low‐water stages)."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar las áreas protegidas a las zonas inundables del alto Ucayali, Juruà y Purus y sus afluentes.",
+      "quote": "We highlight protection gaps mostly in the south‐western part of the basin and recommend the extension of the current network of protected areas in the floodplains of the upper Ucayali, Juruà and Purus rivers and their tributaries."
+    },
+    {
+      "text": "Reforzar las iniciativas de manejo local a cargo de las comunidades.",
+      "quote": "In addition to the expansion of the PA network, we therefore encourage the strengthening of community- based local management (Gamarra et al., 2022) initiatives."
+    },
+    {
+      "text": "Impulsar la colaboración entre científicos, actores locales y comunidades indígenas para cuidar los recursos y mantener la pesca tradicional.",
+      "quote": "We stress the need to develop collaboration between scientists, local stakeholders and indigenous communities to ensure the sustainability of resources and allow traditional fishing activities to persist."
+    },
+    {
+      "text": "Investigar el límite superior de temperatura que puede tolerar el paiche.",
+      "quote": "Further studies should assess the upper limit of thermal tolerance for Arapaima spp."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

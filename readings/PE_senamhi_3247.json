@@ -56,7 +56,8 @@
       ],
       "place": "Sierra Sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La papa y el haba sufren más por falta de agua hacia el suroeste de la Sierra Sur.",
@@ -85,7 +86,8 @@
       ],
       "place": "Sierra Sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, la quinua enfrenta menos estrés por falta de agua en Santa Rosa que en Mazo Cruz y Pizacoma.",
@@ -108,9 +110,17 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo fijó la reserva útil del suelo de manera arbitraria, aunque puede cambiar mucho entre lugares. Además, no consideró la escorrentía superficial, por lo que los resultados no representan todas las condiciones de cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia y la demanda de agua en 83 estaciones de la Sierra Sur con al menos 25 años de registros, y simularon el agua disponible para tres cultivos.",
+    "quote": "Con un total de 83 estaciones, que poseen datos de precipitación con un mínimo de 25 años de registro, se realizó un análisis frecuencial de la precipitación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

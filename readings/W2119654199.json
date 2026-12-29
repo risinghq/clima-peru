@@ -54,7 +54,8 @@
       ],
       "place": "Perú",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2070, los agricultores de Perú podrían dejar parte de las papas, el café y la yuca para sembrar más maíz y plátano.",
@@ -69,7 +70,10 @@
       ],
       "place": "Perú",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Hacia 2070, en Perú caerían más los ingresos del arroz y el café, mientras la papa nativa tendría la mayor ganancia.",
@@ -85,9 +89,22 @@
       ],
       "place": "Perú",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no considera sembrar una combinación de cultivos, incorporar nuevas especies, cambios de precios, el efecto del dióxido de carbono ni las barreras para adaptarse. Por eso puede subestimar las alternativas futuras y no permite saber cómo responderían los agricultores si esas condiciones cambian.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la elección de cultivos y los ingresos de productores en Perú, con datos del censo agropecuario de 2012 y del clima de 1950 a 2000.",
+    "quote": "Los datos de temperatura y precipitación están disponibles cada mes y corresponden a interpolaciones de datos observados para el periodo 1950-2000 (Hijmans et al., 2005); sin embargo, es común que se sugiera la agregación de la infor-mación mensual por estaciones (Kurukulasuriya et al., 2006; Mendelsohn, Dinar y Sanghi, 2001) (véase el mapa 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Identificar y fomentar medidas de adaptación al cambio climático en el sector agropecuario de Perú.",
+      "quote": "Por ello, resulta funda-mental identificar y fomentar medidas de adaptación al cambio climático en el sector agropecuario que permitan amortiguar estos impactos negativos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,7 +43,8 @@
       ],
       "place": "Paita",
       "period": "1997–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chulucanas, un incendio posterior a El Niño cambió la vegetación del bosque seco más que las lluvias.",
@@ -64,7 +65,8 @@
       ],
       "place": "Chulucanas",
       "period": "1997–2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el bosque seco de Chulucanas crecieron arbustos durante la sequía, aunque murieron hierbas y pastos.",
@@ -84,9 +86,26 @@
       ],
       "place": "Chulucanas",
       "period": "2003–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El seguimiento detallado se centró en dos sitios, por lo que sus resultados no representan necesariamente a toda la región. El estudio no permite atribuir un episodio individual de El Niño al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron la vegetación en parcelas permanentes de la costa del noroeste del Perú durante ocho años, de 1997 a 2004.",
+    "quote": "This study is based on eight years (1997-2004) of vegetation monitoring of permanent test plots in the arid to semiarid coastal plain of northwestern Perú beginning prior to the last Super-Niño in 1997/98."
+  },
+  "recommendations": [
+    {
+      "text": "Apoyar y supervisar la recuperación de la vegetación en el noroeste del Perú durante los tres a cuatro años posteriores a un fuerte El Niño.",
+      "quote": "Consequently, the three to four years following a strong El Niño event are a period of highest importance and enhanced necessity to support and control the regeneration processes, which are driven by the energy flows within the terrestrial ecosystems in northwestern Perú."
+    },
+    {
+      "text": "Fortalecer la relación entre el departamento de Piura y la población local para cuidar los bosques.",
+      "quote": "In this case, the bridge between the de-partment of Piura and the local people needs to be strengthened, as the number of administratives is greater than that of consultants."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

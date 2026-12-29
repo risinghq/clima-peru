@@ -54,9 +54,25 @@
       ],
       "place": "Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no explica cómo se calculó el ahorro de carbono ni precisa el periodo de medición. La generación de electricidad y sus ahorros corresponden a una posibilidad futura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Medir periódicamente las emisiones de las empresas de agua para evaluar sus avances.",
+      "quote": "Monitoring must be conducted regularly to be useful, otherwise the ability to identify problems and opportunities becomes limited to only a few points in time."
+    },
+    {
+      "text": "Evaluar los efectos de una medida durante su vida útil antes de ponerla en práctica.",
+      "quote": "It is further recommended conducting a life cycle assessment of the chosen measure before implementation and during the planning stages, as this can strengthen the proposal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

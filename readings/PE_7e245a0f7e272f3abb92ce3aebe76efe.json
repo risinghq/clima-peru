@@ -42,7 +42,8 @@
       ],
       "place": "áreas agrícolas de la región Piura",
       "period": "2000–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, la sequía afectó al 55,4 % de las áreas agrícolas con riego en 2005.",
@@ -65,9 +66,17 @@
       ],
       "place": "áreas agrícolas de la región Piura",
       "period": "2000–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica condiciones de la vegetación asociadas a sequía agrícola, pero no demuestra sus causas ni mide las pérdidas de cosecha.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de un satélite para seguir el estado de la vegetación en las áreas agrícolas de Piura entre 2000 y 2017.",
+    "quote": "El ICV provee información acerca del estado de crecimiento de la vegetación durante situaciones extremas, y se deriva del producto: valores del Índice de Vegetación de Diferencia Normalizada (NDVI) - datos del sensor MODIS (Espectrorradiómetro de Imagen de Resolución Moderada) a una resolución espacial de 1 km en el periodo 2000-2017 a bordo del satélite Terra (MOD13A3, versión 6) obtenida en su paso diurno entre las 10:30 horas y las 12:00 horas (hora local)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

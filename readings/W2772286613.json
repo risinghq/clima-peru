@@ -82,9 +82,19 @@
       ],
       "place": "Camal de Pedegral, Arequipa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo se hizo en lotes y no informa cuánto biogás produciría una planta a escala real. Tampoco mide cuánto se reducen las emisiones de gases de efecto invernadero.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Probaron tres mezclas de estiércol y residuos de camal sin oxígeno, a distintas temperaturas y durante 2, 4 y 6 días en Arequipa.",
+    "quote": "These were subjected to different hydraulic retention times (2, 4 and 6 days) and mesophilic TM temperatures (39, 45 and 50°C), resulting in the highest biogas production of 507.0965 ml of biogas/kg of mixture with M3 at a TRH of 6 days and at a TM of 39°C explainable by the high content of N that stabilizes the pH and the isobutyric and valeric acids that increase the biogas production, existing in blood and ruminai content respectively."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

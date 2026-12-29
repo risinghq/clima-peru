@@ -55,7 +55,8 @@
       ],
       "place": "ecosistema de la Corriente del Perú del Norte",
       "period": "hasta mediados del siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En una proyección pesimista, la anchoveta frente al Perú caería 22 % por década y casi desaparecería hacia 2060.",
@@ -77,7 +78,8 @@
       ],
       "place": "ecosistema de la Corriente del Perú del Norte",
       "period": "2020–2060",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En los escenarios futuros, los desembarques de anchoveta podrían moverse hacia el sur y acercarse a la costa peruana.",
@@ -95,9 +97,22 @@
       ],
       "place": "ecosistema de la Corriente del Perú del Norte",
       "period": "futuro",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones mantuvieron constante la presión pesquera y no representaron las medidas de manejo adaptativo aplicadas en el Perú. También omitieron el oxígeno como factor de la dinámica de la anchoveta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la evolución de la anchoveta frente al Perú entre 2009 y 2100, usando datos de plancton y del clima.",
+    "quote": "The OSMOSE model was forced by plankton production and climate drivers from the Earth System Models IPSL CM5A-LR and GFDL-ESM2M for the period 2009-2100."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen el oxígeno y distintas formas de manejo de la pesca en el futuro de la anchoveta peruana.",
+      "quote": "Further research is needed to include additional key environmental variables such as oxygen as well as more realistic fisheries management intervention scenarios to evaluate future options for the sustainability of anchovy resource and fisheries."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

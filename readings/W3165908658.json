@@ -48,9 +48,17 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa el periodo de la comparación entre países ni señala las zonas afectadas dentro del Perú. La superficie salinizada se estimó mediante modelos, no se midió directamente en todo el país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Relacionaron mediciones de salinidad del suelo con datos ambientales de todo el mundo para estimar cambios actuales y futuros.",
+    "quote": "Using Machine Learning (ML) algorithms, we related the available measured soil salinity values (represented by electrical conductivity of the saturated paste soil extract, ECe) to some environmental information (or predictors including outputs of Global Circulation Models, soil, crop, topographic, climatic, vegetative, and landscape properties of the sampling locations) to develop a set of data-driven predictive tools to enable the spatio-temporal predictions of soil salinity."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

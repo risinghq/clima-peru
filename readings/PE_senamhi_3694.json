@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "octubre 2022–enero 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En diciembre de 2022 llovió más de lo habitual en la sierra sur occidental de Arequipa, Tacna y Moquegua, y en Ayacucho y Huancavelica.",
@@ -65,7 +66,8 @@
       ],
       "place": null,
       "period": "diciembre 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "A inicios de febrero, las cuencas de Chillón, Rímac y Lurín recibieron hasta 70% más lluvia de lo habitual.",
@@ -90,9 +92,17 @@
       ],
       "place": "cuencas de los ríos Chillón, Rímac y Lurín",
       "period": "febrero 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe describe lluvias observadas y escenarios probabilísticos, pero no permite afirmar por sí solo qué daños causaron ni cuánto lloverá exactamente en cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia acumulada con los valores normales en distintas zonas del país, de octubre de 2022 a enero de 2023.",
+    "quote": "2 Entiéndase como anomalías a los excesos o deficiencias de lluvias usando como referencias a los acumulados normales para un periodo determinado; para evaluar las lluvias las anomalías son expresadas en términos de porcentajes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -72,7 +72,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Solo una asociación municipal de Lima cuenta con un plan de prevención de desastres para coordinar acciones entre distritos.",
@@ -93,7 +94,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima Metropolitana, la gestión de riesgos todavía se coordina poco con el ordenamiento urbano, el ambiente y el cambio climático.",
@@ -115,9 +117,34 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe la organización y los planes existentes en 2025, pero no mide si estos reducen daños ni permite atribuirles causas. Tampoco evalúa cuánto cambiarían las pérdidas con una mejor coordinación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información sobre planes, políticas y capacidades para manejar desastres en 43 distritos y 7 asociaciones municipales de Lima Metropolitana en 2025.",
+    "quote": "This research is basic and theoretical in nature. It is classified as descriptive, given that it is based on updated information collected from the 43 districts and 7 intermunicipal associations that make up Metropolitan Lima."
+  },
+  "recommendations": [
+    {
+      "text": "Actualizar y unificar los planes de prevención y reducción de desastres en Lima Metropolitana.",
+      "quote": "Update and standardize Disaster Risk Prevention and Reduction Plans (PPRRD)."
+    },
+    {
+      "text": "Elaborar planes de gestión de desastres entre municipios de Lima Metropolitana para afrontar amenazas compartidas.",
+      "quote": "It is recommended to develop Intermunicipal DRM Plans to address inter-jurisdictional threats such as debris flows, floods, or fires, optimizing human, financial, and logistical resources."
+    },
+    {
+      "text": "Formular y aprobar políticas de gestión de desastres en cada distrito y asociación municipal de Lima Metropolitana.",
+      "quote": "Each district and intermunicipal association must have a Local Disaster Risk Management Policy aligned with the National Policy through 2050 and the National DRM Plan (PLANAGERD)."
+    },
+    {
+      "text": "Crear o consolidar una gerencia que coordine la gestión territorial, ambiental, climática y de desastres en Lima Metropolitana.",
+      "quote": "It is recommended to create or consolidate a Management for Territory, Sustainable Urban Development, Environmental Management, Climate Change, and DRM, with specialized sub-management units that ensure technical coordination among all three levels of government."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

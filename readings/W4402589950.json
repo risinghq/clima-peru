@@ -75,7 +75,8 @@
       ],
       "place": "cuenca de Quilcayhuanca",
       "period": "2014–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quilcayhuanca, el caudal anual podría bajar si queda muy poco hielo, incluso si aumentan las lluvias.",
@@ -99,9 +100,22 @@
       ],
       "place": "cuenca de Quilcayhuanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados son cálculos para una sola cuenca y dependen de cómo cambien la lluvia, la temperatura y los glaciares. El estudio no puede determinar directamente cuánto del agua subterránea proviene del hielo perdido por los glaciares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el recorrido del agua en la cuenca de Quilcayhuanca, usando registros del tiempo de 2014 a 2020.",
+    "quote": "The model was forced with hourly observations of air temperature, relative humidity, shortwave radiation, wind speed, and precipitation recorded at the CDA station (3924 m. a.s.l.) between 26 June 2014, and 6 April 2020."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influye el aumento de la vegetación de montaña en el recorrido del agua.",
+      "quote": "Further research should be conducted on the influence of mountain greening on hydrological processes to be able to include its influence in the basin-scale modelling approach as presented here."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

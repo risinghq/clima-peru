@@ -52,7 +52,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, no se detectó más deforestación en las concesiones madereras multadas.",
@@ -70,9 +73,17 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las áreas estudiadas son extensas y la pérdida de bosque fue baja, por lo que algunas diferencias podrían haber pasado desapercibidas. Las imágenes no captaron cambios de cobertura menores a su resolución de 30 metros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la pérdida de bosque entre concesiones con y sin compromisos ambientales o multas en la Amazonía peruana, de 2000 a 2011.",
+    "quote": "We then analyzed whether concession holders who have made sus-tainability commitments or who have received fines have any observed differences in deforestation rates from 2000 to 2011 as compared with concession holders who have not made such commitments or who have not been fined."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

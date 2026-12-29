@@ -44,7 +44,8 @@
       ],
       "place": "Altiplano de Puno",
       "period": "diciembre de 2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, las sequías y heladas golpean más a los productores pobres, que terminan comiendo menos o cambiando su alimentación.",
@@ -66,9 +67,24 @@
       ],
       "place": "Altiplano de Puno",
       "period": "diciembre de 2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La información proviene de una encuesta realizada en diciembre de 2016 a productores de ocho provincias, por lo que no permite afirmar que la situación actual sea igual en todo Puno. El estudio identifica asociaciones y vulnerabilidades, pero no demuestra que un evento climático específico haya causado cada pérdida.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 726 productores de quinua de ocho provincias de Puno y entrevistaron a expertos en diciembre de 2016.",
+    "quote": "En ese contexto, en diciembre de 2016 se llevó a cabo una fase de levantamiento de información en campo de productores de quinua en el Departamento de Puno, con una participación activa en la planificación, organización y conducción de la fase de campo, a través de: (i) entrevistas personalizadas a expertos en el cultivo de quinua, y (ii) encuestas estructuradas aplicadas a 726 pequeños productores de quinua en ocho provincias de Puno."
+  },
+  "recommendations": [
+    {
+      "text": "Crear políticas públicas para que los agricultores de Puno accedan a información climática, financiamiento y asistencia técnica.",
+      "quote": "Ante este contexto, se requieren políticas públicas que permitan a los agricultores acceder a información climática, financiamiento, asistencia técnica, entre otros, para mejorar su capacidad de resiliencia y de adaptación y, de esta manera, asegurar el logro de los Objetivos de Desarrollo Sostenible (ODS) como “fin de la pobreza” y “hambre cero”, entre otros."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

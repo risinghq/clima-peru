@@ -68,7 +68,10 @@
       ],
       "place": "Barranca y Cañete",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la costa de Lima, transportar la yuca elevó su huella de carbono en Barranca frente al cálculo sin transporte.",
@@ -91,7 +94,10 @@
       ],
       "place": "Barranca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Barranca y Cañete, cuatro medidas juntas podrían recortar en 42% las emisiones del maíz.",
@@ -114,9 +120,19 @@
       ],
       "place": "Barranca y Cañete",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las reducciones son estimaciones de simulación, no mediciones de campo después de aplicar las medidas. La encuesta cubrió 100 productores de Barranca y Cañete, por lo que los resultados no necesariamente representan toda la costa peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 100 productores de Barranca y Cañete y calcularon las emisiones de sus cultivos con un modelo.",
+    "quote": "Se realizó una encuesta a 100 productores de Barranca y Cañete en la región de Lima."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

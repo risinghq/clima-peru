@@ -44,7 +44,8 @@
       ],
       "place": "cuenca Ramis",
       "period": "46 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Ramis, las lluvias tendieron a disminuir y también bajó el rendimiento de los cultivos.",
@@ -65,9 +66,17 @@
       ],
       "place": "cuenca Ramis",
       "period": "46 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica tendencias y relaciones en la cuenca Ramis, pero no proyecta cómo cambiarán el clima o los cultivos en el futuro. Tampoco evalúa medidas concretas de adaptación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura, lluvias y rendimiento de cultivos durante 46 años en la cuenca Ramis, con registros de diez estaciones meteorológicas.",
+    "quote": "Se trabajó con las series históricas de temperaturas extremas y precipitaciones pluviales de 46 años de las diez estaciones meteorológicas seleccionados en base a longitud de las series, estaciones con datos faltantes y la consistencia, posteriormente se sistematizó, corrigió y completó en base del análisis de homogeneidad, luego se determinó las tendencias con las pruebas no paramétricas y paramétricas con 0.01, 0.05 y 0.10 niveles de significancia y análogamente la información de rendimientos de los cultivos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

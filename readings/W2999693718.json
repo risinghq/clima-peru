@@ -43,7 +43,8 @@
       ],
       "place": "territorio q’ero",
       "period": "2011–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La mayoría de los q’ero de Cusco atribuye algunos cambios del clima al abandono de ciertos rituales.",
@@ -65,7 +66,8 @@
       ],
       "place": "territorio q’ero",
       "period": "2011–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Algunos q’ero de Cusco construyen sus casas más arriba para buscar mejores pastos para sus animales.",
@@ -86,9 +88,19 @@
       ],
       "place": "territorio q’ero",
       "period": "2011–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los testimonios recogen percepciones locales; el estudio no midió los cambios del clima ni de la producción agrícola. Tampoco evaluó si construir casas a mayor altitud mejora la alimentación del ganado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron testimonios y observaron prácticas de los q’ero en Cusco durante ocho viajes entre 2011 y 2017, que sumaron 20 meses.",
+    "quote": "El trabajo de campo se basa en observaciones participantes y entrevistas en español y quechua realizadas en mis ocho viajes entre 2011 y 2017, de un total de veinte meses, a la región de Cuzco en general y a las poblaciones de q’ero en particular."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

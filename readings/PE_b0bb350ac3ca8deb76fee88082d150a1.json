@@ -41,7 +41,8 @@
       ],
       "place": "Pucallpa",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pucallpa, entre las 10 de la mañana y las 2 de la tarde, la radiación ultravioleta fue muy alta y al mediodía llegó a niveles peligrosos.",
@@ -63,9 +64,17 @@
       ],
       "place": "Pucallpa",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las mediciones corresponden a una sola estación de Pucallpa y al año 2016; no permiten generalizar a toda Ucayali ni a otros años. El trabajo no evalúa el rendimiento real ni el costo de instalar paneles solares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la radiación solar en la estación meteorológica de la Universidad Nacional de Ucayali durante 2016 y calcularon con esos datos la radiación ultravioleta.",
+    "quote": "Así mismo en el presente estudio también se determinó la radiación ultravioleta A y B (UV-A) y (UV-B), que llega a la superficie de la Estación de Meteorología de la Universidad Nacional de Ucayali; con los datos medidos de la irradiación solar."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

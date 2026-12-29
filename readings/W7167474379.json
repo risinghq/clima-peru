@@ -49,9 +49,26 @@
       ],
       "place": "Rasac, cordillera Huayhuash",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No había mediciones directas de temperatura en el Rasac; los cálculos usaron información climática de los Alpes suizos como aproximación. La cantidad de hielo y el movimiento del agua dentro de la roca son inciertos, por lo que no se puede determinar con precisión cuánto cambió la estabilidad de la ladera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la evolución de las temperaturas dentro del Rasac y de una montaña en los Alpes suizos, con temperaturas superficiales estimadas desde 1850.",
+    "quote": "A steady-state solution corresponding to Little Ice Age (LIA, circa 1850) conditions is first computed."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los cambios de temperatura a lo largo del tiempo al evaluar los peligros y riesgos en montañas frías.",
+      "quote": "Hazard and risk assessments concerning cold mountains must adequately consider such strongly time-dependent aspects."
+    },
+    {
+      "text": "Comunicar mejor los peligros asociados al suelo congelado de montaña a las autoridades, especialistas y comunidades afectadas.",
+      "quote": "Finally, this study underscores the need to better communicate the nature of permafrost-related hazards to practitioners, policy makers, and affected communities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

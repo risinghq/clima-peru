@@ -92,9 +92,19 @@
       ],
       "place": "Centro Experimental Yanayacu, Jaén",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados corresponden a una sola parcela de 0,58 hectáreas y no necesariamente representan todos los sistemas cacaoteros del Perú. Las fórmulas usadas no fueron desarrolladas específicamente para esta región y no hubo una validación destructiva ni un análisis explícito de incertidumbre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la biomasa y el carbono de los árboles de una parcela cacaotera de Jaén con datos de un sensor en un dron y fórmulas para cada especie.",
+    "quote": "This study aimed to estimate and analyze structural parameters, mainly tree height and diameter at breast height (DBH), as well as to calculate aboveground biomass and carbon sequestration in a cocoa agroforestry system, using LiDAR data obtained with a DJI Matrice 350 RTK UAV equipped with a Zenmuse L2 sensor, complemented by automatic tree segmentation in LiDAR360 and the application of species-specific allometric equations."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

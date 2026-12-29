@@ -51,7 +51,8 @@
       ],
       "place": "Amazonas peruano, región de Loreto",
       "period": "hasta 2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Loreto y San Martín, dos grandes plantaciones concentraron más de tres cuartas partes del bosque perdido por la palma en Perú.",
@@ -76,9 +77,26 @@
       ],
       "place": "Loreto y San Martín",
       "period": "hasta 2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide emisiones de carbono ni demuestra que la palma sea la única causa de la deforestación. En algunas zonas, las imágenes no permiten conocer todos los usos previos del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Mapearon plantaciones de palma en América Latina con imágenes de satélite y revisaron imágenes anteriores para identificar el uso previo del suelo.",
+    "quote": "A través de imágenes satelitales modis (resolución de 250 m), se llevó a cabo el mapeo de las actuales plantaciones de palma de aceite localizadas en América Latina."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar la deforestación en la futura expansión de la palma de aceite en América Latina.",
+      "quote": "La expansión futura deberá evitar la deforesta-ción con el 9n de reducir los costos socio-ecológicos y minimizar la compensación entre las prioridades económicas y ambientales."
+    },
+    {
+      "text": "Apoyar con normas e incentivos la expansión de la palma hacia tierras degradadas en América Latina.",
+      "quote": "No obstante, coor-dinar la expansión a estas tierras requiere de apoyo institucional mediante la regulación y la asignación de incentivos (Garcia-Ulloa, 2012)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

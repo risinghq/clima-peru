@@ -43,7 +43,8 @@
       ],
       "place": "cuencas de los ríos Coata e Ilave",
       "period": "1965–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cuencas de Coata e Ilave, las noches más frías pueden bajar hasta 16 grados bajo cero en la temporada fría.",
@@ -67,7 +68,8 @@
       ],
       "place": "cuencas de los ríos Coata e Ilave",
       "period": "1965–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Ilave, el sur recibe entre 500 y 550 milímetros de lluvia al año, menos que el norte.",
@@ -90,9 +92,26 @@
       ],
       "place": "cuenca del río Ilave",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe promedios históricos, pero no permite afirmar cómo cambiará el clima en el futuro. En las zonas altas de Ilave faltaban estaciones, por lo que algunos valores del mapa son estimaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia y temperatura de estaciones de las cuencas de Coata e Ilave y sus alrededores.",
+    "quote": "Se recurrió básicamente a información cartográfica, información de los registros de precipitación pluvial acumulada y temperaturas del aire de las estaciones meteorológicas ubicadas dentro de las cuencas de interés y zonas aledañas, así como referencias de estudios anteriores."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones meteorológicas en las zonas altas de la cuenca del río Ilave.",
+      "quote": "La distribución espacial de los parámetros meteorológicos, requiere de un ingreso de datos observados en diferentes puntos de una zona geográfica, por lo general a cada 25 km, por tal motivo es necesario instalare estaciones meteorológicas en zonas altas de la cuenca Ilave, debido a la baja densidad de estaciones que se tiene."
+    },
+    {
+      "text": "Analizar la variación de la lluvia y la temperatura en las cuencas de Coata e Ilave entre 1971 y 2000.",
+      "quote": "El estudio se realizó tomando el registro histórico de todas las estaciones que están comprendidos entre los años 1965 al 2012; sin embargo, se recomienda analizar la variación tanto de las precipitación como de las temperaturas para el periodo climatológico comprendido entre los años 1971 a 2000."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

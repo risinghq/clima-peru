@@ -73,7 +73,10 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En redes pequeñas para zonas rurales del Perú, construir infraestructura compartida pesa más que la energía en su sostenibilidad.",
@@ -94,9 +97,17 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los impactos se calcularon para redes desplegadas en Perú, pero el estudio supuso que los componentes electrónicos se fabrican en China. Por eso, no permite atribuir la mayor parte de las emisiones directamente a actividades dentro del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la huella de carbono y los empleos asociados a redes de internet en seis tipos de zonas del Perú, desde urbanas hasta rurales remotas.",
+    "quote": "This investigation utilized multiregional environmentally extended input-output (MRIO) methodology to evaluate the carbon footprint and the employment generation associated with providing internet to six geo-demographic scenarios, from urban to remote rural, using Peru as a reference site."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

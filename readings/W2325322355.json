@@ -101,7 +101,8 @@
       ],
       "place": "costa y ladera del Pacífico norte",
       "period": "1964–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas altas de la vertiente del Pacífico peruano llueve menos durante los Niños del Pacífico central.",
@@ -120,9 +121,17 @@
       ],
       "place": "ladera del Pacífico peruano",
       "period": "1964–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe patrones regionales de lluvia asociados a distintos tipos de El Niño, pero no demuestra que estos fenómenos sean la única causa. Tampoco permite predecir cuánto lloverá en un año futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Agruparon y compararon los datos de lluvia de 145 estaciones de la costa y la vertiente del Pacífico peruano entre 1964 y 2011.",
+    "quote": "Our approach is based on a two-step process based on k-means clustering followed by the regional vector method (RVM) applied to a network of 145 rainfall stations covering the period 1964–2011."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

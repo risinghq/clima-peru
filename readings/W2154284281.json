@@ -89,7 +89,8 @@
       ],
       "place": "altiplano del lago Titicaca",
       "period": "hace unos 21 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El lago Titicaca alcanzó su nivel más bajo en 25 000 años durante una larga etapa seca.",
@@ -109,9 +110,17 @@
       ],
       "place": "lago Titicaca",
       "period": "hace 6 000–5 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los cambios antiguos de lluvia se reconstruyeron indirectamente a partir de sedimentos y niveles del lago. Las fechas pueden tener incertidumbre y requerir una corrección de unos 250 años en parte del registro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron sedimentos de las zonas profundas del lago Titicaca para reconstruir la historia de las lluvias en los últimos 25 000 años.",
+    "quote": "Long sediment cores recovered from the deep portions of Lake Titicaca are used to reconstruct the precipitation history of tropical South America for the past 25,000 years."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

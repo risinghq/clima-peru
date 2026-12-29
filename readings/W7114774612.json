@@ -43,9 +43,19 @@
       ],
       "place": "provincia de Chanchamayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El carbono se estimó a partir de la vegetación sobre el suelo; el texto no informa cuánto hay bajo tierra. Los ingresos adicionales son cálculos basados en pagos hipotéticos, no ingresos recibidos por los agricultores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono de la vegetación en 15 parcelas de café con árboles y 17 sin ellos, en Chanchamayo, Junín.",
+    "quote": "The study was carried out in coffee AFS (15 plots) and monocultures (17 plots) in a montane forest in the province of Chanchamayo, Junín, Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

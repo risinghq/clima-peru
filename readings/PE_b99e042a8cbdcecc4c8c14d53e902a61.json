@@ -44,9 +44,22 @@
       ],
       "place": "microcuenca Llullán",
       "period": "1987–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que la pérdida glaciar haya sido causada por la temperatura: con sus datos, ambas variables resultaron independientes. El mapa de riesgo es una estimación y sus autores recomiendan incorporar la lluvia máxima y revisar la ponderación de las variables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cuatro imágenes satelitales de la microcuenca Llullán, en Áncash, tomadas entre 1987 y 2014.",
+    "quote": "Para ello, se ha cuantificado el retroceso glaciar a través del análisis multitemporal de 4 imágenes satelitales en el periodo de 27 años, como resultado se tienen los mapas de coberturas de los años: 1987, 2001, 2009 y 2014."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones para medir el caudal de agua y la lluvia en la microcuenca Llullán.",
+      "quote": "Es importante la utilización de la tecnología del SIG y teledetección para la caracterización y análisis de una cuenca, y para su mayor aproximación a las condiciones es necesario la instalación de estaciones hidrométricas y pluviométricas, lo que permitirá obtener mayor información de la zona."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

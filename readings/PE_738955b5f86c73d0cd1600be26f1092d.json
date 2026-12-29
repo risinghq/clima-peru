@@ -40,9 +40,26 @@
       ],
       "place": "Altiplano del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de modelos para escenarios climáticos, no mediciones del futuro. El texto no indica cuánto terreno ganaría o perdería cada especie.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la distribución pasada, actual y futura de 21 especies de árboles en Sudamérica, usando datos climáticos y de sensores remotos.",
+    "quote": "Current, LGM, and future distribution as a result of doubled atmospheric CO2 were predicted for 21 species of Polylepis using the Maxent algorithm over South America."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar y crear áreas protegidas para conservar zonas clave de ecosistemas tropicales de altura.",
+      "quote": "The sites of highest Polylepis species richness did not closely match the current location of protected areas, indicating that the expansion and addition of protected areas are necessary to preserve key areas of high altitude tropical ecosystems."
+    },
+    {
+      "text": "Tener en cuenta la distribución de las especies y su respuesta al clima futuro al cuidar los bosques altoandinos.",
+      "quote": "Overall, the management of remaining Polylepis woodlands must take into account the natural distribution of Polylepis species and their response to future climate change to protect this vulnerable ecosystem and the flora, fauna, and human populations that depend on them."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

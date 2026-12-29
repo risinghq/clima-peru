@@ -43,7 +43,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "mayo-septiembre de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra, las heladas fueron menos frecuentes e intensas que en 2020, pero llegaron a 20,5 grados bajo cero en Tacna.",
@@ -67,7 +68,8 @@
       ],
       "place": "Chuapalca, Tacna",
       "period": "mayo-septiembre de 2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima Este hubo 16 días de llovizna en junio, cinco más que su promedio habitual.",
@@ -91,9 +93,22 @@
       ],
       "place": "Lima Este",
       "period": "junio de 2021",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El informe describe temperaturas y eventos meteorológicos, pero no mide directamente sus daños en la salud, la agricultura o la economía. La cobertura de estaciones fue menor durante la pandemia, por lo que algunos lugares pueden estar subrepresentados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperaturas máximas y mínimas de estaciones de la costa, sierra y selva del Perú, de mayo a setiembre de 2021.",
+    "quote": "Los datos utilizados corresponden a los registros de temperatura máxima y temperatura mínima del aire en los meses de la temporada de bajas temperaturas mayo - setiembre 2021, tomados en las estaciones meteorológicas convencionales de la red del SENAMHI-Perú emplazadas a nivel nacional en las regiones costa, sierra y selva, siendo la región amazónica, más extensa y de mayor uniformidad topográfica, la que presenta una menor densidad de puntos de observación."
+  },
+  "recommendations": [
+    {
+      "text": "Consultar los boletines y avisos meteorológicos durante la temporada de bajas temperaturas en el Perú.",
+      "quote": "Se recomienda visitar los siguientes enlaces web para acceder a la información y servicios que el Senamhi pone a disposición de la población durante la temporada de bajas temperaturas:"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

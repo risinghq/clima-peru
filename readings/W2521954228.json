@@ -50,7 +50,10 @@
       ],
       "place": "Comunidad Nativa Bufeo Pozo",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La paca, un bambú de Bufeo Pozo, aporta la mayor parte del carbono almacenado en las plantas de estos bosques de Ucayali.",
@@ -72,9 +75,24 @@
       ],
       "place": "Comunidad Nativa Bufeo Pozo",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados corresponden a los pacales muestreados en Bufeo Pozo y no permiten generalizar a todos los bosques de Ucayali. El estudio sugiere conservación y producción, pero no evalúa qué sistema funciona mejor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la materia vegetal, los restos vegetales y el suelo en 20 parcelas de bosques de bambú de la comunidad nativa Bufeo Pozo, en Ucayali.",
+    "quote": "Se estudió la biomasa, necromasa y suelo, utilizando variables de diámetro a la altura del pecho (DAP), altura total (ht), carbono orgánico del suelo (COS), densidad aparente, así como la estructura de estos bosques a través de la abundancia, frecuencia y dominancia absoluta y relativa."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer sistemas de conservación y producción en los bosques de bambú de Bufeo Pozo para mantener la captura de carbono mediante productos con valor agregado.",
+      "quote": "Los resultados nos sugieren que los pacales materia de estudio tienen un alto contenido de C, por lo que se aconseja el establecimiento de sistemas de conservación y producción que permitan una prolongada captura del carbono, a través de productos con valor agregado, mitigando de esta forma el cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

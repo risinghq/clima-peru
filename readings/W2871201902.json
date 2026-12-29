@@ -45,7 +45,10 @@
       ],
       "place": "I.E.P. Peruano-Alemán, Huánuco",
       "period": "noviembre de 2017–enero de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En un colegio de Huánuco, dejar de usar ventiladores bajo un techo verde podría ahorrar casi cien kilovatios-hora al mes.",
@@ -68,9 +71,32 @@
       ],
       "place": "I.E.P. Peruano-Alemán, Huánuco",
       "period": "noviembre de 2017–enero de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La prueba se hizo en un solo colegio, durante tres meses y con un techo verde de 200 m². Los autores advierten que el efecto depende del área cubierta, las plantas, el sustrato, el riego y los materiales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron y compararon semanalmente, durante tres meses, la temperatura de la azotea y de las aulas y oficinas de un colegio de Huánuco, con y sin techo verde.",
+    "quote": "Para lograr el objetivo, se monitoreó la temperatura en °C, de la superficie de la azotea, el cielo raso, y la temperatura ambiente de las aulas y oficinas, semanalmente, por tres meses, para esto se usó el termómetro infrarrojo y el higrómetro."
+  },
+  "recommendations": [
+    {
+      "text": "Usar una cubierta protectora para ayudar a crecer a las plantas de techos verdes en condiciones extremas.",
+      "quote": "c) En condiciones extremas, es necesario utilizar un protector o una polisombra para ayudar al crecimiento y adaptación de las plantas en el techo."
+    },
+    {
+      "text": "Recoger y almacenar agua de lluvia para los techos verdes en zonas donde escasea el agua.",
+      "quote": "d) En zonas donde el agua es escaza es importante hacer o tener canales y almacenamiento para recoger el agua lluvia."
+    },
+    {
+      "text": "Investigar qué plantas nativas pueden adaptarse a un techo verde.",
+      "quote": "• Para este tema, sería bueno indagar sobre la utilización de especies nativas que se adapten a un techo verde, para fomentar e incentivar el cultivos de estas especies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

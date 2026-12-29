@@ -42,7 +42,8 @@
       ],
       "place": "nevados Oq’obamba y Moyoq, cordillera de Vilcabamba",
       "period": "2000–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los cauces bajo el glaciar de Oq’obamba estaban secos durante la visita de campo, en la cordillera de Vilcabamba.",
@@ -63,9 +64,26 @@
       ],
       "place": "quebradas bajo los nevados Oq’obamba y Moyoq",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que el retroceso glaciar cause por sí solo cambios en el caudal. Tampoco descarta aportes de agua subterránea, que requieren más investigación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de cuatro glaciares de Vilcabamba y registros de agua del puente Kunyaq entre 2000 y 2015.",
+    "quote": "El proceso se inició con la descarga de las imágenes de los satélites Landsat, obtenidos con sensores MSS, TM y OLI de acuerdo a su disponibilidad tecnológica (2000-2015) y que tienen la capacidad de distinguir altas reflectancias de los glaciares comparadas con las zonas circundantes no nevadas, vegetación y agua, siendo el objetivo principal determinar la reflectancia homogénea circundantes no nevadas, vegetación y agua, siendo el objetivo principal determinar la reflectancia homogénea"
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los cuerpos de hielo de Oq’obamba aportan agua por debajo de la superficie.",
+      "quote": "Podrían estar aportando mediante flujos subsuperficiales, lo cual requiere mayores investigaciones."
+    },
+    {
+      "text": "Iniciar políticas de adaptación al cambio climático en la cordillera de Vilcabamba.",
+      "quote": "Como medida de solución a este fenómeno se propone iniciar políticas de adecuación al inevitable cambio climático y hacer conocer a la comunidad internacional sobre el retroceso acelerado de los glaciares en la cordillera de Vilcabamba en la región cusco-Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

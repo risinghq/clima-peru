@@ -67,7 +67,10 @@
       ],
       "place": "Perú",
       "period": "hacia 2050 y 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Perú, si se mantienen los cultivos actuales, el cambio climático podría aumentar en más de un tercio el agua necesaria para riego.",
@@ -86,7 +89,8 @@
       ],
       "place": "Perú",
       "period": "hacia 2050 y 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, más de un tercio de las tierras de riego afronta escasez de agua durante todo el año.",
@@ -105,9 +109,22 @@
       ],
       "place": "Perú",
       "period": "2020",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "Los cálculos futuros suponen cosechas que requieren insumos y tecnología que muchos pequeños agricultores no tienen. Tampoco consideran la pérdida de glaciares ni el aumento futuro del consumo de agua doméstico e industrial.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon en Bolivia, Perú y Guatemala la distribución actual de cultivos con otras posibles, usando datos de clima y alimentación hacia 2050 y 2100.",
+    "quote": "Here we extend an EAT-Lancet crop-reallocation framework to future climate and demographic conditions and apply it to Bolivia, Peru and Guatemala, introducing an explicit counterfactual in which the present crop distribution is exposed to future climate before optimization."
+  },
+  "recommendations": [
+    {
+      "text": "Complementar la reorganización de cultivos con almacenamiento de agua, riego más eficiente o gestión de cuencas, sobre todo en las cuencas andinas.",
+      "quote": "For planning, the useful distinction is between systems in which demand-side reorganization is sufficient on its own and those in which it must be accompanied by storage, irrigation efficiency or basin-scale management — most urgently in the Andean basins, where the buffer that has so far absorbed the seasonal mismatch is closing within the horizons examined here."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

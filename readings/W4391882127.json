@@ -60,7 +60,8 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los casos adicionales de malaria asociados a la deforestación podrían costar cerca de 24,8 millones de dólares en la Amazonía peruana.",
@@ -82,9 +83,22 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica una asociación espacial, pero no demuestra por sí solo que la deforestación sea la única causa de los casos de malaria. No permite saber qué distritos soportan los mayores efectos porque el texto no los especifica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la relación entre la pérdida de bosque y los casos de malaria en los distritos de la Amazonía peruana, considerando su influencia entre sí.",
+    "quote": "This study examines the relationship between deforestation and malaria cases in the Peruvian Amazon region while addressing spatial interdependence among districts by using a Spatial Durbin Model."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los beneficios económicos de la deforestación y el costo de los casos adicionales de malaria en la Amazonía peruana al tomar decisiones.",
+      "quote": "Our findings suggest that policy makers should consider the trade-offs between the economic benefits of deforestation and the cost associated with increased malaria incidence."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

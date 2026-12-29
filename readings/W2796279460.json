@@ -76,7 +76,8 @@
       ],
       "place": "costa norte del Pacífico peruano",
       "period": "1970–2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Más de un tercio de los desastres registrados en Perú se asoció a La Niña o condiciones neutras, con distinta presencia según la región.",
@@ -101,9 +102,17 @@
       ],
       "place": "regiones andino-amazónicas y costa sur del Perú",
       "period": "1970–2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica asociaciones entre patrones atmosféricos y desastres, pero no demuestra que esos patrones sean la causa única de cada evento. Sus resultados se refieren al verano austral y a los desastres registrados en la base DesInventar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos climáticos y registros de desastres en Perú para relacionarlos con patrones de circulación atmosférica.",
+    "quote": "We use the ERA‐Interim reanalysis climate data and implement self‐organizing maps to assess the link between HGE in Peru and specific synoptic patterns."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -102,7 +102,8 @@
       ],
       "place": "lago Parón, subcuenca Llullán-Parón",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el peor escenario, una inundación del lago Parón podría llegar a la zona urbana de Caraz en menos de tres cuartos de hora.",
@@ -125,9 +126,17 @@
       ],
       "place": "Caraz",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados representan un escenario potencial de peor caso, no una predicción de que el desborde ocurrirá. El estudio modela una avalancha de hielo y una ruptura de la presa natural bajo supuestos específicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon avalanchas, olas y una posible inundación del lago Parón con datos de la estructura geológica de la presa natural.",
+    "quote": "Here, we model a potential dam breach and GLOF generation scenario at Parón lake using a novel numerical modelling procedure that, amongst other factors, considers the geological structure of the natural dam."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

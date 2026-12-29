@@ -56,7 +56,8 @@
       ],
       "place": "Andes centrales de Cusco y Apurímac",
       "period": "2020–2039",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con el calentamiento proyectado, los cinco cultivos podrían madurar antes y tener campañas más cortas en Cusco y Apurímac.",
@@ -78,7 +79,8 @@
       ],
       "place": "Andes centrales de Cusco y Apurímac",
       "period": "2020–2039",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Sicuani, la papa y el trigo podrían fallar un poco más al sembrarse si cambia el inicio de las lluvias.",
@@ -100,9 +102,26 @@
       ],
       "place": "Sicuani",
       "period": "2020–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los escenarios tienen mucha incertidumbre y solo representan cambios en promedios mensuales, no en la variabilidad ni en la frecuencia diaria de las lluvias. El modelo es simple y no incluye los efectos del dióxido de carbono ni varios factores de suelo y manejo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo crecerían cinco cultivos con datos diarios de cinco estaciones de Cusco y Apurímac de 1990 a 2009 y proyecciones para 2020 a 2039.",
+    "quote": "Because large systematic errors preclude the direct use of climate model outputs as input to crop models, daily data for 2020–2039 were developed following De´que´ (2007) by imposing additive (temperature) or multiplica-tive (precipitation) climate change factors onto the observed daily weather data (see also Wilby et al. 2009)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo cambiarán las lluvias al inicio de la temporada de cultivo en los Andes centrales del Perú.",
+      "quote": "This suggests that a better understanding of changes in the precipitation regime at the onset of the cropping season is required to evaluate short-term needs and possibilities for adaptation."
+    },
+    {
+      "text": "Investigar los efectos directos e indirectos del aumento de dióxido de carbono en el crecimiento y la cosecha de los cultivos.",
+      "quote": "Model extensions to include the direct and indirect effects of increased atmospheric CO2 concentrations should therefore be addressed with priority in the future."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

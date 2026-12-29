@@ -55,7 +55,8 @@
       ],
       "place": "El Dorado y zonas bajas de San Martín",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En San Martín, nueve de cada diez caficultores perciben olas de calor más intensas y ocho de cada diez, menos lluvias.",
@@ -79,9 +80,31 @@
       ],
       "place": "Región San Martín",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La proyección futura usa un escenario de altas emisiones y no permite saber qué ocurrirá bajo otros escenarios. El texto no informa cuántos agricultores participaron en la consulta, por lo que sus respuestas no necesariamente representan a todos los caficultores de San Martín.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Priorizar el corredor Rioja-Moyobamba en las políticas públicas.",
+      "quote": "El corredor Rioja-Moyobamba es estratégico: debe priorizarse en políticas públicas"
+    },
+    {
+      "text": "Promover la reforestación en San Martín para enfrentar el cambio climático.",
+      "quote": "• Promover la reforestación como medida de adaptación más urgente"
+    },
+    {
+      "text": "Ofrecer capacitación sobre el control de plagas y la conservación del bosque en San Martín.",
+      "quote": "• Desarrollar capacitación en manejo integrado de plagas y conservación del bosque"
+    },
+    {
+      "text": "Implementar asistencia técnica oficial masiva para los caficultores de San Martín.",
+      "quote": "• Implementar asistencia técnica oficial masiva"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

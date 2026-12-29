@@ -51,7 +51,8 @@
       ],
       "place": "altiplano de Puno",
       "period": "hacia 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las temperaturas y lluvias siguen subiendo, la papa y el olluco podrían rendir mucho menos en Puno hacia 2025.",
@@ -75,9 +76,22 @@
       ],
       "place": "región Puno",
       "period": "hacia 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen del escenario climático utilizado y no permiten afirmar que las pérdidas ocurrirán exactamente así. El análisis solo cubre cinco cultivos de la región Puno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura, lluvias y rendimiento de cultivos en Puno entre 1964 y 2019 para calcular cómo se relacionan.",
+    "quote": "The study used the Ricardian approach to determine the effect of climate change on the yield of the main crops of the Altiplano de Puno-Peru during the period 1964-2019."
+  },
+  "recommendations": [
+    {
+      "text": "Orientar los esfuerzos de adaptación en Puno hacia variedades y tecnologías de cultivo más resistentes a la sequía.",
+      "quote": "The impacts of climate change are driven by decreased rainfall, which implies that adaptation efforts should target more drought-resistant crop varieties and technologies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

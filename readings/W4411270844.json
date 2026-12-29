@@ -56,7 +56,8 @@
       ],
       "place": "cabeceras de la cuenca del río Mariño",
       "period": "2025–2055",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se degrada el suelo en las cabeceras del Mariño, el caudal subiría en lluvias y bajaría hasta 11% en la época seca.",
@@ -80,7 +81,8 @@
       ],
       "place": "cabeceras de la cuenca del río Mariño",
       "period": "2025–2055",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con reforestación y cambio climático, el flujo de agua subterránea podría subir entre 10% y 20% en las cabeceras del Mariño.",
@@ -103,9 +105,28 @@
       ],
       "place": "cabeceras de la cuenca del río Mariño",
       "period": "2025–2055",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Son resultados de escenarios modelados para pequeñas cabeceras de Abancay, no mediciones de cambios futuros ya ocurridos. Los autores advierten que los datos observados son escasos y que la calibración y validación abarcaron solo dos años cada una.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el movimiento del agua en las cabeceras del Mariño, usando datos de lluvia, temperatura y caudal y escenarios de cambios del clima y del uso del suelo.",
+    "quote": "Hydrometeorological data from the Rontoccocha Ecohydrological Monitoring System and the Soil and Water Assessment Tool hydrological model were used."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar la conservación de los ecosistemas existentes como alternativa a la expansión de bosques en las cabeceras del Mariño.",
+      "quote": "This makes it necessary to evaluate other alternatives that may not necessarily be related to the expansion of more forested areas, such as the conservation and protection of exist-ing ecosystems (e.g., construction of perimeter fences to protect vulnerable ecosystems, and increase conservation and Journal of Water and Climate Change Vol 16 No 6, 2125 Downloaded from http://iwaponline.com/jwcc/article-pdf/16/6/2111/1572027/jwc2025820.pdf by guest planting of pastures)."
+    },
+    {
+      "text": "Gestionar el aumento previsto de agua en las cabeceras del Mariño para disponer de más agua en épocas secas.",
+      "quote": "This increase should be adequately managed and regulated to contribute to increased water availability in dry periods."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

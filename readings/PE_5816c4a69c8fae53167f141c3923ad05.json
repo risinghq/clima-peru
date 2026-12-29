@@ -42,7 +42,10 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, las emisiones de los autos podrían bajar casi un tercio hacia 2030 en el escenario más optimista.",
@@ -65,9 +68,36 @@
       ],
       "place": "Lima Metropolitana",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las proyecciones dependen de los escenarios de adopción y de que la electricidad se genere con fuentes renovables. La tesis señala que aún debe estudiarse si las recargas crearían picos de demanda y cuál sería el impacto ambiental de las baterías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon políticas con información de cuatro grupos del mercado de autos en Lima y calcularon escenarios de uso de autos eléctricos.",
+    "quote": "En el caso peruano (ciudad de Lima) se encontró que la primera barrera es el precio de compra del vehículo eléctrico, luego es el tiempo de carga y finalmente la autonomía de la batería, esto se pueden entender, ya que Lima es una ciudad donde el recorrido de los usuarios privados es menor a la autonomía del EV (100 km)."
+  },
+  "recommendations": [
+    {
+      "text": "Ubicar centros de carga en distritos de mayor poder adquisitivo y lugares concurridos.",
+      "quote": "Se sugiere que los centros de carga se ubiquen en los distritos que tengan mayor poder adquisitivo, así como en lugares muy concurridos como centros comerciales, universidades o parques recreacionales."
+    },
+    {
+      "text": "Promover en el Perú el uso de energías renovables para cargar vehículos eléctricos.",
+      "quote": "Se recomienda promover el uso de energías renovables para la carga de vehículos eléctricos como parte de una estrategia energética baja en emisiones."
+    },
+    {
+      "text": "Regular en el Perú el ciclo de vida de las baterías, hasta su reutilización, reciclaje y desecho.",
+      "quote": "Muchos investigadores indican que el grado de impacto ambiental va depender del tipo de generación eléctrica, aunque las emisiones pueden ser de cero para fuentes renovables, es decir va existir un impacto positivo, pero para las baterías, se recomienda regular y cumplir el ciclo de vida de las baterías, desde la minería hasta la reutilización, el reciclaje y el desecho."
+    },
+    {
+      "text": "Investigar en Lima cuánto tiempo o recorrido necesitan los autos eléctricos para igualar el costo de los convencionales.",
+      "quote": "Se recomienda investigar el TCO de los vehículos eléctricos en Lima, ya que un conocimiento sobre el tiempo o kilometraje necesario para igualar a los vehículos convencionales será de gran interés para las financieras e identidades interesadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

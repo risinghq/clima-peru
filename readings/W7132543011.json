@@ -38,7 +38,8 @@
       ],
       "place": null,
       "period": "desde 2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Desde 2000, la atención de desastres en el Perú tuvo problemas para coordinarse y repartir recursos con rapidez y eficacia.",
@@ -54,9 +55,26 @@
       ],
       "place": null,
       "period": "desde 2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe desastres y respuestas, pero no demuestra por sí solo que el cambio climático haya causado cada evento. Tampoco permite medir qué tan efectivas son las políticas de adaptación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de emergencias en el Perú desde 2000, con atención a lluvias intensas, inundaciones, heladas, incendios forestales y deslizamientos.",
+    "quote": "To this end, the EM-DAT and INDECI emergency compendium records were analyzed, focusing the study on the most frequent disasters: heavy rain, floods, frost, forest fires and landslides."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la infraestructura crítica en el Perú y coordinar el trabajo entre sectores.",
+      "quote": "The research emphasizes the urgent need to improve critical infrastructure and the importance of articulated multi-sectoral work."
+    },
+    {
+      "text": "Fortalecer las capacidades de las comunidades locales en el Perú y mejorar la colaboración entre el gobierno y las instituciones internacionales.",
+      "quote": "It also recommends encouraging capacity building of local communities and better collaboration between government and international institutions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

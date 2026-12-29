@@ -42,9 +42,19 @@
       ],
       "place": "Cusco",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación corresponde a una vivienda con características predominantes de la zona de estudio. El texto no permite saber cuánto menor es el impacto climático ni si el resultado se mantiene en otras zonas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron variantes de adobe con plástico reciclado y compararon sus costos e impacto ambiental con los del ladrillo y el concreto armado en una vivienda típica de Cusco.",
+    "quote": "Asimismo, se evaluó la sostenibilidad económica y ambiental de este sistema comparándolo con sistemas de ladrillo y concreto armado mediante PowerCost Presupuestos, MS Project y el software openLCA."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

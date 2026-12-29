@@ -50,9 +50,17 @@
       ],
       "place": "nevado Huascarán",
       "period": "abril–mayo de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las interacciones con sensores fueron simuladas, no medidas directamente en el nevado. Las 58 lecturas solo ofrecen una primera aproximación y no permiten afirmar cambios de largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 58 lecturas de repositorios meteorológicos tomadas entre abril y mayo de 2023 y simularon la interacción con sensores para probar una aplicación en el Huascarán.",
+    "quote": "This application uses data collected from meteorological repositories and simulates IoT interactions, while a mobile app offers an interactive and understandable visualization of the data."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

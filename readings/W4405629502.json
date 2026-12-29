@@ -44,9 +44,19 @@
       ],
       "place": "Perú",
       "period": "2000–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis compara datos de varios países y no permite establecer por sí solo una relación de causa y efecto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron con un modelo la relación entre emisiones y datos económicos, energéticos y de uso del suelo de siete países sudamericanos, de 2000 a 2022.",
+    "quote": "We used the Seemingly Unrelated Regression (SUR) model to analyse the relationship of CO 2 emissions with gross domestic product (GDP), renewable energy use, urbanization, industrialization, international tourism, agricultural productivity, and forest area based on data from 2000 to 2022."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

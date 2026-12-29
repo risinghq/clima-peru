@@ -129,9 +129,22 @@
       ],
       "place": "valle del río Santa",
       "period": "1970–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber cómo cambiarían las cosechas con riego o fertilizantes. Tampoco demuestra que la variación afecte por igual a todos los agricultores del valle.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el crecimiento y las cosechas de cinco cultivos en valles de los Andes peruanos entre 1970 y 2099, con datos de clima.",
+    "quote": "The crop models are presented for 1970-2099 (the historical and the future during climate change), using RCP2.6 & RCP8.5 Regional Climate Models (RCMs) from CORDEX at a spatial resolution of 0.22 degrees."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener una diversidad de cultivos en el valle del río Santa y la región de Áncash.",
+      "quote": "Without the consideration of irrigation or fertilizers, the possibility of high yield interannual variability could make it difficult for the Peruvian Andean farmers to plan ahead, and maintaining a diversity of crops within the Rio Santa Valley and the wider Ancash region could be advantageous for these farmers."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

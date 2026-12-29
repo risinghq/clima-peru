@@ -43,7 +43,8 @@
       ],
       "place": "cordilleras glaciares del Perú",
       "period": "1962–2016",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En el glaciar Huaytapallana, el hollín proviene también de actividades humanas cercanas y regionales.",
@@ -64,7 +65,8 @@
       ],
       "place": "glaciar Huaytapallana",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La laguna Palcacocha ya se vigila sin pausa para seguir el riesgo de posibles desbordes en Huaraz.",
@@ -88,9 +90,16 @@
       ],
       "place": "laguna Palcacocha, Huaraz",
       "period": "desde 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El libro no permite calcular cuánta agua habrá disponible en cada cuenca ni cuándo ocurrirán desbordes. Tampoco demuestra cuánto del retroceso glaciar se debe a cada actividad humana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

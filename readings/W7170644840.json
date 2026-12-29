@@ -81,9 +81,22 @@
       ],
       "place": "cuenca del río Aguaytía",
       "period": "48 meses después de plantar",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación entre lluvia, altitud y crecimiento no demuestra que una cause directamente la otra. El resultado corresponde a 11 plantaciones de la cuenca y no permite asegurar el mismo desempeño en otras zonas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la altura, el grosor y las ramas de árboles de bolaina en 11 plantaciones de la cuenca del Aguaytía a los 48 meses.",
+    "quote": "A los 48 meses, se midió la altura (H), el diámetro a la altura del pecho (DAP), el número de ramas con hojas (C/Hoja) y sin hojas (S/Hoja) de los árboles en 11 plantaciones."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar la selección del lugar y de los árboles de mejores características para las plantaciones de bolaina en la cuenca del Aguaytía.",
+      "quote": "Taken together, these results indicate that environmental factors, especially rainfall and altitude, play a dominant role in determining IS, while genetic variation between provenances contributes only secondarily by influencing the representation of higher phenotypes within sites and suggest a dual management strategy combining site selection and phenotypic selection."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

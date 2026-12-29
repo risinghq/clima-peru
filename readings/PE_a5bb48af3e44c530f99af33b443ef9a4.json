@@ -41,9 +41,19 @@
       ],
       "place": "Porcelana de Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La prueba se hizo en vivero, no en parcelas. Por eso no permite asegurar que el cultivar mantenga su rendimiento durante sequías en el campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres variedades de cacao con y sin falta de agua, midiendo sus hojas y la actividad de sus genes en un vivero y un laboratorio de Lima.",
+    "quote": "Para lo cual, se evaluó la respuesta fisiológica y molecular de PP y se comparó con las variedades ICS_1 y POUND_7 (P7), tolerante y susceptible al Estrés hídrico (EH), respectivamente."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

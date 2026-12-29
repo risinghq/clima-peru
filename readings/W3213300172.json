@@ -130,7 +130,8 @@
       ],
       "place": "glaciares bajos de la Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cima del nevado Quelccaya, la mayor parte de la pérdida de nieve y hielo ocurre al pasar directamente a vapor.",
@@ -153,7 +154,8 @@
       ],
       "place": "cima del nevado Quelccaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En tres glaciares peruanos, la nieve de la temporada de lluvias se forma y desaparece en pocos días o semanas.",
@@ -174,9 +176,22 @@
       ],
       "place": "cordilleras Blanca y Vilcanota",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se hizo en cinco puntos de glaciares y no permite representar todos los glaciares del Perú. Las pruebas de cambio climático no incluyeron posibles cambios en nubosidad y humedad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el deshielo a partir de datos meteorológicos en cinco glaciares de las cordilleras Blanca y Vilcanota, durante períodos de 20 meses a casi 7 años.",
+    "quote": "The modeling periods at the on-glacier sites do not all overlap and they differ in length (from 20 months [Shal-lap] to almost 7 years [Artesonraju])."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar los cambios de la rugosidad de la superficie entre lugares y a lo largo del tiempo en futuros modelos de glaciares.",
+      "quote": "Incorporating the spatial and temporal variability of surface roughness into future modeling would be a useful advance."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

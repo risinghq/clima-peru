@@ -39,7 +39,8 @@
       ],
       "place": "cuenca del río Coata",
       "period": "1985–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la mayoría de las cuencas del Titicaca coincidió un periodo seco largo alrededor de los años noventa.",
@@ -59,7 +60,8 @@
       ],
       "place": "región hidrográfica del Titicaca",
       "period": "1985–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Coata e Ilave, en la región del Titicaca, serían más probables las sequías muy fuertes de 11 meses o más.",
@@ -82,9 +84,17 @@
       ],
       "place": "cuencas de los ríos Coata e Ilave",
       "period": "1985–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza sequías hidrológicas, no permite afirmar directamente efectos sobre cultivos, personas o aguas subterráneas. Sus caudales fueron simulados y el análisis describe 1985–2015, no pronostica el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la duración y la severidad de las sequías con datos de caudales simulados de cinco cuencas del Titicaca entre 1985 y 2015.",
+    "quote": "La caracterización de las sequías hidrológicas se ha basado en el índice estandarizado de caudales (SSFI, siglas en inglés) en 5 estaciones hidrométricas (Puente Huancané, Puente Ramis, Puente Unocolla, Puente Ilave e Illpa) para el periodo 1985-2015; series obtenidas como resultado del modelamiento y simulación hidrológica con el modelo SWAT (Soil and water assessment tool), elaborado por Fernandez, C. (2017)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

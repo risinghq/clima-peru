@@ -45,7 +45,8 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa peruana, El Niño ayuda a la concha de abanico a ocupar fondos abandonados y nuevos, pero la mayoría de esos bancos desaparece pronto.",
@@ -63,7 +64,8 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Sobrepescar los bancos principales de concha de abanico pondría en riesgo toda la población conectada de la costa peruana.",
@@ -81,9 +83,22 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que El Niño sea la única causa de los cambios ni que todos los bancos duren lo mismo. Tampoco demuestra que el régimen de manejo propuesto haya sido aplicado o probado en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron estudios ecológicos y analizaron las tendencias recientes de la pesca de concha de abanico en la costa del Pacífico sur.",
+    "quote": "This paper sets out to: (1) review previous ecological studies and analyse recent trends of the Peruvian bay scallop fishery in order to better understand and to model the species’ temporal and spatial (meta) population dynamics along the South Pacific coast; (2) develop a fisheries model to protect the stock from overexploitation and optimize the annual yield of the pulse fishery in Independence Bay, the centre of the scallop diving fishery in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar un manejo de la pesca de concha de abanico que se adapte a los cambios naturales.",
+      "quote": "We suggest a fisheries management regime capable of adapting to natural changes and propose a procedure for calculating both the optimal yield and the respective fishing effort under normal upwelling and El Niño scenarios, considering changes in the size at first capture (Lc) and fishery mortality (F)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -65,7 +65,10 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Perú, un impuesto al carbono recibe más apoyo si lo recaudado va a proyectos ambientales que si va al presupuesto general.",
@@ -81,7 +84,10 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Perú, el apoyo al impuesto cae cuatro puntos cuando la devolución del dinero se retrasa frente a recibirla de inmediato.",
@@ -100,9 +106,32 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La encuesta representa a población urbana de clase media, no a todos los hogares ni a grupos de bajos ingresos. Mide apoyo declarado y aún podría quedar algún sesgo por querer responder de forma socialmente aceptable.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon propuestas de impuestos al carbono mediante experimentos con 2 700 personas de clase media en Ghana, Perú y Filipinas.",
+    "quote": "We provide novel evidence from three conjoint experiments with 2700 middle-class respondents in Ghana, Peru, and the Philippines."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los ingresos, conocimientos y valores de las personas al diseñar impuestos al carbono en países como el Perú.",
+      "quote": "Policy designers not only need to account for the distributional and support effects among different income groups, but also for people’s prior knowledge and understand-ing of carbon taxes as well as their values and beliefs about distributional justice [63] (see suppl. mater-ial)."
+    },
+    {
+      "text": "Investigar cómo el diseño del impuesto al carbono y el uso de lo recaudado afectan su aceptación entre otros grupos.",
+      "quote": "Nevertheless, we sug-gest that future studies examine how different carbon tax design and revenue recycling options affect the acceptability among other actors, especially key polit-ical interest groups, parties, and different population segments."
+    },
+    {
+      "text": "Investigar cómo repartir lo recaudado por el impuesto al carbono influye en su aceptación pública.",
+      "quote": "Similarly, future studies could estimate the share of revenue to be used for different pur-poses explicitly and investigate how this shapes pub-lic and stakeholder acceptance."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

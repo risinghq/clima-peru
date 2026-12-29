@@ -44,9 +44,24 @@
       ],
       "place": "cuenca del río Santa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El resultado depende de las condiciones hidrológicas, las demandas y las reglas planteadas en las simulaciones. No demuestra por sí solo cómo cambiará el clima ni garantiza el abastecimiento real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon los aportes de agua, el agua subterránea y su gestión en Chavimochic y Chinecas bajo condiciones actuales y futuras.",
+    "quote": "El objetivo principal es evaluar recursos hídricos de los proyectos Especiales Chavimochic y Chinecas para la planificación futura del agua, para tal efecto se recurrirá a la modelación estocástica para la predicción de las aportaciones, la simulación predictiva del acuífero y al modelamiento de la gestión del agua bajo condiciones hidrológicas actuales y futuras."
+  },
+  "recommendations": [
+    {
+      "text": "Planificar obras para regular el agua y reglas para operarlas en Chavimochic y Chinecas.",
+      "quote": "Los resultados muestran la necesidad de planificar infraestructuras de regulación y reglas de operación futura, con los cuales pudo evidenciarse que la confiabilidad en la satisfacción de las demandas futuras mejoro considerablemente, reduciendo la vulnerabilidad del sistema."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

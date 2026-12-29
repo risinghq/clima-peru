@@ -42,7 +42,8 @@
       ],
       "place": "valle de Cajamarca",
       "period": "1973–1984",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En La Victoria, Cajamarca, el viento sopla con más fuerza entre las dos y las cuatro de la tarde.",
@@ -65,9 +66,22 @@
       ],
       "place": "estación La Victoria",
       "period": "1973–1984",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los valores se midieron principalmente en el valle de Cajamarca; sus autores advierten que cambian según la altura, el relieve y la cobertura del suelo. La extensión a otros lugares se considera indicativa y se limita a valles interandinos parecidos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros horarios de temperatura, humedad, viento y radiación solar de la región de Cajamarca, de 1973 a 1984.",
+    "quote": "Comprende el análisis, tabulación e interpretación de doce años 1973-1984, de los principales parámetros meteorológicos que conforman el clima radiativo de la región de Cajamarca, en forma horaria (temperatura, humedad relativa, viento, radiación global o insolación)."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar estudios del clima para aprovechar la energía solar en otras zonas del país que cuenten con una estación meteorológica agrícola principal.",
+      "quote": "Se recomienda realizar estos tipos de estudios para otras zonas del país ,que cuenten como mínimo con una estación meteorológica agrí cola principal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

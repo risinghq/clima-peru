@@ -48,7 +48,10 @@
       ],
       "place": null,
       "period": "2020–2026",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Parque de la Papa, comunidades andinas conservan más de mil variedades de papa útiles para adaptarse al cambio climático.",
@@ -71,7 +74,10 @@
       ],
       "place": "Parque de la Papa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En San Martín, la creación de áreas protegidas dejó fuera a comunidades kichwa sin título comunal registrado.",
@@ -91,7 +97,8 @@
       ],
       "place": "San Martín",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, los incentivos para cuidar bosques no siempre encajan con el bienestar que valoran las comunidades indígenas.",
@@ -107,9 +114,22 @@
       ],
       "place": null,
       "period": "2020–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio se basa principalmente en documentos y fuentes secundarias, no en trabajo de campo propio. La información sobre Perú es más abundante que la de Côte d’Ivoire y los resultados pueden requerir actualización.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon documentos de política, estudios y reportes de proyectos sobre Perú y Costa de Marfil, correspondientes al período 2020-2026.",
+    "quote": "The research employs a comparative case study methodology, drawing on policy documents, empirical studies, project reports, and scholarly analyses spanning 2020-2026."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar con las comunidades indígenas del Perú los incentivos para cuidar los bosques, según sus prioridades y medidas de éxito.",
+      "quote": "The implication is that conservation incentives must be co-designed with indigenous communities, reflecting their priorities and measures of success."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

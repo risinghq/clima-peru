@@ -44,7 +44,8 @@
       ],
       "place": "Yarada",
       "period": "1993–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si se cumple el escenario climático previsto, el rendimiento de aceituna en Yarada podría caer hasta 6,42 % hacia 2030.",
@@ -67,9 +68,17 @@
       ],
       "place": "Yarada",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis se refiere a Yarada y depende de escenarios climáticos para la costa; no permite afirmar que el mismo efecto ocurrirá en todos los cultivos o regiones. La relación estimada no demuestra por sí sola que el clima sea la única causa de los cambios en la cosecha.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo se relacionan el clima y el rendimiento de la aceituna en Yarada con datos anuales de 1993 a 2012.",
+    "quote": "This paper quantifies the effects of climate change on the production of olive in Yarada, Tacna-Peru region, from yield estimates of the production of olive through cointegration analysis and model of vector error correction (VEC), using 1993-2012 data information."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

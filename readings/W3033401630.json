@@ -41,9 +41,26 @@
       ],
       "place": "Reserva Nacional de Paracas",
       "period": "2012–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con El Niño no demuestra qué causó la menor supervivencia ni dónde ocurrió la mortalidad. Las estimaciones también pueden incluir aves que se fueron del lugar y no volvieron a ser observadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la supervivencia anual con siete años de registros de aves marcadas y observadas de nuevo en Paracas.",
+    "quote": "I estimated annual survivorship with an open robust multi state model using 7 years of mark-resighting data from several thousand shorebirds marked at Paracas."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger la zona de Paracas para que las aves playeras locales puedan seguir sobreviviendo.",
+      "quote": "I conclude that shorebirds at Paracas are doing well, and the area deserves protection to allow local shorebirds to continue to survive."
+    },
+    {
+      "text": "Investigar dónde y cuándo mueren las aves playeras y cuáles podrían ser las causas.",
+      "quote": "Determining when and where mortality occurs within the annual life cycle and the plausible causes of it is important for understanding population dynamics, the evolutionary drivers of long-distance migration and a contribution for shorebird conservation and management policies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

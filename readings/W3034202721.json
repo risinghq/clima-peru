@@ -53,9 +53,19 @@
       ],
       "place": "sistema integral Lagunillas",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El resultado proviene de una simulación y no demuestra que las dos represas cubrirán toda la demanda en la práctica. El texto no indica el periodo proyectado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la gestión del agua en Lagunillas, en el altiplano peruano, usando datos históricos, proyecciones climáticas y tres formas de operar las represas.",
+    "quote": "The process of generation of scenarios for the modeling of the system was made in the first place under real conditions with historical information and under the influence of climate change considering the climate projection of greater influence CANESM2-RCP4.5 and CNRM_CMI4.5 and considering 3 scenarios of operation: 1) Running only reservoir Lagunillas; 2) Running reservoir Lagunillas with water transfer from the Verde river and 3) Running reservoir Lagunillas and reservoir Verde river."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

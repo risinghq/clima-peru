@@ -43,7 +43,8 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": "2015–2039",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Shullcas, el maíz podría rendir hasta 1,6 toneladas por hectárea, pero su área de cultivo no crecería.",
@@ -66,9 +67,26 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": "2015–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de supuestos sobre lluvias, variedades y tecnología, que el modelo mantiene constantes. No aseguran el rendimiento real de cada parcela ni predicen con certeza la lluvia futura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon en Shullcas los rendimientos de papa y maíz de 1997 a 2003 con estimaciones basadas en el clima previsto para 2015 a 2039.",
+    "quote": "Para cada uno de los cultivos priorizados en la subcuenca de Shullcas, se presentan las ecuaciones de mayor significancia estadística que permitieron generar los mapas de rendimiento promedio (1997 a 2003) y rendimiento futuro (período 2015 al 2039), y asimismo evaluar sus impactos."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger las papas nativas de las partes alta y media de la subcuenca del río Shullcas.",
+      "quote": "Se debería proteger los recursos genéticos de papas nativas que se siembran en la parte alta y media de la subcuenca del rio Shullcas."
+    },
+    {
+      "text": "Usar árboles alrededor de las parcelas de papa y como barreras contra el viento en la parte alta de Shullcas.",
+      "quote": "Con la finalidad de aumentar la resiliencia del ecosistema de puna para la producción de papa es importante indicar que se está promoviendo un fuerte programa de reforestación en la parte alta de la cuenca, por lo que se deberían utilizar sistemas agrosilvoculturales: árboles alrededor de las parcelas de papa, establecer arboles como cortinas rompe vientos o barreras vivas, entre otras."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

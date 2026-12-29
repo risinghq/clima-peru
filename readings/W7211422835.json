@@ -43,7 +43,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el sur del Perú, un indicador del estado de la vegetación cayó hasta 8 %, sobre todo en Ayacucho, Arequipa, Cusco y Puno.",
@@ -72,9 +73,17 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "noviembre de 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los indicadores no permiten afirmar que la sequía haya causado cada incendio. Tampoco predicen el lugar exacto ni la cantidad de incendios futuros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Monitorearon con datos satelitales los días secos y el estado de la vegetación en el Perú.",
+    "quote": "Basado en investigaciones cientí cas y haciendo uso de datos satelitales, el Instituto Geofísico del Perú (IGP) monitorea parámetros vinculados a sequías, tal es el caso de la cantidad acumulada de días secos e índices de vegetación [5]."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

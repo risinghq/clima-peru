@@ -61,7 +61,8 @@
       ],
       "place": "ocho localidades de Huánuco, Junín y Huancavelica",
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una papa en evaluación produjo más cosecha comercial que las otras probadas en Huancavelica y Junín.",
@@ -84,9 +85,22 @@
       ],
       "place": "Huancavelica y Junín",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La prueba cubrió una sola campaña agrícola y ocho localidades, por lo que no permite asegurar el desempeño de los clones en todos los años ni en todo el Perú. Tampoco proyecta cuánto cambiará el clima ni demuestra adaptación futura a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cinco tipos de papa en ocho localidades de Huánuco, Junín y Huancavelica entre 2016 y 2017.",
+    "quote": "Durante los años 2016-2017, se evaluaron tres clones de papa: CIP393079.4 (Flor Blanca), CIP387096.2 (Shulay), CIP396034.268 y los cultivares Única y Canchan, en ocho localidades de las regiones de Huánuco, Junín y Huancavelica en el Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir a agricultores y otros participantes en la selección de nuevas variedades de papa en el Perú.",
+      "quote": "Para que los nuevos cultivares de papa sean adoptadas y difundidas luego de su liberación, es necesario aplicar metodologías como la selección varietal participativa (SVP), donde participan todos los actores de la cadena de valor del cultivo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

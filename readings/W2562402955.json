@@ -39,9 +39,24 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no precisa qué ciudades peruanas fueron analizadas ni cuánto cambiaría la demanda en cada una. El resultado proviene de simulaciones y no de mediciones futuras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el comportamiento futuro de viviendas con datos del clima en ciudades costeras de Chile, Perú y Ecuador.",
+    "quote": "This work uses IPCC data and the Urban Weather Generator tool to simulate the future performance of residential buildings in coastal locations of Chile, Peru and Ecuador."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir estrategias de enfriamiento pasivo en las políticas locales de eficiencia energética de edificios y barrios.",
+      "quote": "Consequently, local policies for building sector energy efficiency should be reconsidered, including passive cooling strategies at both building and district level."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

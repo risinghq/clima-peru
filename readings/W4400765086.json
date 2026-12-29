@@ -74,7 +74,8 @@
       ],
       "place": "Huaraz",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el área estudiada de Huaraz, ocho de cada diez viviendas tienen vulnerabilidad muy alta ante desastres naturales.",
@@ -98,9 +99,22 @@
       ],
       "place": "Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio propone medidas, pero no las prueba en campo ni mide cuánto reducirían el riesgo. Su aplicación depende de la aceptación vecinal, el apoyo del gobierno y recursos técnicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones y datos oficiales y analizaron el clima y el terreno de Huaraz para proponer medidas urbanas.",
+    "quote": "The methodology employed included a literature review, site analysis using digital tools, and the formulation of resilient urban-design strategies."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar y promover las plantas nativas en el diseño urbano de Huaraz para prevenir inundaciones.",
+      "quote": "The conservation and promotion of this native flora in resilient urban-design strategies are essential to prevent flood risks in Huaraz."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

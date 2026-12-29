@@ -50,7 +50,8 @@
       ],
       "place": "departamento de Puno",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, la helada invernal más intensa fue mucho más fría en Mazo Cruz que en Huaraya-Moho.",
@@ -73,9 +74,34 @@
       ],
       "place": "Mazo Cruz y Huaraya-Moho",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que las series de heladas son relativamente cortas y no siempre coinciden en el tiempo. La red de estaciones de lluvia era poco densa y la lluvia es particularmente variable.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las temperaturas mínimas registradas en 26 estaciones de Puno y otras 8 estaciones cercanas, a partir de sus registros históricos.",
+    "quote": "Se han analizado las series históricas de 26 estaciones meteorológicas, de la red del Servicio Nacional de Meteorología e Hidrología, ubicadas dentro del área del estudio y de 8 estaciones fuera de ella en calidad de apoyo."
+  },
+  "recommendations": [
+    {
+      "text": "Calcular el balance de agua para distintos suelos y cultivos de Puno.",
+      "quote": "- Caleular el balance hídrico para diferentes tipos de suelos y cultivos."
+    },
+    {
+      "text": "Analizar cuánta agua necesitan los cultivos que podrían extenderse o introducirse en el altiplano y qué clima requieren.",
+      "quote": "- Analizar los requerimientos híéricos y Climáticos de los cultivos que pueden ser extendidos o implementa dos a las condiciones del altiplano,"
+    },
+    {
+      "text": "Establecer calendarios de siembra en Puno a partir de estudios adicionales sobre el clima y los cultivos.",
+      "quote": "- Establecer calendarios de siembra en base a los estudios agroclimáticos complementarios que se recomienda,"
+    },
+    {
+      "text": "Investigar qué distribución de los datos es adecuada para las heladas invernales en cinco estaciones de Puno.",
+      "quote": "En consecuencia, se puede afirmar que el método utilizado para el cálculo de probabilidades es adecuado, con excepción de las estaciones mencionadas, en las que se deberá investigar en futuros estudios, el tipo de distribución adecuada."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -80,9 +80,26 @@
       ],
       "place": "bosques de Polylepis de Moquegua",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no confirma que el cambio en la presencia de árboles jóvenes se deba al cambio climático; también podría explicarse por otras condiciones ambientales o por la menor competencia entre árboles. Tampoco permite saber si el bosque se está desplazando hacia mayores alturas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y temperatura con registros de cuatro estaciones y usaron datos de lluvia para identificar zonas climáticas en los bosques de Moquegua.",
+    "quote": "Additionally, we used the precipitation values from PISCO to apply the Regional Vector Method (RVM, Brunet-Moret, 1979; Rau et al., 2017) to identify sectors with different climatic patterns throughout the distribution area of Polylepis in the Moquegua Region."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en los bosques de queñua de Moquegua las tasas de germinación y rebrote, el desplazamiento y las tendencias del clima.",
+      "quote": "Based on this work, we identify more specific research on germination and sprouting rates, displacement, and climate trends as necessary to understand whether mitigation or adaptation approaches are needed to preserve these forests or face future changes."
+    },
+    {
+      "text": "Investigar cómo influyen las intervenciones humanas y las adaptaciones de las queñuas en la distribución dispersa de sus bosques.",
+      "quote": "In Polylepis forests, it is important to focus some research efforts to understand the different effects of human interventions and species adaptations to the observed patchy distribution."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

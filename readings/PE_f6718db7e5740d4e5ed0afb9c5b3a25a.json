@@ -47,7 +47,8 @@
       ],
       "place": "intercuenca Alto Apurímac y cuencas Alto Urubamba y Yavero",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Alto Apurímac, casi toda el área quedaría afectada si la lluvia anual baja una quinta parte.",
@@ -73,7 +74,8 @@
       ],
       "place": "intercuenca Alto Apurímac",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Yavero, una sequía severa afectaría a más de una cuarta parte del área, la mayor proporción entre las tres cuencas.",
@@ -98,9 +100,17 @@
       ],
       "place": "cuenca Yavero",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza sequías meteorológicas a partir de la lluvia anual; no demuestra daños directos en cultivos, población o ecosistemas. Tampoco proyecta cómo cambiarán las lluvias por el calentamiento futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la frecuencia de sequías en Alto Apurímac, Alto Urubamba y Yavero con datos de lluvia y registros de 70 estaciones entre 1981 y 2016.",
+    "quote": "En esta investigación se desarrolló el método del Análisis Regional de Frecuencia basado en los L-momentos (ARF-LM) en la intercuenca Alto Apurímac y las cuencas Alto Urubamba y Yavero con los datos del producto grillado PISCO de precipitación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

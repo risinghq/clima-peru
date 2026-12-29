@@ -41,7 +41,10 @@
       ],
       "place": "Taraco y Juliaca",
       "period": "1980–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Taraco y Juliaca, la quinua sin riego podría rendir hasta 40 % menos en un escenario de altas emisiones.",
@@ -64,9 +67,34 @@
       ],
       "place": "Taraco y Juliaca",
       "period": "2070–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones cambian según el modelo climático y el escenario de emisiones. La validación fue menos precisa en parcelas de secano, por lo que los descensos no son una predicción exacta para cada chacra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos observados y simulados de parcelas de quinua en Taraco y Juliaca, y calcularon cosechas futuras con distintas condiciones del clima.",
+    "quote": "Para calibrar y validar el modelo Aquacrop se compararon los datos observados y simulados experimentales de las parcelas de quinua, usando el coeficiente de correlación de Pearson (r), el error cuadrático medio (RMSE), un índice de concordancia por Willmott (d), y el coeficiente de determinación (R2) las cuales fueron estadísticamente significativas y permitieron comparar los parámetros fenológicos y biométricos."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar más ensayos de campo con variedades de quinua sin riego, en distintos lugares o fechas de siembra.",
+      "quote": "Realizar más ensayos de campo complementarios para validar variedades de quinua bajo condiciones de secano, con información de estos experimentos realizados en diferentes lugares y/o épocas de siembra, con la finalidad de que el modelo realice una predicción más precisa."
+    },
+    {
+      "text": "Evaluar variedades de quinua con riego durante más campañas y en distintas condiciones de clima y suelo.",
+      "quote": "Es necesario evaluar el comportamiento de diferentes variedades de quinua en mayor número de campañas agrícolas en diversas condiciones medioambientales y de suelo con la aplicación de tecnologías de riego con la finalidad de lograr mayor precisión y confiabilidad al momento de la calibrar y validar el modelo Aquacrop."
+    },
+    {
+      "text": "Presentar los resultados al Ministerio de Agricultura para impulsar estudios sobre la falta de agua en cultivos de Puno.",
+      "quote": "Los resultados de este estudio deben ser presentados al MIDAGRI para que les sirva como una herramienta de gestión y realicen mayores estudios de los efectos del estrés hídrico en sus diferentes cultivos con la finalidad de tener una base de datos donde se pueda identificar variedades resistentes y/o tolerantes a los diferentes eventos meteorológicos extremos y presencia del cambio climático en la región de Puno."
+    },
+    {
+      "text": "Disponer de proyecciones del cambio climático para las zonas productivas y evaluar sus efectos en los cultivos.",
+      "quote": "Por lo que es necesario disponer de los escenarios de cambio climático a nivel de zonas productivas para evaluar estos impactos y generar políticas de adaptabilidad y mitigación en los sistemas de cultivo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -83,7 +83,8 @@
       ],
       "place": "lago Junín",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El agua del lago Sibinacocha aumentó lentamente de 50 a 94 millones de metros cúbicos hasta junio, con aportes del deshielo.",
@@ -106,7 +107,8 @@
       ],
       "place": "lago Sibinacocha",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El agua del reservorio Yuracmayo subió de 18 a 49 millones de metros cúbicos y cayó a 9 millones, en un patrón compatible con descargas controladas.",
@@ -129,9 +131,17 @@
       ],
       "place": "reservorio Yuracmayo",
       "period": "diciembre de 2023–noviembre de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo siguió solo tres cuerpos de agua y describió sus cambios durante 2024, por lo que no permite generalizar a todos los lagos y reservorios andinos. En Junín y Sibinacocha, la medición de la altura del agua requirió un procesamiento especial por sus orillas complejas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los cambios del volumen de agua en los lagos Junín y Sibinacocha y el reservorio Yuracmayo con datos de altura y superficie obtenidos por satélites.",
+    "quote": "This study evaluates a multi-sensor approach to estimate lake volume changes in three Andean water bodies: Lake Junín, Lake Sibinacocha, and the Yuracmayo reservoir by integrating surface elevations from the SWOT mission with surface areas derived from Sentinel-1 SAR imagery."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

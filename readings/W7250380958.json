@@ -66,9 +66,37 @@
       ],
       "place": "Ayash",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El ahorro de energía se estimó mediante simulaciones y no demuestra cuánto ahorraría una vivienda habitada. El estudio presenta cifras contradictorias para la reducción de energía de calefacción y no evaluó la durabilidad de los materiales ante ciclos de congelación y descongelación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mediante simulaciones diseños de viviendas en Ayash, Áncash, con datos del clima local y del terreno.",
+    "quote": "Posteriormente, se integraron datos meteorológicos históricos y en tiempo real (radiación solar directa/difusa, temperatura de bulbo seco, humedad relativa, dirección y velocidad del viento)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la duración de los nuevos materiales ante los ciclos de congelación y descongelación de Ayash.",
+      "quote": "Además, aunque se validó la resistencia mecánica de los nuevos materiales, se requieren estudios de durabilidad a largo plazo bajo las condiciones cíclicas de congelación y descongelación propias de Ayash."
+    },
+    {
+      "text": "Evaluar la energía que consume todo el proceso informático, incluido el entrenamiento inicial de los modelos.",
+      "quote": "El enfoque Green in AI se centró en la fase de inferencia y simulación; es necesario evaluar el impacto energético del ciclo completo, incluyendo el entrenamiento inicial de los modelos de IA."
+    },
+    {
+      "text": "Ampliar la evaluación de las viviendas para incluir su ciclo de vida completo y datos de carbono de materiales locales del Perú.",
+      "quote": "Finalmente, se recomienda extender la automatización del marco BIM 5D hacia evaluaciones completas del Análisis de Ciclo de Vida (LCA) en tiempo real, vinculando bibliotecas de materiales locales con inventarios de carbono referenciados para el Perú."
+    },
+    {
+      "text": "Desarrollar plataformas que ayuden a técnicos y gobiernos regionales a diseñar viviendas para comunidades mineras.",
+      "quote": "Para facilitar la escalabilidad del modelo en otras comunidades mineras, se sugiere el desarrollo de plataformas low-code que integren estos algoritmos de optimización, 6th LACCEI International Multiconference on Entrepreneurship, Innovation and Regional Development - LEIRD 2026. “Capability-Based Entrepreneurship: Artificial Intelligence and Innovation for Scaling into the New Global Economy” - Virtual Edition, December 1 – 3, 2026 10 permitiendo a técnicos locales y gobiernos regionales diseñar infraestructura resiliente y de bajo costo operativo sin depender de supercómputo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

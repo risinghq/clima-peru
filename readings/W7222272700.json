@@ -51,7 +51,8 @@
       ],
       "place": "Villa María del Triunfo",
       "period": "2005–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el edificio proyectado, regar los muros verdes podría empeorar la humedad de las aulas en Villa María del Triunfo.",
@@ -75,9 +76,34 @@
       ],
       "place": "Villa María del Triunfo",
       "period": "2005–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio revisa la coherencia del diseño con el clima, pero no simula el consumo de energía ni demuestra el rendimiento de las recomendaciones. Se basa en un solo edificio y en datos climáticos de reanálisis, no en mediciones tomadas en el lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el diseño de un edificio educativo en Villa María del Triunfo con datos horarios de un año climático típico, elaborado con datos de 2005 a 2023.",
+    "quote": "The local climate was characterized from an open-access typical meteorological year (Photovoltaic Geographical Information System, PVGIS-ERA5, 2005–2023), contrasted with a regional weather station, and each project strategy was compared with the climatic priorities derived from the Givoni bioclimatic chart."
+  },
+  "recommendations": [
+    {
+      "text": "Alejar los muros verdes de las aberturas o reducir su riego permanente en el edificio proyectado en Villa María del Triunfo.",
+      "quote": "Place them away from the openings or reduce the permanent irrigation so as not to increase indoor humidity, while preserving their landscape and educational value."
+    },
+    {
+      "text": "Orientar y dimensionar las aberturas del edificio proyectado para captar el viento y renovar el aire de las aulas.",
+      "quote": "Orient and size the openings to capture the south–southwest wind and prioritize air renewal to remove the moisture generated indoors and maintain air quality."
+    },
+    {
+      "text": "Usar vidrios que dejen pasar más luz y protección solar en las fachadas este y oeste del edificio proyectado.",
+      "quote": "Use glass with higher light transmission and selective solar control (shading devices) on the east and west, to admit the solar gain that the cold-dominant climate requires."
+    },
+    {
+      "text": "Mejorar la captación de calor solar y su almacenamiento en las fachadas norte del edificio proyectado.",
+      "quote": "Enhance passive solar gain and thermal mass on the north facades, which address the predominant climatic need (moderate coolness)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

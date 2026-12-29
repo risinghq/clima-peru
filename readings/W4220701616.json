@@ -63,7 +63,8 @@
       ],
       "place": "cuenca de Sibinacocha",
       "period": "1984–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca de Sibinacocha, los humedales se redujeron y la superficie cubierta por agua creció entre 1984 y 2020.",
@@ -86,7 +87,8 @@
       ],
       "place": "cuenca de Sibinacocha",
       "period": "1984–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Sibinacocha, la temperatura anual subió menos de un grado y la lluvia aumentó entre 1984 y 2020.",
@@ -109,9 +111,17 @@
       ],
       "place": "cuenca de Sibinacocha",
       "period": "1984–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis relaciona los cambios con un clima más cálido, pero no demuestra que el clima sea la única causa. Los autores señalan que el manejo también hace variar humedales y pasturas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Elaboraron mapas de la cuenca de Sibinacocha con imágenes de satélite de 1984 a 2020 y comprobaron los resultados con datos de campo.",
+    "quote": "We apply it to a 36 year-long stack of Landsat images (Landsat 5, 7, and 8) from 1984 to 2020, using five classification criteria such as different normalized indices and a slope discrimination criteria obtained from SRTM information."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

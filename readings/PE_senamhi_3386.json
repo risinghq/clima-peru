@@ -40,7 +40,8 @@
       ],
       "place": "Pampa Media y Pampa Alta, Cajamarquilla",
       "period": "1975",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cajamarquilla, la humedad nocturna fue alta y casi constante, con condiciones propias de neblina.",
@@ -60,9 +61,17 @@
       ],
       "place": "Cajamarquilla",
       "period": "febrero–agosto de 1975",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El informe no midió directamente cuánto contaminante había en el aire: estimó periodos potenciales a partir de la velocidad del viento. Sus resultados corresponden a Cajamarquilla y al periodo analizado, no a toda Lima ni a otros años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de velocidad del viento en Cajamarquilla y contaron los periodos de viento débil durante 1975.",
+    "quote": "Asimismo, se ha preparado una tabla indicando el número o fre -= cuencia de perfodos potenciales * que se presen taron mes a mes en el año 1975 (Ver tabla 3)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

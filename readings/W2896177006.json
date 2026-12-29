@@ -55,7 +55,10 @@
       ],
       "place": null,
       "period": "2011",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En cuatro proyectos de conservación de bosques en el Perú, usuarios y ejecutores manejaban información desigual, lo que podía generar desconfianza.",
@@ -77,7 +80,8 @@
       ],
       "place": null,
       "period": "2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la comunidad de Infierno, dejar fuera a mujeres y migrantes nuevos generó resistencia y poco vínculo con el proyecto de conservación.",
@@ -97,7 +101,8 @@
       ],
       "place": "Comunidad nativa Ese’Eja de Infierno",
       "period": "2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En proyectos forestales del Perú que buscan reducir emisiones, los derechos sobre la tierra condicionan quién puede recibir beneficios.",
@@ -119,9 +124,36 @@
       ],
       "place": null,
       "period": "2011",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los autores señalan que el análisis no es completo porque el proceso de implementación todavía era temprano y había muchos grupos afectados. Las conclusiones sobre la distribución de beneficios son preliminares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron documentos y entrevistaron a más de 75 actores clave durante tres meses en todo el Perú.",
+    "quote": "Además del análisis de documentos claves, el grupo de investigadores del DIE realizó más de 75 entrevistas a actores claves, a lo largo de tres meses en todo el país; este instrumento participativo permitió captar percep-ciones acerca de la influencia y la relación entre los acto-res involucrados en REDD."
+  },
+  "recommendations": [
+    {
+      "text": "Integrar a las poblaciones como ejecutoras de los proyectos de conservación de bosques en el Perú desde su formulación.",
+      "quote": "Los ejecutores de los proyectos deben considerar e integrar a las poblaciones no como beneficiarios, sino como co-ejecutores, desde la formulación inicial hasta la implementación de los proyectos REDD."
+    },
+    {
+      "text": "Crear en Madre de Dios una institución pública encargada de los asuntos ambientales.",
+      "quote": "En Madre de Dios sería recomendable crear una insti-tución pública encargada de los asuntos medioambien-tales, similar a la Autoridad Regional Ambiental (ARA) de San Martín."
+    },
+    {
+      "text": "Fortalecer y formalizar la cooperación entre el Ministerio del Ambiente y los gobiernos regionales en la conservación de bosques.",
+      "quote": "El MINAM y los Gobiernos regionales deben fortalecer y formalizar su cooperación a REDD."
+    },
+    {
+      "text": "Crear una institución independiente que medie en conflictos por la distribución de beneficios entre usuarios y ejecutores.",
+      "quote": "Se necesita una institución independiente para mediar conflictos de distribución que pudieran surgir entre usua-rios y ejecutores y entre usuarios mismos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

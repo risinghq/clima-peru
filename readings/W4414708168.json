@@ -68,7 +68,8 @@
       ],
       "place": "Nevado Coropuna",
       "period": "1955–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La pérdida de hielo del Coropuna no siguió un patrón claro con los eventos de El Niño y La Niña desde 2013.",
@@ -89,9 +90,26 @@
       ],
       "place": "Nevado Coropuna",
       "period": "2013–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes aéreas de 1955 y 1986 tienen más errores y dejan partes del hielo sin medir con precisión. El estudio no cuantifica qué parte del agua de los ríos Ocoña y Majes proviene del deshielo del Coropuna.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los cambios en la masa de hielo del Nevado Coropuna con imágenes aéreas y satelitales tomadas entre 1955 y 2024.",
+    "quote": "Geodetical mass balance was calculated using photogrammetry from aerial and satellite images spanning from 1955 to 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Medir la temperatura del aire y del suelo alrededor del Nevado Coropuna para entender la respuesta del hielo al clima y al calor interno.",
+      "quote": "Further observations of air and ground temperatures around Nevado Coropuna are required to understand ice response to the rhythms of external climate and endogenous heat."
+    },
+    {
+      "text": "Investigar cuándo comenzó la pérdida de hielo en el Nevado Coropuna.",
+      "quote": "Further investigation on this timeframe should bring light to the moment when ice loss commenced at Nevado Coropuna."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

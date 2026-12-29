@@ -63,7 +63,8 @@
       ],
       "place": "departamento de San Martín",
       "period": "1964–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, la temperatura máxima en invierno podría subir hasta 3 °C en zonas de Mariscal Cáceres y Tocache.",
@@ -86,7 +87,8 @@
       ],
       "place": "Mariscal Cáceres y Tocache",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, la temperatura mínima subiría hasta 2,4 °C en Picota y Mariscal Cáceres hacia 2050.",
@@ -109,7 +111,8 @@
       ],
       "place": "Picota y Mariscal Cáceres",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, San Martín podría recibir hasta 20 % menos lluvia en otoño, invierno y primavera.",
@@ -134,9 +137,17 @@
       ],
       "place": "departamento de San Martín",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden a un escenario de altas emisiones y al periodo 2036–2065, por lo que no describen con certeza un único futuro. El estudio no calcula por sí mismo los efectos concretos en cultivos, salud o disponibilidad de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia y temperatura de estaciones de San Martín entre 1964 y 2021. Calcularon cambios futuros del clima para 2036 a 2065 y los compararon con 1981 a 2010.",
+    "quote": "(1) Se recopilaron series diarias de temperatura (máxima y mínima) y precipitación, como datos de entrada, en el periodo de los años 1964 y 2021."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

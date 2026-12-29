@@ -54,9 +54,22 @@
       ],
       "place": "Ayabaca y alrededores",
       "period": "1970–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra una relación entre la temperatura del mar y la lluvia, pero no explica por completo los mecanismos que la producen. Sus resultados se basan en registros de 1970 a 2000.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de lluvia y temperatura del mar en la cuenca Catamayo-Chira, entre Ecuador y Perú, de 1970 a 2000.",
+    "quote": "The spatiotemporal modes of seasonal rainfall variability and their relation with sea surface temperature anomalies (SSTA 1.2 indices) are examined in the transition from the coastal plain towards the western Andes cordillera in southern Ecuador/northwestern Peru using instrumental records (1970–2000) collected from the Catamayo–Chira basin."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los procesos físicos que explican cómo el mar y la atmósfera influyen en las lluvias de la cuenca Catamayo-Chira.",
+      "quote": "Physical based research is required to understand the complex mechanisms operating behind these phenomena."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

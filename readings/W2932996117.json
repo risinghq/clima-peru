@@ -86,7 +86,10 @@
       ],
       "place": "tierras altas del sur del Perú",
       "period": "desde 1964",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En las tierras altas del sur del Perú, los cambios en los vientos de altura del oeste favorecen la sequedad, pero no ocurren en todos los episodios de El Niño.",
@@ -105,9 +108,22 @@
       ],
       "place": "tierras altas del sur del Perú",
       "period": "desde 1964",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las reconstrucciones de lluvia tienen poca coincidencia con las observaciones y no resuelven la escasez de datos en esta región. Las diferencias entre tipos de El Niño requieren más estudios y registros climáticos antiguos para confirmarse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon siete reconstrucciones atmosféricas con datos de lluvia del Perú y evaluaron los déficits de verano durante la segunda mitad del siglo veinte.",
+    "quote": "In this study, we assess in a first step the representation of precipitation during the rainy season (January–February–March) in seven reanalysis data sets in comparison to a newly generated gridded precipitation data set for Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con modelos y datos de climas antiguos las diferencias entre las sequías asociadas a los dos tipos de El Niño.",
+      "quote": "These results, however, need to be further corroborated by model studies and palaeoclimatological research."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

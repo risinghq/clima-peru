@@ -50,9 +50,22 @@
       ],
       "place": "distrito de Íllimo",
       "period": "marzo de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no pudo calcular el error de las áreas inundadas porque no había un mapa oficial peruano para validar los resultados. Los mapas identifican zonas con cambios, pero no indican la profundidad de la inundación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite de Íllimo tomadas antes y después de la inundación de marzo de 2023 y usaron distintas herramientas para elaborar mapas.",
+    "quote": "As outlined in section 2.5, the methodology relies on a series of satellite images captured over the same area but at different points in time, usually before (master) and after (slave) the event."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las diferencias entre los mapas de inundación o ajustar los métodos usados para elaborarlos.",
+      "quote": "These values indicate some consistency among the maps but also highlight significant differences that require further investigation or adjustment of the methods used."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

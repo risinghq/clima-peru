@@ -74,9 +74,22 @@
       ],
       "place": "corriente submarina Perú-Chile",
       "period": "1985 y 2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La cantidad de óxido nitroso consumida en la corriente Perú-Chile es incierta y podría no representar a todo el Pacífico tropical oriental. El estudio no permite saber si la producción futura del gas aumentará o disminuirá.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el consumo de óxido nitroso en la corriente submarina frente al Perú y Chile con mediciones de febrero de 1985 y 2009 y estimaciones del recorrido del agua.",
+    "quote": "N2O loss is calculated based on the reduction in N2O concentra-tions along the direction of water mass flow (Fig. 4c) and water residence time is calculated based on timescale of wa-ter mass flow from model flow velocities (see Sect. 3.2)."
+  },
+  "recommendations": [
+    {
+      "text": "Reunir más datos sobre las tasas de consumo de óxido nitroso en el Pacífico tropical oriental.",
+      "quote": "In order to improve estimates of N2O production in the ETP, much more data on consumption rates is needed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

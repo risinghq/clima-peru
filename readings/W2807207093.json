@@ -60,7 +60,8 @@
       ],
       "place": "aguas profundas frente a las costas del Perú",
       "period": "1979–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Mar adentro, las olas suelen venir del suroeste en el norte y centro, y del sursuroeste en el sur del Perú.",
@@ -78,7 +79,8 @@
       ],
       "place": "aguas profundas frente a las costas del Perú",
       "period": "1979–2017",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "Durante El Niño y La Niña, las olas aumentaron en los puntos evaluados mar adentro frente a la costa peruana.",
@@ -96,9 +98,17 @@
       ],
       "place": "aguas profundas frente a las costas del Perú",
       "period": "1979–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto aumentaron las olas durante El Niño y La Niña. Los resultados corresponden a aguas profundas y no permiten afirmar directamente qué ocurre junto a cada playa o puerto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calibraron datos de olas de 1979 a 2017 con mediciones de satélites y boyas en aguas profundas frente a la costa del Perú.",
+    "quote": "Para determinar el clima de olas en aguas profundas frente a las costas del Perú, se empleó información instrumental de satélite y boyas, que sirvieron para calibrar los datos de olas del reanálisis numérico del Centro Nacional de Predicción Ambiental (NCEP), que cuenta con información de 1979 a 2017."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

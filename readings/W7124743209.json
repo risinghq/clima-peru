@@ -56,7 +56,10 @@
       ],
       "place": "Parque Suchiche, Tarapoto",
       "period": "2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Parque Suchiche de Tarapoto, la palmera africana concentra casi dos tercios del carbono con poco más de una cuarta parte de los árboles.",
@@ -79,9 +82,32 @@
       ],
       "place": "Parque Suchiche, Tarapoto",
       "period": "2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados no permiten extrapolar el almacenamiento a toda Tarapoto o la Amazonía, por la variabilidad climática y la falta de inventarios periódicos. Solo se midió el carbono de la biomasa aérea; no se incluyeron el suelo ni la hojarasca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron 88 árboles de 10 especies en el Parque Suchiche de Tarapoto y calcularon el carbono almacenado a partir de su tamaño.",
+    "quote": "Mediante muestreo sistemático, se evaluaron 88 individuos arbóreos (DAP ≥ 10 cm) de 10 especies, aplicando metodologías no destructivas y ecuaciones alométricas validadas."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar las especies nativas en los planes de reforestación.",
+      "quote": "Se recomienda, priorizar especies nativas en planes de reforestación, dada su adaptabilidad y contribución cuantitativa."
+    },
+    {
+      "text": "Mantener un programa de vigilancia del carbono almacenado en el Parque Suchiche.",
+      "quote": "Como estudio futuro, y dada la limitación de la extrapolación regional debido a la variabilidad climática y la falta de inventarios periódicos, se propone establecer un programa de monitoreo permanente del stock de carbono en el Parque Suchiche."
+    },
+    {
+      "text": "Medir también el carbono almacenado en el suelo y las hojas caídas del Parque Suchiche.",
+      "quote": "Se deberá cuantificar el carbono alma-cenado en el suelo y la hojarasca, componentes que pueden representar hasta el 20% del total de carbono del ecosistema (IPCC, 2006)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

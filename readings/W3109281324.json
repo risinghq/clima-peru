@@ -55,9 +55,17 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "1997–1998 y 2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El mapa señala sectores potencialmente expuestos si se repiten inundaciones de gravedad similar a las observadas. No permite afirmar cuándo ocurrirá una nueva inundación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite de la cuenca del Rímac tomadas antes, durante y después de las inundaciones de 1997–1998 y 2017–2018.",
+    "quote": "SAR backscatter color composites and ratio maps were created to identify change patterns occurred prior, during and after the catastrophic flooding events mentioned above."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,9 +54,28 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El artículo no mide si esas soluciones redujeron los daños ni cuánto se aplicaron. Tampoco permite afirmar que exista una política climática coordinada y permanente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron documentos y publicaciones sobre las políticas y programas de ciencia y tecnología en Perú para examinar la inclusión social.",
+    "quote": "Para ello se realizó una revisión exhaustiva documentaria, que consistió en la recopilación de información secundaria a través de artículos científicos, documentos de trabajo de organizaciones públicas y privadas internacionales, páginas web gubernamentales y documentación actualizada del Consejo Nacional de Ciencia, Tecnología e Innovación (CONCYTEC)."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar los enfoques de las políticas de ciencia y tecnología en Perú para vincularlas con la inclusión social.",
+      "quote": "Los resultados de este estudio invitan a reflexionar sobre la necesidad de ampliar los enfoques analíticos de la actual política de CTI, si es que se busca vincularla con la inclusión social."
+    },
+    {
+      "text": "Investigar cómo las entidades públicas y privadas incorporan enfoques inclusivos y qué condiciones necesitan para aplicarlos en Perú.",
+      "quote": "Finalmente, una progresión natural de este trabajo es continuar investigando sobre cómo actores clave de carácter público y privado en materia de innovación y tecnología vinculados a inclusión social incorporan nuevos enfoques de política (por ejemplo, política de innovación inclusiva o política de innovación transformativa), e identificar qué arreglos institucionales y condiciones son necesarios para implementar tales enfoques de política."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

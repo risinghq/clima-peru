@@ -76,7 +76,8 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2020–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En dos microcuencas de Vilcanota-Urubamba, el agua bajo los bofedales tarda entre uno y 46 días en reaccionar a la lluvia.",
@@ -99,9 +100,26 @@
       ],
       "place": "dos microcuencas de la cuenca Vilcanota-Urubamba",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio cubre una sola cuenca y pocos sitios de medición, por lo que sus resultados no representan a todos los bofedales del Perú. El modelo hidrológico propuesto es un marco inicial y todavía requiere una evaluación más completa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y datos de elevación de 2020 y 2021 en la cuenca Vilcanota-Urubamba, y analizaron mediciones de agua y lluvia en cinco bofedales.",
+    "quote": "For a more thorough assessment of the suggested pattern, we combined borehole water level and outlet river stage data from an arduino sensor network covering five bofedales sites in two micro-watersheds."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar prácticas de conservación y adaptación ajustadas a las condiciones locales, incluidas medidas para aumentar el almacenamiento de agua.",
+      "quote": "In view of severe impacts from climate and land use changes, locally tailored conservation and adaptation practices are urgently needed including innovative water storage enhancement interventions."
+    },
+    {
+      "text": "Proteger las cabeceras de cuenca y los humedales y crear almacenamiento adicional de agua.",
+      "quote": "In this regard, nature-based solutions, such as headwater and wetland protection and the implementation of additional water storage, can provide a cost-effective and flexible solution."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

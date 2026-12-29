@@ -79,7 +79,8 @@
       ],
       "place": "ciudad de Pampas",
       "period": "agosto–diciembre de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pampas, el Parque Ecológico habría evitado 7,51 m³ de agua de lluvia al año, más que la Plaza Principal.",
@@ -102,7 +103,10 @@
       ],
       "place": "Parque Ecológico de Pampas",
       "period": "agosto–diciembre de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Los árboles de dos espacios de Pampas almacenan casi 23 toneladas de carbono y capturan casi una tonelada al año.",
@@ -125,9 +129,32 @@
       ],
       "place": "dos espacios abiertos de Pampas",
       "period": "agosto–diciembre de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo solo cubre el Parque Ecológico y la Plaza Principal, no toda la ciudad. Además, se excluyeron dos árboles porque la herramienta no podía procesarlos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inventariaron toda la vegetación de dos espacios de Pampas entre agosto y diciembre de 2024 y analizaron sus datos.",
+    "quote": "Desde agosto de 2024 a diciembre de 2024 se efectuó el inventario al 100 % de la vegetación urbana mediante el uso de la metodología Visual Tree Assessment propuesta por la International Society of Arboriculture (Calaza & Iglesias, 2016)."
+  },
+  "recommendations": [
+    {
+      "text": "Diversificar la vegetación de los dos espacios abiertos de Pampas con especies nativas.",
+      "quote": "En los dos espacios abiertos se observa una notable falta de equidad en la distribución de la abundancia de las especies, lo que podría sugerir la necesidad de diversificar la vegetación urbana con especies nativas para mejorar la cobertura vegetal, reducir las áreas impermeables y aumentar los servicios ecosistémicos en beneficio de la población."
+    },
+    {
+      "text": "Incrementar la cobertura de árboles en la ciudad de Pampas.",
+      "quote": "Sin embargo, a nivel de la ciudad de Pampas, el factor de área verde por habitante sigue siendo bajo, lo que resalta la necesidad de incrementar la cobertura arbórea."
+    },
+    {
+      "text": "Analizar y dar mantenimiento a las áreas verdes de Pampas.",
+      "quote": "Asimismo, se evidencia que es importante analizar y dar mantenimiento a las áreas verdes para garantizar una mejor calidad de vida."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

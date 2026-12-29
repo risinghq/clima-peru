@@ -41,7 +41,8 @@
       ],
       "place": "Pucallpa",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pucallpa, la mayoría considera que el cambio climático golpea más a los hogares pobres y agrava sus dificultades.",
@@ -64,7 +65,8 @@
       ],
       "place": "Pucallpa",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pucallpa, siete de cada diez personas creen que el cambio climático ya perjudica su salud.",
@@ -86,9 +88,26 @@
       ],
       "place": "Pucallpa",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La investigación recoge percepciones en una sola encuesta y no mide cambios reales del clima ni daños comprobados en la salud. Tampoco permite establecer causas ni representar a toda la población de Ucayali.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 384 habitantes de las zonas urbanas de Callería, Manantay y Yarinacocha en un solo momento.",
+    "quote": "En este sentido la Investigación es no experimental del tipo descriptivo explicativo de corte transversal de tipo prospectivo el cual permitió recolectar los datos de 384 entrevistados de las zonas urbanas de los distritos de: Yarinacocha 111, Manantay 95 y Callería 178; en un solo momento, en un tiempo único, con limitada participación de los actores involucrados al momento de realizar las encuestas."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar planes educativos para mejorar la percepción ambiental de la población local.",
+      "quote": "Realizar planes educativos para el mejoramiento de la percepción ambiental de la población local."
+    },
+    {
+      "text": "Promover un mayor reconocimiento de los efectos del cambio climático en la salud para impulsar medidas y movilizar a la población.",
+      "quote": "Propiciar un mayor reconocimiento de las implicaciones sanitarias del cambio climático para el hombre, a fin de adoptar medidas eficaces y de movilizar a la población."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

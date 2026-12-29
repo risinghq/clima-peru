@@ -44,7 +44,8 @@
       ],
       "place": "nevado Coropuna",
       "period": "1987–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la gran mayoría de estaciones cercanas al Coropuna, en Arequipa, la temperatura subió; la lluvia no siguió una sola tendencia.",
@@ -66,9 +67,17 @@
       ],
       "place": "entorno climático del nevado Coropuna",
       "period": "1965–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con los índices climáticos es una asociación y no demuestra que esos fenómenos sean la única causa del retroceso glaciar. La pérdida de volumen es una aproximación y las imágenes se tomaron cada cinco o seis años, por lo que no describe los cambios de cada año.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite del nevado Coropuna, en Arequipa, entre 1987 y 2015, y estimaron el volumen de hielo.",
+    "quote": "Mediante el uso de imágenes de satélite Landsat 5 TM y Landsat 8 OLI, entre el periodo de 1987 hasta el 2015, con una frecuencia de cinco a seis años entre cada imagen, se logró determinar mediante el NDSI que este nevado había perdido10.39 km2, con ello se ha establecido también una aproximación del volumen glaciar, evidenciándose además que en este periodo el Nevado Coropuna presentó una pérdida de 0.73 km3."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

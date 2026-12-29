@@ -41,7 +41,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre febrero y junio, Lima tuvo mayor riesgo de acumular contaminación; en abril, la capa donde se dispersa el aire llegó a solo 200 metros.",
@@ -64,9 +65,30 @@
       ],
       "place": "Lima Metropolitana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir toda la contaminación al transporte, porque recomienda incorporar fuentes fijas e intradomiciliarias. Además, el modelo subestimó algunas mediciones, especialmente en Huachipa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios y horarios del tiempo y la contaminación de estaciones de Lima Metropolitana entre 2014 y 2015.",
+    "quote": "Para ello se ha analizado series anuales recientes (2014 al 2015) de datos diarios y horarios tomados de la red de monitoreo de SENAMHI los cuales se denominarán “datos observados”, obtenidos en distintas estaciones de medida en Lima Metropolitana."
+  },
+  "recommendations": [
+    {
+      "text": "Estimar las emisiones de fuentes fijas y de las viviendas, con proyecciones y datos actualizados.",
+      "quote": "1) Realizar una estimación actualizada considerando las fuentes fijas y fuentes intra-domiciliarias y con proyección de las emisiones usando los factores de emisión."
+    },
+    {
+      "text": "Analizar los alérgenos presentes en las partículas contaminantes en un punto de Lima Metropolitana.",
+      "quote": "2) Realizar pruebas experimentales de alérgenos en la composición química de las emisiones de material particulado localizado en un área puntual de la ciudad de Lima Metropolitana."
+    },
+    {
+      "text": "Investigar el efecto de los cambios en las fuentes de energía mediante proyecciones.",
+      "quote": "3) Realizar un estudio de la influencia del ingreso de la matriz energética con simulaciones de proyección."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

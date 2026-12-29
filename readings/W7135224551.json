@@ -47,7 +47,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Ante inundaciones, Huancavelica, Ayacucho y Cajamarca destacan por la vulnerabilidad de sus hogares a la pobreza.",
@@ -69,7 +70,8 @@
       ],
       "place": null,
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el centro del Perú, muchos hogares vulnerables carecen de título y podrían vivir en distritos propensos a inundaciones.",
@@ -87,9 +89,28 @@
       ],
       "place": "centro del Perú",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los datos no permiten afirmar que los deslizamientos causen pobreza. El análisis tampoco evaluó las inundaciones costeras ni los efectos combinados de distintos peligros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la probabilidad de caer en pobreza con encuestas de hogares de 2019 y datos de desastres y localidades del Perú y otros seis países.",
+    "quote": "We merge nationally representative household datasets of seven countries in the LAC region with aggregate natural disaster and area data to estimate the household vulnerability to poverty in the context of climate risk."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se combinan las inundaciones y los deslizamientos en los países analizados.",
+      "quote": "Finally, the methodology avoids several limitations of cross-section data using explicitly natural hazard potential damage data."
+    },
+    {
+      "text": "Incluir lluvias y temperaturas extremas e inundaciones costeras en los análisis de los países estudiados.",
+      "quote": "Including climate change measures, such as extreme temperature and rains, as well as other types of disasters (e.g., pluvial and coastal floods), is the following apparent step."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

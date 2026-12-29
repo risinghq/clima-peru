@@ -97,7 +97,8 @@
       ],
       "place": "cuenca del río Coata",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las proyecciones evaluadas, los puntos críticos de agua se concentrarían en la cuenca del Coata, en Puno.",
@@ -117,9 +118,26 @@
       ],
       "place": "cuenca del río Coata",
       "period": "2025–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis no permite saber si habrá escasez en la estación seca ni incluye el agua para riego, ganado e industrias. Tampoco mide la calidad del agua, la infraestructura ni toda el agua subterránea disponible.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua de los ríos y la compararon con la demanda doméstica proyectada en las cuencas de Ramis, Coata y Huancané entre 2025 y 2100.",
+    "quote": "This study integrated the Soil and Water Assessment Tool (SWAT), bias-adjusted CMIP6 climate projections, Shared Socioeconomic Pathway (SSP) population projections, and a network-consistent demand-to-availability Water Stress Index (WSI) to assess quantitative water security in three selected Peruvian tributary basins of Lake Titicaca—the Ramis, Coata, and Huancané—during 2025–2100."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en Coata la disponibilidad de agua por temporada, las demandas de distintos sectores, las aguas subterráneas, la calidad y la infraestructura.",
+      "quote": "Coata, in particular, warrants further examination of seasonal availability, sectoral demands, groundwater, water quality, and infrastructure before specific adaptation measures are proposed."
+    },
+    {
+      "text": "Investigar las condiciones de agua por temporada y con caudales bajos, las demandas de distintos sectores y las necesidades ambientales.",
+      "quote": "Future research should therefore expand the CMIP6 ensemble, evaluate seasonal and low-flow conditions, incorporate multiple sectoral demands and environmental requirements, and extend the network-consistent framework to additional Peruvian and Bolivian tributaries."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -40,9 +40,19 @@
       ],
       "place": "provincia de Barranca",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio evalúa la rentabilidad de una empresa, pero no demuestra que los paneles se hayan instalado ni cuánto reducirían las emisiones o los cortes de electricidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la viabilidad de crear una empresa de venta de paneles solares en la provincia de Barranca mediante un análisis contable y financiero.",
+    "quote": "Finalmente el análisis contable y financiero demuestra la viabilidad del proyecto, ya que los indicadores comprueban que el plan de negocio resulta rentable y recuperable para el inversionista."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

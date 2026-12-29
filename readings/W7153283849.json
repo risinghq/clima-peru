@@ -101,7 +101,8 @@
       ],
       "place": "Paita, Callao e Ilo",
       "period": "1979–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre 1979 y 2023, la energía de las olas aumentó frente a Paita, Callao e Ilo, con el mayor avance frente a Ilo.",
@@ -127,7 +128,8 @@
       ],
       "place": "Paita, Callao e Ilo",
       "period": "1979–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el invierno peruano, las olas tienen más energía; entre Paita, Callao e Ilo, alcanzan su mayor energía frente a Ilo.",
@@ -150,9 +152,22 @@
       ],
       "place": "Paita, Callao e Ilo",
       "period": "1979–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos provienen principalmente de una reconstrucción atmosférica y oceánica, y los autores advierten que hay pocas mediciones prolongadas con boyas. El estudio no permite saber cómo se traducen estos cambios en cada playa ni proyectar su evolución futura con precisión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los vientos del océano Austral y la energía de las olas frente a Paita, Callao e Ilo con datos climáticos de 1979 a 2023.",
+    "quote": "This study examines wind stress anomalies at 30°S, 40°S, 50°S, and 60°S and their influence on wave power off Paita, Callao, and Ilo using ERA5 reanalysis data (1979–2023)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo los vientos lejanos influyen en la dinámica de las olas cerca de la costa peruana.",
+      "quote": "Future research should further explore the physical mechanisms linking remote wind forcing to nearshore dynamics, integrating in situ observations, high-resolution spectral modelling, and coupled atmosphere–ocean projections to enhance predictive capabilities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

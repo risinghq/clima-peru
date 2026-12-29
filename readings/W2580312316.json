@@ -62,9 +62,30 @@
       ],
       "place": "Tumbes y Piura",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio proyecta condiciones climáticas favorables para el hongo, pero no demuestra que vaya a llegar o causar daños en cada lugar. No consideró factores como el traslado de plantas por las personas ni los cambios de uso del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las zonas aptas para el hongo y el cacao en América Latina, usando registros y datos del clima actual y futuro hasta 2080.",
+    "quote": "We modeled the potential distribution for M. roreri and T. cocoa using MaxEnt and circulation model general HADCM3, A2a scenario with climatic variables for the present and the future (5, 35 and 65 years), in order to find sites suitable for monitoring to prevent the fungus spread, and to identify which variables determine the presence of M. roreri."
+  },
+  "recommendations": [
+    {
+      "text": "Crear un sistema de vigilancia constante en la Amazonía brasileña para alertar y detectar los primeros brotes del hongo.",
+      "quote": "For this reason we recommend to set up a monitoring system allowing early warning and control of incipient outbreaks that could eventually destroy Bolivian and Brazilian cocoa plantations."
+    },
+    {
+      "text": "Aplicar medidas de cuarentena y planes de emergencia en los estados brasileños cercanos a las fronteras y rutas de ríos de riesgo.",
+      "quote": "Para ello es importante adoptar medidas de cuarentena y planes de contingencia, sobre todo en los estados de Bahía, Espíritu Santo y Pará, que tienen contacto fluvial, y también en Rondonia y Amazonas, que están cerca de las fronteras de riesgo de M. roreri."
+    },
+    {
+      "text": "Coordinar a los municipios de los países fronterizos afectados para frenar la propagación del hongo.",
+      "quote": "Para frenar la diseminación del hongo es necesario y urgente trabajar entre los municipios de los países fron-terizos afectados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -63,7 +63,8 @@
       ],
       "place": "provincias de Yauyos y Huarochirí",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Al 2050, las lluvias anuales podrían caer en Huarochirí y Yauyos, pero aumentar en la costa de Huaura.",
@@ -87,9 +88,17 @@
       ],
       "place": "costa de Huaura y zonas altas de Huarochirí y Yauyos",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones para 2036–2065 bajo un escenario de altas emisiones, no un pronóstico de cada año. El estudio no calcula directamente cuánto afectarían estos cambios a la agricultura, el agua o la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias y temperaturas proyectadas en Lima para 2036 a 2065 con las de 1981 a 2010, usando modelos climáticos y datos observados.",
+    "quote": "La proyección futura abarca el periodo comprendido entre 2036 y 2065 (centrado en el año 2050) y los cambios se han evaluado en relación con el periodo base de referencia 1981-2010."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

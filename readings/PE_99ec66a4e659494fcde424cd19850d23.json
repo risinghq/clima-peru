@@ -50,7 +50,8 @@
       ],
       "place": "sierra rural",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la selva rural, el calor del año anterior se asocia con menos asistencia de niños y más abandono de niñas y niños.",
@@ -73,9 +74,34 @@
       ],
       "place": "selva rural",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica asociaciones mediante regresiones y no prueba por completo que el clima sea la única causa. Sus resultados para la selva son menos atribuibles al clima porque allí también pesan la tala y la minería ilegal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los datos de hogares rurales de 2004 a 2015 con los de temperatura y lluvia de 1949 a 2014 en el Perú.",
+    "quote": "La información a nivel de individuos se obtiene de la Encuesta Nacional de Hogares (ENAHO) entre los años 2004 y 2015."
+  },
+  "recommendations": [
+    {
+      "text": "Verificar que las niñas y los niños de la sierra rural sigan asistiendo al colegio ante el calor y las lluvias intensas.",
+      "quote": "Así, la principal recomendación de política que este documento permite esbozar es que, ante la presencia de shocks de calor y precipitación positiva en la sierra rural, se debe verificar que niños y niñas no dejen de asistir al colegio."
+    },
+    {
+      "text": "Cuidar la salud de las niñas y los niños de la selva ante heladas o calor extremo.",
+      "quote": "Finalmente, en el caso de la selva, resulta de particular importancia velar por la salud de los niños ante la presencia de heladas o de calor extremo, en tanto que ambos fenómenos favorecen la proliferación de enfermedades respiratorias y diarreicas, respectivamente."
+    },
+    {
+      "text": "Evaluar la creación de un seguro agrícola y si debe ser público, privado o mixto.",
+      "quote": "Por tal motivo, sería conveniente evaluar la creación de un seguro agrícola y si este debe darse bajo mecanismos públicos, privados o mixtos."
+    },
+    {
+      "text": "Investigar si el aumento de temperatura causa deshielos que bloquean el acceso a las escuelas de la región andina.",
+      "quote": "De igual forma, habría que explorar si las mayores temperaturas no generan deshielos en la región andina que bloquean rutas de acceso a las escuelas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

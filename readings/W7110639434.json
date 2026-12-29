@@ -42,7 +42,8 @@
       ],
       "place": "Piura",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, el café podría rendir más hacia 2030 si aumenta la temperatura, según las proyecciones del estudio.",
@@ -63,9 +64,22 @@
       ],
       "place": "Piura",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras son proyecciones basadas en modelos y no garantizan lo que ocurrirá. El texto no precisa las condiciones de emisiones ni los años usados para estimar los modelos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Relacionaron el rendimiento de los cultivos de exportación de Piura con la temperatura, la lluvia y el fenómeno de El Niño.",
+    "quote": "El objetivo de la investigación es cuantificar el impacto del cambio climático en los cultivos antes señalados, a partir de una función de producción, relacionando el rendimiento de cada cultivo respecto a las variables climáticas; temperatura, precipitación y Fenómeno del Niño."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar asistencia sobre el clima y alertas tempranas cerca de los cultivos, con acceso y orientación para los agricultores.",
+      "quote": "Es importante que se implemente asistencia agro-meteorológica y sistemas de alerta temprana en las estaciones cercanas a los cultivos y con acceso y orientación a los agricultores para que tomen acciones anticipadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

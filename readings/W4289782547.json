@@ -76,7 +76,8 @@
       ],
       "place": "cuenca Chancay-Lambayeque",
       "period": "1969–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca Chancay-Lambayeque, las lluvias se concentraron más cerca de la costa, con influencia de eventos de El Niño.",
@@ -97,9 +98,17 @@
       ],
       "place": "cuenca Chancay-Lambayeque",
       "period": "1982, 1998 y 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite predecir cómo serán las lluvias futuras. Tampoco demuestra que El Niño sea la única causa de la concentración observada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo se concentran las lluvias con registros de 16 estaciones de la cuenca Chancay-Lambayeque, de 1969 a 2017.",
+    "quote": "La recolección de datos permitió establecer que la cuenca Chancay-Lambayeque tiene 16 estaciones del tipo convencional - meteorológica cuyos registros a nivel diario se encuentran disponibles en el Servicio Nacional de Meteorología e Hidrología (SENAMHI) de Perú, considerándose para la investigación el período completo de 1969 al 2017, es decir una longitud de registro de 49 años (Tabla 1)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

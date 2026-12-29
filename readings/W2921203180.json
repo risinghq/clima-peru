@@ -41,9 +41,22 @@
       ],
       "place": "Éxito",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto disponible no precisa cuáles fueron los beneficios y problemas identificados. Tampoco permite afirmar que los resultados representen a toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron encuestas comunitarias y de hogares de la Amazonía peruana, además de entrevistas y encuestas realizadas en Éxito, Ucayali.",
+    "quote": "The study draws upon data from the Peruvian Amazon Rural Livelihoods and Poverty Project community survey (n=919) and household survey (n=3,941), as well as interview (n=24) and survey (n=25) data collected during fieldwork in Éxito, a riverine village in the Department of Ucayali, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Reconsiderar cómo se define un peligro ambiental en la Amazonía.",
+      "quote": "The research findings indicate that flooding experience is highly determined by intersecting lines of difference at the individual, household and village levels; that fishing occupies several related yet contested roles within the village; and that given the positive and negative implications identified of four key flood types, we need to reconsider how we define environmental hazard in the Amazonian context."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

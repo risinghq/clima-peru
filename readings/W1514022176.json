@@ -55,9 +55,17 @@
       ],
       "place": "Perú",
       "period": "2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no permite saber cuánto duró la sequía en cada región ni qué daños causó. El modelo solo se describe como aproximadamente consistente con las mediciones satelitales en la costa norte.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el inicio de las sequías en la costa norte del Perú usando datos mensuales de vegetación y señales de El Niño de 1981 a 2003.",
+    "quote": "It proposes a model for predicting the onset of drought on the North Coast of Peru using the time series of average monthly of Normalized Difference Vegetation Index (NDVI) of the AVHRR sensor images on NOAA satellite series, the El Niño Southern Oscillation indexes (ENSO), and the multiple linear regression technique."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

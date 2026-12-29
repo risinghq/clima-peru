@@ -58,7 +58,10 @@
       ],
       "place": "eventos Climathon de Callao y Trujillo",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Callao y Trujillo, preparar a los participantes por internet durante una hora evitó 0,11 toneladas de emisiones.",
@@ -82,9 +85,32 @@
       ],
       "place": "eventos Climathon de Callao y Trujillo",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La categoría 5, referida a bienes o servicios adquiridos por la organización, quedó fuera del cálculo. El estudio evaluó principalmente las etapas de preevento y evento, no todo el posevento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de dos eventos en Callao y Trujillo en 2023 con encuestas a asistentes y proveedores y registros de consumo de energía.",
+    "quote": "Para la estimación de la HC en los eventos Climathon Perú 2023, se recopilaron datos a través de encuestas a asistentes y proveedores, registros de consumo energético de los equipos utilizados, y cálculos basados en factores de emisión estandarizados."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar actividades por internet y reducir los materiales físicos en futuros eventos para disminuir las emisiones.",
+      "quote": "Mitigation strategies are suggested, such as the digitalization of events, the optimization of logistics, and reductions in the use of physical materials, in order to reduce the GHG emissions of future initiatives."
+    },
+    {
+      "text": "Mejorar la organización del transporte y elegir locales accesibles para futuros eventos.",
+      "quote": "Estrategias como la optimización del transporte, la promoción de medios de movilidad sostenible y la elección de sedes accesibles son claves para minimizar la HC en futuras iniciativas."
+    },
+    {
+      "text": "Ampliar el análisis de emisiones a otros eventos de Latinoamérica para poder compararlos.",
+      "quote": "A futuro, se recomienda expandir este análisis a otros eventos en Latinoamérica para consolidar un marco comparativo y fortalecer políticas ambientales en la organización de eventos sostenibles."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

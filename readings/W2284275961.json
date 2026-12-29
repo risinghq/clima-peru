@@ -73,7 +73,8 @@
       ],
       "place": "estación San Camilo, Ica",
       "period": "1960–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño de 1997, las uvas de Ica brotaron en junio, antes de lo usual, y la cosecha fue temprana y de bajo rendimiento.",
@@ -93,7 +94,8 @@
       ],
       "place": "Ica",
       "period": "1997",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si el clima sigue el escenario estudiado, las uvas para pisco en Ica podrían madurar mucho antes hacia fines de siglo.",
@@ -116,7 +118,8 @@
       ],
       "place": "Ica",
       "period": "2075–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con más calor, los viñedos de Ica necesitarían más agua y riegos más frecuentes para producir uvas para pisco.",
@@ -136,9 +139,22 @@
       ],
       "place": "Ica",
       "period": "siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de un solo escenario de emisiones y de un modelo climático que presenta sesgos de temperatura. El acortamiento del ciclo se calculó suponiendo una fecha fija de poda y no demuestra por sí solo cambios concretos en los rendimientos o la calidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron durante cuatro años el desarrollo de cuatro variedades de uva para pisco cerca de la ciudad de Ica.",
+    "quote": "During four agricultural years, from 2010 to 2014, 10 plants were monitored every week from pruning to harvest for each of the four grapevine cultivars considered in the study."
+  },
+  "recommendations": [
+    {
+      "text": "Usar plantas injertadas resistentes a la filoxera en los viñedos de Ica si se pasa del riego por inundación al riego por goteo.",
+      "quote": "In this case, winegrowers might benefit from transforming their vineyards to grafted plants resistant to Phylloxera."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

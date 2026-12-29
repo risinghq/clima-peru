@@ -111,7 +111,8 @@
       ],
       "place": "cuencas de Leimebamba y Molinopampa",
       "period": "2030–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si crece la agricultura, el agua que corre por la superficie podría subir hasta 36,3% en la cuenca de Molinopampa, Amazonas.",
@@ -136,7 +137,8 @@
       ],
       "place": "cuenca de Molinopampa",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 1990 y 2025, la cobertura boscosa bajó de 36,83% a 34,41% en las cuencas de Leimebamba y Molinopampa, en Amazonas.",
@@ -160,9 +162,30 @@
       ],
       "place": "cuencas de Leimebamba y Molinopampa",
       "period": "1990–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones usan un clima estático y simplifican los cambios sociales y ambientales. El caudal se calibró con una sola estación de medición.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos los efectos del uso del suelo en el agua de las cuencas de Leimebamba y Molinopampa, con escenarios de 2020 a 2050.",
+    "quote": "This study integrates MOLUSCE-based LULC simulations (2020–2050) with the SWAT model to quantify the effects of deforestation, agricultural expansion, and pine forestation in the Leimebamba and Molinopampa basins (northeastern Peru)."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la conservación y recuperación de la vegetación con especies nativas en las cuencas de Leimebamba y Molinopampa.",
+      "quote": "In this context, afforestation with pine species shows limited hydrological benefits; therefore, these results reinforce the need to prioritize the conservation and restoration of vegetation with native species as a key strategy to maintain hydrological resilience."
+    },
+    {
+      "text": "Mejorar y ampliar las redes de vigilancia del agua e incorporar escenarios de cambios en el uso del suelo.",
+      "quote": "Improving and expanding hydrological monitoring networks and integrating dynamic LULC scenarios will be critical to anticipate extreme peaks and identify vulnerable and high-risk areas for droughts and floods."
+    },
+    {
+      "text": "Incorporar datos climáticos cambiantes y mediciones en varios puntos de las cuencas en futuras investigaciones.",
+      "quote": "Finally, future studies should incorporate dynamic climate data, calibration schemes at various strategic points in the basin, and participatory socio-hydrological approaches, in order to improve water security in the Andean–Amazon."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

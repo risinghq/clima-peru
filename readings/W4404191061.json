@@ -47,7 +47,8 @@
       ],
       "place": "territorio Kakataibo",
       "period": "2014–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Kakataibo, comunidades nativas en proceso de titulación podrían perder 37,5% de sus bosques entre 2014 y 2030.",
@@ -71,9 +72,22 @@
       ],
       "place": "comunidades nativas en proceso de titulación del territorio Kakataibo",
       "period": "2014–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La proyección supone que continúan las tendencias observadas y no compara políticas o escenarios alternativos. El modelo no permite afirmar exactamente qué ocurrirá en cada lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mapas de cobertura y uso del suelo de 2014 y 2022 en el territorio kakataibo y proyectaron los cambios hasta 2030 con datos históricos y otros factores.",
+    "quote": "This research aims to create future land use and land cover (LULC) scenarios by examining past trends (2014–2022) and predicting future patterns for 2030, focusing on the Kakataibo territory in central Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Completar la titulación y dar protección legal a las comunidades nativas del territorio kakataibo que están en ese proceso.",
+      "quote": "This points towards the urgency of completing titling processes and providing appropriate legal protection to these communities to prevent further environmental degradation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

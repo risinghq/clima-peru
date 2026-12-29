@@ -88,7 +88,8 @@
       ],
       "place": "Andes peruanos del sur",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Desde 1965, hay una señal débil de que la temporada de lluvias se acorta en los Andes del sur del Perú por un inicio más tardío.",
@@ -108,9 +109,17 @@
       ],
       "place": "Andes peruanos del sur",
       "period": "desde 1965",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los cambios observados desde 1965 son débiles y, en su mayoría, no significativos. El índice fue diseñado para los Andes peruanos del sur, por lo que estos resultados no se pueden extender automáticamente a todo el país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el inicio, el final y los cambios de la temporada de lluvias en los Andes del sur del Perú con un método diseñado para vigilarla y pronosticarla.",
+    "quote": "Using this index, we analyse the climatology and trends of the rainy season in the SPA."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

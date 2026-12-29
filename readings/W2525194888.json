@@ -44,7 +44,8 @@
       ],
       "place": "Parque Nacional Huascarán",
       "period": "2005–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cordillera Blanca, la nieve de los glaciares más cercanos a Huaraz contenía más partículas oscuras.",
@@ -64,9 +65,26 @@
       ],
       "place": "cordillera Blanca, cerca de Huaraz",
       "period": "2011–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las muestras no siempre se tomaron en los mismos lugares y algunas zonas quedaron poco representadas. La cercanía a Huaraz no demuestra que la ciudad sea la fuente de las partículas ni que haya causado la pérdida de hielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de nieve y datos de satélite de la cordillera Blanca, recogidos entre 2011 y 2013 durante la temporada seca.",
+    "quote": "Ground data were collected each year from 2011 to 2013 during the local dry season."
+  },
+  "recommendations": [
+    {
+      "text": "Recoger partículas de caminos de tierra y muestras de suelo cercanos para compararlas con las partículas de la nieve en la cordillera Blanca.",
+      "quote": "Along with examining mining locations, particles from nearby dirt roads and soil samples should be collected and compared with the filters."
+    },
+    {
+      "text": "Medir cuánta luz refleja la superficie de los glaciares de la cordillera Blanca en distintas temporadas.",
+      "quote": "Further research would benefit from a more extensive source dataset and surface albedo measurements over different seasons."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

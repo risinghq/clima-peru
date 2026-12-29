@@ -44,7 +44,8 @@
       ],
       "place": "depósito de desmonte de una mina a tajo abierto en Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Aun con una lluvia muy intensa, la cobertura de Cusco mantendría la infiltración en 5 % del agua caída.",
@@ -67,9 +68,36 @@
       ],
       "place": "depósito de desmonte de una mina a tajo abierto en Cusco",
       "period": "hacia un año húmedo de 500 años de periodo de retorno",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las infiltraciones son estimaciones de un modelo de una dimensión, no mediciones de largo plazo en todo el depósito. Los autores advierten que la lluvia extrema calculada es incierta porque solo usaron 27 años de registros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cuánta lluvia entraría al depósito de desmonte en Cusco, usando datos de lluvias de 1992 a 2019 y de una cobertura de prueba.",
+    "quote": "La evaluación de la influencia de la colocación de un sistema de cobertura de cierre en un depósito de desmonte fue realizada por medio de tres escenarios (escenarios 1, 2 y 3) los cuales se basaron en modelar la infiltración de una cobertura existente aplicando el código numérico VADOSE/W (GEOSTUDIO 2012)."
+  },
+  "recommendations": [
+    {
+      "text": "Revegetar el depósito de desmonte de Cusco con especies nativas después de construir la cobertura final.",
+      "quote": "Realizar la revegetación del depósito de desmonte luego de construir el sistema de cobertura final, para lo cual se considerarán especies nativas tales como la “llama ichu” (Festusca rigidifolia), “Iro” (Festuca ortophylla) y “Chilliwa” (Festuca dolichophylla), las cuales mostraron buena adaptabilidad al clima y al suelo cuando fueron considerados en la revegetación de otros componentes mineros que se encuentran dentro de la misma Unidad Minera."
+    },
+    {
+      "text": "Evaluar si la poza de recolección y la protección contra filtraciones del depósito pueden manejar lluvias extremas.",
+      "quote": "Realizar una evaluación hidráulica de la poza de colección y el sistema de impermeabilización del depósito de desmonte considerando la precipitación asociada a los años hidrológicos extremos húmedos como el de 500 años de periodo de retorno a fin de asegurar que estos componentes hidráulicos puedan manejar eficientemente los volúmenes de agua asociados a estos eventos."
+    },
+    {
+      "text": "Analizar los suelos de la cobertura para saber si pueden generar drenaje ácido.",
+      "quote": "Realizar ensayos geoquímicos de los materiales de suelo que conforman el sistema de cobertura de cierre a fin de determinar si estos cuentan con el potencial de generar drenaje ácido."
+    },
+    {
+      "text": "Hacer pruebas de laboratorio de los materiales de las canteras que podrían usarse para diseñar una cobertura.",
+      "quote": "Realizar campañas de ensayos geotécnicos de laboratorio de las canteras que eventualmente sirvan para el diseño de un sistema de cobertura de cierre con la finalidad de contar con registros actualizados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

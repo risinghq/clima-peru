@@ -41,7 +41,8 @@
       ],
       "place": "costa peruana",
       "period": "1972–1973",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En marzo y diciembre de 1972, lluvias anormales en la costa norte causaron pérdidas agrícolas, inundaciones y muertes.",
@@ -65,7 +66,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "1972",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño 1972-1973, el mar peruano estuvo entre 2 y 7 °C más caliente, principalmente hasta 50 metros y a veces hasta 100 metros de profundidad.",
@@ -86,9 +88,22 @@
       ],
       "place": "costa peruana",
       "period": "1972–1973",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La conexión entre El Niño y las sequías y heladas de la sierra solo se plantea como probable. El texto no separa cuánto de cada daño agrícola se debió al fenómeno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron el mar frente a la costa peruana durante un viaje oceanográfico en febrero y marzo de 1972.",
+    "quote": "En el crucero oceanográfico realizado por el Instituto del Mar en febrero/marzo de 1972, en el que el autor tuvo la oportu-nidad de participar, se pudo observar en el seno de la lengua cálida el mar que estaba en calma o el viento era muy débil (velocidades menores de 3 m/seg)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo varían y se relacionan las corrientes marinas frente al Perú.",
+      "quote": "Hay mucho que investigar sobre las variaciones e inter-relaciones de la corriente superficial denominada Co-rriente Peruana (Costera y Oceánica) y las corrientes subsu-perficiales (ver líneas discontinuas de la figura 1) denomi-nadas: Corriente Peruana Subsuperficial (CPSS), Extensión Sur de la Corriente Cromwell (ESCC), Contracorriente Su-recuatorial (CCSE) y la Corriente Chilena (no mostrada en la figura)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

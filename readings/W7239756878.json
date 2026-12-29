@@ -59,7 +59,8 @@
       ],
       "place": "baja Amazonía",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En distritos cálidos del Perú con aulas precarias, casi ocho de cada cien hombres y más de seis de cada cien mujeres repiten el año.",
@@ -81,7 +82,8 @@
       ],
       "place": "distritos con estrés por calor",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En zonas altoandinas del Perú, más frío se asocia con menor participación de hombres y mujeres en la recuperación escolar.",
@@ -102,9 +104,26 @@
       ],
       "place": "zonas altoandinas",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que el calor o el frío causen directamente los resultados de cada estudiante. No midió la temperatura dentro de las aulas ni comparó cambios a lo largo del tiempo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de 268 851 aulas públicas y registros escolares de 2025 con datos de calor y frío de 2000 a 2025 en 1 873 distritos del Perú.",
+    "quote": "Metodología: Con una muestra analítica final de 268.851 aulas públicas (259.813 activas; 96.64 %), datos ERA5-HEAT ajustados por altitud (UTCI 2000–2025) y registros SIAGIE 2025 en 1.873 distritos, se construyó el Índice de Vulnerabilidad Bioclimática del Aula (IVBA) y se estimaron modelos autorregresivos espaciales (SAR)."
+  },
+  "recommendations": [
+    {
+      "text": "Sustituir los módulos escolares de techo metálico en Perú por aulas diseñadas según el clima de cada zona.",
+      "quote": "En conclusión, la adaptación del sistema educativo peruano frente al cambio climático exige sustituir los módulos escolares estandarizados de cubierta metálica simple por diseños arquitectónicos bioclimáticos diferenciados por piso ecológico que integren aislamiento térmico de techos, ventilación natural cruzada, acristalamiento hermético y medidas operativas de hidratación y adecuación horaria como estrategia prioritaria de equidad territorial y entre hombres y mujeres."
+    },
+    {
+      "text": "Medir la temperatura dentro de aulas representativas para ajustar la forma de evaluar sus condiciones frente al clima.",
+      "quote": "Cuarto, las ponderaciones del índice IVBA constituyen una aproximación normativa higrotérmica que futuras investigaciones podrán calibrar empíricamente mediante monitoreo instrumental de temperatura interior en aulas representativas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

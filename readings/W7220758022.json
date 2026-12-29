@@ -45,7 +45,10 @@
       ],
       "place": "Pomalca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Pomalca, usar 7% de emulsión asfáltica en el adobe dio el mejor equilibrio entre resistencia y protección frente al agua.",
@@ -69,7 +72,10 @@
       ],
       "place": "Pomalca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Pomalca, un muro de adobe con la mezcla recomendada costaría casi el doble que uno tradicional, aunque resistiría mejor el agua.",
@@ -93,7 +99,10 @@
       ],
       "place": "Pomalca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "La fabricación de estos adobes afectaría sobre todo al suelo de Pomalca, por la extracción de tierra y el uso de emulsión asfáltica.",
@@ -114,9 +123,34 @@
       ],
       "place": "Pomalca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las pruebas fueron de laboratorio y de corta duración; no permiten asegurar el desempeño de viviendas reales durante lluvias prolongadas. Los autores recomiendan probar cantidades cercanas al 7% y evaluar más el mortero y el impacto ambiental.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon en Pomalca adobes sin emulsión asfáltica y con 4 %, 7 % y 10 %, mediante pruebas de resistencia, absorción e inundación.",
+    "quote": "Se llevó a cabo una comparación entre el muro patrón, que se hizo con 0 % de emulsión asfáltica (EA), y los muros experimentales, que se hicieron con un 4 %, 7 % y 10 % de EA, respectivamente."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar la emulsión asfáltica al fabricar adobe y optar por materiales que no tengan el mismo impacto negativo en el suelo.",
+      "quote": "Se recomienda no utilizar emulsión asfáltica para la elaboración de adobe, debido a la contaminación producido al suelo que se produce mediante su elaboración, optando por materiales que no tengan el mismo impacto negativo."
+    },
+    {
+      "text": "Investigar cómo se adhieren los adobes cuando se usa emulsión asfáltica en la mezcla que los une.",
+      "quote": "Se recomienda realizar investigaciones adicionales en muros de adobe con emulsión asfáltica para obtener un análisis más profundo del comportamiento del mortero cuando se agrega este aditivo."
+    },
+    {
+      "text": "Probar cantidades de emulsión asfáltica cercanas al 7 % para precisar cuál equilibra mejor la resistencia y la durabilidad del adobe.",
+      "quote": "Se recomienda que, en base a los diferentes resultados obtenidos en la investigación, se utilice dosificaciones cercanas a la óptima en los ensayos, como 5,6 u 8% para analizar a mayor profundidad los resultados y así determinar un porcentaje más exacto que permita mejorar de durabilidad y resistencia sin comprometer alguna de estas."
+    },
+    {
+      "text": "Investigar otros aditivos para mejorar la resistencia del adobe al agua sin reducir su resistencia.",
+      "quote": "Se recomienda realizar un estudio detallado con otros aditivos para la elaboración de adobes, buscando encontrar el equilibrio perfecto entre durabilidad y resistencia, asegurando así que el adobe resultante mejore su resistencia al agua, pero manteniendo su resistencia mecánica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

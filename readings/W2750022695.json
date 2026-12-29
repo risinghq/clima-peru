@@ -82,7 +82,8 @@
       ],
       "place": "cuenca del río Chancay-Huaral",
       "period": "2051–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Chancay-Huaral, el caudal podría crecer hasta 31 % en diciembre durante la temporada de lluvias.",
@@ -106,7 +107,8 @@
       ],
       "place": "cuenca del río Chancay-Huaral",
       "period": "2051–2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Aunque el caudal anual podría aumentar en Chancay-Huaral, algunos modelos prevén menos agua durante la temporada seca.",
@@ -128,9 +130,26 @@
       ],
       "place": "cuenca del río Chancay-Huaral",
       "period": "2051–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones varían mucho entre modelos, por lo que no fijan un caudal futuro exacto. El modelo tampoco incorporó el sistema de lagunas reguladas ni toda el agua subterránea de la cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el caudal futuro en la cuenca Chancay-Huaral para 2051–2080 con datos corregidos de temperatura y lluvia de 31 modelos climáticos.",
+    "quote": "Therefore, bias-corrected time series of temperature and precipitation from 31 General Circulation Models (GCMs) with the emission scenarios RCP4.5 and RCP8.5 (Representative Concentration Pathways) were used as inputs for the Water Evaluation and Planning System model (WEAP)."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar el almacenamiento de agua en la cuenca Chancay-Huaral durante la temporada de lluvias para aliviar la escasez en la época seca.",
+      "quote": "Our results suggest that because the amount of precipitation is projected to increase, an increase of the storage of water during the wet season is one possible solution to improve water management options and alleviate water supply shortages during the dry season."
+    },
+    {
+      "text": "Identificar opciones flexibles y de bajo riesgo para la oferta y la demanda de agua en la cuenca Chancay-Huaral.",
+      "quote": "Thus, the current level of knowledge based on this study and earlier research reviewed suggests that water managers should apply rather robust than optimal decision-making approach where e.g. no-regret, low-regret options as well as flexible solutions are identified both in supply and demand of water resources."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

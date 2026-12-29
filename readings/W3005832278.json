@@ -36,9 +36,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La evaluación describe los vínculos entre instituciones, pero no mide cuánto aumentan los daños ni prueba que la descoordinación los cause. Tampoco permite saber qué institución o enlace debería cambiarse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron los vínculos entre las instituciones que integran el sistema peruano de información sobre El Niño.",
+    "quote": "A partir de la evaluación de los enlaces que se establecen entre las instituciones que conforman el Sistema FEN se muestra que el supuesto sistema, es sólo un conglomerado."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

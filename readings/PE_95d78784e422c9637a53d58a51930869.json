@@ -43,7 +43,8 @@
       ],
       "place": "costa norte, entre Tumbes y Paita",
       "period": "1960–2008",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La superficie del mar frente a la costa peruana fue menos salada en los años sesenta y después de El Niño de 1997-98.",
@@ -62,7 +63,8 @@
       ],
       "place": "franja costera peruana, entre 3°S y 18°S",
       "period": "1960–2008",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las aguas más saladas se acercan a la costa peruana en verano y se encuentran sobre todo al sur de Paita.",
@@ -90,9 +92,17 @@
       ],
       "place": "mar frente a la costa peruana, al sur de 6°S",
       "period": "1960–2008",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe cambios de salinidad hasta 2008, pero no permite predecir cómo será el mar en el futuro. Tampoco demuestra que la salinidad, por sí sola, haya causado cambios en la pesca o en otros recursos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos sobre la salinidad superficial del mar frente a la costa peruana, recopilados por el Instituto del Mar del Perú entre 1960 y 2008.",
+    "quote": "Análisis de la información recopilada por el Instituto del Mar del Perú (IMARPE), durante el período 1960 - 2008, en el área del Pacífico sudeste comprendida entre los 3 y 18°S y desde la costa hasta los 86°W, con datos filtrados y procesados."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

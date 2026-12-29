@@ -50,7 +50,8 @@
       ],
       "place": "subcuenca media y alta del río Piura",
       "period": "2025–2054",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca media y alta del Piura, el agua que escurre podría aumentar entre octubre y abril y disminuir en promedio 66,1% entre mayo y setiembre.",
@@ -73,9 +74,17 @@
       ],
       "place": "subcuenca media y alta del río Piura",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones, no mediciones del futuro. Dependen de los dos modelos climáticos y los cuatro escenarios analizados, por lo que no indican un único resultado seguro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la disponibilidad de agua en la cuenca media y alta del río Piura con datos diarios de clima y caudales mensuales de 1986 a 2008, y datos climáticos futuros para 2025 a 2054.",
+    "quote": "El modelo SWAT fue calibrado y validado para un periodo de 23 años (1986 -2008) utilizando datos de clima diarios en seis ubicaciones, y caudales mensuales en una ubicación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

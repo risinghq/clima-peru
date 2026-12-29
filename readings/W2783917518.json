@@ -58,9 +58,34 @@
       ],
       "place": "Punta San Juan",
       "period": "2010–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las señales de los bigotes sugieren cambios de alimentación, pero no identifican todas las presas. Los autores señalan que aún falta precisar el crecimiento de los bigotes para establecer las fechas con mayor exactitud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron señales de carbono y nitrógeno en bigotes de lobos finos recogidos en la costa peruana en 2010, 2011, 2012 y 2015.",
+    "quote": "These oscillations appear to coincide with the δ13C and δ15N signatures recorded in the Peruvian fur seal vibrissae collected from 2010 (n=29), 2011 (n=12), 2012 (n=11) and 2015 (n=12)."
+  },
+  "recommendations": [
+    {
+      "text": "Crear una red alimentaria de la zona marina protegida de Punta San Juan para conocer posibles formas alternativas de alimentación.",
+      "quote": "➢ Develop an understanding of the local marine environment by creating a food web for the Punta San Juan marine protected area via collection of coastal flora and fauna."
+    },
+    {
+      "text": "Completar la investigación sobre el crecimiento de los bigotes para establecer con precisión los períodos que representan.",
+      "quote": "➢ Complete an on-going growth rate study of vibrissae to accurately establish timelines."
+    },
+    {
+      "text": "Analizar tejidos de madres y crías para conocer la alimentación de las hembras adultas durante la gestación.",
+      "quote": "➢ Analyze tissues from dam-pup pairs to help determine adult female foraging patterns while pups are in utero."
+    },
+    {
+      "text": "Analizar los bigotes de lobos finos recogidos en 2016 para evaluar el episodio de El Niño de 2015 y 2016.",
+      "quote": "➢ Analyze the collected 2016 PFS vibrissae for evaluation of the 2015/16 ENSO event, the strongest recorded since 1997/98."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

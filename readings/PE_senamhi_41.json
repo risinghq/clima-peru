@@ -81,7 +81,8 @@
       ],
       "place": "cuencas peruanas que desembocan en el océano Pacífico",
       "period": "1970–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En casi todas las cuencas del Pacífico peruano, el caudal sigue alto al comenzar la época seca, después de que bajan las lluvias.",
@@ -111,9 +112,30 @@
       ],
       "place": "siete cuencas del Pacífico peruano",
       "period": "1970–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El caudal estimado representa condiciones sin alteraciones importantes y no equivale necesariamente al agua disponible para consumo o riego. Las ecuaciones fueron probadas para esta escala regional y no necesariamente sirven para otras escalas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos el caudal anual y mensual de las cuencas del Pacífico peruano, con datos de lluvia, temperatura y caudal de 1970 a 2010.",
+    "quote": "Finally, we restricted our analysis to seven catchments (see Table 1 and Figure 1a), which include complete and confident datasets of monthly precipitation, temperature, and streamflow series over the 1970–2010 period."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afectan el calentamiento y los cambios de vegetación al caudal de los ríos en las cuencas del Pacífico peruano.",
+      "quote": "Further research should consider the impacts in streamflow evolution of current regional warming and the change of veg-etation cover in the study area (Rau et al., 2018)."
+    },
+    {
+      "text": "Comparar los cambios del agua almacenada que calcula el modelo con mediciones del nivel de agua subterránea en el terreno.",
+      "quote": "Therefore, it is necessary to compare X1 with field observations of groundwater table variations, as done by Andermann et al. (2012) through a modified GR2M model."
+    },
+    {
+      "text": "Investigar cómo se relaciona la confiabilidad de los modelos con su estructura y complejidad en las cuencas del Pacífico peruano.",
+      "quote": "Further research on conceptual modelling in our context is needed, concerning the relationship of model robustness versus model structure and complexity."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

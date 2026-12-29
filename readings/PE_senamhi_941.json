@@ -46,9 +46,22 @@
       ],
       "place": "microcuencas del distrito de Cutervo",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los caudales son estimaciones hechas con modelos y puntos de aforo ficticios, no mediciones continuas en cada microcuenca. Los autores recomiendan cautela porque el aforo de febrero ocurrió durante un mes con lluvias deficitarias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los caudales de ocho microcuencas de Cutervo con modelos y datos de caudales mensuales de la estación Llaucano-Corellama.",
+    "quote": "Para la generación de información de caudales se ha utilizado las metodologías descritas en el ítem anterior, utilizando como información base los caudales medios mensuales de la estación de Llaucano-Corellama."
+  },
+  "recommendations": [
+    {
+      "text": "Estimar el caudal según las áreas y el caudal para las captaciones proyectadas aguas arriba del punto de medición ficticio en Cutervo.",
+      "quote": "Las estimaciones hechas de los caudales cubren toda el área de drenaje de las microcuencas en un punto de aforo ficticio ubicado antes de la confluencia con otros ríos de mayor orden de corriente; se recomienda que para captaciones que se proyecten aguas arriba de este punto de aforo se debe hacer estimaciones de caudal por simple relación de áreas y caudal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

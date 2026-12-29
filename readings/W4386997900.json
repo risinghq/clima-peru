@@ -82,7 +82,10 @@
       ],
       "place": "glaciar Uruashraju, Cordillera Blanca",
       "period": "2019–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La cobertura de plantas creció 57% entre 2021 y 2022 en parcelas con llamas junto al glaciar Uruashraju.",
@@ -106,9 +109,30 @@
       ],
       "place": "glaciar Uruashraju, Cordillera Blanca",
       "period": "2021–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El experimento duró solo tres años y no mostró un aumento claro de la riqueza de especies. Los autores señalan que la lluvia, el movimiento de los animales por las personas y la dispersión por humanos también pudieron influir.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el suelo y las plantas en cuatro parcelas con llamas y cuatro sin ellas, al pie del glaciar Uruashraju, entre 2019 y 2022.",
+    "quote": "At the foot of the Uruashraju glacier in the Cordillera Blanca, Peru (~ 4680 m.a.s.l.), we established four llama inclusion plots and four control plots that we studied from 2019 to 2022, 24–40 years after deglacierization."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los efectos del pastoreo de camélidos a corto y largo plazo en los nuevos ecosistemas junto a los glaciares.",
+      "quote": "Our short-term results and the low temporal resolution of our sampling underline the need to study both short term and long-term effects of camelid herbivory on novel proglacial ecosystems."
+    },
+    {
+      "text": "Vigilar a largo plazo los efectos de las llamas sobre la variedad de plantas y sus características.",
+      "quote": "Long-term monitoring is necessary to fully evaluate the effects of the llamas on plant richness and plant functional traits ."
+    },
+    {
+      "text": "Investigar cómo afecta al suelo y a los hongos que viven junto a las raíces que los animales coman hojas de las plantas.",
+      "quote": "Finally, future research will need to investigate the feedbacks between plant defoliation from herbivory and its effect on soil biota and all factors on the interactions of mycorrhizae71."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

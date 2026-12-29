@@ -44,7 +44,8 @@
       ],
       "place": "Gobierno Regional de Madre de Dios",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Madre de Dios, los trabajadores califican como mala la puesta en marcha de instrumentos para aplicar la ley climática.",
@@ -64,7 +65,8 @@
       ],
       "place": "Gobierno Regional de Madre de Dios",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Madre de Dios, los trabajadores califican como malas las medidas institucionales para adaptarse y reducir el cambio climático.",
@@ -84,9 +86,37 @@
       ],
       "place": "Gobierno Regional de Madre de Dios",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio recoge percepciones de 50 trabajadores elegidos de forma no probabilística, no una medición directa de las acciones climáticas. Sus resultados no permiten generalizar a toda Madre de Dios ni establecer causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 50 trabajadores del Gobierno Regional de Madre de Dios sobre su percepción de la ley climática.",
+    "quote": "El estudio de tipo no experimental cuenta con un diseño descriptivo, presenta una muestra de 50 trabajadores del Gobierno Regional de Madre de Dios poblacional universal de colaboradores y un muestreo no probabilístico o también llamadas muestras dirigidas e intencionadas."
+  },
+  "recommendations": [
+    {
+      "text": "Capacitar a los trabajadores del Gobierno Regional de Madre de Dios y formular programas y directivas sobre cambio climático.",
+      "quote": "Se recomienda para la dimensión Instrumentos de Gestión Integral Para el Cambio Climático, teniendo como resultado malo en la implementación de instrumentos de gestión, por parte de los trabajadores encuestados del Gobierno Regional de Madre de Dios, por lo que se debe desarrollar programas de capacitación para fortalecer las capacidades de los trabajadores y formular programas y directivas al cambio climático."
+    },
+    {
+      "text": "Desarrollar planes y estrategias frente al cambio climático en Madre de Dios para cumplir la ley y los compromisos asumidos.",
+      "quote": "Se recomienda para la dimensión Medidas de Mitigación y Adaptación al Cambio Climático, teniendo un resultado malo por parte de los trabajadores encuestados del Gobierno Regional de Madre de Dios, por lo que se debe desarrollar planes y estrategias para cumplir con lo establecido en el marco legal y los compromisos asumidos."
+    },
+    {
+      "text": "Buscar cooperación técnica con instituciones públicas y organizaciones no gubernamentales para los objetivos climáticos de Madre de Dios.",
+      "quote": "Se sugiere para la dimensión Financiamiento para el Cambio Climático; y de acuerdo a los resultados obtenido es regular, por parte de los trabajadores encuestados del Gobierno Regional de Madre de Dios, por lo que se debe implementar mecanismos y buscar cooperación técnica con las diferentes instituciones del estado como a los organismos no gubernamentales desarrollar actividades para fortalecer y dar sostenibilidad a los objetivos asumidos por el estado peruano y el gobierno regional."
+    },
+    {
+      "text": "Difundir la ley climática entre todos los actores involucrados en Madre de Dios para favorecer su aplicación.",
+      "quote": "Se recomienda con respecto a la variable Ley Marco sobre Cambio Climático, que resulta bueno según el Análisis de la Ley Marco del Cambio Climático, enfocando en la Región de Madre de Dios, por parte de los trabajadores del Gobierno Regional de Madre de Dios, los mismos que se debe de seguir socializando con todos los actores e involucrados en el cambio climático a fin de garantizar su aplicación inmediata y que sea sostenible para las nuevas generaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

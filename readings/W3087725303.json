@@ -86,7 +86,8 @@
       ],
       "place": "aguajales cercanos al río Itaya",
       "period": "2015–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En tres lugares de aguajales de Loreto, el suelo liberó óxido nitroso cada año, aunque en cantidades variables.",
@@ -110,9 +111,23 @@
       ],
       "place": "aguajales cercanos al río Itaya",
       "period": "2015–2018",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de tres sitios de una sola zona y no permiten generalizar a todos los aguajales amazónicos. Tampoco permiten saber cómo cambiarán las emisiones en otros escenarios climáticos sin nuevas pruebas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Comprobar en otros lugares si la degradación de los aguajales afecta poco las emisiones del suelo.",
+      "quote": "While the minor impact of degradation on palm swamp peatland N2O and CH4 fluxes should be tested elsewhere, the evidenced large and variable CH4 emissions and significant N2O emissions call for improved modeling of GHG dynamics in tropical peatlands to test their response to climate changes."
+    },
+    {
+      "text": "Mejorar los cálculos de las emisiones de gases en turberas tropicales para evaluar su respuesta al cambio climático.",
+      "quote": "While the minor impact of degradation on palm swamp peatland N2O and CH4 fluxes should be tested elsewhere, the evidenced large and variable CH4 emissions and significant N2O emissions call for improved modeling of GHG dynamics in tropical peatlands to test their response to climate changes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

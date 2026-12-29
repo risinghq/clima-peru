@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, la lluvia aumentaría entre 10 % y 20 % en promedio en el Perú.",
@@ -60,7 +61,8 @@
       ],
       "place": null,
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El calentamiento proyectado sería más fuerte en la temperatura mínima y especialmente marcado en el Altiplano peruano.",
@@ -77,9 +79,17 @@
       ],
       "place": "Altiplano peruano",
       "period": "2036–2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones, no predicciones exactas: dependen de los escenarios de emisiones y de los modelos usados. La lluvia presenta mucha variabilidad espacial, por lo que el promedio nacional no describe cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon proyecciones locales de lluvia y temperatura en estaciones del Perú para 2036-2065, a partir de datos diarios y proyecciones climáticas.",
+    "quote": "SENAMHI proporcionó la información diaria de las variables precipitación (265 estaciones), temperatura máxima (105 estaciones) y temperatura mínima (102 estaciones) a nivel nacional (ver figura 1)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

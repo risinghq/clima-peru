@@ -43,7 +43,8 @@
       ],
       "place": "cordillera Blanca",
       "period": "1962–2008",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cordillera Blanca, los seis glaciares estudiados perdieron superficie más rápido en los últimos años de medición.",
@@ -62,7 +63,8 @@
       ],
       "place": "cordillera Blanca",
       "period": "1962–2008",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cordillera Blanca, las cuencas con glaciares a menor altura perdieron una mayor parte de su superficie glaciar.",
@@ -81,9 +83,22 @@
       ],
       "place": "cordillera Blanca",
       "period": "1962–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones detalladas corresponden a seis glaciares y no necesariamente representan a todos los de la cordillera. Las fotografías antiguas y el terreno escarpado introducen incertidumbre en los cálculos de pérdida de hielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de 2008 con fotografías aéreas de 1962 para calcular cambios en el volumen de seis glaciares de la cordillera Blanca.",
+    "quote": "We quantify total volume change for six individual glaciers in the Andean Cordillera Blanca, Peru, based on the airborne LiDAR from 2008 and stereo-paired aerial photography from 1962."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir masas de hielo más grandes y más inventarios regionales para mejorar la estimación del volumen de los glaciares.",
+      "quote": "The V-S scaling analysis needs to include the larger ice masses with more regional inventories for more accurate estimation in volume-surface area relation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -73,9 +73,36 @@
       ],
       "place": "turberas de la Amazonía peruana",
       "period": "2020–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis solo cubre 2020–2021 y usa una muestra de perturbaciones, por lo que no calcula el total nacional ni identifica todos los focos. Las estimaciones tienen incertidumbre porque varios factores de emisión provienen de estudios de otras regiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones de bosques de turba de Perú, Indonesia y la República Democrática del Congo entre 2020 y 2021, usando imágenes de satélite y datos de vegetación y suelos.",
+    "quote": "We quantified and compared driver-specific GHG emissions from aboveground biomass (AGB) loss, peat decomposition and fire from peat forest disturbances in Indonesia, Peru, and Democratic Republic of Congo (DRC) over 2020-2021."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar prohibiciones de quemas y reforzar su cumplimiento en las zonas agrícolas de los tres países.",
+      "quote": "The widespread use of land-clearing fire associated with agricultural expansion in Indonesian peatlands (Pan et al., 2011; Carlson et al., 2013; Feng et al., 2022), the Peruvian Amazon (Armenteras et al., 2017; Cruz et al., 2023) and DRC (Miles et al., 2017) underscores the urgent need for stronger fire management strategies, including fire-ban policies and their effective implementation."
+    },
+    {
+      "text": "Investigar durante períodos largos las emisiones de la turba después de que se daña el bosque.",
+      "quote": "Long-term investigations of post-disturbance emissions are therefore critical to better constrain the sustained climate impacts of peat decomposition."
+    },
+    {
+      "text": "Investigar si la expansión de la producción de madera de rápido crecimiento está relacionada con la tala completa en turberas del Perú.",
+      "quote": "The higher proportion of clear-cut logging could be linked to expansion of fast-growing timber production in the Amazon (Sears et al., 2018), however, further research is needed to confirm this connection in peatlands."
+    },
+    {
+      "text": "Investigar cómo influye la pérdida de bosques en el curso de los ríos, en especial en las turberas.",
+      "quote": "Conversely, forest clearing can influence river dynamics, potentially accelerating meandering and causing additional forest loss (Horton et al., 2017), calling for further investigation particularly in peatlands."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

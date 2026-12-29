@@ -37,7 +37,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El calor extremo antes del nacimiento se asocia con menor talla en los primeros cinco años de vida en Perú.",
@@ -53,9 +54,17 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis encuentra asociaciones y no demuestra por sí solo que el calor sea la causa. No permite afirmar que el efecto sea igual en todas las zonas del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Relacionaron datos climáticos detallados con encuestas de hogares ubicados geográficamente y mediciones de niños en Perú.",
+    "quote": "Estimates are constructed using high-resolution gridded climate data and geo-coded household surveys."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -51,7 +51,8 @@
       ],
       "place": "cordillera de Vilcabamba",
       "period": "1991–2014",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En la cordillera de Vilcabamba, el número de lagunas glaciares creció casi un tercio entre 1991 y 2014.",
@@ -75,7 +76,8 @@
       ],
       "place": "cordillera de Vilcabamba",
       "period": "1991–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Vilcabamba, 15 centros poblados están aguas abajo de 13 lagunas glaciares identificadas como posibles amenazas.",
@@ -100,9 +102,26 @@
       ],
       "place": "cordillera de Vilcabamba",
       "period": "1991–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica amenazas potenciales, pero no demuestra que ocurrirá un desborde ni cuándo. Sus autores señalan que los resultados deben corroborarse con datos tomados en el terreno y otros criterios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales para medir los cambios en glaciares y lagunas de la cordillera de Vilcabamba entre 1991 y 2014.",
+    "quote": "Presentamos un marco multitemporal y semiautomatizado basado en el Índice Normalizado Diferencial del Agua (NDWI) y el Índice Normalizado Diferencial de la Nieve (NDSI) usando imágenes Landsat TM 5 y OLI 8 en el periodo 1991-2014."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar el análisis de amenazas con datos recogidos en el lugar y otros criterios aplicados a otras cordilleras glaciares.",
+      "quote": "La metodología presentada facilita un análisis efectivo y extenso de amenaza que debería ser corroborado también con data in situ y criterios adicionales aplicados a otras cordilleras glaciares."
+    },
+    {
+      "text": "Desarrollar análisis detallados y continuos de amenazas y riesgos, y vigilar las lagunas glaciares.",
+      "quote": "Futuros estudios deberían enfocarse en un mayor desarrollo de un análisis detallado, continuo y estandarizado de amenaza y riesgo, y monitoreo de lagunas glaciares."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

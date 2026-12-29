@@ -45,9 +45,17 @@
       ],
       "place": "Pucallpa y Piura",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones provienen de un solo modelo y tienen baja resolución espacial, por lo que pueden diferir a escalas pequeñas. La verificación usó pocas estaciones y periodos de observación limitados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura de siete estaciones del Perú entre 1979 y 2000 con cálculos climáticos y ajustaron las proyecciones futuras.",
+    "quote": "Atendiendo a estos comentarios, se verificó el trabajo del modelo para el clima presente y las desviaciones resultantes fueron tomadas en cuenta para ajustar las simulaciones hacia el futuro, de forma tal, que los resultados obtenidos filtren los errores detectados durante la verificación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

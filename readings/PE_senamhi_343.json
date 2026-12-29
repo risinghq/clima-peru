@@ -45,7 +45,8 @@
       ],
       "place": "costa sur y sierra peruana",
       "period": "1975–1990",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el litoral peruano llega menos sol que en las partes altas durante la mayoría de los meses, pero en verano ocurre lo contrario.",
@@ -71,9 +72,17 @@
       ],
       "place": "litoral de la costa sur",
       "period": "2001–2002",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El atlas no demuestra cuánto costaría ni cuánta electricidad produciría una instalación concreta. Las diferencias del litoral sur se observaron con datos de 2001 y 2002 en tres transectos, no en toda la costa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con datos de estaciones y métodos que estiman la energía solar mapas del Perú para los años 1975 a 1990.",
+    "quote": "El Atlas entá comprendido por mapas promedio de energía solar incidente diaria a nivel mensual y anual para el período 1 975-1 990, los cuales se han obtenido utilizando las técnicas más refinadas de estimación e interpolación fundamentados en procesos físicos, desarrollados con el Centro Internacional de la Papa (CIP)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

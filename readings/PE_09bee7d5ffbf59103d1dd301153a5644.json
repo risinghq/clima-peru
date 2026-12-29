@@ -57,7 +57,10 @@
       ],
       "place": null,
       "period": "2013–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "El combustible usado por unidad de producción aumentó 14% en seis mineras del Perú entre 2013 y 2014.",
@@ -75,7 +78,10 @@
       ],
       "place": null,
       "period": "2013–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Las emisiones de gases que calientan el planeta aumentaron entre 2013 y 2014 en una muestra de seis mineras del Perú.",
@@ -90,9 +96,19 @@
       ],
       "place": null,
       "period": "2013–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio revisa solo seis empresas mineras y no permite afirmar que los resultados representen a toda la minería peruana. Además, compara únicamente los años 2013 y 2014.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la gestión de seis empresas mineras del Perú con sus reportes de sostenibilidad de 2013 y 2014.",
+    "quote": "El instrumento de investigación tomó como base la Guía de Ecoeficiencia para Empresas del Ministerio del Ambiente y la Guía para la Implementación de Producción Más Limpia del Instituto Nacional de Defensa para la Competencia y de la Protección de la Propiedad Intelectual que fue adaptado al sector minero de acuerdo a los Reportes de Sostenibilidad publicados por las empresas mineras durante el periodo 2013 y 2014."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

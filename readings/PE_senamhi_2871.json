@@ -45,7 +45,8 @@
       ],
       "place": "centro poblado de Mirave",
       "period": "febrero de 2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante un Niño costero moderado en 2016, las lluvias escasearon en gran parte de los Andes del Perú.",
@@ -71,7 +72,8 @@
       ],
       "place": "Tumbes y región Andina",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En 1983 y 1998, lluvias extremas en la costa norte y central del Perú coincidieron con escasez de lluvias en la sierra sur.",
@@ -96,9 +98,22 @@
       ],
       "place": "costa norte y central; sierra central y sur",
       "period": "1983 y 1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que cada evento de El Niño tiene patrones e intensidades propios, por lo que estos antecedentes no permiten predecir exactamente las lluvias de un evento futuro. El informe tampoco determina los daños concretos por sector o localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias registradas en el Perú durante los veranos de 1983, 1992, 1998, 2016, 2017 y 2019, cuando hubo fenómenos de El Niño.",
+    "quote": "La Figura N°01, muestra las anomalías porcentuales de precipitación a nivel nacional que se tuvieron durante el verano (temporada más lluviosa del año) con condiciones de El Niño Costero débil, moderado, fuerte y extraordinario, respectivamente."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer la vigilancia del agua y el clima para entregar información oportuna y continua que apoye la prevención y respuesta ante El Niño.",
+      "quote": "Para las acciones sectoriales, es primordial generar información hidroclimática oportuna y de calidad, recomendándose fortalecer las actividades asociadas a la vigilancia hidroclimática que aseguren la entrega oportuna y sin discontinuidad de la información, así como la provisión de servicios integrados de tiempo, agua y clima en apoyo a las acciones de prevención y respuesta ante los escenarios de peligro que impone El Niño y su diversidad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

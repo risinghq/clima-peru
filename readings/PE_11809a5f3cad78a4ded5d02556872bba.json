@@ -59,9 +59,22 @@
       ],
       "place": "Lima",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio propone un plan, pero no demuestra que se haya aplicado ni que las emisiones hayan disminuido. El aumento de 50% es una estimación, no un resultado medido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el comportamiento de los trabajadores de Rimac para identificar qué dificulta cambiar su medio de transporte.",
+    "quote": "Para ello se realizó un análisis, mediante una técnica de diseño de comportamientos, y se encontró que el principal problema radica en la alta percepción de inseguridad que existe hacia el uso de dichos medios de transporte, especialmente por la carencia de vías seguras o la mala condición en la que se encuentran."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar en Rimac el plan de 10 iniciativas para aumentar la percepción de seguridad al usar transporte sostenible.",
+      "quote": "En base a este diagnóstico, se propone un plan con 10 iniciativas enfocadas en aumentar la percepción de seguridad hacia el uso de medios de transporte sostenible."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

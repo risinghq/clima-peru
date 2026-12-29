@@ -42,9 +42,24 @@
       ],
       "place": "Bahía Ferrol",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La tesis no precisa cuánta electricidad podría producirse. Tampoco demuestra que el resultado se repita en todo el litoral peruano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las corrientes marinas y de marea en la bahía Ferrol con mediciones y datos de instituciones peruanas.",
+    "quote": "Los datos, muestras y lecturas tomadas para el monitoreo de la corriente marina mediante equipos electrónicos como el correntómetro, equipos de batimetría, GPS entre otros son provenientes de IMARPE e HIDRONAV, Instituciones de Investigación y Control del Mar Peruano."
+  },
+  "recommendations": [
+    {
+      "text": "Diversificar las fuentes de energía del Perú y profundizar los estudios sobre la generación de energía en el mar peruano.",
+      "quote": "Finalmente, se recomienda diversificar la matriz energética en el Perú, y con base en la investigación presentada en esta tesis para la generación mediante corrientes marinas, profundizar estudios para la generación de energía en el mar peruano en los cuatro campos: energía de corriente marina, energía de las mareas, energía de las olas, gradiente de salinidad y la energía de gradiente térmica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

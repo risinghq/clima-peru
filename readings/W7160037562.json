@@ -47,7 +47,8 @@
       ],
       "place": "laguna Palcacocha",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre las lagunas estudiadas de la cordillera Blanca, Palcacocha presenta el mayor riesgo por la población que vive aguas abajo.",
@@ -68,9 +69,26 @@
       ],
       "place": "laguna Palcacocha y Huaraz",
       "period": "2019–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La simulación de inundación supone una rotura repentina y representa un caso extremo; una rotura gradual produciría una inundación distinta. Los datos de población podrían subestimar a quienes viven en asentamientos informales de la periferia de Huaraz.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 24 lagunas de la cordillera Blanca con imágenes tomadas entre 2019 y 2023, visitas al terreno y simulaciones de inundaciones.",
+    "quote": "This research assessed glacier lake outburst flood (GLOF) hazard for 24 moraine-dammed lakes in the Cordillera Blanca of Peru using a multi-parameter scoring system that combined remote sensing, field survey, and hydrodynamic modelling data."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar sistemas de alerta temprana en las lagunas con mayor puntuación de peligro de la cordillera Blanca.",
+      "quote": "These findings reinforce the urgent need for operational early warning systems, moraine reinforcement, and controlled lake-level lowering at the highest-scoring sites."
+    },
+    {
+      "text": "Reforzar las presas naturales y bajar de forma controlada el nivel del agua en las lagunas con mayor puntuación de peligro.",
+      "quote": "These findings reinforce the urgent need for operational early warning systems, moraine reinforcement, and controlled lake-level lowering at the highest-scoring sites."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

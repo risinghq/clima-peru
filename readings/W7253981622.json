@@ -82,7 +82,10 @@
       ],
       "place": "llanura baja del río Piura",
       "period": "2017–2026",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Si el río pasa de alerta amarilla a roja, la zona probable inundada en Piura crecería casi un tercio.",
@@ -106,9 +109,22 @@
       ],
       "place": "Sechura y Cristo Nos Valga",
       "period": "hacia los niveles de alerta",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El radar no detecta bien el agua bajo la vegetación, por lo que la exposición agrícola puede estar subestimada. Las proyecciones para las alertas naranja y roja se apoyan en un solo evento extremo, el de 2017.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la probabilidad de inundación en la llanura baja del Piura con observaciones de satélite de 2017 a 2026 y la compararon con datos de otro satélite.",
+    "quote": "This study estimates probabilistic discharge–inundation curves for the lower Piura floodplain from 463 Sentinel-1 acquisitions (2017–2026) and evaluates them out of sample and against SWOT."
+  },
+  "recommendations": [
+    {
+      "text": "Probar cálculos de inundación que incluyan el caudal del mes anterior y el volumen de agua previo en las lagunas del bajo Piura.",
+      "quote": "Much of that state is the discharge of the previous month on the floodplain and the volume of previous months in the terminal lakes, so multivariable curves, with the 30-day discharge and, in lake-dominated units, the antecedent volume, are the natural extension, to be tested under the same registered protocol."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

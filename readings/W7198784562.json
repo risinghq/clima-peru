@@ -81,7 +81,8 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, el abono orgánico ayudó a mejorar la producción de oca en un experimento.",
@@ -98,7 +99,8 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, el tarwi completó su ciclo más rápido con más calor, pero su cosecha de grano no cambió de forma clara.",
@@ -116,9 +118,17 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El experimento comparó tres altitudes durante una campaña de cultivo. El texto no indica si los resultados se mantendrían en otras campañas o lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos cultivos andinos con abonos orgánicos y fertilizantes sintéticos a tres altitudes, y registraron temperatura y lluvia durante una campaña.",
+    "quote": "To test this hypothesis two side-by-side experiments were established with traditional Andean crops (Oxalis tuberosa and Lupinus mutabilis) at three elevations, each with two fertility treatments (organic or synthetic nutrient additions)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

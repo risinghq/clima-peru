@@ -68,7 +68,8 @@
       ],
       "place": "Madre de Dios",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Madre de Dios, la temporada de lluvias también podría ser más seca si las emisiones siguen altas.",
@@ -92,7 +93,8 @@
       ],
       "place": "Madre de Dios",
       "period": "2071–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Madre de Dios podría calentarse tres grados hacia finales de siglo si las emisiones siguen altas.",
@@ -115,9 +117,17 @@
       ],
       "place": "Madre de Dios",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones comparan dos escenarios de emisiones usando una simulación climática global. La simulación del clima actual presentó temperaturas más bajas que las de los datos de referencia entre abril y julio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon simulaciones del clima actual y futuro en Madre de Dios, para los periodos de 1981 a 2010 y de 2071 a 2100.",
+    "quote": "Two 30-year periods of a global climate simulation are dynamically downscaled for the present (1981–2010) and the future (2071–2100)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

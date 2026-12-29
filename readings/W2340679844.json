@@ -43,7 +43,8 @@
       ],
       "place": "Huarmaca",
       "period": "30 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Paita, el nivel del mar mostró una tendencia al alza y fluctuó más durante los eventos de El Niño.",
@@ -68,7 +69,8 @@
       ],
       "place": "Paita",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Bajo Piura, la temperatura podría subir hasta 1,4 °C en 17 años según los escenarios estudiados.",
@@ -90,7 +92,8 @@
       ],
       "place": "Bajo Piura",
       "period": "hacia 2035",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Bajo Piura, las lluvias podrían bajar en primavera y verano, pero subir en otoño e invierno.",
@@ -114,9 +117,17 @@
       ],
       "place": "Bajo Piura",
       "period": "próximos 30 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones de lluvia varían mucho según el lugar y la estación, por lo que no permiten afirmar que aumentará o disminuirá en toda la cuenca. Son escenarios posibles, no pronósticos exactos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos escenarios de emisiones y proyectaron el clima de la cuenca del río Piura hasta 2035.",
+    "quote": "En él, se describen los métodos empleados, explicándose el por qué de la elección de dos escenarios extremos de emisiones: A2 y B2 y los plazos de tiempo para los cuales se realizaron las evaluaciones de las condiciones del clima futuro."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

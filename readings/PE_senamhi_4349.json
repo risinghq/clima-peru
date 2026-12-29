@@ -39,7 +39,10 @@
       ],
       "place": "departamento de Moquegua",
       "period": "1987-1988",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Carumas, las heladas afectaron 15 hectáreas de papa; la mitad estaba en floración y sufrió pérdidas parciales.",
@@ -62,9 +65,17 @@
       ],
       "place": "anexo Cambrune, distrito de Carumas",
       "period": "febrero de 1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe usa un número mínimo de estaciones y reportes de zonas concretas. No permite asumir que los mismos daños ocurrieron igual en todo Moquegua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de producción y superficie cosechada de varios meses de 1987 y 1988 en Moquegua.",
+    "quote": "Incluye cuadros comparativos de producción y superficie cosechada correspondientes a los meses de junio, julio, agosto, septiembre, octubre y diciembre de 1987, así como enero, febrero, marzo, abril, junio, julio, agosto y noviembre de 1988."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

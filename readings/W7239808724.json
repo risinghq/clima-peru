@@ -88,7 +88,8 @@
       ],
       "place": "cuenca del río Chinchipe",
       "period": "1970–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca peruana del Chinchipe, el hábitat favorable para Manilkara bidentata podría reducirse hasta 37,1 % por cambios en el clima.",
@@ -112,9 +113,26 @@
       ],
       "place": "cuenca del río Chinchipe",
       "period": "2021–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no incluyó la tala, el cambio futuro del uso del suelo, la dispersión de semillas ni las relaciones con otras especies. Las proyecciones futuras no fueron validadas con observaciones y algunos cambios se calcularon fuera del rango climático medido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las zonas favorables para el árbol en la cuenca del Chinchipe, usando 95 registros y 10 datos del clima, el relieve y el suelo.",
+    "quote": "The final model was fitted with the 95 presence records and 20,095 background points (up to 20,000 random background points plus the presence cells), using the 10 selected variables, the logistic output format, and the default settings of the software (default regularization multiplier and a maximum of 500 iterations)."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar en campo las zonas del Chinchipe que seguirían siendo favorables para el árbol y vigilar sus poblaciones.",
+      "quote": "For management, the areas that remain suitable under all SSPs are the obvious starting point for field validation, population monitoring, and assessment of forest condition and human pressure."
+    },
+    {
+      "text": "Usar registros de toda la zona donde vive el árbol para comprobar si las pérdidas previstas responden a sus límites para soportar el clima.",
+      "quote": "Fitting such a model for M. bidentata with herbarium and occurrence records from its whole range is the most direct test of whether the projected losses reflect a physiological limit or an incomplete description of the niche."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

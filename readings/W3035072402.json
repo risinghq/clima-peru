@@ -43,9 +43,24 @@
       ],
       "place": "CIEFOR Puerto Almendra, Iquitos",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a cinco plantaciones de marupa en CIEFOR y no permite afirmar que esa edad sea la mejor para todos los bosques de la Amazonía. El valor económico depende del precio usado en el estudio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Contaron y midieron todos los árboles de cinco plantaciones de marupa de distintas edades en Puerto Almendras, Iquitos, y calcularon el dióxido de carbono retenido y su valor económico.",
+    "quote": "Se realizó el inventario al 100%, se midió el diámetro y altura de los árboles; para el cálculo del C02 se aplicó el modelo matemático propuesto por lntergovernmental Panel on Climate Change, relacionando el peso de las emisiones con el peso atomico del Carbono y el valor determinado por el precio actual de 4,41 Euros la tonelada de C02 secuestrado, siendo en Nuevos Soles 16,54 moneda nacional."
+  },
+  "recommendations": [
+    {
+      "text": "Usar los inventarios forestales de concesiones de Loreto para valorar económicamente el dióxido de carbono retenido por los bosques amazónicos.",
+      "quote": "Se recomienda tener en cuenta los estudios de inventarios forestales realizados en diferentes concesiones de la región Loreto para efectos de valorizar económicamente el secuestro de C02 por parte de los bosques de la Amazonía Peruana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

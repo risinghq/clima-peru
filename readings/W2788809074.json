@@ -40,7 +40,8 @@
       ],
       "place": "departamento de Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La parte occidental de Puno es la zona más fría del departamento y puede sufrir frío extremo.",
@@ -61,9 +62,17 @@
       ],
       "place": "occidente de Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica los años ni la cantidad de observaciones analizadas. La relación entre las temperaturas del Pacífico y las de Puno para todo el año no fue estadísticamente significativa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas mínimas del aire en Puno con la temperatura de la superficie del mar en la región Niño 3.4.",
+    "quote": "Adicionalmente, se utilizó el análisis de correlaciones entre los datos en formato grilla de la temperatura mínima de Puno y la TSM de la región Niño 3.4."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

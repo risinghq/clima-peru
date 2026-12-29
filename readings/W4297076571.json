@@ -46,7 +46,10 @@
       ],
       "place": "ciudad de Acora",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En las aulas de Acora, el piso de madera podría ayudar a mantener el calor en los días fríos.",
@@ -69,7 +72,10 @@
       ],
       "place": "ciudad de Acora",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el centro educativo de Acora, un techo con fibra de vidrio podría ayudar a conservar el calor en las aulas.",
@@ -92,9 +98,19 @@
       ],
       "place": "ciudad de Acora",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El trabajo calcula el comportamiento térmico de materiales propuestos, pero no demuestra el confort dentro de un edificio construido. Tampoco permite afirmar que estas soluciones funcionen igual en otras ciudades o climas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon a mano el paso del calor por los materiales propuestos para pisos, muros, techos, ventanas y puertas del centro educativo de Acora.",
+    "quote": "Descripción de métodos del trabajo realizado, Para realizar el presente trabajado denominado “Transmitancia térmica aplicada al diseño del Centro de Educación Básica Cuna-Jardín en la Ciudad de Acora” se realizó los cálculos manuales con fórmulas establecidas que pertenecen a las características higrotérmicas de los materiales y el cálculo para la determinación de la transmitancia térmica."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

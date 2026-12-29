@@ -70,7 +70,8 @@
       ],
       "place": "valle de Ica",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas dominadas por grandes fundos del valle de Ica, el agua gastada en producir podría tardar entre cuatro y seis años en reponerse.",
@@ -95,9 +96,22 @@
       ],
       "place": "valle de Ica",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis supone que se mantienen las condiciones climáticas y los cultivos actuales. No permite saber cómo cambiaría la disponibilidad de agua con otro clima o con cambios en la agricultura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales y calcularon el uso del agua de riego por tipo de finca en ocho zonas del valle de Ica.",
+    "quote": "The blue water footprint (WFblue) for croplands was calculated distinguishing between surface and groundwater abstractions for eight disaggregated geographical zones within the Ica Valley."
+  },
+  "recommendations": [
+    {
+      "text": "Gestionar mejor el agua y promover su uso sostenible en el valle de Ica.",
+      "quote": "There is thus an urgent need to manage water resources more effectively and promote more sustainable use of water to protect both traditional and agro-export agricultural practices as well as allocations for urban water supply and the environment."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

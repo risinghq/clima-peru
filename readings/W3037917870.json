@@ -49,7 +49,8 @@
       ],
       "place": "campos de espárrago del norte del Perú",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En un campo de espárragos de la costa norte del Perú, las campañas iniciadas en enero acumulan unos 600 grados más de calor que las iniciadas en julio.",
@@ -70,9 +71,17 @@
       ],
       "place": "campos de espárrago del norte del Perú",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a campos de espárrago de una zona costera y no permiten generalizar a otros cultivos o regiones. El cálculo puede perder precisión si ocurren enfermedades, plagas, eventos extremos o cambios en el manejo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes de radar, temperaturas y conteos de tallos en campos de espárragos del norte del Perú, de enero a agosto de 2019.",
+    "quote": "We used the freely available dual-polarisation GRD data provided by the Sentinel-1 satellite, temperature from a ground station and ground truth from January to August of 2019 to perform the analysis."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

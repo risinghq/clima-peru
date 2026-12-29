@@ -44,7 +44,8 @@
       ],
       "place": "Chongos Alto",
       "period": "1985–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chuquibambilla, la estación de crecimiento de los pajonales empieza casi dos días antes cada año.",
@@ -67,7 +68,8 @@
       ],
       "place": "Chuquibambilla",
       "period": "1985–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Macusani, las heladas se intensificaron más que en los otros pajonales estudiados.",
@@ -90,7 +92,8 @@
       ],
       "place": "Macusani",
       "period": "1984–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con las mayores emisiones, Chongos Alto y Macusani podrían perder gran parte de sus ciclos de congelación y descongelación.",
@@ -112,9 +115,34 @@
       ],
       "place": "Chongos Alto y Macusani",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio cubre solo cuatro localidades, por lo que no representa todos los pajonales del Perú. Los datos satelitales y las proyecciones climáticas pueden no detectar cambios súbitos y contienen incertidumbre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de cuatro localidades entre 1985 y 2023 y calcularon cambios en la congelación con proyecciones climáticas.",
+    "quote": "Se utilizó información satelital de los sensores Landsat 5, 7 y 8, procesada con la herramienta DATimeS para identificar parámetros fenológicos (inicio, fin y duración de la estación de crecimiento), y se aplicó la prueba de Mann-Kendall y la pendiente de Sen para analizar tendencias."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas de adaptación y restauración en Chongos Alto y Macusani.",
+      "quote": "La situación de Chongos Alto y Macusani, con una reducción considerable de los ciclos, subraya la necesidad urgente de implementar medidas de adaptación y restauración para evitar el colapso de los servicios ecosistémicos esenciales."
+    },
+    {
+      "text": "Diseñar estrategias de conservación para los pajonales según las condiciones de cada zona.",
+      "quote": "Frente a ello, se recomienda diseñar estrategias de gestión adaptativa y conservación diferenciadas, considerando las particularidades ecológicas de cada zona."
+    },
+    {
+      "text": "Vigilar continuamente los cambios en los ciclos de crecimiento de los pajonales.",
+      "quote": "Por tanto, es necesario monitorear continuamente estos procesos, dado que su aceleración podría superar la capacidad de adaptación natural de los ecosistemas."
+    },
+    {
+      "text": "Investigar cómo influyen el suelo y las actividades humanas en el crecimiento de los pajonales, en más localidades.",
+      "quote": "También será valioso ampliar el número de localidades estudiadas a fin de capturar una mayor heterogeneidad ambiental y evaluar con mayor profundidad la influencia de variables edáficas y antrópicas en la dinámica fenológica de estos ecosistemas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -400,9 +400,22 @@
       ],
       "place": "región Piura",
       "period": "1998–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación no demuestra que la inundación de 2017 fuera menos intensa ni identifica una causa específica. Los autores advierten que los indicadores de cambio tienen incertidumbre y deben interpretarse con cautela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron datos e informes sobre pares de inundaciones y sequías en 42 zonas del mundo, incluida Piura.",
+    "quote": "Here we present a benchmark dataset containing socio-hydrological data of paired events, i.e. two floods or two droughts that occurred in the same area."
+  },
+  "recommendations": [
+    {
+      "text": "Recopilar más datos sobre las inundaciones, las sequías y otros fenómenos relacionados con el agua.",
+      "quote": "Additionally, we want to encourage more collection of socio-hydrological data of floods and droughts but also of other water-related phenomena."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

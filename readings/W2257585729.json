@@ -78,7 +78,8 @@
       ],
       "place": "municipios de Lima",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Funcionarios de un municipio de Lima estimaron que siete de cada diez áreas verdes se riegan con agua potable.",
@@ -101,7 +102,8 @@
       ],
       "place": "un municipio de Lima",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En municipios de Lima, los deslizamientos recientes se asociaron con más atención y urgencia frente al cambio climático.",
@@ -121,9 +123,22 @@
       ],
       "place": "municipios de Lima",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las respuestas reflejan lo que pensaban los funcionarios en un solo momento y no muestran si esa preocupación se mantuvo. El estudio tampoco puede atribuir la mayor conciencia al nivel socioeconómico o a la educación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Conversaron durante una hora con funcionarios de cinco municipios del este de Lima, entre 2014 y 2015.",
+    "quote": "In each of the five municipalities (hereafter referred to as M1 through M5), hour-long focus groups were held with municipal officials representing various departments of the municipality."
+  },
+  "recommendations": [
+    {
+      "text": "Adoptar más medidas de adaptación y de reducción de gases que calientan el planeta desde todos los niveles de gobierno.",
+      "quote": "To respond to these threats, it is necessary for the government, at every level, to adopt more mitigation and adaptation strategies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

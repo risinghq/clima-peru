@@ -47,7 +47,8 @@
       ],
       "place": "EEA-Donoso, Huaral",
       "period": "1984–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Donoso, el rendimiento del maíz INIA 611 no cambiaría significativamente hasta fines de siglo en los escenarios analizados.",
@@ -67,7 +68,10 @@
       ],
       "place": "EEA-Donoso, Huaral",
       "period": "2010–2099",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Un modelo estimó pocos cambios en el maíz Dekalb 7088 en La Molina; en Donoso bajó con El Niño y subió con La Niña.",
@@ -87,9 +91,26 @@
       ],
       "place": "EEA-La Molina y EEA-Donoso",
       "period": "1930–2016 y 1984–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se obtuvieron en dos estaciones experimentales y con híbridos específicos, por lo que no representan a todos los cultivos de la costa. Las proyecciones dependen de los modelos climáticos y escenarios de emisiones analizados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los rendimientos de maíces en Donoso usando tres proyecciones del clima, dos escenarios de emisiones y tres periodos futuros.",
+    "quote": "Tabla 26Proyecciones futuras de los rendimientos de maíz amarillo duro INIA 611 en la EEA-Donoso, para tres periodos futuros (2010-2039, 2040-2069 y 2070-2099) con el uso de tres modelos de circulación global y en dos escenarios de emisiones de gases de efecto invernadero medio (RCP 4,5) y alto (RCP 8,5)."
+  },
+  "recommendations": [
+    {
+      "text": "Repetir la investigación con los mismos maíces en otras regiones del país con mayor variabilidad climática.",
+      "quote": "Replicar estos trabajos de investigación (usando los mismos híbridos) en otras regiones del país con mayor variabilidad climática reajustando los actuales coeficientes genéticos a fin de obtener pronósticos confiables."
+    },
+    {
+      "text": "Involucrar a más instituciones públicas y privadas en investigaciones sobre el impacto del cambio climático en cultivos alimentarios.",
+      "quote": "Es importante comprometer a más instituciones (públicas y/o privadas) interesados en los temas de modelamientos e impactos del cambio climático en los cultivos, principalmente los catalogados para la seguridad alimentaria."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -46,9 +46,19 @@
       ],
       "place": "sector retail peruano",
       "period": "2020–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Por su enfoque descriptivo y basado en reportes y literatura, no permite afirmar que la gestión de inventarios causó por sí sola la reducción de emisiones. Tampoco permite generalizar el resultado a todos los sectores económicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron reportes corporativos, normas y publicaciones científicas sobre el comercio minorista peruano entre 2020 y 2025.",
+    "quote": "Using a mixed, applied, and descriptive-analytical approach based on corporate reports, regulations, and scientific literature, the findings reveal a 44 % decrease in obsolescence losses, an increase in inventory turnover from 6.5 to 8.3 cycles per year, and a 9.2 % reduction in greenhouse gas emissions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,9 +41,19 @@
       ],
       "place": "Cusco y Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de simulaciones; el texto no informa de mediciones en aulas construidas. Tampoco precisa cuánto mejoró el confort.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el comportamiento energético y el confort térmico de aulas prefabricadas bajo condiciones climáticas de Cusco y Puno.",
+    "quote": "El presente estudio analiza el comportamiento energético y las condiciones de confort térmico de los módulos prefabricados del PRONIED mediante simulación energética dinámica, utilizando el software DesignBuilder."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

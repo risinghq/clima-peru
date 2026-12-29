@@ -43,7 +43,8 @@
       ],
       "place": "ciudad de Puerto Maldonado",
       "period": "1970–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La lluvia anual no aumentó ni disminuyó de forma clara en Puerto Maldonado entre 1970 y 2017.",
@@ -63,9 +64,30 @@
       ],
       "place": "ciudad de Puerto Maldonado",
       "period": "1970–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio se concentra en Puerto Maldonado y usa una estación meteorológica, por lo que no permite generalizar sus resultados a todo Madre de Dios. Las asociaciones con la deforestación no prueban una relación de causa y efecto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperatura y lluvia de Puerto Maldonado de 1970 a 2017 y datos calculados de 1981 a 2015.",
+    "quote": "Se utilizaron series de temperatura media (Tmean), temperatura máxima (Tmax), temperatura mínima (Tmin) y precipitación (1970-2017) de la estación meteorológica Puerto Maldonado y base de datos climatológicos modelados (1981-2015) de PISCO del Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI)."
+  },
+  "recommendations": [
+    {
+      "text": "Crear una oficina del servicio meteorológico en Puerto Maldonado para facilitar el acceso a la información.",
+      "quote": "Se recomienda la creación de una Oficina Descentralizada del SENAMHI en la ciudad de Puerto Maldonado, de modo que pueda facilitar con el requerimiento de la información meteorológica y entre otros temas que son de importancia."
+    },
+    {
+      "text": "Investigar en Madre de Dios las posibles causas de los cambios de temperatura y las variaciones de la lluvia.",
+      "quote": "Finalmente se requieren de estudios para tener claro los conocimientos sobre las causas de los cambios de la temperatura, es decir si estos podrían estar influenciados con las actividades antropogénicas en la región de Madre de Dios (escala regional y local), así como de la variabilidad de la precipitación."
+    },
+    {
+      "text": "Investigar los cambios de temperatura, lluvia, deforestación, urbanización y uso del suelo.",
+      "quote": "Se recomienda realizar estudios de tendencias en la temperatura y precipitación, deforestación, proceso de urbanización y el cambio de uso de suelo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -71,7 +71,10 @@
       ],
       "place": "Ucayali",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Ucayali, mejorar la fertilización de la palma aceitera ofrece una oportunidad para reducir emisiones.",
@@ -90,9 +93,24 @@
       ],
       "place": "Ucayali",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La información disponible no permite identificar con exactitud las plantaciones establecidas en áreas de bosque primario recientemente deforestadas. El análisis identifica oportunidades de reducción de emisiones, pero el texto disponible no demuestra cuánto se ha reducido en la práctica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las emisiones de los sistemas de producción de palma aceitera en Ucayali y compararon el desempeño de la cadena con otras regiones.",
+    "quote": "Siguiendo la estructura de la cadena, se realiza un análisis de las emisiones de gases de efecto invernadero (GEI) de los sistemas productivos, los costos de producción y márgenes, un benchmark de la cadena, comparando su desempeño con otras a nivel regional y global, y presenta casos de estudio donde se han integrado componentes ambientales y económicos de manera rentable, lo que les permite ser emulados y escalados a nivel local, nacional e internacional."
+  },
+  "recommendations": [
+    {
+      "text": "Identificar los cambios de uso del suelo en Ucayali y plantear acciones según la situación de cada familia palmicultora.",
+      "quote": "Aunque la información actual disponible no permite identificar con exactitud dichas áreas, cualquier esfuerzo de reducir emisiones en la cadena necesita esclarecer el estado de cambios de uso de suelo y plantear acciones diferenciales de acuerdo a la situación de cada familia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

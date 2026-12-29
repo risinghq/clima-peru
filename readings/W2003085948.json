@@ -56,7 +56,8 @@
       ],
       "place": "Piura-Tumbes",
       "period": "1965–2008",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Un modelo que usa la temperatura del mar podría anticipar la lluvia de Piura-Tumbes con varios meses de ventaja.",
@@ -78,9 +79,24 @@
       ],
       "place": "Piura-Tumbes",
       "period": "1965–2008",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las relaciones encontradas no prueban por sí solas cómo las temperaturas del mar producen la lluvia. Los autores señalan que el mecanismo físico y el desempeño regional deben estudiarse con modelos atmosféricos y climáticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia mensual de cinco estaciones de Piura-Tumbes con la temperatura del mar entre 1965 y 2008.",
+    "quote": "This study assesses the relationship between global sea surface temperature (SST) and a regional index of rainfall (NWPR) in Piura-Tumbes, a coastal region in northwestern Peru, over the period 1965–2008 by means of the Pearson product-moment correlation."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se relacionan la temperatura del mar y la lluvia en el noroeste del Perú usando modelos del clima.",
+      "quote": "Finally, we propose that further research should be con-ducted to study the mechanism involved in the correlations obtained in this study using atmospheric general circulation model (AGCM) and regional climate model (RCM)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

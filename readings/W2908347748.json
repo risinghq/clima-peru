@@ -37,9 +37,28 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no mide cuánto disminuyeron las emisiones en Perú por cumplir esa meta. Tampoco evalúa sus efectos en cada región del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las normas y el cumplimiento de las metas de mezcla de biocombustibles en Colombia, Ecuador y Perú.",
+    "quote": "The legal framework of biofuels analysis considered three Andean countries for its comparison."
+  },
+  "recommendations": [
+    {
+      "text": "Orientar las políticas de los países andinos a asegurar materia prima y establecer pautas de sostenibilidad y tecnología.",
+      "quote": "In order to achieve this, political efforts must be focused on feedstock availability and guidelines related to sustainability and the technology to be applied, in their own context."
+    },
+    {
+      "text": "Investigar el posible uso de los residuos de plátano para producir etanol de segunda generación.",
+      "quote": "Chemical characterization of the lignocellulosic biomass suggested that further studies should be undertaken regarding the potential application of lignocellulosic residues for second generation bioethanol."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

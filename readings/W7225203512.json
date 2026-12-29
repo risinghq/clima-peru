@@ -51,7 +51,8 @@
       ],
       "place": "distrito de Inclán",
       "period": "2017–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Inclán, la mayor humedad y vegetación aparece en zonas bajas, canales de drenaje y parcelas con riego.",
@@ -71,7 +72,8 @@
       ],
       "place": "distrito de Inclán",
       "period": "2017–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Inclán, 2020 tuvo una señal temporal de más vegetación y menos calor, sin una causa única identificada.",
@@ -92,9 +94,26 @@
       ],
       "place": "distrito de Inclán",
       "period": "2020",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no midió la humedad del suelo ni la vegetación directamente en campo, por lo que no confirma cuánta agua había ni el nivel exacto de estrés. Además, en un paisaje agrícola las señales pueden reflejar riego, fechas de siembra y cambios en el área cultivada, no solo el clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y datos climáticos regionales de Inclán, Tacna, entre 2017 y 2024, para analizar la vegetación, la humedad y la temperatura superficial.",
+    "quote": "This studycharacterized the temporal and spatial dynamics of water stress in the district of Inclán (Tacna, Peru) usingmultitemporal Sentinel-2 and Landsat 8/9 imagery for 2017–2024, with TerraClimate variables as regionalhydroclimatic context."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar las mediciones satelitales de Inclán con datos independientes de humedad del suelo o estaciones meteorológicas.",
+      "quote": "Future studies should prioritize cross-validating these remote sensing-derived indices against independent products, such as ERA5-Land soil moisture reanalysis or in situ meteorological stations, to strengthen confidence in the spatial and temporal patterns identified in this work."
+    },
+    {
+      "text": "Confirmar con datos de más años si aumentó la escasez de agua para la vegetación en Inclán entre 2021 y 2024.",
+      "quote": "• The Composite Water Stress Index (IEHV) showed a marked anomaly towards lower stress values in 2020 and a slight trend towards higher stress during the 2021–2024 period, which requires confirmation with longer time series."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

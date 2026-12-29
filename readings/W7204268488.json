@@ -46,7 +46,10 @@
       ],
       "place": null,
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En una ruta hacia la neutralidad de carbono, el sol y el viento podrían generar el 90% de la electricidad peruana a largo plazo.",
@@ -64,9 +67,28 @@
       ],
       "place": null,
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las proyecciones podrían sobreestimar la reducción de emisiones porque no incorporan bien las barreras institucionales, la aceptación social ni la informalidad del transporte. Además, el estudio señala que sus supuestos y la incertidumbre no están suficientemente detallados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron políticas climáticas, compromisos nacionales, estrategias del Gobierno e informes de organismos internacionales sobre la reducción de emisiones en el Perú.",
+    "quote": "The research is based on a comprehensive review of national climate policies, nationally determined contributions (NDCs), government strategies, and institutional reports from international organizations on decarbonization."
+  },
+  "recommendations": [
+    {
+      "text": "Adoptar en el Perú una estrategia conjunta para el uso de la tierra y la energía que reduzca las emisiones.",
+      "quote": "Peru should adopt a comprehensive strategy for land and energy to decarbonize effectively, rather than focusing only on energy."
+    },
+    {
+      "text": "Crear en futuras investigaciones herramientas que integren energía, uso de tierras y factores sociales y de comportamiento.",
+      "quote": "Future studies should focus on creating integrated frameworks that incorporate energy, land-use, behavioral, and social fac-tors, with an emphasis on uncertainty and diverse scenarios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

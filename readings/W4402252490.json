@@ -66,9 +66,19 @@
       ],
       "place": "Soritor, provincia de Moyobamba",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo comparó tres sistemas en Soritor y no siguió los cambios del carbono a lo largo del tiempo. Por eso no permite afirmar cuánto carbono capturan por año ni que uno reduzca más las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las reservas de carbono a partir de la materia vegetal en tres sistemas que combinan árboles y pastos en Soritor.",
+    "quote": "The estimation of C reserves was carried out from biomass with allometric equations."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

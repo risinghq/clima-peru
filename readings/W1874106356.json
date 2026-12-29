@@ -100,7 +100,8 @@
       ],
       "place": "cuenca alta del río Santa",
       "period": "agosto de 2012–julio de 2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En tres estaciones del valle del río Santa, la lluvia tuvo su pico entre las cuatro y las siete de la tarde.",
@@ -123,7 +124,8 @@
       ],
       "place": "valle del río Santa",
       "period": "agosto de 2012–julio de 2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las zonas cubiertas de hielo de la Cordillera Blanca, los datos satelitales pueden confundir el hielo del suelo con lluvia.",
@@ -143,9 +145,22 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2012–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación cubre solo un año hidrológico, de agosto de 2012 a julio de 2013. La red tenía pocos pluviómetros por encima de 3 800 metros, por lo que no fija con certeza la lluvia en las cumbres.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia de estaciones, satélites y un modelo atmosférico en la cuenca alta del río Santa, entre agosto de 2012 y julio de 2013.",
+    "quote": "Unfortunately the CIIADERS network has been in oper-ation since 2012 only, limiting this study to 1 hydrological year (August 2012 to July 2013)."
+  },
+  "recommendations": [
+    {
+      "text": "Usar nuevos métodos para combinar datos de lluvia y aprovechar las ventajas de cada fuente.",
+      "quote": "It is concluded that new methods should be used to merge various rainfall products so as to make the most of their respective strengths."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

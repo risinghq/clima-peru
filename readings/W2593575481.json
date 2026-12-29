@@ -42,7 +42,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, la nieve más cercana a un centro poblado tuvo más metales y hollín.",
@@ -62,9 +63,22 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las muestras proceden de la nieve superficial y no permiten afirmar cuál es la calidad del agua que consumen las comunidades. El estudio no identifica con certeza las fuentes de los contaminantes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron muestras de nieve superficial en glaciares de siete montañas de la Cordillera Blanca, en Perú, entre junio y agosto de 2015.",
+    "quote": "A snow sampling campaign was conducted on the glaciers of seven mountains in the Cordillera Blanca mountain range in Peru during June-August, 2015 to determine concentrations of inorganic contaminants and black carbon in the upper layer of snow on high altitude glaciers (>5000 m.a.s.l.)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el origen y la distribución de las partículas presentes en los glaciares tropicales de la zona.",
+      "quote": "The sources of contaminants in the area appears to be complicated, and further studies would provide more insight into the source and spatial distribution of particulate matter on these tropical glaciers."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

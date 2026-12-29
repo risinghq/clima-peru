@@ -41,7 +41,8 @@
       ],
       "place": "Sierra peruana",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La costa norte podría recibir más lluvia al año, mientras gran parte del Perú tendría entre 15 % y 30 % menos.",
@@ -68,7 +69,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Para 2050, zonas altoandinas de la Sierra central y sur y parte de la costa norte tendrían peligros climáticos muy altos.",
@@ -98,9 +100,22 @@
       ],
       "place": "Sierra central y sur y costa norte",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden únicamente a un escenario de altas emisiones y baja mitigación, no a un pronóstico inevitable. Los porcentajes de lluvia en la costa pueden ser grandes aunque representen pocos milímetros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon proyecciones de temperatura y lluvia en el Perú para 2036–2065 con datos de 1981–2010, suponiendo emisiones altas.",
+    "quote": "Dichos mapas se centran en el año 2050, usando como referencia el promedio del periodo 2036-2065 comparado con el periodo de referencia 1981-2010."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer las estrategias para afrontar el cambio climático y reducir emisiones en los territorios más sensibles del Perú.",
+      "quote": "Estos hallazgos subrayan la urgente necesidad de fortalecer las estrategias de adaptación y mitigación frente al cambio climático, en especial en territorios altamente sensibles, a fin de reducir sus impactos sobre los ecosistemas, los medios de vida y la seguridad de la población."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

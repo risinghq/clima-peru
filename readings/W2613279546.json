@@ -41,9 +41,19 @@
       ],
       "place": "Chivay",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las entrevistas muestran una relación entre opiniones, pero no permiten afirmar que la preocupación por el cambio climático cause el apoyo a la nueva gestión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron datos en un trabajo de campo y entrevistaron a usuarios y proveedores de agua potable en Chivay.",
+    "quote": "Based on data collected during a field study this thesis explores the allocation of Chivay’s potable water and the users’ perception of the quality, the distribution service, and the equity of the potable water scheme."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

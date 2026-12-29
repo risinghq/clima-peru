@@ -73,7 +73,8 @@
       ],
       "place": "aguas del sur del Perú",
       "period": "2005–septiembre de 2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el sur del Perú, la captura diaria de tiburón mako fue mayor cuando el mar estaba a unos veinte grados.",
@@ -98,9 +99,22 @@
       ],
       "place": "aguas del sur del Perú",
       "period": "2005–septiembre de 2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El periodo estudiado no incluyó fenómenos fuertes de El Niño, por lo que no permite saber cómo responderían los tiburones en esas condiciones. Además, faltaron datos completos sobre anzuelos, lances y capturas nulas, lo que puede sesgar las capturas por día.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las capturas por día de tiburón azul y mako con las condiciones del mar en el sur del Perú, entre 2005 y septiembre de 2014.",
+    "quote": "To that end, we modeled P. glauca and I. oxy - rinchus catch rates using a 10 yr data set from the small-scale longline fisheries in southern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar, con datos independientes de la pesca, los movimientos y la abundancia de los tiburones según la temporada.",
+      "quote": "Therefore, fishery-independent research is nee ded to examine seasonal migration and abundance patterns."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

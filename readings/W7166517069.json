@@ -40,7 +40,8 @@
       ],
       "place": null,
       "period": "2005–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La Amazonía perdió 1,9 millones de hectáreas de bosque entre 2005 y 2022, con más emisiones y menos servicios naturales.",
@@ -61,7 +62,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2005–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La sierra sur y la sierra central están entre las zonas más vulnerables al clima por su pobreza, dependencia agrícola y menor acceso a agua segura.",
@@ -83,7 +87,8 @@
       ],
       "place": "sierra sur",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En proyectos piloto de Cusco, Áncash y San Martín, restaurar ecosistemas con participación local mejoró el acceso al agua y redujo el riesgo de erosión.",
@@ -106,9 +111,36 @@
       ],
       "place": "Cusco, Áncash y San Martín",
       "period": "2019–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El diseño descriptivo no prueba que el cambio climático haya causado cada impacto ni que las soluciones funcionen igual en todo el país. Parte de los datos de 2020–2023 fue estimada y no se midió la eficacia de las soluciones a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos oficiales de temperatura y lluvias y revisaron información sobre ecosistemas y vulnerabilidad social en el Perú entre 2005 y 2023.",
+    "quote": "A mixed-methods approach was applied, combining statistical analysis of temperature and precipitation trends based on official data from SENAMHI and INEI, with a qualitative assessment of ecosystem dynamics and social vulnerability."
+  },
+  "recommendations": [
+    {
+      "text": "Adecuar las estrategias de adaptación al clima a las condiciones de cada zona del Perú.",
+      "quote": "The heterogeneity of climate impacts on the coast, in the highlands, and in the Amazon suggests that adaptation strategies must be spatially differentiated and context-specific."
+    },
+    {
+      "text": "Vincular las iniciativas locales de adaptación con las políticas nacionales del Perú.",
+      "quote": "Therefore, the results underscore the need to promote adaptive governance frameworks that link local initiatives with national adaptation policies."
+    },
+    {
+      "text": "Ampliar las medidas de restauración y adaptación comunitaria en el Perú con políticas, financiamiento y seguimiento.",
+      "quote": "However, scaling up these measures requires coherent public policies, sustainable financing mechanisms, and robust monitoring systems to ensure long-term effectiveness."
+    },
+    {
+      "text": "Investigar cómo medir la capacidad de recuperación y evaluar las medidas de adaptación ante distintos escenarios climáticos en el Perú.",
+      "quote": "Future research should focus on developing quantitative indicators of resilience and spatial models to evaluate the effectiveness of NbS and CBA under different climate scenar-ios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

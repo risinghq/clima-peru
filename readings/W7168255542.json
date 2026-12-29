@@ -80,7 +80,8 @@
       ],
       "place": "reservorio Pañe",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Arequipa, más lluvia concentrada en la época húmeda no aseguraría agua en Pañe durante la época seca si aumenta la demanda.",
@@ -100,7 +101,8 @@
       ],
       "place": "reservorio Pañe",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, el reservorio Pañe, en Arequipa, podría calentarse y perder más agua por evaporación, con riesgo para su calidad.",
@@ -123,9 +125,34 @@
       ],
       "place": "reservorio Pañe",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de los escenarios climáticos y de las trayectorias de demanda; no indican cuál futuro ocurrirá. El texto tampoco cuantifica cuánto empeoraría la calidad del agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el balance de agua del reservorio Pañe, en Arequipa, usando datos de lluvia y temperatura y proyecciones hasta 2100.",
+    "quote": "A reservoir-scale water-balance model was calibrated using a genetic algorithm with CHIRPS precipitation and ERA5-Land temperature data, achieving satisfactory performance in calibration (NSE = 0.886; R2 = 0.907) and validation (NSE = 0.888; R2 = 0.891)."
+  },
+  "recommendations": [
+    {
+      "text": "Controlar la demanda de agua en el sistema Pañe.",
+      "quote": "Overall, future vulnerability in the Pañe system reflects the imbalance between increasing withdrawals and the reservoir’s capacity to regulate highly seasonal high-Andean inflows, highlighting the need for demand control, loss reduction, bofedal protection and complementary wet-season storage."
+    },
+    {
+      "text": "Reducir las pérdidas de agua en el sistema Pañe.",
+      "quote": "Overall, future vulnerability in the Pañe system reflects the imbalance between increasing withdrawals and the reservoir’s capacity to regulate highly seasonal high-Andean inflows, highlighting the need for demand control, loss reduction, bofedal protection and complementary wet-season storage."
+    },
+    {
+      "text": "Proteger los bofedales del sistema Pañe.",
+      "quote": "Overall, future vulnerability in the Pañe system reflects the imbalance between increasing withdrawals and the reservoir’s capacity to regulate highly seasonal high-Andean inflows, highlighting the need for demand control, loss reduction, bofedal protection and complementary wet-season storage."
+    },
+    {
+      "text": "Almacenar más agua durante la época húmeda en el sistema Pañe.",
+      "quote": "Overall, future vulnerability in the Pañe system reflects the imbalance between increasing withdrawals and the reservoir’s capacity to regulate highly seasonal high-Andean inflows, highlighting the need for demand control, loss reduction, bofedal protection and complementary wet-season storage."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

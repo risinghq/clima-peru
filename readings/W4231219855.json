@@ -42,9 +42,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El texto no permite afirmar que el portal haya reducido daños, mejorado decisiones o aumentado la resiliencia. Tampoco presenta cambios concretos del clima en el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Probaron con expertos locales la utilidad de la información climática mostrada en un portal y lo modificaron según sus comentarios.",
+    "quote": "In test sessions, the applicability of the visualized information was tested with local experts and feedback was integrated into the visualization portal."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

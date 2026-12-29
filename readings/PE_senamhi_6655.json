@@ -39,7 +39,8 @@
       ],
       "place": "ciudad de Lima",
       "period": "últimos tres años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima, la radiación ultravioleta aumenta en primavera y verano, aunque las nubes y el tiempo costero pueden cambiar su intensidad.",
@@ -59,9 +60,22 @@
       ],
       "place": "ciudad de Lima",
       "period": "últimos tres años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no separa cuánto de la variación se debe a las nubes y cuánto a las condiciones del litoral. Además, reconoce que falta relacionar la radiación con sus efectos biológicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la intensidad de la radiación ultravioleta en Lima con mediciones de los últimos tres años.",
+    "quote": "Asimismo, el documento incorpora consideraciones teóricas de la radiación solar y muestra los resultados mensuales de los índices IUV calculados en base al monitoreo instrumental de los últimos tres años."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se relacionan la radiación ultravioleta, las condiciones del tiempo y sus efectos biológicos.",
+      "quote": "Para consistenciar el estudio faltaria realizar la interrelacrón entre la parte fisica propiamente dicha de la radiación UV, así como con la parte sinóptica y la parte biológica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

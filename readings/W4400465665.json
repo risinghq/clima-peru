@@ -59,9 +59,28 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El artículo presenta un diseño y simulaciones numéricas, no una prueba de funcionamiento en una comunidad. La eficiencia puede cambiar cuando las condiciones del aire se alejan de las usadas para dimensionar el equipo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon la captación de agua del aire con distintas condiciones climáticas y flujos de aire en Puno durante el año.",
+    "quote": "An analytic model of dehumidification by a heat exchanger was developed in order to quantify influence of parameters as climatic conditions and mass fluxes."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar la energía solar para abastecer el equipo en comunidades alejadas de las ciudades sin red eléctrica.",
+      "quote": "It is important to consider this renewable source specially in communities far from the cities where electricity red is not available."
+    },
+    {
+      "text": "Investigar el potencial de calentar el aire con radiación solar para mejorar la condensación en esas condiciones climáticas.",
+      "quote": "This behaviour simulates the natural condensation and its potential in these specific climatic conditions need to be investigated."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

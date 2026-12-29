@@ -40,9 +40,34 @@
       ],
       "place": "provincias afectadas por inundaciones",
       "period": "10 de marzo–10 de abril de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio mide la asistencia al local de votación, no otras formas de participación política ni la elección de los votantes. La explicación de que las inundaciones afectaron el acceso a las urnas es plausible, pero sus autores dicen que requiere más investigación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la participación electoral por provincia en Perú en 2016 y 2021, con datos de inundaciones y muertes por covid.",
+    "quote": "In order to assess the impact of flooding on levels of electoral participation, I employ a difference-in-differences estimation strategy (Angrist and Pischke, 2009), which uses re-gression analysis to compare turnout in the first round of the 2021 presidential election (contemporaneous with the legislative election) in each province with turnout in same election in 2016, controlling for all factors specific to each province and each election."
+  },
+  "recommendations": [
+    {
+      "text": "Introducir el voto anticipado y las urnas móviles en Perú para facilitar el voto de las personas desplazadas.",
+      "quote": "Given that population displacement is a common phenomenon in the wake of disasters, a logical next step to facilitate voting in this context would be for Peru to introduce early voting, as practiced in Colombia, and mobile ballot boxes, which are used in Ecuador."
+    },
+    {
+      "text": "Permitir que las personas elijan su local de votación más cerca de la fecha de las elecciones en Perú.",
+      "quote": "It would also be useful to devel-op the Elige tu Local de Votación (Choose your Polling Station) system to allow people to select their polling station closer to the time of the election, thereby allowing them to adjust their preferences during or following an extreme weather event that has dam-aged roads, schools (typically used as polling places), housing and other structures."
+    },
+    {
+      "text": "Investigar cómo afectan las inundaciones a la participación electoral en Perú.",
+      "quote": "Future research could usefully examine in greater depth the causal channels at play in the rela-tionship between flooding and turnout."
+    },
+    {
+      "text": "Investigar cómo afectan los desastres naturales a la elección de candidatos en Perú.",
+      "quote": "Going beyond participation to the effect of natural hazards on vote choice in the Peruvi-9 See the relevant pages of the International IDEA special voting arrangements database at https://www.idea. int/data-tools/tools/special-voting-arrangements/ 34 Revista JNE Derecho Electoral, Participación Política y Educación Ciudadana | ISSN: 3119-7299 Vol. 1, N° 1, 2025 pp. 23-37 Floods and electoral participation in Peru an context would be an additional fruitful line of investigation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

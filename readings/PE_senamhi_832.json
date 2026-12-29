@@ -47,7 +47,8 @@
       ],
       "place": "vertiente sur-occidental de los Andes",
       "period": "2000–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Chiquián, Ancash, noviembre de 2016 tuvo 30 días sin lluvia y fue uno de los más secos en tres décadas.",
@@ -72,7 +73,8 @@
       ],
       "place": "estación Chiquián, Ancash",
       "period": "noviembre de 2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño 2015/2016, la sierra centro-occidental del Perú recibió 57 % menos lluvia de la esperada de diciembre a marzo.",
@@ -98,9 +100,17 @@
       ],
       "place": "sierra centro-occidental de los Andes",
       "period": "diciembre de 2015–marzo de 2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe usa estaciones representativas, por lo que no permite describir cada localidad de la vertiente occidental. Sus resultados describen el periodo analizado y no proyectan cómo serán las próximas temporadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de lluvia de estaciones de la vertiente occidental de los Andes peruanos durante los últimos 30 años.",
+    "quote": "Se aplica un análisis simple de las anomalías porcentuales de lluvias en los últimos 30 años, incluyendo sus características más relevantes en estaciones meteorológicas representativas de los sectores nor-occidental (Piura, Lambayeque), centro-occidental (Lima – Ancash) y sur-occidental (Arequipa, Huancavelica, Moquegua y Tacna)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

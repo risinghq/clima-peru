@@ -51,7 +51,8 @@
       ],
       "place": "subcuenca del río Negro",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cabeceras glaciares del río Negro, la pérdida de hielo deja rocas que acidifican el agua y liberan metales de origen natural.",
@@ -73,9 +74,26 @@
       ],
       "place": "cabeceras de la subcuenca del río Negro",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las muestras se tomaron solo durante la época seca y los puntos fueron elegidos por conveniencia, por lo que no describen necesariamente todo el año ni toda la población. Los autores también señalan incertidumbre por las dosis de referencia y por no conocer el consumo diario de agua de la población de Olleros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras de agua de 19 puntos de la subcuenca del río Negro, en Áncash, recogidas en agosto de 2022, y calcularon los riesgos para la salud.",
+    "quote": "Sampling and in situ determination of parameters (pH, dissolved oxygen (DO), elec-trical conductivity (EC), total dissolved solids (TDS), salinity, and temperature) at 19 points located in the Rio Negro sub-basin were carried out during the dry season (August) in 2022."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la capacidad de las rocas para generar aguas ácidas en zonas glaciares y cercanas al hielo.",
+      "quote": "Therefore, it is necessary to carry out geological and mineralogical studies to determine the rock’s capacity to generate ARD in periglacial and glacier environments; the same applies to studies in permafrost."
+    },
+    {
+      "text": "Investigar cómo adaptar y mejorar la evaluación de riesgos para la salud de las poblaciones peruanas.",
+      "quote": "Therefore, further research is needed to adapt and improve the risk assessment methodology for Peruvian populations; also, the risk assessment was individual, as the toxic mechanisms of each studied metal are different [81]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

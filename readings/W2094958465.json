@@ -59,9 +59,17 @@
       ],
       "place": "Paita",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no permite afirmar que la diferencia de presión cause El Niño o La Niña. Tampoco indica cuánto mejoraría una alerta ni en qué años se evaluó.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mes a mes la diferencia de presión atmosférica entre Darwin y Paita con un indicador de la oscilación del sur.",
+    "quote": "The temporal variation of IDP at monthly scale had a good correlation with the Southern Oscillation Index (SOI)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "zona cercana al volcán Ubinas",
       "period": "julio de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La ceniza cubrió pastos y alfalfa en zonas altas de Arequipa, Moquegua, Tacna y el sur de Puno, con riesgo para el ganado.",
@@ -65,9 +66,30 @@
       ],
       "place": "zonas altoandinas de Arequipa, Moquegua, Tacna y sur de Puno",
       "period": "julio de 2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe estima concentraciones y advierte posibles daños, pero no demuestra por sí solo que la población o el ganado hayan enfermado. Sus pronósticos solo describen los días posteriores a la erupción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo se dispersaban las partículas de ceniza y qué concentraciones podían alcanzar en la superficie cerca del volcán Ubinas.",
+    "quote": "Debido a la peligrosidad de las concentraciones de PM10 originadas por la erupción volcánica, el SENAMHI ha realizado un modelamiento de su dispersión y las concentraciones posibles que alcanzaron en la superficie."
+  },
+  "recommendations": [
+    {
+      "text": "Permanecer el menor tiempo posible a la intemperie en las zonas afectadas por la ceniza.",
+      "quote": "Las poblaciones de las zonas afectadas deben tratar de estar el menor tiempo en la intemperie, sellar las puertas de sus casas con la finalidad de que no ingrese las cenizas con trapos húmedos, lavarse las manos constantemente, no permitir con los niños jueguen en las calles."
+    },
+    {
+      "text": "Sellar las puertas de las casas con trapos húmedos en las zonas afectadas para impedir la entrada de ceniza.",
+      "quote": "Las poblaciones de las zonas afectadas deben tratar de estar el menor tiempo en la intemperie, sellar las puertas de sus casas con la finalidad de que no ingrese las cenizas con trapos húmedos, lavarse las manos constantemente, no permitir con los niños jueguen en las calles."
+    },
+    {
+      "text": "Proteger al ganado que está a la intemperie de la ceniza y de una posible lluvia ácida.",
+      "quote": "Asegurar al ganado que se encuentra en la intemperie a fin de evitar que las cenizas volcánicas se acumulen en su lana y como medida preventiva ante una posible lluvia ácida que puedan quemar su piel."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

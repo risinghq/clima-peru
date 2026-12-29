@@ -60,7 +60,8 @@
       ],
       "place": "distritos alrededor de Yurimaguas",
       "period": "2001–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Yurimaguas, la temperatura media mostró una tendencia al alza de más de 1,2 °C entre 1984 y 2023.",
@@ -83,7 +84,8 @@
       ],
       "place": "estación meteorológica San Ramón",
       "period": "1984–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Shanusi, cerca de Yurimaguas, la lluvia anual tendió a bajar ligeramente entre 1984 y 2023; en San Ramón no mostró una tendencia marcada.",
@@ -103,9 +105,26 @@
       ],
       "place": "estaciones San Ramón y Shanusi",
       "period": "1984–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las correlaciones no prueban por sí solas que la deforestación haya causado el calentamiento o los cambios de lluvia. El valor de la vegetación también cambia por estaciones, clima del día, sombras y orientación del terreno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos meteorológicos e imágenes de satélite de Yurimaguas entre 1984 y 2023 para observar los cambios en el clima y la vegetación.",
+    "quote": "Por lo tanto, el objetivo de la investigación es analizar el impacto de la deforestación y cambios de la cobertura vegetal en la variación climática de temperaturas y precipitaciones de la localidad de Yurimaguas, Loreto - Perú entre los años 1984 y 2023."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar con imágenes de satélite la tala de bosques por empresas concesionarias y sancionar los incumplimientos de las normas forestales.",
+      "quote": "Finalmente, es necesario el fortalecimiento del marco normativo y la implementación de sistemas de monitoreo remoto, con imágenes satelitales, fotografías aéreas y sistemas de información geográfica, para detectar prontamente y fiscalizar procesos de deforestación que realicen estas empresas concesionarias, a fin de imponer sanciones ante incumplimientos que presenten frente a las regulaciones forestales vigentes."
+    },
+    {
+      "text": "Aplicar políticas para conservar y gestionar de forma sostenible los bosques primarios de la Amazonía.",
+      "quote": "Estos hallazgos hacen notar la necesidad de implementar políticas efectivas de conservación y gestión sostenible de los bosques primarios en la Amazonía, para mitigar los impactos negativos de la deforestación, reducir los efectos del cambio climático, conservar la extraordinaria biodiversidad que albergan, así como el aprovechamiento de recursos forestales, del que dependen cientos de comunidades locales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

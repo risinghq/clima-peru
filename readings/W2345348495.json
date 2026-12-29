@@ -43,7 +43,10 @@
       ],
       "place": "cuenca del Pastaza y Marañón",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Pastaza y Marañón, los bosques de árboles delgados sobre turba guardan más de cinco veces el carbono por superficie que los bosques de tierra firme.",
@@ -62,9 +65,36 @@
       ],
       "place": "cuenca del Pastaza y Marañón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La cantidad total de carbono almacenado tiene una incertidumbre amplia. El estudio no midió si las turberas actualmente capturan o liberan carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron imágenes de satélite y mediciones de campo para calcular el carbono de las turberas del Pastaza y Marañón.",
+    "quote": "Combining this map with extensive ground measurements of both above-ground and below-ground carbon, I have shown the peatland ecosystems of the PMFB to be the most carbon dense ecosystems in Amazonia storing on average 892 ± 535 Mg C ha-1, with approximately 90% of this carbon stored below-ground."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir datos del carbono bajo tierra al decidir dónde crear áreas protegidas para conservarlo.",
+      "quote": "Therefore, current policy decisions such as implementing REDD+ and designing protected areas to conserve carbon, must include data on below-ground carbon, such as those presented here."
+    },
+    {
+      "text": "Medir los flujos de carbono para saber si las turberas del Pastaza y Marañón capturan carbono.",
+      "quote": "Perhaps the most prominent avenue for future research is to quantify not only carbon stocks but also fluxes of carbon, in order to ascertain whether the peatlands are currently operating as carbon sinks as has been suggested (Lähteenoja et al. 2012)."
+    },
+    {
+      "text": "Estudiar los cambios de uso del suelo y su posible efecto en el carbono de las turberas del Pastaza y Marañón.",
+      "quote": "Another important avenue for future research will be quantifying these threats, for example, by assessing the rate of land use change and estimating the potential impact on carbon stocks."
+    },
+    {
+      "text": "Recoger datos de campo en el extremo noroeste y suroeste de la cuenca del Pastaza y Marañón.",
+      "quote": "Further fieldwork campaigns should target these under-represented regions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

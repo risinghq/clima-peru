@@ -63,7 +63,8 @@
       ],
       "place": "bosques de queñua de Santa Rosa de Toldopampa y Chiluyo Chico",
       "period": "1960–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Junín y Tacna, algunos años de sequía coincidieron con anillos más delgados en las queñuas.",
@@ -89,9 +90,22 @@
       ],
       "place": "bosques de queñua de Santa Rosa de Toldopampa y Chiluyo Chico",
       "period": "1960–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio comparó solo dos especies en dos fragmentos de bosque, por lo que no permite generalizar a todas las queñuas ni a todos los Andes. Sus resultados no predicen exactamente cómo responderán estos árboles en futuras sequías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los anillos de queñuas de Junín y Tacna con datos de lluvia de 1966 a 2015 para identificar años de sequía.",
+    "quote": "To assess the effect of drought on each Polylepis chronology, we used data for annual precipitation deviations from two weather stations (from 1966 to 2015): Ricran (for Polylepis rodolfo-vasquezii) and Capazo (for P. tarapacana) from the Peruvian National Meteorological Service [32,33] to identify years with hydric deficit (Z-score < 5th percentile)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los efectos de la sequía a corto y largo plazo en la formación de madera y la capacidad de adaptación de los árboles.",
+      "quote": "Notwithstanding, what currently demands greater attention is to understand the short- and long-term effects of drought on xylogenesis during the growth season and tree adaptability [48]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

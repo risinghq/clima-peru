@@ -53,7 +53,8 @@
       ],
       "place": "mar frente a la costa peruana, al sur de los 6° de latitud sur",
       "period": "1981–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a Paita, el mar cercano a la costa fue mucho más frío en agosto que en verano.",
@@ -73,9 +74,17 @@
       ],
       "place": "mar frente a Paita",
       "period": "1981–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados describen promedios mensuales de 1981 a 2010; no muestran por sí solos cómo ha cambiado el mar desde entonces.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperatura y salinidad del mar frente a la costa peruana entre 1981 y 2010, desde la superficie hasta 1 000 m de profundidad.",
+    "quote": "Se presentan los resultados de la interpolación de la base de datos de perfiles de temperatura y salinidad del IMARPE con los perfiles históricos in situ disponibles en la Base de Datos Oceánicos Mundiales para el período 1981-2010, mediante matrices mensuales de alta resolución espacial de 0,1°×0,1° en latitud/longitud, entre la superficie y 1000 m de profundidad."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

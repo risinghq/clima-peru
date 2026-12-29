@@ -79,9 +79,30 @@
       ],
       "place": "zonas paperas del Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El aumento de plagas hacia 2050 es una proyección de modelos bajo un escenario climático, no una certeza. La conveniencia económica de las barreras depende del tamaño de la parcela, los precios y la acción conjunta de los agricultores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos cómo cambiarían los riesgos de plagas de la papa hacia 2050, usando datos climáticos de un escenario futuro.",
+    "quote": "We use process-based climatic phenology models for potato pests and apply three risk indices (establishment risk index, ERI; generation index, GI; and activity index, AI) in a geographic information sys-tem (GIS) environment to map and quantify changes for climate-change scenarios of the year 2050 based on downscaled climate-change data of the A1B scenario from the WorldClim database."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir en los planes nacionales medidas de adaptación frente a los riesgos de plagas.",
+      "quote": "The potential changes in pest risks call for creating better aware-ness and promote the inclusion of pest risks adaptation plans at country level."
+    },
+    {
+      "text": "Mejorar la capacidad de los organismos nacionales de protección vegetal para usar mapas de riesgo de plagas en la planificación regional y nacional.",
+      "quote": "Further, the capacity of NPPO needs to be improved to adequately incorporate pest risk mapping results in adaptation planning of IPM to manage future pest risks on regional and coun-try level."
+    },
+    {
+      "text": "Combinar las técnicas de control de plagas con buenas prácticas de cultivo de papa, como usar semillas sanas y rotar cultivos.",
+      "quote": "These technical innovations should be embedded into the best cultural practices of potato cro-pping (use of high quality pest-free seed, adequate crop rotation, optimal planting and harvest dates, best practices of weeding and hilling)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

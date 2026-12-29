@@ -68,7 +68,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1962–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los glaciares cubiertos de rocas y sedimentos de la Cordillera Blanca perdieron 9,45 km² de superficie entre 1962 y 2020.",
@@ -91,9 +92,17 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1962–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide directamente cuánto cambia el derretimiento por la cobertura de escombros. Tampoco demuestra que la pendiente o la orientación sean la causa del retroceso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon inventarios de glaciares de 1962 y 2020 y examinaron imágenes satelitales y datos del relieve de la Cordillera Blanca.",
+    "quote": "To achieve this aim, we used data from the Peruvian National Glacier Inventory for 1962 and 2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "reserva ecológica de Chaparrí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chaparrí, una casa diseñada para el clima podría ser hasta 9 grados más fresca que la máxima temperatura de las casas tradicionales.",
@@ -67,9 +68,19 @@
       ],
       "place": "reserva ecológica de Chaparrí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La reducción fue simulada y no comprobada en una vivienda construida y habitada. El trabajo no demuestra que el prototipo funcione igual en todas las viviendas rurales del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la temperatura calculada para una vivienda propuesta con la temperatura máxima registrada en viviendas tradicionales de Chaparrí.",
+    "quote": "Finalmente el proyecto busca la comprobación teórica de la investigación, mediante la simulación térmica del prototipo de vivienda con la ayuda del software energyplus, cuyo resultado final es la disminución de hasta -9 ºC al interior de la vivienda en comparación con la temperatura máxima registrada en las viviendas tradicionales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -39,7 +39,10 @@
       ],
       "place": "Rodríguez de Mendoza",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En fincas cafetaleras de Rodríguez de Mendoza, los residuos y el cambio de uso del suelo generaron más emisiones.",
@@ -59,9 +62,16 @@
       ],
       "place": "Rodríguez de Mendoza",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuántas fincas se evaluaron ni permite saber si los resultados representan a todos los cafetales de la provincia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

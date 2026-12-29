@@ -48,9 +48,17 @@
       ],
       "place": "desde el centro del Perú hasta el norte de Argentina y Chile",
       "period": "hace unos 21 000 años hasta el presente",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son estimaciones de modelos climáticos, no mediciones directas de la superficie histórica de los bosques. No incorporan bien el fuego, el uso humano, la dispersión ni las interacciones entre especies, y la resolución de 25 km² no representa los microclimas locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo dónde podrían vivir 21 especies de queñua en los Andes durante la última glaciación y en la actualidad, con datos ambientales.",
+    "quote": "LGM and present distributions for 21 Polylepis species were modeled using Maxent with environmental data obtained from the WorldClim database."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

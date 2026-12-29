@@ -93,7 +93,8 @@
       ],
       "place": "lago Junín",
       "period": "700 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la última glaciación, los glaciares cerca de Junín cambiaron junto con las lluvias de la región y las temperaturas de Groenlandia.",
@@ -114,9 +115,17 @@
       ],
       "place": "lago Junín",
       "period": "última glaciación",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El registro proviene del lago Junín y describe principalmente la historia de los glaciares de los Andes tropicales, no todo el Perú. No permite afirmar cómo cambiarán los glaciares en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron una muestra de sedimentos del lago Junín para reconstruir la actividad de los glaciares durante 700 000 años.",
+    "quote": "Here, a piston core with a composite length of ~95 m from Lake Junín in the uppermost Amazon Basin provides the first continuous, independently-dated archive of tropical glaciation spanning 700,000 years."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

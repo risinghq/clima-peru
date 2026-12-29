@@ -70,7 +70,8 @@
       ],
       "place": "estación de Tamshiyacu, río Solimões",
       "period": "2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, la falta de agua en 2010 fue mayor en los afluentes del sur que en los del norte del alto Solimões.",
@@ -90,7 +91,8 @@
       ],
       "place": "ríos Ucayali y Marañón",
       "period": "2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, tres sequías coincidieron con un Atlántico norte más caliente de lo normal y menos lluvia y caudal.",
@@ -111,9 +113,17 @@
       ],
       "place": "cuenca alta del río Solimões",
       "period": "1995, 2005 y 2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica asociaciones entre el océano, la atmósfera, la lluvia y los caudales, pero no permite predecir exactamente cuándo ocurrirá la próxima sequía ni cuánto durará.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y caudal del alto Solimões durante las sequías de 1995, 1998, 2005 y 2010.",
+    "quote": "This work provides an initial overview of climate features and their related hydrological impacts during the recent extreme droughts (1995, 1998, 2005 and 2010) in the upper Solimes River (western Amazon), using comprehensive in situ discharge and rainfall datasets."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

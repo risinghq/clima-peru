@@ -65,7 +65,8 @@
       ],
       "place": "departamento de Amazonas",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia fines de siglo, la lluvia en Amazonas podría aumentar en promedio 16,59 % por zona si las emisiones siguen altas.",
@@ -90,9 +91,17 @@
       ],
       "place": "departamento de Amazonas",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber cómo cambiarán las sequías, las lluvias intensas o las olas de calor. Tampoco mide directamente los daños en ecosistemas o comunidades, y su resolución no representa bien los cambios locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos históricos de temperatura, lluvia y radiación solar de 1985–2014 con proyecciones de cinco modelos para Amazonas en 2031–2060 y 2071–2100.",
+    "quote": "A historical baseline (1985–2014) and two future 30-year periods (2031–2060 and 2071–2100) under the SSP2-4.5 and SSP5-8.5 scenarios were analyzed to characterize projected changes in annual mean air temperature, annual accumulated precipitation, and incoming shortwave solar radiation, as well as their spatial variability among Andean–Amazonian ecoregions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

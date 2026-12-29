@@ -70,7 +70,10 @@
       ],
       "place": "rutas marítimas entre Perú y Asia",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las exportaciones mineras del Perú hacia Asia, usar combustibles alternativos en barcos podría recortar hasta 22 % de las emisiones, pero elevaría los costos ambientales.",
@@ -91,7 +94,10 @@
       ],
       "place": "transporte marítimo de minerales hacia Asia",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las exportaciones mineras del Perú hacia Asia, mejorar las rutas de los camiones podría reducir hasta 10 % de las emisiones y bajar los costos.",
@@ -113,9 +119,28 @@
       ],
       "place": "transporte terrestre desde las minas hasta los puertos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La falta de datos primarios de operadores logísticos peruanos puede limitar la representación exacta del contexto nacional. El estudio no incluye la refinación ni el uso final de los minerales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones, el consumo de energía y los costos del transporte de minerales del Perú a Asia con datos internacionales.",
+    "quote": "The assessment covered land transportation, port operations, and maritime navigation stages, using international databases and considering indicators such as CO₂-equivalent emissions, total energy consumption, and acidification potential."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar combustibles alternativos y mejoras en los barcos que transportan minerales peruanos a Asia.",
+      "quote": "Esto confirma que cualquier estrategia de sostenibilidad debe priorizar la descarbonización del transporte oceánico mediante la adopción de combustibles alternativos, mejoras tecnológicas y eficiencia operativa."
+    },
+    {
+      "text": "Incorporar datos de operadores logísticos peruanos en futuras investigaciones.",
+      "quote": "Futuras investigaciones deberían incorporar información empírica local para fortalecer la precisión del modelo y mejorar su aplicabilidad regional."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

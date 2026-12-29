@@ -58,7 +58,8 @@
       ],
       "place": "Reserva Nacional Allpahuayo Mishana",
       "period": "2002–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si la tendencia continúa, hacia 2030 la Reserva Allpahuayo Mishana podría tener 92% de bosque ralo y menos bosque denso.",
@@ -81,9 +82,22 @@
       ],
       "place": "Reserva Nacional Allpahuayo Mishana",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La proyección depende de que continúen las tendencias observadas y de las decisiones de manejo. El estudio no demuestra por sí solo cuánto aportaron la tala, la agricultura u otras actividades al cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 2002 y 2021 de la Reserva Nacional Allpahuayo Mishana y calcularon cómo podría cambiar su cobertura forestal hasta 2030.",
+    "quote": "The present study identifies the pattern of forest cover in the period 2002 - 2021, using vegetation indices and Markov Chain in the Alpahuayo Mishana National Reserve, Loreto, Peru, to predict the behavior of land uses to the year 2030."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger y recuperar los bosques de las reservas naturales de la Amazonía peruana con la participación de la población, según la política ambiental vigente.",
+      "quote": "Therefore, there is an increased need to integrate participatory approaches, develop activities for the protection and recovery of the Natural Reserves of the Peruvian Amazon based on current environmental legislation and policy."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

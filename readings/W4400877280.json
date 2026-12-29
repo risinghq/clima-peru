@@ -90,7 +90,8 @@
       ],
       "place": "comunidades de Macay y Salloc",
       "period": "2022–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Macay y Salloc, el fuego no dejó una mejora duradera y clara en la fertilidad del suelo durante el año siguiente.",
@@ -110,9 +111,30 @@
       ],
       "place": "comunidades de Macay y Salloc",
       "period": "2022–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio solo examinó dos incendios y dos comunidades de Cusco, por lo que sus resultados no representan todos los pastizales andinos. El seguimiento directo del suelo y la biomasa fue principalmente de un año; la recuperación a cuatro años se apoya también en entrevistas y en una comparación puntual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de suelo y vegetación de zonas quemadas y no quemadas en Macay y Salloc, Cusco, durante el año posterior a los incendios.",
+    "quote": "Soil samples were collected during five periods, spanning both the dry and rainy seasons, to characterize changes in soil properties and monitor vegetation recovery post-fire in two local communities dedicated to livestock activities."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la gestión del uso del fuego por parte de las autoridades en el Perú.",
+      "quote": "This underscores the importance of implementing appropriate measures and strategies in the management of fire use, known as corrective management, instead of solely prioritizing wildfire management, which involves both prospective and reactive approaches, by government authorities in Peru."
+    },
+    {
+      "text": "Investigar en el Perú cómo usa la gente el fuego y qué papel deben cumplir las instituciones involucradas.",
+      "quote": "Further research is needed in Peru to understand how people use fire (controlled burns or prescribed fire) and what role the institutions involved should play [17,46]."
+    },
+    {
+      "text": "Comparar la intensidad de las quemas controladas en pastizales mediante nuevas investigaciones.",
+      "quote": "Given local people’s burning practices and interests, research is needed to compare burn severities through controlled burns on grasslands."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

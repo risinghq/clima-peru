@@ -115,9 +115,30 @@
       ],
       "place": "Costa y Andes del Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los cálculos suponen un futuro de emisiones altas y dependen de cómo evolucionen la deforestación, las sequías y los incendios. La calidad del agua se estimó a partir del nitrógeno que llegaría a los ríos; no se midió directamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con modelos escenarios económicos, de uso del suelo y del clima para Brasil, Perú, Colombia, Bolivia y Ecuador entre 2020 y 2050.",
+    "quote": "We develop a baseline projection for each of the focal countries for the period 2020–2050."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar acciones e inversiones entre los países amazónicos para alcanzar la deforestación neta cero y mejorar el manejo del fuego.",
+      "quote": "Coordinated action and investment by Amazon countries to achieve net zero deforestation, improve fire management, intensify agriculture on already cleared land and implement climate-adapted agriculture [23, 31–34] are critical to averting a tipping point."
+    },
+    {
+      "text": "Intensificar la agricultura en tierras ya despejadas y aplicar prácticas agrícolas adaptadas al clima en los países amazónicos.",
+      "quote": "Coordinated action and investment by Amazon countries to achieve net zero deforestation, improve fire management, intensify agriculture on already cleared land and implement climate-adapted agriculture [23, 31–34] are critical to averting a tipping point."
+    },
+    {
+      "text": "Crear políticas e incentivos para diversificar los ingresos de las familias que dependen de la tierra en la región amazónica.",
+      "quote": "Complementary policies and incentives would be required to diversify sources of income for those households dependent on land-based systems where net zero deforestation would affect the supply of land and alter land use dynamics throughout the region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

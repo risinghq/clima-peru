@@ -41,9 +41,30 @@
       ],
       "place": "bosques montanos de Concepción y Jauja",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que el calentamiento climático haya causado por sí solo las diferencias de crecimiento. Tampoco proyecta cómo crecerán estas especies en el futuro; los autores piden más muestras y estudios en los límites altitudinales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los anillos de tres especies de cedro en cuatro zonas de Junín durante los primeros 40 años de crecimiento.",
+    "quote": "El análisis del crecimiento de los árboles pertenecientes a las cuatro poblaciones se realizó comparando los 40 años en todos los lugares de estudio lo cual permitió investigar el patrón de crecimiento de forma sistemática."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el crecimiento de otras especies forestales en bosques altoandinos bajo condiciones climáticas extremas.",
+      "quote": "Se recomienda realizar investigaciones similares con otras especies forestales en bosques altoandinos, para ampliar el rango de distribución de la investigación y conocer el comportamiento del crecimiento radial a lo largo de las gradientes altitudinales en condiciones climáticas extremas."
+    },
+    {
+      "text": "Estudiar las tres especies con muestras cercanas a los límites inferior y superior de la zona de recolección.",
+      "quote": "Realizar estudios de las tres especies donde se tenga muestras cerca al límite inferior y límite superior por la zona de colecta, para así poder hacer las correlaciones y obtener conclusiones más certeras."
+    },
+    {
+      "text": "Recolectar muestras de más de 30 árboles para compararlas según el año de formación de sus anillos.",
+      "quote": "Se recomienda recolectar el mayor número de muestras posible (> 30 árboles) debido a que en el cofechado de las series cronológicas existe la probabilidad de excluir aquellas muestras que tengan deformaciones en los anillos de crecimiento."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

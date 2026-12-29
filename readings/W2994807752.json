@@ -75,7 +75,8 @@
       ],
       "place": "laguna Sibinacocha",
       "period": "inicios del siglo XVII",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Desde que subió, el agua de la laguna Sibinacocha, en Cusco, se ha mantenido alta durante unos cuatro siglos.",
@@ -95,9 +96,17 @@
       ],
       "place": "laguna Sibinacocha",
       "period": "los últimos cuatro siglos",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La fecha exacta de la inundación es incierta porque la datación de la vasija da varios rangos posibles. La interpretación supone que la vasija permaneció en su lugar y no fue arrojada al lago después.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron y fecharon sedimentos de una vasija sumergida en la laguna Sibinacocha, en Cusco.",
+    "quote": "In a novel approach blending archaeology and paleoecology, we analyzed a sediment sequence from within one of the recovered artifacts, specifically a pot from the Late Intermediate Period (~1000-1400 CE)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

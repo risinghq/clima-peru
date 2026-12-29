@@ -38,7 +38,10 @@
       ],
       "place": "37 localidades remotas del Perú",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los casos analizados en Perú, los sistemas eléctricos emitirían más dióxido de carbono en la Amazonía que en los Andes y el sur.",
@@ -60,9 +63,19 @@
       ],
       "place": "localidades remotas de Perú",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son resultados de simulaciones con perfiles de consumo y recursos solares estimados; no son mediciones de emisiones reales. El trabajo tampoco demuestra que los proyectos ya estén instalados o que funcionen igual en cualquier localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con simulaciones cinco formas de suministro eléctrico en 37 localidades remotas del Perú, usando datos solares y estimaciones de consumo.",
+    "quote": "This paper analyzes 37 case studies from remote locations in Peru to determine the optimal design of microgrids (MG) and their environmental impact, while taking into consideration associated costs, geographic location, and demand characteristics."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

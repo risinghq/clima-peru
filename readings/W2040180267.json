@@ -86,7 +86,8 @@
       ],
       "place": "Huascarán",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El hielo del Huascarán muestra un fuerte calentamiento durante los dos siglos anteriores a 1995.",
@@ -106,9 +107,17 @@
       ],
       "place": "Huascarán",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa las fechas de la etapa glacial usada para calcular el enfriamiento. Las temperaturas antiguas son estimaciones a partir del hielo, no mediciones directas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron dos muestras de hielo extraídas del Huascarán, en los Andes del centro norte del Perú, para reconstruir el clima del pasado.",
+    "quote": "Two ice cores from the col of Huascarán in the north-central Andes of Peru contain a paleoclimatic history extending well into the Wisconsinan (Würm) Glacial Stage and include evidence of the Younger Dryas cool phase."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

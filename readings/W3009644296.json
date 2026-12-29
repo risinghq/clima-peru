@@ -91,7 +91,10 @@
       ],
       "place": "parque nacional Río Abiseo",
       "period": "2015–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las zonas altas de Río Abiseo, lluvias más estacionales se asociaron con menos carbono en el suelo y más en plantas y raíces.",
@@ -111,9 +114,21 @@
       ],
       "place": "parque nacional Río Abiseo",
       "period": "2015–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de dos parques y no representan todos los bosques montanos del Perú. Los autores advierten que otros factores del suelo y de la vida del bosque también pueden influir, por lo que la asociación con la lluvia no prueba una causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Priorizar el conocimiento del reparto de carbono al diseñar planes de conservación y manejo frente al cambio ambiental.",
+      "quote": "Understanding these carbon trade-offs should be a priority when formulating policies and designing conservation and management plans aimed at mitigating consequences of environmental change (Mathez-Stiefel et al., 2017)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

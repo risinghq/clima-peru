@@ -90,9 +90,19 @@
       ],
       "place": "región de Tacna",
       "period": "30 años",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no informa cuánto dinero produciría cada opción ni cuál sería la mejor medida específica. Los resultados son estimaciones probabilísticas bajo escenarios de cambio climático y desarrollo socioeconómico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los costos y beneficios de medidas de gestión del agua para cuatro usuarios en Tacna durante 30 años.",
+    "quote": "We examined the benefits and costs to four main water users: urban, agriculture , mining and the environment over a 30-year time horizon."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

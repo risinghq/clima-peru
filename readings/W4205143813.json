@@ -59,7 +59,10 @@
       ],
       "place": "zonas de páramo en Cajamarca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En áreas de páramo estudiadas en Cajamarca, los pastizales guardaron más carbono en el suelo que el bosque o el área natural.",
@@ -79,9 +82,19 @@
       ],
       "place": "zonas de páramo en Cajamarca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara usos del suelo, pero no permite saber cómo cambiará el carbono con el tiempo. Tampoco demuestra que un uso cause por sí solo las diferencias observadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono de la vegetación y del suelo en áreas de pastizal, bosque y uso natural del páramo de Cajamarca, con muestras de plantas y suelo.",
+    "quote": "To estimate the carbon content, soil samples were taken at depths of 0-10, 10-20 and 20-30 cm, and botanical samples were part area of stems and foliage, part soil roots."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

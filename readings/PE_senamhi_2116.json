@@ -51,7 +51,8 @@
       ],
       "place": "cuenca del río Marañón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Huallaga, las lluvias extremas se vuelven más intensas al subir desde las zonas bajas hacia las partes altas.",
@@ -74,9 +75,30 @@
       ],
       "place": "subcuenca del río Huallaga",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio trabaja principalmente con promedios por zonas, no con cada estación meteorológica. Sus relaciones entre lluvias y otros factores no demuestran por sí solas que una actividad humana haya causado los cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros históricos de lluvia de 48 estaciones, agrupadas por su similitud, en la cuenca del río Marañón.",
+    "quote": "Para los análisis temporales y espaciales, de la precipitación, se eligió trabajar con los promedios históricos de cada grupo habiendo obtenido un total de 07 variables que describen el comportamiento de la precipitación en la cuenca."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar los datos de cada estación de la cuenca del Marañón para distinguir las condiciones de lluvia por zona.",
+      "quote": "Es importante desarrollar el estudio de caracterización a nivel de estaciones, para regionalizar los índices evaluados en el estudio."
+    },
+    {
+      "text": "Evaluar continuamente los impactos del cambio climático en los ecosistemas amazónicos.",
+      "quote": "Mantener un proceso de evaluación continua de los impactos en los ecosistemas Amazónicos."
+    },
+    {
+      "text": "Preparar proyecciones del cambio climático para la cuenca amazónica y sus subcuencas.",
+      "quote": "Es importante desarrollar los escenarios de cambio climático, a nivel de cuenca amazónica y subcuencas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

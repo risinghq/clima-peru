@@ -63,7 +63,8 @@
       ],
       "place": "región de Puno",
       "period": "1965–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, la temperatura máxima y las lluvias se asociaron con casi la mitad de los cambios en la producción de cebada entre 1965 y 2019.",
@@ -87,9 +88,22 @@
       ],
       "place": "región de Puno",
       "period": "1965–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis estadístico identifica relaciones, pero no demuestra que el clima sea la única causa de los cambios. Tampoco permite saber cuánto producirá la cebada en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros anuales de temperaturas, lluvias, producción y rendimiento de cebada en Puno entre 1965 y 2019.",
+    "quote": "El tamaño de la muestra para la investigación fue de un total de 55 observaciones de los datos de disminución del calentamiento global anuales que comprenden los años de 1965 a 2019, y que fueron tomados de la base de datos del SENAMHI para las variables climáticas y de MINAGRI para las variables producción y rendimiento de la cebada grano en Puno."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar medidas de seguridad alimentaria y económica en Puno para proteger a los agricultores frente al cambio climático.",
+      "quote": "En este sentido, es de mucha importancia tomar medidas de seguridad alimentaria y económica para la adaptación, con la finalidad de mitigar pérdidas económicas y de este modo proteger a los agricultores."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

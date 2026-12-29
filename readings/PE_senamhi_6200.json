@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "septiembre 2024–agosto 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el verano de 2025, unas siete de cada diez estaciones del Perú registraron más lluvia de lo normal.",
@@ -60,7 +61,8 @@
       ],
       "place": null,
       "period": "enero–marzo de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quiruvilca, La Libertad, la lluvia de un día marcó un nuevo récord histórico en septiembre de 2025.",
@@ -83,9 +85,17 @@
       ],
       "place": "estación meteorológica Quiruvilca",
       "period": "20 de septiembre de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe describe lluvias observadas y sus diferencias respecto a los valores normales, pero no establece sus causas. Tampoco permite anticipar cómo terminará toda la temporada lluviosa 2025–2026.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias registradas en el Perú entre septiembre de 2024 y agosto de 2025 con sus valores normales.",
+    "quote": "En términos generales, las precipitaciones registraron un exceso con anomalías entre +30% y +200% por encima de los valores normales, especialmente en el departamento de Ica, con anomalías de +200% a +400% e incluso por encima de este rango."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

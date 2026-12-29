@@ -46,9 +46,30 @@
       ],
       "place": "vertiente oriental de los Andes",
       "period": "2010–2015",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio usa solo cinco años de datos, de 2010 a 2015, por lo que sus resultados podrían cambiar con series más largas. Evalúa pronósticos de lluvia, no cambios futuros del clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pronósticos de lluvia con mediciones de 365 estaciones del Perú entre 2010 y 2015, y probaron cuatro formas de corregirlos.",
+    "quote": "En este estudio se utilizó información pluviométrica acumulada en 24 horas de 365 estaciones distribuidos en todo el Perú y las cuales todas pertenecen a la red de estaciones del SENAMHI."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar dos o más métodos para corregir pronósticos de lluvia, según sus fortalezas y las necesidades de cada región.",
+      "quote": "Dado que una técnica puede ser eficiente en un aspecto tal como en la reducción de bias, pero menos eficiente en otro como en el pronóstico de los extremos y además dependiente también de las regiones de estudio; se recomienda no solo aplicar una técnica, sino dos o más a la vez, considerando las fortalezas que presenta cada metodología de acuerdo a las necesidades que se tengan."
+    },
+    {
+      "text": "Aplicar y comprobar las correcciones de los pronósticos de lluvia a medida que se disponga de más años de información.",
+      "quote": "Por lo tanto, se debe aplicar constantemente estas metodologías y validando a medida que se tenga mayores años de información."
+    },
+    {
+      "text": "Probar otros métodos de corrección y otros modelos para los pronósticos de lluvia.",
+      "quote": "Se recomienda seguir probando otras metodologías de corrección así como también otros modelos numéricos con el fin de seguir generando resultados muchos más robustos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

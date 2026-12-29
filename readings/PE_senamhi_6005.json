@@ -44,7 +44,8 @@
       ],
       "place": "reservorio de Tinajones",
       "period": "noviembre de 1987",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, el descenso de las temperaturas máximas en abril de 1989 amenazaba al arroz en la formación de la espiga.",
@@ -65,9 +66,17 @@
       ],
       "place": "departamento de Lambayeque",
       "period": "abril de 1989",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El documento no permite separar cuánto del cambio agrícola se debió al clima y cuánto a decisiones de siembra, cosecha o manejo. Tampoco permite generalizar estos resultados a otros departamentos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cada mes las condiciones climáticas con la actividad agrícola en Lambayeque, usando datos de temperatura, agua y cultivos.",
+    "quote": "El documento analiza de forma mensual el efecto de las condiciones climáticas en la actividad agrícola de la región de Lambayeque."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

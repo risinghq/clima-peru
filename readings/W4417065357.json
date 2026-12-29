@@ -46,7 +46,8 @@
       ],
       "place": "mar peruano",
       "period": "1982–1983 y 1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el mar peruano, un fuerte calentamiento podría acortar la temporada de reproducción de la anchoveta.",
@@ -64,9 +65,17 @@
       ],
       "place": "mar peruano",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de simulaciones y no demuestran cuánto disminuirán la supervivencia de las crías ni las capturas. El texto no precisa para qué años se proyectan los cambios futuros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon las condiciones físicas y la vida marina en las aguas peruanas entre 1980 y 2015 para analizar las causas de la disminución de las capturas durante El Niño.",
+    "quote": "To understand these fluctuations, we used a regional physical-biogeochemical model (CROCO-BioEBUS) simulation from 1980 to 2015, focusing on the factors leading to decreased fishing yields during El Niño periods."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

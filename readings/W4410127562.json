@@ -86,9 +86,22 @@
       ],
       "place": "mar de Perú y Chile",
       "period": "2023–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio agrupó las zonas marinas de Perú y Chile, por lo que no permite separar el aporte de cada una. Sus métodos tampoco permiten calcular con precisión la cantidad de gas emitida por el mar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron óxido nitroso y monóxido de carbono en Galápagos durante 15 meses y calcularon el recorrido del aire.",
+    "quote": "We present the first 15 months of high-frequency continuous measurements of N 2 O and carbon monoxide from the newly established Galapagos Emissions Monitoring Station in the region."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo las diferencias de las emisiones en el espacio y el tiempo afectan al óxido nitroso en el aire de la región.",
+      "quote": "Follow-up studies with inverse modeling approaches are needed to further dissect the impacts of spatial and tem-poral heterogeneity on atmospheric N2O variability in this region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

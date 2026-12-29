@@ -51,7 +51,10 @@
       ],
       "place": "cuenca alta del río Rímac",
       "period": "1920–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Rímac, los caudales máximos cayeron y los mínimos subieron, haciendo más parejo el río entre 1920 y 2012.",
@@ -75,7 +78,8 @@
       ],
       "place": "río Rímac en Chosica",
       "period": "1920–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Rímac, la lluvia anual aumentó desde 2005, aunque cambia mucho entre un año y otro.",
@@ -96,9 +100,26 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "1964–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide ni predice respuestas biológicas concretas del río. Tampoco pudo analizar en detalle las reglas de operación de los reservorios ni todos los datos de transferencia de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales diarios y la lluvia mensual en la cuenca del Rímac, con datos de 1920 a 2013 y de 1964 a 2013, respectivamente.",
+    "quote": "Under this focus, daily hydrologic information of the “Chosica R-2” station (from 1920 to 2013) and monthly rainfall information related to 14 stations (from 1964 to 2013) were collected."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los cambios en el agua del Alto Mantaro causados por el desvío hacia la cuenca del Rímac.",
+      "quote": "As a perspective for future studies we have the hydrologic alterations assessment in the Alto Mantaro Basin as a result of water diversion to the Rimac River Basin; the assessment of the precipitation trends found in the basin and the relationship with global climate patterns, as well as the development of hydrologic models to assess future alterations based on cli-mate scenarios and changes in soil use."
+    },
+    {
+      "text": "Investigar la relación entre las tendencias de lluvia en la cuenca y los patrones del clima mundial.",
+      "quote": "As a perspective for future studies we have the hydrologic alterations assessment in the Alto Mantaro Basin as a result of water diversion to the Rimac River Basin; the assessment of the precipitation trends found in the basin and the relationship with global climate patterns, as well as the development of hydrologic models to assess future alterations based on cli-mate scenarios and changes in soil use."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

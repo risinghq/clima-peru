@@ -68,7 +68,8 @@
       ],
       "place": null,
       "period": "2013–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Amazonas, Cajamarca y San Martín, ampliar el café aparece ligado a la pérdida de bosques y a la presión sobre nuevas tierras.",
@@ -90,7 +91,8 @@
       ],
       "place": "zona nororiental del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, familias cafetaleras abren nuevas fincas por encima de los 1.500 metros ante las dificultades en zonas más bajas.",
@@ -111,9 +113,22 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La revisión bibliográfica no demuestra por sí sola que cada cambio observado haya sido causado únicamente por el cambio climático. Tampoco permite estimar con precisión cuánto cambiará la producción futura en cada región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron artículos científicos y publicaciones oficiales sobre los efectos del cambio climático en el café en Perú durante abril y mayo de 2020.",
+    "quote": "La revisión bibliográfica se realizó durante los meses de abril y mayo del 2020, utilizando la combinación de operadores booleanos y almacenamiento de artículos de revistas de alto impacto (Scielo, Directory of Open Access Journals (DOAJ), ScienceDirect)."
+  },
+  "recommendations": [
+    {
+      "text": "Promover árboles de sombra en las plantaciones de café para protegerlas de los cambios extremos del tiempo.",
+      "quote": "Finalmente se promueven plantaciones de sombra en el café, dado proporcionan un refugio a los seres vivientes, a la vez que protegen las plantas de café durante los cambios meteorológicos extremos, estas actúan como barreras para el viento durante las lluvias y tormentas ayudando a reducir la erosión de los suelos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

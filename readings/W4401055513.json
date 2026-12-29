@@ -98,7 +98,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "1981–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el norte y el sur de la Amazonía peruana, las lluvias intensas tendieron a aumentar entre junio y noviembre.",
@@ -113,9 +114,22 @@
       ],
       "place": "norte y sur del Perú",
       "period": "1981–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica tendencias, pero no demuestra qué las causó. Los resultados se refieren a patrones por temporada y zona, no a lo ocurrido en cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvia de la cuenca amazónica entre 1981 y 2021 para conocer los cambios en las lluvias extremas.",
+    "quote": "This study describes new insights into rainfall precipitation extremes over the Amazon basin (AB) during the last four decades (1981–2021) from the Climate Hazards Group InfraRed Precipitation with Station data (CHIRPSv2)."
+  },
+  "recommendations": [
+    {
+      "text": "Tener en cuenta las diferencias entre zonas al planificar la adaptación en los países de la cuenca amazónica.",
+      "quote": "These heterogeneous trends over the space might be take into account for robust adaptation policies over the countries that are parts of the AB, such as Bolivia, Brazil, Colombia, Ecuador, Guyana, Perú, Surinam and Venezuela."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

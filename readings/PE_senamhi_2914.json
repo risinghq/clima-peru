@@ -47,7 +47,8 @@
       ],
       "place": "zonas altoandinas de Huancavelica, Apurímac, Cusco, Arequipa y Puno",
       "period": "octubre–noviembre de 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa norte, el frío nocturno retrasó el crecimiento del mango y el inicio de su cosecha.",
@@ -69,9 +70,34 @@
       ],
       "place": "costa norte",
       "period": "campaña agrícola 2022-2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe describe la situación observada hasta noviembre de 2022 y no permite medir las pérdidas finales de la campaña. Sus perspectivas para 2023 son probabilidades, no resultados confirmados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron los valores de humedad y las labores de siembra en la sierra central durante octubre y noviembre.",
+    "quote": "En cuando a los sembríos conducidos bajo secano, las actividades de labranza de terreno y siembra, correspondientes a los meses de octubre y noviembre se han retrasado de manera significativa debido a la deficiencia extrema reflejada en los valores del índice de humedad para la región (mapa 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar la quema de pastizales en la región andina para prevenir incendios forestales.",
+      "quote": "Considerando las condiciones de sequedad que predomina en la región andina, se recomienda evitar la práctica cultural de quema de pastizales lo que podría provocar incendios forestales de proporciones mayores."
+    },
+    {
+      "text": "Podar las plantas de cacao y café y aplicarles micronutrientes para conservarlas sanas.",
+      "quote": "Se debe de realizar labores culturales como podas sanitarias y aplicación de micronutrientes para conservar en buenas condiciones fitosanitarias las plantaciones de cacao y café."
+    },
+    {
+      "text": "Desparasitar preventivamente a camélidos y vacunos y evitar el agua estancada en bebederos y zonas de pastoreo.",
+      "quote": "Desparasitar preventivamente a camélidos y bovinos; así como, evitar los empozamientos de agua en abrevaderos y zonas de pastoreo."
+    },
+    {
+      "text": "Mantener informadas a las autoridades del Perú sobre los pronósticos de riesgos para cultivos y animales.",
+      "quote": "Se recomienda a los sectores, tomadores de decisiones e instancias competentes de nuestro país, se mantengan informados a través de los productos de monitoreo y pronóstico de riesgo agroclimático; a fin de adoptar medidas preventivas para evitar mayores pérdidas en los cultivos y crianzas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

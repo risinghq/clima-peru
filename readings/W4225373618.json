@@ -91,9 +91,22 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las muestras representan solo dos lugares del Perú y no permiten describir toda la Amazonía. Podrían haber ocurrido incendios más recientes que no quedaron registrados en las muestras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Fecharon fragmentos de carbón del suelo recogidos en pozos de bosques de Guyana y del norte y sur del Perú para reconstruir la historia de incendios.",
+    "quote": "We evaluated fire variation in structurally intact, terra-firme Amazon forests, by intensive soil charcoal sampling from three replicate soil pits in sites in Guyana and northern and southern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar el muestreo en la Amazonía para conocer la extensión de los incendios a lo largo del tiempo.",
+      "quote": "To further understand fire regime, we need additional information about the fire area per unit of time to assess fire regime at different spatiotemporal scales (Payette et al., 2012), which requires wider sampling."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

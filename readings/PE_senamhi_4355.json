@@ -42,7 +42,8 @@
       ],
       "place": "Valle del Mantaro, distrito de El Tambo",
       "period": "1988–1989",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Valle del Mantaro, la producción de papa entre enero y junio de 1989 cayó casi a la mitad frente a 1988.",
@@ -65,9 +66,17 @@
       ],
       "place": "Valle del Mantaro",
       "period": "enero–junio de 1989",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La información agrícola se tomó de zonas que no cubren exactamente todo el Valle del Mantaro. El informe analiza meses concretos y no permite generalizar los resultados a otras campañas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las áreas cosechadas y la producción de cultivos en el valle del Mantaro entre enero y junio de 1988 y 1989.",
+    "quote": "En el cuadro N2* 2, se presenta el comparativo del acumulado de siembras entre agosto y junio de la campaña agrícola 88/89 y 87/88, y, del acumulado de cosechas y producciones entre enero y junio del año 89 y 88."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

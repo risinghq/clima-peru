@@ -54,9 +54,22 @@
       ],
       "place": "comunidad campesina de Phynaya",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que el cambio climático haya causado la degradación observada. Tampoco calcula por sí mismo cuánto disminuirá la capacidad de carga en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron las plantas y la condición de los pastizales en 79 recorridos de 200 m por seis sectores de Phynaya, en Cusco.",
+    "quote": "Las evaluaciones de composición ﬂorística, cobertura y vigor de plantas se realizaron en 79 transectas al paso de 200 m distribuidas en seis sectores."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar en cuenta la capacidad de los pastizales de Phynaya para equilibrar la cantidad de animales y conservar los pastos.",
+      "quote": "En promedio la capacidad de carga animal estimada es de 0.78 U.A. y 1.17 U.O estos valores deben ser tomados en consideración para realizar el balance entre oferta y demanda del recurso pastizal para la población ideal de animales que debe ser pastoreadas en la comunidad, así como para establecer acciones de manejo y conservación del recurso forrajero."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

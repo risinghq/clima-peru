@@ -94,7 +94,8 @@
       ],
       "place": "bosques secos del norte del Perú",
       "period": "2017–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las áreas protegidas del bosque seco del norte del Perú, se perdieron 110,83 km² de bosque entre 2017 y 2021.",
@@ -121,7 +122,8 @@
       ],
       "place": "áreas protegidas del bosque seco",
       "period": "2017–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el bosque seco del norte, la superficie cultivada cayó de 9 % a 6 % entre 2017 y 2021, mientras aumentó el suelo desnudo.",
@@ -144,9 +146,26 @@
       ],
       "place": "Sechura, Piura y Talara",
       "period": "2017–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio compara solo 2017 y 2021, por lo que no permite describir una tendencia histórica larga ni predecir el futuro. Los autores señalan que se necesitan periodos más extensos y considerar aspectos sociales, económicos y ambientales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales para identificar cambios en el uso y la cobertura del suelo en los bosques secos del Perú entre 2017 y 2021.",
+    "quote": "In this study, we evaluated land use and land cover changes (LULC) in dry forests in Peru between 2017 and 2021 using Sentinel-2 images, and cloud processing with Machine Learning (ML) models."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar más tipos de uso y cobertura del suelo y períodos más largos en los bosques secos del Perú.",
+      "quote": "In addition, future studies need to analyze a larger number of LULC classes and longer time periods to generate multi-temporal historical information [73]."
+    },
+    {
+      "text": "Investigar los cambios futuros en los bosques secos del Perú e incluir aspectos sociales, económicos y ambientales.",
+      "quote": "In the future, it is important to conduct research that integrates longer time periods and their future prediction using SR techniques, as well as social, economic and environmental aspects to improve the management and conservation of this important dry forest ecosystem."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

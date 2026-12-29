@@ -64,7 +64,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "1950–2002",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La temperatura del mar podría ayudar a anticipar cambios en la lluvia mensual en varias localidades del Perú.",
@@ -81,9 +82,17 @@
       ],
       "place": null,
       "period": "1950–2002",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las asociaciones no prueban por sí solas que el calentamiento del mar cause las lluvias o sequías. Los pronósticos son posibles solo en algunos lugares y meses, y el modelo subestima los eventos cálidos extremos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los datos mensuales de lluvia de 44 estaciones del Perú con la temperatura superficial del mar entre 1950 y 2002.",
+    "quote": "The relationship between monthly mean sea surface temperature (SST) anomalies in the commonly used El Niño regions and precipitation for 44 stations in Perú is documented for 1950–2002."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

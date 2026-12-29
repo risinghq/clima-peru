@@ -68,7 +68,8 @@
       ],
       "place": "vertiente del Pacífico de los Andes",
       "period": "2000–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las lomas costeras del Perú también reverdecieron, fuera de la franja observada en la vertiente andina.",
@@ -86,9 +87,22 @@
       ],
       "place": "lomas costeras del Perú y Chile",
       "period": "2000–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite identificar qué especies aumentaron ni determinar la causa del reverdecimiento. Tampoco permite saber si la tendencia observada forma parte de un ciclo climático más largo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de la vegetación de la vertiente del Pacífico del Perú y el norte de Chile entre 2000 y 2020.",
+    "quote": "In this study, we have carried out a trend analysis of MODIS time-series multi-spectral imagery from 2000 to 2020 as a proxy for vegetation productivity to identify geospatial greening and browning trends for the Pacific slope of Peru and northern Chile."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se relacionan el relieve, el fenómeno de El Niño y la circulación del aire con la vegetación de la vertiente del Pacífico.",
+      "quote": "These necessarily involve investigation into the complex relationships between re-gional topographic conditions, the El Nino (ENSO) phenomena and atmospheric circulation patterns driven by the north–south arrangement of the Andes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

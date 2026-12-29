@@ -48,7 +48,8 @@
       ],
       "place": "cuenca del río Zaña",
       "period": "1969–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Zaña hasta Batán, el agua disponible no alcanza para cubrir las necesidades de la zona.",
@@ -73,9 +74,17 @@
       ],
       "place": "cuenca del río Zaña hasta Batán",
       "period": "1969–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El balance estima la disponibilidad superficial de la cuenca, pero no permite saber cómo cambiará en el futuro. Tampoco permite atribuir el déficit a una causa específica ni evaluar por separado todas las demandas de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvia, temperatura, viento, sol, humedad y caudales de 23 estaciones en la cuenca del río Zaña y sus alrededores, entre 1969 y 1999.",
+    "quote": "En el trabajo de gabinete, se realiza el procesamiento automático de la información de precipitación, temperatura, viento, horas de sol, humedad relativa y caudales medios mensuales de la cuenca del río Zaña, con el fin de caracterizar el régimen hidrológico y meteorológico de la cuenca, para lo cual se seleccionó como período el comprendido entre 1969 hasta 1999, abarcando un total de 31 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

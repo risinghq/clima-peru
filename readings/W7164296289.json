@@ -40,9 +40,36 @@
       ],
       "place": "Perú",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La proyección de captura depende de que la tecnología llegue al 20% de la producción de concreto. Los autores señalan que los parámetros deben recalibrarse para los cementos peruanos y las condiciones de altura de los Andes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron 68 investigaciones sobre el tratamiento del concreto con dióxido de carbono, publicadas entre 2010 y 2025 en diez países y regiones.",
+    "quote": "This systematic review (PRISMA 2020, 68 primary studies; Scopus/WoS, 2010–2025) analyses experiences from the United States, France, Spain, Japan, China, Israel, Australia, the European Union, and South Korea, synthesising physicochemical mechanisms, operational parameters, and verified quantitative results."
+  },
+  "recommendations": [
+    {
+      "text": "Formar un consorcio entre entidades públicas, empresas y universidades para ejecutar proyectos piloto en el Perú.",
+      "quote": "CONCYTEC, SENCICO, MVCS, and Peru's main cement companies (UNACEM, Pacasmayo, Yura) are recommended to form a public-private-academic consortium to execute Phase 1 pilot projects, with GIZ/IDB/World Bank financing, positioning Peru as a Latin American benchmark in low-carbon construction."
+    },
+    {
+      "text": "Actualizar las normas peruanas de construcción para incorporar el tratamiento del concreto con dióxido de carbono.",
+      "quote": "Implementation in Peru is technically and economically viable, as demonstrated by the PUCP-MINAM pilot (35 MPa, −28% footprint, 4-year ROI), but requires: NTP 334.090 and RNE E.060 updates, 20% income tax incentives, a sectoral training programme, and a state guarantee fund for SME constructors."
+    },
+    {
+      "text": "Investigar en el Perú cómo se comportan ante sismos los elementos estructurales hechos con concreto tratado y fibras.",
+      "quote": "Future applied research in Peru must prioritise the seismic behaviour of structural elements Page 12/17 manufactured with sc-CO₂ mixed concrete, combined with steel or polypropylene fibres to ensure compliance with capacity design requirements of RNE E.060 and standard E.068 for limited ductility walls."
+    },
+    {
+      "text": "Ajustar las condiciones de tratamiento para los cementos peruanos y la altura de los Andes.",
+      "quote": "These conditions must be re-calibrated for Peruvian cements with natural pozzolan additions and Andean altitudinal conditions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

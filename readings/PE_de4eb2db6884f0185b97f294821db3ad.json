@@ -43,7 +43,10 @@
       ],
       "place": "fincas ganaderas de la región San Martín",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las fincas lecheras de San Martín, el metano de la digestión fue la mayor fuente de gases que calientan el clima.",
@@ -63,7 +66,10 @@
       ],
       "place": "fincas ganaderas de la región San Martín",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En fincas de San Martín, combinar árboles y pastos podría reducir casi una quinta parte el metano del ganado por unidad de producción.",
@@ -86,7 +92,10 @@
       ],
       "place": "fincas ganaderas de la región San Martín",
       "period": "hacia 2034",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En fincas de San Martín, los bloques nutritivos podrían reducir el metano del ganado por unidad de producción y resultar rentables.",
@@ -109,9 +118,19 @@
       ],
       "place": "fincas pastoriles de la región San Martín",
       "period": "durante 10 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los efectos de los árboles y los bloques se calcularon con modelos; no se comprobaron en una prueba prolongada en campo. Los resultados no permiten afirmar que las estrategias funcionen igual en todas las fincas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de la producción de leche y simularon el uso de árboles y bloques nutritivos en pequeñas fincas del trópico húmedo peruano.",
+    "quote": "Este estudio tuvo como objetivo calcular la huella de carbono (HC) de la producción de leche mediante el uso del análisis de ciclo de vida y realizar la evaluación económica y ambiental (EEA) por modelación, de la implementación de sistemas silvopastoriles (SSP) y uso de bloques multinutricionales (BMN) en pequeñas fincas ganaderas del trópico húmedo peruano."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

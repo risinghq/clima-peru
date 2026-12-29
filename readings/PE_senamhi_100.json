@@ -81,7 +81,8 @@
       ],
       "place": "Amazonía occidental",
       "period": "2000–2009",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Desde abril, pronósticos del Atlántico podían ayudar a anticipar la sequía y los incendios en la Amazonía occidental, incluida parte del Perú.",
@@ -100,9 +101,19 @@
       ],
       "place": "Amazonía occidental",
       "period": "2010",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El modelo no considera cambios en el uso de la tierra ni factores sociales o económicos que también influyen en los incendios. La relación entre la lluvia y el Atlántico se debilitó entre 1982 y 1999, por lo que no se puede asumir que funcione igual en todos los periodos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia de estaciones meteorológicas con incendios detectados por satélite en la Amazonía occidental entre 2000 y 2009.",
+    "quote": "Using meteorological stations precipitation and the Moderate Resolution Spectroradiometer (MODIS) Active-Fires (AF) during 2000-2009, we show that fire anomalies vary closely with July-August-September (JAS) precipitation variability as measured by the Standardized Precipitation Index (SPI)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

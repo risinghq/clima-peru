@@ -37,7 +37,10 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Perú, las nuevas reglas para evaluar los bosques aún no se habían adoptado cuando se hizo el estudio.",
@@ -53,9 +56,36 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio evaluó los avances institucionales, pero no permite afirmar cuánto se redujeron la deforestación o las emisiones. Sus resultados describen la situación estudiada hasta 2017 y pueden haber cambiado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la vigilancia de los bosques en Perú, Indonesia y Tanzania mediante entrevistas, observación y revisión de documentos.",
+    "quote": "External validity was enhanced, first, through triangulation of data methods and sources, member validation (through follow-up interviews (see Chapter 5)), and combining both primary (in-depth interviews, observation) and secondary data (analysis of national REDD+ policy documents) (Chapter 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la participación de los grupos interesados en las decisiones sobre la vigilancia de los bosques.",
+      "quote": "This suggests that countries should organize a more inclusive MRV policy discourse."
+    },
+    {
+      "text": "Fortalecer las entidades existentes que evalúan los bosques en los países que desarrollan sistemas de vigilancia.",
+      "quote": "The study thus suggest that countries developing their national forest monitoring systems for REDD+, and their donors, should consider strengthening existing agencies for forest assessments instead of developing entirely new ones."
+    },
+    {
+      "text": "Mantener y ampliar el financiamiento de donantes para países que necesitan apoyo para vigilar sus bosques.",
+      "quote": "Such donor investments should thus be sustained and extended to cover more REDD+ countries needing support in order for REDD+ to be effective."
+    },
+    {
+      "text": "Investigar cómo afectan las disputas entre entidades públicas a la aplicación de la vigilancia de los bosques.",
+      "quote": "Future analysis of REDD+ MRV could explore how bureaucratic politics affect institutionalization of REDD+ MRV and other international discourses."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

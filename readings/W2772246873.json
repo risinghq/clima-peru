@@ -44,7 +44,8 @@
       ],
       "place": "microcuenca de Simirís y subcuenca de Las Damas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Simirís, doce eventos de El Niño y diez sequías golpearon de forma importante los medios de vida de la comunidad.",
@@ -68,7 +69,8 @@
       ],
       "place": "Comunidad Campesina de Simirís",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Simirís, la gente enfrenta El Niño y las sequías guardando semillas, mezclando cultivos y compartiendo variedades con comunidades vecinas.",
@@ -89,9 +91,19 @@
       ],
       "place": "Comunidad Campesina de Simirís",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que estas prácticas eviten por sí solas las pérdidas ni que funcionen igual en otras comunidades. Los escenarios hacia 2035 son posibles condiciones futuras, no predicciones seguras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la diversidad de cultivos, el clima y la adaptación en Simirís y Las Damas con percepciones locales e información científica.",
+    "quote": "La investigación se realizó en función a tres objetivos secundarios, los cuales se desarrollaron en torno a los temas de agrobiodiversidad, clima y adaptación al cambio climático en base a percepciones locales e información científica."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

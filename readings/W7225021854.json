@@ -43,7 +43,10 @@
       ],
       "place": "humedal costero El Paraíso",
       "period": "posteriores a 2000",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Después de 2000, al humedal peruano El Paraíso llegó más materia orgánica no terrestre y nitrógeno asociado a la actividad humana.",
@@ -67,9 +70,17 @@
       ],
       "place": "humedal costero El Paraíso",
       "period": "desde la década de 1990",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que la expansión urbana, agrícola y ganadera causó por sí sola el cambio en la materia orgánica. Sus resultados provienen de cuatro testigos de 18 cm y no representan a todos los humedales costeros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recolectaron cuatro muestras de sedimento en el humedal El Paraíso y midieron su carbono y nitrógeno en capas de 1 cm.",
+    "quote": "Se recolectaron cuatro testigos de sedimento de 18 cm (PA1–PA4), seccionados cada 1 cm, en los que se determinaron el carbono orgánico total (COT), el nitrógeno total (NT) y los isótopos estables δ¹³C y δ¹⁵N."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

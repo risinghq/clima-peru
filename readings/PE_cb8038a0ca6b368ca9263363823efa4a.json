@@ -45,7 +45,8 @@
       ],
       "place": "ciudad de Pucallpa",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pucallpa, tres de cada cuatro personas encuestadas dijeron que la temperatura ha aumentado mucho en los últimos años.",
@@ -69,9 +70,30 @@
       ],
       "place": "ciudad de Pucallpa",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio recoge percepciones y respuestas de habitantes urbanos, no mediciones meteorológicas directas. Sus resultados no permiten afirmar que la temperatura o las lluvias hayan cambiado realmente ni que una causa específica haya producido esos cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 383 habitantes urbanos de Pucallpa en 2022 con 17 preguntas sobre los cambios del clima y sus conocimientos.",
+    "quote": "Se realizaron encuestas de 17 preguntas, con duración de 5 a 10 minutos aproximadamente, las cuales fueron procesadas y analizadas con el Programa SPSS 26."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar lo que saben y perciben sobre el clima los habitantes de zonas rurales y agrícolas con quienes viven en otras zonas.",
+      "quote": "Se recomienda realizar temas afines a la investigación en zonas rurales, alejadas o agrícolas para poder comparar la percepción y conocimientos de pobladores con diferentes realidades, ecosistemas o modo de vida."
+    },
+    {
+      "text": "Comparar lo que saben y perciben sobre el clima personas de distintas edades y su interés por el tema.",
+      "quote": "Se recomienda profundizar este tema considerando las edades y contrastarlas en el percibir y conocer con respecto a las generaciones antiguas y nuevas, de tal manera poder analizar también el grado de interés por los grupos de edades."
+    },
+    {
+      "text": "Preparar a quienes realizan encuestas sobre el clima para responder las dudas de las personas encuestadas.",
+      "quote": "Por último, pero no menos importante, al momento de realizar este tipo de encuestas, el encuestador debe estar preparado para poder absolver sobre cualquier duda que pueda tener el encuestado, y de esa manera poder tener resultados más precisos y con mayor claridad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,9 +54,19 @@
       ],
       "place": "Facultad de Ciencias Biológicas de la Universidad Ricardo Palma",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto disponible no explica cómo se midió el consumo ni durante cuánto tiempo. Tampoco permite saber si se obtendría la misma reducción en otros edificios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Implementaron tres tipos de muros verdes en las fachadas este y oeste de una facultad de Lima.",
+    "quote": "La implementación de los tres tipos de muros verdes, que evitan el calentamiento de los muros de ladrillo, por su sombra y por su valor de transmitancia térmica, han permitido reducir en 80% el consumo energético, debido a la mejor performance térmica de los ambientes colindantes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

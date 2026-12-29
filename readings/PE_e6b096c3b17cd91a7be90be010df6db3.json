@@ -54,7 +54,8 @@
       ],
       "place": "cuenca del lago Titicaca",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las sequías del altiplano puneño se relacionaron más con aguas anómalamente cálidas del Pacífico central que con las del este.",
@@ -75,9 +76,22 @@
       ],
       "place": "cuenca del lago Titicaca",
       "period": "1980–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que la lluvia esté disminuyendo, porque las tendencias analizadas no fueron estadísticamente significativas. Tampoco prueba que las condiciones del Pacífico causen por sí solas las sequías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el riesgo de sequía por distrito en la cuenca peruana del Titicaca con datos de lluvia de 1981 a 2016 e indicadores sociales y físicos.",
+    "quote": "The present research has assessed the spatial distribution of drought risk in the Titicaca Lake Basin located in Peruvian territory for a district scale, based on hazard and vulnerability."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar medidas preventivas para reducir los daños de la sequía en la región altoandina de Puno.",
+      "quote": "Therefore, based on the pre-sent study where the districts with the highest risk of droughts are identified, is important that decision-makers and the population can develop preventive measures to mitigate and reduce the impacts of the drought phenom-enon in the high-Andean region of Puno."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

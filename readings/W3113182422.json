@@ -42,9 +42,22 @@
       ],
       "place": "Cordillera Negra",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La visita de campo no permite saber qué proporción de todas las represas de la cordillera presenta estos problemas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron las represas de lagunas de la Cordillera Negra durante una visita de campo en 2019.",
+    "quote": "During the field visit conducted in 2019, many of the visited dams (both traditional and modern) were documented to leak through; attempts to retain as much water as possible also led to the intentional blocking of spillways, reducing dam freeboard to only tens of cm in some cases."
+  },
+  "recommendations": [
+    {
+      "text": "Gestionar adecuadamente y de forma continua las lagunas de la Cordillera Negra.",
+      "quote": "These observations suggest that glacial lakes can successfully be used in water mangement, however, they need to be managed properly and continuously."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

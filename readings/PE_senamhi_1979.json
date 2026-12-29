@@ -91,7 +91,8 @@
       ],
       "place": "cuencas con glaciares de los Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, el deshielo podría sostener los ríos por un tiempo, pero el alivio sería temporal.",
@@ -110,9 +111,17 @@
       ],
       "place": "cuencas con glaciares de los Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son resultados preliminares para cuencas seleccionadas y dependen de escenarios de lluvia. No permiten estimar cuánto disminuirá el agua en todas las cuencas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua que corre por cuencas con glaciares de los Andes peruanos bajo distintos escenarios de clima y lluvia.",
+    "quote": "Thereafter, we model future runoff for different climate scenarios, including the possibility of strongly reduced precipitation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

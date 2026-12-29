@@ -42,9 +42,28 @@
       ],
       "place": "costa norte del Perú",
       "period": "2011",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no mide cuántas personas contrataron el seguro ni demuestra que su reformulación haya mejorado la protección. Sus conclusiones combinan revisión bibliográfica y entrevistas, no una evaluación estadística del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron bibliografía y experiencias en América Latina, y realizaron entrevistas durante misiones en Perú y Guatemala.",
+    "quote": "This paper was commissioned by the Inter-American Development Bank (IDB) in coordination with the Sustainable Energy and Climate Change Unit (ECC) and the Multilateral Investment Fund (MIF), and it was prepared on the basis of bibliographic reviews, experience in the Latin American region, and interviews that were carried out during missions in Peru and Guatemala."
+  },
+  "recommendations": [
+    {
+      "text": "Ofrecer seguros contra el cambio climático a las entidades de microfinanzas para evitar que reduzcan sus servicios en zonas de riesgo.",
+      "quote": "In order to avoid this sce-nario, MFIs should have insurance against CC."
+    },
+    {
+      "text": "Combinar los ahorros con seguros para reducir los riesgos del cambio climático.",
+      "quote": "Combine savings products with insurance in order to reduce the risks associated with climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

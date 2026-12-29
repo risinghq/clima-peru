@@ -40,7 +40,10 @@
       ],
       "place": "quebrada Quilcayhuanca",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Quilcayhuanca, hablar de los cambios ambientales causó tristeza a participantes de una investigación.",
@@ -59,9 +62,22 @@
       ],
       "place": "quebrada Quilcayhuanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El artículo relata experiencias de una comunidad y no permite saber si ocurren del mismo modo en otras. La autora señala que su investigación no demostró cambios medibles en las relaciones de poder.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Investigaron junto con campesinos de Quilcayhuanca los efectos del clima y la adaptación durante cuatro años en los Andes peruanos.",
+    "quote": "Drawing on four years of collaborative ethnographic climate research in the Peruvian Andes with campesinos of Quilcayhuanca, I argue that resituating Participatory Action Research (PAR) within a feminist and indigenous ethics of care more fully aligns with the radical participatory praxis for culturally appropriate transformation and the liberation of oppressed groups."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar en cuenta las particularidades de cada lugar y comunidad al investigar con sus habitantes.",
+      "quote": "The concern for replicability is thus not about creating a relational research model to be implemented anywhere and everywhere, but rather an ethico-political framework that, when applied to a grounded context, will and should reflect the unique particularities of that place and of that community."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

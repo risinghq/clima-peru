@@ -38,7 +38,8 @@
       ],
       "place": "sector Pushnococha, cuenca de la laguna Langui-Layo",
       "period": "abril–julio de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cusco, las lagunas de Kancayllani y Chakicocha pierden más agua por evaporación y la renuevan más lentamente.",
@@ -57,7 +58,8 @@
       ],
       "place": "sectores Kancayllani y Chakicocha, cuenca de la laguna Langui-Layo",
       "period": "abril–julio de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca de Langui-Layo, los manantiales analizados podrían alimentarse de lluvias recientes.",
@@ -76,9 +78,22 @@
       ],
       "place": "cuenca de la laguna Langui-Layo",
       "period": "abril–julio de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis isotópico solo cubrió abril y julio de 2024, por lo que no describe todo el ciclo anual. Los autores señalan que falta una línea de lluvias local y un modelamiento hidrológico para consolidar las conclusiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras de lagunas, riachuelos y manantiales de la cuenca de Langui-Layo, en Cusco, recogidas en abril y julio de 2024.",
+    "quote": "Por temas presupuestales y disponibilidad de laboratorio solo se analizaron muestras de abril (fin periodo de lluvias) y julio (periodo seco) del año 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la descarga de agua de la laguna Chakicocha, donde la evaporación es importante.",
+      "quote": "o El sector de Chakicocha conto con 03 puntos de muestreo (01 laguna y 02 de manantiales), la laguna presenta una baja renovación de aguas (baja infiltración), con una tasa de evaporación importante (recomendable priorizar su descarga), el manantial se ve más influenciado por la infiltración directa de las últimas lluvias que por parte de la laguna del sector."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

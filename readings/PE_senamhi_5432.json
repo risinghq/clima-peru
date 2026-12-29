@@ -63,7 +63,8 @@
       ],
       "place": "Altiplano peruano",
       "period": "hacia 2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con riego, la papa podría rendir hasta 40% más en Juliaca hacia mediados de siglo, sobre todo la variedad Andina.",
@@ -86,7 +87,10 @@
       ],
       "place": "Juliaca",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Juliaca y Taraco, sembrar papa a inicios de diciembre podría rendir más que hacerlo a mediados de octubre.",
@@ -106,9 +110,28 @@
       ],
       "place": "Taraco y Juliaca",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las proyecciones varían bastante entre modelos climáticos, especialmente en el escenario de emisiones altas. El estudio no permite saber si las medidas serían rentables o socialmente viables para las comunidades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los posibles rendimientos de tres variedades de papa en Taraco y Juliaca con datos de ensayos de 2018 a 2021 y escenarios climáticos futuros.",
+    "quote": "Este estudio evaluó los efectos del cambio climático sobre el rendimiento de tres variedades de papa (Imilla Blanca, Imilla Negra y Andina) en Taraco y Juliaca, usando el modelo AquaCrop calibrado y validado con datos experimentales entre 2018 y 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar las fechas de siembra de papa en Juliaca y Taraco ante los cambios del clima.",
+      "quote": "Este hallazgo refuerza la necesidad de ajustar los calendarios agrícolas como medida de resiliencia, en concordancia con revisiones recientes que destacan el papel de la innovación en prácticas culturales frente a escenarios de mayor variabilidad climática (Southern et al., 2025; Lakatos et al., 2023)."
+    },
+    {
+      "text": "Investigar si las medidas de adaptación son viables económica y socialmente para las comunidades campesinas del Altiplano.",
+      "quote": "No obstante, los resultados también ponen de relieve la necesidad de desarrollar inves-tigaciones futuras que integren simulaciones biofí-sicas con evaluaciones socioeconómicas a nivel es-pacial, a fin de construir escenarios más integrales que consideren no solo la productividad del cultivo, sino también la viabilidad económica y social de las medidas de adaptación en las comunidades cam-pesinas del Altiplano."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

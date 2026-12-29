@@ -69,7 +69,8 @@
       ],
       "place": "microcuenca Yanamarey, cordillera Blanca",
       "period": "2018–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Sin hielo ni nieve en Yanamarey, el caudal podría bajar una cuarta parte con emisiones altas y afectar cultivos y poblados.",
@@ -94,9 +95,17 @@
       ],
       "place": "microcuenca Yanamarey, cordillera Blanca",
       "period": "próximas décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones se basan en un solo modelo climático regional y dos escenarios de emisiones. No permiten afirmar que la misma reducción ocurrirá en toda la cordillera Blanca ni cuantifican cuántas personas o hectáreas serían afectadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el deshielo y el caudal en la microcuenca Yanamarey, usando datos diarios de temperatura y lluvia para 2013 a 2050.",
+    "quote": "La dinámica de escorrentía y derretimiento del glaciar se evaluó a la microcuenca Yanamarey en la cordillera Blanca del Perú, aplicando el enfoque conceptual semi-distribuido con los modelos GSM (Glacier Snow Melt) y SOCONT (Soil Contribution), que integra procesos hidro-glaciológicos en zona glaciar y no-glaciar, para periodo base (2013 – 2018) y futuro (2018 – 2050) con escenarios de cambio climático RCP 2.6 y RCP 8.5, utilizando datos diarios de temperatura y precipitación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

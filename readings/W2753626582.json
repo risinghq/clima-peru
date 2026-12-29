@@ -38,7 +38,10 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En suelos de montaña del Perú, las raíces contribuyeron a la pérdida de carbono al exponerlos a más calor.",
@@ -57,9 +60,19 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El efecto futuro sobre el carbono almacenado depende tanto de cuánto incorporen las plantas como de cuánto se pierda del suelo. El estudio no determina el balance final entre ambos procesos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Trasladaron hojas y muestras de suelo entre zonas de distinta altura en los Andes peruanos y realizaron pruebas de laboratorio.",
+    "quote": "Large-scale field-based manipulation experiments, translocating leaves and soil-cores across the elevation gradient (to impose an in-situ experimental warming treatment), were combined with controlled laboratory studies to examine the microbial-scale mechanisms which underlie the processes of decomposition and soil respiration observed in-situ."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

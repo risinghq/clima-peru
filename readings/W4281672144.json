@@ -38,9 +38,34 @@
       ],
       "place": "vertiente oriental de los páramos peruanos",
       "period": "2010–2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no consideran la capacidad de las plantas para acostumbrarse a nuevas condiciones ni todas sus interacciones con otras especies. También excluyen especies muy raras por falta de registros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la posible distribución de 664 plantas en los páramos andinos con datos de vegetación y clima, desde el pasado hasta 2070.",
+    "quote": "Based on VegParamo vegetation data and CHELSA bioclimatic information, I performed species distribution models for a 664 species pool, that were then contrasted between the present, future (2070) and past (LGM)."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la conservación de las plantas de páramo con alto riesgo de desaparecer de la región.",
+      "quote": "These species should be primary candidates for conservation measures, since they often are also threatened by anthropogenic activities and habitat degradation near the treeline (Hofstede et al., 2003; Peyre et al., 2018)."
+    },
+    {
+      "text": "Investigar la vulnerabilidad de las plantas de páramo para establecer prioridades de conservación.",
+      "quote": "Nevertheless, endemic species (through not necessarily super-páramo species) are predicted to follow a similar uprising trend, which suggests that the accelerated colonization process will include many native species and, which calls for further vulnerability assessment of the páramo flora with conservation priorization outcomes."
+    },
+    {
+      "text": "Analizar qué especies explican el aumento previsto de plantas en los páramos del norte.",
+      "quote": "In this case, an in-depth analysis of the composition shifts predicted to occur is necessary to establish what species are driving these distribution gains."
+    },
+    {
+      "text": "Investigar las respuestas al cambio climático de las plantas de páramo a escalas locales.",
+      "quote": "Therefore, future research focusing on climate change responses from páramo plants should incorporate a meso to microscale outlook (Cannone and Pignatti, 2014; e.g., Lenoir et al., 2017)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

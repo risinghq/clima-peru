@@ -45,9 +45,30 @@
       ],
       "place": "cuencas de los ríos de la costa norte",
       "period": "1970–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que estas variables causen los cambios del caudal. Sus autores recomiendan validar las ecuaciones mes a mes y ampliar el análisis a la costa central y sur.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales mensuales de seis ríos de la costa norte del Perú con datos del océano y la atmósfera.",
+    "quote": "Para la metodología se usan las herramientas estadísticas con el fin de encontrar la relación entre el caudal (predictando) y las variables océano - atmosféricas (predictor)."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar mes a mes el acierto de las ecuaciones para calcular el caudal de los ríos de la costa norte.",
+      "quote": "Las ecuaciones polinómicas encontradas en este estudio deben ser validadas mes a mes con el fin de poder medir su grado de acierto."
+    },
+    {
+      "text": "Analizar si la temperatura del aire en otras estaciones costeras con registros largos se relaciona con el caudal de los ríos.",
+      "quote": "Es recomendable analizar otras estaciones costeras que tengan un largo registro de la temperatura media, para encontrar alguna correlación entre esta variable y el caudal medido en la estación hidrológica."
+    },
+    {
+      "text": "Analizar la relación entre el clima y el caudal de los ríos en estaciones de la costa central o sur del Perú.",
+      "quote": "Se recomienda ampliar este estudio, analizando la correlación entre los índices climáticos y el caudal de estaciones hidrológicas ubicadas en la costa central o costa sur del Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

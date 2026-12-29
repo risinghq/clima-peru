@@ -39,7 +39,8 @@
       ],
       "place": "La Yarada",
       "period": "2023–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el valle de Huaura, el frío acumulado era favorable para la floración del palto, como en una campaña de buena producción.",
@@ -59,9 +60,17 @@
       ],
       "place": "valle de Huaura",
       "period": "mayo–junio 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La presentación no demuestra que La Niña haya causado por sí sola los cambios observados en cada cultivo. Tampoco explica con detalle cómo se obtuvieron ni qué tan representativas son todas las comparaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las condiciones del clima y la producción de fresa, mango, arroz, palto y aceituna en 2023 y 2024.",
+    "quote": "Presenta información de las características del fenómeno de la Niña y las condiciones agrometeorológicas en la producción de fresa, mango, arroz, palto y aceituna el cual realiza una comparación del 2023 y 2024."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

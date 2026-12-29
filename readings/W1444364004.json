@@ -38,7 +38,10 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los Andes peruanos, el suelo recuperó carbono cuando volvió a crecer el bosque en tierras agrícolas.",
@@ -56,9 +59,24 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no precisa cuánto tardó el suelo en recuperar el carbono ni identifica los lugares estudiados. Tampoco permite afirmar que todas las tierras agrícolas responderán de la misma manera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono del suelo y sus emisiones en tierras de los Andes tropicales bajo distintos usos, a lo largo de un gradiente de altitud de 2 600 m.",
+    "quote": "This thesis seeks to quantify soil carbon stocks, the associated soil carbon emissions and explores the drivers of soil respiration in managed tropical Andean lands over a 2600 m elevation gradient."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar la humedad y la temperatura del suelo al decidir cómo manejar su carbono y hacer predicciones del clima regional.",
+      "quote": "These factors should be taken into consideration with regards to predictions of regional temperature/precipitation climate change and soil carbon management policy in order to arrive at more realistic decisions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

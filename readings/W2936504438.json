@@ -42,9 +42,19 @@
       ],
       "place": "Amazonía peruana",
       "period": "15 años",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a un solo proyecto vial, no a toda la expansión de carreteras. Es una proyección de deforestación y emisiones, no una medición de lo ocurrido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos la posible deforestación por la expansión vial en la Amazonía peruana durante 15 años.",
+    "quote": "Para ello, se construyeron diferentes modelos de aprendizaje automático (random forest, regresión logística y redes neuronales) para predecir la potencial deforestación en un periodo de 15 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

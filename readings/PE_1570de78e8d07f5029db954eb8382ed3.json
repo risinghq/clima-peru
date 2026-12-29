@@ -41,7 +41,8 @@
       ],
       "place": "provincia de Maynas",
       "period": "2024–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la vaciante extrema, algunos embarcaderos de Maynas obligan a mover materiales a mano, con alto riesgo.",
@@ -61,7 +62,8 @@
       ],
       "place": "provincia de Maynas",
       "period": "2024–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante la vaciante, en Maynas se improvisan rutas y entregas porque la carga no se planifica con anticipación ni sigue protocolos claros.",
@@ -82,7 +84,10 @@
       ],
       "place": "provincia de Maynas",
       "period": "2024–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Si se interrumpe el transporte por río, Maynas tiene pocas rutas terrestres de apoyo para abastecer las obras.",
@@ -103,9 +108,30 @@
       ],
       "place": "provincia de Maynas",
       "period": "2024–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio se basa en entrevistas cualitativas a actores locales, por lo que no mide cuánto cambia cada efecto ni permite generalizarlo a toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a técnicos, proveedores y operadores logísticos locales sobre el suministro de materiales para obras viales en Maynas, Loreto.",
+    "quote": "La metodología empleada fue de enfoque cualitativo, con un diseño fenomenológico, basado en entrevistas a técnicos, proveedores y operadores logísticos locales."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar alertas tempranas sobre el nivel de los ríos Nanay, Itaya y Amazonas para anticipar el abastecimiento en Maynas.",
+      "quote": "Respecto al objetivo específico 1, se recomienda al Gobierno Regional de Loreto, en coordinación con el Ministerio de Transportes y Comunicaciones (MTC), implementar un sistema de monitoreo hidrométrico anticipado y alertas tempranas en los principales tramos fluviales de Maynas (Nanay, Itaya y Amazonas), con protocolos 62 logísticos de respuesta para el abastecimiento de insumos críticos."
+    },
+    {
+      "text": "Instalar rampas móviles en los embarcaderos críticos de Maynas para mantener las operaciones durante las bajantes extremas.",
+      "quote": "Respecto al objetivo específico 2, se recomienda al Gobierno Regional de Loreto, en coordinación con el Ministerio de Transportes y Comunicaciones (MTC), la implementación y puesta en servicio de rampas portuarias provisionales móviles con Diseño modular de estructura metálica anticorrosiva, de baja inversión en los embarcaderos críticos de Maynas para mantener la operatividad logística durante periodos de bajante extrema."
+    },
+    {
+      "text": "Organizar la carga y descarga en las zonas críticas de Maynas con horarios, registros y responsabilidades definidos.",
+      "quote": "Respecto al objetivo específico 3, se recomienda al Gobierno Regional de Loreto, en coordinación con el Ministerio de Transportes y Comunicaciones (MTC), implementar un protocolo operativo básico de gestión de carga fluvial en zonas críticas de embarque y desembarque, que incluya cronogramas de turnos, registro de 63 volúmenes, condiciones de almacenamiento y roles definidos entre operadores."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

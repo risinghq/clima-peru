@@ -40,9 +40,19 @@
       ],
       "place": "Lomas de Amancaes",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación considera la vegetación sobre el suelo y los primeros 20 centímetros de tierra. No permite saber cuánto carbono hay a mayor profundidad ni cuánto capturan las lomas cada año.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono en muestras de vegetación y de los primeros 20 centímetros de suelo de las Lomas de Amancaes, en Lima.",
+    "quote": "Se tomaron muestras de la biomasa vegetal aérea y del suelo (0 – 20 cm de profundidad), midiendo el carbono almacenado en ambos compartimentos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

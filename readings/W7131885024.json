@@ -89,9 +89,19 @@
       ],
       "place": "río Rímac",
       "period": "julio de 2024–septiembre de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto describe un sistema propuesto y prototipos, pero no demuestra que reduzcan daños ni que funcionen durante un evento de El Niño. Tampoco informa umbrales de alerta ni resultados de pruebas en una emergencia real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron datos de temperatura, acidez y nivel del agua con sensores y un dron en el río Rímac, entre julio de 2024 y septiembre de 2025.",
+    "quote": "The data was collected from the Rímac River in Peru between July 2024 and September 2025, with the expectation that the proposed research will be useful to the communities during future ENSO even."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,7 +47,8 @@
       ],
       "place": "río Amazonas, estación ENAPU",
       "period": "2023-2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En gran parte de la cuenca Tamshiyacu llovió menos y hubo menos días de lluvia durante dos años hidrológicos seguidos.",
@@ -67,7 +68,8 @@
       ],
       "place": "cuenca Tamshiyacu",
       "period": "2022-2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Tamshiyacu, la falta de lluvia se asoció con bajos caudales hasta casi un año después.",
@@ -90,9 +92,17 @@
       ],
       "place": "cuenca Tamshiyacu",
       "period": "1981-2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que El Niño o el Atlántico hayan causado por sí solos la sequía; los presenta como condiciones que la favorecieron. Parte de las series de caudal fue completada con simulaciones, y la estación Borja tuvo un ajuste limitado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de estaciones y de observación a distancia en la Amazonía peruana durante el año hidrológico 2023-2024.",
+    "quote": "El presente estudio tiene el objetivo de caracterizar la sequía hidrológica en la vertiente Amazónica peruana (VAP) durante el año hidrológico 2023-2024, integrando datos hidrométricos de estaciones y productos de sensoramiento remoto relacionado con precipitación, OLR, temperatura superficial del mar, entre otros."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

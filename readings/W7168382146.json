@@ -95,7 +95,8 @@
       ],
       "place": "región de Tacna",
       "period": "2081–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con un calentamiento intermedio, una cuarta parte del hábitat actual de la queñua en Tacna no tendría refugio más arriba a menos de un kilómetro hacia 2100.",
@@ -119,9 +120,26 @@
       ],
       "place": "región de Tacna",
       "period": "2081–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio mide exposición climática, no demuestra que la especie vaya a extinguirse: no resolvió cuánto sobreviven, se reproducen o se dispersan los árboles. El análisis de refugios no considera posibles refugios justo al otro lado de la frontera regional.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el hábitat de la queñua hasta 2100 usando registros y datos de campo de Perú, Bolivia, Chile y Argentina.",
+    "quote": "A MaxEnt model, benchmarked against Random Forest, was calibrated on the full known range from GBIF occurrences and field plots using collinearity-filtered bioclimatic predictors and a sampling-bias-corrected background, projected as a multi-GCM ensemble under CMIP6 twenty-first-century scenarios, and validated externally against 148 field-mapped stand polygons (12,874 ha)."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los refugios de queñua en las zonas más altas del Altiplano mediante la coordinación entre Perú y Bolivia.",
+      "quote": "These results argue for anticipatory ex situ conservation and Peru–Bolivia cross-border protection of the highest-elevation Altiplano refugia, before the vertical escape route closes."
+    },
+    {
+      "text": "Probar el traslado de queñuas hacia las zonas más altas disponibles de Tacna y reducir la presión sobre los bosques restantes.",
+      "quote": "Under the intermediate SSP245 trajectory, by contrast, the highest-elevation portion of the range persists (centroid rising to 4580 m) as a genuine in situ refugium: here protection and assisted-migration trials toward the highest available ground in Tacna (e.g., the northern flanks of Volcán Yucamane and the >4500 m crests near the Bolivian border) are warranted for early action, alongside relief of the ongoing land-use pressure on the remaining stands [13]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

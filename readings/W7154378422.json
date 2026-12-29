@@ -62,7 +62,8 @@
       ],
       "place": "regiones andinas del Perú",
       "period": "2019–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, entre el 10 % y el 60 % de los incendios coincidieron con zonas de peligro alto a extremo en las temporadas de mayor actividad.",
@@ -85,9 +86,23 @@
       ],
       "place": "regiones amazónicas del Perú",
       "period": "2019–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El modelo no representa bien la costa y en la Amazonía funciona mejor al juntar los niveles muy alto y extremo. Los registros oficiales son aproximados y pueden omitir incendios remotos o de gran altura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Vigilar continuamente el peligro de incendios para reducir la posibilidad de que las quemas se conviertan en incendios forestales.",
+      "quote": "To reduce the likelihood of such burns developing into wildfires, continuous monitoring of wildfire hazard is essential."
+    },
+    {
+      "text": "Usar programas que aprenden de los datos para mejorar los mapas de peligro de incendios en los Andes y la Amazonía.",
+      "quote": "Finally, the integration of machine learning and deep learning approaches is recommended to further enhance the generation of wildfire 490 hazard maps in Andean–Amazonian regions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -53,7 +53,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, los glaciares suelen tener un balance de hielo menor al promedio con El Niño y mayor con La Niña.",
@@ -73,9 +74,17 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La falta de mediciones locales largas y de buena calidad impidió cuantificar con detalle el papel de la humedad. La relación entre El Niño y los cambios en los glaciares falla en algunos años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 41 años de cambios anuales reconstruidos del hielo de los glaciares de la Cordillera Blanca y su relación con el clima.",
+    "quote": "A 41-year-long reconstructed annual mean glacier mass balance record from the Cordillera Blanca, Peru, was investigated for its climate sensitivity toward temperature, humidity and precipitation, and its links with the large-scale atmospheric circulation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

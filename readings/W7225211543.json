@@ -66,7 +66,8 @@
       ],
       "place": "comunidades del estudio Young Lives en Perú",
       "period": "primeros 1 000 días de vida",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Más de uno de cada cuatro niños vivió al menos un episodio de lluvia anormal en sus primeros mil días en las comunidades peruanas estudiadas.",
@@ -91,7 +92,8 @@
       ],
       "place": "comunidades del estudio Young Lives en Perú",
       "period": "primeros 1 000 días de vida",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las lluvias anormalmente abundantes o escasas se asociaron con mayor inseguridad alimentaria en los hogares peruanos estudiados.",
@@ -114,7 +116,8 @@
       ],
       "place": "hogares de las comunidades del estudio Young Lives en Perú",
       "period": "año previo a la entrevista",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, los niños afectados por lluvias anormales que recibieron apoyo de Juntos después mostraron mejor control de sus impulsos.",
@@ -136,9 +139,28 @@
       ],
       "place": "hogares beneficiarios de Juntos en Perú",
       "period": "después de los primeros 1 000 días de vida",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La muestra no representa a todo el Perú. Los autores no pueden vincular directamente los mecanismos de ingresos y nutrición con los efectos cognitivos, y Juntos no fue asignado al azar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia mensual con pruebas de habilidades mentales de niños y niñas en comunidades del Perú.",
+    "quote": "By matching novel data on four FCSs from the Young Lives Study with gridded rainfall data at a community level, we are able to use a fixed-effects strategy to identify the possible impacts of these shocks on these cognitive skills."
+  },
+  "recommendations": [
+    {
+      "text": "Reforzar los esfuerzos de la comunidad internacional para reducir el calentamiento global.",
+      "quote": "Moreover, the international community must strengthen efforts to reduce global warming and, with it, the severity and persistence of these shocks."
+    },
+    {
+      "text": "Investigar cómo las lluvias anormales al inicio de la vida afectan el desarrollo de habilidades mentales.",
+      "quote": "Future studies should focus on understanding better the mechanisms behind the relationship between early exposure to rainfall shocks and FCS formation, as 23 they could help to develop better prevention policies to mitigate the negative effects of these shocks in the context of climate change and poverty."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

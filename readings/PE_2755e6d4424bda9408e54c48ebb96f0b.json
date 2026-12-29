@@ -39,7 +39,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, 43 % de los encuestados se considera poco consciente al comprar ropa de moda rápida.",
@@ -58,7 +59,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Perú, 10 % de los encuestados está muy de acuerdo en que orienta sus compras hacia marcas más sostenibles.",
@@ -77,9 +79,30 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La encuesta fue en línea y reunió 182 respuestas, por lo que no permite afirmar que los resultados representen a toda la población peruana. Tampoco demuestra que la falta de información o la publicidad causen directamente esas percepciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron por internet a consumidores peruanos y españoles y compararon sus respuestas sobre la moda rápida.",
+    "quote": "El análisis se basa en información obtenida de encuestas online, a partir de las cuales se halló que los consumidores consideran a las multinacionales fast fashion como “no tan dañinas para el medio ambiente”, percepción que estaría condicionada por la escasa información que hay sobre el accionar de estas empresas en las plataformas de redes sociales."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer un impuesto a las industrias textiles más contaminantes y exigir que publiquen cómo fabrican las prendas.",
+      "quote": "Podría, por ejemplo, establecerse un impuesto a las industrias más contaminantes del sector textil y un marco legal que exija la publicación de los procesos de fabricación de las prendas para evitar el greenwashing."
+    },
+    {
+      "text": "Informar a la población peruana sobre el daño ambiental que causan diversas industrias mediante campañas del Gobierno.",
+      "quote": "En relación a los resultados de la investigación sobre la búsqueda de los peruanos de dirigir sus acciones cotidianas a la sostenibilidad, las autoridades del Gobierno peruano podrían iniciar campañas en pro de la protección ambiental informando acerca del daño que generan diversas industrias."
+    },
+    {
+      "text": "Difundir en España las normas que favorecen una producción de ropa más sostenible.",
+      "quote": "En cuanto al Gobierno español, dado que este sí ha implementado varias normativas a favor de la producción sostenible, regulando incluso a marcas nacionales como Zara, se debe trabajar en difundir más esta información."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

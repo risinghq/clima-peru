@@ -77,7 +77,8 @@
       ],
       "place": "costa peruana",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si el planeta sigue calentándose, los episodios de lluvias extremas por El Niño costero podrían ser más frecuentes frente al Perú.",
@@ -97,9 +98,17 @@
       ],
       "place": "costa peruana",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La proyección no indica cuántos eventos ocurrirán exactamente en cada departamento. El pronóstico fue evaluado para un solo evento, el de 2017.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pronósticos de lluvia en la costa peruana con observaciones y usaron 22 modelos para evaluar cambios entre 1900 y 2100.",
+    "quote": "To evaluate how the extreme coastal El Niño changes under global warming, we used the output of 22 models during 1900–2100 from the Coupled Model Intercomparison Project phase 5 (ref. 39) (CMIP5) organized by the Program for Climate Model Diagnosis and Intercomparison."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

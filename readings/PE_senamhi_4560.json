@@ -62,7 +62,8 @@
       ],
       "place": "estación Tananta, provincia de Tocache",
       "period": "1964–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, hacia 2050 Tocache podría tener menos lluvia casi todo el año, salvo en invierno.",
@@ -85,7 +86,8 @@
       ],
       "place": "provincia de Tocache",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, hacia 2050 los días de invierno podrían ser hasta 3,4 grados más calientes en Tocache.",
@@ -108,7 +110,8 @@
       ],
       "place": "distritos de Pólvora, Shunte y Tocache",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, hacia 2050 las noches de invierno podrían ser hasta 3,3 grados más cálidas en Tocache.",
@@ -131,9 +134,22 @@
       ],
       "place": "distritos de Pólvora, Tocache, Uchiza y Nuevo Progreso",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden al escenario de emisiones más altas y al periodo 2036–2065; no son una predicción segura. El estudio no calcula directamente los daños en la agricultura, la salud u otras actividades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las tendencias de lluvia y temperatura con datos de la estación Tananta, en Tocache, de 1964 a 2023.",
+    "quote": "A partir de esta información climática obtenida de esta estación en el periodo 1964-2023, se calcularon las tendencias del clima medio a través del uso del software R con la librería “ClimIndVis”."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los riesgos actuales y futuros en Tocache para aplicar medidas de adaptación y mitigación.",
+      "quote": "Por lo tanto, se sugiere prestar atención y evaluar los riesgos actuales y futuros, considerando esta información para implementar medidas adecuadas de adaptación y mitigación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

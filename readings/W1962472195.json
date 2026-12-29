@@ -134,7 +134,8 @@
       ],
       "place": "plataforma continental frente a Pisco",
       "period": "1450–1800",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 1050 y 1450, los sedimentos frente a Pisco pasaron de recibir más material de los ríos a recibir más transportado por el viento.",
@@ -154,9 +155,22 @@
       ],
       "place": "plataforma continental frente a Pisco",
       "period": "1050–1450",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El registro reconstruye cambios relativos en lluvias y vientos, pero no entrega sus valores exactos año por año. Los autores señalan que se necesitan registros más detallados y modelos para entender mejor la conexión entre el Pacífico y el Atlántico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el tamaño de los granos en dos muestras de sedimentos del fondo marino frente a Pisco, que registran unos 1 000 años.",
+    "quote": "Here, we present the grain size distribution of a composite record of two laminated sediment cores retrieved from the Peruvian continental shelf that record the last ∼ 1000 years at a sub-decadal to centennial time-series resolution."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los vientos del pasado con mayor precisión temporal y simulaciones para entender la relación entre los océanos Pacífico y Atlántico.",
+      "quote": "Further studies of the paleo-wind reconstruction at high time resolution, combined with model simulation, are needed to better understand the inter-play between the Pacific and Atlantic Ocean connection on climate variability as evidenced by McGregor et al. (2014) in the modern Pacific climate pattern."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

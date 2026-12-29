@@ -43,7 +43,8 @@
       ],
       "place": "estación hidrométrica de Antapucro",
       "period": "hacia un evento de cien años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una avenida de cien años podría ensanchar el cauce del Lurín al erosionar sus riberas y mover sus meandros.",
@@ -64,7 +65,8 @@
       ],
       "place": "parte baja del río Lurín",
       "period": "hacia un evento de cien años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El Niño Costero 2017 erosionó cultivos y riberas del río Lurín y cambió el cauce principal.",
@@ -86,9 +88,17 @@
       ],
       "place": "río Lurín",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El modelo TREX no representa la erosión en cárcavas ni en bancos, la formación de barras o la evolución de meandros. Por eso, estos resultados no permiten calcular con precisión todos los cambios futuros del cauce.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las lluvias máximas en 24 horas de 24 estaciones de la cuenca del río Lurín y simularon tormentas de seis horas.",
+    "quote": "Se ha realizado el análisis de frecuencias de la precipitación máxima en 24 horas de 24 estaciones relacionadas a la cuenca del río Lurín y se han estimado las magnitudes para distintos periodos de retorno (desarrollo de curvas IDF)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

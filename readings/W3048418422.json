@@ -64,7 +64,8 @@
       ],
       "place": "Lima metropolitana",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las inundaciones se asociaron con menos compras en algunos distritos de Lima y con más compras en otros.",
@@ -85,7 +86,8 @@
       ],
       "place": "distritos de Lima metropolitana",
       "period": "febrero de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante las lluvias en Lima, algunas farmacias, hospitales, grifos y bodegas ganaron actividad, mientras otros negocios perdieron importancia.",
@@ -106,9 +108,22 @@
       ],
       "place": "Lima metropolitana",
       "period": "febrero–marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se concentra en Lima y usa compras con tarjetas, por lo que no permite afirmar que el comportamiento fue igual en todo el Perú ni incluir a quienes no usan tarjetas. Los autores tampoco estiman el impacto macroeconómico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las compras con tarjetas de crédito y débito en Lima entre 2016 y 2017 para comparar los hábitos de consumo a distintas escalas.",
+    "quote": "To achieve this goal, we performed a multi-scale analysis of the consumption patterns based on a credit and debit card transaction dataset of roughly 6 million Peruvian citizens gathered over a 2-year period from 2016 to 2017."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los efectos de una crisis varían según la situación social y económica, el género o la edad de las personas.",
+      "quote": "We think, for instance, that it would be interesting to separately estimate the impacts for cohorts with different social-economic factors; or if a person is impacted differently based on his/her gender or age."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

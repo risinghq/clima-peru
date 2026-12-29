@@ -59,7 +59,8 @@
       ],
       "place": "provincia de Huamanga",
       "period": "27 de enero de 2010",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "Tras una granizada en Ayacucho, el peso del maíz Almidón Huancavelicano cayó más que el del Choclero.",
@@ -82,9 +83,19 @@
       ],
       "place": "provincia de Huamanga",
       "period": "2009–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El ensayo comparó solo tres variedades y un único evento de granizo. No permite generalizar los resultados a todas las variedades de maíz ni a otras zonas o granizadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron el peso de tres variedades de maíz en Ayacucho durante la campaña del 26 de septiembre de 2009 al 26 de abril de 2010.",
+    "quote": "El efecto del impacto de la granizada fue evaluado en un experimento con tres variedades de cultivo de maíz amiláceo (Choclero INIA 617; Chullpi y Almidón Huancavelicano conocido como Astilla), sembrada durante la campaña agrícola comprendida entre el 26/09/2009 al 26/04/2010."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

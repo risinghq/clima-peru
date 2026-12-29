@@ -44,7 +44,8 @@
       ],
       "place": "nevado Ananea",
       "period": "1985–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el nevado Ananea, en Puno, la temperatura máxima estuvo relacionada con los cambios en la cobertura de hielo entre 1985 y 2022.",
@@ -64,9 +65,34 @@
       ],
       "place": "nevado Ananea",
       "period": "1985–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con la temperatura no demuestra que esta sea la única causa de la pérdida glaciar. La proyección supone que las tendencias observadas continuarán; además, no incluyó información sobre la minería informal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 19 imágenes satelitales del nevado Ananea, en Puno, para calcular su superficie cubierta de hielo entre 1985 y 2022.",
+    "quote": "El objetivo de la investigación fue evaluar la variación de la cobertura glaciar de Ananea en el periodo comprendido entre 1985 y 2022, utilizando 19 imágenes LANDSAT (TM, ETM y OLI), a estas imágenes se le aplicó la calibración radiométrica, corrección atmosférica y geométrica, seguidamente el cálculo del Índice de Diferencia Normalizado de Nieve (NDSI) y, por último, la clasificación supervisada."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los cambios en la cobertura de hielo de todos los nevados de Puno y determinar las principales causas de su pérdida.",
+      "quote": "Se recomienda evaluar los cambios de la cobertura glaciar en todos los nevados de la región de Puno y determinar sus principales causas de desglaciación."
+    },
+    {
+      "text": "Determinar cuánto influye la actividad minera en la pérdida de hielo de los nevados y qué medidas podrían plantearse.",
+      "quote": "Se recomienda determinar el grado de influencia de la actividad minera que está contribuyendo a la deglaciación de los nevados y las medidas de mitigación que podrían plantearse."
+    },
+    {
+      "text": "Estudiar la calidad del agua, el suelo y el aire, y el impacto ambiental en las zonas cercanas al nevado Ananea.",
+      "quote": "Además, se recomienda realizar un estudio minucioso de la calidad del agua, suelo y aire; así como el estudio de impacto ambiental de las zonas periféricas al nevado de Ananea."
+    },
+    {
+      "text": "Vigilar cada glaciar con el satélite peruano e identificar lugares de interés para observarlos a distancia.",
+      "quote": "Por lo tanto, se recomienda implementar el monitoreo individual de los glaciares con el satélite PERUSAT-1, asimismo identificar puntos de interés para fines de estudios de percepción remota y sistemas de información geográfica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

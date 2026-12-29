@@ -40,7 +40,8 @@
       ],
       "place": "cuenca del río Ramis",
       "period": "1992–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Ramis, la lluvia de diciembre aumentó en los años recientes frente al periodo anterior.",
@@ -64,9 +65,30 @@
       ],
       "place": "cuenca del río Ramis",
       "period": "1992–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados describen el periodo analizado y no prueban que el aumento de diciembre continúe ni explican su causa. Para calibrar y validar modelos, los autores recomiendan contar con al menos 30 años de información.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvia, temperatura y caudal de la cuenca del río Ramis entre 1992 y 2015 para calcular y comprobar los caudales mensuales.",
+    "quote": "El periodo común de información de precipitación, temperatura y caudal que se ha podido encontrar en la base de datos del SENAMHI para la cuenca del río Ramis es: Calibración: 01/01/1992 - 31/12/2007 Validación: 01/01/2008 - 31/12/2015"
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los pronósticos de lluvia para la cuenca del Ramis y acceder a mapas de lluvia estacional que indiquen su incertidumbre.",
+      "quote": "Se sugiere tener acceso a mapas grillados de lluvias estacionales pronosticadas e indicando las incertidumbres con fines de optimización del modelamiento hidrológico."
+    },
+    {
+      "text": "Usar al menos 30 años de datos para ajustar y comprobar un modelo que calcule el caudal en la cuenca del Ramis.",
+      "quote": "Se recomienda contar con un período de información de 30 años por lo menos para realizar la calibración y validación de un modelo hidrológico, en este caso se ha utilizado 24 años de información."
+    },
+    {
+      "text": "Calcular la lluvia sobre la cuenca del Ramis a partir de las zonas más cercanas a cada estación para pronosticar el caudal.",
+      "quote": "En el proceso de calibracion y validacion, la mejor performance del modelo GR2M se ha obtenido empleando la precipitacion areal estimada con el metodo Thiessen y por lo tanto para fines de pronóstico operativo se debe emplear esta metodología para estimar la precipitación areal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,9 +44,24 @@
       ],
       "place": "fábrica de néctares de Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El diseño preexperimental no permite separar con certeza el efecto del modelo de otros cambios ocurridos en la fábrica. El resultado proviene de una sola fábrica y no necesariamente se repite en todas las empresas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron y usaron cuestionarios y fichas de registro para recoger datos en una fábrica de néctares de Lima.",
+    "quote": "El estudio, de enfoque cuantitativo y diseño preexperimental, empleó la observación y cuestionarios como técnicas de recolección de datos, utilizando fichas de registro como principal instrumento."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar mejoras en los procesos de empresas con problemas similares de uso de recursos y emisiones.",
+      "quote": "En este sentido, se recomienda su implementación en empresas con problemáticas similares, tomando como referencia este y otros estudios afines."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

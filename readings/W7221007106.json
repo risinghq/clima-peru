@@ -40,9 +40,30 @@
       ],
       "place": "Perú",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "No permite saber cuánto de las exportaciones de 2023 dependió de la sequía, porque no hay datos de 2024 ni registros por ruta. Los costos de transporte se basan principalmente en fuentes secundarias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron 44 documentos publicados entre 2022 y 2025 sobre la sequía del Canal de Panamá y el comercio de Colombia, Ecuador, Perú y Chile.",
+    "quote": "Se consultaron Crossref, DOAJ y los sitios web de organismos oficiales, y de 7,560 registros identificados se incluyeron 44 documentos, 29 artículos de revista y 15 informes institucionales y documentos de literatura gris, que se sintetizaron de forma narrativa y temática con cinco criterios de calidad, sin una herramienta formal de riesgo de sesgo."
+  },
+  "recommendations": [
+    {
+      "text": "Usar las estadísticas del Canal de Panamá y las cifras oficiales de cada país para decidir sobre rutas y contratos.",
+      "quote": "Para la política y la práctica, los resultados indican que los exportadores y las autoridades portuarias deberían basar sus decisiones en las estadísticas del Canal y en las cifras oficiales de cada país, y que conviene que los organismos estadísticos y la ACP publiquen la carga y las exportaciones por ruta, producto y país para que el efecto sobre el comercio pueda medirse."
+    },
+    {
+      "text": "Publicar la carga y las exportaciones por ruta, producto y país para medir los efectos sobre el comercio.",
+      "quote": "Para la política y la práctica, los resultados indican que los exportadores y las autoridades portuarias deberían basar sus decisiones en las estadísticas del Canal y en las cifras oficiales de cada país, y que conviene que los organismos estadísticos y la ACP publiquen la carga y las exportaciones por ruta, producto y país para que el efecto sobre el comercio pueda medirse."
+    },
+    {
+      "text": "Investigar los sobrecostos de reserva y espera, el caso de Chile y el efecto de las lluvias en la producción costera de Ecuador y Perú.",
+      "quote": "Futuras investigaciones podrían usar registros aduaneros por ruta de transporte de 2023 y 2024, Instituto Internacional de Investigación y Desarrollo Tecnológico Educativo INDTEC, C.A. DOI: https://doi.org/10.29394/Scientific.issn.2542-2987.2026.11.40.11.190-207 OAI-PMH: http://www.indteca.com/ojs/index.php/Revista_Scientific/oai Página | 205 Luis Adrián Sandoval Albuja."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

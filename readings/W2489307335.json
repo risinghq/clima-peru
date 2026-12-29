@@ -51,7 +51,8 @@
       ],
       "place": "Andes centrales",
       "period": "2050–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes centrales, sembrar olluco a mediados de noviembre podría dar mejores cosechas que sembrarlo antes.",
@@ -70,9 +71,36 @@
       ],
       "place": "Andes centrales",
       "period": "2024–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las proyecciones usan un solo modelo climático y datos de una temporada de cultivo. El cálculo no incorpora los posibles efectos del aumento de plagas y enfermedades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon cosechas de olluco en los Andes centrales hasta 2100, con datos de parcelas y de lluvia y temperatura de estaciones meteorológicas.",
+    "quote": "To simulate ulluco yield for 2024–2100, rainfall, temperature, and ETo results were used as inputs for the climate module of the previously validated AquaCrop model, and atmospheric CO2 concentration corresponded to the software database."
+  },
+  "recommendations": [
+    {
+      "text": "Recoger y guardar el agua de lluvia para regar el olluco cuando más lo necesita.",
+      "quote": "Water management practices such as rain harvesting can be considered a way of storing exces-sive rainwater, and complimentary irrigation systems can prevent water shortage during critical phenological stages."
+    },
+    {
+      "text": "Instalar drenajes en parcelas de olluco que se inundan con facilidad.",
+      "quote": "On the other hand, excessive soil moisture could damage the crop; therefore, drainage systems can be included in plots that become easily flooded."
+    },
+    {
+      "text": "Desarrollar variedades de olluco que formen tubérculos a mayores temperaturas y resistan el calor.",
+      "quote": "Furthermore, this is an opportunity to suggest future plant breeding programs that allow for tuberization at higher temperatures and achieve heat stress-resistant cultivars."
+    },
+    {
+      "text": "Ampliar las proyecciones de los efectos del cambio climático en cultivos esenciales para la alimentación.",
+      "quote": "Modeling studies should be increased to broaden the prediction of possible climate change effects on critical food security crops and regional agrobiodiversity conservation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,7 +57,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1970–2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Mantaro, la temperatura de la superficie del Pacífico y el Atlántico no mostró relación con las lluvias de septiembre a diciembre.",
@@ -77,9 +78,17 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1970–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica tendencias y asociaciones, pero no demuestra que el calentamiento del océano cause por sí solo la falta o el aumento de lluvia. Sus resultados se basan en la cuenca del Mantaro y no permiten extrapolar directamente a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales de lluvia de 38 estaciones de la cuenca del Mantaro entre 1970 y 2004 para clasificar las temporadas lluviosas y medir la extensión de las anomalías.",
+    "quote": "Monthly precipitation data from the period of 1970 to 2004 from 38 meteorological stations in the Mantaro river basin were used to classify the rainy seasons (September–April) of each year into anomalously dry or wet, and to determine the basin-wide extent of the anomalies based on the Standardized Precipitation Index (SPI)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -37,9 +37,26 @@
       ],
       "place": "Amazonía occidental peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa dónde se recogieron los datos dentro de la Amazonía peruana ni los años que abarcan. Los resultados sobre descomposición de madera proceden de Ecuador y no permiten afirmar que ocurriría lo mismo en Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la estructura de distintos bosques de la Amazonía occidental peruana con datos recogidos durante seis años con participación ciudadana.",
+    "quote": "In the second chapter, I describe the short-term effects of flooding regime alteration on forest structure on a tropical flooded forest of the Peruvian Western Amazon using a six-years database created through citizen science."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar especies de árboles nativas en estudios experimentales similares sobre la descomposición de la madera muerta.",
+      "quote": "According to this effect, similar experimental studies should incorporate native tree species on their evaluation."
+    },
+    {
+      "text": "Investigar durante más tiempo la descomposición de la madera muerta en bosques templados.",
+      "quote": "However, further studies with longer timescales are needed, as deadwood decay rates are slower in temperate forests than in tropical ones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

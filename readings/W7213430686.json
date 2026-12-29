@@ -50,9 +50,24 @@
       ],
       "place": "Centro de Investigación y Prevención de Desastres de la Universidad Nacional Agraria La Molina",
       "period": "2024–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La proyección mantiene constantes hasta 2100 los valores mensuales de rendimiento operativo registrados entre octubre de 2018 y diciembre de 2023. Por eso, no incorpora la degradación progresiva de los paneles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la potencia de los paneles solares en La Molina para 2024-2100 con proyecciones climáticas y registros locales de temperatura y luz solar.",
+    "quote": "Se obtuvieron series de producción mensual y anual para el periodo 2024-2100 a partir de los datos del modelo climático seleccionado, lo que permitió evaluar la evolución futura del desempeño del sistema bajo el escenario SSP5-8.5."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar evaluaciones climáticas a largo plazo en la planificación de energía renovable.",
+      "quote": "Estos resultados permiten evidenciar que cuando se desea realizar una planificación energética basada en las fuentes renovables, como la energía solar, se debe incorporar no solo criterios técnicos, sino también evaluaciones climáticas a largo plazo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

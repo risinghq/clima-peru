@@ -85,7 +85,8 @@
       ],
       "place": "Maras, provincia de Urubamba",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Maras, la falta de agua empeoró la higiene y la producción agrícola, y también golpeó los ingresos y la alimentación de los hogares.",
@@ -106,7 +107,8 @@
       ],
       "place": "Maras, provincia de Urubamba",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Maras, las familias enfrentan la falta de agua recuperando prácticas antiguas, reciclando agua y reforestando.",
@@ -126,9 +128,19 @@
       ],
       "place": "Maras, provincia de Urubamba",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio se hizo en un distrito rural y encuestó a 100 gestantes o cuidadoras, por lo que no representa a todo el Perú. Describe experiencias y percepciones, pero no demuestra que el cambio climático haya causado cada problema ni mide la eficacia de las estrategias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 100 gestantes o cuidadoras y conversaron en grupo con 22 madres en Maras, en la provincia de Urubamba.",
+    "quote": "Among survey participants, a subgroup of 22 mothers took part in focus group interviews to understand their personal experiences and concerns regarding water insecurity and climate change."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

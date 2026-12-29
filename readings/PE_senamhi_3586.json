@@ -42,7 +42,8 @@
       ],
       "place": "cuenca del río Monzón",
       "period": "1987–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2050, la temperatura promedio del Monzón podría subir 0,29 °C, sin cambios importantes en las lluvias.",
@@ -65,7 +66,8 @@
       ],
       "place": "cuenca del río Monzón",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Monzón, la deforestación no aparece vinculada directamente con los cambios de temperatura o lluvia.",
@@ -86,9 +88,17 @@
       ],
       "place": "cuenca del río Monzón",
       "period": "1987–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La proyección climática se elaboró con datos de la estación de Tingo María, por lo que no representa necesariamente cada punto de la cuenca. La correlación no permite afirmar que la deforestación cause o no cause el calentamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de la vegetación de la cuenca del río Monzón entre 1987 y 2022.",
+    "quote": "Se empleó el análisis espacial con imágenes satelitales Landsat 5 y Landsat 8 para evaluar la deforestación en el periodo 1987-2022 mediante el análisis multitemporal de cobertura vegetal."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

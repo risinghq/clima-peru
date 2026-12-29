@@ -47,9 +47,34 @@
       ],
       "place": "provincia de Chota",
       "period": "1985",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La encuesta fue exploratoria y se realizó en cuatro localidades, por lo que no permite representar con seguridad a todos los productores de Chota. Las soluciones propuestas requieren pruebas en las chacras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 140 productores de frijol en cuatro localidades de Chota durante dos días y medio, y observaron sus parcelas.",
+    "quote": "Se realizaron 140 encuestas en 2 1/2 dias en cuatro localidades de la provincia de Chota (Cuadro 3)."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar que las nuevas formas de cultivar frijol en Chota aumenten el trabajo durante la migración a la selva.",
+      "quote": "Estos hechos hacen recomendable que cualquier nueva tecnología propuesta para el frijol no involucre aumento en requerimientos de mano de obra durante la época en que emigra a trabajar en la Selva."
+    },
+    {
+      "text": "Evitar que los cambios propuestos para el cultivo de frijol en Chota reduzcan la cosecha de maíz.",
+      "quote": "Esto implica que las soluciones tecnológicas que se formulen para el cultivo de frijol, dado que se trata de un sistema asociado con el ma!z, no deben provocar reducciones en los rendimientos de éste."
+    },
+    {
+      "text": "Analizar la posibilidad de vender el frijol de Chota cuando se proponga usar productos químicos para aumentar la cosecha.",
+      "quote": "Cualquier est.uerzo por aumentar rendimientos a través de la introducción de agroqu1micos en el cultivo de frijol debe ser acompa-ñado por un estudio económico de la posibilidad de su comercialización."
+    },
+    {
+      "text": "Revisar los daños de insectos que cortan los tallos del frijol en Chota durante la etapa adecuada del cultivo.",
+      "quote": "Por eso las evaluaciones sobre éstos deben ser revisadas, buscando la etapa vegetativa adecuada para realizarlas, ya que este problema fue mencionado por los agricultores como el más grave en el establecimiento del cultivo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,9 +41,32 @@
       ],
       "place": null,
       "period": "2018–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Solo 6 de los 24 estudios se desarrollaron en Perú; parte de las conclusiones se infiere de experiencias latinoamericanas. La evidencia es heterogénea y la revisión fue narrativa, por lo que no demuestra cuánto mejora cada intervención ni prueba una relación causal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones de 2018 a 2025 sobre inversión social, agricultura y adaptación al clima en territorios andinos y de América Latina.",
+    "quote": "Se consultaron las bases de datos SciELO y Dialnet; se incluyeron artículos cuantitativos, cualitativos, mixtos o de revisión, publicados entre 2018 y 2025, que abordaran la relación entre inversión social, agricultura y adaptación climática."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar a las comunidades, el Estado y el sector privado mediante normas estables.",
+      "quote": "De estos hallazgos se desprende la necesidad de articular agendas intersectoriales que vinculen a las comunidades, el Estado y el sector privado bajo marcos regulatorios estables."
+    },
+    {
+      "text": "Comparar en distintos países los efectos a largo plazo de las políticas agrícolas inclusivas.",
+      "quote": "Las futuras investigaciones deberían centrarse en estudios comparativos longitudinales que evalúen el impacto de las políticas agrícolas inclusivas en diferentes países, así como en metodologías participativas que documenten experiencias comunitarias aún poco exploradas."
+    },
+    {
+      "text": "Investigar la tecnología y la gestión del agua considerando sus aspectos económicos, sociales y ambientales.",
+      "quote": "También se recomienda ampliar la evidencia sobre innovación tecnológica y gestión hídrica, integrando variables económicas, sociales y ambientales para orientar decisiones políticas más coherentes y efectivas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

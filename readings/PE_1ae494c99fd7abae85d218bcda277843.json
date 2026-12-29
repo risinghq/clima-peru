@@ -43,7 +43,10 @@
       ],
       "place": "Huaraz",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Huaraz, las tarifas de agua podrían no alcanzar para ampliar la infraestructura ante la pérdida de agua de deshielo.",
@@ -63,9 +66,24 @@
       ],
       "place": "Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no informa cuánto está dispuesta a pagar la población ni cuánto costaría ampliar la infraestructura. Tampoco permite afirmar cuándo dejará de fluir el agua de deshielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el interés de los residentes de Huaraz por los reservorios y los tanques mediante un experimento de elección.",
+    "quote": "Un experimento de elección ayudó a medir el interés de los residentes de Huaraz en estas dos alternativas."
+  },
+  "recommendations": [
+    {
+      "text": "Invertir en grandes obras de agua en Huaraz para adaptarse al cambio climático.",
+      "quote": "En otras palabras, los planificadores urbanos deben invertir en grandes infraestructuras para adaptarse al cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

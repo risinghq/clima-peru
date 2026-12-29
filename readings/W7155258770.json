@@ -45,7 +45,10 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Sin reforestación, el escurrimiento en parcelas de la subcuenca del río Shullcas podría casi duplicarse hacia 2030.",
@@ -68,9 +71,30 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": "2011–2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son estimaciones basadas en un modelo de escurrimiento y lluvias proyectadas, no mediciones directas del agua retenida. El estudio no demuestra cuánto de esa agua llegará efectivamente a la población o a los ríos en época seca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la pérdida de agua en 49 parcelas de la subcuenca del río Shullcas, con datos de lluvia de 2011 y proyecciones para 2030.",
+    "quote": "Se utilizó el método general analítico-sintético y método específico de simulación, donde se analizaron los datos de precipitación de los años 2011 y 2030, se aplicó la metodología de Número de Curva (CN) y el análisis geoespacial mediante sistemas de información geográfica (SIG)."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar programas de manejo de árboles y pastos y de reforestación en la subcuenca del río Shullcas.",
+      "quote": "A la Dirección Regional de Agricultura, la implementación de programas de manejo silvopastoril y reforestación utilizando especies endémicas y especies forestales que tienen valor adquisitivo y económico dentro de la subcuenca del río Shullcas, con el objetivo recuperar, mantener y mejorar la captación del recurso hídrico con fines de usos poblacionales, agrarios e industriales a fin de que la población tenga un acceso total y no restringido a este recurso satisfaciendo sus necesidades básicas y fundamentales como persona coadyuvando a mejorar su calidad de vida."
+    },
+    {
+      "text": "Desarrollar planes ante el cambio climático y recompensar el cuidado de la vegetación en la subcuenca del río Shullcas.",
+      "quote": "Al Gobierno Regional de Junín para el desarrollo de planes de contingencia y mitigación del cambio climático a nivel de la subcuenca del río Shullcas, así como mecanismos para recompensar los servicios ecosistémicos en las zonas alta y media de la subcuenca del río Shullcas para sostener la vegetación endémica."
+    },
+    {
+      "text": "Proponer planes de sensibilización para las comunidades de Acopalca, Chamisería y Vilcacoto sobre la conservación de cuencas.",
+      "quote": "A la Sub-Gerencia de Medio Ambiente del Gobierno Regional de Junín, proponer planes de sensibilización dirigido a las comunidades campesinas de Acopalca, Chamisería, Vilcacoto y otros involucrados directamente, para aportar en la conservación y mejora de las cuencas hidrográficas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

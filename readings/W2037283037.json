@@ -52,9 +52,22 @@
       ],
       "place": "norte de la vertiente del Pacífico, lago Titicaca y Amazonía",
       "period": "1983 y 1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que todos los episodios de El Niño o La Niña produzcan el mismo patrón: los eventos moderados tuvieron pocas estaciones con cambios significativos. Los autores señalan que el Pacífico no explica toda la variación de las lluvias y que también deben considerarse otros factores, como el Atlántico tropical.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias mensuales de 155 estaciones de las tres vertientes del Perú entre 1965 y 2007, según los eventos El Niño y La Niña.",
+    "quote": "Los impactos de El Niño (EN) y La Niña (LN) en las lluvias del Perú son evaluados utilizando datos de lluvias mensuales (1965-2007) de 155 estaciones distribuidos sobre las tres vertientes hidrográficas del Perú: 85 en la del Pacífico (VP), 21 en la del Lago Titicaca (VT) y 49 en la del Amazonas (VA)."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar cómo se relacionan la circulación del aire y las temperaturas del Pacífico ecuatorial y el Atlántico tropical con las lluvias en el Perú.",
+      "quote": "Así, teniendo como referencia los estudios previos, el presente trabajo coloca como perspectiva tratar de manera conjunta la variabilidad de la TSM en el Pacífico ecuatorial y en el Atlántico tropical, sugiriendo el análisis de la circulación atmosférica y sus mecanismos relacionados con las lluvias en el Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -39,7 +39,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, el aumento de lluvias a inicios de los noventa estuvo ligado a vientos más fuertes del este.",
@@ -59,7 +60,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "inicios de los años 1990",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia fines de siglo, solo quedarían pequeñas zonas de nieve y hielo en las montañas más altas del Perú si las emisiones siguen el escenario más pesimista.",
@@ -76,9 +78,17 @@
       ],
       "place": "montañas más altas del Perú",
       "period": "hacia 2100",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "Las estimaciones del clima y de los glaciares en zonas altas están limitadas por la escasez de mediciones. Las proyecciones dependen del escenario de emisiones y de la relación utilizada entre la altura de congelación y la extensión de los glaciares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de estaciones y reconstrucciones del clima para estudiar la temperatura, la altura de congelación y las lluvias en la Cordillera Blanca.",
+    "quote": "To understand glacier shrinkage in the Cordillera Blanca in Peru, past trends of the key climate variables air temperature, freezing level and precipitation were studied using in-situ and reanalysis data."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -56,7 +56,8 @@
       ],
       "place": "comunidad campesina de Cahuide",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cahuide, es común recolectar y almacenar agua, pero solo el 14 % asiste siempre a talleres ambientales.",
@@ -79,9 +80,25 @@
       ],
       "place": "comunidad campesina de Cahuide",
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge principalmente percepciones y no mide el balance hídrico ni el agua disponible por persona. Por su diseño transversal y no experimental, no demuestra que estas prácticas causen por sí solas una mayor producción agrícola.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Integrar las prácticas comunitarias de Cahuide en los planes de adaptación regionales y nacionales, con capacitación y financiamiento.",
+      "quote": "Finalmente, se resalta la necesidad de integrar estas prácticas comunitarias en estrategias de adaptación al cambio climático a nivel regional y nacional, fomentando su replicabilidad en otras comunidades altoandinas, con el respaldo de programas de capacitación, financiamiento y fortalecimiento institucional."
+    },
+    {
+      "text": "Medir en futuras investigaciones el balance de agua y la disponibilidad por persona en Cahuide.",
+      "quote": "No obstante, este estudio no incluyó mediciones técnicas de balance hídrico o disponibilidad per cápita, por lo que se recomienda incorporar estos indicadores en futuras investigaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

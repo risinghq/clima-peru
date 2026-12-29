@@ -83,7 +83,8 @@
       ],
       "place": "comunidades amazónicas participantes",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En comunidades de la Amazonía peruana, usar celulares para responder a alertas permitió obtener datos más rápidos sobre el uso del suelo.",
@@ -105,9 +106,34 @@
       ],
       "place": "comunidades amazónicas participantes",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis de los tiempos se basó en solo 23 observaciones y estuvo concentrado principalmente en 2016. Los autores advierten que no se puede concluir que las regiones sin registros no hicieran monitoreo con alertas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 1 853 observaciones comunitarias con 445 alertas de satélite sobre los bosques del Perú.",
+    "quote": "We examined the community’s involvement in forest monitoring and investigated the usability of 1853 CBM data in conjunction with 445 satellite-based alerts."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la capacitación y entregar celulares a más comunidades para vigilar los bosques del Perú.",
+      "quote": "We recommend expanding training efforts and equipping more communities with mobile devices, to facilitate a more standardized approach to forest monitoring."
+    },
+    {
+      "text": "Ampliar los pagos y compensar a los vigilantes comunitarios por su trabajo de campo en el Perú.",
+      "quote": "To ensure community participation and trust, the payment scheme should be broadened, and the members of the vigilance committees should be compensated according to their contributions in the field."
+    },
+    {
+      "text": "Unir la vigilancia habitual y la que responde a alertas, usando celulares para recoger datos.",
+      "quote": "Furthermore, we suggest moving to a unified monitoring approach that integrates routine and alert-driven monitoring, using mobile devices for data collection."
+    },
+    {
+      "text": "Permitir que las comunidades diseñen o ayuden a diseñar los formularios para recoger datos.",
+      "quote": "As key players in the protection of forests, communities should be able to adjust the PNCB to their own needs by choosing their own level of security of data collection and transmission, and to design or co-design the forms used to collect data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -53,9 +53,19 @@
       ],
       "place": "Universidad Nacional Toribio Rodríguez de Mendoza, Chachapoyas",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "No permite saber si el sistema mantendría ese rendimiento durante todo el año. Tampoco evalúa su funcionamiento con una demanda eléctrica mayor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la potencia de un sistema de paneles solares instalado en una universidad de Amazonas durante días soleados, combinados y nublados.",
+    "quote": "El rendimiento del SFV alcanzó una máxima potencia en día soleado de 386,24 Wp (77,25 % de la potencia máxima), en día combinado 350,43 Wp (70,10 % Potmáx) y en día nublado 250,89 Wp (50,18 % Potmáx); lo que superó en todo momento lo necesario para cargar la batería de cuatro teléfonos celulares, dos laptops y el funcionamiento de un foco LED."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

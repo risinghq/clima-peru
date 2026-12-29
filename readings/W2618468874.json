@@ -54,9 +54,17 @@
       ],
       "place": "frente a la costa del Perú, alrededor de 15°S",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo tiene un sesgo espacial de aproximadamente 0,3 metros. Los autores también señalan limitaciones para separar las olas generadas por el viento de las que llegan desde lejos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 32 años de olas en el océano Pacífico sudeste con un modelo y comprobaron los cálculos con datos de satélites y boyas.",
+    "quote": "The climatology of wind waves over the Southeast Pacific is analysed using a 32‐year hindcast from the WaveWatch III model, complemented by satellite‐derived significant wave height (SWH) and buoy measurements for validation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

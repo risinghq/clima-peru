@@ -35,9 +35,26 @@
       ],
       "place": "zona minera de cobre del centro del Perú",
       "period": "2041–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa cuánto aumentaría la intensidad de las lluvias en el centro del Perú ni bajo qué escenario de emisiones ocurriría ese cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon proyecciones de lluvia bajo distintos niveles de emisiones en siete regiones mineras de cobre con el clima de 1991 a 2020.",
+    "quote": "Scenarios under low (SSP126), intermediate (SSP245), and high (SSP585) emissions pathways were analyzed for two future periods: 2041–2070 and 2071–2099, compared against a historical baseline (1991–2020)."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar cálculos sobre el agua y evaluaciones de la estabilidad de las laderas al planificar el cierre de minas.",
+      "quote": "Future mine closure planning should incorporate hydrological modeling, slope stability assessments, and regulatory frameworks that account for long-term climate risks."
+    },
+    {
+      "text": "Adaptar las prácticas mineras, la gestión del agua y la recuperación de las zonas mineras para el cierre de minas.",
+      "quote": "As global copper demand rises, proactive adaptation in mining practices, water management, and reclamation will be essential to ensure environmentally responsible and resilient closures."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

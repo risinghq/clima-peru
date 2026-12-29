@@ -62,7 +62,8 @@
       ],
       "place": "provincia de Rioja",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, la temperatura máxima en invierno podría subir hasta 3,1 °C al sur de Pardo Miguel, Awajún y Nueva Cajamarca.",
@@ -84,7 +85,8 @@
       ],
       "place": "sur de Pardo Miguel, Awajún y Nuevo Cajamarca",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Para 2050, las noches de Rioja podrían ser hasta 2,6 °C más cálidas en varios distritos de la provincia.",
@@ -106,7 +108,8 @@
       ],
       "place": "provincia de Rioja",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la estación Rioja, la lluvia acumulada en días extremadamente lluviosos aumentó 48 % entre 1964 y 2021.",
@@ -130,9 +133,22 @@
       ],
       "place": "estación meteorológica Rioja",
       "period": "1964–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden al escenario de altas emisiones SSP585 y al periodo 2036–2065; no describen con certeza lo que ocurrirá. El estudio no calcula directamente los efectos sobre la agricultura, el agua o la salud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros diarios de lluvia y temperatura de estaciones meteorológicas en Rioja entre 1964 y 2023.",
+    "quote": "Para ello, se analiza información diaria de precipitación y de temperatura máxima, mínima y media correspondiente al periodo 1964–2023, proveniente de la red de estaciones meteorológicas del Senamhi."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los riesgos climáticos actuales y futuros en la provincia de Rioja para tomar medidas frente al cambio climático.",
+      "quote": "Por ese motivo, se sugiere prestar atención y evaluar los riesgos actuales y futuros, considerando esta información para implementar medidas adecuadas de adaptación y mitigación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

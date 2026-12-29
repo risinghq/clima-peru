@@ -46,7 +46,8 @@
       ],
       "place": "distrito de San Juan de Lurigancho",
       "period": "marzo–mayo de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Tras el confinamiento, el ozono subió en San Juan de Lurigancho, aunque siguió dentro del límite permitido.",
@@ -69,7 +70,8 @@
       ],
       "place": "distrito de San Juan de Lurigancho",
       "period": "junio de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En diciembre de 2020, las partículas grandes volvieron a superar el límite de aire limpio en San Juan de Lurigancho.",
@@ -92,9 +94,34 @@
       ],
       "place": "distrito de San Juan de Lurigancho",
       "period": "diciembre de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo compara datos de 2019 y 2020 en un distrito y usa los registros disponibles de una estación. No permite saber si los cambios se deben únicamente al confinamiento, porque no incorpora de forma sistemática el viento, la temperatura u otros factores meteorológicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de seis contaminantes del aire en San Juan de Lurigancho durante 2019 y 2020, antes, durante y después del confinamiento.",
+    "quote": "Se describió las condiciones de la calidad del aire de los años 2019 – 2020, antes, durante y después del confinamiento social en el distrito de SJL."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar medidas de control urbano para reducir los contaminantes del aire en San Juan de Lurigancho.",
+      "quote": "Finalmente, se concluye que el confinamiento social por COVID-19 mejora la calidad del aire y muestra que se deben tomar medidas de control urbano para reducir la concentración de contaminantes atmosféricos."
+    },
+    {
+      "text": "Evaluar cómo varían las concentraciones de gases en los sectores que más los emiten.",
+      "quote": "Evaluar la variación de la concentración de los diferentes gases dentro de los sectores de principal emisión."
+    },
+    {
+      "text": "Considerar el clima, el terreno y la zona al comparar los contaminantes del aire.",
+      "quote": "Considerar la influencia de los factores meteorológicos, topografía y la zona de estudio para las respectivas comparaciones para cada contaminante atmosférico en estudio."
+    },
+    {
+      "text": "Revisar datos de años anteriores para comparar cómo varía cada contaminante del aire.",
+      "quote": "Hacer revisiones históricas de años anteriores para la comparación de los datos de cada uno de los contaminantes y tener una comprensión más clara de la variación de los valores de cada contaminante atmosférico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

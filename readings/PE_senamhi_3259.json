@@ -53,7 +53,10 @@
       ],
       "place": "Cerro Centinela, La Molina",
       "period": "1992",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Cerro Centinela, la captación podría promediar 3 litros por metro cuadrado al día, aunque con mucha variación.",
@@ -75,9 +78,24 @@
       ],
       "place": "Cerro Centinela, La Molina",
       "period": "invierno",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La medición directa duró poco más de un mes y se hizo al final de la temporada de nieblas, durante un año afectado por El Niño. La estimación invernal fue cualitativa y se basó también en comparaciones, por lo que no predice la captación diaria.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada día el agua de niebla recogida, la dirección del viento y la visibilidad en el cerro Centinela, del 9 de octubre al 13 de noviembre de 1992.",
+    "quote": "Para lograr esto, se instalaron captadores de niebla y se capacitó a un observador para realizar evaluaciones diarias, registrando la cantidad de agua captada, la dirección del viento y la visibilidad."
+  },
+  "recommendations": [
+    {
+      "text": "Usar materiales disponibles en el mercado nacional que cumplan las especificaciones técnicas para un proyecto de captación de niebla.",
+      "quote": "Para hecer erectivo Lrn proyecto de esta indole recomendemos user materiales que 9e encuentran disponibles en e¡ mercado nacional pero quEl cumplan las especi.f icicaciones técnicas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

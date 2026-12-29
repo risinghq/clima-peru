@@ -81,7 +81,8 @@
       ],
       "place": "cuencas de la costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa peruana se podría estimar el caudal de cuencas sin estaciones, con pocos datos de entrada.",
@@ -98,9 +99,17 @@
       ],
       "place": "cuencas de la costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo se probó en cuencas costeras del Perú, por lo que no demuestra que funcione igual en todo el país. La aplicación a otras regiones semiáridas solo queda sugerida, no comprobada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Construyeron y validaron modelos para estimar el caudal con datos del área y la forma de 49 cuencas de la costa y la vertiente del Pacífico peruano.",
+    "quote": "Models are built and validated across 49 basins distributed over ~223 000 km 2 in the Peruvian Pacific slope and coast."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

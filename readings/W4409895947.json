@@ -68,7 +68,8 @@
       ],
       "place": "complejo arqueológico El Mirador de Lambayeque",
       "period": "2020–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En El Mirador de Lambayeque, las lluvias fuertes podrían erosionar canales y dejar agua estancada en la plataforma principal.",
@@ -89,9 +90,30 @@
       ],
       "place": "plataforma principal del complejo arqueológico El Mirador de Lambayeque",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no predice la intensidad de futuras lluvias o eventos de El Niño porque faltan series climáticas largas. Tampoco demuestra cuánto reducirían el daño las cubiertas u otras medidas, pues su eficacia a largo plazo aún no fue evaluada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes tomadas con un dron y un modelo de la superficie de El Mirador de Lambayeque para identificar zonas expuestas a la lluvia, el viento y el sol.",
+    "quote": "Selected morphometric parameters were extracted from this DSM with the aim of identifying the areas exposed to water flow or stagnation during rain, wind, and solar radiation."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger con techos la cima de la pirámide y el interior de la plataforma principal de El Mirador de Lambayeque.",
+      "quote": "Therefore, these two areas need to be safeguarded, e.g., with roofs, a solution adopted for other huacas in Peru, e.g., Huaca la Luna, Huaca Chornancap, the Sanctuary of Pachacamac, Huaca La Balsas, and Huacas de Moche."
+    },
+    {
+      "text": "Evaluar durante un periodo largo la eficacia de las medidas para proteger los sitios arqueológicos.",
+      "quote": "Further studies on the efficacy of such actions over a long time period should be carried out by using the same approach we propose in this study."
+    },
+    {
+      "text": "Aplicar el mismo análisis a otras huacas peruanas donde falta evaluar su vulnerabilidad climática.",
+      "quote": "In this framework, we propose that the approach here applied to ELMAC should be extended to these Peruvian huacas, for which, at the present, vulnerability studies are lacking."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

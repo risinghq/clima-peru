@@ -71,7 +71,8 @@
       ],
       "place": null,
       "period": "hacia 2040",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2040, Piura dejaría de ofrecer condiciones climáticas óptimas para el café, con una aptitud menor al 17 %.",
@@ -94,7 +95,8 @@
       ],
       "place": null,
       "period": "hacia 2040",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En algunas zonas de Loreto, las condiciones climáticas para el banano podrían mejorar hasta un 60 % entre los periodos 2021-2040 y 2041-2060.",
@@ -117,7 +119,8 @@
       ],
       "place": null,
       "period": "2041–2060",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En algunas zonas de Ucayali, las condiciones climáticas para el banano podrían empeorar hasta un 72 % entre los periodos 2021-2040 y 2041-2060.",
@@ -140,9 +143,17 @@
       ],
       "place": null,
       "period": "2041–2060",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio estima la aptitud climática a partir de temperatura y lluvia; no mide cosechas, ingresos ni otros factores del campo. Tampoco permite afirmar que los cambios ocurrirán en cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo la temperatura y la lluvia con las necesidades del café y el banano en el Perú, para los periodos 2021-2040 y 2041-2060.",
+    "quote": "Mediante escenarios futuros de idoneidad agrícola 2021-2040 y 2041-2060 para cultivos peruanos Musa paradisiaca L. y Coffea arabica L., se evaluó si las condiciones agroclimáticas entre 1970-2000, rangos marginales y óptimos de temperatura, precipitación, periodo de crecimiento a partir de días de germinación Gmin y Gmax, son adecuados en una dinámica espacio-temporal."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

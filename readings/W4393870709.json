@@ -95,7 +95,8 @@
       ],
       "place": "laguna de Acopia",
       "period": "hace unos 4 200 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Acopia, Cusco, llegó menos tierra a la laguna tras la posible construcción de andenes antiguos.",
@@ -115,9 +116,24 @@
       ],
       "place": "cuenca de la laguna de Acopia",
       "period": "desde hace unos 2 300 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La fecha de construcción de los andenes se deduce de los sedimentos y no se comprobó directamente. Las fechas de los depósitos más recientes son inciertas, y el polen no permite identificar con seguridad todos los cultivos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron restos de plantas, hongos y carbón en sedimentos de la laguna de Acopia, Cusco, para reconstruir 7 000 años de clima y uso de la tierra.",
+    "quote": "Through a high-resolution paleoecological analysis, we provide a 7000-year history of changing climate and land management around Lake Acopia in the Andes of southern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si la reducción de sedimentos y las fechas alteradas en capas recientes indican la presencia de andenes.",
+      "quote": "The appearance of terracing coincides with progressively less accurate 14C ages in the upper part of the sediment core, and the generalizable pattern of a rapid reduction in sedimentary rate and intense age reversals near the top of the core should be investigated for further evidence of terracing."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

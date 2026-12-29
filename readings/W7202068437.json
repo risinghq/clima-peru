@@ -63,7 +63,8 @@
       ],
       "place": "sistema de riego Pucapuquio, distrito de Pucará",
       "period": "2017–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pucapuquio, reducir el área sembrada y mejorar el riego podría evitar el déficit de agua de agosto.",
@@ -86,9 +87,19 @@
       ],
       "place": "sistema de riego Pucapuquio, distrito de Pucará",
       "period": "2017–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La oferta de agua se mantuvo sin cambios y proviene de un modelo, no de mediciones recientes del caudal. El estudio no diseña nuevas obras ni evalúa otras alternativas de adaptación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos modelos con datos meteorológicos de Viques y calcularon la demanda de agua de Pucapuquio para 2017-2025.",
+    "quote": "Since the PISCOeo_pm dataset is only available for the period 1981- 2016, the trained ML models are used to extend ET₀ values for the 2017-2025 period using recent meteorological observations as input; this represents a second methodological novelty, as, to the authors’ knowledge, no other study in Peru has been published that shows the application of the PISCOeo_pm data on irrigation systems."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

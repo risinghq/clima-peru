@@ -54,7 +54,8 @@
       ],
       "place": "litoral peruano, entre Paita e Ilo",
       "period": "1976–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las temperaturas del Pacífico ecuatorial y del mar peruano se relacionan más en el norte que en el sur.",
@@ -81,7 +82,8 @@
       ],
       "place": "costa peruana, de Paita a Ilo",
       "period": "1976–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El Niño de 2015 empezó en abril frente a la costa peruana y ya alcanzaba una intensidad fuerte.",
@@ -109,9 +111,17 @@
       ],
       "place": "costa peruana",
       "period": "2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El índice se construyó con puntos del litoral entre Paita e Ilo, por lo que no describe directamente todo el mar peruano. Solo considera eventos de al menos tres meses consecutivos y no permite clasificar calentamientos más breves.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las variaciones de la temperatura del mar frente a la costa peruana con registros diarios de 1976 a 2015 para identificar y clasificar episodios de El Niño y La Niña.",
+    "quote": "Se propone un índice de las anomalías de temperatura superficial del mar en la zona costera del país (LABCOS), basado en registros diarios de los Laboratorios Costeros de IMARPE y en la estación San Juan de la Dirección de Hidrografía y Navegación (DHN), desde 1976 al 2015."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

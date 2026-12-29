@@ -78,7 +78,8 @@
       ],
       "place": "costa peruana",
       "period": "últimos 2 500 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a la costa peruana, la temperatura del mar y la productividad marina no cambiaron al mismo ritmo.",
@@ -96,9 +97,17 @@
       ],
       "place": "costa peruana",
       "period": "últimos 3 000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El registro procede de un solo testigo de sedimentos y no permite establecer por sí solo las causas de los cambios observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron restos de algas, temperaturas del mar y contenidos de nitrógeno y carbono en sedimentos frente a Perú de los últimos 3 000 años.",
+    "quote": "We here analyzed diatom assemblages, sea-surface temperatures (SSTs), and nitrogen and organic carbon contents on a laminated sediment core from the Peruvian continental shelf to trace variations in regional productivity over the last 3000 years."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

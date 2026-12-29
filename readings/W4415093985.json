@@ -40,9 +40,19 @@
       ],
       "place": "invernadero",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La prueba duró solo cuatro semanas y se hizo en invernadero, por lo que no permite afirmar que la planta mantendrá ese desempeño en campo o a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el crecimiento y las condiciones de una variedad peruana de caña en macetas de invernadero, con tres niveles de riego durante cuatro semanas.",
+    "quote": "La especie fue sometida a condiciones de sequía correspondientes a un riego diario de 200 mL para el control, 100 mL para sequía moderada (SM) y 50 mL para sequía severa (SS) en macetas de 9.5 L durante un periodo de cuatro semanas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

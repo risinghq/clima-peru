@@ -47,7 +47,8 @@
       ],
       "place": "zona montañosa del Perú",
       "period": "2000–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si la economía crece como se proyecta, el riesgo de hambre podría bajar de casi 17% a cerca de 6% en el Perú hacia 2050.",
@@ -66,9 +67,34 @@
       ],
       "place": null,
       "period": "2010–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de supuestos sobre población, ingresos, tecnología y clima. Para algunos cultivos, como el café, el efecto climático se estimó por comparación con otros cultivos y no se modeló directamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos el efecto del clima en las cosechas y los cambios económicos en la agricultura del Perú hasta 2050.",
+    "quote": "In this report on Peru, we assess the potential impact of climate change through 2050 on the agriculture sector using several modeling tools."
+  },
+  "recommendations": [
+    {
+      "text": "Facilitar desde el Gobierno el acceso de los agricultores peruanos a semillas mejoradas y fertilizantes.",
+      "quote": "Projected large increases in yields are predicated upon farmers being able to have access to improved seeds and fertilizers, so it is important for government policies to facilitate access."
+    },
+    {
+      "text": "Vigilar el rendimiento de la caña de azúcar en el Perú para detectar pérdidas por el calor.",
+      "quote": "Obviously, projected large yield losses caused by climate change tell policymakers and researchers that they need to monitor sugarcane yields to see if they are showing signs of productivity losses from heat stress."
+    },
+    {
+      "text": "Ofrecer capacitación a los caficultores peruanos para elegir otros cultivos en las zonas bajas.",
+      "quote": "There is a role for the government to offer training to help farmers choose new crops for those areas."
+    },
+    {
+      "text": "Tener en cuenta el ahorro de agua al invertir en sistemas de riego en el Perú.",
+      "quote": "For medium- and long-term investments in irrigation systems, it would be beneficial to take into consideration the water efficiency of those systems, to ensure that the limited resource that water is becoming will best meet the needs of farmers."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

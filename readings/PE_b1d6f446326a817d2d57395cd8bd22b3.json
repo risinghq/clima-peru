@@ -56,7 +56,8 @@
       ],
       "place": "mar frente a Lambayeque, entre San José e islas Lobos de Afuera",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre julio y noviembre, hubo zonas con poco oxígeno sobre el fondo marino entre San José y Lobos de Afuera.",
@@ -79,7 +80,8 @@
       ],
       "place": "fondo marino entre San José e islas Lobos de Afuera",
       "period": "julio–noviembre de 2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lambayeque, los peces de fondo y de costa se dispersaron y faltaron de sus zonas habituales de pesca en 2016.",
@@ -100,9 +102,17 @@
       ],
       "place": "mar frente a Lambayeque",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no cuantifica cuánto disminuyó la pesca ni cuánto tiempo duró la ausencia de cada especie. Sus resultados corresponden a una sección marina frente a Lambayeque y a seis campañas de 2016.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la temperatura y tomaron muestras de agua en seis campañas entre San José y las islas Lobos de Afuera, en 2016.",
+    "quote": "En este estudio se muestran las condiciones oceanográficas observadas en el mar frente a Lambayeque durante el 2016, en base a seis prospecciones oceanográficas sobre una sección de 50 millas náuticas perpendicular a la costa, desde caleta San José hasta las islas Lobos de Afuera."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

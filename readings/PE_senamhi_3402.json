@@ -42,7 +42,8 @@
       ],
       "place": "cuenca del río Rímac",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La cuenca del Rímac encadenó tres años secos y 1989-90 fue el más extremo de su serie histórica.",
@@ -62,7 +63,8 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "1987–1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Rímac, conocer los caudales y las lluvias permitiría alertar unas seis horas antes de una crecida aguas abajo.",
@@ -87,9 +89,24 @@
       ],
       "place": "cuenca media y baja del río Rímac",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El propio trabajo señala que la aproximación de la tendencia de los caudales no llega al 100%. Sus resultados dependen de contar con mediciones de lluvia y caudal transmitidas a tiempo real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias semanales de Parac y Carampoma con los caudales de Chosica, registros históricos y mapas meteorológicos en la cuenca del Rímac.",
+    "quote": "Las precipitaciones que suceden en Parac y Carampoma monitorcadas semanalmente permiten identificar a su debido tiempo el año hidrológico característico en relación a su estadística aluviométrica las que a su vez se comparan con la tendenciadel hidrograma que se mide en la estación hidrométrica de Chosica, a fin de determinar si la tendencia del año hidrológico es seto, medio ó húmedo, apoyándose además por los mapas sinópticos."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar el análisis en otros ríos de la vertiente del Pacífico con medidores de lluvia y niveles de agua y medios para transmitir datos.",
+      "quote": "Implementar esta metodología de análisis para los otros ríos de la cuenca del Pacífico, debiendo contar con instrumentales como pluviómetros y miras así como de medios de trasmisión del dato,"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

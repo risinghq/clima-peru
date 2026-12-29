@@ -103,7 +103,8 @@
       ],
       "place": "Ministerio de Salud del Perú",
       "period": "desde 2020",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Perú, la dificultad del primer programa profesional sobre clima y salud contribuyó a que pocos lo aprobaran.",
@@ -119,7 +120,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El Ministerio de Salud de Perú reorganizó sus medidas frente al cambio climático por falta de recursos y capacidad.",
@@ -138,9 +140,30 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las encuestas son respuestas declaradas por los países y no miden la calidad real de la aplicación ni sus resultados. Las entrevistas incluyeron solo cuatro países, por lo que sus conclusiones no representan todos los contextos de América Latina y el Caribe.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron encuestas de 2021 a 2024 en América Latina y el Caribe y entrevistaron a representantes de cuatro países, entre ellos Perú.",
+    "quote": "We conducted an explanatory, sequential, mixed-methods study integrating quantitative analysis of the Pan American Health Organisation Climate Change and Health surveys from 2021/2022 (n = 24 countries) and 2023/2024 (n = 27 countries) with semi-structured interviews involving four countries demonstrating progress (Argentina, Chile, Jamaica, Peru)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar desde el inicio los programas de clima y salud en América Latina y el Caribe, con información sobre sus resultados y avances.",
+      "quote": "Such frameworks should capture information and indicators including health outcomes, health systems dynamics, intermediate process measures, and generate locally relevant evidence of \"what works\" in LAC contexts."
+    },
+    {
+      "text": "Preparar al personal de salud de América Latina y el Caribe según sus conocimientos y la realidad de cada lugar.",
+      "quote": "The experiences highlight the need for tailored capacity building."
+    },
+    {
+      "text": "Preparar los servicios de salud de América Latina y el Caribe para responder a nuevas necesidades causadas por el cambio climático.",
+      "quote": "Therefore, HS need to prepare and plan for anticipating and responding to new health demand patterns by considering climate change-related hazards as determinants of health."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

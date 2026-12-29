@@ -74,7 +74,8 @@
       ],
       "place": "cuencas de Moche y Santa",
       "period": "1970–2008",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cuencas centrales del Pacífico peruano, los ríos llevaron menos agua, en un periodo asociado al uso agrícola y a cambios en el suelo.",
@@ -97,9 +98,22 @@
       ],
       "place": "cuencas centrales del drenaje del Pacífico",
       "period": "1970–2008",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no separa con certeza cuánto del cambio proviene del clima y cuánto de la actividad humana, porque faltan datos sobre el uso del agua. Sus resultados también dependen de suponer que el almacenamiento de agua de las cuencas se mantiene estable en periodos largos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros mensuales de lluvia, temperatura y caudal de 26 cuencas del Pacífico peruano entre 1970 y 2008.",
+    "quote": "Finally, we restricted our analysis to 26 catchments (see Fig. 1a) characterized by a valuable and confident complete dataset of monthly precipitation, temperature, and streamflow series over 1970–2008."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar por separado la influencia del clima y de las actividades humanas en las cuencas del Pacífico peruano.",
+      "quote": "Further research is needed to separate these two types of influences in the region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

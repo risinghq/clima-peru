@@ -75,7 +75,8 @@
       ],
       "place": "cuenca alta del río Huallaga",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca alta del Huallaga, aumentaron la falta y el exceso de agua para los cultivos; podría haber más lluvias de corta duración.",
@@ -94,9 +95,17 @@
       ],
       "place": "cuenca alta del río Huallaga",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las entrevistas señalan más viento y precipitación, pero los datos disponibles no lo confirman directamente. El análisis solo sugiere un aumento de lluvias convectivas dentro del día; no lo demuestra con mediciones subdiarias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios del clima de una estación local y de reanálisis con 73 entrevistas a agricultores de la cuenca alta del Huallaga.",
+    "quote": "The analysis of climate trends in time series of daily data from a local weather station and ERA-5 reanalysis data is integrated with 73 structured interviews with farmers."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

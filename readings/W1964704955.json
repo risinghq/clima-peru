@@ -101,7 +101,8 @@
       ],
       "place": "Pisco",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El Niño de 1982–1983 causó una mortandad de almejas en playas peruanas y su distribución retrocedió siete grados hacia el sur.",
@@ -122,9 +123,22 @@
       ],
       "place": "playas arenosas del Perú",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Es una revisión de estudios y no demuestra que todos los cambios fueran causados únicamente por El Niño. Los propios autores señalan que la respuesta también depende de la profundidad, la duración del evento, la pesca y procesos locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon información sobre los seres que viven en el fondo marino de las corrientes de Humboldt y California, con datos desde 1972 y 1973; incluyeron la corriente de Benguela cuando había datos.",
+    "quote": "Similarities and differences of the Humboldt and California Current benthic ecosystems are discussed with particular reference to ENSO impacts since 1972/73."
+  },
+  "recommendations": [
+    {
+      "text": "Prestar más atención a los efectos positivos de El Niño.",
+      "quote": "Another aspect that should receive more attention are the positive effects of EN."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

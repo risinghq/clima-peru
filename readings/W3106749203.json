@@ -111,7 +111,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Las turberas peruanas se han deteriorado por obras, extracción de recursos y usos insostenibles, y el cambio climático aumenta su vulnerabilidad.",
@@ -128,9 +131,23 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no cuantifica cuánto se han deteriorado las turberas ni cuánto carbono almacenan. Tampoco identifica qué amenazas son más graves en cada lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Elaborar mapas e inventarios de las turberas peruanas y describir sus propiedades ecológicas y su valor económico y social.",
+      "quote": "There is a critical lack of scientific research on Peruvian peatlands; they need to be mapped and inventoried, and their ecological properties and economic and social values characterized."
+    },
+    {
+      "text": "Identificar y valorar los conocimientos y las prácticas de las comunidades indígenas para gestionar las turberas de forma sostenible.",
+      "quote": "If they are to be sustainably managed, it is also essential to identify and value the knowledges and practices of indigenous communities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

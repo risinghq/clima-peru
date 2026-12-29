@@ -43,7 +43,8 @@
       ],
       "place": "cordillera La Raya",
       "period": "1962–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Desde 1962, Vilcanota perdió más de la mitad de su superficie glaciar, aunque aún conserva 206,53 kilómetros cuadrados.",
@@ -67,9 +68,17 @@
       ],
       "place": "cordillera Vilcanota",
       "period": "1962–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber cuánta agua estará disponible en el futuro ni atribuye la pérdida a una causa específica. La comparación usa imágenes actuales de 2023 y 2024 frente a un registro de 1962.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 2023 y 2024 con registros desde 1962 y comprobaron en campo la cobertura de hielo de La Raya y Vilcanota.",
+    "quote": "En el proceso de obtención de cuantificación de glaciares se utilizaron las imágenes satelitales de los años 2023 y 2024 de Sentinel-2A y Sentinel-2B que permiten aplicar la interpretación digital en sistemas de información geográfica (SIG) y teledetección para la identificación de cobertura de agua sólida y a la vez fue corroborado con trabajos de campo de información espacial registrada en gabinete."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

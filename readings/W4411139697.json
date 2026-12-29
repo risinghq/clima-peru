@@ -44,7 +44,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, algunos actores ven las pérdidas por el cambio climático como un problema de países más pobres.",
@@ -60,9 +61,19 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La introducción resume el caso peruano, pero no detalla cuántas personas fueron entrevistadas en el país ni permite generalizar sus opiniones a toda la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Investigar las pérdidas y daños causados por fenómenos de evolución lenta en los países del Sur global.",
+      "quote": "Research across the case studies affirms the existing literature’s claim that we have much to learn about climate change-related losses in the Global South (Barnett et al. 2016; Tschakert et al. 2019), and the need for more know-ledge, particularly in understanding loss and damage from slow onset events."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

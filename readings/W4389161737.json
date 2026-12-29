@@ -71,7 +71,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "400–500",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra sur y el Titicaca, la población empezó a caer mientras aumentaban los conflictos, pese a las condiciones húmedas.",
@@ -90,9 +91,22 @@
       ],
       "place": "sierra sur del Perú y cuenca del Titicaca",
       "period": "hacia 900",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las estimaciones de población, conflictos y clima se basan en señales indirectas, y los datos arqueológicos pueden tener vacíos o sesgos. Los resultados son hipótesis estadísticas y no prueban por sí solos las causas de los cambios sociales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de población, conflictos y clima mediante cálculos para los Andes centrales entre los años 50 y 1300.",
+    "quote": "We fitted population dynamic models to empirically capture the interplay between long-term population size/pressure, warfare intensity and regional hydroclimate conditions (see Methods)."
+  },
+  "recommendations": [
+    {
+      "text": "Confirmar con nuevas pruebas si las poblaciones locales y migrantes de los territorios moche tenían vínculos de parentesco.",
+      "quote": "This implies that potential affinities between local and migrants in the Jequetepeque Valley (as well as in other Mochica territories) must be confirmed with further evidence such as ancient DNA."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

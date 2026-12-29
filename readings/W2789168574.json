@@ -54,9 +54,19 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara la rentabilidad de las opciones, pero no demuestra sus efectos ambientales reales ni garantiza que se construyan las centrales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la rentabilidad de tres opciones de generación eléctrica en el Perú: centrales hidroeléctricas y dos tipos de centrales térmicas.",
+    "quote": "Considerando que la actual matriz de generación de energía eléctrica en el Perú está basada en hidroeléctricas (57.2% del total) y, de manera complementaria, en el gas natural (35.6%), el carbón, el diésel y otros combustibles (7.2%), y tomando en cuenta que la rentabilidad es uno de los criterios centrales para la toma de decisiones, el presente estudio evalúa en forma comparativa la viabilidad de tres opciones de generación de energía eléctrica: centrales hidroeléctricas, centrales térmicas de ciclo simple y centrales térmicas de ciclo combinado."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

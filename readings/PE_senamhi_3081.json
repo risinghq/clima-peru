@@ -43,7 +43,8 @@
       ],
       "place": "Caynarachi, bajo Huallaga",
       "period": "1991–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Alto Mayo, los ríos de fuerte pendiente pueden provocar inundaciones durante los meses más lluviosos.",
@@ -64,7 +65,8 @@
       ],
       "place": "Alto Mayo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante friajes o tormentas, ráfagas cercanas a 75 km/h pueden dañar infraestructura en San Martín.",
@@ -85,9 +87,17 @@
       ],
       "place": "departamento de San Martín",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El atlas describe principalmente promedios y variaciones observadas; no proyecta cómo cambiará el clima en el futuro. Sus datos tampoco permiten atribuir cada inundación o daño a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon promedios de temperatura y lluvia con datos diarios de 1991 a 2020 de estaciones de San Martín y departamentos limítrofes.",
+    "quote": "Para el cálculo de las normales climáticas de las temperaturas del aire y de la precipitación, se consideraron datos diarios con control de calidad del periodo de referencia 1991 – 2020, siguiendo los lineamientos técnicos de la Organización Meteorológica Mundial (OMM)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

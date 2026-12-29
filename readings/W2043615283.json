@@ -48,7 +48,8 @@
       ],
       "place": "costa norte del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los años de El Niño, las alturas del sur y el Altiplano recibieron menos lluvia de lo habitual.",
@@ -70,9 +71,17 @@
       ],
       "place": "Altiplano y alturas del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa los años cubiertos por los registros ni identifica las estaciones de cada región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros de lluvia anual de 18 estaciones desde la costa norte del Perú hasta las alturas del sur y el Altiplano.",
+    "quote": "The probability distributions of annual rainfall totals at 18 stations from north coastal Peru to the southern highlands and Altiplano are examined."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

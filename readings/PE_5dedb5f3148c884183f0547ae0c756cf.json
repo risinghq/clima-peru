@@ -50,7 +50,8 @@
       ],
       "place": "glaciar Gajap, Cordillera Blanca",
       "period": "1948–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Pastoruri tuvo el retroceso promedio más rápido de tres glaciares de la Cordillera Blanca: 440 metros en 23 años.",
@@ -73,7 +74,8 @@
       ],
       "place": "glaciar Pastoruri, Cordillera Blanca",
       "period": "1980–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El frente del glaciar Broggi retrocedió 556 metros entre 1968 y 2003, en el norte de la Cordillera Blanca.",
@@ -97,9 +99,17 @@
       ],
       "place": "glaciar Broggi, Cordillera Blanca",
       "period": "1968–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio mide el retroceso del hielo, pero no demuestra qué lo causó ni calcula cuánta agua dejarán de aportar los glaciares. Tampoco proyecta su evolución futura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el frente de tres glaciares de la Cordillera Blanca y digitalizaron los planos para calcular su retroceso.",
+    "quote": "El monitoreo se enfoca en el control topográfico del frente glaciar, cuyos planos fueron escaneados y vectorizados para su manejo digital, a fin de obtener una mayor precisión en la aplicación del método de cálculo del retroceso; así, como para el glaciar Gajap, obteniendo un retroceso total, entre 1948 -2003 (55 años), de 514.00 m con un promedio en este período de 9.35 m/año."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

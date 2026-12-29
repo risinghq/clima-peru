@@ -58,9 +58,17 @@
       ],
       "place": "Cuencas de los ríos Napo y Putumayo",
       "period": "septiembre de 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El boletín no precisa cuánto faltó de lluvia en cada cuenca ni qué zonas del Perú tuvieron los mayores déficits.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias de la cuenca amazónica en septiembre de 2026 con los promedios de 1991 a 2020.",
+    "quote": "Dados: ERA5/ECMWF–C3S Climatologia de referência: 1991–2020 Subprodutos: Acumulado de precipitação e anomalia de precipitação Disponível em: Agência Espacial Europeia - ESA https://cds.climate.copernicus.eu/live"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

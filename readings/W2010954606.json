@@ -69,7 +69,8 @@
       ],
       "place": "Andes centrales del Perú",
       "period": "1900–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las lluvias de verano se intensificaron durante varios siglos en los Andes centrales del Perú.",
@@ -86,9 +87,17 @@
       ],
       "place": "Andes centrales del Perú",
       "period": "1400–1820",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las lluvias se reconstruyeron a partir de sedimentos de un lago, no de mediciones directas. El registro no permite establecer por sí solo que el calentamiento del Atlántico haya causado los cambios de lluvia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron capas anuales de sedimentos de un lago de los Andes centrales del Perú para reconstruir las lluvias de los últimos 2 300 años.",
+    "quote": "Decadal and centennial mean state changes in South American summer monsoon (SASM) precipitation during the last 2,300 years are detailed using an annually resolved authigenic calcite record of precipitation δ(18)O from a varved lake in the Central Peruvian Andes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

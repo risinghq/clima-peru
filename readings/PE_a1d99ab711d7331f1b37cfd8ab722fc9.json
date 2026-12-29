@@ -39,7 +39,8 @@
       ],
       "place": "costa peruana",
       "period": "2001–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa norte, el vapor de agua cayó durante la sequía de 2003 y 2004.",
@@ -62,7 +63,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "2003–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa peruana, el vapor de agua suele ser mayor en verano y menor en invierno.",
@@ -80,9 +82,26 @@
       ],
       "place": "costa peruana",
       "period": "2000–2013",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La tesis llama provisional a su climatología porque usa 13 años, no los 30 años recomendados para definir una climatología. Además, recomienda validar las estimaciones con GPS y radiosondeos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la humedad del aire en el Perú y áreas vecinas con imágenes de satélite de 2000 a 2013 y de 2002 a 2008.",
+    "quote": "Este parámetro es evaluado en base de la columna de vapor de agua precipitable (PWV: siglas en inglés) en la atmósfera, estimado de los datos producto diarios de Nivel 2 PWV (MOD05) en la banda infrarrojo cercano (NIR) para el periodo 2000-2013 del MODIS/TERRA y 2002-2008 del MODIS/AQUA."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen la temperatura del aire y del suelo, la radiación, los vientos y la presión en la humedad del aire.",
+      "quote": "En futuras investigaciones, para un análisis más completo de la distribución de PWV, se recomienda complementar la investigación realizada con otras variables como la temperatura del aire y del suelo, la radiación neta, el efecto de los vientos y de la presión."
+    },
+    {
+      "text": "Investigar la distribución de la humedad del aire en el Perú combinando observaciones de satélite y mediciones en tierra.",
+      "quote": "Se recomienda se realicen estudios más exhaustivos de la distribución del PWV en el territorio peruano mediante la combinación de observaciones convencionales y de satélites, validaciones con GPS y mediciones por radiosondeo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

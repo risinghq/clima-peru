@@ -71,7 +71,8 @@
       ],
       "place": "Carabayllo",
       "period": "abril de 2019–marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Carabayllo, los gases de escape aportaron casi un tercio de las partículas atribuidas a cinco fuentes, seguidos por la industria metalúrgica.",
@@ -95,9 +96,17 @@
       ],
       "place": "Carabayllo",
       "period": "2019–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La medición se hizo en un solo punto de Carabayllo y durante diez meses, por lo que no permite describir todo Lima ni todo el año. Las fuentes fueron estimadas con un modelo y no prueban por sí solas cuánto aporta cada fábrica o vehículo individual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron partículas en el aire de Carabayllo durante diez meses y analizaron sus componentes para identificar las fuentes de contaminación.",
+    "quote": "This criterion was adopted in order to have 10 samples of each particulate matter size per month and to provide good statistics during the 10-month study."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

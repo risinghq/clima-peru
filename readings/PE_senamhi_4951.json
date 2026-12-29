@@ -40,7 +40,10 @@
       ],
       "place": "región San Martín",
       "period": "hacia 2050 y 2065",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En San Martín, los entrevistados atribuyen el aumento de plagas y enfermedades del café al mayor calor y a la menor frecuencia e intensidad de las lluvias.",
@@ -61,7 +64,8 @@
       ],
       "place": "región San Martín",
       "period": "último año",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En San Martín, en cafetales jóvenes tratados con abono líquido durante dos campañas, se perdió el 20 % de las plantas.",
@@ -84,7 +88,8 @@
       ],
       "place": "región San Martín",
       "period": "2023-2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El corredor Rioja-Moyobamba es clave para el futuro del café de San Martín y el estudio recomienda priorizar allí la inversión y la adaptación.",
@@ -105,9 +110,36 @@
       ],
       "place": "corredor Rioja-Moyobamba",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las proyecciones son estimaciones basadas principalmente en variables climáticas y en el manejo actual, con errores por la escala del análisis y por usar una sola campaña. La encuesta fue piloto y tuvo pocos agricultores entrevistados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Usaron modelos con datos del clima y del café, y encuestaron a productores y representantes de organizaciones cafetaleras en San Martín.",
+    "quote": "Se presentan los resultados de la encuesta realizada a agricultores productores de café, representantes de cooperativas y/o asociaciones agrarias cafetaleras, organizaciones civiles no gubernamentales (ONGs) y representantes de las agencias oficiales de la Dirección Regional Agraria San Martín (DRASAM), para determinar la vulnerabilidad del cultivo de café en esta región y cómo los agricultores enfrentan los desafíos agroclimáticos."
+  },
+  "recommendations": [
+    {
+      "text": "Reforestar las zonas cafetaleras de San Martín para proteger el suelo y dar sombra al café.",
+      "quote": "La reforestación es la medida de adaptación más urgente a implementar en la región San Martín."
+    },
+    {
+      "text": "Priorizar la inversión, la infraestructura y las medidas de adaptación para el café en el corredor Rioja-Moyobamba.",
+      "quote": "En este sentido, el corredor norte Rioja-Moyobamba se revela como área estratégica clave para el futuro del café en San Martín, por lo que debe priorizarse en las políticas de fomento, inversión, desarrollo de infraestructura, e implementación de estrategias de adaptación enfocadas en mitigar los extremos térmicos anuales y mejor gestión del agua, mediante sistemas agroforestales, investigación para la selección de variedades tolerantes a la variabilidad climática, y estrategias de ahorro de agua."
+    },
+    {
+      "text": "Crear un servicio oficial de asesoramiento agrícola para los agricultores de San Martín.",
+      "quote": "Estos resultados coinciden con los encontrados en la costa peruana por Chávez et al. (2024), Beyer-Arteaga et al. (2017) y Cruz-Escalón (2017), ratificando la urgente necesidad de implementación de un servicio oficial de asesoramiento y extensión técnico-agrícola para erradicar el asesoramiento informal con sesgo comercial a los agricultores."
+    },
+    {
+      "text": "Investigar las variedades de café resistentes a la sequía, el calor, las plagas y las enfermedades en cada zona de producción.",
+      "quote": "Se hace imprescindible el desarrollo de investigación de vanguardia que permita seleccionar genotipos con desempeño sobresaliente para desarrollar variedades mejoradas altamente resilientes al cambio climático (sequía, calor, plagas y enfermedades) con alta productividad y calidad de grano, adaptadas a cada zona de producción."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

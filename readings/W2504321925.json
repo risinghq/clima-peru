@@ -38,9 +38,26 @@
       ],
       "place": "mar frente al Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no determina cuánto del metano producido llega a la atmósfera. La relación observada con los restos orgánicos no demuestra por sí sola que estos causen las diferencias de producción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Investigaron la producción de metano y óxido nitroso en sedimentos superficiales frente al Perú y en otras dos zonas marinas.",
+    "quote": "In the present study, benthic CH4 and N2O production was investigated in three different marine areas with the focus on the surface sediment (0-30 cmbsf=centimeter below surface): the upwelling region off Peru, the Eckernförde Bay in the southwestern Baltic Sea and the Gulf of Mexico."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir los cambios entre temporadas en las estimaciones de emisiones del océano.",
+      "quote": "In addition to spatial variation, also seasonal variation was identified to play an important role in benthic methane production and emission, which should be included in ocean emission estimates."
+    },
+    {
+      "text": "Investigar qué condiciones influyen en la producción de óxido nitroso en sedimentos ricos en materia orgánica.",
+      "quote": "The findings on benthic N2O production indicate the crucial importance for studying environmental controls on denitrification in organic-rich sediments as a source of N2O to the water column, including coastal areas and cold seeps."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

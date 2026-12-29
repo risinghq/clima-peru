@@ -56,7 +56,8 @@
       ],
       "place": "cuenca del río Lurín",
       "period": "2051–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia fines del siglo XXI, el caudal anual en la zona media del río Lurín podría aumentar entre 14 % y 44 % en promedio.",
@@ -78,9 +79,22 @@
       ],
       "place": "cuenca del río Lurín",
       "period": "2051–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones para la zona baja son inciertas porque dependen de la reducción de escala y de la resolución de los modelos climáticos. El estudio no permite saber cuál escenario ocurrirá.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el caudal futuro en la cuenca del río Lurín con datos geográficos y proyecciones de lluvia y temperatura de seis modelos climáticos.",
+    "quote": "El downscaling estadístico de las proyecciones de precipitación y temperatura de seis modelos climáticos globales (MCG) del CMIP5, bajo tres trayectorias de concentración representativas de crecientes intensidades de emisión de gases de efecto invernadero (RCP 2,6; 4,5 y 8,5), se ingresó a un modelo hidrológico distribuido, junto con información geográfica de la zona de estudio."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar medidas para reducir los impactos en la disponibilidad de agua y mejorar el diseño y manejo de los sistemas de regulación en la cuenca del río Lurín.",
+      "quote": "Por lo tanto, es necesario tomar medidas de mitigación frente a este cambio climático, para reducir los impactos negativos en la disponibilidad hídrica de la cuenca, de modo que el diseño y operación de sistemas de regulación hídrica sean más eficientes en el futuro."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

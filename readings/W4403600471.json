@@ -52,9 +52,22 @@
       ],
       "place": null,
       "period": "2017–marzo de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite identificar factores de riesgo o protección porque no incluye personas con golpe de calor que sobrevivieron. Algunos casos podrían faltar por errores de codificación o registros incompletos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron los registros de defunciones por golpe de calor en Perú entre 2017 y marzo de 2024, junto con sus características y causas de muerte.",
+    "quote": "Esta serie de casos se realizó mediante la búsqueda del término relacionado con el GC en las causas de muerte y el código CIE-10 (“T67.0”) en el Sistema Nacional de Defunciones (SI-NADEF) entre 2017 hasta marzo del 2024 (https:// cutt.ly/3w4IUjrs)."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar estrategias sanitarias en Perú para reducir los efectos del cambio climático en la población.",
+      "quote": "Por lo tanto, es esencial desarrollar estrategias sanitarias para mitigar los efectos del cambio climático en la población (7,8)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

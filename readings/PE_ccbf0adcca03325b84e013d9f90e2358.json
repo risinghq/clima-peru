@@ -44,7 +44,8 @@
       ],
       "place": "región Puno",
       "period": "hacia 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, la alfalfa podría seguir aumentando su rendimiento hasta 2025 aunque cambien las condiciones del clima.",
@@ -67,7 +68,8 @@
       ],
       "place": "región Puno",
       "period": "2020–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, la papa alcanzaría su mayor rendimiento con lluvias cercanas a 759 milímetros, según el cálculo realizado.",
@@ -90,9 +92,30 @@
       ],
       "place": "provincia de Carabaya",
       "period": "1964–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no incluye cómo responderían los agricultores ante cambios perjudiciales. Las proyecciones de lluvia son menos seguras que las de temperatura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de cinco cultivos y de estaciones meteorológicas de Puno durante 55 campañas agrícolas, de 1963-1964 a 2018-2019.",
+    "quote": "Se consideró 55 campañas agrícolas comprendidas desde 1963-1964 a 2018-2019 de 5 cultivos representativos por superficie sembrada en la Región Puno, así mismo se consideró las estaciones meteorológicas de las Provincias que presentan mayor producción de los cultivos en estudio; Según la Dirección Regional Agraria - Puno (2019) para el caso de los cereales, la Provincia de Azángaro presenta mayor producción de quinua y cebada en grano alcanzando 124583 TM y 109747 TM respectivamente;"
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar desde los gobiernos capacitaciones y medidas de adaptación para agricultores de zonas vulnerables de Puno.",
+      "quote": "PRIMERA: Se recomienda que los entes gubernamentales como gobiernos regionales, locales, INIA, DRAP, Agro Rural impulsen capacitaciones en gestión de riesgos y cumplimiento de medidas de adaptación al cambio climático mediante la modificación de fechas de siembra , cambio de tipo de cultivos o variedades a unas más resistentes; así mismo construcción de reservorios y defensas ribereñas para prevención y reducción de riesgos por inundaciones y sequias en zonas vulnerables para contrarrestar sus efectos en bien de los agricultores y de la economía de la región."
+    },
+    {
+      "text": "Sembrar queñuales y usar semillas nativas para afrontar el calor y recuperar la calidad de los suelos en Puno.",
+      "quote": "CUARTA: Se recomienda también a los agricultores hacer uso de mecanismos de tolerancia frente al estrés térmico mediante reforestación con cultivos nativos que capten agua como es el sembrío de queñuales, así mismo, recurrir a transiciones agroforestales para recuperar la calidad de los suelos como asociación de sembríos, elaboración de composta, reducir el uso de plaguicidas y uso de semillas nativas."
+    },
+    {
+      "text": "Investigar cómo afectan a la agricultura de Puno la duración de la sequía, los vientos y la humedad.",
+      "quote": "SEGUNDA: A los investigadores se recomienda incorporar mayor información de otros factores climático que afectan la agricultura de la Región, de esa manera se puede obtener mejores resultados y hacer más minucioso el análisis añadiendo variables como la amplitud de la temporada de sequía, los vientos, humedad, entre otras variables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

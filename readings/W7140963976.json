@@ -38,9 +38,26 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La revisión no permite saber cuál de esos factores causa el mayor daño. Tampoco estudió directamente los ecosistemas, la biodiversidad ni los aspectos sociales en el terreno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron artículos de tres bases de datos para analizar los impactos ambientales de la producción de palta en Perú y Sudáfrica.",
+    "quote": "Drawing on a literature review with articles from three different databases in a thorough step-by-step selection, the material was analyzed with the help of The Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services’ conceptual framework."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar qué factor contribuye más a los impactos ambientales negativos de la producción de palta.",
+      "quote": "The varied results made it difficult to highlight which driver was the greatest contributor to the negative impacts, and therefore more research is needed to answer that question."
+    },
+    {
+      "text": "Investigar los aspectos sociales de los impactos ambientales y examinar los ecosistemas y la biodiversidad en el lugar.",
+      "quote": "Future research should include social aspects of these environmental impacts and investigate on site ecosystems and biodiversity to better understand the direct impacts."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

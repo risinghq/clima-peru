@@ -98,9 +98,24 @@
       ],
       "place": "bosques pantanosos cerca de Iquitos",
       "period": "2017–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las mediciones se hicieron en épocas secas y el balance no incluyó posibles efectos de la copa de los árboles ni la respiración de los árboles. Los autores señalan que todavía se necesita un seguimiento anual, y que el metano podría pesar más en la época húmeda.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron gases del suelo en bosques pantanosos y cultivos de Iquitos y Borneo durante las épocas secas entre 2017 y 2022.",
+    "quote": "We ran measurement campaigns of soil respiration, methane (CH4) and nitrous oxide (N2O) fluxes in three pristine peat swamp forests around Iquitos (the Peruvian Amazon), in Maludam (Sarawak, Borneo, Malaysia) and Klias (Sabah, Borneo, Malaysia), manioc field in Iquitos, and oil palm plantations on peat soil in Sarawak and Sabah in dry seasons between 2017 and 2022."
+  },
+  "recommendations": [
+    {
+      "text": "Medir los gases durante todo el año en las turberas tropicales para entender mejor sus emisiones y capturas.",
+      "quote": "Further annual monitoring is needed to fully understand the GHG fluxes in the scarcely studied tropical peatlands."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

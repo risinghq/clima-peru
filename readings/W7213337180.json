@@ -46,9 +46,26 @@
       ],
       "place": "Andes peruanos",
       "period": "2000–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio mide cambios de altura, no las líneas de nieve ni otras medidas más precisas del retroceso. Tampoco permite establecer con detalle qué causa los cambios ni reemplaza la validación en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los cambios de altura de 380 glaciares de los Andes peruanos con imágenes de 2000 a 2018 y datos de radar de 2000 a 2016.",
+    "quote": "Two subsets of elevation data, and corresponding to 380 Peruvian glaciers studied with both techniques, were selected from the above-mentioned full data contributions of Dussaillant et al. [3] and Seehaus et al. [5] to the FoG Database [6] to determine whether elevation changes occurred over time from 2000 to 2018 (for ASTER data) and from 2000 to 2016 (for SAR data) and whether these changes differ by remote sensing technique."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar mediciones en el terreno para validar los datos obtenidos a distancia.",
+      "quote": "However, the challenges of accuracy and explanatory efforts grow as well: on one hand, field studies are needed for validation of remote sensing data."
+    },
+    {
+      "text": "Investigar las causas del retroceso de los glaciares a escalas más pequeñas de espacio y tiempo.",
+      "quote": "On the other hand, the understanding of causality at smaller spatial and temporal scales is needed to manage deglaciation processes and their consequences."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

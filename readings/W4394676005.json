@@ -80,9 +80,24 @@
       ],
       "place": "provincia de Pisco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no demuestra que el ahorro ya se haya conseguido ni que mantenga la cosecha en todos los olivares. Tampoco indica cuánto tiempo se probó esta propuesta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los flujos de agua y carbono en un olivar con riego por goteo en la provincia de Pisco, Perú.",
+    "quote": "This report presents a comprehensive study on water and carbon fluxes in a drip-irrigated olive orchard in Pisco Province, Peru, addressing the current lack of information on olive physiology and water management under these environmental conditions."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar el riego de los olivares con sensores económicos que miden el crecimiento de los árboles.",
+      "quote": "The study suggests that using deficit irrigation based on affordable dendrometry sensors could reduce water use by close to 30% while potentially preserving biomass gain and fruit yields."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

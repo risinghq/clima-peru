@@ -82,7 +82,8 @@
       ],
       "place": "Perú",
       "period": "2065–2095",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Hacia fines de siglo, las lluvias del Perú podrían cambiar hasta 3% a escala nacional, con variaciones dentro del país.",
@@ -101,9 +102,17 @@
       ],
       "place": "Perú",
       "period": "2065–2095",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no indican exactamente qué ocurrirá en cada localidad ni predicen un año específico. La evaluación hidrológica se hizo durante el periodo usado para ajustar el método, por lo que podría ser demasiado optimista.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Ajustaron proyecciones de diez modelos con datos de lluvia y temperatura del Perú y Ecuador, para los periodos 1850-2014 y 2015-2100.",
+    "quote": "Here, we present BASD-CMIP6-PE, a high-resolution (1d, 10 km) climate dataset for Peru and Ecuador based on the bias-adjusted and statistically downscaled CMIP6 climate projections of 10 GCMs."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

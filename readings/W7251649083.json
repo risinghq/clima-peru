@@ -41,7 +41,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, el gasto público por habitante dio señales para anticipar la deforestación amazónica entre 2000 y 2023.",
@@ -59,7 +60,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "A diez años, el gasto público representa la mayor proporción de la variación prevista de la deforestación amazónica peruana.",
@@ -80,9 +82,34 @@
       ],
       "place": "Amazonía peruana",
       "period": "hacia 2033",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El análisis nacional no identifica qué actividades o departamentos explican directamente la pérdida de bosque. Las relaciones encontradas son predictivas y no prueban causalidad estructural.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo los datos anuales de la economía, el gasto público y la pérdida de bosque amazónico en el Perú entre 2000 y 2023.",
+    "quote": "El artículo analiza las relaciones dinámicas entre crecimiento económico, gasto público y deforestación en el Perú durante 2000–2023."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar criterios ambientales en la asignación y evaluación del gasto público en el Perú.",
+      "quote": "En particular, una estrategia de crecimiento sostenible requiere incorporar criterios ambientales en la asignación y evaluación del gasto público, fortalecer las capacidades institucionales de los tres niveles de gobierno y reducir los incentivos que favorecen cambios no sostenibles en el uso del suelo."
+    },
+    {
+      "text": "Fortalecer la gestión de los bosques y los mecanismos para conservarlos en el Perú.",
+      "quote": "Se recomienda fortalecer la orientación ambiental del gasto público, la gobernanza forestal y los mecanismos institucionales de conservación."
+    },
+    {
+      "text": "Investigar cómo la agricultura, la minería y otras actividades relacionan el gasto público y la economía con la pérdida de bosques.",
+      "quote": "Finalmente, futuras investigaciones deberían profundizar en los mecanismos que median la relación entre crecimiento económico, gasto público y deforestación mediante la incorporación de variables sectoriales, institucionales y territoriales, así como de indicadores asociados a agricultura, ganadería, infraestructura, minería y cambio de uso del suelo."
+    },
+    {
+      "text": "Investigar si existe un punto en que la relación entre ingresos y deforestación cambia de dirección.",
+      "quote": "También resulta pertinente evaluar especificaciones Vol. 16 (2027), e346 Semestre Económico (Puno-Perú) 17 Artículo original | Relaciones dinámicas entre el crecimiento económico, el gasto público y la deforestación en el Perú: 2000–2023 ISSN 2523-0840 no lineales que permitan determinar si existe un punto de inflexión entre ingreso y deforestación, así como realizar análisis subnacionales que permitan identificar heterogeneidades territoriales y canales de transmisión específicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

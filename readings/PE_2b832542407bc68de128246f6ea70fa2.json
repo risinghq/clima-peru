@@ -62,7 +62,8 @@
       ],
       "place": "bahía del Callao",
       "period": "2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el verano de 2009, la zona pobre en oxígeno fue más gruesa frente a la costa central y se redujo hacia el ecuador.",
@@ -89,9 +90,22 @@
       ],
       "place": "costa peruana entre 14°S y 3°N",
       "period": "enero–febrero 2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones describen lugares y fechas concretos, por lo que no permiten confirmar que la zona pobre en oxígeno esté aumentando por el cambio climático. Tampoco cuantifican por sí solas sus efectos sobre la pesca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de oxígeno en el mar frente al Perú, incluidos registros del Callao entre 1999 y 2009 y mediciones de enero y febrero de 2009.",
+    "quote": "Se muestran los resultados de las evaluaciones en la columna de agua, en la bahía de Callao en el periodo 1999 – 2009, y además en enero - febrero 2009 en un estudio de la ZMO, durante el Crucero Meteor 77-4 0901-02: Interacción en el Océano Tropical, Biogeoquímica y Clima."
+  },
+  "recommendations": [
+    {
+      "text": "Seguir investigando la dinámica de la zona pobre en oxígeno frente al Perú y su posible intensificación por el cambio climático.",
+      "quote": "Final-mente, es trascendental continuar investigando la dinámica de la ZMO, teniendo en cuenta el po-sible efecto de intensificación de la ZMO frente al cambio climático, tal como lo sugirió Stramma et al. (2008), lo cual traería grandes repercusiones sobre los recursos pesqueros."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -39,7 +39,10 @@
       ],
       "place": "Perú",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el sur del Perú, las plantas solares producen más del 30 % de lo que generarían si funcionaran siempre a máxima capacidad.",
@@ -59,9 +62,19 @@
       ],
       "place": "sur del Perú",
       "period": "desde 2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El recorte de emisiones es una estimación preliminar basada en una mezcla hipotética de 10 %, no una prueba de que la infraestructura ya exista. El estudio tampoco demuestra la viabilidad económica ni la seguridad de aplicar esta mezcla en Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la posible reducción de emisiones al sustituir parte del gas natural con hidrógeno, usando datos de producción eléctrica del Perú de 2016.",
+    "quote": "Thus, considering the total natural gas consumed for electricity production in 2016 as 199607 TJ, the potential for substitution using hydrogen would account for about 19961 TJ."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

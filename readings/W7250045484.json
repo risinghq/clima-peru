@@ -74,7 +74,10 @@
       ],
       "place": "valle del Mantaro",
       "period": "enero–febrero de 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el valle del Mantaro, los suelos de las parcelas más altas tendieron a tener una mayor concentración de carbono.",
@@ -94,7 +97,10 @@
       ],
       "place": "valle del Mantaro",
       "period": "2014–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el valle del Mantaro, los sitios con más lluvia tendieron a tener más carbono de restos vegetales en el suelo.",
@@ -115,9 +121,24 @@
       ],
       "place": "valle del Mantaro",
       "period": "2014–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio observó una sola campaña y cada sistema de uso de suelo estuvo representado por un solo sitio. No permite probar causas ni saber cómo cambiará el carbono con el tiempo; además, el carbono asociado a minerales fue estimado indirectamente y solo se evaluó hasta 25 centímetros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono del suelo en 25 parcelas del valle del Mantaro, con muestras recogidas entre enero y febrero de 2026.",
+    "quote": "Soil sampling was conducted during the rainy season, between January and February 2026."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar en el valle del Mantaro los mismos usos del suelo a distintas alturas y distintos usos en condiciones similares.",
+      "quote": "Future studies should also aim to disentangle land-use and environmental associations by comparing the same land use across different elevations and different land uses under similar environmental conditions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

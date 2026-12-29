@@ -98,7 +98,8 @@
       ],
       "place": "Comunidades mestizas de Ucayali",
       "period": "2000–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las comunidades estudiadas de Ucayali cayó la recolección de plantas y frutos silvestres, que antes aportaban alimentos a los hogares.",
@@ -122,7 +123,8 @@
       ],
       "place": "Comunidades mestizas de Ucayali",
       "period": "2000–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En tres comunidades de Ucayali se perdió casi un tercio del bosque cercano entre 2001 y 2015.",
@@ -145,9 +147,30 @@
       ],
       "place": "Tres comunidades de Ucayali",
       "period": "2001–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio solo examinó tres comunidades y 53 hogares, por lo que no representa a todo Ucayali. Las respuestas sobre alimentos fueron recordadas por los participantes y no permiten medir la calidad nutricional de la dieta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de alimentación y uso de la tierra de los mismos 53 hogares de Ucayali en 2000 y 2015.",
+    "quote": "For this purpose, we analysed data collected from the same 53 upland and floodplain mestizo households in Ucayali, Peru, in 2000 and 2015."
+  },
+  "recommendations": [
+    {
+      "text": "Promover la diversidad de cultivos en las zonas agrícolas junto a los bosques de la Amazonía.",
+      "quote": "It is certainly important that future de-velopment actions at the Amazonian forest-agriculture inter-face promote agrobiodiversity over the expansion of cash crops to ensure the long-term food and nutrition security of smallholder farmers."
+    },
+    {
+      "text": "Investigar la calidad y variedad de la alimentación en las zonas de la Amazonía donde se talan bosques.",
+      "quote": "Future studies on the healthiness of the diet in the Amazon deforestation frontier are needed, including quan-titative analysis of the nutritional adequacy, moderation, safety and diversity linked to land use, social and economic change."
+    },
+    {
+      "text": "Incluir la etapa de vida de las familias en futuras investigaciones que sigan sus cambios en el tiempo.",
+      "quote": "But we recommend that future studies include such analysis."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

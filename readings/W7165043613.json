@@ -71,9 +71,30 @@
       ],
       "place": "cuenca del río Ramis",
       "period": "2025–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones cambian mucho según el modelo climático y el escenario de emisiones, por lo que no permiten afirmar una cifra única para el futuro. El propio estudio advierte que los modelos usados pueden representar mal la intensidad de las lluvias extremas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua de la cuenca del Ramis, usando datos de 1981 a 2024 y proyecciones climáticas hasta 2100.",
+    "quote": "This study evaluates the impacts of climate change on runoff, groundwater recharge, percolation, and renewable water resources using the SWAT hydrological model calibrated and validated for the period 1981–2024."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger las zonas de recarga de agua subterránea y mejorar el almacenamiento de agua en el norte del Altiplano.",
+      "quote": "Strengthening watershed management, protecting recharge zones, improving water storage systems, and integrating climate projections into regional planning are essential measures to reduce future vulnerability in the northern Altiplano."
+    },
+    {
+      "text": "Incorporar las proyecciones climáticas en la planificación regional del norte del Altiplano.",
+      "quote": "Strengthening watershed management, protecting recharge zones, improving water storage systems, and integrating climate projections into regional planning are essential measures to reduce future vulnerability in the northern Altiplano."
+    },
+    {
+      "text": "Aplicar prácticas agrícolas resistentes al clima en el norte del Altiplano.",
+      "quote": "Strengthening watershed management, protecting groundwater recharge zones, improving water storage infrastructure, and implementing climate-resilient agricultural practices are key measures to reduce vulnerability to future hydroclimatic variability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

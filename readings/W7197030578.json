@@ -52,7 +52,10 @@
       ],
       "place": "río Llapa, subcuenca San Miguel",
       "period": "2066–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la cuenca del Jequetepeque, el caudal que se alcanza la mayor parte del tiempo podría subir en meses lluviosos y bajar en meses secos.",
@@ -71,9 +74,17 @@
       ],
       "place": "cuenca media-alta del río Jequetepeque",
       "period": "2066–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las cifras son potenciales teóricos, no energía que necesariamente se pueda producir. El estudio no evalúa costos, permisos, impactos ambientales ni la viabilidad de construir las centrales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la disponibilidad futura de agua en la cuenca del Jequetepeque con proyecciones climáticas para 2026–2065 y 2066–2100.",
+    "quote": "Climate projections from the IPSL-CM6A-LR model under the high-emission scenario SSP5–8.5 (CMIP6) were used to analyze water availability for the periods 2026–2065 and 2066–2100."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

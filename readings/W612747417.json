@@ -72,7 +72,8 @@
       ],
       "place": "quebrada de los Burros",
       "period": "Holoceno medio",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa de Tacna, los eventos de El Niño habrían sido menos intensos hace miles de años.",
@@ -92,9 +93,17 @@
       ],
       "place": "quebrada de los Burros",
       "period": "Holoceno medio",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las conclusiones sobre El Niño y el agua provienen de indicios en sedimentos, no de mediciones directas de esos eventos. La menor frecuencia de El Niño se plantea como una posibilidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron catorce capas de sedimentos en la quebrada de los Burros, en la costa de Tacna, acumuladas durante el Holoceno medio.",
+    "quote": "Fourteen organic-rich sedimentary layers in the deposits at Quebrada de los Burros, in coastal southern Peru (Tacna department), lie between two debris-flow units, interpreted to result from El Niño events, at 8980 cal yr B.P. and after 3380 cal yr B.P., respectively."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

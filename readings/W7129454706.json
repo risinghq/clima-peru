@@ -80,9 +80,19 @@
       ],
       "place": "Chachapoyas",
       "period": "julio–septiembre de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La prueba duró solo 30 días y se hizo en Chachapoyas, entre julio y septiembre de 2025. No permite afirmar que el resultado sea igual en otras zonas o estaciones del año.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres secadores solares en Chachapoyas durante 30 días, con registros de radiación solar, condiciones ambientales y temperaturas.",
+    "quote": "The experimental evaluation was conducted over a 30-day period between July and September 2025, with monitoring from 06:35 to 18:17 h at 5-minute intervals."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

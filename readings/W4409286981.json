@@ -92,7 +92,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, las lagunas con unas 60 hectáreas o más de roca rica en metales alrededor tienden a ser ácidas.",
@@ -117,7 +118,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2013–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si los glaciares siguen retrocediendo, más lagunas podrían acidificarse y poner en riesgo el agua de la Cordillera Blanca.",
@@ -139,9 +141,17 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La clasificación satelital es una aproximación y no reemplaza las mediciones directas de acidez. La acidificación también depende de la geología local, el tiempo que permanece el agua y otros procesos, por lo que no demuestra una causa única.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales con mediciones de acidez de 28 lagunas de la Cordillera Blanca y aplicaron el método a 267 lagunas.",
+    "quote": "We then developed a methodology to assess lake acidity based on the spectral signatures of 28 lakes in the Cordillera Blanca."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

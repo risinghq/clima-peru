@@ -114,7 +114,8 @@
       ],
       "place": "costa peruana entre 3°S y 21°S",
       "period": "marzo de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El Niño Costero de 2017 oxigenó solo la parte superficial del mar frente al norte del Perú, menos profundamente que otros fenómenos de El Niño.",
@@ -139,7 +140,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Al sur del Callao, la recuperación más rápida de la fertilidad del mar coincidió con niveles normales o altos de clorofila.",
@@ -164,9 +166,22 @@
       ],
       "place": "costa al sur de 12°S",
       "period": "marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores señalan que la explicación de los bajos valores de nutrientes requiere más análisis y modelamiento. El estudio describe principalmente marzo de 2017 y no permite generalizar estos efectos a todos los fenómenos de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos recogidos en el mar y por satélite frente a la costa peruana durante 2016 y 2017, con énfasis en el norte.",
+    "quote": "Para ello se utilizaron tanto datos in situ como satelitales, con énfasis frente al norte del Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar más datos de 2017 para comprobar si la falta de nutrientes explica el mayor consumo de nitrógeno que de fósforo.",
+      "quote": "Nonetheless, this hypothesis would require extended analysis of data collected in this period and/ or biogeochemical modeling in this temporal context."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

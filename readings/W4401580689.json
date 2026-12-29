@@ -56,9 +56,24 @@
       ],
       "place": "Mirador Cerro Piñujo, Huarmaca",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "No hubo registros municipales confiables sobre los años de plantación ni autorización para medir directamente la densidad de la madera. La altura se estimó con ecuaciones y el ingreso supone un precio de mercado y una venta que el estudio no verificó.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inventariaron y midieron pinos y cipreses del cerro Piñujo en 2023 y calcularon su captura de carbono con sus medidas y datos de otras fuentes.",
+    "quote": "Para determinar la cantidad de muestras en el año 2023, por cada tipo de árbol del cerro Piñujo, se tomó en cuenta las técnicas Strand y del Cuadrante [20], cuyo resultado fue 22 árboles de Pino Pátula (para cada uno de los sembrados en los años 2015 y 2009) y 22 árboles de Pino Radiata (sembrado en el año 2005)."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la reforestación en Huarmaca, incluso con árboles nativos, para aumentar la venta de créditos de carbono.",
+      "quote": "Por lo tanto, la Municipalidad distrital de Huarmaca tiene una gran oportunidad de mejora económica, si vende los créditos de carbono determinados de la reforestación hecha en el cerro Piñujo, para lo cual se recomienda sea mediante el procedimiento del Mecanismo de Desarrollo Limpio que promueve la ONU y para mayor venta de créditos de carbono debería dicha municipalidad ampliar la reforestación en su zona, como es incluso aprovechando."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

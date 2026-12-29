@@ -44,7 +44,8 @@
       ],
       "place": "cuencas Chillón, Rímac, Lurín y parte alta del Mantaro",
       "period": "1988–2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Lurín, el hielo casi desapareció: en 2013 quedaba apenas una fracción de lo que había en 1988.",
@@ -68,7 +69,8 @@
       ],
       "place": "cuenca del río Lurín",
       "period": "1988–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En tres estaciones de las cuencas del Alto Mantaro, Rímac y Chillón, la lluvia mostró un aumento moderado.",
@@ -94,9 +96,19 @@
       ],
       "place": "estaciones Tupe, Casapalca y Pariacancha",
       "period": "1964–2012",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El aporte de agua glaciar es un máximo teórico: no representa necesariamente el agua que llega al río, porque puede perderse por infiltración y evaporación. La ecuación usada fue calibrada principalmente fuera de los trópicos y el informe estima un error aproximado de 30 %.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Consultar el inventario glaciar de la Autoridad Nacional del Agua para analizar cordilleras y glaciares fuera de la zona estudiada.",
+      "quote": "Como recomendación, para un análisis a nivel de cordillera (considerar fuera de la zona de estudio) y cuerpo de hielo (glaciar), se recomienda leer el inventario glaciar publicado por la Autoridad Nacional del Agua (ANA, 2012)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

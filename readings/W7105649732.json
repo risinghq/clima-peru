@@ -54,7 +54,8 @@
       ],
       "place": "Pacífico suroriental",
       "period": "1991–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Antes de los oleajes muy fuertes en la costa peruana, los vientos al suroeste de Chile se reforzaron en más de cuatro metros por segundo.",
@@ -76,9 +77,22 @@
       ],
       "place": "suroeste de Chile",
       "period": "1991–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis solo incluyó cinco oleajes muy fuertes, por lo que no permite establecer una señal única para todos los casos. Los autores piden estudiar más eventos para mejorar las alertas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos atmosféricos y registros de cinco oleajes muy fuertes en la costa oeste de Sudamérica, entre 2008 y 2023.",
+    "quote": "Using reanalysis data and internal records from DIHIDRONAV, five “very strong” swell events recorded during the austral winter (May–September) were selected for analysis."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar el análisis a más oleajes, incluidos los moderados o cercanos al nivel extremo, para identificar otras condiciones de circulación.",
+      "quote": "Expanding the analysis to include a larger number of cases—including moderate events or those near the extreme threshold— could help identify additional circulation patterns or thresholds, thereby enhancing early-warning capabilities in support of monitoring agencies in the region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

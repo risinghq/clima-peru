@@ -51,7 +51,8 @@
       ],
       "place": "cuenca del glaciar Yanamarey",
       "period": "1998–2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Bajo el glaciar Yanamarey, la mitad del caudal del lago Querococha proviene de la cuenca glaciar.",
@@ -75,7 +76,8 @@
       ],
       "place": "lago Querococha",
       "period": "2001–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Al salir del Callejón de Huaylas, unos dos tercios del agua del río Santa vienen de afluentes con glaciares.",
@@ -98,9 +100,17 @@
       ],
       "place": "río Santa, salida del Callejón de Huaylas",
       "period": "2001–2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proporciones son estimaciones basadas en balances de agua y mezclas químicas, no mediciones directas de cada aporte. El estudio no permite atribuir por sí solo los cambios futuros del caudal al deshielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el caudal y la lluvia y tomaron muestras de agua en cuencas del Callejón de Huaylas para calcular cuánto caudal procede del deshielo glaciar.",
+    "quote": "Discharge measurements, precipitation observations and hydrochemical samples from catchments of the Callejon de Huaylas watershed draining the Cordillera Blanca to the Rio Santa, Peru, facilitate estimating the glacier meltwater contribution to streamflow over different spatial scales using water balance and end-member mixing computations."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

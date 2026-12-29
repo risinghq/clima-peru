@@ -52,7 +52,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La deforestación ligada a la pandemia liberó más de ocho millones de toneladas de dióxido de carbono en la Amazonía peruana, según los cálculos.",
@@ -73,7 +74,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, la pandemia tuvo un mayor efecto en la deforestación de distritos con coca o minería ilegal.",
@@ -93,7 +97,8 @@
       ],
       "place": "Distritos de la Amazonía peruana",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante la pandemia, la supervisión de la extracción de madera a cargo del organismo peruano de vigilancia forestal cayó 77 %.",
@@ -115,9 +120,19 @@
       ],
       "place": "Amazonía peruana",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La estimación de emisiones es conservadora: no incluye el carbono liberado al quemar el bosque ni el que habrían capturado los árboles. El estudio tampoco permite saber si las áreas protegidas frenaron la deforestación durante la pandemia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Investigar cómo las políticas de conservación y las formas de gobierno previenen la deforestación causada por la pandemia y sus efectos en la biodiversidad.",
+      "quote": "Further research should explore the role of governance regimes and forest conservation policies in preventing COVID-19-induced deforestation and evaluate the consequences on biodiversity and key ecosystem services."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

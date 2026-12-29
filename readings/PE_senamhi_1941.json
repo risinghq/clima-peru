@@ -42,7 +42,8 @@
       ],
       "place": "distrito de Lircay",
       "period": "2000–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lircay, nueve de cada diez hectáreas cultivadas dependían de la lluvia en 2012 y solo una de cada diez tenía riego.",
@@ -66,7 +67,8 @@
       ],
       "place": "distrito de Lircay",
       "period": "2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lircay, cerca de siete de cada diez campesinos encuestados no tienen acceso a servicios de información climática.",
@@ -90,9 +92,19 @@
       ],
       "place": "distrito de Lircay",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las pérdidas registradas no permiten atribuir cada daño a un solo fenómeno climático ni medir cuánto se habría perdido sin esos eventos. La encuesta describe percepciones y prácticas de los pobladores entrevistados, no de todo Huancavelica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron datos agrícolas y climáticos de Lircay, Huancavelica, y encuestaron a 134 pobladores campesinos.",
+    "quote": "Para esto se desarrolló el presente estudio en base a un histórico de datos agrícolas y climáticos de las principales variables."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

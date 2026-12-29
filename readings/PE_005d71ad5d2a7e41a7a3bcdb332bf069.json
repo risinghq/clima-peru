@@ -42,7 +42,10 @@
       ],
       "place": "Universidad Nacional del Altiplano, Puno",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Puno, los vehículos de docentes y administrativos causaron más de la mitad de las emisiones de la flota universitaria en 2019.",
@@ -65,9 +68,16 @@
       ],
       "place": "Universidad Nacional del Altiplano, Puno",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo se basa en registros de combustible y recorridos de la flota universitaria durante 2019. No permite atribuir esas emisiones a todos los vehículos de la ciudad ni medir por separado sus efectos en la salud o el ambiente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -61,7 +61,10 @@
       ],
       "place": "región San Martín",
       "period": "2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín, el bosque secundario guardó más carbono en el suelo que el bosque primario estudiado.",
@@ -84,9 +87,19 @@
       ],
       "place": "Pucacaca y Banda de Shilcayo",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se evaluó una hectárea por sistema y solo tres transectos, por lo que los resultados no representan toda la región San Martín. Las mediciones corresponden a un momento y no permiten saber cuánto carbono se pierde o gana con el tiempo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono de la vegetación y el suelo en cinco formas de uso de la tierra en San Martín.",
+    "quote": "El objetivo del presente estudio fue cuantificar el carbono almacenado en la biomasa aerea y en el suelo, en cinco sistemas de uso de la tierra: bosque Primario, bosque secundario, Pijuayo (Bactris gasipaes Kunth), Cacao (Theobroma cacao L.) y Cafe (Coffea arabica L.)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

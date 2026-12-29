@@ -109,9 +109,19 @@
       ],
       "place": "sistemas agroforestales de café del norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El desempeño del modelo no fue una validación independiente, porque parte de los datos del LiDAR y de campo dependían entre sí. Por eso, la altura sirve como indicador estructural, pero no demuestra por sí sola el carbono exacto de cualquier finca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron mediciones con láser desde el aire y datos de campo en seis parcelas de café del norte del Perú, entre 1 277 y 1 710 metros de altura.",
+    "quote": "We combined aerial LiDAR and field data to assess vegetation height, aboveground biomass (AGB), and carbon stocks across three altitudinal strata (1,277–1,710 m a.s.l.) in six CAS plots (comprising 1,559,858 LiDAR-derived observation cells) in northern Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

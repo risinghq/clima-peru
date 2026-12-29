@@ -148,9 +148,22 @@
       ],
       "place": "Andes peruanos",
       "period": "2000–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a zonas montañosas y no necesariamente se aplican a otras regiones. La calidad de los pluviómetros no fue uniforme y puede haber afectado las comparaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon nueve estimaciones satelitales de lluvia con datos de pluviómetros en zonas montañosas, incluidos los Andes peruanos, entre 2000 y 2013.",
+    "quote": "An extensive evaluation of nine global-scale high-resolution satellite-based rainfall (SBR) products is performed using a minimum of 6 years (within the period of 2000–13) of reference rainfall data derived from rain gauge networks in nine mountainous regions across the globe."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los nuevos datos satelitales de lluvia de alta resolución en las regiones estudiadas.",
+      "quote": "Future extensions of this study can include evaluation of the high-resolution rainfall data from the newly available Global Precipita-tion Measurement products."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

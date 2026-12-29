@@ -48,7 +48,8 @@
       ],
       "place": "presa Los Ejidos, río Piura",
       "period": "enero–mayo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Para que la presa Los Ejidos, en Piura, soporte un caudal de 4 700 m³/s, se propone sumar compuertas y alargar la salida de agua.",
@@ -72,9 +73,24 @@
       ],
       "place": "presa Los Ejidos, río Piura",
       "period": "hacia un caudal de diseño de 4700 m³/s",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio reconoce que los sedimentos pudieron elevar ligeramente los niveles de agua registrados. Las propuestas se basan en escenarios ideales de operación y no prueban su desempeño durante una nueva crecida real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los caudales de la presa Los Ejidos con datos registrados por su operador entre enero y mayo de 2017, usando manuales de operación y bibliografía.",
+    "quote": "This article presents the calculation of the flows in Los Ejidos Dam based on the collection of data recorded in the dam by the operator, Chira Piura Special Project (PECHP), during the period from January to May 2017, strictly following the existing literature, as well as the operation manuals."
+  },
+  "recommendations": [
+    {
+      "text": "Añadir compuertas y alargar de 30 a 40 metros la salida de agua de la presa Los Ejidos, en Piura.",
+      "quote": "Para lograr adaptar la Presa Los Ejidos de manera que pueda soportar un caudal de diseño de 4700 m3⁄s, la alternativa más adecuada consistiría en incrementar una compuerta en el canal de limpia, dos en el aliviadero de compuertas y finalmente añadir de 30 a 40 metros de longitud en el vertedero libre."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

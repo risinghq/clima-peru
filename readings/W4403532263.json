@@ -68,7 +68,8 @@
       ],
       "place": "valle del Mantaro",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el valle del Mantaro, algunas proyecciones muestran más quinua que en el clima histórico, pero otras no muestran una diferencia clara.",
@@ -88,9 +89,17 @@
       ],
       "place": "valle del Mantaro",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son simulaciones para el valle del Mantaro, en condiciones de secano, y para los años 2049–2051; no permiten afirmar que la quinua aumentará su rendimiento en todo el Perú ni que el resultado ocurrirá exactamente así.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon rendimientos de tres variedades de quinua cultivadas sin riego en el valle del Mantaro con cálculos para 2049, 2050 y 2051.",
+    "quote": "El rendimiento real fue evaluado bajo condiciones reales de campo en secano, en un diseño completo al azar con tres réplicas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -61,7 +61,10 @@
       ],
       "place": null,
       "period": "2002 y 2015",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Los departamentos de Perú avanzan en condiciones desiguales para adaptar sus servicios de salud al cambio climático.",
@@ -77,7 +80,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Los planes regionales de Perú prestan poca atención a las personas marginadas frente a los efectos del cambio climático.",
@@ -93,9 +99,24 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Solo estaban disponibles 17 de los 25 planes regionales. El estudio señala que aún falta una comparación detallada con otros países y que la falta de investigación local deja vacíos para diseñar políticas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el contenido, los actores y el contexto de 17 planes regionales de adaptación disponibles en Perú.",
+    "quote": "An actor, content and context policy analyses were conducted to analyse 17 out of 25 regional adaptation plans, which are available."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar a fondo las experiencias de distintos países para aprender de ellas.",
+      "quote": "In-depth cross-country analysis is still missing but urgently needed to learn from other experiences."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

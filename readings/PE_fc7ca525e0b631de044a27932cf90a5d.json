@@ -46,7 +46,10 @@
       ],
       "place": "cabeceras de ocho cuencas priorizadas por la Reconstrucción con Cambios",
       "period": "2023–2037",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En ocho cuencas del Perú, la mayor parte del dinero contra inundaciones y movimientos de tierra se dirige a las zonas bajas.",
@@ -75,9 +78,28 @@
       ],
       "place": "ocho cuencas priorizadas por la Reconstrucción con Cambios",
       "period": "2017–2037",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El análisis cubrió solo 8 de las 17 cuencas priorizadas y dependió del avance de sus proyectos. Los beneficios de la infraestructura natural son esperados, no una medición de obras ya terminadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron documentos y compararon dos escenarios con 168 conjuntos de datos de ocho cuencas del Perú.",
+    "quote": "La muestra fueron 168 conjuntos de datos representativos recogidas para 8 cuencas con proyectos de Infraestructura Natural viables, de las 17 priorizadas por la Reconstrucción Con Cambios."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir proyectos de recuperación de ecosistemas en la gestión pública del Perú, junto con obras de protección contra inundaciones.",
+      "quote": "Institucionalizar la inclusión de los proyectos de IN en la gestión pública, como intervenciones que atiende el problema de riesgos de desastres desde la zona de origen de los peligros por inundaciones y movimientos en masa, innovando el marco conceptual de la GIRD en complemento a los tradicionales proyectos de Infraestructura Física de prevención de inundaciones y movimientos en masa;"
+    },
+    {
+      "text": "Investigar cómo la recuperación de ecosistemas afecta los caudales y la erosión durante lluvias de distinta intensidad.",
+      "quote": "Profundizar investigaciones más detalladas para que los tomadores de decisiones puedan entender la contribución de la IN en la atenuación de la intensidad de los caudales máximos y en la erosión de los suelos durante lluvias moderadas, fuertes y extremas;"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

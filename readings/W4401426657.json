@@ -111,7 +111,8 @@
       ],
       "place": "Andes centrales del Perú",
       "period": "2070–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con el calentamiento, grandes sistemas de tormentas al este de los Andes centrales peruanos serían más frecuentes, intensos y extensos.",
@@ -133,7 +134,8 @@
       ],
       "place": "ladera oriental de los Andes",
       "period": "2070–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En dos escenarios futuros, llovería menos al año en la Amazonía occidental y más en partes de la costa y la ladera oriental del Perú.",
@@ -153,9 +155,17 @@
       ],
       "place": "Amazonía occidental, costa occidental y ladera oriental de los Andes",
       "period": "2070–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones proyectan cambios regionales, pero no permiten saber exactamente cuánto lloverá en cada localidad. Tampoco demuestran que cada tormenta futura ocurra por una causa específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon simulaciones del clima en Sudamérica y los Andes centrales peruanos para 2014–2019 y 2070–2080, con datos históricos y dos escenarios futuros.",
+    "quote": "The historical run, spanning 2014–2019, is driven by ERA5 reanalysis, and the future simulations, covering the period 2070–2080, are driven by a bias‐corrected global dataset derived from the Coupled Model Intercomparison Project Phase 6 (CMIP6) ensemble under the SSP2‐4.5 and SSP5‐8.5 emission scenarios."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

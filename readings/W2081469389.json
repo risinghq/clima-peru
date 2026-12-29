@@ -104,7 +104,8 @@
       ],
       "place": "San Gabán y Paucartambo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la zona de Antabamba, en el sur andino del Perú, la temporada seca va de mayo a setiembre y la lluviosa de diciembre a marzo.",
@@ -126,9 +127,17 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir estos patrones únicamente al cambio climático ni afirmar que se repitan fuera de las zonas y estaciones analizadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales de lluvia de 756 estaciones de la cuenca amazónica entre 1964 y 2003.",
+    "quote": "The resulting database (756 stations for the 1964–2003 period) shows that the main data con-tribution is from the highlands of the Andean countries (Peru, Bolivia, Ecuador, and Colombia)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

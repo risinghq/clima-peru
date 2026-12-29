@@ -54,7 +54,10 @@
       ],
       "place": "altiplano circunlacustre del lago Titicaca",
       "period": "1991–1992",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Tras la sequía, muchas familias aymaras dejaron el altiplano y buscaron trabajo en Arequipa, Tacna, Moquegua y Lima.",
@@ -80,7 +83,10 @@
       ],
       "place": "altiplano peruano y ciudades de la costa",
       "period": "1991–1992",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Tras la sequía, migrantes aymaras abrieron espacios sociales, económicos y culturales en ciudades de la costa peruana.",
@@ -105,9 +111,17 @@
       ],
       "place": "ciudades de la costa peruana",
       "period": "1991–2020",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio se basa en entrevistas cualitativas a 25 jefes de familia y no permite calcular cuántas personas migraron por la sequía. Tampoco permite atribuir toda migración únicamente al clima, porque también influyeron la educación, el trabajo y la carga familiar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 25 jefas y jefes de familia migrantes en Tacna, Arequipa, Moquegua y Lima entre abril de 2019 y marzo de 2020.",
+    "quote": "La investigación se realizó desde un enfoque cualitativo, con la técnica de entrevista a profundidad (realizada entre abril de 2019 y marzo de 2020), con 25 perso-nas migrantes jefes de familia (mujeres y hombres), quienes compartieron sus historias de vida y residen actualmente en las ciudades de Tacna, Arequipa, Mo-quegua y Lima."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

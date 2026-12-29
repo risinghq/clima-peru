@@ -50,7 +50,8 @@
       ],
       "place": "estaciones de Cajamarca y La Libertad",
       "period": "1963–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las temperaturas mínimas subieron en varias zonas, pero bajaron en otras de Cajamarca y La Libertad.",
@@ -73,7 +74,8 @@
       ],
       "place": "estaciones de Cajamarca y La Libertad",
       "period": "1963–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las lluvias no mostraron una tendencia definida en todas las zonas estudiadas de Cajamarca y La Libertad.",
@@ -94,9 +96,26 @@
       ],
       "place": "estaciones de Cajamarca y La Libertad",
       "period": "1963–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que los cambios se deban a las emisiones ni permite generalizar fuera de las estaciones analizadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia y temperaturas extremas de estaciones de Cajamarca y La Libertad, la mayoría con más de 30 años de datos.",
+    "quote": "Para este estudio se utilizó los datos de precipitación y temperaturas extremas de las estaciones Climatológicas Ordinarias y Pluviométricas con un récord de información que sobrepasa los 30 años, así como también los datos de la estación MAP. Augusto Weberbauer con un récord de 25 años."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones de medición del clima en el departamento de La Libertad.",
+      "quote": "Instalar estaciones Meteorológicas Climatológicas Ordinarias en el departamento de La Libertad."
+    },
+    {
+      "text": "Analizar los cambios en la evaporación y la humedad del aire en Cajamarca y La Libertad.",
+      "quote": "Análizar el cambio climático producido en otros parámetros meteorológicos como Evaporación y Humedad relativa."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

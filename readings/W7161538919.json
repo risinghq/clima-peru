@@ -73,9 +73,19 @@
       ],
       "place": "bosque tropical de Tingo María",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo solo estudió dos parcelas de Tingo María, por lo que sus resultados no representan a todos los bosques del Perú. El carbono se estimó a partir de la biomasa y de un supuesto de que la mitad de ella es carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el diámetro y la altura de árboles en dos parcelas de un bosque tropical de Tingo María, situadas a distintas alturas.",
+    "quote": "Diameter at breast height (DBH) and total tree height were measured for individuals classified into two developmental categories: “stem trees” and “mature trees.”"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

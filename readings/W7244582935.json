@@ -62,7 +62,8 @@
       ],
       "place": "departamento de Amazonas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Amazonas, el área muy favorable para este árbol podría reducirse entre 68 % y 100 % en los escenarios climáticos analizados.",
@@ -85,7 +86,8 @@
       ],
       "place": "departamento de Amazonas",
       "period": "2021–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Amazonas, al menos dos modelos coinciden en que como máximo el 16 % de la zona muy favorable para el árbol conservaría esas condiciones.",
@@ -108,9 +110,17 @@
       ],
       "place": "departamento de Amazonas",
       "period": "2021–2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no permiten saber cuántos árboles habrá ni pronosticar la población de la especie. Los propios autores señalan que muestran sensibilidad climática de los modelos y requieren validación en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las condiciones ambientales para el árbol en Amazonas con 143 registros de presencia y 14 factores ambientales.",
+    "quote": "We modelled its current environmental suitability in Amazonas, Peru, with backpropagation, XGBoost and CatBoost, using 143 thinned presence records and 14 of 18 candidate predictors, with spatially blocked cross-validation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -56,9 +56,30 @@
       ],
       "place": "Huancayo",
       "period": "hacia 2040",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que las temperaturas causen por sí solas el aumento de la demanda. Faltaron datos de 2014 a 2016 y los resultados corresponden a Huancayo, por lo que no pueden generalizarse a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura y demanda eléctrica de Huancayo entre 2001 y 2021 y proyectaron la demanda hasta 2040.",
+    "quote": "This model was developed from the base data of electricity demand and the corresponding degree days for the years 2001 to 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar el uso de energías renovables para atender la demanda eléctrica de Huancayo.",
+      "quote": "This gives us a notion that energy reserves should be prepared, and the use of renewable energies must be implemented with greater emphasis."
+    },
+    {
+      "text": "Preparar reservas de energía para atender la demanda eléctrica de Huancayo.",
+      "quote": "This gives us a notion that energy reserves should be prepared, and the use of renewable energies must be implemented with greater emphasis."
+    },
+    {
+      "text": "Mejorar la disponibilidad de datos climáticos para repetir el análisis en todo el Perú.",
+      "quote": "On the other hand, the importance of working with historical climate data that are freely available in this case in the SENAMHI Portal was demonstrated, in this case we worked with 18 years of study that in an initial situation were contemplated with an amount of 21 years, however, 3 years of study (2014-2016) were not found, therefore, it is a recommendation that this institution improves the availability of data to be able to replicate this study throughout Peru."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

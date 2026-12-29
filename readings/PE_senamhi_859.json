@@ -66,9 +66,22 @@
       ],
       "place": "Iquitos",
       "period": "diciembre de 2011–marzo de 2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe las condiciones de 2012 y sus posibles causas, pero no permite atribuir estas crecidas al cambio climático ni anticipar su frecuencia futura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y de ríos en la Amazonía y el noreste de Brasil, junto con datos del océano y de la atmósfera, durante 2012.",
+    "quote": "Two rainfall datasets from obser-vations, satellite-derived products, and river data from the Amazonia region were used to verify the coherence of rainfall anomaly patterns and extreme river flow dis-charges, as well as rainfall anomalies in Northeast Brazil."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar qué conecta las lluvias de la Amazonía y el noreste de Brasil con la temperatura de los océanos Atlántico y Pacífico.",
+      "quote": "Further analysis is needed to understand the mecha-nism responsible for connecting the Amazonia and Northeast Brazil rainfall and tropical and subtropical Atlantic–equatorial Pacific SST."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

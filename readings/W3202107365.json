@@ -54,7 +54,10 @@
       ],
       "place": null,
       "period": "desde 2000",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, la energía solar y eólica recibe poca inversión y su avance depende sobre todo del sector privado.",
@@ -69,9 +72,36 @@
       ],
       "place": null,
       "period": "desde 2000",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis no demuestra que una fuente cause por sí sola el crecimiento económico. Tampoco permite saber cuánto cambiaría la energía renovable con una nueva política o inversión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de la economía y de la energía renovable de Brasil, Argentina, Perú y Colombia desde 2000.",
+    "quote": "The authors conducted a regression analysis of the GDPs of several countries, namely, Brazil, Argentina, Peru and Colombia and their green energy sectors, and formulated conclusions on sustainable energy sources in these countries."
+  },
+  "recommendations": [
+    {
+      "text": "Crear en Perú leyes claras y estables para desarrollar y usar energías limpias.",
+      "quote": "create a clear and stable legislative framework for the green energy development and use in the country;"
+    },
+    {
+      "text": "Dar beneficios tributarios en Perú a empresas y hogares que usen energía solar, eólica o biocombustibles.",
+      "quote": "introduce special tax benefits for the companies and households, running of solar, wind or biofuels;"
+    },
+    {
+      "text": "Priorizar los biocombustibles en Perú y desarrollar energía solar y eólica si hay suficientes recursos.",
+      "quote": "focus on biofuels, while in case financial possibilities are abundant, develop solar and wind energy."
+    },
+    {
+      "text": "Usar créditos del Banco Mundial y cooperación financiera para impulsar la energía sostenible en Perú.",
+      "quote": "use the credit mechanisms of the World Bank Group and the financial cooperation in APEC for the stimulation of the sustainable energy development;"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

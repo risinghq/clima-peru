@@ -80,7 +80,8 @@
       ],
       "place": "cuenca del Amazonas peruano",
       "period": "1974–2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el noroeste amazónico, que incluye parte del Perú, las lluvias de marzo a mayo aumentaron desde los años ochenta.",
@@ -103,9 +104,22 @@
       ],
       "place": "noroeste de la cuenca amazónica",
       "period": "1975–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio relaciona los cambios con las lluvias y el océano, pero no demuestra que estos sean su causa. Las subcuencas andinas pequeñas solo tienen datos de 1990–2005.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de caudales de 13 estaciones de la cuenca amazónica entre 1974 y 2004 y de 5 estaciones andinas entre 1990 y 2005.",
+    "quote": "En esta investigación, analizamos por primera vez la evolución de la escorrentía regional en las principales subcuencas del Río Amazonas, utilizando datos de observación en 13 estaciones durante el período de 1974 al 2004 y en 5 estaciones en los ríos andinos durante el período de 1990 al 2005."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar las tendencias de los ríos de la cuenca amazónica por separado, además del curso principal.",
+      "quote": "Dada las dimensiones de la cuenca (6 000 000 km2) y que ésta abarca diversas regiones climáticas, es importante no resumir el análisis de tendencias al curso principal del río Amazonas que mezcla evoluciones hidrológicas diversas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

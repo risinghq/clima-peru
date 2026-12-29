@@ -83,7 +83,8 @@
       ],
       "place": "ladera del Rasac, Cordillera Huayhuash",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El desborde de la laguna Rasac arrastró rocas enormes, pero se frenó antes de llegar a la comunidad de Jahuacocha.",
@@ -107,9 +108,30 @@
       ],
       "place": "lagunas Rasac y Gochacotan, Cordillera Huayhuash",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que el calentamiento haya causado directamente este desborde: el detonante inmediato fue un derrumbe. Las condiciones del permafrost fueron estimadas, no medidas directamente en la ladera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos meteorológicos, imágenes satelitales y observaciones de campo para documentar el desborde de la laguna Rasac en febrero de 2023.",
+    "quote": "In this study, we integrate the analysis of meteorological data, remotely sensed images and field observations in order to document the most recent (February 2023) large mass-movement-induced glacial lake outburst flood (GLOF) from the moraine-dammed Lake Rasac."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar con cifras la estabilidad de las laderas frente a lagunas donde el suelo podría estar permanentemente congelado.",
+      "quote": "In conclusion, we recommend that fu-ture research should especially address (i) quantitative anal-ysis of stability conditions of lake-facing slopes with prob-able permafrost conditions, (ii) conceptual and modelling-based analysis of amplification and attenuation elements in GLOF process chains, and (iii) frequency–magnitude analy-sis of GLOF-triggering events in a changing climate."
+    },
+    {
+      "text": "Analizar qué factores aumentan o frenan los efectos de los desbordes de lagunas glaciares.",
+      "quote": "In conclusion, we recommend that fu-ture research should especially address (i) quantitative anal-ysis of stability conditions of lake-facing slopes with prob-able permafrost conditions, (ii) conceptual and modelling-based analysis of amplification and attenuation elements in GLOF process chains, and (iii) frequency–magnitude analy-sis of GLOF-triggering events in a changing climate."
+    },
+    {
+      "text": "Analizar la frecuencia y magnitud de los sucesos que provocan desbordes de lagunas glaciares en un clima cambiante.",
+      "quote": "In conclusion, we recommend that fu-ture research should especially address (i) quantitative anal-ysis of stability conditions of lake-facing slopes with prob-able permafrost conditions, (ii) conceptual and modelling-based analysis of amplification and attenuation elements in GLOF process chains, and (iii) frequency–magnitude analy-sis of GLOF-triggering events in a changing climate."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

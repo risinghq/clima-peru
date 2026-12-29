@@ -39,9 +39,22 @@
       ],
       "place": "abanico aluvial de la quebrada Progreso, Carabayllo",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras de flujo y sedimentos son simulaciones, no mediciones de una avenida real. Los autores señalan que los resultados son sensibles a la topografía, la rugosidad y las propiedades de los sedimentos, y recomiendan validarlos con datos de futuras activaciones de la quebrada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron el terreno y la información geológica de la quebrada Progreso, en Carabayllo, para describir sus formas de erosión.",
+    "quote": "El reconocimiento del terreno y la caracterización en gabinete nos permite sugerir que los principales modos de erosión corresponden a la del tipo laminar, surcos y cárcavas."
+  },
+  "recommendations": [
+    {
+      "text": "Registrar el flujo y la cantidad de sedimentos cuando se active la quebrada Progreso para comprobar la simulación.",
+      "quote": "Se recomienda registrar las variables de flujo y producción de sedimentos cuando la quebrada se active a fin de usar esos datos en la validación de la simulación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -87,7 +87,8 @@
       ],
       "place": "costa peruana",
       "period": "enero–marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En abril de 2017, la biomasa de anchoveta del norte y centro del Perú fue algo menor que el promedio de veranos anteriores.",
@@ -109,7 +110,8 @@
       ],
       "place": "zona centro-norte del mar peruano",
       "period": "1994–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2017, el mayor calentamiento del mar frente al Perú llegó hasta 10°S; en eventos extremos abarcó una zona mayor de la costa.",
@@ -131,7 +133,8 @@
       ],
       "place": "costa peruana",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte peruano, durante El Niño Costero 2017, los vientos cambiaron y las simulaciones muestran un menor ascenso de aguas profundas.",
@@ -151,9 +154,26 @@
       ],
       "place": "norte de la costa peruana",
       "period": "verano de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no determina por completo qué procesos causaron la caída de la productividad en 2017 y plantea que hacen falta análisis más detallados. Sus modelos no representan bien los aportes de los ríos ni algunos procesos de los sedimentos cercanos a la costa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los efectos de eventos cálidos frente al Perú con datos de satélite y simulaciones del mar y de la vida marina.",
+    "quote": "Nuestro objetivo es comparar los impactos de eventos ENOS cálidos (EN) y de El Niño Costero 2017 frente a Perú, usando un modelo físico-biogeoquímico acoplado (ROMS-PISCES) y datos satelitales."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar qué causó la disminución de la productividad marina durante El Niño Costero 2017.",
+      "quote": "Más estudios a detalle son necesarios para entender los mecanismos que han producido la disminución de la productividad durante El Niño Costero 2017."
+    },
+    {
+      "text": "Investigar si la disponibilidad de alimento favoreció la supervivencia de la anchoveta durante El Niño Costero 2017.",
+      "quote": "Esta hipótesis merece analizarse en estudios posteriores, combinando más experimentos y/o pruebas de sensibilidad con simulaciones numéricas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

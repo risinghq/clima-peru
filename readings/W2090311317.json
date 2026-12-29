@@ -49,9 +49,22 @@
       ],
       "place": "Perú",
       "period": "2030–2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no aseguran que los murciélagos estén presentes ni que ocurran brotes de rabia. Los cambios en el uso del suelo podrían alterar los resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la posible distribución del murciélago vampiro en América, usando registros del animal y datos de lluvia y temperatura de 1950 a 2000 y proyecciones futuras.",
+    "quote": "Environmental layers and D. rotundus occurrences were used in Maxent v.3.3.3k [45], [46] to run the ecological niche models because the maximum entropy algorithm requires presence–only data and has been shown to produce reliable results [47], [48]."
+  },
+  "recommendations": [
+    {
+      "text": "Concentrar los esfuerzos contra la rabia del ganado en las zonas de América Latina donde coinciden muchos bovinos y murciélagos vampiros.",
+      "quote": "Due to the large expense of controlling the spread of bovine rabies and mitigating the production losses caused by D. rotundus, the most effective course of action would be for countries to focus efforts on areas within Latin America where large numbers of cattle and D. rotundus co-occur."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

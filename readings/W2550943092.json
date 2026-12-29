@@ -38,7 +38,8 @@
       ],
       "place": "cueva de Shatuca",
       "period": "Holoceno",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Shatuca, en los Andes del norte peruano, una antigua etapa húmeda fue interrumpida por un episodio seco.",
@@ -55,9 +56,17 @@
       ],
       "place": "cueva de Shatuca",
       "period": "hace 18 000–14 700 años",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La humedad del pasado se reconstruyó a partir de señales químicas en formaciones de una cueva, no de mediciones directas de lluvia. El registro de Shatuca no ofrece pruebas claras de que El Niño controlara su clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron señales de tres formaciones de la cueva de Shatuca, en el norte del Perú, para reconstruir cambios del clima durante los últimos 38 mil años.",
+    "quote": "this study, we investigated the South American Summer Monsoon (SASM) variability through the last 38 ky with a high-resolution \\'\\'delta\\' POT.18\\'O record based on three speleothems from Shatuca cave, located in northern Peru (~ 5ºS)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

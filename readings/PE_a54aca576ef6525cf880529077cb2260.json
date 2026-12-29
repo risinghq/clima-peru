@@ -44,9 +44,17 @@
       ],
       "place": "microcuenca de Piuray",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La calidad del agua se evaluó durante un solo año, por lo que no permite describir tendencias de largo plazo. La proyección de lluvia reporta un error de 49,01 mm y solo considera los escenarios de 1,5 °C y 2 °C.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el cambio de la lluvia en Piuray para escenarios de aumento de temperatura de 1,5 y 2 grados.",
+    "quote": "Para los escenarios de cambio climático del IPCC de 1.5 °C y 2 °C la precipitación aumentaría en 29.95 mm por cada grado centígrado de incremento de temperatura con un error de 49.01 mm de precipitación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

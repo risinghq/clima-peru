@@ -44,7 +44,8 @@
       ],
       "place": "zona norte del Sistema de Afloramiento de Humboldt",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte del Perú, el tiburón martillo podría acercarse más a la costa con el cambio climático y quedar más expuesto a la pesca.",
@@ -69,9 +70,26 @@
       ],
       "place": "mar frente al norte de Perú",
       "period": "2040–2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio predice la distribución con un modelo de hábitat, pero no demuestra que el calentamiento sea la causa directa de los cambios ni cuánto aumentarán las capturas. Tampoco evalúa medidas concretas de manejo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la distribución probable del tiburón martillo joven frente al norte del Perú con registros de 2009 a 2017 y ocho factores ambientales.",
+    "quote": "2994 ocurrencias de tiburones juveniles (2009 y 2017), y ocho factores ambientales fueron modelados utilizando Maxent."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar el manejo pesquero de las zonas más favorables para el tiburón martillo frente al norte del Perú.",
+      "quote": "To enhance the conservation of smooth hammerheads and their supporting ecosystem, these areas of high suitability should be a priority for fishery management and under future scenarios of climate change, their coastal distribution could increase their catchability."
+    },
+    {
+      "text": "Considerar las zonas más favorables para crear un área marina protegida dinámica frente al norte del Perú.",
+      "quote": "Furthermore, these areas of highest suitability should be considered as candidates for a dynamic pelagic marine protected area."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

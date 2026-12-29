@@ -43,7 +43,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Ante cambios que perciben en el clima, pobladores de los Andes del sur ajustan el riego y las fechas de cultivo.",
@@ -63,9 +64,24 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados recogen percepciones de la población y no permiten determinar por sí solos cuánto cambió el clima. El texto no precisa los lugares ni las fechas de las entrevistas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron entrevistas y conversaciones grupales en los Andes del sur del Perú para explicar las respuestas de las instituciones a la variación del clima.",
+    "quote": "Data from interviews and focus groups are used to explain institutional responses to climatic variability based upon perceived effects of climate change."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer las instituciones y promover la renovación de los conocimientos locales en los Andes del sur del Perú.",
+      "quote": "Thus, strengthening institutions and fostering local knowledge renewal are crucial for systems’ sustainability or transformation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

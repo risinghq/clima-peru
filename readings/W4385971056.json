@@ -61,7 +61,8 @@
       ],
       "place": "Valle del Mantaro",
       "period": "1990–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Dentro del Valle del Mantaro, Huayao perdió lluvias mientras Viques se calentó más y tuvo un ligero aumento de precipitación.",
@@ -85,9 +86,30 @@
       ],
       "place": "estaciones de Huayao y Viques",
       "period": "1990–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los periodos de medición no son iguales en las seis estaciones, y algunas tienen menos datos. El análisis identifica patrones de sequía, pero no demuestra que una causa específica los produzca ni permite proyectar el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios de lluvia y temperatura de seis estaciones del Valle del Mantaro, con periodos distintos entre 1990 y 2021.",
+    "quote": "Los datos se recolectaron de seis estaciones meteorológicas con diferentes períodos de conjuntos de datos debido a la disponibilidad de valores de temperatura y precipitación, quedando de la siguiente manera: Chupaca (Huayao: 1990-2021), Huancayo (Santa Ana: 1996-2021 y Viques: 2003-2021), Concepción (Ingenio: 2002-2021), y Jauja (Jauja: 1990-2021 y Ricran: 2003-2021)."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener el seguimiento de las estaciones del Valle del Mantaro que tienen menos datos.",
+      "quote": "Finally, it is recommended to keep tracking stations with the lowest available data, realize comparison analysis with different drought assessment methods, and study the correlation between drought and ENSO events and other climate events such as floods."
+    },
+    {
+      "text": "Comparar distintos métodos para evaluar las sequías en el Valle del Mantaro.",
+      "quote": "Finally, it is recommended to keep tracking stations with the lowest available data, realize comparison analysis with different drought assessment methods, and study the correlation between drought and ENSO events and other climate events such as floods."
+    },
+    {
+      "text": "Investigar la relación de las sequías y las inundaciones con El Niño y otros eventos climáticos.",
+      "quote": "Finally, it is recommended to keep tracking stations with the lowest available data, realize comparison analysis with different drought assessment methods, and study the correlation between drought and ENSO events and other climate events such as floods."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

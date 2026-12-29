@@ -54,7 +54,8 @@
       ],
       "place": "zona altoandina de Puno",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la puna de Puno, durante la sequía hubo muchos más abortos de alpacas y llamas que en un año normal.",
@@ -77,7 +78,8 @@
       ],
       "place": "zona altoandina de Puno",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante la sequía en la puna de Puno, hubo diarreas entre las crías de alpaca y fiebre entre las adultas.",
@@ -100,9 +102,17 @@
       ],
       "place": "zona altoandina de Puno",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Solo se siguieron 15 unidades productivas y se comparó la sequía de 2016 con un año normal de 2012; los resultados no permiten generalizar a todo Puno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los datos de 15 unidades productivas de comunidades campesinas de Puno durante la sequía de 2016 con los de 2012, un año normal.",
+    "quote": "El año 2016 se caracterizó por una severa sequía que no superó los 350 mm de precipitación pluvial, el seguimiento de 15 unidades productivas de comunidades campesinas nos permitió determinar que el número de afecciones dentro del hato (animales enfermos y muertos) llego hasta 11.34 %en los adultos y 35.12 % en las crías en comparación con año un normal (2012) y esta se debió a los escases de pastos y agua que afectó a las madres lactantes y en gestación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

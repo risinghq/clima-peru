@@ -47,7 +47,8 @@
       ],
       "place": "Cerro de Pasco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una simulación para Cerro de Pasco, la humedad redujo la rigidez de la base y del suelo bajo el pavimento.",
@@ -68,9 +69,17 @@
       ],
       "place": "Cerro de Pasco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación usa tres climas y mantiene constantes el tráfico y los materiales, por lo que no permite generalizar los resultados a todas las carreteras del Perú. Tampoco permite afirmar que el clima controle el agrietamiento transversal o la fatiga.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon un mismo pavimento bajo tres climas: el de Cerro de Pasco, el de Austin y el de Key West, con iguales condiciones de tráfico y materiales.",
+    "quote": "Asimismo, se diseñó un prototipo de pavimento rígido y se analizó la influencia del clima mediante la comparación de tres escenarios contrastantes: clima frío (Cerro de Pasco), clima templado (Austin) y clima muy cálido (Key West), manteniendo constantes las condiciones de tráfico y la caracterización de materiales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

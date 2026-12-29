@@ -42,7 +42,8 @@
       ],
       "place": "Perú",
       "period": "1981–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la vertiente amazónica domina el bosque muy húmedo; en la vertiente del Pacífico, el desierto ocupa casi la mitad.",
@@ -84,7 +85,8 @@
       ],
       "place": "vertientes del Pacífico, Atlántico y Lago Titicaca",
       "period": "1981–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Frente al mapa de los años setenta, las zonas de glaciares y tundra aparecen reducidas en los Andes.",
@@ -104,9 +106,23 @@
       ],
       "place": "Andes del Perú",
       "period": "años setenta–1981–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El método no incluye el tipo de suelo, la humedad del suelo ni la interacción humana. Los autores señalan que los mapas deben validarse en campo y que la comparación no prueba por sí sola que el calentamiento causó la reducción de glaciares y tundra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Validar en campo los mapas de zonas de vida del Perú con especialistas en ecología y en la relación entre clima y vegetación.",
+      "quote": "Estos resultados deben ser mejorados por ecólogos y expertos en la relación clima-vegetación mediante un proceso de validación en campo."
+    },
+    {
+      "text": "Investigar si los rangos de temperatura usados para clasificar las zonas de vida siguen siendo representativos.",
+      "quote": "Por lo que recomendamos investigar si los rangos planteados de Biotemperatura en la metodología original de Holdridge (1.5, 3, 6 y 12 °C) pueden considerarse representativos al día de hoy."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

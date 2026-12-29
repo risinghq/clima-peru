@@ -94,7 +94,8 @@
       ],
       "place": "departamento de Amazonas",
       "period": "2010–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Amazonas, las zonas de mayor riesgo de incendio están al sur, mientras las de menor riesgo se ubican al norte.",
@@ -115,9 +116,26 @@
       ],
       "place": "departamento de Amazonas",
       "period": "2010–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El satélite detecta solo una parte de los incendios y su resolución espacial es baja, por lo que el mapa puede omitir algunos eventos o juntar varios focos. El estudio no demuestra que el clima sea la causa de cada incendio ni predice cuándo ocurrirá uno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres formas de calcular el riesgo de incendios en Amazonas con datos satelitales de 2010 a 2022 y condiciones del territorio.",
+    "quote": "This research provides information on forest fire risk areas in the Amazonas depart-ment, integrating MODIS data from the 2010–2022 period, geographic information system, and three machine learning models."
+  },
+  "recommendations": [
+    {
+      "text": "Equipar y formar brigadas contra incendios forestales en las zonas de riesgo muy alto de Amazonas.",
+      "quote": "In view of this, it is suggested that a focus be placed on the provision of equipment and formation of trained forest fire brigades, as well as the location of control towers and water reservoirs, in areas with very high risk levels [151,152]."
+    },
+    {
+      "text": "Ubicar torres de control y depósitos de agua en las zonas de riesgo muy alto de Amazonas.",
+      "quote": "In view of this, it is suggested that a focus be placed on the provision of equipment and formation of trained forest fire brigades, as well as the location of control towers and water reservoirs, in areas with very high risk levels [151,152]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

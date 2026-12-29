@@ -75,7 +75,8 @@
       ],
       "place": "cuenca Piuray–Ccorimarca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Piuray–Ccorimarca, el cambio de uso del suelo afectaría menos al agua que el clima, pero podría aumentar mucho el arrastre de sedimentos.",
@@ -95,7 +96,8 @@
       ],
       "place": "cuenca Piuray–Ccorimarca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Ocho zonas de la cuenca Piuray–Ccorimarca seguirían en situación crítica, principalmente por la falta de humedad en el suelo.",
@@ -118,9 +120,30 @@
       ],
       "place": "cuenca Piuray–Ccorimarca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las conclusiones dependen de los escenarios climáticos y de uso del suelo que se analizaron. El estudio no permite saber con certeza cómo evolucionará cada subcuenca fuera de esos escenarios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua disponible, la humedad del suelo y el transporte de sedimentos en 20 escenarios para la cuenca Piuray–Ccorimarca, en Cusco.",
+    "quote": "This study assessed individual and combined impacts on the hydrological functionality of the Piuray–Ccorimarca watershed (Cusco, Peru) using a calibrated Soil and Water Assessment Tool (SWAT) model, analyzing water yield, soil water storage, and sediment transport across 20 scenarios."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la adaptación al clima en la gestión de la cuenca Piuray–Ccorimarca.",
+      "quote": "These findings establish a clear management hierarchy prioritizing climate adaptation over land use interventions, with differentiated strategies required for critical zones demanding structural interventions versus non-critical areas amenable to flexible conservation approaches."
+    },
+    {
+      "text": "Aplicar intervenciones estructurales en las zonas críticas de la cuenca Piuray–Ccorimarca.",
+      "quote": "These findings establish a clear management hierarchy prioritizing climate adaptation over land use interventions, with differentiated strategies required for critical zones demanding structural interventions versus non-critical areas amenable to flexible conservation approaches."
+    },
+    {
+      "text": "Aplicar medidas flexibles de conservación en las zonas no críticas de la cuenca Piuray–Ccorimarca.",
+      "quote": "These findings establish a clear management hierarchy prioritizing climate adaptation over land use interventions, with differentiated strategies required for critical zones demanding structural interventions versus non-critical areas amenable to flexible conservation approaches."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

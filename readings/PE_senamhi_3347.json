@@ -59,7 +59,10 @@
       ],
       "place": "parcela Talla-Guadalupe, valle Jequetepeque",
       "period": "1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Ferreñafe, las lluvias y crecidas dañaron el riego y demoraron el trasplante del arroz.",
@@ -83,9 +86,30 @@
       ],
       "place": "valle Chancay-Lambayeque, Ferreñafe",
       "period": "1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las observaciones corresponden a tres parcelas y una sola campaña, por lo que no permiten generalizar a todos los arroceros ni a otros años. El estudio tampoco separa cuánto del rendimiento se debió al clima y cuánto a las labores de manejo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron datos del tiempo y observaron el desarrollo del arroz en Talla, Ferreñafe y Bagua Chica durante el ciclo de crecimiento del cultivo.",
+    "quote": "En base a eso, se registraron los datos meteorológicos durante el ciclo vegetativo del cultivo, en cada estación climatológica."
+  },
+  "recommendations": [
+    {
+      "text": "Capacitar mejor a los observadores para identificar cuándo empieza cada etapa del desarrollo del arroz.",
+      "quote": "Optimizar la capacitación de los Observadores para !a exacta determinación del inicio de cada estado fenológico, para así evitar errores a futuro en la determinación de las fechas."
+    },
+    {
+      "text": "Continuar las observaciones del desarrollo del arroz en las tres estaciones para acumular y comparar registros.",
+      "quote": "Continuar con las observaciones fenológicas en Ias 3 estaciones piloto para acumular consistencia en los resultados obtenidos, de manera que esta serie de registros nos permita por extensión comparar y controlar las observaciones fenológicas de estos mismos cultivares en otras Estaciones Climatológicas."
+    },
+    {
+      "text": "Iniciar o retomar las observaciones del desarrollo de los cultivos en instituciones agrarias y parcelas de agricultores.",
+      "quote": "Se recomienda reiniciar y/o empezar este tipo de actividades en las lnstituciones vinculadas al desarrollo agropecuario, pudiendo empezarse en los Organismos de Investigación Agraria, Universidades, colegios agropecuarios e incluso, en parcelas de algunos agricultores."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

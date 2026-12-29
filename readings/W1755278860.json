@@ -43,7 +43,8 @@
       ],
       "place": "Piura",
       "period": "1960–1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes del Perú, muchas veces llueve menos durante El Niño; durante La Niña, el norte recibe más lluvia con mayor frecuencia.",
@@ -62,9 +63,17 @@
       ],
       "place": "Andes del Perú",
       "period": "1960–1990",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que las fases del Pacífico causen por sí solas los cambios de lluvia. Tampoco encuentra un patrón general para la Amazonía, por su gran variabilidad espacial y temporal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de lluvia de 21 estaciones de la Costa, la Sierra y la Selva del Perú durante las fases de El Niño y La Niña, entre 1960 y 1990.",
+    "quote": "Los datos mensuales (1960-1990) de precipitación de 21 estaciones ubicadas en la Costa, la Sierra y la Selva de Perú son estudiados durante las fases ENSO y LNSO de la Oscilación del Sur del Pacífico."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

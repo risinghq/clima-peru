@@ -75,7 +75,8 @@
       ],
       "place": "meseta andina de Tacna",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, la lluvia anual podría caer hasta una quinta parte en las zonas altas de Tacna hacia fin de siglo.",
@@ -100,9 +101,34 @@
       ],
       "place": "zonas altas de Tacna",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones de lluvia son inciertas, especialmente en la costa y las zonas bajas. Los propios autores advierten que los modelos representan peor la temperatura máxima y los detalles del relieve local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios de lluvia y temperatura de 31 modelos del clima en cuatro zonas de Tacna, con proyecciones de 2015 a 2100.",
+    "quote": "Daily data from 31 GCMs of the CMIP6 project were used (Table S1)."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los sistemas de riego en Tacna para reducir las pérdidas de agua.",
+      "quote": "This includes implementing water conservation mea-sures, such as the modernization of irrigation systems to reduce losses and improve effi-ciency in agricultural practices."
+    },
+    {
+      "text": "Construir reservorios y sistemas de recarga de acuíferos en Tacna para guardar agua de lluvia.",
+      "quote": "Additionally, the development of water storage infrastruc-ture, such as reservoirs and aquifer recharge systems, will be essential to capture and store rainfall during wetter periods."
+    },
+    {
+      "text": "Promover cultivos resistentes a la sequía y diversificar las prácticas agrícolas en Tacna.",
+      "quote": "Promoting the use of drought-resistant crop varieties and diversifying agricultural practices can help sustain food production in the face of declining water availability."
+    },
+    {
+      "text": "Investigar otras formas de mejorar las proyecciones de temperatura máxima en la costa y los Andes.",
+      "quote": "However, future studies exploring alternative statistical down-scaling techniques are necessary to improve the performance in representing maximum temperature in the Coast and Andes regions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

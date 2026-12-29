@@ -44,9 +44,22 @@
       ],
       "place": "turbera de Quistococha",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El registro del nivel del agua abarca un año y una sola turbera. El posible efecto de cambios climáticos antiguos en San Jorge requiere confirmación en otros lugares de la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron durante un año las variaciones del nivel del agua en la turbera de Quistococha.",
+    "quote": "An annual record of water table variation from one site, Quistococha, shows that the water level can fall rapidly (c. 1.6 cm d-1) in the absence of rainfall."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en otros lugares de la Amazonía occidental si el cambio climático afectó a sus ecosistemas.",
+      "quote": "This is amongst the first evidence suggesting an effect of late-Holocene climatic change on ecosystems in the western Amazon, but will require confirmation through further work at other sites in the region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

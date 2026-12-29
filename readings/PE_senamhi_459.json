@@ -66,7 +66,8 @@
       ],
       "place": "valles Majes-Camaná",
       "period": "100 años de tiempo de retorno",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si falla el dique de Achoma, Huatiapa recibiría una crecida por encima del nivel de peligro.",
@@ -89,7 +90,8 @@
       ],
       "place": "Huatiapa, cuenca Majes-Camaná",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En marzo de 2020, una crecida del río inundó cultivos del valle de Majes.",
@@ -113,9 +115,26 @@
       ],
       "place": "valle de Majes",
       "period": "marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las áreas inundables son escenarios estimados y no indican que la crecida ocurrirá en una fecha determinada. La simulación de la rotura del dique depende de supuestos sobre sus dimensiones y su falla.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 22 años de caudales diarios registrados en Huatiapa, de 1998 a 2019, y simularon la rotura del dique de Achoma.",
+    "quote": "Se analizó la información histórica de caudales diarios de la estación hidrológica de Huatiapa correspondiente a 22 años de registro del periodo 1998-2019."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer un protocolo de alerta para el desembalse del dique de Achoma.",
+      "quote": "Establecer el protocolo de Alerta para las operaciones del desembalse."
+    },
+    {
+      "text": "Mantener informada a la población para evitar actividades en zonas con peligro de inundación.",
+      "quote": "Mantener informados a la población para evitar el desarrollo de actividades en los sitios identificados con potencial de inundación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

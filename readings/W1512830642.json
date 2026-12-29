@@ -47,7 +47,10 @@
       ],
       "place": "selva central",
       "period": "2001–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La reforestación propuesta en la selva central podría capturar más carbono que el que absorbería la vegetación sin el proyecto.",
@@ -70,9 +73,19 @@
       ],
       "place": "selva central",
       "period": "2006–2035",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las parcelas forestales no se eligieron al azar. Las proyecciones se basan en tendencias pasadas y no incluyen el carbono del suelo, las raíces ni la madera muerta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles en 24 parcelas de bosques antiguos y en recuperación de la selva central y calcularon el carbono de su vegetación.",
+    "quote": "Forest inventories of seven sites covering 22.6 ha in primary forest and 17 sites covering 16.5 ha in secondary forest measured 17,073 trees of diameter ≥ 10 cm."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

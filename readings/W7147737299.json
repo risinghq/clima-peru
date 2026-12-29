@@ -40,9 +40,36 @@
       ],
       "place": "sector transporte terrestre del Perú",
       "period": "2022–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las reducciones son escenarios hipotéticos: suponen reemplazo completo y demanda energética constante. El estudio no prueba qué ocurriría al aplicar esa sustitución en la práctica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos las emisiones del transporte peruano usando datos de consumo de combustibles recopilados entre 2007 y 2021.",
+    "quote": "La metodología partió de un enfoque cuantitativo mediante el estudio de series temporales, utilizando modelos autorregresivos integrados de medias móviles (ARIMA), programación lineal y redes neuronales artificiales sobre datos de consumo recopilados entre 2007 y 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Crear programas con incentivos económicos y técnicos para convertir vehículos, dando prioridad al gas natural vehicular.",
+      "quote": "Se propone desarrollar programas específicos de conversión de vehículos, basados en incentivos económicos y técnicos, dando prioridad al GNV por su importante capacidad reductora, sin descuidar el papel que puede jugar el GLP como una alternativa práctica y más económica a corto plazo."
+    },
+    {
+      "text": "Desalentar el uso de diésel y fomentar otros combustibles en el transporte público y marítimo.",
+      "quote": "Por lo tanto, los esfuerzos regulatorios y fiscales deberían centrarse en desalentar el uso de diésel y, al mismo tiempo, fomentar el consumo de combustibles alternativos como el GNV y GLP, especialmente en áreas de alto consumo como el transporte marítimo y el transporte público."
+    },
+    {
+      "text": "Crear un observatorio de emisiones del transporte para seguir y evaluar las políticas y ajustar las medidas.",
+      "quote": "Se propone establecer un observatorio de emisiones del transporte, aplicar modelos predictivos en tiempo real para monitorear el avance de las políticas de descarbonización, evaluar el impacto de las medidas adoptadas y ajustar las estrategias en función de los resultados, asegurando así una transición ordenada, medible y efectiva hacia un sistema de transporte bajo en carbono."
+    },
+    {
+      "text": "Investigar cómo influyen el crecimiento económico, los precios de combustibles y las políticas ambientales en los pronósticos.",
+      "quote": "Se recomienda continuar utilizando el modelo ARIMA para pronosticar combustibles convencionales en futuras investigaciones, mientras se exploran otras variables como SARIMAX y modelos híbridos que incluyen variables exógenas (crecimiento económico, precios de combustible, políticas ambientales) para aumentar la precisión y realismo de los resultados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

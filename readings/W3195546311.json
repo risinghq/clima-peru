@@ -74,7 +74,8 @@
       ],
       "place": "Tramo III del Corredor Vial Interoceánico Sur",
       "period": "1999–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huepetuhe, Madre de Dios, Inambari, La Pampa y Guacamayo, la minería de oro causa una mayor pérdida de bosque.",
@@ -95,9 +96,17 @@
       ],
       "place": "Huepetuhe, Inambari, La Pampa y Guacamayo",
       "period": "1999–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre el área de influencia del tramo III de la Interoceánica, no toda la región de Madre de Dios. Sus resultados describen cambios observados y asociaciones espaciales, pero no prueban por sí solos que una actividad sea la única causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite para medir la pérdida de bosque en Madre de Dios entre 1999 y 2018.",
+    "quote": "Para la cuantificación de la pérdida de bosque se utilizaron técnicas de sensoramiento remoto, imágenes Landsat 5 Thematic Mapper (TM) y 8 Operational Land Imagery (OLI)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,9 +58,24 @@
       ],
       "place": "sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no permite afirmar que las diferencias de carbono entre cultivos y bosques sean estadísticamente significativas. Tampoco mide cuánto ayudarían estos sistemas a adaptarse al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la cantidad de carbono almacenado y su estabilidad en suelos de cinco zonas agrícolas del Perú, en un recorrido de 1 000 km.",
+    "quote": "Carbon contents, carbon stocks, and stability were determined in five Peruvian agroecologies, along a 1,000 km (621 mi) transect covering the arid Pacific coast, the Andean high plateau, and the tropical highland rainforest in the eastern flank of the Andes."
+  },
+  "recommendations": [
+    {
+      "text": "Promover usos viables de la tierra que favorezcan el almacenamiento de carbono y prácticas agrícolas sostenibles.",
+      "quote": "Therefore, viable land uses, from the carbon economy perspective, must be promoted to support sustainable agricultural practices for most important ecological conditions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

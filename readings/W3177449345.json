@@ -149,7 +149,8 @@
       ],
       "place": "cordilleras Blanca y Vilcanota",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la zona alta de Quelccaya, cuatro de cada cinco partes de la nieve y el hielo perdidos pasan directamente a vapor.",
@@ -172,7 +173,8 @@
       ],
       "place": "casquete de hielo de Quelccaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con dos grados más de calor, aumentaría la pérdida de hielo en los lugares estudiados, sobre todo en los más bajos de Áncash.",
@@ -196,9 +198,17 @@
       ],
       "place": "glaciares bajos de la Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son pruebas de sensibilidad a cambios fijos de temperatura y precipitación, no un pronóstico de un año concreto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la energía para derretir hielo usando datos de cinco estaciones en las cordilleras Blanca y Vilcanota.",
+    "quote": "We applied the physically-based, energy balance melt component of the model Tethys-Chloris at five on-glacier meteorological stations: three in the Cordillera Blanca near Huaraz (with glaciers above ~4300 m a.s.l.), and two in the Cordillera Vilcanota east of Cusco (with glaciers above ~ 4800 m)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

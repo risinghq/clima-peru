@@ -126,7 +126,10 @@
       ],
       "place": "Lima",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, refinerías, cementeras y otras industrias aportan contaminación que podría faltar en el inventario climático.",
@@ -149,9 +152,26 @@
       ],
       "place": "Lima",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis climático no permite afirmar que las emisiones realmente bajarán si las medidas no se ejecutan. Sus cálculos de contaminación son preliminares y dependen de datos locales que pueden ser inciertos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las emisiones y sus efectos en la calidad del aire y la salud en seis ciudades, incluida Lima, con datos locales.",
+    "quote": "We developed and applied an integrated climate action planning process that includes air quality, utilizing Pathways-AQ, a new assessment tool, in six pilot cities: Accra, Ghana; Addis Ababa, Ethiopia; Buenos Aires, Argentina; the metropolitan area of Guadalajara, Mexico; Johannesburg, South Africa; and Lima, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar con cuidado todos los datos locales de Lima para evitar contar dos veces las emisiones.",
+      "quote": "Careful review of all local data is needed."
+    },
+    {
+      "text": "Coordinar acciones locales y regionales para mejorar la calidad del aire en las ciudades.",
+      "quote": "These findings point to the need for both local and regional coordination for AQ management and improvement."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,9 +54,32 @@
       ],
       "place": "Perú",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son proyecciones basadas en escenarios, no mediciones de emisiones futuras. El estudio no calcula por separado el impacto completo de las baterías ni compara distintas fuentes eléctricas peruanas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las emisiones del transporte en Perú para distintos niveles de uso de autos eléctricos hasta 2030, con datos de población, economía, vehículos y precios de combustibles.",
+    "quote": "In this study, 6 independent variables were considered, namely, the • Population size. • The gross domestic product (GDP). • The number of registered light vehicles. • The number of medium and large registered vehicles. • Fuel Price for Light Vehicles. • Fuel Price for Heavy Vehicles."
+  },
+  "recommendations": [
+    {
+      "text": "Promover el uso de energías renovables para cargar vehículos eléctricos en Perú.",
+      "quote": "It is recommended to promote the use of renewable energies for charging electric vehicles as part of a low-emission energy strategy."
+    },
+    {
+      "text": "Fijar metas para el transporte como parte de los compromisos nacionales de reducción de emisiones.",
+      "quote": "Establish transportation sector goals as part of national commitments to reduce greenhouse gas emissions."
+    },
+    {
+      "text": "Promover los vehículos eléctricos livianos para reducir las emisiones y el uso de energía.",
+      "quote": "It is important to promote light electric vehicles, since they can reduce emissions and use."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

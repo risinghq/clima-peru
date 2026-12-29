@@ -44,7 +44,10 @@
       ],
       "place": "distrito de José Crespo y Castillo",
       "period": "primer año de instalación",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Durante el primer año, los árboles guardaron más carbono que el suelo en los tres sistemas probados en Huánuco.",
@@ -67,9 +70,19 @@
       ],
       "place": "Estación experimental del Instituto de Investigaciones de la Amazonía Peruana, Saipai",
       "period": "primer año de instalación",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo evaluó el primer año de instalación, por lo que no permite afirmar cuánto carbono se mantendrá almacenado a largo plazo. Tampoco permite generalizar los resultados a otros lugares o asociaciones de especies.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono almacenado en plantas y suelo de tres sistemas agroforestales en José Crespo y Castillo durante su primer año.",
+    "quote": "Los objetivos propuestos fueron: cuantificar carbono almacenado en biomasa arbórea, arbustiva y hojarasca, calcular el carbono almacenado en el suelo y biomasa vegetal, cuantificar el carbono almacenado en los tres sistemas agroforestales e Identificar el sistema agroforestal con mayor potencial de carbono almacenado."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

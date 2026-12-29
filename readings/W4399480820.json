@@ -67,7 +67,8 @@
       ],
       "place": "mar frente a Perú y Ecuador",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el mar frente a Perú y Ecuador, un Niño costero intenso como el de 2017 sería poco frecuente.",
@@ -89,9 +90,22 @@
       ],
       "place": "mar frente a Perú y Ecuador",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El registro observado es demasiado corto para estimar por sí solo la frecuencia de estos eventos. Las estimaciones dependen de simulaciones y los intervalos reales entre eventos pueden variar mucho.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo posibles eventos costeros en el Pacífico tropical usando datos observados entre 1980 y 2020 y una simulación de 100 000 años.",
+    "quote": "Here we choose instead to generate 100,000yr long synthetic time series of our main indices of interest using a machine-learning technique known as nonlinear inverse modeling[25, 26]."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar registros de los efectos de El Niño en el Pacífico oriental con registros de otras zonas del Pacífico.",
+      "quote": "In particular, the link of extreme coastal El Ni˜no events with PMMs established here calls to contrasting proxies of El Ni˜no impacts in the far eastern Pacific (high temperatures, flooding, impacts on marine ecosystems) with proxies from the PMMs regions (e.g., off Southern California coast, where the NPMM has a strong loading) in order to reconcile information in a range of proxy records and for testing models of future El Ni˜no behavior under climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

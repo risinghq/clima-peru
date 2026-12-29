@@ -44,7 +44,8 @@
       ],
       "place": "estaciones Alamor, Chusis, Jayanca y Lancones",
       "period": "enero–abril de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En marzo y abril de 2017, el río Camaná llevó entre 330 y 450 metros cúbicos de agua por segundo, por encima de lo normal.",
@@ -69,9 +70,17 @@
       ],
       "place": "río Camaná, estación Huatiapa",
       "period": "marzo–abril de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las estimaciones de lluvia solo corresponden a 57 estaciones con más de 19 años de datos, no a todas las localidades. Un período de retorno es un promedio estadístico y no indica exactamente cuándo volverá a ocurrir una lluvia igual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cada cuánto se repetirían las lluvias máximas en estaciones de siete cuencas y analizaron los caudales de 2016 a 2017.",
+    "quote": "La Figura 3-2 muestra el flujo metodológico para la estimación del periodo de retorno de la lluvia máxima presentada de enero a abril de 2017 y análisis de régimen de caudales en el periodo 2016-2017."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

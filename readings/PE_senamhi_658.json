@@ -58,7 +58,8 @@
       ],
       "place": "cuenca del río Vilcanota",
       "period": "1985–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Vilcanota, los pastizales combinan una mayor producción de agua con un aporte alto de caudal de base.",
@@ -79,9 +80,26 @@
       ],
       "place": "cuenca del río Vilcanota",
       "period": "1985–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El reparto entre agua superficial y subterránea se estimó con un modelo y filtros indirectos, no con mediciones directas. Por eso no permite asegurar que el mismo patrón ocurra en toda la cordillera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el movimiento del agua y el crecimiento de la vegetación en la cuenca del Vilcanota, usando datos de caudal y de satélite.",
+    "quote": "This study aims (a) to develop a comprehensive multi-objective calibration framework using remote sensing vegetation data and hydrological signatures (flow duration curve – FDC, and baseflow index) in addition to discharge, and (b) to apply this framework for calibration of the Soil and Water Assessment Tool (SWAT) in a typical Andean catchment."
+  },
+  "recommendations": [
+    {
+      "text": "Usar trazadores o isótopos estables para comprobar cómo se calculó el aporte de agua subterránea y otros flujos al río.",
+      "quote": "However, future work should involve the use of tracers and/or stable isotopes to estimate BFI and validate the indirect methods used in this study."
+    },
+    {
+      "text": "Investigar cuánto afectan los errores de medición del caudal a los cálculos del movimiento del agua en las cuencas andinas.",
+      "quote": "Hence, future studies are needed to quantify uncertainties in hydrologic modelling owing to errors in observed discharge data in Andean basins."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

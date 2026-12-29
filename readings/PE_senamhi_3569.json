@@ -44,7 +44,8 @@
       ],
       "place": "cuenca del Mantaro",
       "period": "1965–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En San Juan de Jarpa, Junín, la lluvia mostró una tendencia a disminuir durante 45 años.",
@@ -67,7 +68,8 @@
       ],
       "place": "San Juan de Jarpa",
       "period": "1965–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la subcuenca del Shullcas, falta agua entre mayo y septiembre, sobre todo en julio.",
@@ -88,7 +90,8 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se cumple el escenario futuro, la papa blanca rendiría más y subiría hacia los 3 700 metros en Shullcas.",
@@ -111,9 +114,17 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": "2015–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones de lluvia son inciertas: algunos modelos calculan reducciones y otros aumentos. Los rendimientos futuros son escenarios, no una garantía de cosecha.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el caudal de los afluentes y reunieron datos sobre el agua y el clima de la subcuenca del río Shullcas.",
+    "quote": "Se realizaron campañas de aforo para poder caracterizar la disponibilidad hídrica a través de los aportes de sus tributarios, lo que permitió esquematizar el sistema Esquema Hidroglaciar. Puntos de Control Hidrométrico (Aforos). Los cambios del clima y sus impactos en la disponibilidad hídrica y sus principales cultivos en la subcuenca de hidrológico."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

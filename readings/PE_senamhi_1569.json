@@ -47,7 +47,8 @@
       ],
       "place": "distritos agrícolas de Puno",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, la papa resultó más afectada por la falta de agua que la quinua durante las campañas estudiadas.",
@@ -67,9 +68,30 @@
       ],
       "place": "departamento de Puno",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir todas las pérdidas de cosecha a la falta de agua: también pudieron influir heladas, inundaciones, plagas y el manejo del cultivo. La relación entre sequía y rendimiento se calculó con promedios regionales, no con datos detallados de cada distrito.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la sequía en cultivos de papa y quinua en Puno con cálculos de disponibilidad de agua para 35 campañas entre 1981 y 2016.",
+    "quote": "Dichos resultados se analizaron a partir de los valores calculados del Índice de Satisfacción del Requerimiento Hídrico del Cultivo (WRSI, por sus siglas en inglés) para cada campaña durante el periodo 1981-2016."
+  },
+  "recommendations": [
+    {
+      "text": "Dar prioridad a Cuyo Cuyo, Quiaca y Sina para mejorar la respuesta ante la sequía agrícola.",
+      "quote": "El primero comprende a los distritos de Cuyo Cuyo, Quiaca y Sina, los que manifestaron valores de “fracaso” Caracterización de la sequía agrícola para los cultivos de papa y quinua en el departamento de Puno, Perú 68 Servicio Nacional de Meteorología e Hidrología del Perú SENAMHI en más del 80 % de las 35 campañas analizadas, y para los cuales se requiere la mayor prioridad y concentración de esfuerzos en búsqueda de la mejora de las herra-mientas de respuesta frente a la sequía agrícola."
+    },
+    {
+      "text": "Ampliar el análisis de la sequía en Puno con imágenes satelitales y datos de campo y cosechas por distrito.",
+      "quote": "Es recomendable ampliar en un nuevo estudio el análisis con información satelital, como el índice de salud vegetal (VHI), índice de la condición de la vegetación (VCI), entre otros; que incluya en lo ideal un análisis de la información de campo del estado de los cultivos, data de producción y rendimiento histórico a nivel distrital, al dispo-nerse de 30 años de registro."
+    },
+    {
+      "text": "Investigar las heladas y lluvias intensas que reducen la producción de cultivos en el Altiplano.",
+      "quote": "Finalmente, se recomienda ampliar el presente estudio implementando otros índices de sequía agrícola, así como el estudio de otros eventos climáticos que merman la producción de los cultivos del Altiplano como son las heladas o lluvias intensas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

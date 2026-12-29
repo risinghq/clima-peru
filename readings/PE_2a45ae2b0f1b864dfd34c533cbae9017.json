@@ -52,7 +52,10 @@
       ],
       "place": "Callejón de Huaylas",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Callejón de Huaylas, los sistemas con árboles devuelven nutrientes al suelo y ayudan a mantener la producción campesina.",
@@ -72,9 +75,17 @@
       ],
       "place": "Callejón de Huaylas",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio es descriptivo y se basa en cinco parcelas elegidas intencionalmente, por lo que no demuestra cuánto aumentan los rendimientos ni permite generalizar a todo el Callejón de Huaylas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a pobladores y evaluaron cinco parcelas con árboles y cultivos en Recuay, Huaraz, Carhuaz, Yungay y Huaylas.",
+    "quote": "Se seleccionaron mediante nn muestreo intencional cinco parcelas agroforestales ubicadas en Recuay, Huaraz, Carhuaz, Yungay y Huaylas, donde se aplicaron encuestas a los actores locales; y mediante el método de observación y análisis comparativo se efectuaron evaluaciones de campo para contrastar los resultados."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

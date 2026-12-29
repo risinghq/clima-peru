@@ -41,7 +41,8 @@
       ],
       "place": "bosques secos de Lambayeque",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los bosques secos de Lambayeque, la vegetación tendió a reducirse mientras avanzaba la frontera agrícola.",
@@ -61,7 +62,8 @@
       ],
       "place": "bosques secos de Lambayeque",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, personas consultadas valoraron el aporte económico del algarrobo y alertaron sobre su pérdida.",
@@ -81,9 +83,22 @@
       ],
       "place": "bosques secos de Lambayeque",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El aumento de la distribución potencial no demuestra que haya más algarrobos ni que el cambio climático sea la causa. Las encuestas describen percepciones y no miden por sí solas la magnitud de la deforestación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon dónde podría vivir el algarrobo en el norte peruano en el presente y en 2050, bajo dos escenarios climáticos.",
+    "quote": "Se utilizó el software Maxent, un programa de modelamiento basado en el principio de máxima entropía, para obtener la distribución potencial presente del algarrobo, así como la distribución potencial futura (para el año 2050) bajo dos escenarios RCP 2,6 y 8,5, resultando en un inesperado aumento en la potencialidad del norte peruano para albergar la especie."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar el algarrobo y todo el bosque seco en Lambayeque.",
+      "quote": "Una de las especies que se ve amenazada por estos factores es, precisamente, el algarrobo, por lo que su conservación junto al ecosistema de bosque seco en su plenitud es prioritaria."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

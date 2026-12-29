@@ -63,9 +63,36 @@
       ],
       "place": "cuencas de los ríos Marañón y Ucayali",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se compararon solo ocho parcelas, sin seguir los mismos lugares a lo largo del tiempo; algunas diferencias podrían deberse a características propias de cada sitio. El estudio no midió las emisiones de gases de la turba.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles y palmeras en ocho parcelas de aguajales de Loreto durante cinco semanas y combinaron datos de campo e imágenes satelitales.",
+    "quote": "The fieldwork was carried out during five weeks starting on January 29th 2013."
+  },
+  "recommendations": [
+    {
+      "text": "Medir los gases que emite la turba degradada y precisar la pérdida de vegetación en los aguajales de la Amazonía.",
+      "quote": "Future research should consider developing additional criteria for identifying degradation, refining biomass loss estimates, mea-suring peat GHG emissions associated with degradation and eval-uating the spatial extent of degradation in the Mauritia flexuosa dominated forests of the Amazon."
+    },
+    {
+      "text": "Ampliar el trabajo de campo para distinguir los bosques de árboles bajos de los aguajales muy degradados.",
+      "quote": "A more exhaustive field sampling is needed to obtain an accurate characterization of pole forests and their potential confusion with highly degraded PS."
+    },
+    {
+      "text": "Investigar qué diferencias en el terreno distinguen los dos tipos de aguajales mixtos identificados.",
+      "quote": "Additional work is also necessary to understand the characteristics in the field that produced differences in the spectral responses between the two mixed PS classes identified in the analysis."
+    },
+    {
+      "text": "Evaluar si se puede detectar la degradación de aguajales a mayor escala en el Perú.",
+      "quote": "Given the local scope of the analy-sis, further work is needed to assess the feasibility of detecting dense PS forest degradation in a larger scale in Peru and evaluating the transferability of the method to tropical peat swamp forests in other regions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "cuenca del río Coata",
       "period": "2050-2075",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El agua del río Coata podría aumentar en marzo, pero caer con fuerza en noviembre hacia 2050-2075.",
@@ -69,7 +70,8 @@
       ],
       "place": "cuenca del río Coata",
       "period": "2050-2075",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La cuenca del Coata podría calentarse cerca de 3 °C hacia 2050-2075 bajo un escenario de emisiones altas.",
@@ -93,9 +95,17 @@
       ],
       "place": "cuenca del río Coata",
       "period": "2050-2075",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones bajo un solo escenario de emisiones altas y seis modelos, no un pronóstico seguro. Los propios autores señalan que los resultados cambian según el modelo y recomiendan evaluar otros escenarios y modelos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el caudal mensual del río Coata para 2050-2075, usando seis proyecciones climáticas y datos de 1964-1989.",
+    "quote": "El desarrollo del estudio se basó en el uso de las proyecciones de 6 (MCG), para el escenario de forzamiento radiativo RCP8.5 analizado para un futuro a mediano plazo 2050-2075."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

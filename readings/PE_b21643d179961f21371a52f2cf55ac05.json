@@ -78,7 +78,8 @@
       ],
       "place": "estación de Tamshiyacu, cerca de Iquitos",
       "period": "1970–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Frente a 2005, la sequía de 2010 fue más severa en los ríos del sur de la Amazonía peruana que en los del norte.",
@@ -99,7 +100,8 @@
       ],
       "place": "afluentes sur y norte del Amazonas peruano",
       "period": "2005–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las sequías de 1995, 2005 y 2010 coincidieron con un Atlántico norte más caliente y menos humedad hacia la Amazonía peruana.",
@@ -120,9 +122,17 @@
       ],
       "place": "cuenca amazónica peruana",
       "period": "1995–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo ofrece un panorama inicial y estudia cuatro sequías, por lo que no permite atribuir todas las sequías futuras a las mismas condiciones. La sequía de 1998 tuvo un mecanismo distinto al de 1995, 2005 y 2010.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de caudal y lluvia de la Amazonía peruana durante las sequías de 1995, 1998, 2005 y 2010.",
+    "quote": "Este trabajo ofrece un panorama inicial de las características climáticas y los impactos hidrológicos afines durante las recientes sequías extremas (1995, 1998, 2005 y 2010) en el río Amazonas peruano."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -38,7 +38,8 @@
       ],
       "place": null,
       "period": "últimos 40 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cuencas amazónicas del Perú, una sequía por falta de lluvia y otra en los ríos pueden aparecer a la vez.",
@@ -57,9 +58,23 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se centra en cuencas amazónicas del Perú; no permite afirmar que los mismos resultados ocurran en la vertiente del Pacífico o del Titicaca. Las recomendaciones plantean estudiar escenarios futuros, por lo que este trabajo no establece un pronóstico de sequías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Extender el análisis a las cuencas del Pacífico y del Titicaca.",
+      "quote": "Extender el estudio a vertiente del pacífico y titicaca"
+    },
+    {
+      "text": "Crear un repositorio de información sobre los impactos de la sequía.",
+      "quote": "Desarrollo de un repositorio de impactos de sequía"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

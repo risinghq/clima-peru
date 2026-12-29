@@ -80,7 +80,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2008–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los friajes pueden ocurrir todo el año en la Amazonía peruana, pero son más frecuentes entre junio y agosto, durante el invierno.",
@@ -101,7 +102,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2008–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Madre de Dios, un friaje de mayo de 2020 bajó la temperatura hasta 7 °C en unas dos horas.",
@@ -124,9 +126,26 @@
       ],
       "place": "Madre de Dios",
       "period": "22–25 de mayo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La nota propone una guía inicial y señala que puede actualizarse con nuevas técnicas y mediciones. Sus casos de estudio no permiten estimar por sí solos todos los impactos de los friajes en el país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de estaciones meteorológicas de la selva peruana entre 2008 y 2022, datos de pronóstico e imágenes de satélite.",
+    "quote": "Para la identificación de friajes y el desarrollo de los casos de estudio se utilizaron datos de estaciones meteorológicas ubicadas en la selva peruana entre los años 2008 y 2022; además, se analizaron los datos del Análisis del modelo de pronóstico Global Forecast System (GFS) e imágenes satelitales del Geostationary Operational Environmental Satellites (GOES)."
+  },
+  "recommendations": [
+    {
+      "text": "Medir la temperatura mínima dos veces al día en las estaciones meteorológicas convencionales de la selva peruana.",
+      "quote": "Por ello, se plantea la propuesta de realizar la medición de la temperatura mínima dos veces al día (7:00 y 19:00 hora local), como se viene realizando en otros servicios meteorológicos, para tener mayor precisión en el comportamiento diario de esta variable."
+    },
+    {
+      "text": "Considerar el diagrama de identificación de friajes para emitir avisos y notas de prensa en la Amazonía peruana.",
+      "quote": "Para la emisión de avisos meteorológicos y notas de prensa de friajes en la Amazonía peruana, se debe considerar el diagrama de flujo para el proceso de identificación de eventos de un evento de friaje (Figura 16), el cual se basa en dos criterios fundamentales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

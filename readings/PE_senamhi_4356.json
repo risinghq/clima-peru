@@ -43,7 +43,8 @@
       ],
       "place": "comunidades campesinas de Tarata y Palca",
       "period": "julio de 1987",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La falta de agua dejó 256 hectáreas menos sembradas en Tacna al cierre de marzo de 1988.",
@@ -64,9 +65,17 @@
       ],
       "place": "departamento de Tacna",
       "period": "agosto de 1987–marzo de 1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe es preliminar y reconoce que faltaban estaciones y datos oportunos sobre siembras, cosechas y estado de los cultivos. Sus cifras de producción y avance pueden cambiar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos del clima, los ríos, las siembras y la producción en Tacna durante varios meses de 1987 y 1988.",
+    "quote": "Presenta el análisis de aspectos agroclimáticos, meteorológicos por estación, hidrológicos y agronómicos, incluyendo el avance de siembras y la producción."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

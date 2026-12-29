@@ -63,9 +63,22 @@
       ],
       "place": "microcuenca del río Chumbao",
       "period": "1979–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La cobertura del suelo se midió con una imagen de diciembre de 2021, por lo que no demuestra cuánto cambió año a año. El análisis climático se concentró en junio y febrero y no prueba que una causa específica explique los cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura y lluvias de 1979 a 2019 en la microcuenca del río Chumbao y los compararon con registros locales.",
+    "quote": "Se aplicó un enfoque mixto con datos del INEI, registros de la ANA, imágenes satelitales Landsat 8 OLI/TIRS (NDVI) y datos climáticos de CHELSA v2.1 (1979-2019), validados con registros del SENAMHI."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger las laderas con vegetación del valle del Chumbao.",
+      "quote": "Su protección resulta fundamental para la estabilidad ambiental del valle y para mitigar los efectos del cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

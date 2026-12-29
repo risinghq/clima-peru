@@ -62,7 +62,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Reducir 10% la emisión por digestión de cada alpaca podría mejorar el impacto ambiental de su crianza en Perú.",
@@ -80,7 +81,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si se esquila 10% más en Perú, el impacto climático del suéter podría bajar más de 10%.",
@@ -98,9 +102,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio advierte que hacen falta datos de alta calidad y específicos de cada región para aumentar la precisión. No permite afirmar que estos resultados sean iguales para todas las granjas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron los impactos ambientales de un suéter de alpaca durante toda su vida, desde su crianza y fabricación en Perú hasta su uso y descarte en Europa.",
+    "quote": "Hence, this study assessed environmental impacts of an alpaca fiber sweater across its whole life cycle (farm, factory and distribution (F&D), use, end-of-life) using life cycle assessment."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

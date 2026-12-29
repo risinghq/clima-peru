@@ -51,9 +51,22 @@
       ],
       "place": "laguna Urpi Kocha, Pachacámac",
       "period": "hace 1010 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La revisión reúne estudios de lugares y periodos distintos, por lo que no permite generalizar cada hallazgo a todos los humedales del Perú. Los autores señalan vacíos de información y divergencias sobre la cronología amazónica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron artículos científicos sobre el origen de los humedales del Perú publicados hasta diciembre de 2021.",
+    "quote": "Fruto de una compilación sistemática de la literatura (usando las plataformas Science Direct, Scopus y Scielo) se encontraron 144 artículos relacionados a su historia reciente."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo las lluvias, las inundaciones y otros fenómenos del clima influyen en la formación de humedales andinos.",
+      "quote": "Hay esfuerzos por comprender la historia de los humeda-les andinos, sin embargo, la mayoría de los estudios son tipo de descriptivos y locales; próximas investigaciones deberán abordar datos hidrometeorológicos y climatoló-gicos como precipitaciones medias anuales, inundaciones, nevadas, ciclones, anomalías térmicas, nubosidad y los eventos de El Niño y La Niña, que permitan evaluar su im-pacto en la formación de estos ecosistemas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

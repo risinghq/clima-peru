@@ -74,9 +74,22 @@
       ],
       "place": null,
       "period": "2001–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica una relación, pero no permite demostrar por sí solo que la pérdida de bosques causó la reducción de lluvias. Los datos de lluvia utilizados difieren entre sí y el texto no precisa las zonas afectadas dentro del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de satélite sobre lluvias y pérdida de bosques con recorridos del aire en los trópicos entre 2001 y 2024.",
+    "quote": "Here we combine satellite precipitation and forest-loss observations with Lagrangian air-mass back-trajectory analysis to quantify how exposure to upwind deforestation is associated with rainfall trends across the tropics (30°S–30°N) from 2001 to 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar la planificación del uso de la tierra y la gestión entre países de las regiones tropicales.",
+      "quote": "The sensitivity of 366 precipitation to upwind forest-loss transport pathways, equivalent to atmospheric distances of 367 hundreds to thousands of kilometres, highlights the need for coordinated regional land-use planning and transboundary governance 34."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

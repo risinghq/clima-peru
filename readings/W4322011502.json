@@ -81,7 +81,8 @@
       ],
       "place": "cuenca de Pitumarca",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pitumarca, combinar mejoras en el riego con reservorios podría evitar fallas de agua bajo muchos futuros posibles.",
@@ -102,9 +103,28 @@
       ],
       "place": "cuenca de Pitumarca",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las fallas y soluciones provienen de simulaciones, no de mediciones de fallas reales. Los autores señalan que el análisis debe combinarse con ciencia ciudadana, análisis de sensibilidad y conocimiento local para reducir incertidumbres.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon 12 000 futuros posibles para evaluar tres opciones de gestión del agua en la cuenca de Pitumarca hacia 2050, con datos de clima y de uso del agua.",
+    "quote": "A total of 12,000 simulations were run, driven by three climate scenarios (SSP1-1.9, SSP1-2.6, and SSP5-8.5) and 15 climate models, and a wide range of irrigation and domestic water use scenarios."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar las simulaciones con ciencia ciudadana y producción conjunta de conocimiento para reducir la incertidumbre y mejorar el uso local del agua.",
+      "quote": "In order to reduce uncertainties and optimize local water use, EMA should be combined with other methods such as citizen science, sensitivity analysis, joint knowledge production."
+    },
+    {
+      "text": "Usar modelos que representen la interacción entre factores sociales, económicos y ambientales.",
+      "quote": "We also encourage the use of socio-hydrological models where socioeconomic and environmental factors can actively interact."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

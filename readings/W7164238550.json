@@ -36,9 +36,19 @@
       ],
       "place": "Perú",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación tiene incertidumbre y depende, entre otros factores, de cómo se distribuyen las emisiones en los inventarios usados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de metano en países de Sudamérica con observaciones satelitales de 2021 e inventarios de emisiones.",
+    "quote": "We use 2021 TROPOMI and GOSAT satellite observations of atmospheric methane in an analytical inversion to quantify national methane emissions from South America at up to 25 km × 25 km resolution."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

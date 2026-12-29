@@ -44,7 +44,8 @@
       ],
       "place": "ciudad de Trujillo",
       "period": "1950–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante los Niños de 2012 y 2014 murieron más de mil aves marinas en el litoral norte del Perú.",
@@ -69,9 +70,17 @@
       ],
       "place": "litoral norte del Perú",
       "period": "2012–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El trabajo no demuestra que la variabilidad climática sea la única causa de las muertes o de los cambios de conducta; también menciona la sobrepesca y la contaminación. Sus observaciones son puntuales y no permiten generalizar los resultados a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron aves marinas en el norte del Perú y revisaron datos históricos de temperatura e investigaciones sobre el tema.",
+    "quote": "The information comes from direct observations, in addition to historical data on variables such as temperature that shows a change in weather patterns."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

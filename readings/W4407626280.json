@@ -100,7 +100,8 @@
       ],
       "place": "región Amazonas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, Amazonas podría calentarse unos 8 grados hacia mediados de siglo.",
@@ -125,7 +126,8 @@
       ],
       "place": "región Amazonas",
       "period": "2041–2060",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Amazonas, las zonas aptas para criar abejas podrían recibir 94 milímetros menos de lluvia al año, en promedio.",
@@ -150,9 +152,22 @@
       ],
       "place": "áreas altamente aptas para la apicultura en Amazonas",
       "period": "2041–2060",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El mapa no incorpora bien cuándo florecen las plantas ni cuánta comida producen para las abejas. Las cifras futuras son proyecciones de un modelo climático, no mediciones del futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron las condiciones para criar abejas en Amazonas con datos del clima, relieve y ambiente, y calcularon el clima futuro para 2041–2060 y 2081–2100.",
+    "quote": "This study assessed the beekeeping suitability of the Amazonas region and its variation under climate change scenarios in two projected periods (2041–2060 and 2081–2100), according to Shared Socioeconomic Pathways (SSP)."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los mapas de plantas que sirven de alimento a las abejas en Amazonas para incorporarlos a futuros análisis.",
+      "quote": "Therefore, future studies could improve the mapping of the floral resource to integrate it into an MCDA."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

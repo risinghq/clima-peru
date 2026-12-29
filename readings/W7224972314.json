@@ -49,9 +49,36 @@
       ],
       "place": "Lima Metropolitana",
       "period": "5 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son proyecciones, no resultados medidos después de aplicar las mejoras. Para estimar los impactos se consideraron solo 9 municipios y los autores señalan que faltan datos distritales completos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Clasificaron 43 municipalidades de Lima Metropolitana según su manejo de residuos y compararon tres escenarios para calcular sus impactos.",
+    "quote": "Para ello, se categorizó a las municipalidades según su nivel de desempeño en la gestión de RR. SS.. y se evaluó la relación entre este nivel y el cumplimiento de los requisitos de certificaciones ambientales (ISO 14001 e ISO 59004 “Economía Circular”)."
+  },
+  "recommendations": [
+    {
+      "text": "Crear un programa piloto de certificación ambiental en las tres municipalidades de Lima Metropolitana con mejor desempeño.",
+      "quote": "Se recomienda implementar un programa piloto de certificación ambiental en las tres municipalidades con mayor desempeño identificadas en el presente estudio, a fin de validar el modelo propuesto en un contexto real, documentar las lecciones aprendidas y generar evidencia empírica que sirva de referencia para su replicación progresiva en los demás distritos de Lima Metropolitana."
+    },
+    {
+      "text": "Evaluar un programa nacional de apoyo técnico y financiero para municipios que inicien la certificación ambiental, priorizando los de menor desempeño.",
+      "quote": "En ese sentido, se recomienda que el Ministerio del Ambiente (MINAM) evalúe implementar un programa nacional de incentivos técnicos y financieros dirigido a municipalidades que inicien 108 procesos de certificación ISO 14001, priorizando aquellas con menor desempeño identificadas en el presente estudio."
+    },
+    {
+      "text": "Preparar en las municipalidades un diagnóstico integral del manejo de residuos antes de iniciar una certificación ambiental.",
+      "quote": "Previo al inicio de cualquier proceso de certificación, se recomienda que las municipalidades desarrollen una línea base integral de gestión de RR. SS. que constituya como un punto de partida."
+    },
+    {
+      "text": "Investigar la financiación, las capacidades municipales y la participación ciudadana en el manejo de residuos.",
+      "quote": "Finalmente, se recomienda promover investigaciones futuras que complementen el análisis técnico-ambiental con aproximaciones desde ciencias políticas (economía política de la gestión municipal, priorización presupuestal), administración pública (capacidades institucionales, gestión del cambio organizacional), economía (modelos de financiamiento innovador, bonos verdes, asociaciones público-privadas) y gobernanza ambiental (participación ciudadana, articulación con recicladores informales, transparencia y rendición de cuentas)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

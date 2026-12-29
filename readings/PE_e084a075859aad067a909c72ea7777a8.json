@@ -44,7 +44,10 @@
       ],
       "place": "Estación Experimental Agraria Illpa",
       "period": "34 días",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Illpa, Puno, el suelo tratado con ceniza y orina pasó de ser ácido a ser menos ácido o ligeramente alcalino.",
@@ -67,9 +70,30 @@
       ],
       "place": "Estación Experimental Agraria Illpa",
       "period": "34 días",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La prueba se realizó en una estación experimental, con pasto cultivado, dos dosis de ceniza y seguimiento de solo 34 días. No permite afirmar qué ocurrirá durante todo un año ni que dosis mayores reduzcan las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron durante 34 días las emisiones de óxido nitroso en parcelas de pasto con orina, con y sin ceniza, y en parcelas sin tratamiento en Illpa, Puno.",
+    "quote": "Se utilizaron 12 cámaras estáticas distribuidas aleatoriamente en cuatro grupos experimentales; con orina (U), orina más ceniza 0.5 t/ha (U+A1), orina más ceniza 1 t/ha (U+A2) y control (C)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afectan dosis más altas de ceniza de madera a las emisiones de óxido nitroso en el campo o en laboratorio.",
+      "quote": "Por tanto, se recomienda realizar otros trabajos con dosis más altas a nivel de campo o laboratorio."
+    },
+    {
+      "text": "Financiar proyectos que vigilen las emisiones de gases de efecto invernadero para mejorar el inventario nacional.",
+      "quote": "Las instituciones involucradas en el sector agroalimentario deberían prestar mayor interés en financiar proyectos que permitan realizar vigilancia de las emisiones de gases de efecto invernadero, a fin de precisar el inventario nacional para los gases de efecto invernadero de mayor interés como, el óxido nitroso y metano e identificar sus fuentes de emisión y sumideros para establecer propuestas de mitigación."
+    },
+    {
+      "text": "Investigar las emisiones de óxido nitroso durante junio y julio en la región altiplánica.",
+      "quote": "Invitamos a realizar trabajos similares a fin de determinar los flujos de emisión de óxido nitroso en los meses de junio y julio (época seca), donde la temperatura alcanza valores de hasta los -15 °C y según la bibliografía revisada esta caída térmica conlleva a un aumento de nitrito (NO2ˉ) que es un precursor de las emisiones de N2O, como resultado una mayor emisión de N2O, por tanto, es una muy buena oportunidad para investigar el efecto de las temperaturas bajas de nuestra región altiplánica en las emisiones de óxido nitroso."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

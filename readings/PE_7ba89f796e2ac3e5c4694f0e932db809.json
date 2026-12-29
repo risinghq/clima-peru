@@ -47,7 +47,8 @@
       ],
       "place": "valle del Cusco",
       "period": "1983–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El valle del Cusco ya es semiárido, pero entre 1983 y 2015 no mostró un avance claro hacia la aridez.",
@@ -70,9 +71,17 @@
       ],
       "place": "valle del Cusco",
       "period": "1983–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los datos provienen de una sola estación, así que no permiten afirmar que estos cambios representen a todo el departamento del Cusco. El estudio tampoco demuestra que el valle se volverá árido ni identifica sus causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura, lluvia, humedad y pérdida de agua de una estación del valle del Cusco entre 1983 y 2015.",
+    "quote": "Sedeterminó el nivel de aridez en los últimos 32 años (1983-2015), usándose los datos climáticos proporcionadospor la estación meteorológica Luis Olazo Olivera de la Universidad Nacional San Antonio Abad del Cusco."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -45,7 +45,8 @@
       ],
       "place": null,
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes del Perú, algunas plantas suben a mayor altura, mientras especies únicas adaptadas al frío extremo pierden espacio y enfrentan más riesgo.",
@@ -65,9 +66,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La precipitación no mostró un cambio anual claro y uniforme; sus cambios dependen del lugar y la estación. La revisión de vegetación reúne estudios previos y no demuestra que cada cambio tenga una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos climáticos de 1981 a 2016, cambios en glaciares y publicaciones sobre vegetación en los Andes del Perú.",
+    "quote": "Se procesaron series históricas de datos climáticos (PISCO-SENAMHI,1981-2016) aplicando la prueba de tendencia de Mann Kendall, se realizaron análisis multitemporales con Sistemas de Información Geográfica sobre glaciares y se revisó sistemáticamente (Metodología PRISMA) la literatura científica sobre cómo la vegetación andina responde al cambio climático."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -79,7 +79,8 @@
       ],
       "place": "reservorio de Poechos",
       "period": "1978–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante el Niño costero de 2016–2017, cerca de nueve décimas partes del sedimento de Poechos provinieron del bosque seco de las tierras bajas.",
@@ -103,9 +104,26 @@
       ],
       "place": "reservorio de Poechos",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La edad del núcleo se calculó comparando sus capas con un indicador de El Niño, porque los métodos radiactivos no permitieron validarla. El estudio no separa con precisión cuánto del aumento de sedimentos se debe al clima y cuánto a los cambios de uso del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Fecharon y analizaron una muestra de sedimentos del reservorio de Poechos para reconstruir su acumulación y origen entre 1978 y 2019.",
+    "quote": "In this study, we investigated the sediment sequence accumulated in the Poechos Reservoir (northern Peru) and provided a retrospective reconstruction of the interactions of El Niño–Southern Oscillation (ENSO), agricultural practices and vegetation cover changes with sediment dynamics (1978–2019)."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el manejo de la tierra y la conservación del suelo en la cuenca de Poechos.",
+      "quote": "It is therefore crucial to improve land management and soil con-servation across the basin to contribute to the slowing-down of the sediment transfers in this fragile environment and to protect the soil and water resources."
+    },
+    {
+      "text": "Investigar en la cuenca de Poechos cómo influyen el clima y las actividades humanas en los cambios de la vegetación.",
+      "quote": "Further studies will therefore be required to differentiate between the role of climate and its consequences for vegetation cover and human activities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

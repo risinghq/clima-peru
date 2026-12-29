@@ -67,7 +67,10 @@
       ],
       "place": "turberas de la Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, los bosques de turbera más degradados tenían menos raíces que sobresalen del suelo y menores emisiones de metano.",
@@ -84,9 +87,24 @@
       ],
       "place": "turberas de la Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no cuantifica cuánto aumentan o disminuyen esos gases en todo el paisaje. Las pruebas de laboratorio y las asociaciones observadas no permiten atribuir todos los cambios únicamente a la degradación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las características de la turba y la materia vegetal caída en un bosque intacto y dos bosques con distintos grados de degradación en la Amazonía peruana.",
+    "quote": "We studied peat and litterfall characteristics along a forest degradation gradient that included an intact site, a moderately degraded site, and a heavily degraded site."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los bosques de turbera de la Amazonía peruana.",
+      "quote": "These changes might alter long-term carbon and GHG balances of the peat, and the role of these ecosystems for climate change mitigation, which stresses the need for their protection."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

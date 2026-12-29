@@ -54,7 +54,8 @@
       ],
       "place": "vertiente del Amazonas",
       "period": "1981–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la vertiente del Pacífico, los ríos estuvieron por debajo de su caudal normal entre 45% y 74% del tiempo.",
@@ -76,7 +77,8 @@
       ],
       "place": "vertiente del Pacífico",
       "period": "1981–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El Ciruelo, en la vertiente del Pacífico, tuvo 42 sequías entre 1981 y 2023, entre las cifras más altas de las estaciones estudiadas.",
@@ -99,7 +101,8 @@
       ],
       "place": "estación El Ciruelo, cuenca Chira",
       "period": "1981–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la vertiente del Amazonas, ocho estaciones registraron un aumento significativo del caudal entre 1981 y 2023.",
@@ -119,9 +122,22 @@
       ],
       "place": "vertiente del Amazonas",
       "period": "1981–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los caudales fueron simulados y la incertidumbre aumenta donde el producto funciona peor. Algunos eventos no pudieron validarse por falta de registros observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron caudales diarios simulados y registros de 44 estaciones en las tres vertientes del Perú entre 1981 y 2023.",
+    "quote": "La investigación empleó el producto de caudales simulados PISCO_HyD_Arnovic, que proporciona datos para 11,913 tramos de ríos a nivel nacional, y se complementó con registros de 44 estaciones hidrométricas distribuidas en las tres vertientes del país."
+  },
+  "recommendations": [
+    {
+      "text": "Integrar los análisis de sequías en las políticas frente al cambio climático en el Perú.",
+      "quote": "Estos hallazgos subrayan la importancia de integrar dichos análisis en las políticas de mitigación frente a la variabilidad y el cambio climático en el Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

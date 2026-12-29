@@ -60,9 +60,24 @@
       ],
       "place": "Perú",
       "period": "hasta 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los cálculos iniciales no consideraron la compra ni la venta de electricidad con países vecinos. Tampoco incluyeron las limitaciones de las redes de transmisión, que podrían aumentar la necesidad de almacenamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon escenarios de almacenamiento de energía hasta 2050 para Perú, Uruguay y El Salvador con datos de sus ministerios de energía.",
+    "quote": "NREL used SDOM,12 an open-source modeling tool for assessing the operation and deployment of energy storage, to develop initial modeling for Uruguay, Peru, and El Salvador to assess different scenarios for energy storage that support renewables integration, reduce curtailment, and increase grid stability through 2050."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar y mejorar las normas para permitir el almacenamiento de energía en los países participantes, incluido Perú.",
+      "quote": "To fully enable energy storage deployment, the countries will need to develop and refine their existing policy and regulatory frameworks to allow for energy storage (see Regulatory Frameworks for Energy Storage section below for RELAC support examples)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

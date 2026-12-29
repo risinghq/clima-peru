@@ -71,9 +71,19 @@
       ],
       "place": "yacimiento Bretaña Norte, Block 95",
       "period": "2019–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados se basan en cuatro pozos y en comparaciones con datos históricos, por lo que no prueban que el mismo efecto ocurra en todos los campos. La reducción de emisiones fue estimada con un cálculo bajo distintos escenarios, no medida directamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de producción de cuatro pozos horizontales con reguladores de flujo, perforados entre 2019 y 2024 en Bretaña Norte, con datos anteriores de pozos sin ellos.",
+    "quote": "Production data from four horizontal wells equipped with AICDs, drilled between 2019 and 2024, was analyzed and compared against historical data from wells without AICDs."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

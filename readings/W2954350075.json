@@ -40,7 +40,10 @@
       ],
       "place": null,
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si se aprovechara ese biogás en el Perú, podrían evitarse miles de toneladas de emisiones de metano.",
@@ -59,9 +62,19 @@
       ],
       "place": null,
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados son teóricos y no demuestran que el biogás pueda producirse efectivamente a esa escala. La estimación tampoco prueba cuánto metano se evitaría en la práctica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el potencial de producción de biogás con suero de queserías y estiércol de ganado en el Perú.",
+    "quote": "En esta investigación se analiza el potencial teórico de producción de biogás usando co-digestión a partir de dos sustratos que generan un alto nivel de contaminación entre otras desventajas, uno de ellos es el suero de leche residual de la elaboración de queso en el Perú y el otro son las excretas de ganado bovino, las cuales se utilizan diluidas en agua en una proporción de 2 a 1."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

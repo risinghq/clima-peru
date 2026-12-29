@@ -44,7 +44,8 @@
       ],
       "place": "Amazonía peruana, al norte del límite entre Madre de Dios y Ucayali",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2070, el área de hábitat potencial del cedro gravemente afectada en la Amazonía peruana podría bajar a 31% con mayores emisiones.",
@@ -69,9 +70,17 @@
       ],
       "place": "Amazonía peruana",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no considera el cambio de uso del suelo, las catástrofes naturales, las relaciones con otras especies ni la capacidad de adaptación del cedro. Los autores advierten que las proyecciones podrían sobreestimar la pérdida porque no incluyen la adaptación de la especie.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la distribución actual y futura del cedro en la Amazonía peruana, usando registros de presencia y datos del clima, el terreno y el suelo.",
+    "quote": "El Cambio climático está afectando directa e indirectamente a las comunidades vegetales, habiéndose documentado, entre otros, la modificación del patrón distribución, hasta la extinción de especies, en ese marco el presente trabajo evaluó los efectos del cambio climático en la distribución de la Cedrela odorata en la Amazonia peruana aplicando técnicas de modelación con MaxEnt."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -108,7 +108,8 @@
       ],
       "place": "cuenca altoandina del sur del Perú",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En una cuenca del sur del Perú, el aporte de los bofedales se mantuvo cerca de 0,09 metros cúbicos por segundo mientras el agua glaciar cayó a la mitad.",
@@ -130,9 +131,22 @@
       ],
       "place": "cuenca altoandina del sur del Perú",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio cubre una sola cuenca de 53,6 km² y una ventana corta de la estación seca. La incertidumbre del aporte de bofedales es de ±9–10 %, por lo que no permite generalizar estos valores a todos los Andes ni asegurar qué medidas sostendrán el caudal futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Tomaron muestras para identificar el origen del agua en una cuenca del sur del Perú durante la transición de la época de lluvias a la estación seca de 2022.",
+    "quote": "We undertook a stable isotope sampling campaign over the 2022 wet‐dry season transition in a 53.6 km2, 16% glacierized catchment in southern Peru with a bofedal coverage of 11%."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar cómo funcionan los bofedales y las aguas subterráneas al evaluar opciones para sostener el caudal en un futuro sin glaciares.",
+      "quote": "The results highlight the important role of bofedales and the connected groundwater system in buffering seasonal declines in streamflow months into the dry season, and suggests the hydrological functioning of bofedales as part of this wider system should be considered when exploring the effectiveness of potential options to sustain baseflows in a post‐glacial future."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

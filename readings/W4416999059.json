@@ -99,7 +99,8 @@
       ],
       "place": "ciudad de Ayacucho",
       "period": "1986–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas más densas e irregulares de Ayacucho, la superficie llegó a estar 3,53 °C más caliente durante la noche que en las menos densas.",
@@ -122,7 +123,8 @@
       ],
       "place": "ciudad de Ayacucho",
       "period": "1986–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ayacucho, la pérdida de vegetación y la cobertura del suelo con construcciones coincidieron con más calor en la superficie.",
@@ -142,9 +144,34 @@
       ],
       "place": "ciudad de Ayacucho",
       "period": "1986–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes de 30 metros no permiten ver diferencias de calor en patios individuales ni calles angostas. La topografía andina y la falta de datos sobre contaminación del aire también pueden afectar las estimaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de Ayacucho de 1986 a 2016 con datos de temperatura, vegetación y características urbanas.",
+    "quote": "We developed a synthetic Urban Heat Island Index (UHII) through Principal Component Analysis (PCA), integrating land surface temperature (LST), spectral indices, and urban morphological parameters."
+  },
+  "recommendations": [
+    {
+      "text": "Preservar y crear áreas verdes en las ciudades andinas.",
+      "quote": "Mitigation measures should prioritize the preservation and creation of green spaces, the regulation of urban form to maintain ventilation corridors, and the promotion of high-albedo materials."
+    },
+    {
+      "text": "Regular la forma de las ciudades andinas para mantener corredores de ventilación.",
+      "quote": "Mitigation measures should prioritize the preservation and creation of green spaces, the regulation of urban form to maintain ventilation corridors, and the promotion of high-albedo materials."
+    },
+    {
+      "text": "Promover materiales que reflejen más la luz solar en las ciudades andinas.",
+      "quote": "Mitigation measures should prioritize the preservation and creation of green spaces, the regulation of urban form to maintain ventilation corridors, and the promotion of high-albedo materials."
+    },
+    {
+      "text": "Investigar las propiedades de los materiales que influyen en el calor urbano a pequeña escala.",
+      "quote": "Future research should address the microscale factors that drive the UHI effect through quantitative analysis of the Urban Sci. 2025, 9, 507 21 of 25 thermo-optical properties of materials."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

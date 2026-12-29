@@ -57,9 +57,22 @@
       ],
       "place": "costa peruana",
       "period": "2050–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no garantizan que el pulpo permanecerá en toda la costa peruana. La proyección con emisiones altas hacia fines de siglo requiere cautela porque se aleja mucho de las condiciones usadas para el cálculo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la distribución futura del hábitat favorable del pulpo en el Pacífico oriental bajo dos escenarios de cambio climático, para 2050-2060 y 2090-2100.",
+    "quote": "Octopus mimus , a fishery resource across tropical and temperate regions in the Eastern Pacific, was used as a model species to evaluate projected changes in its habitat suitability under two Shared Socioeconomic Pathways (SSP2-4.5 and SSP5-8.5) for mid-century (2050-2060) and late-century (2090-2100)."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar la vulnerabilidad del pulpo al cambio climático en las estrategias de manejo de la especie.",
+      "quote": "These findings emphasize the importance of integrating ecological vulnerability into management strategies to improve the sustainability of O. mimus under climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

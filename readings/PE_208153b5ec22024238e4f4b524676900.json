@@ -39,7 +39,8 @@
       ],
       "place": "área del Lago Titicaca",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, el indicador de lluvias de 2023 se mantuvo cerca de lo normal, sin señales de sequía extrema.",
@@ -59,7 +60,8 @@
       ],
       "place": "área del Lago Titicaca",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el área del Lago Titicaca, la humedad del aire casi no se relacionó con la pérdida de agua durante 2023.",
@@ -79,9 +81,17 @@
       ],
       "place": "área del Lago Titicaca",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio solo analizó datos mensuales de 2023 en Puno. Sus correlaciones no prueban que la temperatura o la humedad causen cambios en la pérdida de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de temperatura, lluvia, viento y humedad, y calcularon la pérdida de agua en Puno durante 2023.",
+    "quote": "La recolección de datos se llevó a cabo de manera integral, registrando temperaturas, precipitación, velocidad del viento y humedad relativa cada hora durante todo el año 2023, y seleccionando las medias mensuales para su evaluación y análisis."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

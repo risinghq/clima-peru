@@ -156,7 +156,10 @@
       ],
       "place": "valle de Kosñipata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si la base de las nubes sube por el cambio climático, los bosques nublados de Kosñipata podrían funcionar de otra manera.",
@@ -176,9 +179,17 @@
       ],
       "place": "valle de Kosñipata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no calcula cuánto cambiaría el funcionamiento del bosque ni cuándo ocurriría. La menor producción en la parcela más alta se atribuye posiblemente a una mayor presencia de nubes, no se demuestra como causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron en varias visitas el crecimiento y la respiración de dos parcelas de bosque nublado en el valle de Kosñipata, a 1 500 y 1 750 metros.",
+    "quote": "We repeatedly recorded the components of net primary productivity (NPP) using biometric measurements, and autotrophic (R a) and heterotrophic (R h) respiration, using gas exchange measurements."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

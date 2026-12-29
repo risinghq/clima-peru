@@ -70,7 +70,8 @@
       ],
       "place": "Villa María del Triunfo, Pachacámac y Lurín",
       "period": "2020–2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El hábitat favorable para el mito podría caer 4 % o crecer 56 % en Lima hacia 2070, según las emisiones y el clima futuro.",
@@ -93,9 +94,34 @@
       ],
       "place": "departamento de Lima",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones futuras no fueron comprobadas con observaciones independientes. El modelo no incluye la dispersión de la planta, sus interacciones con otras especies ni el deterioro futuro del suelo, y supone que continuarán las tendencias urbanas históricas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros del mito y datos ambientales con mapas urbanos de Lima de 1990 a 2020 y proyecciones para 2050 y 2070.",
+    "quote": "The study comprised three stages (Figure 2): (i) ensemble SDM of V. candicans under baseline and projected climate scenarios for 2050 and 2070; (ii) multi‐temporal analysis of historical land cover change (1990–2020) and future urban expansion projections to equivalent time horizons; and (iii) spatial integration of both outputs to identify high‐suitability habitat at risk of urban encroachment and assess its overlap with the existing protected area framework in Lima."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la protección a las zonas favorables para el mito que aún no están protegidas en las lomas de Lima.",
+      "quote": "Formally designating additional lomas units as fragile ecosystems, expanding protection to unprotected high-suitability patches, and enforcing urban growth boundaries are required to prevent further lomas encroachment."
+    },
+    {
+      "text": "Hacer cumplir límites al crecimiento urbano para proteger las lomas de Lima.",
+      "quote": "Formally designating additional lomas units as fragile ecosystems, expanding protection to unprotected high-suitability patches, and enforcing urban growth boundaries are required to prevent further lomas encroachment."
+    },
+    {
+      "text": "Proteger el suelo superficial de las lomas de Lima de la compactación y la pérdida de materia orgánica.",
+      "quote": "These predictors point to concrete management actions: protecting fog‐influenced topsoil from compaction and organic‐matter loss, and, where degradation has already occurred, applying organic amendments to restore fertility, an approach already tested in Lima's lomas (Flores and Van Meerbeek 2024)."
+    },
+    {
+      "text": "Incorporar datos sobre la dispersión de especies y escenarios de uso del suelo en futuras evaluaciones de las lomas.",
+      "quote": "Future research should therefore combine expanded field surveys, dynamic environmental predictors, dispersal data, and socio‐economic land‐use scenarios to refine vulnerability assessments for lomas endemic species."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

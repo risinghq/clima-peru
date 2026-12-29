@@ -175,7 +175,8 @@
       ],
       "place": "humedales de turba cerca de Iquitos",
       "period": "septiembre de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la estación seca, el pantano de turba cerca de Iquitos siguió soltando grandes cantidades de gas metano.",
@@ -198,7 +199,8 @@
       ],
       "place": "bosque pantanoso de turba cerca de Iquitos",
       "period": "septiembre de 2019 a marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Cerca de Iquitos, con el agua subiendo, el bosque pantanoso superó al campo de yuca en dos gases que calientan el planeta.",
@@ -219,9 +221,30 @@
       ],
       "place": "humedales cerca de Iquitos",
       "period": "septiembre de 2019 a marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo midió tres lugares cerca de Iquitos y durante unos siete meses, por lo que no permite afirmar que los resultados representen toda la Amazonía peruana ni todas las estaciones. Las mediciones se hicieron en momentos puntuales y no calculan las emisiones anuales del humedal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron las condiciones ambientales y los gases del suelo en tres lugares cerca de Iquitos, de septiembre de 2019 a marzo de 2020.",
+    "quote": "We measured environmental characteristics, and CO 2, CH 4 and N 2 O emissions from the soil surface with manual opaque chambers in three sites near Iquitos, Peru from September 2019 to March 2020: a pristine peat swamp forest, a young forest and a slash-and-burn manioc field."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar de cerca la humedad y el oxígeno del suelo en los humedales amazónicos.",
+      "quote": "The resulting high GHG emissions demand close monitoring of soil moisture and oxygen levels in Amazonian wetand soils."
+    },
+    {
+      "text": "Conservar los bosques pantanosos amazónicos para reducir al mínimo las emisiones de gases que calientan el planeta.",
+      "quote": "Management of Amazonian swamp forests should be aware of the impact even small changes in soil moisture have on GHG emissions wherefore conservation of swamp forests is still the surest way to minimise the GHG emissions."
+    },
+    {
+      "text": "Registrar más picos de emisiones de óxido nitroso después de las lluvias para alimentar un modelo.",
+      "quote": "However, more records of N2O peaks after rainfall events are needed to feed a model properly."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -86,7 +86,10 @@
       ],
       "place": "Ucayali",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Amazonas, los árboles dispersos en los pastos almacenaron más carbono que las otras combinaciones evaluadas.",
@@ -109,9 +112,36 @@
       ],
       "place": "Amazonas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La revisión señala que hay poca información para comparar las emisiones y el carbono de estos sistemas con la ganadería tradicional en tierras degradadas. Por eso, no permite estimar cuánto reducirían las emisiones en toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron experiencias de ganadería con árboles y pastos en cinco departamentos de la Amazonía peruana.",
+    "quote": "En este atículo se describen las características geográficas y condiciones climáticas de la Amazonia peruana, seguidas por la revisión de las experiencias sobre SSP en los cinco departamentos más importantes de la Amazonia peruana."
+  },
+  "recommendations": [
+    {
+      "text": "Promover desde el Gobierno peruano la ganadería con árboles y pastos para recuperar tierras degradadas.",
+      "quote": "Es imperativo que el Gobierno peruano continúe promoviendo los SSP para recuperar tierras degradadas, generando al mismo tiempo las condiciones para motivar a los ganaderos a adoptar o masificar los SSP."
+    },
+    {
+      "text": "Capacitar a los ganaderos en el manejo de árboles, pastos y ganado, y en la gestión de sus fincas.",
+      "quote": "Training on silvicultural, agricultural and livestock practices, grazing management, genetic improvement of cattle, environmental impacts of SPS, irrigation practices, farm economic management and marketing is needed for farmers to enable a complete understanding of the potential of SPS."
+    },
+    {
+      "text": "Crear un mecanismo financiero que cubra la inversión inicial de los ganaderos durante los primeros cinco años.",
+      "quote": "A financial mechanism to cover the initial investment and alleviate negative cash flow during the first 5 years of operation is needed to tackle the 2 most important barriers for adoption, which are the lack of capital and the high cost of establishment and management (Calle et al. 2013)."
+    },
+    {
+      "text": "Investigar las emisiones de metano de los animales que comen pastos y otras plantas en la Amazonía peruana.",
+      "quote": "Further studies on enteric methane emissions by herbivores are needed because of the diversity of forages that prevail in the Amazon region of Peru."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

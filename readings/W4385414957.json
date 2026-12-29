@@ -63,7 +63,10 @@
       ],
       "place": null,
       "period": "2012–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, las cocinas mejoradas redujeron las emisiones frente a las cocinas tradicionales.",
@@ -92,9 +95,19 @@
       ],
       "place": null,
       "period": "2012–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio es descriptivo, retrospectivo y transversal, por lo que no prueba por sí solo que las cocinas hayan causado todos los cambios. Los autores advierten que en algunos departamentos había hogares que usaban gas y que las diferencias entre familias dificultan las comparaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estimaron el consumo de combustible y las emisiones de las cocinas en hogares del Perú con datos de pruebas realizadas en 10 departamentos.",
+    "quote": "Los resultados de Prueba de Desempeño de la Cocina (KPT), se usaron para estimar las emisiones de CO2eq, el consumo de biomasa y la energía total utilizada por las cocinas en los hogares, a nivel regional y nacional."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

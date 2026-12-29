@@ -41,7 +41,8 @@
       ],
       "place": "ecorregiones desérticas, andinas y selváticas del Perú",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2050, la mayoría de modelos prevé más lluvias en Perú, Ecuador y Colombia, aunque no todos coinciden.",
@@ -63,9 +64,17 @@
       ],
       "place": "ecorregiones desérticas, andinas y selváticas del Perú",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no indica cuánto cambiarán la temperatura o la lluvia en cada departamento o localidad. Tampoco permite afirmar cómo responderá cada especie ni qué medidas de adaptación serán efectivas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon temperaturas y lluvias de referencia con proyecciones para 2050 en las ecorregiones de Sechura, Páramo y bosque tropical del Napo.",
+    "quote": "We performed non-parametric tests (Kruskal-Wallis Test) to evaluate whether the median temperatures and precipitation in the Sechura Desert, Páramo and Napo Tropical Forest ecoregions are the same for the baseline and climate change scenarios."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

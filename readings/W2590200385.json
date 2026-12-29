@@ -64,7 +64,8 @@
       ],
       "place": "turberas cerca de Iquitos",
       "period": "2012–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las turberas cerca de Iquitos, la temporada de mayor liberación de metano varía según la vegetación.",
@@ -84,9 +85,23 @@
       ],
       "place": "turberas cerca de Iquitos",
       "period": "2012–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El muestreo fue desigual y podría no representar toda la variedad de turberas de la región. Las mediciones tampoco captaron bien las emisiones en burbujas ni las que salen por los troncos, por lo que podrían subestimar el metano liberado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Incluir mejor las emisiones de metano de las turberas de la cuenca del Pastaza y el Marañón en los inventarios regionales.",
+      "quote": "We conclude that peatlands in the PMFB are large and regionally significant sources of atmospheric CH4 that need to be better accounted for in regional emissions inventories."
+    },
+    {
+      "text": "Medir los procesos que afectan la liberación de metano en las turberas cuando el nivel del agua está alto.",
+      "quote": "The divergent seasonal pattern in CH4 flux among vegetation types challenges our underlying assumptions of the controls on CH4 flux in tropical peatlands and emphasizes the need for more process-based measurements during periods of high water table."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

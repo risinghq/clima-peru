@@ -51,9 +51,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo cuantifica la etapa del embalse, no toda la generación hidroeléctrica. El texto no permite saber cuánto aportan otros gases ni qué centrales específicas generan esas emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de gases de diez embalses de centrales hidroeléctricas peruanas y las compararon con datos de embalses brasileños similares.",
+    "quote": "Se concluyó que, en la primera fase de la generación hidroeléctrica, que es la del embalse, la contaminación significativa total de dióxido de carbono, CO2, llegó a ser 83947 toneladas por año y se contrastó los resultados comparando con datos obtenidos de embalses similares de hidroeléctricas brasileñas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

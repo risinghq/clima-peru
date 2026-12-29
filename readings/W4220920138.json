@@ -75,7 +75,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "1975–2020",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "El deshielo de Vilcanota entre 2000 y 2020 equivalió a unos 84 años de agua para Cusco.",
@@ -100,9 +101,34 @@
       ],
       "place": "Cordillera Vilcanota y ciudad de Cusco",
       "period": "2000–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las estimaciones de pérdida de masa para Vilcabamba y Urubamba tienen una incertidumbre demasiado alta para analizarlas con confianza. El estudio no pudo evaluar bien el papel de la humedad ni del fenómeno de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de los glaciares de Vilcanota, Vilcabamba y Urubamba entre 1975 y 2020 y calcularon cambios en su superficie y volumen.",
+    "quote": "The overall aim of this research is, therefore, to provide detailed measurements of glacier area and volume change for the Cordilleras Vilcanota, Vilcabamba, and Urubamba, using the ASTER and Landsat satellite image archives, dating back to the 1970s."
+  },
+  "recommendations": [
+    {
+      "text": "Adoptar sistemas de riego sostenible y vigilar posibles desbordes de lagunas glaciares en los Andes del sur del Perú.",
+      "quote": "Urgent adaptation measures, such as alternative agricultural practices (e.g. sustainable irrigation systems) and glacial lake outburst flood monitoring systems, are needed across the Southern Peruvian Andes to minimise the impact of this loss on communities (Veettil and Kamp, 2019)."
+    },
+    {
+      "text": "Investigar con mayor detalle en el tiempo cómo influye la lluvia en los cambios de la superficie de hielo a largo plazo.",
+      "quote": "Further work is needed at a higher temporal resolution to better understand the role precipitation plays in regulating ice area change over long time scales."
+    },
+    {
+      "text": "Complementar las observaciones a distancia con mediciones en el lugar para estudiar las causas de la pérdida de hielo.",
+      "quote": "This highlights the need to complement remote sensing observations with in-situ data to bridge such gaps."
+    },
+    {
+      "text": "Buscar otras fuentes para medir la altura del terreno en distintas fechas y regiones.",
+      "quote": "Furthermore, with the steady decay of ASTER as the Terra satellite drifts further out of orbit, and with no current plans for an alternative non-commercially operated stereo satellite, there is an urgent need to find alternative sources to derive regional-level and multi-temporal digital elevation data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

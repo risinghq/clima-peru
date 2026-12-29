@@ -55,9 +55,32 @@
       ],
       "place": "mar frente a Ica",
       "period": "2004–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La producción de hidrógeno es una estimación basada en supuestos sobre el funcionamiento de los equipos. Los datos de viento y oleaje aún requieren validación local y faltan simulaciones para todas las condiciones de diseño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la posible producción de hidrógeno frente a Ica con datos de viento de 2004 a 2024 y las características de una turbina y un equipo de producción de hidrógeno.",
+    "quote": "The analysis combined the IEA 15 MW wind turbine power curve with electrolyser constraints, assuming a single 12.1 MW PEM electrolyser operating with a minimum load threshold of 5% and constant efficiency (56 kWh/kgH₂)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar el impacto ambiental y elegir lugares que eviten las zonas protegidas antes de instalar plataformas frente a Ica.",
+      "quote": "While the present study focuses on the technical and resource characterization of offshore hydrogen platforms, any future deployment would require detailed Environmental Impact Assessments (EIAs) in compliance with Peruvian legislation and international best practices."
+    },
+    {
+      "text": "Realizar simulaciones dinámicas para mejorar el diseño de la plataforma frente a Ica.",
+      "quote": "Dynamic simulations should also support potential further refinement."
+    },
+    {
+      "text": "Investigar si distintas distribuciones de equipos de producción de hidrógeno pueden reducir el desperdicio de energía frente a Ica.",
+      "quote": "Future work could explore modular electrolyser configurations to further reduce curtailment, though the stability of the Ica wind resource suggests this effect may be marginal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

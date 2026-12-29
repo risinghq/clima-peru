@@ -45,7 +45,8 @@
       ],
       "place": "Caserío Pedregal Chico, Catacaos",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pedregal Chico, el plan de emergencia se aplicó solo en albergues, aunque no todos los damnificados llegaron a ellos.",
@@ -66,7 +67,8 @@
       ],
       "place": "Caserío Pedregal Chico, Catacaos",
       "period": "2017–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pedregal Chico, el seguimiento de salud mental previsto para doce meses no se realizó por falta de recursos y cambios de personal.",
@@ -90,9 +92,34 @@
       ],
       "place": "Caserío Pedregal Chico, Catacaos",
       "period": "2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio entrevistó a 7 damnificados y 3 especialistas, por lo que sus resultados no representan a toda la población de Piura. La observación identifica señales de afectación, pero no permite establecer un diagnóstico clínico ni probar sus causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 7 damnificados y 3 especialistas en salud mental, y observaron a los damnificados en Pedregal Chico, Catacaos.",
+    "quote": "Se usó la técnica de la entrevista y la observación; la entrevista se aplicó a 7 damnificados y 3 especialistas en salud mental, la observación se aplicó a los damnificados para determinar el nivel de afectación psicológica."
+  },
+  "recommendations": [
+    {
+      "text": "Asignar recursos a las redes de salud de Piura para continuar la atención de los damnificados.",
+      "quote": "El Gobierno regional debe realizar una asignación presupuestal que sea manejada directamente por la redes de salud Piura, para que por medios de los Establecimiento de Salud se sigan desarrollando actividad con los damnificados y de esa forma lograr recuperar su salud mental."
+    },
+    {
+      "text": "Ofrecer talleres para que los damnificados aprendan a controlar y disminuir el estrés.",
+      "quote": "Se recomienda a la Dirección Regional de salud asignar a los EESS actividades dirigidas a los damnificados con la finalidad de empoderarlos a través Talleres de estrategias de afrontamiento ante el estrés, y lograr con esto que el damnificado conozca y practique técnicas que lo ayudarán a controlar y disminuir el estrés."
+    },
+    {
+      "text": "Incluir visitas a los hogares de los damnificados entre las metas del servicio de psicología.",
+      "quote": "La DIRESA debe también, considerar dentro de las metas del servicio de psicología, las visitas domiciliarias a los damnificados."
+    },
+    {
+      "text": "Actualizar las guías de atención en emergencias con un enfoque más comunitario y aportes de las regiones.",
+      "quote": "Se recomienda al Ministerio de Salud mediante su órgano rector actualizar los protocolos y guías para situaciones de emergencia y desastre, y darle un enfoque más comunitario; para ello se debe reunir a los coordinadores regionales, para que brinden sus aportes teniendo en cuenta la problemática de sus regiones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

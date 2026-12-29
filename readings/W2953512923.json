@@ -41,9 +41,19 @@
       ],
       "place": "cuenca del río Yavarí Mirím",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El carbono se calculó de forma indirecta a partir de datos de la madera. La comparación de valores no demuestra que se haya concretado una venta de carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la biomasa de diez especies comerciales con datos de volumen y densidad de la madera en una concesión forestal de Loreto.",
+    "quote": "The total dry biomass was calculated indirectly by using the commercial volume and specific gravity for each commercial species."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

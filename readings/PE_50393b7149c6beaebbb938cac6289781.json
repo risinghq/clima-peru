@@ -40,7 +40,8 @@
       ],
       "place": "provincia de Padre Abad",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Padre Abad, la falta de asistencia técnica, capacitación y financiamiento frena la adaptación de palmicultores y cacaoteros.",
@@ -59,9 +60,24 @@
       ],
       "place": "provincia de Padre Abad",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados solo corresponden a la provincia de Padre Abad y a los sectores de palma aceitera y cacao. Reflejan el periodo del estudio y no permiten generalizar a otros lugares o actividades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a productores y organizaciones de palma aceitera y cacao de Padre Abad sobre sus percepciones, apoyos y dificultades para adaptarse al cambio climático.",
+    "quote": "Se identificaron a los diferentes actores (productores y organizaciones) del sector palmicultor y cacaotero de la provincia de Padre Abad, y se utilizaron entrevistas semi-estructuradas dirigidas a investigar cuatros aspectos fundamentales de este trabajo: 1) percepción de los actores (productores y organizaciones), 2) identificación de las medidas de adaptación, 3) redes de apoyo y de información a través de las escalas y áreas políticas y 4) barreras para la integración de la adaptación al cambio climático."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar las medidas propuestas por los productores de palma y cacao de Padre Abad.",
+      "quote": "Las 189 organizaciones deben priorizar las medidas sugeridas por los productores debido a la profunda incertidumbre y ansiedad acerca del futuro del clima, bajo rendimiento, producción y precio que son las principales barreras para la integración de la adaptación al cambio climático en el sector palmicultor y cacaotero."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

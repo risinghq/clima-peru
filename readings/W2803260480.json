@@ -57,7 +57,8 @@
       ],
       "place": "río Chira, cerca del puente Sullana",
       "period": "1972–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el norte de Piura, el agua y el viento podrían combinarse para generar electricidad con mayor estabilidad.",
@@ -78,9 +79,28 @@
       ],
       "place": "norte de Piura",
       "period": "1972–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo plantea la conveniencia del proyecto con datos históricos y cálculos técnicos simplificados, pero no demuestra su viabilidad económica ni la operación real de una central. Tampoco valida todavía la complementariedad con nuevas mediciones o un proyecto construido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de caudal del río Chira y de velocidad del viento en dos estaciones de Piura, entre 1972 y 2015.",
+    "quote": "The study includes evaluation of historical records of wind velocity and water flow rates."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar si es viable construir una central hidroeléctrica que aproveche el aumento del caudal durante El Niño.",
+      "quote": "A next step is to evaluate the technical feasibility of a hydroelectric project that can take advantage of the increase in flow in events of El Niño."
+    },
+    {
+      "text": "Medir y vigilar el caudal y el viento para comprobar si ambas fuentes se complementan.",
+      "quote": "A next step is to proceed with the measurements and monitoring in order to be able to validate the complementarity and process on based on statistics and modelling."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

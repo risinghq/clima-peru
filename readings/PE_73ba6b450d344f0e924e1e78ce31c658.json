@@ -41,7 +41,8 @@
       ],
       "place": "bofedal de la quebrada de Santa Cruz",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El suelo del bofedal de Santa Cruz es compacto, infiltra poca agua y puede erosionarse o quedar sepultado.",
@@ -61,7 +62,8 @@
       ],
       "place": "bofedal de la quebrada de Santa Cruz",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El agua del bofedal de Santa Cruz contiene metales pesados y su proporción cambia a la salida.",
@@ -81,9 +83,22 @@
       ],
       "place": "bofedal de la quebrada de Santa Cruz",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio se concentró en una parcela de 15 hectáreas dentro de un área degradada de 150 hectáreas, por lo que no permite generalizar a todos los bofedales del Perú. Tampoco fija valores de referencia para evaluar la calidad del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de campo y entrevistas a cuatro expertos sobre el agua, el suelo y las plantas del bofedal de Santa Cruz.",
+    "quote": "En dicho trabajo describo los antecedentes de información secundaria y los datos de información primaria extraída de la zona indicada, complementándola con el análisis cualitativo de las entrevistas tomadas a los cuatro científicos expertos involucrados en el tema."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar con mayor atención las características del suelo más sensibles a los cambios en cada bofedal.",
+      "quote": "Dependiendo de las características particulares de cada suelo, tendrá ciertos indicadores que son más sensibles al cambio, a los cuales es necesario monitorear con más atención."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

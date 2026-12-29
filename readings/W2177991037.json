@@ -43,9 +43,17 @@
       ],
       "place": "costa del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El resultado se basa en simulaciones, algunas bajo condiciones ideales. El texto no indica cuánto se intensifica el viento ni permite precisar en qué tramos de la costa ocurre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el comportamiento de la atmósfera frente al Perú bajo condiciones normales y otras condiciones del mar para evaluar el efecto de su temperatura en los vientos costeros.",
+    "quote": "Para este propósito se utiliza el modelo atmosférico regional WRF que permite simular el comportamiento de la atmósfera sobre la región del Perú tanto en condiciones normales como bajo condiciones ideales que permiten evaluar la trascendencia de la variación de la TSM en la intensificación de los vientos costeros."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

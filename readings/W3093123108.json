@@ -40,9 +40,19 @@
       ],
       "place": "región Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La utilidad del seguro se calculó con un modelo sencillo de costos y pérdidas. El texto no informa resultados de su aplicación real en Piura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los costos del seguro y las pérdidas por inundaciones asociadas a El Niño en la región de Piura, en Perú.",
+    "quote": "In order to determine the economic utility of the system, a simple cost-loss decision model, incorporating the insurance cost, is developed."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

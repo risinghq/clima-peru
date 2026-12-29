@@ -41,7 +41,8 @@
       ],
       "place": "puna peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la puna seca, la pérdida de bofedales podría poner en riesgo la ganadería durante las sequías.",
@@ -59,9 +60,19 @@
       ],
       "place": "puna seca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto proporcionado no indica para qué años se hicieron las proyecciones ni bajo qué condiciones de emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Desarrollar medidas para que los pastores de la puna se adapten al cambio climático.",
+      "quote": "Dados los cambios en la estructura y dinámica que experimentará el paisaje, en términos de composición de la vegetación, sería importante desarrollar índices de vulnerabilidad de los ecosistemas y estrategias de adaptación de los pastores de puna al cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,7 +47,10 @@
       ],
       "place": null,
       "period": "hasta 2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En 2014, una ley peruana no definía quién recibiría ni cómo se repartirían los beneficios de proyectos contra la deforestación.",
@@ -63,7 +66,8 @@
       ],
       "place": null,
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una misma parcela del Perú pueden superponerse áreas protegidas, tierras comunales y concesiones, lo que puede dificultar la conservación del bosque.",
@@ -79,9 +83,27 @@
       ],
       "place": null,
       "period": "2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El artículo es un análisis jurídico de 2014; no mide cuánto se redujeron las emisiones ni si los proyectos conservaron los bosques a largo plazo. Las cifras de créditos provienen de información pública y no prueban por sí solas una reducción real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Precisar en el Perú si las transacciones de carbono incluyen solo el carbono adicional o también el que el bosque ya almacena.",
+      "quote": "Además, se debe precisar si el carbono objeto de una transacción REDD+ comprende úni-camente al carbono denominado “adicional” (aquel generado por la implementación del proyecto REDD+ por encima de la línea base) o si comprende también al stock forestal alma-cenado naturalmente por el bosque."
+    },
+    {
+      "text": "Definir las funciones de los gobiernos regionales y locales del Perú en los proyectos de conservación de bosques.",
+      "quote": "Así las cosas, el Estado debe procurar regular de manera específica cuáles son las compe-tencias de dichos niveles de gobierno respec-to de REDD+ a fin de evitar: La superposición de competencias; duplicidad de esfuerzos y costos de la administración; burocracia; co-rrupción; e interpretaciones contrarias a las normas y políticas nacionales."
+    },
+    {
+      "text": "Resolver la superposición de derechos sobre los recursos naturales en el Perú para facilitar la conservación de los bosques.",
+      "quote": "Para implementar REDD+ de manera exitosa, se debe resolver este problema de superposi-ción; de lo contrario, se podría limitar el dere-cho o control del titular del proyecto sobre el área, lo cual afecta las actividades de conserva-ción a largo plazo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

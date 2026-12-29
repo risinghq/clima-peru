@@ -53,9 +53,24 @@
       ],
       "place": null,
       "period": "2012–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio evalúa la preparación institucional, no demuestra que REDD+ haya reducido la deforestación. Sus resultados se basan en una revisión de literatura y entrevistas a informantes clave.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones y entrevistaron a informantes clave para evaluar dos años de preparación contra la deforestación en Perú, según seis funciones.",
+    "quote": "Via literature review and key informant interviews, this study assess two years of REDD+ readiness preparations according to six readiness functions."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer el liderazgo para lograr acuerdos entre sectores y coordinar la gestión y vigilancia de la tierra en Perú.",
+      "quote": "Strong leadership is needed to generate consensus in cross-sectoral negotiations and to establish coordinated land governance and monitoring mechanisms."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

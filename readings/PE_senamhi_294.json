@@ -41,7 +41,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1982–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la puna de los Andes peruanos, la actividad del pajonal en mayo se relaciona con el balance de agua de febrero a abril.",
@@ -63,9 +64,17 @@
       ],
       "place": "Andes peruanos",
       "period": "1982–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las relaciones encontradas no prueban que la sequía sea la única causa de los cambios en la vegetación. Las imágenes satelitales no permiten medir directamente la deforestación ni explicar sus causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos satelitales de la vegetación con estimaciones de sequía en los Andes peruanos entre 1982 y 2015.",
+    "quote": "En este estudio, utilizamos datos satelitales del índice de vegetación de diferencia normalizada (NDVI) y el índice estandarizado de precipitación y evapotranspiración (SPEI) estimado en base a información de precipitación grillada local para el periodo 1982-2015, con el objetivo de evaluar la sensibilidad de la vegetación a las sequías."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -63,9 +63,17 @@
       ],
       "place": "cuenca del río Mala",
       "period": "marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no considera la infiltración ni las características del terreno. Los caudales reconstruidos no son mediciones directas para todo el periodo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales diarios de la cuenca del río Mala entre 1980 y 2020, con datos climáticos de origen satelital.",
+    "quote": "These data were used in the French GR4j model, obtaining excellent R2 correlation values in its calibration, validation and data extension, which allowed us to generate a flow record at daily flow between the years 1980 and 2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

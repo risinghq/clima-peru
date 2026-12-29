@@ -90,9 +90,19 @@
       ],
       "place": "dos valles peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis cubre solo dos valles y las emisiones hasta la salida del grano de la finca. No permite afirmar que el resultado sea igual en todo el Perú ni durante el procesamiento o transporte posterior.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon fertilizantes en parcelas de dos valles del Perú y calcularon su impacto ambiental desde la producción hasta el grano cosechado.",
+    "quote": "A two-location field study comparing OMF and mineral fertilizers (MF) agronomic and environmental performance was established at two Peruvian valleys, the environmental impacts of maize grain produced with locally produced OMF and imported MF were modelled through cradle-to-gate life cycle analysis (LCA)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

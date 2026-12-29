@@ -42,9 +42,22 @@
       ],
       "place": "estación Magunchal, Jamalca",
       "period": "noviembre de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El caudal real que pasó tras la rotura es incierto. La hora de llegada a Bagua Grande no fue validada oficialmente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la salida del agua represada en el río Utcubamba, con datos de campo, niveles del río e imágenes de satélite de 2021.",
+    "quote": "Se usó el modelo hidráulico HEC-RAS v. 6.5 para realizar la simulación del desembalse del río Utcubamba como si fuera una rotura de presa; información sobre las dimensiones del embalse fueron obtenidos del INGEMMET en su trabajo de campo de fecha 30 de noviembre 2021, también se usaron datos horarios de nivel que registró la estación hidrológica automática EHA Naranjito de SENAMHI, también se usaron imágenes de satélite Landsat 8 para establecer la extensión del área de formación del embalse."
+  },
+  "recommendations": [
+    {
+      "text": "Actuar de inmediato ante embalses naturales en ríos para permitir una salida controlada del agua con el menor riesgo posible.",
+      "quote": "Bajo ciertas condiciones naturales se pueden formar embalses en ríos como por ejemplo deslizamientos, avalanchas, entre otros y que requieren una acción inmediata por parte de las autoridades con el fin de evitar que la acumulación de agua sea tan grande que ya no permita realizar trabajos para un desembalse controlado y con el menor riesgo posible."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La cuenca del Santa concentra 520 sitios afectados o vulnerables al drenaje ácido, la mayor cantidad en Áncash.",
@@ -69,7 +70,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la quebrada Cayesh, en Áncash, el agua presentó una acidez extrema, con valores de 3 a 4.",
@@ -94,9 +96,34 @@
       ],
       "place": "quebradas y lagunas de la cordillera Blanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El mapa identifica sitios potenciales o impactados, pero no determina por sí solo la gravedad ni la extensión de la contaminación en cada lugar. Los autores señalan que hacen falta más datos de campo y validación continua, especialmente en Huallanca y Huayhuash.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron imágenes satelitales, datos geológicos y del terreno y observaciones de campo para identificar sitios afectados o vulnerables en tres cordilleras de Áncash.",
+    "quote": "Se integró múltiples fuentes de información, incluyendo imágenes ópticas Sentinel 2, el Modelo Digital de Elevación (DEM), la información geológica y la información recopilada en campo, como se detalla en la tabla 1."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar el monitoreo y la recuperación de sitios en la cordillera Blanca, identificando y tratando las fuentes de drenaje ácido.",
+      "quote": "La cordillera Blanca demanda el desarrollo prioritario de planes integrales de monitoreo y remediación, con especial énfasis en la identificación y tratamiento de fuentes puntuales del DAR."
+    },
+    {
+      "text": "Investigar en Huallanca y Huayhuash si hay más sitios afectados y cómo se propaga el drenaje ácido en las aguas locales.",
+      "quote": "Por su parte, las cordilleras Huallanca y Huayhuash requieren estudios detallados para verificar posibles subestimaciones del modelo y evaluar la dinámica de propagación del DAR en sus sistemas hídricos locales."
+    },
+    {
+      "text": "Priorizar el monitoreo, el muestreo y la gestión ambiental en los distritos de Áncash con más sitios afectados.",
+      "quote": "Esta heterogeneidad implica que las acciones de monitoreo, muestreo y gestión ambiental deben priorizarse en los distritos con mayor concentración de sitios, sin desestimar la posibilidad de subregistro en áreas con baja representación."
+    },
+    {
+      "text": "Promover la cooperación entre gobiernos y sectores en las cuencas del Santa y el Alto Marañón.",
+      "quote": "En el ámbito de la gestión interinstitucional, resulta fundamental promover la cooperación entre diferentes niveles de gobierno y sectores, particularmente en cuencas estratégicas como las del río Santa y Alto Marañón, donde los impactos del DAR pueden afectar extensas áreas y poblaciones significativas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

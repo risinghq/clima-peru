@@ -39,7 +39,10 @@
       ],
       "place": "departamento de Huancavelica",
       "period": "abril de 1988",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Huancavelica, las lluvias algo excesivas durante la floración de la papa llevaron a aplicar fungicidas con frecuencia.",
@@ -60,7 +63,10 @@
       ],
       "place": "Acobamba, Angaraes y Huancavelica",
       "period": "1988",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "La escasez de agua retrasó las cosechas de la campaña chica en Huancavelica; la mayor cosecha de papa se esperaba para enero.",
@@ -80,9 +86,17 @@
       ],
       "place": "Colcabamba, provincia de Tayacaja",
       "period": "1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe solo revisa abril y diciembre de 1988, con datos de algunas estaciones y zonas. No permite generalizar estos resultados a otros años ni a todo el departamento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvias y etapas de los cultivos en Huancavelica durante abril y diciembre de 1988.",
+    "quote": "El informe evalúa el impacto agroclimático en el departamento de Huancavelica durante los meses de abril y diciembre de 1988."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

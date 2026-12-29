@@ -39,9 +39,22 @@
       ],
       "place": null,
       "period": "2030–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no identifica las tres cuencas ni precisa cuánta superficie o población estaría expuesta. Los resultados dependen de los escenarios futuros considerados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon posibles inundaciones en tres cuencas de la costa peruana con modelos de crecimiento urbano, lluvia y flujo de agua, usando datos climáticos de 2030 a 2050.",
+    "quote": "The assessment was carried out using daily downscaled CMIP6 meteorological datasets under Shared Socioeconomic Pathways (SSPs) scenarios at 0.25° of resolution from 2030 to 2050."
+  },
+  "recommendations": [
+    {
+      "text": "Reconsiderar el desarrollo urbano y las medidas en las zonas de mayor peligro de inundación.",
+      "quote": "The findings also encourage rethinking urban development and measures in high hazard intensity areas, overcoming the lack of scientific understanding and quantifiable evidence of climate change and urbanization effects."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

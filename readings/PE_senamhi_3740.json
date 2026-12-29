@@ -39,9 +39,34 @@
       ],
       "place": "valle del río Lurín",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El trabajo no permite establecer tendencias de cambio climático ni atribuir los registros anómalos a cambios reales del clima. Varias series requieren más metadatos y las estaciones propuestas aún no estaban instaladas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperatura, humedad y lluvia de estaciones automáticas de Lima Metropolitana para revisar su calidad.",
+    "quote": "El presente estudio ha contemplado la evaluación y análisis de las variables de temperatura, humedad relativa y precipitación proveniente de estaciones automáticas que aún no han sido sometidas al proceso de control de calidad."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones automáticas en el Museo de Pachacamac, las Lomas de Lúcumo y la Municipalidad de Cieneguilla.",
+      "quote": "• Valle de Lurín: Estaciones automáticas en el Museo de Pachacamac (parte baja y desembocadura del río Lurín), Lomas de Lúcumo y Municipalidad de Cieneguilla."
+    },
+    {
+      "text": "Instalar una estación en Chosica o reactivar la estación La Cantuta para vigilar las lluvias.",
+      "quote": "• Chosica: Ubicar una estación o reactivar la estación La Cantuta – Chosica en apoyo al monitoreo de lluvias en época de máximas lluvias (verano)."
+    },
+    {
+      "text": "Reactivar la estación automática Las Palmas, en Surco.",
+      "quote": "• Las Palmas: reactivar la estación automática Las Palmas que se está clausurada y además tiene una estación convencional cercana."
+    },
+    {
+      "text": "Instalar una estación o reactivar la estación Collique en el parque Sinchi Roca.",
+      "quote": "• Collique: Ubicar estación o reactivar la estación Collique en Parque Sinchi Roca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

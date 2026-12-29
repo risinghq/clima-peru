@@ -97,7 +97,10 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En los Andes peruanos, el tarwi creció más rápido en lugares cálidos, sin diferencias claras en su cosecha de granos.",
@@ -115,9 +118,17 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El experimento solo evaluó oca y tarwi en tres alturas, por lo que no permite afirmar que la respuesta sea igual para otros cultivos o zonas andinas. Tampoco permite saber cómo cambiarían estos resultados en varias campañas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cultivos de oca y tarwi en tres alturas, con abono orgánico o fertilizante sintético, y recogieron datos del suelo y del clima durante la campaña.",
+    "quote": "To understand the impacts of warming and changing nutrient management, we established two side-by-side experiments using the traditional Andean crops Oxalis tuberosa (Oca) and Lupinus mutabilis (Tarwi) at three elevations, each with two fertility treatments (organic and synthetic)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

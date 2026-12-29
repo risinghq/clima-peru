@@ -62,9 +62,19 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de una simulación de una oficina para dos personas. No permiten afirmar que el mismo aumento ocurriría en todas las oficinas de Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon durante un año dos modelos de una oficina para dos personas, uno con techo especial y otro con ventilación por aire, en ocho climas, incluido el de Lima.",
+    "quote": "Two models of a two-person office were made for each climate; one model with active ceiling with PCM and an all-air ventilation model without PCM to compare the models and investigate the effects of using PCM in active ceilings."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

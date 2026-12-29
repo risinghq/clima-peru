@@ -42,7 +42,8 @@
       ],
       "place": "Tumbes",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tumbes podrían aumentar las lluvias intensas hacia 2030 si se cumple el escenario climático evaluado.",
@@ -62,9 +63,30 @@
       ],
       "place": "Tumbes",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio se basó principalmente en información de otras instituciones y contó con tiempo limitado para recoger datos propios. Los autores advierten que la proyección hasta 2030 es demasiado corta para distinguir bien el cambio climático de las variaciones naturales de varias décadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a personal de oficinas públicas de Tumbes y calcularon cambios futuros de lluvia y temperatura para el periodo 2015-2030.",
+    "quote": "Para el análisis de vulnerabilidad futura se determinó el escenario climático o cambios futuros del periodo 2015-2030 respecto a 1971-2000 en la región Tumbes, estimándose los cambios proyectados de la precipitación, temperatura máxima y mínima del aire."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar obras de prevención ante inundaciones en Tumbes.",
+      "quote": "En tanto será necesario priorizar la ejecución de obras de prevención y mitigación ante dicho peligro, ya que de no generar medidas oportunamente ocasionaría indirectamente el aumento de enfermedades como el dengue y malaria, ocasionando la disminución del flujo de visitantes a Tumbes."
+    },
+    {
+      "text": "Reforzar la coordinación entre oficinas y municipios de los tres niveles de gobierno en Tumbes.",
+      "quote": "Los aspectos institucionales requieren de un arduo trabajo en los tres niveles de gobierno, para afianzar la continuidad en las políticas, reforzar el trabajo intrainstitucional (gerencias y subgerencias del mismo municipio) e interinstitucional (coordinación con otros municipios de gobierno), lo que requerirá de mayor interés y compromiso político a toda instancia."
+    },
+    {
+      "text": "Recoger más información sobre la población, la economía y el entorno natural en futuros trabajos en Tumbes.",
+      "quote": "Esta información se complementó con datos primarios obtenidos a través de salidas técnicas de campo y entrevistas a funcionarios de instituciones clave; sin embargo, para futuros estudios será necesario ampliar el recojo y generación de información primaria, tanto socioeconómica como biofísica, pues la corta duración del estudio (nueve Los países en desarrollado son los más expuestos a impactos producidos por los desastres, pues su infraestructura y sus economías son más vulnerables a los peligros de origen natural (MEF, 2013)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

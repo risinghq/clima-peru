@@ -45,7 +45,10 @@
       ],
       "place": null,
       "period": "2004–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Lima aumentaron los avisos con uno o dos días de anticipación; en San Martín, los emitidos con dos días previos.",
@@ -67,7 +70,10 @@
       ],
       "place": null,
       "period": "2004–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Lima son más frecuentes los avisos de viento junto al mar; en San Martín predominan los de lluvia en todas las provincias.",
@@ -89,9 +95,24 @@
       ],
       "place": null,
       "period": "2004–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El aumento de avisos no permite afirmar por sí solo que hayan aumentado los eventos extremos, porque los autores también lo relacionan con cambios institucionales y mejoras en la detección. El análisis es descriptivo y se basa en avisos, no en una medición completa de todos los fenómenos ocurridos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los avisos meteorológicos emitidos en Perú entre 2004 y 2022, con atención a Lima y San Martín.",
+    "quote": "En el presente estudio, elaborado en el marco del proyecto “Mejora de la Capacidad de Adaptación de las Comunidades Andinas a través de los Servicios Climáticos” – ENANDES, se ha realizado un análisis estadístico descriptivo de los avisos meteorológicos emitidos a nivel nacional entre los años 2004 y 2022, y a nivel de las regiones de San Martín y Lima."
+  },
+  "recommendations": [
+    {
+      "text": "Adaptar las políticas de gestión de riesgos a las condiciones del tiempo de cada provincia de Lima y San Martín.",
+      "quote": "Estos patrones subrayan la necesidad de políticas de gestión de riesgo adaptadas a las condiciones meteorológicas específicas de cada provincia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

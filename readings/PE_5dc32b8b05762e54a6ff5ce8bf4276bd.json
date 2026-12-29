@@ -68,7 +68,8 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Ica, cerca de siete de cada diez distritos tienen vulnerabilidad alta para la agricultura familiar.",
@@ -92,9 +93,26 @@
       ],
       "place": "departamento de Ica",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La encuesta usada no tiene una muestra suficientemente grande para estimar con plena solidez la situación de cada distrito. El análisis por distrito también puede ocultar diferencias entre comunidades o parcelas dentro de un mismo territorio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la vulnerabilidad en 1 552 distritos del Perú con datos de la encuesta agrícola de 2024, imágenes de vegetación de 2000 a 2024 y datos ambientales.",
+    "quote": "The index integrates district-level agricultural survey data (ENA-2024) with multi-temporal MODIS NDVI series (2000–2024) and comprehensive climatic, topographic, land-cover, and accessibility indicators, processed through multivariate statistics."
+  },
+  "recommendations": [
+    {
+      "text": "Invertir en infraestructura de agua y gestionar las sequías en Tumbes, Piura e Ica.",
+      "quote": "The spatial complementarity between dimensions (Figure 4) demon-strates that effective vulnerability reduction cannot follow a one-size-fits-all approach but must address distinct territorial challenges: water infrastructure and drought management for coastal EnvExp hotspots (Tumbes, Piura, Ica); ecosystem restoration and sustainable land-use planning for Amazon EcoCond pressure zones (Loreto, Ucayali, Madre de Dios); and infrastructure development, technical assistance expansion, and institutional strengthening for Andean SocioCap constraints (Huancavelica, Apurímac, Ayacucho, Puno) [95,96]."
+    },
+    {
+      "text": "Ampliar la asistencia técnica en las zonas altas alejadas y mejorar el acceso al crédito de los pequeños agricultores.",
+      "quote": "These findings indicate that strengthening adaptive capacity requires coordinated in-terventions: expanding technical assistance networks in remote highlands, improving credit access for smallholders, investing in irrigation infrastructure in water-scarce regions, and promoting mechanization where viable [15,92,93]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,7 +41,8 @@
       ],
       "place": "costa del Perú",
       "period": "1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, los vientos costeros del Perú podrían bajar en verano y subir en invierno.",
@@ -63,7 +64,8 @@
       ],
       "place": "costa del Perú",
       "period": "2080–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En invierno, los vientos podrían aumentar más en la bahía de Paracas que en otras zonas costeras del Perú.",
@@ -84,9 +86,26 @@
       ],
       "place": "bahía de Paracas",
       "period": "2080–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden al escenario de emisiones más altas y no describen necesariamente el futuro real. El trabajo no calcula directamente cómo cambiarían la pesca o la productividad marina.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los vientos frente al Perú, usando datos de 31 modelos climáticos para 1989-2009 y 2080-2100.",
+    "quote": "The outputs from thirty one (31) CMIP5 models, for the historical runs from 1989 to 2009 and RCP8.5 scenario from 2080 to 2100, were assembled for the climate change study."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo responden las corrientes marinas frente al Perú a los vientos futuros.",
+      "quote": "Similarly, it would be interesting to study the impact of the future winds downscaled using WRF on the ocean circulation."
+    },
+    {
+      "text": "Investigar cómo responde el mar frente al Perú a los cambios del viento durante El Niño.",
+      "quote": "It would be interesting to study the response of the ocean forced by the El Niño-related wind anomalies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

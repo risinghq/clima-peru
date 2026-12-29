@@ -83,7 +83,10 @@
       ],
       "place": "Amazonas",
       "period": "2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En fincas de la Amazonía peruana, el forraje más fácil de digerir se relacionó con menos metano por unidad de ganado.",
@@ -102,9 +105,32 @@
       ],
       "place": "Amazonas",
       "period": "2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Solo se muestrearon diez fincas, por lo que los resultados no representan toda la ganadería Fleckvieh amazónica. No se incluyeron las emisiones de producir y transportar el alimento, ni las del uso de aceites y urea.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 55 ganaderos en cuatro provincias de Amazonas de febrero a abril de 2017 y analizaron muestras de forraje de diez fincas entre diciembre de 2017 y agosto de 2018.",
+    "quote": "The surveys, conducted from February to April 2017 aimed to identify the number of Fleckvieh cattle systems in the Amazon region."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la composición de los rebaños y reducir los animales de baja producción en la Amazonía para disminuir las emisiones.",
+      "quote": "Additionally, policies promoting better herd composition, reduced low-producing animals, and improved feed digestibility could significantly lower emissions."
+    },
+    {
+      "text": "Mejorar la digestibilidad del forraje para reducir las emisiones del ganado en la Amazonía.",
+      "quote": "Additionally, policies promoting better herd composition, reduced low-producing animals, and improved feed digestibility could significantly lower emissions."
+    },
+    {
+      "text": "Investigar las variaciones regionales de las emisiones y el uso de sistemas que combinan árboles y pastos en la Amazonía.",
+      "quote": "Future research should focus on assessing regional emissions variations and exploring integrated management practices such as silvopastoralism could further reduce the carbon footprint of livestock production in the Amazon region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

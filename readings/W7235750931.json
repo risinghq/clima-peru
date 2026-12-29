@@ -59,7 +59,8 @@
       ],
       "place": null,
       "period": "2000–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Junín destacó por el aumento de las temperaturas extremas, tanto de día como de noche.",
@@ -83,7 +84,8 @@
       ],
       "place": "valles y ciudad de Huancayo",
       "period": "2000–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, el mes con más días cálidos pasó de marzo a julio, en plena temporada seca de invierno.",
@@ -100,9 +102,22 @@
       ],
       "place": null,
       "period": "2000–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los datos de temperatura podrían subestimar los extremos, sobre todo en terrenos complejos. El análisis no permite saber cuánto cambia el daño en la salud, porque no considera edad, pobreza, enfermedades ni medidas de adaptación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la exposición de la población a temperaturas extremas en el Perú con datos diarios de temperatura y datos de población de 2000 a 2025.",
+    "quote": "Grid-level values were combined with Global Human Settlement Layer population grids to estimate population-weighted averages, person-days of exposure, and the proportion of the national and region-specific population exposed to threshold exceedances."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cuánto del cambio de temperatura en el Perú se debe a las variaciones entre años y cuánto a las tendencias de largo plazo.",
+      "quote": "Fifth, the 2023–2024 El Niño event substantially influ-enced the most recent years of the study, and the contribution of interannual variability versus long-term trends should be disentangled in future work, ideally using detection-and-attribution approaches."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,9 +43,34 @@
       ],
       "place": "región San Martín",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Es una revisión narrativa, sin búsqueda preregistrada ni evaluación formal de la calidad de los estudios. La diversidad de lugares y manejos impide generalizar las cifras a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones de 2020 a 2025 sobre sistemas ganaderos con eucalipto, con atención a su aplicación en Perú.",
+    "quote": "Para ello, se realizó una revisión narrativa (no sistemática) de la literatura científica publicada entre 2020 y 2025, mediante búsquedas en Scopus, Web of Science, SciELO y Google Scholar, en español, inglés y portugués, y se organizaron temáticamente 15 artículos científicos, informes técnicos y estudios de caso."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar sistemas ganaderos con eucalipto y especies nativas, y evitar los cultivos de una sola especie.",
+      "quote": "En consecuencia, se recomienda priorizar sistemas mixtos que integren especies nativas y evitar esquemas de monocultivo (de Macêdo Carvalho et al., 2024)."
+    },
+    {
+      "text": "Evitar reemplazar bosques nativos con plantaciones de eucalipto al ampliar estos sistemas.",
+      "quote": "Respecto al carbono, Orefice et al. (2025) sostienen que las tasas de acumulación en la biomasa aérea y en las raíces superan a las de los sistemas pastoriles convencionales, en particular en regiones con elevada productividad forestal; sin embargo, ese mismo estudio advierte que el beneficio climático neto puede revertirse si el establecimiento de plantaciones de eucalipto implica la sustitución de bosque nativo, escenario que debe evitarse explícitamente en cualquier propuesta de escalamiento."
+    },
+    {
+      "text": "Regular el acceso del ganado a las hojas y la corteza del eucalipto.",
+      "quote": "Cabe precisar que algunas especies de eucalipto contienen compuestos secundarios con potencial toxicidad si se ingieren en grandes cantidades, por lo que el acceso del ganado al ramoneo directo de hojas y corteza debe ser regulado."
+    },
+    {
+      "text": "Evaluar durante varios años los efectos sobre el agua de estos sistemas en distintas regiones del Perú.",
+      "quote": "En particular, se recomienda que los estudios futuros: (a) reporten de manera estandarizada las condiciones edafoclimáticas, la densidad de plantación y el manejo del sistema, de modo que los resultados sean comparables entre sí; (b) incorporen diseños con grupos de comparación explícitos y análisis costo-beneficio con contrafactuales; y (c) establezcan líneas de monitoreo hídrico de mediano plazo en sistemas silvopastoriles con eucalipto en distintas regiones del Perú, dada la heterogeneidad de resultados hídricos identificada en esta revisión."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

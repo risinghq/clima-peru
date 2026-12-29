@@ -50,9 +50,32 @@
       ],
       "place": "subastas RER del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El caso de Enel infiere una estrategia posible; no demuestra que la empresa haya usado exactamente ese método. Las cifras de retrasos describen el estado de los proyectos, pero no prueban por qué se demoraron.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron las estrategias de postores de proyectos eólicos en la cuarta subasta de energías renovables del Perú y las garantías exigidas.",
+    "quote": "Específicamente, sobre la base de las opciones reales y considerando las garantías requeridas, se trata de inferir la estrategia utilizada por una de las empresas postoras."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar la participación en la segunda ronda de las subastas de energías renovables del Perú.",
+      "quote": "Los postores siempre deben tener en cuenta la posibilidad de par-ticipar en la segunda ronda de la subasta, pues el premio ya está «pagado»."
+    },
+    {
+      "text": "Determinar un porcentaje mínimo de adjudicación para cada proyecto presentado en las subastas.",
+      "quote": "Por cada configuración presentada se debe determinar un porcentaje mínimo de adjudicación."
+    },
+    {
+      "text": "Considerar la posibilidad de ampliar los proyectos presentados en las subastas, sobre todo los eólicos.",
+      "quote": "Considerarla opción de ampliación implícita en los proyectos, sobre todo en los eólicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

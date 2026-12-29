@@ -47,7 +47,8 @@
       ],
       "place": "Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Piura, los bloques de bagazo podrían retrasar el paso del calor casi un día si tienen 36 centímetros de espesor.",
@@ -70,7 +71,11 @@
       ],
       "place": "Piura",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     },
     {
       "message": "En Piura, un material hecho con bagazo de caña muestra propiedades adecuadas para usos que no sostienen la estructura de un edificio.",
@@ -90,9 +95,30 @@
       ],
       "place": "Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo es una revisión narrativa y usa estimaciones de producción y emisiones. No demuestra con pruebas en obra cuánto reduciría las emisiones ni confirma su seguridad para construcciones a gran escala.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron literatura científica sobre materiales de construcción y examinaron datos de producción de bagazo de empresas azucareras de Piura.",
+    "quote": "Se examinaron datos de producción de bagazo en empresas azucareras de Piura y se evaluaron las implicaciones para la economía circular regional."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar normas y certificaciones que respalden la seguridad y el buen funcionamiento del material de bagazo en la construcción.",
+      "quote": "Normativas y certificaciones: Es importante desarrollar normativa técnica y certificaciones que respalden la seguridad y la eficiencia del sugarcrete dentro del sector de la construcción."
+    },
+    {
+      "text": "Ofrecer incentivos fiscales y créditos para usar el material de bagazo en proyectos urbanos y viviendas sociales.",
+      "quote": "Incentivos gubernamentales: Las administraciones públicas que laburan en la construcción pueden ofrecer incentivos fiscales y créditos para alentar la utilización del sugarcrete en la construcción de proyectos urbanos y de vivienda social."
+    },
+    {
+      "text": "Incluir materiales sostenibles en los programas de universidades y centros de capacitación y organizar talleres para aprender a usarlos.",
+      "quote": "Capacitación y educación: Universidades y escuelas de capacitación deben incluir materiales sustentables en sus programas de estudio y planificar talleres de aplicación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -40,7 +40,8 @@
       ],
       "place": "subcuenca del río Mollebamba",
       "period": "2000–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Mollebamba, el caudal anual podría caer 21 % hacia 2041-2050 en el escenario analizado; también bajaría en la temporada seca.",
@@ -64,7 +65,8 @@
       ],
       "place": "subcuenca del río Mollebamba",
       "period": "hacia 2041–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la subcuenca del río Mollebamba hay déficit de agua de mayo a octubre, cuando la lluvia no cubre lo que se evapora y usan las plantas.",
@@ -85,9 +87,34 @@
       ],
       "place": "subcuenca del río Mollebamba",
       "period": "1970–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores consideran que este estudio es una primera aproximación y que las características locales podrían diferir del clima regional. Las proyecciones dependen de los modelos y escenarios usados, por lo que recomiendan mantener el monitoreo local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Proyectaron la disponibilidad futura de agua en la subcuenca del río Mollebamba con datos de modelos del clima para 2021 a 2050.",
+    "quote": "Por otro lado, utilizando información de modelos climáticos globales se han realizado proyecciones de la disponibilidad hídrica futura del río Mollebamba hacia el 2030 y 2050."
+  },
+  "recommendations": [
+    {
+      "text": "Reactivar la estación de medición del agua en el puente Mollebamba.",
+      "quote": "En Puente Mollebamba, se debe reactivar la estación hidrométrica que fue instalada por Southern Perú."
+    },
+    {
+      "text": "Instalar una estación para medir el nivel del agua en la microcuenca Seguiña.",
+      "quote": "Se recomienda instalar una estación hidrométrica en la microcuenca Seguiña, para monitorear la evolución de los niveles de agua por efecto del aporte glaciar."
+    },
+    {
+      "text": "Instalar una estación para vigilar el clima en el pueblo de Mollebamba.",
+      "quote": "Se recomienda instalar una estación climatológica en Mollebamba pueblo, para el monitoreo del clima en niveles bajos de la subcuenca."
+    },
+    {
+      "text": "Evaluar la contaminación del río Mollebamba por la actividad minera y medir sustancias presentes en el agua.",
+      "quote": "Evaluar el grado de contaminación de las aguas del río Mollebamba, por efectos de la actividad minera en la zona, para lo cual se debería evaluar la variación de sulfatos, mercurio, cadmio, níquel, arsénico y otros metales pesados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

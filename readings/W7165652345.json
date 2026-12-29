@@ -51,9 +51,24 @@
       ],
       "place": "Taraco y Juliaca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no precisa cuánto disminuiría el rendimiento ni para qué años se hicieron las proyecciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon rendimientos futuros de tres variedades de quinua en Taraco y Juliaca con un modelo ajustado y validado localmente, bajo dos escenarios de emisiones.",
+    "quote": "Con base en la calibración y validación local del modelo AquaCrop para las variedades blanca de Juli, Pasankalla y Salcedo INIA, se proyectaron cambios de rendimiento en Taraco y Juliaca bajo los escenarios RCP 4.5 y RCP 8.5."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar políticas de riego tecnificado, gestión del riesgo agrícola y monitoreo para la quinua en el Altiplano peruano.",
+      "quote": "Los resultados proyectan mayores reducciones en secano y bajo escenarios de mayor emisión, mientras que blanca de Juli muestra mejor desempeño relativo, lo que respalda la necesidad de políticas focalizadas en riego tecnificado, gestión del riesgo agroclimático y sistemas de monitoreo para fortalecer la adaptación de la quinua en el Altiplano peruano."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

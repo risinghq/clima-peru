@@ -67,7 +67,8 @@
       ],
       "place": "de Paita a Chimbote, frente a Trujillo",
       "period": "marzo de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los vientos débiles favorecieron que el mar de la costa norte del Perú siguiera caliente durante marzo de 2017.",
@@ -95,9 +96,22 @@
       ],
       "place": "costa norte del Perú",
       "period": "diciembre 2016–marzo 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre principalmente diciembre de 2016 a abril de 2017 y se basa sobre todo en información satelital. Sus autores indican que haría falta un monitoreo directo y más frecuente para detectar temprano eventos similares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos satelitales de temperatura y vientos del mar peruano de diciembre a abril en 1982-1983, 1997-1998 y 2016-2017.",
+    "quote": "Se presenta un estudio del evento “El Niño Costero 2017” a través del análisis de información satelital de la Temperatura Superficial de Mar (TSM), su anomalía (ATSM) y vientos superficiales del mar peruano desde diciembre 2016 hasta abril 2017 y de los eventos El Niño extraordinario de 1982-1983 y 1997-1998."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar con mayor frecuencia las condiciones del mar directamente en la costa norte para detectar temprano eventos similares.",
+      "quote": "The analysis of the main satellite parameters, that were monitored from December to April, shows the magnitude of El Niño 2017 and its impact on the northern coastal region; although more frequent in situ monitoring is required to allow early detection of such event."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

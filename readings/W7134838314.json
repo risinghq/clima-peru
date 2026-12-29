@@ -85,7 +85,10 @@
       ],
       "place": "Parque Nacional del Manu",
       "period": "hacia 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Manu, el sistema diseñado podría recoger unos 70 675 litros de lluvia al año para usos que no requieren agua potable.",
@@ -107,9 +110,32 @@
       ],
       "place": "anfiteatro del centro propuesto",
       "period": "hacia 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados son estimaciones de un diseño no construido y pueden cambiar cuando el centro opere. El estudio analiza un solo sitio y no permite trasladar directamente sus cifras a otros parques.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos climáticos y ecológicos disponibles y calcularon el uso de energía y la captación de lluvia para comparar diseños en Manu.",
+    "quote": "Consequently, the research follows a descriptive, correlational case-study approach that combines document review and analysis of secondary climatic and ecological data with simple environmental models (energy demand and photovoltaic production, rainwater harvesting, and CO2 sequestra-tion) to compare alternative design options and answer the research questions."
+  },
+  "recommendations": [
+    {
+      "text": "Fomentar la reforestación del área afectada en Manu.",
+      "quote": "In addition, as previously mentioned, it is essential to encourage reforestation of the impacted area, where protection and education areas merge to create a safe space."
+    },
+    {
+      "text": "Usar bambú en construcciones de zonas cálidas y húmedas.",
+      "quote": "The use of bamboo is recommended in hot and humid areas; it absorbs the sun’s rays and prevents heat diffusion; in addition, it facilitates proper ventilation due to its light structure characteristics, which guarantee that the internal temperature remains stable and pleasant."
+    },
+    {
+      "text": "Investigar con cálculos detallados y seguimiento el calor y el uso de energía y agua del centro de Manu después de su construcción.",
+      "quote": "Future research should therefore include detailed dynamic simulations and post-occupancy monitoring of thermal comfort, energy and water performance; integrate full life-cycle assessment and cost–benefit analysis; and explore the adaptation of this eco-architectural model to other tropical national parks in Peru and Latin America through participatory design processes with park authorities and local communities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

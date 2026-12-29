@@ -68,7 +68,8 @@
       ],
       "place": "mar peruano",
       "period": "1994–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a la costa peruana, los chorros de viento son más bajos y algo menos fuertes en verano que en invierno.",
@@ -89,9 +90,22 @@
       ],
       "place": "mar peruano",
       "period": "1994–2003",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio describe los chorros de viento, pero no mide sus efectos concretos sobre la pesca, la agricultura o la población. Tampoco permite saber cómo cambiarán con el calentamiento global; los autores dejan ese análisis para futuras investigaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron simulaciones del viento y la temperatura frente a la costa peruana entre 1994 y 2003 para identificar chorros de viento.",
+    "quote": "Este estudio presenta las características (frecuencia de ocurrencia, altura, intensidad y dirección) de los jets costeros frente a la costa peruana, usando datos de simulación atmosférica a alta resolución (7 km) con el modelo regional WRF, para el periodo 1994-2003, siguiendo un conjunto de criterios basado en el análisis de perfiles verticales del viento y de temperatura."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afecta el calentamiento global a los chorros de viento frente a la costa peruana.",
+      "quote": "Además, dado que los jets costeros son parte del clima costero regional, es importante realizar un estudio del impacto del calentamiento global sobre los jets frente a la costa peruana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

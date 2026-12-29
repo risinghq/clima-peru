@@ -56,7 +56,8 @@
       ],
       "place": "bahía del Callao",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con viento del norte, descargas simuladas en el Callao llegaron hasta la bahía de Miraflores.",
@@ -78,9 +79,22 @@
       ],
       "place": "bahías del Callao y Miraflores",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las descargas y los escenarios de viento fueron hipotéticos. Las simulaciones no demuestran que esos efluentes hayan seguido realmente las rutas calculadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon la circulación marina y el recorrido de descargas en la bahía del Callao con datos de vientos, mareas, ríos y profundidad marina.",
+    "quote": "Se usó una batimetría híbrida calculada a partir de las bases de datos de ETOPO2, GEBCO, DHN e IMARPE; vientos de MWF-Quikscat, mareas de TPXO6.2, condiciones iniciales de WOA, condiciones de frontera de COADS, e información de ríos, calidad acuática y efluentes domésticos."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar nuevas descargas e implementar sistemas adecuados de tratamiento y disposición de aguas residuales en la bahía del Callao.",
+      "quote": "Durante el periodo de este estudio, la concentración observada de contaminantes en la bahía del Callao superó los estándares de calidad ambiental de la Ley de Aguas, por lo que se debe evitar introducir más efluentes, y más bien implementar sistemas adecuados de tratamiento y disposición de efluentes (i.e. planta de tratamiento y emisario submarino)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

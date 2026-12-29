@@ -44,7 +44,8 @@
       ],
       "place": "Comunidad Campesina de Llañucancha",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Llañucancha, las chacras con manejo agroecológico avanzado cultivaron más productos, en promedio, que las de manejo básico.",
@@ -67,7 +68,8 @@
       ],
       "place": "Comunidad Campesina de Llañucancha",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca Mariño, las chacras agroecológicas almacenaron entre 35 y 130 toneladas de carbono por hectárea en el suelo.",
@@ -90,9 +92,16 @@
       ],
       "place": "cuenca Mariño",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio se realizó en una sola comunidad y con pocas familias, por lo que sus resultados no representan a todo Apurímac. La comparación entre manejos no demuestra por sí sola que las prácticas hayan causado las diferencias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

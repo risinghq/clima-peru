@@ -78,7 +78,8 @@
       ],
       "place": "regiones altoandinas del Perú",
       "period": "2019–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes altos del Perú, la vegetación estuvo más seca de lo habitual entre abril y noviembre de 2020.",
@@ -96,9 +97,22 @@
       ],
       "place": "regiones altoandinas del Perú",
       "period": "abril–noviembre de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se concentró en las condiciones de 2020 y no permite afirmar que la lluvia irregular haya causado por sí sola el aumento de la vegetación. Tampoco demuestra que una política de quemas controladas reduzca efectivamente los daños.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes de vegetación y datos de lluvia recogidos en tierra y por satélite para examinar las condiciones favorables a incendios en 2020.",
+    "quote": "MODIS images were collected to estimate the development of vegetation."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar una política de quemas controladas para reducir los impactos de los incendios.",
+      "quote": "A controlled burn policy could offer a more useful way to reduce the impacts of wildfire."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

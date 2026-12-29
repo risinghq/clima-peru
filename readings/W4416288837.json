@@ -74,7 +74,8 @@
       ],
       "place": "comunidades ganaderas del distrito de Socos",
       "period": "febrero y agosto de 2021",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Socos, la leche de centros de distribución superó el límite peruano de bacterias en la estación seca.",
@@ -97,9 +98,22 @@
       ],
       "place": "centros de distribución de leche de Socos",
       "period": "febrero y agosto de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo compara solo febrero y agosto de 2021 en Socos, por lo que no permite saber si el patrón se repite cada año ni en todo Ayacucho. Tampoco separa completamente el efecto del clima del manejo y la higiene.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon bacterias y características de la leche con muestras de Socos, Ayacucho, tomadas en febrero y agosto de 2021.",
+    "quote": "Initially, 30 RBM samples were collected in the RS (February 2021) and 30 RBM samples in the DS (August 2021) from farms located in the towns of Tambocucho, Toqyasqa, and Manzanayocc, in the district of Socos, Ayacucho, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar durante varios años la calidad y seguridad de la leche en otras comunidades altoandinas.",
+      "quote": "It is recommended that future studies use a multi-year (longitudinal) design and include other high-Andean communities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

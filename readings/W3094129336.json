@@ -85,9 +85,19 @@
       ],
       "place": "Parque Nacional Huascarán",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio plantea una posible pérdida de carbono, pero todavía no la cuantifica. Los autores aún analizan la composición de los microbios y su capacidad para estabilizar o liberar carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estudiaron el carbono de los suelos de bosques de queñua en tres valles del Parque Nacional Huascarán y su descomposición ante aumentos de temperatura y adiciones de carbono y nutrientes.",
+    "quote": "As managing SOC is important for global warming mitigation, we study the soil C stocks in Polylepis forests of three valleys in the HNP along a temperature gradient relative to elevation (3300 to 4500 m asl), and their vulnerability to decomposition with increasing temperatures and combined labile C and nutrient (N+P) additions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

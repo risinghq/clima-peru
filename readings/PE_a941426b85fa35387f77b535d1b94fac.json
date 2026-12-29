@@ -54,9 +54,22 @@
       ],
       "place": "cordillera Blanca",
       "period": "1962–2006",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El volumen no se midió directamente: se estimó con una relación empírica. La proyección de 340 metros corresponde al nevado Artesonraju y a un escenario desfavorable, no a toda la cordillera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon fotografías aéreas de 1962 y 1970 con imágenes satelitales de 2004 a 2006 para calcular la superficie de los glaciares de la cordillera Blanca.",
+    "quote": "Usando el inventario de glaciares del Perú publicado por Hidrandina (1989), basado en fotografías aéreas para los años 1962 y 1970, y utilizando imágenes Aster para el lapso 2004-2006, se ha calculado que entre los periodos 1962-1970 y 2004-2006, la superficie glaciar para toda la cordillera Blanca ha pasado de 728 +/– 25 km2 a 498 +/– 23 km2 , y que su volumen calculado por una relación empírica ha disminuido de 50 +/– 1,2 km3 a 31,2+/– 0,75 km3 ."
+  },
+  "recommendations": [
+    {
+      "text": "Extender la evaluación de los glaciares de la cordillera Blanca a las 19 cordilleras nevadas del Perú.",
+      "quote": "A mediano plazo, habría que extender este estudio hecho para la cordillera Blanca a todo el Perú (19 cordilleras nevadas)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

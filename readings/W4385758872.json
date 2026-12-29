@@ -46,7 +46,8 @@
       ],
       "place": "Parque Nacional Tingo María",
       "period": "2017–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la zona de amortiguamiento del Parque Nacional Tingo María, la superficie cubierta por bosque disminuyó entre 2017 y 2023.",
@@ -69,7 +70,8 @@
       ],
       "place": "Zona de amortiguamiento del Parque Nacional Tingo María",
       "period": "2017–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tingo María, el bosque del parque está menos dividido en partes separadas que el de su zona de amortiguamiento.",
@@ -89,9 +91,22 @@
       ],
       "place": "Parque Nacional Tingo María y su zona de amortiguamiento",
       "period": "2017–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis compara solo cuatro años y una imagen por año, por lo que no describe los cambios ocurridos entre esas fechas. Los autores señalan que aún falta relacionar la deforestación con infraestructura, factores naturales y condiciones sociales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite de 2017, 2019, 2021 y 2023 para clasificar la cobertura del Parque Nacional Tingo María y su zona de amortiguamiento.",
+    "quote": "As a result, coverage maps were obtained for the study area corresponding to the years 2017, 2019, 2021 and 2023, achieving considerable thematic accuracy."
+  },
+  "recommendations": [
+    {
+      "text": "Relacionar la distribución del bosque con el transporte y las condiciones naturales y sociales para identificar las causas de la deforestación en la zona.",
+      "quote": "A futuro, es recomendable anali-zar las métricas del paisaje asociándolas a las variables de infraestructura de transporte, variables físico-naturales y variables socioeconómicos a fin de establecer los motores de deforestación en la zona de estudio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

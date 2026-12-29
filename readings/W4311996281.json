@@ -67,7 +67,8 @@
       ],
       "place": "Nuevo Progreso",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, hombres Shawi cuentan que desde 2014 las inundaciones llegan cada dos años y dañan cultivos y gallinas.",
@@ -89,7 +90,8 @@
       ],
       "place": "Nuevo Progreso",
       "period": "desde 2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, hombres Shawi dependen cada vez más de la agricultura, una actividad vulnerable al cambio climático.",
@@ -111,9 +113,34 @@
       ],
       "place": "Nuevo Progreso",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo recoge principalmente las voces de hombres Shawi de una comunidad y no permite generalizar a todas las comunidades amazónicas ni a mujeres y jóvenes. Sus resultados son sobre todo descriptivos y se basan en percepciones, no en mediciones directas de los cambios climáticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 23 hombres Shawi, observaron actividades y realizaron una conversación grupal en Nuevo Progreso, en la Amazonía peruana, en 2019.",
+    "quote": "We undertook 23 semi-structured, in-depth interviews with Shawi men, 5 participant-observation activities, and a male-only focus group."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la agricultura en las iniciativas de adaptación de las comunidades indígenas de la Amazonía.",
+      "quote": "Second, adaptation initiatives should prioritise agriculture, as Shawi men are actively transitioning towards livelihood dependence on agriculture."
+    },
+    {
+      "text": "Revisar cómo el gobierno peruano presta servicios a las comunidades indígenas de la Amazonía y su relación con la deforestación.",
+      "quote": "First, there is a need to re-evaluate the way the Peruvian government is approaching service delivery in Indigenous Amazonian communities, particularly the extent to which it may be increasing deforestation and contradicting efforts to mitigate climate change by indirectly promoting population growth."
+    },
+    {
+      "text": "Atender los efectos en la salud mental de los cambios en la alimentación y la pérdida de biodiversidad entre los pueblos indígenas.",
+      "quote": "Finally, the mental-health implications of current food-system changes and biodiversity loss in Indigenous peoples require urgent attention."
+    },
+    {
+      "text": "Investigar cómo la educación pública responde a las expectativas indígenas sobre la falta de alimentos y el cambio climático.",
+      "quote": "First, given the emphasis placed on education by Shawi men as a key component of their envisioned future, further research could evaluate how public schooling is responding to Indigenous peoples’ expectations vis a vis food insecurity and climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

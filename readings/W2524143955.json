@@ -41,7 +41,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "2020–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La caña de azúcar podría rendir al menos 15% más hacia 2080-2099 en la costa norte del Perú, si las emisiones siguen ese escenario.",
@@ -61,9 +62,17 @@
       ],
       "place": "costa norte del Perú",
       "period": "2080–2099",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen del escenario de emisiones A1B y de los modelos usados. No permiten asegurar cuánto producirá cada campo ni considerar otros factores del cultivo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos las temperaturas futuras y su efecto en la producción de caña de azúcar en la costa norte del Perú para 2020-2039 y 2080-2099.",
+    "quote": "Se utilizaron dos modelos: el modelo modelo climático GCM-MRI 20 – 3.1s para estimar el comportamiento de la temperatura, máxima y mínima, en el futuro cercano (2020-2039) y lejano (2080-2099), y el modelo dinámico de crecimiento de cultivos AquaCrop – FAO para estimar la respuesta de la producción y rendimiento de la caña de azúcar en la costa norte del Perú a las variaciones de temperatura."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

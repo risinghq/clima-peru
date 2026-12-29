@@ -83,7 +83,8 @@
       ],
       "place": "zona altoandina de Amazonas",
       "period": "2015–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la zona altoandina de Amazonas, la temperatura tendió a subir en la mayoría de meses, sobre todo entre enero y marzo, durante 2015–2024.",
@@ -102,9 +103,17 @@
       ],
       "place": "zona altoandina de Amazonas",
       "period": "2015–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos provienen de solo tres estaciones y cubren 2015–2024. Por eso no permiten afirmar que estos cambios ocurren en todo Amazonas ni proyectar su evolución futura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura, lluvias y radiación solar de tres estaciones de la zona altoandina de Amazonas entre 2015 y 2024 para detectar cambios y medir su magnitud.",
+    "quote": "Climate data were collected from three meteorological stations (Congón, Luya Viejo, and Kuélap) and analyzed using spatial interpolation techniques (Kriging) and Mann-Kendall statistical tests to detect temporal trends, complemented with the Sen estimator to measure change magnitude."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

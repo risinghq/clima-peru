@@ -49,7 +49,8 @@
       ],
       "place": "sierra Norte, Centro y Sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cajamarca, 1979-1980 cerró una racha de tres años secos y registró solo 304 milímetros de lluvia anual.",
@@ -73,7 +74,8 @@
       ],
       "place": "estación Cajamarca (SIN)",
       "period": "1979-1980",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cusco, septiembre y octubre de 1979 fueron secos, pero noviembre y diciembre dejaron un inicio de lluvias muy húmedo.",
@@ -93,9 +95,34 @@
       ],
       "place": "estación Cusco",
       "period": "1979",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis solo cubre las lluvias de septiembre a diciembre y no permite inferir por sí solo cómo será todo el año hidrológico. Las tendencias para 1980 son cualitativas; además, la serie de Cajamarca (MAP) no fue homogenizada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros mensuales de lluvia de diez estaciones de la sierra norte, centro y sur durante más de treinta años, en particular de septiembre a diciembre.",
+    "quote": "El presente informe contiene los resultados del análisis del comportamiento pluviométrico durante un período mayor de treinta años de información de los meses de setiembre a diciembre, correspondientes a estaciones seleccionadas de la Sierra Norte, Centro y Sur del territorio nacional."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar el análisis de lluvias de septiembre a diciembre con más estaciones de la sierra para delimitar mejor las zonas de lluvia.",
+      "quote": "- Complementar, con mayor densidad de estaciones meteorológicas ol análisis efectuado acerca del comportamiento bluviomótrico mensual en los meses de Setiembre a Diciembre, para delimitar con mejor precisión la extensión pluviométrica ca racterística de la Sierra Norte, Centro y Sur."
+    },
+    {
+      "text": "Analizar los registros mensuales de lluvia de enero a marzo.",
+      "quote": "- Analizar el comportamiento pluviométrico en los meses de - Enero a Marzo, correspondientes a series de totales mensuales de precipitación."
+    },
+    {
+      "text": "Continuar el análisis de la probabilidad de lluvias de enero a marzo con más estaciones de la sierra peruana.",
+      "quote": "- Continuar con el análisis de probabilidad, en series pluvio métricas correspondientes a los meses de Enero a Marzo, con mayor número de estaciones de la Sierra Peruana."
+    },
+    {
+      "text": "Analizar la atmósfera sobre Sudamérica en los dos últimos años de la década de 1970 y en 1980 para buscar causas de las lluvias fuera de lo normal en la sierra.",
+      "quote": "- Efectuar un análisis sinóptico del comportamiento físico de la atmósfera sobre Sud América, durante los dos ultimos Mos de la dícada del 70, incluyendo el año 1980; con la finalidad de encontrar las posibles causas de las anomalías en el régimen normal de precipitaciones mensuales en la Sierra Pe ruana ."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

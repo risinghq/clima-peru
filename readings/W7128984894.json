@@ -35,9 +35,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuánto cambiaron los préstamos ni qué regiones o instituciones fueron más afectadas. Tampoco permite afirmar que este comportamiento evitó pérdidas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos detallados de préstamos en Perú con cambios en los pronósticos de El Niño y con los desastres ocurridos.",
+    "quote": "The first chapter, “Financial Institutions and Climate Shocks: Pre-emptive vs. Reactive Lending Adjustments in the Case of El Niño”, uses granular, loan-level data from Peru to demonstrate that financial institutions engage in forward-looking climate risk management."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

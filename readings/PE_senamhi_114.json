@@ -46,7 +46,8 @@
       ],
       "place": "subcuenca Corinto",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 1990 y 1992, sequías de moderadas a severas afectaron Pampas y Santiago de Tucuma.",
@@ -66,7 +67,8 @@
       ],
       "place": "distritos de Pampas y Santiago de Tucuma",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Inico y Cuchicancha tuvieron la mayor pérdida de suelo por lluvias entre las subcuencas estudiadas en Huancavelica.",
@@ -89,7 +91,8 @@
       ],
       "place": "subcuencas Inico y Cuchicancha",
       "period": "1981–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La subcuenca Upamayo tiene zonas propensas a inundaciones permanentes, según el mapa elaborado para Pampas y Santiago de Tucuma.",
@@ -109,9 +112,34 @@
       ],
       "place": "subcuenca Upamayo",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los caudales fueron estimados y el propio estudio recomienda contrastarlos con mediciones directas en épocas de aguas altas y bajas. La erosión se calculó con una base nacional, por lo que no reemplaza una evaluación detallada de cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los caudales de siete subcuencas con datos de otra cuenca y registros de lluvia entre 1981 y 2015.",
+    "quote": "El periodo analizado para la caracterización de la oferta hídrica superficial corresponde a 1981 y 2015 (35 años), el análisis de esta variable se ha realizado a nivel de subcuencas, basado en la metodología de transposición hidrométrica de parámetros del modelo GR2m; y la información hidrológica de la Subcuenca del rio Virgen en la cuenca del Mantaro con punto de control en la estación Yulapuquio, para la desagregación mensual."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar proyectos de siembra y cosecha de agua en las zonas de mayor producción de agua que corre por la superficie.",
+      "quote": "La oferta hídrica en el periodo de estiaje es muy limitada por tanto se debe implementar proyectos de siembra y cosecha de agua teniendo en cuenta las zonas de mayor producción de escorrentía mostradas en los mapas que forman parte de este estudio."
+    },
+    {
+      "text": "Implementar proyectos de conservación de suelos en Pampas y Santiago de Tucuma.",
+      "quote": "Los altos niveles de erosión hídrica encontrados, amerita la implementación de proyectos de conservación de suelos para mitigar este proceso de degradación identificada en los distritos."
+    },
+    {
+      "text": "Contrastar los caudales calculados con mediciones de agua alta y baja.",
+      "quote": "La información de caudales generados debe ser contrastada con datos de aforos obtenidos en aguas altas y bajas."
+    },
+    {
+      "text": "Estudiar la demanda de agua para incorporarla en proyectos de aprovechamiento hídrico.",
+      "quote": "El estudio hidrológico realizado cubre la necesidad de información de la oferta hídrica superficial, siendo necesario complementar dicha información con estudios de demanda para incorporarlos en proyectos de aprovechamiento hídrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

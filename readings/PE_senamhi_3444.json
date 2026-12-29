@@ -39,7 +39,8 @@
       ],
       "place": "Valle de Cajamarca",
       "period": "1981–1983",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cajamarca, la quinua produjo casi la mitad en la segunda campaña frente a la primera, en un año que los autores vinculan al fenómeno de El Niño.",
@@ -63,9 +64,22 @@
       ],
       "place": "Valle de Cajamarca",
       "period": "1981–1983",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de una sola variedad y un campo experimental de Cajamarca durante dos campañas; los autores indican que son válidos para esa zona o lugares con clima parecido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cinco fechas de siembra de quinua y registraron su desarrollo y el clima en un campo experimental de Cajamarca durante dos campañas agrícolas.",
+    "quote": "Este artículo trata de la incidencia del clima en el desarrollo y rendimiento de la quinua, así como experimentar cinco épocas de siembra de octubre a diciembre, cada 15 días, en el lapso de dos campañas agrícolas; se llevaron a cabo observaciones fenológicas, determinándose las siguientes fases: siembre, germinación, floración, maduración y cosecha, expresándolas en días y unidades meteorológicas."
+  },
+  "recommendations": [
+    {
+      "text": "Repetir los ensayos en otras zonas o estaciones para obtener información sobre el cultivo de quinua.",
+      "quote": "Se recomienda realizar estos ensayos en otras zonas oO estaciones para ohtener información de este cultivo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

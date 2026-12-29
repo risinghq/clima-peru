@@ -62,7 +62,8 @@
       ],
       "place": "aguas frente al Perú",
       "period": "1950–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño, las aguas con la temperatura preferida del calamar gigante se desplazaron hacia el sur frente al Perú.",
@@ -81,9 +82,17 @@
       ],
       "place": "aguas del sur frente al Perú",
       "period": "1950–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio calcula hábitat adecuado a partir de temperatura y nivel del mar; no mide directamente cuántos calamares hubo ni cuánto se pescó. Tampoco prueba que los cambios del hábitat causen por sí solos cambios en las capturas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el hábitat adecuado para el calamar gigante entre 1950 y 2015 con datos de temperatura de la superficie y nivel del mar.",
+    "quote": "The relationship between habitat pattern of D. gigas and El Niño–Southern Oscillation (ENSO, divided into the El Niño, ENSO‐neutral, and La Niña events) was assessed from 1950 to 2015, using a habitat suitability index (HSI) modelling approach including two crucial environmental variables: sea surface temperature (SST) and sea surface height anomaly (SSHA)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

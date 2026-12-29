@@ -48,7 +48,10 @@
       ],
       "place": "un hospital público del Callao",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En un hospital del Callao, usar desflurano en 2016 habría tenido un impacto climático equivalente a 551,24 toneladas de dióxido de carbono.",
@@ -71,9 +74,28 @@
       ],
       "place": "un hospital público del Callao",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio representa solo a un hospital y no puede generalizarse a otros hospitales públicos. Además, las reducciones con circuitos cerrados y flujos bajos se basan en estudios previos y una estimación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el impacto climático de los gases anestésicos con datos de frascos usados en 2015 y 2016 en un hospital público del Callao.",
+    "quote": "La huella de carbono fue estimada con base en la cantidad de botellas del agente utilizado, volumen de cada botella, densidad del agente, y potencial de calentamiento global."
+  },
+  "recommendations": [
+    {
+      "text": "Informar al personal de salud sobre el efecto de los gases anestésicos en el calentamiento y sus consecuencias.",
+      "quote": "También es importante que el personal de salud conozca el efecto invernadero de los gases anestésicos y sus implicaciones."
+    },
+    {
+      "text": "Investigar más el impacto ambiental de los establecimientos de salud para desarrollar nuevas estrategias.",
+      "quote": "Es necesario aumentar el número de investigaciones sobre el impacto ambiental de los establecimientos de salud para desarrollar nuevas estrategias que garanticen la sostenibilidad medioambiental y económica, las cuales deberán incluir investigadores de la salud, la energía, el medio ambiente, y disciplinas económicas (15)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

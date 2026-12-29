@@ -44,7 +44,10 @@
       ],
       "place": "Lima",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, cambiar las fuentes de energía podría elevar hasta 75% el impacto climático de las opciones de tratamiento de aguas evaluadas.",
@@ -67,9 +70,19 @@
       ],
       "place": "Lima",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara trenes diseñados y simulados para una planta de 150 000 habitantes, no el desempeño real de las plantas de Lima. Sus resultados dependen de las cargas de contaminantes y de las matrices energéticas consideradas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres formas de retirar fósforo de las aguas residuales de una planta grande de Lima, considerando la energía, los productos químicos y la calidad del agua tratada.",
+    "quote": "Con los resultados obtenidos en el software de diseño, se construyeron los Inventarios de Ciclo de Vida (energía, químicos, calidad del efluente), para estimar impactos en calentamiento global y eutrofización, usando los factores de caracterización del método IPCC 2013 para calentamiento global y del método CML-IA baseline para eutrofización, ambos implementados en el software SimaPro."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

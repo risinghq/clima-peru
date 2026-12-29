@@ -68,7 +68,10 @@
       ],
       "place": "Altiplano de Puno, cerca del lago Titicaca",
       "period": "1990–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En octubre, la quinua tiene mejores condiciones de siembra en gran parte del Altiplano de Puno.",
@@ -89,9 +92,32 @@
       ],
       "place": "Altiplano de Puno",
       "period": "1990–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio simula el riesgo hídrico, pero no calcula directamente cuánto bajará el rendimiento ni incorpora proyecciones climáticas futuras. Sus resultados corresponden a Puno y a quinua cultivada bajo secano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de 38 estaciones meteorológicas de Puno entre 1990 y 2023 para elaborar mapas del riesgo por falta de agua para la quinua.",
+    "quote": "Se analizaron datos de 38 estaciones del SENAMHI en Puno (1990-2023)."
+  },
+  "recommendations": [
+    {
+      "text": "Manejar el agua en las zonas aptas para sembrar quinua cercanas al lago Titicaca.",
+      "quote": "Setiembre presenta la mayor exposición al riesgo climático (50% y 80%), limitando las áreas aptas a zonas cercanas al lago Titicaca, donde se reco-mienda implementar manejo hídrico."
+    },
+    {
+      "text": "Sembrar en Puno variedades de quinua de ciclo corto que maduren entre marzo y abril.",
+      "quote": "Noviembre es el mes más seguro, con predominio de riesgo bajo in-cluso en escenarios adversos, Se recomienda la siembra de variedades de quinua de ciclo corto que alcancen la maduración entre marzo y abril, coincidiendo con la fase final del periodo lluvioso y reduciendo la exposición a heladas tempranas."
+    },
+    {
+      "text": "Combinar proyecciones del clima a mediano y largo plazo con cálculos de rendimiento de la quinua.",
+      "quote": "Se reco-mienda como línea futura integrar proyecciones cli-máticas de mediano y largo plazo con modelos de rendimiento, a fin de mejorar la precisión de la zonificación y anticipar impactos bajo escenarios de cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

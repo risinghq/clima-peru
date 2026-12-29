@@ -62,9 +62,19 @@
       ],
       "place": "concesión de conservación Gallocunca, Tambopata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo solo considera el carbono de la vegetación sobre el suelo, no el de raíces, suelo o madera muerta. Es una estimación basada en 12 parcelas y no permite conocer cuánto carbono se perdería realmente sin medir un cambio de uso del bosque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inventariaron la vegetación sobre el suelo en 12 parcelas de un bosque con paca de Gallocunca, en Tambopata.",
+    "quote": "An aboveground biomass inventory was conducted in 12 rectangular, nested sampling plots."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

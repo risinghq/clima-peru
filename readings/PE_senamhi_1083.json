@@ -76,7 +76,8 @@
       ],
       "place": "costa sur del Perú",
       "period": "enero de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, las lluvias de febrero causaron 42 deslizamientos y, durante el verano, inundaciones y deslizamientos destruyeron más de 2 600 viviendas.",
@@ -95,9 +96,17 @@
       ],
       "place": "Perú",
       "period": "febrero–verano de 2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe eventos de 2019, pero no permite afirmar que fueron causados por el cambio climático. Tampoco identifica qué departamentos concentraron los daños.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias observadas en enero en la costa sur del Perú con registros de precipitación de más de 30 años.",
+    "quote": "Heavy rainfall events were observed in January along the dry southern coast of Peru, resulting in some locations breaking precipitation records of more than 30 years."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

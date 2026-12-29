@@ -50,9 +50,19 @@
       ],
       "place": "Portada de Manchay II",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El resultado proviene de escenarios simulados, no de una medición posterior a plantar las áreas verdes. No permite saber cuánto duraría el efecto ni si las plantas sobrevivirían.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el calor percibido en el barrio actual y en un escenario futuro con áreas verdes, usando datos del terreno y cálculos para ambos escenarios.",
+    "quote": "Methods: a) field data information (topography, land-uses, urban form, vegetation); b) developing a future scenario based on local necessities; c) quantifying thermal comfort of current scenario and futures using Envi-met data; d) Data analysis."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -80,9 +80,22 @@
       ],
       "place": "norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones abarcaron solo seis meses. La relación encontrada no demuestra por sí sola que la temperatura causara los cambios en la descomposición.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron durante seis meses la descomposición de hojas en bolsas y analizaron el suelo y la hojarasca de bosques y cafetales del norte del Perú.",
+    "quote": "Using in situ decomposition bags (n = 12 per system per month) and physicochemical analysis of soil and litter, it was determined that the forest had the highest decomposition rate (0.0028 day -1 ), followed by CSS (0.0018 day -1 ) and CCS (0.0015 day -1 )."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer entre 30 y 50 % de sombra en los cafetales con especies adaptadas a cada zona geográfica.",
+      "quote": "We recommend implementing 30-50% shade coverage using species adapted to each geographical area in order to optimize the nutrient cycle and mitigate the risks of degradation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

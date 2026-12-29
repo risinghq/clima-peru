@@ -74,7 +74,10 @@
       ],
       "place": "San Pedro de Cajas",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En pastizales de Junín, la cantidad de animales no se asoció con menos carbono en el suelo, sin importar el tipo de pastoreo.",
@@ -94,9 +97,24 @@
       ],
       "place": "puna húmeda de Junín",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio midió cuatro zonas durante un solo año, por lo que no permite saber cómo cambiarán el carbono y los pastos a largo plazo. Tampoco evaluó directamente la respuesta física o productiva de los animales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono y otras propiedades del suelo y la calidad nutritiva de los pastos predominantes en la puna húmeda de Junín.",
+    "quote": "This study evaluated soil quality and native grasses by measuring carbon, physicochemical parameters, and the nutritional quality of predominant species in the wet Puna of Junín, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se relacionan la calidad del suelo y del pasto con las respuestas del cuerpo de los animales.",
+      "quote": "To improve knowledge of grazing impacts, future work should connect soil and forage quality with animal physiological responses."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

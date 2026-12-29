@@ -108,9 +108,34 @@
       ],
       "place": "Perú",
       "period": "2000–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis no incorpora explícitamente los efectos futuros del cambio climático sobre el rendimiento del maíz. Las proyecciones dependen de supuestos amplios sobre demanda, rendimientos, área cultivada e irrigación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las cosechas de agricultores con la producción calculada para el clima y los suelos locales en ocho países, incluido el Perú.",
+    "quote": "Using crop modeling coupled with local climate, soil, and management data, we show that average farmer yield represents only 42% of the yield potential as determined by local climate and soils."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la producción de maíz en las tierras ya cultivadas de la región.",
+      "quote": "We conclude that the region must improve current yields to mitigate the negative economic and environmental outcomes associated with larger imports and land clearing for agriculture."
+    },
+    {
+      "text": "Planificar el uso de tierras y asegurar recursos e infraestructura para almacenar y transportar el maíz importado en la región.",
+      "quote": "This result highlights the need for careful land-use planning to minimize the negative environmental impact associated with cropland expansion and ensure the economic resources and infrastructure needed to store and transport maize imports."
+    },
+    {
+      "text": "Invertir en investigación y asesoría agrícola y mejorar el acceso de agricultores a insumos, mercados e información en la región.",
+      "quote": "Consequently, achieving higher yields with high input-use efficiency and cost-effectiveness will require targeted investments in agricultural research and development, extension services, and policies that improve farmers’ agronomic management, access to inputs, markets and information."
+    },
+    {
+      "text": "Aplicar políticas de uso de tierras para que el aumento de las cosechas ayude a conservar la naturaleza en la región.",
+      "quote": "Likewise, intensification could mitigate conversion of natural ecosystems for agriculture, although land-use policy and enforcement must be in place to ensure that yield gains lead to land sparing for nature."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -62,9 +62,28 @@
       ],
       "place": "comunidad de La Florida, Huaral",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio calcula el potencial energético, pero no informa que los sistemas hayan sido instalados ni probados en funcionamiento. Los autores tampoco conocen la huella de carbono real del turismo en el lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 265 residentes de La Florida, Huaral, en 2021 y calcularon la demanda eléctrica y la generación solar y eólica para alojamientos.",
+    "quote": "A non-experimental, quantitative approach was used, in which 265 local residents completed a survey to ascertain their perspectives on the proposal."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar energía solar y eólica para abastecer las casas de hospedaje de La Florida.",
+      "quote": "While an alternate scenario might consider a purely PV system, for a period of five months the solar irradiation is inadequate (Figure 3); therefore, a hybrid design is suggested."
+    },
+    {
+      "text": "Involucrar a toda la comunidad de La Florida en planes y acciones para desarrollar infraestructura de turismo sostenible.",
+      "quote": "The entire community must be involved in developing plans and strategies, not only in terms of local knowledge but also in taking action and implementing sustainable tourism infrastructure, since the greatest threat to the planet is the construction of new infrastructure (Davenport and Davenport 2006)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

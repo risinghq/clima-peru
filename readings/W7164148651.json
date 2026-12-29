@@ -40,9 +40,30 @@
       ],
       "place": "sector cafetalero peruano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza un solo proyecto y se basa en documentos y entrevistas publicadas, no en mediciones directas de los agricultores. Sus autores advierten que los resultados podrían cambiar en otros mercados, regiones o sectores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron documentos oficiales, informes y datos estadísticos sobre un proyecto de apoyo a caficultores en Perú.",
+    "quote": "Employing a qualitative single-case study approach and extensive document analysis of official publications, project reports, and statistical data, this study examined a PPP between the German Agency for Technical Cooperation (GTZ) and the fair trade company Cafédirect in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer redes públicas de protección para los pequeños agricultores ante los cambios del mercado.",
+      "quote": "Rather, it must be operated in tandem with public safety nets designed to mitigate the risks of market volatility."
+    },
+    {
+      "text": "Vigilar que las prioridades de las empresas respeten los intereses y derechos de los pequeños agricultores.",
+      "quote": "This illustrates how public actors in a PPP must serve not only as financial contributors but also as guardians of fairness, assuming the responsibility of monitoring and coordinating the partnership to ensure that corporate priorities do not infringe on the fundamental interests and rights of smallholders."
+    },
+    {
+      "text": "Comprobar en otras regiones y sectores agrícolas si las explicaciones sobre estas alianzas también se cumplen.",
+      "quote": "Future research should validate the theoretical propositions of the BCM across multiple geographic regions and diverse agricultural sectors to fully establish its generalizability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

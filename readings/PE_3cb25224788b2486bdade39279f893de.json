@@ -45,7 +45,8 @@
       ],
       "place": null,
       "period": "2020–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las lluvias afectarían a quienes tienen préstamos en Piura, Lambayeque, Ayacucho y Cusco; las sequías, en Madre de Dios y Ucayali.",
@@ -72,7 +73,8 @@
       ],
       "place": "costa norte, Andes del sur y selva peruana",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, los créditos a agricultura, comercio y transporte enfrentarían más riesgo de impago por lluvias intensas o sequías.",
@@ -88,9 +90,17 @@
       ],
       "place": null,
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El cálculo considera solo riesgos físicos, como lluvias intensas y sequías; no incluye riesgos de transición. Estima cambios en la probabilidad de impago, no pérdidas financieras efectivas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo las lluvias intensas y sequías afectarían el impago de créditos en Perú hacia 2050, con datos crediticios y proyecciones de lluvia.",
+    "quote": "Using information from the Credit Registry, the National Oceanic and Atmospheric Administration (NOAA), and CMIP6 precipitation projections (37 modeling groups), we calibrate the marginal impacts differentiating by economic sector and geographical location."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,7 +47,8 @@
       ],
       "place": "Andes del sureste del Perú",
       "period": "1961–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Altiplano peruano, las caídas de cosechas coincidieron con aire cálido y seco y menor humedad del suelo.",
@@ -66,7 +67,8 @@
       ],
       "place": "Altiplano peruano",
       "period": "1961–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, señales del Pacífico se asociaron con aumentos de cosechas hasta seis meses después.",
@@ -87,7 +89,8 @@
       ],
       "place": "Tierras altas del Perú",
       "period": "1961–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, los cambios de las cosechas se asociaron con el 26 % de las variaciones de la economía.",
@@ -112,9 +115,34 @@
       ],
       "place": "Del Altiplano a Lima",
       "period": "1970–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los datos nacionales y el indicador conjunto no permiten saber con precisión cómo responde cada cultivo o zona. Además, los autores advierten que los pronósticos numéricos de lluvia para el verano tuvieron poca utilidad y que los reportes nacionales son inestables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los cambios anuales de las cosechas en el Perú con datos del clima y del mar entre 1961 y 2024.",
+    "quote": "A study of agricultural yield sensitivity in Peru to climate variations is conducted from 1961 to 2024 to identify climate drivers and statistical tools for early warning and risk management."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar la humedad del suelo con abono y cobertura vegetal para cultivos de ciclo corto resistentes a la sequía.",
+      "quote": "Short-cycle drought-tolerant crop types would benefit from soil moisture conservation via compost and mulch [60,61]."
+    },
+    {
+      "text": "Manejar el agua de lluvia con terrazas para cultivos de ciclo corto resistentes a la lluvia.",
+      "quote": "Short-cycle crops that are rain-tolerant would benefit from runoff management via terracing during wet spells."
+    },
+    {
+      "text": "Reducir el financiamiento y el área sembrada cuando se anuncie una alerta de caída de cosechas.",
+      "quote": "If an advance warning of a down-turn is publicized, then finance and planted area could be constrained."
+    },
+    {
+      "text": "Ampliar el financiamiento y el área sembrada cuando se anuncie una alerta de aumento de cosechas.",
+      "quote": "If an advance warning of an up-turn is publicized, finance and planted area could be expanded to meet increased market demand."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,7 +43,10 @@
       ],
       "place": "Universidad de Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Piura, una universidad aprovechó el agua de El Niño para reforestar y su campus llegó a albergar algarrobos y fauna antes ausente.",
@@ -64,9 +67,22 @@
       ],
       "place": "campus de la Universidad de Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no informa cuánta energía produjeron los proyectos ni cuánto se redujo la contaminación. Tampoco mide el efecto ni la permanencia de la reforestación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el papel de las universidades del Perú frente a los problemas ambientales y su compromiso con la investigación y la conservación.",
+    "quote": "Se analizan en este artículo el papel que cumplen en el Perú las universidades en la tarea de enfrentar la contaminación del agua, aire y suelos, la acumulación de basura, la deforestación, la pérdida de flora y fauna, entre otros, y cómo ellas se hallan comprometidas, junto al Estado, con la promoción de la investigación y desarrollo científico y tecnológico en favor de la conservación del medio ambiente."
+  },
+  "recommendations": [
+    {
+      "text": "Imitar en otras instituciones la campaña universitaria que informa sobre el desequilibrio ambiental.",
+      "quote": "Sin duda, se trata de un innovador e importante aporte de esta distinguida casa de estudios al medio ambiente digno de imitarse por otras instituciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

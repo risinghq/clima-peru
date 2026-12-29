@@ -74,9 +74,22 @@
       ],
       "place": "distrito de Nueva Requena",
       "period": "2005–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La proyección depende de que continúen las condiciones incluidas en el modelo y no demuestra que una sola actividad cause la deforestación. Los autores señalan que existen factores sociales y ambientales complejos que el modelo no puede representar por completo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la pérdida de bosque en Nueva Requena con imágenes satelitales de 2005, 2013 y 2020.",
+    "quote": "Se procedió a adquirir las imágenes satelitales, Landsat 5 con sensor TM y Landsat 8 con sensor OLI/TIRS, las imágenes satelitales 52 Recibido: 12/09/2021, Aceptado: 27/12/2021 Articulo Original Revista de Investigación Científica y Tecnológica Alpha Centauri Volumen 2, Número 4, Octubre-Diciembre 2021 ISSN: 2709-4502 correspondieron a los años 2005, 2013 y 2020; luego se realizó el preprocesamiento de imágenes satelitales a través del software R, por medio del cual se cargaron las imágenes."
+  },
+  "recommendations": [
+    {
+      "text": "Modernizar la agricultura y establecer políticas agrarias y derechos de propiedad en zonas agrícolas periféricas.",
+      "quote": "Para frenar la deforestación se debe implementar la modernización de la agricultura, además de políticas agrarias y de un establecimiento correcto de los derechos de propiedad, especialmente en las zonas periféricas de agricultura pobre que pueden seguir siendo objeto de fuerte presión por parte de los cultivadores."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

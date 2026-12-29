@@ -43,7 +43,8 @@
       ],
       "place": "Perú",
       "period": "hacia 2050–2100",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Si Perú invierte más en adaptación y obras resistentes, su producción podría ser hasta casi un tercio mayor hacia 2100.",
@@ -63,9 +64,19 @@
       ],
       "place": "Perú",
       "period": "hacia 2050–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Son resultados de escenarios, no un pronóstico exacto: dependen de cómo evolucionen los desastres, la temperatura y las inversiones. El texto no permite saber qué medidas concretas serían más efectivas ni cómo se repartirían los costos entre regiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron un modelo económico con cálculos de pérdidas por riesgos climáticos para simular escenarios económicos y fiscales en Perú.",
+    "quote": "This paper combines a Markov-switching DSGE model with empirical estimates of losses from such risks to conduct a scenario analysis of their macro-fiscal implications."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

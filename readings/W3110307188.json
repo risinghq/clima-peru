@@ -86,7 +86,8 @@
       ],
       "place": "cuenca del río Ancash",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si los glaciares siguen derritiéndose, podría haber más agua en la cuenca del río Ancash hasta cerca de 2050.",
@@ -110,9 +111,17 @@
       ],
       "place": "cuenca del río Ancash",
       "period": "hasta 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El resultado sobre el riego es preliminar y puede cambiar cuando se procesen más datos. El estudio todavía está calculando la oferta y la demanda de agua después de 2050.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el caudal de ríos y canales y calcularon la demanda de agua de los cultivos con datos locales del clima y de cultivos en la cuenca del río Ancash durante la estación seca.",
+    "quote": "Crop water demand during the dry season in the Rio Ancash (114 km2) catchment has been assessed using the CROPWAT model and local climate and crop survey data, and the present-day water supply assessed through the gauging of rivers and irrigation canal flows, and measurement of water quality and isotopes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

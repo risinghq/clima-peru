@@ -42,7 +42,10 @@
       ],
       "place": "caserío Tucaque, distrito de Frías",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Tucaque, el canal El Bronce ya está reduciendo los efectos de la sequía y ayuda a sostener el manejo del agua.",
@@ -62,7 +65,10 @@
       ],
       "place": "Canal El Bronce, Tucaque",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "La pitaya aparece en Tucaque como un cultivo que necesita poca agua y puede abrir una oportunidad económica durante la sequía.",
@@ -82,9 +88,16 @@
       ],
       "place": "caserío Tucaque, distrito de Frías",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto identifica barreras y oportunidades, pero no cuantifica cuánto reduce la sequía cada alternativa ni cuánto ingreso genera la pitaya.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

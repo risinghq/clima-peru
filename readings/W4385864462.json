@@ -75,7 +75,8 @@
       ],
       "place": "cordillera Ampato",
       "period": "1986–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2019, el glaciar Solimana, en Arequipa, se redujo a apenas 4 % de su tamaño máximo de 1989.",
@@ -98,9 +99,22 @@
       ],
       "place": "nevado Solimana",
       "period": "1989–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El trabajo encuentra relaciones entre el retroceso y el clima, pero no demuestra que el aumento del calor sea la única causa. No tuvo datos de temperatura de 1998 y algunas estaciones estaban alejadas de los glaciares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales anuales de los glaciares del Coropuna y Solimana con datos de temperatura y lluvia de estaciones cercanas, entre 1986 y 2022.",
+    "quote": "For this, the surface of the glaciers was determined with multispectral Landsat images of each year, using the normalized differential water index calculation in the QGIS software, to correlate with the main elements of the climate of the area."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar en las instituciones competentes el uso de imágenes satelitales para vigilar los glaciares tropicales.",
+      "quote": "Finalmente, los resultados obtenidos muestran que el procesamiento de imágenes satelitales multiespectrales y la aplicación del algoritmo NDWI, son herramientas prácticas y precisas para la evaluación y monitoreo de masas de hielo, por lo que se debería impulsar su uso, especialmente en las instituciones competentes, en la provisión de datos e información para una mejor atención a la problemática que plantea la pérdida de glaciares tropicales y la provisión de agua en regiones como los andes y la costa desértica del oeste sudamericano."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

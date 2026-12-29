@@ -50,7 +50,8 @@
       ],
       "place": "microcuenca de Challhuamayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si se cumple la proyección, la temperatura mínima en Challhuamayo podría subir 7,55 °C hacia 2050.",
@@ -74,9 +75,17 @@
       ],
       "place": "microcuenca de Challhuamayo",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La revisión reúne estudios de países de América del Sur y no demuestra que el valor calculado sea igual en todas las cuencas del Perú. El texto no precisa el escenario ni el método usados para proyectar la temperatura hacia 2050.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron estudios de países de Sudamérica para valorar el servicio de regulación del agua en la microcuenca de Challhuamayo.",
+    "quote": "Razón por la cual, es necesario reflexionar sobre el valor económico del servicio de regulación hídrica, considerando los beneficios económicos, sociales y ambientales que contribuye al bienestar de la población; para ello se realizó una revisión sistemática de los estudios primarios de países de América del Sur."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

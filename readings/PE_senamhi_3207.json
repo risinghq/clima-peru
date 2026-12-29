@@ -47,7 +47,8 @@
       ],
       "place": "cuenca del río Chancay-Lambayeque",
       "period": "1969–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Chancay-Lambayeque, la lluvia anual es mucho mayor en la parte alta que en la parte baja.",
@@ -71,7 +72,8 @@
       ],
       "place": "subcuencas 1 y 2 de la cuenca Chancay-Lambayeque",
       "period": "1969–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca hasta Racarrumi, el agua que vuelve a la atmósfera supera a la lluvia en 73 milímetros al año.",
@@ -94,7 +96,8 @@
       ],
       "place": "punto de control Racarrumi",
       "period": "1969–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca hasta Racarrumi, la lluvia supera en promedio al agua que vuelve a la atmósfera de enero a abril; de mayo a diciembre ocurre lo contrario.",
@@ -117,9 +120,17 @@
       ],
       "place": "cuenca hasta el punto de control Racarrumi",
       "period": "1969–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe el balance de 1969 a 1999 y no permite afirmar cómo cambiará el agua en el futuro. El déficit depende de una evapotranspiración estimada, no de una medición directa de toda el agua usada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Procesaron datos de lluvia, temperatura, viento, horas de sol, humedad y caudales de la cuenca Chancay-Lambayeque entre 1969 y 1999.",
+    "quote": "En el trabajo de gabinete, se realiza el procesamiento automático de la información de precipitación, temperatura, viento, horas de sol, humedad relativa y caudales medios mensuales de la cuenca del río Chancay-Lambayeque, con el fin de caracterizar el régimen hidrológico y meteorológico de la cuenca, para lo cual se seleccionó como período el comprendido entre 1969 hasta 1999, abarcando un total de 31 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

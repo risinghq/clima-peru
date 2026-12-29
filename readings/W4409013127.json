@@ -72,7 +72,8 @@
       ],
       "place": "cuencas de Salcca y Pitumarca",
       "period": "2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En las cabeceras de Cusco, tener tuberías o canales no basta: la organización comunal ayuda a repartir y cuidar el agua.",
@@ -93,7 +94,10 @@
       ],
       "place": "cabeceras de la cuenca Vilcanota-Urubamba",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Pitumarca, los usuarios domésticos reportaron más agua disponible que los ganaderos de la cuenca alta de Salcca.",
@@ -117,9 +121,32 @@
       ],
       "place": "Pitumarca y Salcca",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge percepciones de residentes en dos cuencas y no mide directamente los caudales ni la calidad del agua. Sus resultados no prueban que una condición cause por sí sola mayor seguridad hídrica ni representan a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 154 residentes sobre sus recursos y el agua en las cuencas de Salcca y Pitumarca, en Cusco, en julio y agosto de 2019.",
+    "quote": "We conducted a survey with 154 residents across the study area in July and August 2019."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer las organizaciones y la participación de las comunidades en el manejo del agua en las zonas de alta montaña.",
+      "quote": "Therefore, water management in high mountain areas may pass through holistic community engagement and the strengthening of diverse assets—especially social ones—which can be achieved and included in policy frameworks aimed at sustainable water management and equitable water access."
+    },
+    {
+      "text": "Evaluar la calidad del agua según sus diferentes usos en futuras investigaciones.",
+      "quote": "Future studies could assess water quality across different uses."
+    },
+    {
+      "text": "Investigar cómo cambia el suministro de agua según la temporada.",
+      "quote": "Future applications could integrate indicators for temporal supply variability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

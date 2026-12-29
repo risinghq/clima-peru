@@ -74,9 +74,32 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las estimaciones proceden de estudios con métodos diferentes. Los datos peruanos se basan en compras de alimentos, que no necesariamente reflejan todo lo que se consume.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron estudios publicados sobre el impacto ambiental de la alimentación en América Latina, con búsquedas en abril de 2024 y marzo de 2025.",
+    "quote": "A systematic review was conducted in April 2024, using Medline, Embase, Web of Science and Scopus databases, and updated in March 2025."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir las pérdidas y el desperdicio de alimentos en las futuras investigaciones sobre el impacto ambiental de la alimentación en América Latina.",
+      "quote": "Future research should explicitly define system boundaries and integrate food loss and waste adjustments to better capture the full environmental burden of diets."
+    },
+    {
+      "text": "Evaluar juntos el impacto ambiental y la calidad de la alimentación en América Latina.",
+      "quote": "Fifth, future analyses should integrate environmental impact with dietary quality."
+    },
+    {
+      "text": "Investigar los efectos conjuntos de los alimentos ultraprocesados en la salud y el ambiente en América Latina.",
+      "quote": "As ultra-processed foods become increasingly dominant in regional diets, their combined health and environmental impacts warrant systematic evaluation(99,100)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

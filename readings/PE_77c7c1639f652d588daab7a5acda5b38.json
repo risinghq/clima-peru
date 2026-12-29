@@ -38,7 +38,8 @@
       ],
       "place": "Perú",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En un escenario moderado, un modelo proyecta que las zonas muy favorables para el mosquito ocuparían casi una séptima parte del Perú en 2070.",
@@ -57,7 +58,8 @@
       ],
       "place": "Perú",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura y Lambayeque, más de un millón y casi un millón de personas viven en zonas muy favorables para el mosquito del dengue.",
@@ -86,9 +88,22 @@
       ],
       "place": "Piura y Lambayeque",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio estima condiciones favorables y población potencialmente expuesta, pero no predice cuántos casos de dengue ocurrirán ni confirma la presencia del mosquito en cada lugar. Las proyecciones cambian según el escenario y el modelo climático elegido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo dónde podría encontrarse el mosquito en Perú, usando registros de dengue de 2000 a 2022 y datos del clima y del terreno.",
+    "quote": "This research uses geo-referenced data of Ae. aegypti findings in regions of Peru and climatic data to analyze the probability of distribution of the species."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas de salud en las zonas del Perú donde es más probable que haya dengue.",
+      "quote": "The results highlight the need to implement health measures in areas where dengue is most likely to occur in order to mitigate potential public health problems."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

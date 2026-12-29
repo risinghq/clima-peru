@@ -56,7 +56,8 @@
       ],
       "place": "Majes y La Joya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La planta generaría menos electricidad en verano y primavera, y rendiría mejor temprano y de noche en Arequipa.",
@@ -76,9 +77,17 @@
       ],
       "place": "La Joya y Majes",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son simulaciones de una planta que aún no se ha construido, basadas en datos climáticos de años distintos para cada lugar. La rentabilidad depende además de supuestos estimados sobre costos, disponibilidad, precio de venta y vida útil.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo rendiría una planta de gas en La Joya y Majes con la temperatura y la presión locales para cada hora del año.",
+    "quote": "Considering the local atmospheric pressure and ambient temperature in La Joya and Majes (located in the department of Arequipa) 8760 off design simulations for each hour of the year in both locations were performed and subsequently the results were compared."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

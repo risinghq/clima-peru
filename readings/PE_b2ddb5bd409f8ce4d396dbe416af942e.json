@@ -43,9 +43,19 @@
       ],
       "place": "Cajamarquilla, Lima",
       "period": "2024–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no informa cuánto costaría la planta, cuánto ganaría ni cuánto reduciría las emisiones. Tampoco permite saber si la viabilidad se mantiene ante cambios concretos en precios, financiamiento o radiación solar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron el diseño, la conexión eléctrica, los costos y los ingresos previstos de una planta solar en Cajamarquilla, Lima, para 2024-2026.",
+    "quote": "Se elaboran proyecciones de costos e ingresos, incluyendo los costos de inversión inicial, los costos operativos y de mantenimiento, y las posibles fuentes de financiamiento."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -124,9 +124,19 @@
       ],
       "place": "Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados son cálculos de rutas modeladas, no beneficios ya obtenidos. El propio estudio considera incertidumbre mediante 1 000 rutas adicionales y 201 factores, por lo que los costos y beneficios pueden variar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los costos, beneficios y emisiones de distintas rutas para reducir emisiones en varios sectores del Perú hasta 2050.",
+    "quote": "Además, el estudio evalúa 1.000 posibles rutas de descarbonización adicionales para analizar el efecto de 201 factores de incertidumbre sobre emisiones, costos y beneficios, utilizando el método de toma de decisiones robusta."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

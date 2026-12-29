@@ -44,7 +44,10 @@
       ],
       "place": "distrito de Nueva Cajamarca",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Nueva Cajamarca, 44% de los encuestados calificó como mala la capacidad para prevenir desastres climáticos.",
@@ -68,9 +71,29 @@
       ],
       "place": "distrito de Nueva Cajamarca",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge opiniones de 320 pobladores en un solo periodo y no mide daños reales ni la ocurrencia de desastres. La relación encontrada no permite afirmar que una variable cause la otra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Informar a la comunidad de Nueva Cajamarca sobre los riesgos de construir viviendas cerca de quebradas, ríos o lagunas.",
+      "quote": "6.1. A los que presiden los grupos de trabajo de Defensa Civil: Alcaldes (distritales, provinciales) y Gobernador (región), llevar a cabo proyectos de sensibilización a la comunidad en general, con el fin de que estos entren en razón y dejen a un lado malas prácticas, como la construcción de sus viviendas cerca a las orillas de quebradas, ríos o lagunas (hacer respetar las franjas marginales que son intangibles)."
+    },
+    {
+      "text": "Priorizar obras para prevenir desastres y fortalecer la preparación de la población de Nueva Cajamarca.",
+      "quote": "6.2. A los alcaldes de las municipalidades, que según los lineamientos para la organización de los grupos de trabajo en el marco de la Ley N° 29664 y su reglamento, propone que lidere el grupo de trabajo con el fín de implementar los procesos de Gestión del Riesgo de Desastre (GRD); por consiguiente deben priorizar obras encaminadas con la prevención de desastres naturales, así como el fortalecimiento de las capacidades de la población, con el fin de generar un ambiente seguro y anticipado para cualquier eventualidad."
+    },
+    {
+      "text": "Investigar por qué los pobladores de Nueva Cajamarca repiten errores frente a los desastres pese a sus experiencias.",
+      "quote": "6.3. A futuros investigadores, llevar a cabo investigaciones que internalicen y profundicen las causas por las que los pobladores, pese a las experiencias vividas, siguen cometiendo los mismos errores año tras año frente a la presencia de desastres naturales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

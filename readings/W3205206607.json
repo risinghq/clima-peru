@@ -80,7 +80,8 @@
       ],
       "place": "Andes peruanos",
       "period": "2002–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Vigilar el agua de la vegetación podría alertar sobre condiciones favorables para incendios en los Andes peruanos durante la época seca.",
@@ -101,9 +102,30 @@
       ],
       "place": "Andes peruanos",
       "period": "2000–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica condiciones asociadas con incendios, pero no demuestra que la sequía los cause por sí sola. Tampoco permite predecir el lugar exacto ni la fecha de un incendio individual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia, temperatura, vegetación e incendios en los Andes peruanos entre 2002 y 2016.",
+    "quote": "To investigate the relationship between climatic variables such as precipitation (P), temperature (T), climatic parameters (CP, DDF and HDF), and spectral indices in relation to accumulated frequency of forest fire (FFO) along the PA, time series for P, T, CP, DDF, HDF and spectral indices (EVI, GEMI, GVMI, NDII, NDVI, NDWI, SAVI, VARI) between May and November were computed at 8-day intervals for the 2002–2016 period."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar continuamente el clima y la vegetación para prevenir incendios en los Andes peruanos.",
+      "quote": "This study suggests that forest managers should consider implementing prevention strategies that include continuous monitoring of climate and vegetation parameters."
+    },
+    {
+      "text": "Gestionar la vegetación que puede alimentar incendios en los Andes peruanos al final de la época seca y al inicio de las lluvias.",
+      "quote": "This suggests that forest fuel should be managed by decision-makers and policy-makers between the end of the dry season and onset of the wet season in the PA, because forest fires are generally caused by humans (SERFOR 2018)."
+    },
+    {
+      "text": "Comparar los datos de lluvia de los satélites con mediciones en tierra en los Andes peruanos.",
+      "quote": "The GPM (Global Precipitation Measurement) satellite datasets should be tested and compared with ground-based precipitation data for the PA."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

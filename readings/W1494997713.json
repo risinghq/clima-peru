@@ -37,7 +37,8 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los ríos de la sierra peruana y el altiplano llevan menos agua durante los episodios de El Niño.",
@@ -56,9 +57,17 @@
       ],
       "place": "sierra peruana y altiplano",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto disponible no indica qué ríos se analizaron ni durante qué años. Tampoco permite cuantificar cuánto cambian sus caudales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el comportamiento de ríos de América del Sur durante El Niño, Anti-Niño y años normales.",
+    "quote": "The response of South American rivers to ENSO stimuli is studied under three conditions: El Niño (EN), Anti-Niño (AN), and normal years."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

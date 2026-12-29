@@ -44,7 +44,8 @@
       ],
       "place": "cordillera Blanca",
       "period": "agosto de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 2013 y 2018, las lagunas estudiadas de la cordillera Blanca no siguieron una tendencia clara, pero las cercanas a glaciares variaron más.",
@@ -65,9 +66,22 @@
       ],
       "place": "cordillera Blanca",
       "period": "2013–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "No permite saber si los cambios de volumen se deben al cambio climático ni calcular un balance completo del agua, porque faltan datos de entradas y salidas. En lagunas muy profundas, la tesis advierte que el volumen fue subestimado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mediciones de profundidad e imágenes satelitales para calcular el volumen de lagunas de la cordillera Blanca entre 2013 y 2018.",
+    "quote": "Esta investigación busca determinar la oferta hídrica de lagunas de origen glaciar en el periodo 2013-2018, para ello, se generó una metodológica para estimar el volumen de agua de lagunas glaciares en la cordillera Blanca, con información de batimetría y productos obtenidos a través de técnicas de teledetección usando plataformas como el Google Earth Engine (GEE), de donde se obtuvo valores de Temperatura Superficial (LST) e Índice de Agua de Diferencia Normalizado (NDWI)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar instrumentos en las lagunas de la cordillera Blanca para medir cuánto se evapora el agua.",
+      "quote": "Pero sería importante instrumentar las lagunas para conocer la tasa de evaporación de las lagunas, ya que estudios preliminares muestran que la tasa de evaporación y el derretimiento glaciar afectan el nivel de la laguna, estos a su vez son impulsados por la insolación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

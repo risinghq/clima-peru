@@ -38,7 +38,8 @@
       ],
       "place": null,
       "period": "1992",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En el Perú, las sequías de los ríos más largas y fuertes del periodo ocurrieron en los años noventa.",
@@ -57,9 +58,22 @@
       ],
       "place": null,
       "period": "1981–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los caudales analizados fueron simulados, no medidos directamente en todas las subcuencas. El estudio identifica sequías hidrológicas, pero no permite atribuirlas a una causa específica ni calcular por sí solo sus daños sociales o económicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron caudales simulados en el Perú entre 1981 y 2019 para identificar las sequías de los ríos.",
+    "quote": "Por último, se analiza satisfactoriamente las sequías hidrológicas simuladas en el Perú (1981-2019), mediante el uso de un índice de caudal estandarizado (SSI) a través del producto de caudales generados por PISCO_HyM_GR2m."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar las sequías de los ríos en el Perú con datos de mayor detalle y analizar la incertidumbre de los caudales.",
+      "quote": "Evaluar sequías hidrológicas con nuevas versiones de PISCO, a una resolución más fina, diferentes métodos de enrutamiento y análisis de incertidumbre de las descargas, lo que permitirá obtener a futuro, inputs de mayor calidad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -97,9 +97,17 @@
       ],
       "place": "mar frente a las costas de Perú y Chile",
       "period": "1979–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones no permiten separar el efecto de las nubes del de las partículas suspendidas en el aire. La corrección por cambios en la hora de observación no elimina por completo la variación diaria en las zonas costeras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la luz reflejada por la Tierra con mediciones de satélites de 1979 a 2011, tras ajustar sus mediciones con un mismo criterio.",
+    "quote": "Measured upwelling radiances from Nimbus-7 SBUV (Solar Backscatter Ultraviolet) and seven NOAA SBUV/2 instruments have been used to calculate the 340 nm Lambertian equivalent reflectivity (LER) of the Earth from 1979 to 2011 after applying a common calibration."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

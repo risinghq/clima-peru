@@ -41,9 +41,22 @@
       ],
       "place": "nevado Quelccaya",
       "period": "hasta 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no incluyen cambios futuros en la acumulación de nieve ni algunos efectos que podrían acelerar el deshielo. El resumen y los resultados presentan conclusiones contradictorias sobre la zona de acumulación del Artesonraju.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura de cuatro zonas con glaciares de los Andes tropicales con simulaciones de 35 modelos climáticos.",
+    "quote": "The changes in FLH estimated by the reanalysis products for each site are compared to historical simulations from 35 CMIP6 models using different metrics such as mean biases and standard deviation."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los cambios futuros del ciclo del agua en las cuatro zonas con glaciares de los Andes tropicales.",
+      "quote": "To better estimate ELA changes, it is necessary to examine future changes in the hydrologic cycle at each of these locations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

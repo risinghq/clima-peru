@@ -35,7 +35,8 @@
       ],
       "place": null,
       "period": "2019–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, la mayor actividad eléctrica suele concentrarse entre el mediodía y las seis de la tarde.",
@@ -54,9 +55,17 @@
       ],
       "place": null,
       "period": "2019–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis describe patrones de rayos detectados por el satélite entre 2019 y 2021, pero no permite afirmar que cada hora o zona sea igualmente peligrosa para las personas. Tampoco demuestra que los rayos causen por sí solos las muertes registradas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de rayos recogidos por satélite en Sudamérica entre 2019 y 2021, por mes y hora.",
+    "quote": "GLM (GOES-16) Datos desde 2019 al 2021 Flash (5 min) Counts occurrences (over pixels) Counts occurrences (by thresholds over pixels) Percentiles Densidad de flashes anuales y mensuales"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

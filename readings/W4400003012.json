@@ -81,9 +81,22 @@
       ],
       "place": "provincia de Rodríguez de Mendoza",
       "period": "2010–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El mapa estima susceptibilidad y no permite afirmar que todos esos lugares tendrán incendios. Los autores señalan que la metodología puede aplicarse a otras provincias solo si tienen condiciones geográficas y climáticas similares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron datos de clima, relieve, vegetación y cercanía a caminos y poblados para mapear el riesgo de incendios en Rodríguez de Mendoza.",
+    "quote": "In this study, the AHP and GIS method were used to map areas susceptible to forest fires in the province of Rodríguez de Mendoza located in the southern Amazon region of Peru, using climatic variables (Temperature, Precipitation and Wind Speed), topographic (altitude, slope and aspect), socioeconomic (proximity to roads and distance to populated centers) and biological (NDVI)."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar políticas que permitan contar con un plan de acción ante incendios forestales en Rodríguez de Mendoza.",
+      "quote": "From the results obtained it can be concluded that 42.70% of the area of Rodriguez de Mendoza is classified as high and very high risk areas for the occurrence of forest fires, so it is necessary to take appropriate actions to prevent forest fires and implement policies that allow an action plan to deal with these events."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

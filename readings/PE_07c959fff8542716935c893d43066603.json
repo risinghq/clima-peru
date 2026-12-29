@@ -58,9 +58,22 @@
       ],
       "place": "sistema de afloramiento peruano",
       "period": "1997–1998 y 2015–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra con certeza qué causó el repunte posterior, porque plantea varias explicaciones posibles. Tampoco permite afirmar que las anomalías cerca de la costa tengan la misma causa, pues los autores piden más estudios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos satelitales de clorofila frente a la costa peruana, con una serie desde setiembre de 1997 hasta diciembre de 2016.",
+    "quote": "La base final de una resolución de ~4 km, contiene datos de SeaWIFS durante todo su periodo de operatividad unida con los datos de MODIS corregidos de enero del 2011 a diciembre del 2016."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar por qué aumentó la clorofila muy cerca de la costa peruana.",
+      "quote": "Además, se registraron intensas anomalías positivas muy cercanas a la costa (<10 km) siendo necesario efectuar más estudios para comprender este proceso."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

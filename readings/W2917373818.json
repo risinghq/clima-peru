@@ -53,7 +53,10 @@
       ],
       "place": "costa y sierra del Perú",
       "period": "2007–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la costa y la sierra, las temporadas de calor extremo coincidieron con mayores cosechas de papa y otros tubérculos.",
@@ -72,7 +75,8 @@
       ],
       "place": "costa y sierra del Perú",
       "period": "2007–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa y la sierra, el calor extremo coincidió con una caída del valor del ganado de las familias agricultoras.",
@@ -92,9 +96,24 @@
       ],
       "place": "costa y sierra del Perú",
       "period": "2007–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los datos no permiten saber si las familias ampliaron la siembra antes o después del calor extremo. El estudio observa cambios del tiempo a corto plazo y no puede establecer cómo responderán las familias al cambio climático a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon encuestas de familias agricultoras con datos de temperatura y lluvia en la costa y la sierra entre 2007 y 2015.",
+    "quote": "Our empirical analysis combines survey microdata from Peruvian farming households with weather data from satellite imagery."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo sembrar más tierra y el trabajo infantil ante el calor afectan la productividad futura y el capital humano.",
+      "quote": "While we are unable to examine these implications due to data limitations, future research should explore these links more closely."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

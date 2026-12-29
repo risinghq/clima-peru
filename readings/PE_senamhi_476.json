@@ -42,7 +42,8 @@
       ],
       "place": "quebradas Santo Domingo y Cantuta, Chosica",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Una tormenta extrema podría afectar a buena parte de la población asentada en Santo Domingo y Cantuta.",
@@ -62,7 +63,8 @@
       ],
       "place": "quebradas Santo Domingo y Cantuta, Chosica",
       "period": "hacia 100 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Santo Domingo y Cantuta, la lluvia podría hacer que el agua que corre por la superficie aumente dos horas antes.",
@@ -85,9 +87,34 @@
       ],
       "place": "quebradas Santo Domingo y Cantuta, Chosica",
       "period": "hacia 100 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones no pudieron validarse porque no existen mediciones del agua ni de los sedimentos durante una activación. Además, se supuso que la lluvia cae de manera uniforme sobre ambas quebradas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el recorrido del agua y los sedimentos en Santo Domingo y La Cantuta con datos de lluvia de Chosica y diez tormentas de seis horas.",
+    "quote": "Considerando que tenemos 10 perfiles de tormenta (CH10-90% y SCS-II) de 6 horas de duración, se ha simulado el proceso de precipitación-escorrentía para el periodo de retorno de 100 años."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar cámaras en Santo Domingo y Cantuta para registrar el paso del agua y los sedimentos durante lluvias intensas.",
+      "quote": "Se recomienda instalar cámaras LSPIV o de seguridad para registrar el paso del flujo de agua y sedimentos cuando se activen por lluvias intensas."
+    },
+    {
+      "text": "Aumentar las estaciones que registran la lluvia en tiempo real y estudiar cómo varían las tormentas entre lugares.",
+      "quote": "Sin embrago, se recomienda estudiar la variabilidad espacial de las tormentas y la aumentar la densidad de estaciones de registro de lluvia en tiempo real."
+    },
+    {
+      "text": "Considerar la intensidad media de la lluvia y la duración de la tormenta para definir los niveles de inundación que activan una alerta.",
+      "quote": "Para definir los umbrales de inundación de un sistema de alerta temprana, se recomienda considerar dos variables: la intensidad media de la precipitación y la duración total de la tormenta."
+    },
+    {
+      "text": "Analizar las rocas de Santo Domingo y Cantuta para comprobar si contienen carbonatos.",
+      "quote": "Para asegurar lo anterior, se debería de realizar ensayos de mineralogía de las rocas sedimentarias de las quebradas en análisis."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

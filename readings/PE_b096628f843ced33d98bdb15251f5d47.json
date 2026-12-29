@@ -41,7 +41,8 @@
       ],
       "place": "costas del Pacífico sudamericano",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el norte semiárido del Perú, las lluvias de El Niño excedieron el promedio en más de seis veces ese valor.",
@@ -63,7 +64,8 @@
       ],
       "place": "zonas semiáridas del norte del Perú",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, El Niño afectó la pesca, la agricultura, las viviendas, las carreteras, la salud y la educación.",
@@ -83,9 +85,22 @@
       ],
       "place": null,
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los daños son parciales porque las evaluaciones solo llegaron hasta febrero de 1983. Las lluvias continuaron después, incluso con mayor fuerza, por lo que el informe no mide el daño total del episodio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron evaluaciones de los daños causados por El Niño frente a las costas sudamericanas del Pacífico hasta febrero de 1983.",
+    "quote": "Los daños que se consignan en el presente informe se consideran sólo parciales por tener como base evaluaciones realizadas hasta febrero de 1983."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la coordinación y la cooperación internacional ante los efectos sociales y económicos de El Niño.",
+      "quote": "A pesar de lo anterior, la importancia socio-económica de EN requiere de una mayor coordinación y cooperación internacional."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

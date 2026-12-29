@@ -66,7 +66,8 @@
       ],
       "place": "bosques de Polylepis de Junín y Lima",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En bosques de Junín y Lima, más humedad del suelo se relacionó con mayor vigor de las plantas y más calor, con menos agua en ellas.",
@@ -87,7 +88,8 @@
       ],
       "place": "María Moya, Pomacancha, Curimarca y Laraos",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En laderas empinadas de Junín y Lima, las imágenes de drones podrían vigilar el estrés hídrico de los bosques de queñua.",
@@ -108,9 +110,22 @@
       ],
       "place": "bosques de Polylepis de Junín y Lima",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones se hicieron al mediodía y durante la época seca, en cuatro comunidades. Las correlaciones no permiten afirmar que la temperatura o la humedad causen por sí solas el estrés de las plantas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el agua en las hojas, la humedad y la temperatura, y usaron imágenes de drones para medir el vigor en bosques de queñua de Junín y Lima.",
+    "quote": "The water potential of leaflets was measured by a Scholander pressure pump in a Pascale unit, microclimate variations by means of installed soil and air humidity and temperature sensors; the NDVI by means of multispectral images captured by an unmanned airborne vehicle."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar en cuenta la altitud y la especie de queñua en los programas de reforestación.",
+      "quote": "The species studied showed morphological changes according to the altitu-dinal gradient influenced by the hydrological variation of the soil and the temperature, whose response was manifested through the size of their leaflets and the stomatic control in front of the hydric stress, factors like the altitude should be taken into account in the reforestation programs, for a particular species of Polylepis."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

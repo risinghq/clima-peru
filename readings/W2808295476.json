@@ -40,7 +40,10 @@
       ],
       "place": "Tambillos, parque nacional Huascarán",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En un bofedal de Áncash, las emisiones de metano aumentaron cuando el agua subterránea estaba cerca de la superficie.",
@@ -59,9 +62,22 @@
       ],
       "place": "Tambillos, parque nacional Huascarán",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La restauración coincidió con el inicio de la temporada de lluvias, lo que dificulta distinguir sus efectos. Las mediciones de dióxido de carbono se hicieron de día y no permiten establecer el balance completo de carbono durante las 24 horas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron gases y la profundidad del agua en bofedales del parque Huascarán entre junio de 2015 y diciembre de 2016, antes y después de bloquear zanjas.",
+    "quote": "Measurements began in June 2015 and occurred monthly until August 2016, then occurred one more time in December 2016."
+  },
+  "recommendations": [
+    {
+      "text": "Medir durante 24 horas si los bofedales sin alteración liberan carbono, en el parque Huascarán.",
+      "quote": "We suggest a 24-hour measurement study to determine whether these undisturbed ecosystems are C sources."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

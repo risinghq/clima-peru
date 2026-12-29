@@ -46,7 +46,8 @@
       ],
       "place": null,
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, cerca del 38 % de las madres afectadas por las inundaciones de El Niño de 2017 presentó estrés postraumático en los primeros meses.",
@@ -66,9 +67,33 @@
       ],
       "place": null,
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no describe las fuentes ni el método para obtener y verificar estas cifras. Por eso, no permite atribuir todos los problemas de salud mental únicamente a los desastres.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Incorporar el riesgo, la vulnerabilidad y la salud en la planificación urbana y territorial del Perú.",
+      "quote": "-Incorporar criterios de riesgo, vulnerabilidad y salud en los instrumentos de planificación urbana y territorial, priorizando la reducción de la exposición y la protección de poblaciones vulnerables."
+    },
+    {
+      "text": "Invertir en establecimientos de salud seguros que puedan funcionar durante desastres y adaptarse al cambio climático.",
+      "quote": "-Promover inversiones en establecimientos de salud seguros, con capacidad operativa durante desastres y criterios de adaptación al cambio climático."
+    },
+    {
+      "text": "Desarrollar sistemas que reúnan información climática, de salud y social para anticipar respuestas del sector salud.",
+      "quote": "-Desarrollar sistemas integrados que articulen información climática, epidemiológica y social, facilitando respuestas anticipatorias del sector salud."
+    },
+    {
+      "text": "Incorporar la atención psicológica y social como parte central de la gestión del riesgo de desastres.",
+      "quote": "-Institucionalizar la atención psicosocial como eje central de la gestión del riesgo, reconociendo su rol en la recuperación y cohesión social."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -71,7 +71,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre los encuestados, la percepción de mayores efectos mentales del cambio climático fue más común en Colombia que en Perú y menos común en Venezuela.",
@@ -87,9 +88,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La encuesta fue transversal, por lo que no permite saber si los síntomas de salud mental causaron una mayor preocupación por el cambio climático o al revés. La muestra se obtuvo por internet y no fue aleatoria, así que los resultados no representan necesariamente a todos los adultos de esos países.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron por internet a 1 935 adultos de 11 países de América Latina, incluido Perú, sobre sus síntomas y su percepción del cambio climático.",
+    "quote": "We conducted a cross-sectional online survey among adults recruited through non-probability online snowball sampling."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

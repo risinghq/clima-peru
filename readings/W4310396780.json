@@ -68,7 +68,8 @@
       ],
       "place": "Huayhuay",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Casi todos los agricultores encuestados en Huayhuay dijeron que no recibieron capacitación para adaptarse al clima en los cinco años anteriores.",
@@ -91,7 +92,10 @@
       ],
       "place": "Huayhuay",
       "period": "2017–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Huayhuay, algunos agricultores contaron que tuvieron dificultades para poner en práctica medidas de adaptación al clima.",
@@ -111,7 +115,10 @@
       ],
       "place": "Huayhuay",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Huayhuay, más de ocho de cada diez agricultores encuestados dijeron que dependían más de actividades fuera de la parcela.",
@@ -134,9 +141,32 @@
       ],
       "place": "Huayhuay",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los participantes fueron elegidos por conveniencia, por lo que sus respuestas no representan necesariamente a todos los agricultores de Huayhuay. El estudio no midió la eficacia de las estrategias ni comprobó con registros meteorológicos los cambios percibidos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 103 agricultores y entrevistaron a 20 en Huayhuay, Junín, entre mayo y julio de 2022.",
+    "quote": "Data were elicited using a questionnaire survey and semi-structured interviews from May to July 2022."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar y ofrecer capacitación sobre adaptación al clima para agricultores de Huayhuay, según las condiciones locales.",
+      "quote": "For this community, it is recommended that agricultural education and extension professionals develop and disseminate site-based climate adaptability training for farmers."
+    },
+    {
+      "text": "Dar información y capacitación a los agricultores antes de que apliquen una nueva medida de adaptación.",
+      "quote": "Second, farmers should receive information and training before implementing a new strat-egy, especially if it requires adopting an innovation."
+    },
+    {
+      "text": "Dar a los agricultores espacios y medios para participar en las decisiones sobre medidas de adaptación.",
+      "quote": "In doing so, farmers should have spaces and mechanisms to participate."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

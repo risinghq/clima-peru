@@ -62,7 +62,8 @@
       ],
       "place": "cuenca amazónica de los Andes peruanos",
       "period": "1965–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes del Pacífico central peruano bajaron los máximos anuales de lluvia en uno y cinco días, aunque hubo más días lluviosos.",
@@ -81,7 +82,8 @@
       ],
       "place": "vertiente del Pacífico central",
       "period": "1965–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes del sur peruano aumentó la intensidad de las lluvias muy fuertes en la vertiente del Pacífico y de los extremos de lluvia en el Titicaca.",
@@ -100,7 +102,8 @@
       ],
       "place": "cuencas del Pacífico sur y del Titicaca",
       "period": "1965–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante La Niña, la mayoría de estaciones de los Andes centrales y del sur del Perú mostraron más lluvia y menos días secos consecutivos de lo habitual.",
@@ -120,9 +123,17 @@
       ],
       "place": "Andes centrales y sur del Perú",
       "period": "1965–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La mayoría de las tendencias de largo plazo no fueron estadísticamente significativas. Los autores señalan que las condiciones de El Niño, La Niña y la oscilación del Pacífico podrían haber influido en los resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros de lluvia de 47 estaciones en los Andes centrales y del sur del Perú entre 1965 y 2010.",
+    "quote": "Rainfall from 47 quality‐controlled rain gauge stations was examined using the hydrologic calendar year."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

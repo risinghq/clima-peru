@@ -46,7 +46,8 @@
       ],
       "place": "cuenca del río Madre de Dios",
       "period": "2012–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, la lluvia de madrugada llegó a duplicar su intensidad durante las entradas de aire frío.",
@@ -67,7 +68,8 @@
       ],
       "place": "laderas orientales de los Andes peruanos",
       "period": "1997–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una lluvia intensa en la cuenca del río Madre de Dios quedó fuera de las mediciones de los satélites.",
@@ -85,9 +87,17 @@
       ],
       "place": "cuenca del río Madre de Dios",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los registros satelitales pueden subestimar la lluvia en las montañas y representar áreas más grandes que los pluviómetros. La simulación del aguacero de 2013 calculó menos lluvia que la medida y situó su máxima intensidad más tarde.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos atmosféricos, satelitales y de lluvia para examinar las entradas de aire frío en la vertiente oriental de los Andes tropicales.",
+    "quote": "Analysis of CAI mesoscale dynamics was conducted using four decades of European Center Medium-Range Weather Forecasts (ECMWF) reanalysis, Tropical Rainfall Measurement Mission (TRMM) data products, and rain-gauge observations with emphasis on characterizing year-round CAI frequency, CAI interactions with Andes topography, and their impact on orographic precipitation climatology."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

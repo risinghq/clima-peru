@@ -40,7 +40,8 @@
       ],
       "place": "cuenca del río Ronquillo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Ronquillo, las terrazas podrían frenar la escorrentía con menos efecto en el agua río abajo que plantar árboles.",
@@ -60,9 +61,24 @@
       ],
       "place": "cuenca del río Ronquillo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los efectos de las medidas de conservación se calcularon con un modelo y escenarios de aplicación. El texto no indica cuánto cambiaría el caudal en una intervención real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo escenarios de conservación de agua y suelo y su efecto en el agua de la cuenca del Ronquillo.",
+    "quote": "Specifically, these stages were: (1) the exploration of the meteorological and hydrological boundary conditions, (2) the development of scenarios for the implementation of resource conservation measures, and (3) the assessment of the hydrological impact of resource conservation measures on the catchment by applying a rainfall-runoff model."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar las terrazas y otras obras de tierra frente a la plantación de árboles en la cuenca del Ronquillo.",
+      "quote": "The modeling results imply that within the framework of a water resource conservation strategy, the implementation of earthworks compared to afforestation measures is preferable, as earthworks reduce surface runoff more efficiently compared to afforestation measures, and thus have less impact on water availability downstream."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

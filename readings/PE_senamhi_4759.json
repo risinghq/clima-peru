@@ -42,7 +42,8 @@
       ],
       "place": "Región Agraria I Tumbes",
       "period": "1987",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Campana Chica, el arroz rindió 12% más que en la primera campaña, favorecido por el clima.",
@@ -65,9 +66,17 @@
       ],
       "place": "Campana Chica",
       "period": "noviembre de 1987",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El documento cubre principalmente julio a noviembre de 1987 y no permite generalizar estos resultados a otros años o regiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los rendimientos del arroz en Tumbes entre la campaña chica y la primera campaña de 1987.",
+    "quote": "En noviembre, instalaron arroz en Campana chica, se constató que los rendimientos superan en un 12% a los alcanzados en la primera campaña."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -101,7 +101,10 @@
       ],
       "place": "Ucayali",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Ucayali, los suelos de bosques transformados más recientemente tendieron a conservar más carbono, aunque la relación no fue concluyente.",
@@ -121,9 +124,24 @@
       ],
       "place": "Ucayali",
       "period": "1985–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las asociaciones con la historia de uso no fueron estadísticamente significativas, por lo que no prueban que la intensificación haya causado la pérdida de carbono. Los autores señalan que hacen falta más estudios para entender los mecanismos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de la capa superior del suelo de 37 lugares de Ucayali, tomadas en 2024, con datos satelitales y la historia de uso de la tierra entre 1985 y 2024.",
+    "quote": "This study assessed SOC variability across contrasting land‐use systems in Ucayali, Peru, including old‐growth forest remnants and secondary forests, cocoa agroforestry, Brachiaria pastures, and oil palm plantations of different ages—by integrating 54 composite topsoil sampling units, aggregated into 37 spatially independent analytical locations (0–15 cm, in 2024 ) with Sentinel‐2 spectral variables and land‐use history derived from MapBiomas Peru (1985–2024)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los mecanismos que explican los cambios en el carbono del suelo en Ucayali.",
+      "quote": "Although exploratory, these patterns are broadly consistent with the concept of soil carbon debt; however, further studies are needed to understand the underlying mechanisms."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

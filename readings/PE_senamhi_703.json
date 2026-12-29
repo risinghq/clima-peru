@@ -45,7 +45,8 @@
       ],
       "place": "sierra norte",
       "period": "setiembre–noviembre 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En varias estaciones de Huancavelica y Puno, noviembre alcanzó niveles de sequedad nunca vistos en 55 años.",
@@ -70,9 +71,22 @@
       ],
       "place": "flanco oriental de la sierra central y sierra sur",
       "period": "noviembre 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La pandemia redujo significativamente el número de estaciones que reportaron datos, por lo que el panorama puede estar incompleto. El informe no mide los efectos de estas lluvias en cultivos, agua o población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias registradas en estaciones del Perú con valores normales y analizaron los días secos entre setiembre y noviembre de 2020.",
+    "quote": "En la siguiente sección se realiza el análisis climático de lluvias mediante las anomalías porcentuales de precipitación (%), así como, la intensidad y frecuencia de lluvias en base a umbrales (percentiles), días secos consecutivos y el índice se sequias (SPI)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los escenarios de riesgo correspondientes ante las perspectivas de lluvia en el Perú.",
+      "quote": "Frente a esto, se recomienda evaluar los escenarios de riesgo correspondientes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

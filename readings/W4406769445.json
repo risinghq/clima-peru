@@ -64,7 +64,8 @@
       ],
       "place": "cuenca baja del río Mantaro",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones moderadas, el Mantaro podría tener sequías más largas y lluvias más intensas, sobre todo en sus zonas altas y medias.",
@@ -88,9 +89,30 @@
       ],
       "place": "zonas alta y media de la cuenca del Mantaro",
       "period": "hacia el futuro",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que los datos de lluvia y suelos no captan por completo las condiciones locales. Además, no evaluaron en profundidad la erosión ni el uso del suelo, factores que pueden afectar la duración de los sistemas de almacenamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron mapas de lluvia, suelos y pendientes con cuatro escenarios climáticos para identificar zonas donde guardar agua de lluvia en la cuenca del Mantaro.",
+    "quote": "In this study, thematic maps of the basin were created using the technique of multi-criteria analysis, considering factors such as precipitation, soil type, slope, texture, and watershed order."
+  },
+  "recommendations": [
+    {
+      "text": "Promover la rotación de cultivos y mejorar el riego en las zonas semisecas de la cuenca del Mantaro.",
+      "quote": "Crop rotation and improving irrigation techniques are key strategies that should be promoted in these areas to maintain soil moisture and reduce vul-nerability to drought."
+    },
+    {
+      "text": "Construir reservorios y represas y reforestar las zonas muy lluviosas del Mantaro para reducir los daños por inundaciones y erosión.",
+      "quote": "Retention reservoirs, dams, and preventive measures against erosion, such as reforestation, should be implemented to protect both communities and local infrastructure from the negative impacts of intense rainfall."
+    },
+    {
+      "text": "Investigar con datos locales más detallados de lluvia, suelos y uso de la tierra dónde guardar agua de lluvia en el Mantaro.",
+      "quote": "Future research could expand this work by ad-dressing key areas, such as conducting local stud-ies with higher-resolution data on precipitation, soil types, and land use, to refine the identification of areas suitable for rainwater harvesting."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

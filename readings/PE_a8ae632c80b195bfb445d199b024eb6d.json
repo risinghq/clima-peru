@@ -44,7 +44,8 @@
       ],
       "place": "cabeceras de cuenca del río Jequetepeque",
       "period": "2012–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cabeceras del Jequetepeque, casi dos tercios del agua que entra al suelo vuelven como manantiales aun en la época seca.",
@@ -67,7 +68,8 @@
       ],
       "place": "cabeceras de cuenca del río Jequetepeque",
       "period": "2012–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En una hondonada de la cuenca del Jequetepeque, conducir agua podría sumar 28 067,04 metros cúbicos al año a la recarga.",
@@ -89,9 +91,36 @@
       ],
       "place": "geoformación cóncava A-01, Asunción",
       "period": "2012–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite saber cuánto aumentaría el caudal de los ríos aguas abajo; sus autores recomiendan investigarlo. Tampoco todas las hondonadas sirven para almacenar agua, porque algunas son inestables por la erosión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la entrada de agua al suelo, los caudales y la humedad del suelo en las cabeceras de la cuenca del río Jequetepeque.",
+    "quote": "En campo, se logró la identificación de geoformaciones cóncavas, la toma de datos de infiltración, medida de caudales, humedad del suelo y su densidad, sedimentación y erosión, evaluación geomorfológica y la intemperización."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar almacenar agua en las hondonadas M-01 a M-12 y A-01 de las cabeceras del Jequetepeque.",
+      "quote": "Se recomienda no utilizar algunas de las geoformaciones cóncavas como almacenamiento de agua tales como: M-01 al M-12, A-01 y otras en forma de hondonadas, debido al lento y continuo proceso de erosión de las agua por hidrolisis y carbonatación que actúan y disuelven el material geológico, desestabilizando en el tiempo cualquier construcción que se diseñe sobre ella."
+    },
+    {
+      "text": "Usar las hondonadas de las cabeceras del Jequetepeque para reponer el agua subterránea según la temporada.",
+      "quote": "Utilizar las geoformaciones cóncavas en las cabeceras de cuenca, como medios de recargas de agua estacional, disminuyendo la generación de sedimentos y controlando las pérdidas del recurso en periodos húmedos."
+    },
+    {
+      "text": "Usar las formaciones EP-05, C-09 y LL-01 de las cabeceras del Jequetepeque para almacenar agua.",
+      "quote": "Algunas de las geoformaciones cumplen para el almacenamiento de agua, por lo que se recomienda utilizarlo para ese fin, tal es el caso de la FC: EP-05, C-09, LL-01, y otras de menores dimensiones, especialmente las geoformaciones en encajonamiento."
+    },
+    {
+      "text": "Investigar cómo la recarga de agua en las hondonadas influye en el caudal del río aguas abajo de la zona estudiada.",
+      "quote": "En base a la información de la presente investigación, se recomienda estudiar o modelar la incidencia de la recarga de agua por formaciones cóncavas, sobre el flujo base del río en zonas localizadas aguas abajo del área de estudio, dado la inexistencia de estudios respecto al proceso hidrogeológico de recargas de agua desde las partes altas hacia la parte media y baja de la cuenca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

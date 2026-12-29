@@ -44,7 +44,8 @@
       ],
       "place": "distrito de Imaza, provincia de Bagua",
       "period": "2016",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Imaza, una mejor gestión ambiental se relacionó con una menor deforestación, según la percepción de trabajadores públicos.",
@@ -64,9 +65,24 @@
       ],
       "place": "distrito de Imaza, provincia de Bagua",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no midió directamente la pérdida de bosque ni permite probar una relación de causa y efecto. Sus resultados representan la percepción de 43 trabajadores seleccionados por conveniencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron con dos cuestionarios a 43 trabajadores de la autoridad ambiental de Imaza, Bagua, en 2016.",
+    "quote": "El tipo de estudio fue no experimental, su diseño correlacional transeccional causal, para la investigación se seleccionó una muestra de 43 trabajadores de la Autoridad Regional Ambiental (ARA) del Distrito Imaza, Provincia de Bagua, Amazonas-2016; se usaron dos cuestionarios confiables y validos con los cuales se realizó la recolección de datos de las variables; la información fue procesada en el software de estadística para ciencias sociales SPSS V23."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer la gestión ambiental en Imaza para controlar y prevenir la deforestación.",
+      "quote": "La gestión que se debe desarrollar tiene que aplicar todos los niveles de gobierno y comprometer a todos los sectores de una determinada comunidad en ese sentido es interesante la problemática ocurrida en el distrito de Imaza en la provincia de Bagua de la región amazonas en donde hace falta sentar las bases para desarrollar una gestión ambiental adecuada orientada al control manejo y prevención de la actividad deforestadora."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

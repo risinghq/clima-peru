@@ -42,7 +42,8 @@
       ],
       "place": null,
       "period": "2014–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, casi ocho de cada diez tormentas duran entre cuatro y ocho horas.",
@@ -62,9 +63,30 @@
       ],
       "place": null,
       "period": "2014–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados pueden ser menos adecuados en la Amazonía por la baja densidad de estaciones. Los autores recomiendan validar los perfiles con modelos hidráulicos e hidrológicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros horarios de lluvia de 286 estaciones automáticas de todo el Perú, entre 2014 y 2019.",
+    "quote": "Para los fines, se ha recurrido a información pluviométrica de estaciones automáticas para el periodo de tiempo comprendido entre los años 2014-2019 registrada en la red del SENAMHI, iMHEA, ANA, Universidad de Apalaches y Southern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la cantidad de estaciones automáticas en el Perú, sobre todo en la selva.",
+      "quote": "Se recomienda para realizar un análisis más prolijo, mejorar la densidad de estaciones automáticas a nivel nacional, sobre todo para las regiones de la Selva que a pesar de poseer más del 50% del territorio peruano es la que menos número de estaciones posee y por lo que se infiere que los resultados finales puedan no ser lo más adecuados en la región amazónica por la por la poca densidad de estaciones disponibles."
+    },
+    {
+      "text": "Usar, en cada región del Perú, el patrón de lluvia más frecuente y la curva de probabilidad del 50 % para diseñar obras.",
+      "quote": "En 54 consecuencia, para el área de estudio, se recomienda el empleo de las curvas para la clasificación de evento de TP más frecuente para cada región de acuerdo con la Figura 27 y consecuentemente la curva del 50% de probabilidad."
+    },
+    {
+      "text": "Comprobar con modelos matemáticos los patrones de distribución de lluvia obtenidos para las regiones del Perú.",
+      "quote": "Por otro lado, es recomendable ampliar el presente estudio validando la información generada “Curvas Huff” a partir de una modelación matemática, ya que es de importancia verificar la sensibilidad de los diferentes patrones de distribución espacial para cada clasificación y probabilidad definidos por las Curvas Huff en diferentes modelos hidráulicos e hidrológicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

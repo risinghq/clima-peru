@@ -40,7 +40,8 @@
       ],
       "place": "Quelccaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quelccaya, los pastores movieron más su ganado y crearon humedales mediante el riego.",
@@ -59,7 +60,10 @@
       ],
       "place": "comunidad de Quelccaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En los Andes del sur, agricultoras cambiaron su calendario de labores y reemplazaron maíz por trigo y habas.",
@@ -78,9 +82,19 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no precisa los años en que se observaron los cambios ni cuantifica sus efectos. Tampoco permite atribuir el desplazamiento de las plantas únicamente al calentamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron la vegetación en 113 parcelas cerca del glaciar Quelccaya y recogieron testimonios de pastores y autoridades regionales mediante encuestas, entrevistas y observación.",
+    "quote": "Methods from both the social and natural sciences were used at three levels: 1) on the forelands of the Quelccaya ice cap a chronosequence approach was used and 113 quadrats (1m2) sampled the vegetation covering an altitudinal range from 5113 to 4830 m.a.s.l.; 2) with the households of herders in the Quelcaya community surveys, interviews, participant observation, and archival research were employed; and 3) with the three Regional Governments (Arequipa, Cusco, and Puno) interviews with officials and stakeholders were conducted."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

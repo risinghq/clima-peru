@@ -38,7 +38,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, las inundaciones golpean más a los asentamientos urbanos poco desarrollados que a las familias rurales aisladas.",
@@ -55,7 +56,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, los deslizamientos afectan más a comunidades rurales alejadas de ciudades y mercados, sobre todo en lugares altos.",
@@ -74,9 +76,17 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica asociaciones útiles para predecir qué familias podrían verse afectadas, pero no demuestra que la pobreza, la distancia o los servicios causen esos desastres. No permite afirmar que las predicciones funcionen igual fuera del Perú o para otros peligros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrenaron programas con datos para predecir qué familias del Perú serían afectadas por olas de frío, inundaciones y deslizamientos.",
+    "quote": "A metodologia proposta foi aplicada ao estudo de caso do Peru, onde foram treinados classificadores para ondas de frio, inundações e deslizamentos de terra."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

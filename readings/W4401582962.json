@@ -46,7 +46,10 @@
       ],
       "place": "Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la simulación para Cusco, la vivienda que capta calor del sol perdió su ventaja térmica por la noche.",
@@ -66,9 +69,32 @@
       ],
       "place": "Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de simulaciones y no de una vivienda construida. Los autores recomiendan construir el modelo para examinar su funcionamiento con mayor detalle.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mediante una simulación las temperaturas de dos viviendas en Cusco, de junio a agosto, con datos del tiempo y una revisión detallada de siete días.",
+    "quote": "All of this will be performed using the software’s own weather data and compared to historical data from the Kayra Weather Station in Cusco."
+  },
+  "recommendations": [
+    {
+      "text": "Construir en Cusco la vivienda que capta calor solar para analizarla con más detalle y probar otra forma de funcionamiento.",
+      "quote": "The MSCP construction is recommended for a more thorough analysis, along with an analysis of the collector system when used as an air convection collector in a constructed model because of the complexity of the collector system, it will be important to register temperature and radiation data as well as manipulate their operation in the constructed building."
+    },
+    {
+      "text": "Mejorar el aislamiento de las viviendas con materiales fáciles de conseguir y fabricar en los Andes peruanos.",
+      "quote": "Thermal transmittance should be improved in all enclosures using materials that are easily available and manufactured in the Andean Peruvian region for future research."
+    },
+    {
+      "text": "Usar invernaderos, tragaluces, ventanas de doble vidrio o mejor aislamiento en viviendas de climas como el de Cusco.",
+      "quote": "The use of greenhouses, skylights, double-glazing windows and openings, or improving the insulation of closing elements should become a common denominator of housing projects in climates where this project is proposed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

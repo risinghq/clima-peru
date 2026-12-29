@@ -46,9 +46,24 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto disponible no precisa qué zonas del Perú tendrían las mayores reducciones ni en qué años ocurrirían. La reducción máxima mencionada abarca también zonas de Chile y aguas frente a Colombia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cálculos de varios modelos del clima para Sudamérica, con tres escenarios de emisiones y datos de un período histórico.",
+    "quote": "A multi-model ensemble is constructed with Global Climate Models selected for their accuracy in the study region in a historical period."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar el cambio climático al planificar proyectos de energía eólica en Sudamérica.",
+      "quote": "Even under the low-emissions scenario, the projected evolution in wind resources is relevant, which highlights the necessity of considering climate change in wind energy planning."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

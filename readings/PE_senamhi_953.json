@@ -41,7 +41,8 @@
       ],
       "place": "cuencas de los ríos Rímac, Chillón, Lurín y parte alta del Mantaro",
       "period": "1981–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre enero y marzo de 2013, el alto Mantaro tuvo más agua que fluía por sus cauces que las cuencas del Chillón, Rímac y Lurín.",
@@ -63,9 +64,22 @@
       ],
       "place": "parte alta del Mantaro y cuencas del Chillón, Rímac y Lurín",
       "period": "2013",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite extrapolar estos resultados a todas las cuencas del Perú: se evaluaron solo el Rímac, Chillón, Lurín y la parte alta del Mantaro. Los autores advierten que la calidad de los resultados depende de la cantidad y calidad de las observaciones disponibles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua que fluye por las cuencas del Rímac, Chillón, Lurín y alto Mantaro entre 1981 y 2014, usando datos de lluvia y evaporación potencial.",
+    "quote": "El modelo hidrológico GR2M (Global rainfall-runoff two parameter model) desarrollado por el CEMAGREF (Centro de investigación Agrícola e Ingeniería Ambiental de Francia) propuesto para la reconstrucción de caudales a partir de la precipitación y evapotranspiración potencial, ha sido utilizado para la generación de escorrentía para el periodo 1981-2014."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir en futuros trabajos información para estimar inicialmente el intercambio de agua de las cuencas.",
+      "quote": "Para futuros estudios se recomienda incluir información que permita estimar de manera inicial los valores del parámetro X2 del modelo GR2M."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

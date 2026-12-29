@@ -68,7 +68,10 @@
       ],
       "place": "provincias de San Ignacio y Jaén",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Ignacio y Jaén, el carbono almacenado varió más entre las parcelas de café con guaba que entre las de cacao con laurel.",
@@ -91,9 +94,36 @@
       ],
       "place": "provincias de San Ignacio y Jaén",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo midió el carbono de la vegetación sobre el suelo, no el del suelo ni el de las raíces. Sus resultados se basan en cinco parcelas por sistema y no necesariamente representan toda Cajamarca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron las plantas en cinco parcelas de café con guaba y cinco de cacao con laurel en San Ignacio y Jaén, y calcularon el carbono sobre el suelo.",
+    "quote": "La investigación se llevó a cabo en parcelas de muestreo aleatorio simple (MAS) de 1500 m² en cada SAF, donde se recolectaron datos dasométricos, incluyendo la circunferencia a la altura del pecho (CAP) para guaba y laurel, y la circunferencia del fuste a 0.15 m para café y 0.30 m para cacao, así como la altura total."
+  },
+  "recommendations": [
+    {
+      "text": "Promover el cultivo de café con guaba y otros sistemas con varias especies y alturas en Cajamarca y zonas de condiciones similares.",
+      "quote": "Promover la adopción de sistemas agroforestales diversificados y multiestratificados, como el SAF de café-guaba, en la región de Cajamarca y otras áreas con condiciones agroclimáticas similares."
+    },
+    {
+      "text": "Aplicar prácticas que favorezcan el crecimiento de los árboles, como escoger especies adaptadas a las condiciones locales.",
+      "quote": "Implementar prácticas de manejo agronómico que favorezcan el crecimiento y la productividad de los componentes arbóreos en los SAF."
+    },
+    {
+      "text": "Investigar qué condiciones locales influyen en la productividad y el almacenamiento de carbono de estos cultivos con árboles.",
+      "quote": "Realizar investigaciones adicionales para identificar y cuantificar los factores locales que influyen en la productividad y el almacenamiento de carbono en los SAF."
+    },
+    {
+      "text": "Medir el carbono almacenado en el suelo de estos cultivos con árboles en futuras investigaciones.",
+      "quote": "Ampliar el alcance de las investigaciones futuras para incluir la cuantificación del carbono almacenado en el suelo de los SAF."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

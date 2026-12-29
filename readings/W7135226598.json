@@ -44,7 +44,8 @@
       ],
       "place": "Chimbote",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Comas e Ica, las radios locales dieron entre una y tres horas de aviso antes de una emergencia por inundación.",
@@ -68,9 +69,32 @@
       ],
       "place": "Comas e Ica",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La revisión no recogió datos propios: reunió resultados de documentos y fuentes institucionales. Por eso, no permite probar por sí sola que las redes comunitarias causaron las mejoras ni generalizarlas a todas las ciudades costeras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron 180 fuentes sobre inundaciones en ciudades costeras del Perú y seleccionaron 62 documentos publicados entre 2010 y 2026.",
+    "quote": "El estudio buscó analizar la resiliencia social urbana ante inundaciones en urbes costeras del Perú, a través de una revisión documental narrativa sistematizada de 180 fuentes de la base de datos Elsevier, motor de búsqueda Google Scholar, informes de instituciones como: CENEPRED, INDECI, WMO 2025, World Bank y SINAGERD, donde se seleccionaron 62 documentos clave (2010-2026) que se organizaron de forma temática en una matriz de Excel."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la capacitación comunitaria y las alianzas entre vecinos y municipios en las ciudades costeras del Perú.",
+      "quote": "Se recomienda en este sentido, priorizar políticas que fortalezcan el capital social a través de programas de capacitación comunitaria, alianzas vecinal-municipales y acceso universal a las alertas digitales simples, integrando también la participación femenina como un eje estratégico que sirve para mitigar y ayudar en situaciones de eventos climáticos hidrológicos."
+    },
+    {
+      "text": "Garantizar el acceso de todas las personas a alertas digitales simples en las ciudades costeras del Perú.",
+      "quote": "Se recomienda en este sentido, priorizar políticas que fortalezcan el capital social a través de programas de capacitación comunitaria, alianzas vecinal-municipales y acceso universal a las alertas digitales simples, integrando también la participación femenina como un eje estratégico que sirve para mitigar y ayudar en situaciones de eventos climáticos hidrológicos."
+    },
+    {
+      "text": "Integrar la participación de las mujeres en las políticas ante eventos climáticos en las ciudades costeras del Perú.",
+      "quote": "Se recomienda en este sentido, priorizar políticas que fortalezcan el capital social a través de programas de capacitación comunitaria, alianzas vecinal-municipales y acceso universal a las alertas digitales simples, integrando también la participación femenina como un eje estratégico que sirve para mitigar y ayudar en situaciones de eventos climáticos hidrológicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

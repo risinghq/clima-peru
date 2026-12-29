@@ -62,7 +62,8 @@
       ],
       "place": "distrito de Yanacancha",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Yanacancha, 72 % de los agricultores encuestados depende de la lluvia para sus cultivos.",
@@ -86,9 +87,34 @@
       ],
       "place": "distrito de Yanacancha",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que los cambios percibidos por los agricultores sean causados únicamente por el cambio climático. La aptitud clasifica el territorio, pero no garantiza el rendimiento de cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 95 agricultores de Yanacancha, Pasco, sobre sus condiciones de vida y su percepción del clima.",
+    "quote": "Los agricultores entrevistados en el Distrito de Yanacancha, Región Pasco, fueron en total 95 agricultores, los cuales respondieron las preguntas en función a una encuesta estructurada."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar y automatizar las estaciones meteorológicas de Pasco para vigilar el clima y prever eventos extremos.",
+      "quote": "Se debe mejorar y automatizar la red de estaciones meteorológicas en la región Pasco, para mejorar el monitoreo agroclimático y la predicción de eventos extremos, priorizando las variables climáticas como temperatura, precipitación y humedad del aire y el suelo, que permitirán a los agricultores tomar decisiones más informadas y para reducir los riesgos en sus cultivos."
+    },
+    {
+      "text": "Diseñar planes ante eventos extremos en Yanacancha que incluyan conservar suelos, usar bien el agua y diversificar la producción.",
+      "quote": "Se deberá diseñar planes de contingencia agroclimática con estrategias de prevención, mitigación y respuesta ante eventos climáticos extremos, estos planes deben incluir prácticas sostenibles de conservación de suelos, uso eficiente del agua y diversificación productiva para mejorar la resiliencia del sector agropecuario en el distrito de Yanacancha, Pasco."
+    },
+    {
+      "text": "Fomentar la asociación de agricultores de Yanacancha para mejorar su acceso a financiamiento, capacitación y mercados.",
+      "quote": "Se debe fomentar la asociatividad entre los agricultores a través de la creación y fortalecimiento de mecanismos de integración efectivos y prácticos, los cuales deben permitir mejorar el acceso a financiamiento, capacitación técnica y mercados más competitivos, además de facilitar la implementación de estrategias conjuntas para mitigar los efectos del cambio climático en la agricultura."
+    },
+    {
+      "text": "Difundir información climática accesible a los productores de Yanacancha por radios comunitarias, aplicaciones y plataformas digitales.",
+      "quote": "Se debe mejorar la difusión de la información climática, a través de boletines agroclimáticos accesibles a los productores, mediante radios comunitarias, aplicaciones móviles y plataformas digitales, la disponibilidad de información meteorológica actualizada puede ayudar a los agricultores a ajustar sus calendarios de siembra y cosecha, en función de las condiciones climáticas previstas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

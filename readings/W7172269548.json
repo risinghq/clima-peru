@@ -93,7 +93,8 @@
       ],
       "place": "Tacna",
       "period": "2081–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tacna, la queñua de menor altura perdería casi una quinta parte de su hábitat apto si las emisiones siguen altas.",
@@ -117,9 +118,34 @@
       ],
       "place": "Tacna",
       "period": "2081–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La resolución de unos 5 kilómetros puede ocultar refugios pequeños en quebradas y laderas. El mapa indica dónde podrían persistir condiciones climáticas, pero no predice por sí solo la recolonización ni el estado del bosque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos el hábitat actual y futuro de dos queñuas en los Andes y Tacna, con datos del clima, suelo y terreno hasta 2100.",
+    "quote": "The current and future habitat suitability (2021–2100; CMIP6, four to five GCMs × four SSPs) of two co-occurring Andean species, Polylepis rugulosa and Polylepis tarapacana, was modelled with MaxEnt and Random Forest calibrated across their full range (Peru, Bolivia, Chile and Argentina) and clipped to the Tacna region of southern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar fuera de su hábitat la queñua de mayor altura y probar su traslado a los terrenos más altos disponibles.",
+      "quote": "For Polylepis tarapacana, the near-complete projected loss under high-end warming argues for urgent ex situ conservation and assisted-migration trials toward the highest available ground, because most currently suitable habitat has no reachable upslope refuge."
+    },
+    {
+      "text": "Priorizar la cordillera oriental de Tacna y cruzar los mapas con las áreas protegidas para identificar vacíos de conservación.",
+      "quote": "Accordingly, the eastern high-Andean cordillera of Tacna should be prioritised by SERFOR and the regional government, and these suitability maps should be intersected with the SERNANP protected-area network to identify and close conservation gaps for both species."
+    },
+    {
+      "text": "Evaluar en campo el terreno y el estado de los bosques antes de elegir lugares para conservar o restaurar queñuas.",
+      "quote": "The maps should accordingly be used to prioritise areas for field survey, with final site selection resting on local topographic and stand assessment."
+    },
+    {
+      "text": "Investigar si el hábitat apto indica la calidad de los bosques de queñua mediante más parcelas y datos de crecimiento y perturbaciones.",
+      "quote": "Resolving it will require larger and less spatially clustered plot networks, analysed with models that treat the plot rather than the stem as the unit of replication and that carry an explicit spatial correlation structure, and ideally complemented by demographic measurements of growth, recruitment and mortal-ity together with records of grazing and cutting history, so that climatic and disturbance controls on stand structure can be separated."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

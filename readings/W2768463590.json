@@ -130,9 +130,22 @@
       ],
       "place": "Lima",
       "period": "1754–1905",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones son escasas y no siempre siguieron los mismos métodos. El conjunto no es exhaustivo y conserva las unidades originales de muchas fuentes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron registros de temperatura, presión y lluvia de 20 países de América Latina y el Caribe, desde 1754 hasta 1905.",
+    "quote": "In total, we retrieved 301,778 meteorological records from 20 countries of Latin-America and the Caribbean."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar los datos originales y la información disponible sobre su contexto antes de usar los registros.",
+      "quote": "For all these reasons, we believe that testing the raw data and all the available metadata is the best option with which to optimize the use of the database."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

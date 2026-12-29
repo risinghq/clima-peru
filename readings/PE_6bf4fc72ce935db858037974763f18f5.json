@@ -43,7 +43,8 @@
       ],
       "place": "subcuenca Casca y norte de Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Un aluvión desde la laguna Llaca podría exponer a unos 8880 habitantes y 2604 viviendas en la subcuenca Casca.",
@@ -67,7 +68,8 @@
       ],
       "place": "río Casca y norte de Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La obra de seguridad de la laguna Llaca está deteriorada y no garantiza resistir las olas que causaría una avalancha.",
@@ -88,9 +90,34 @@
       ],
       "place": "laguna Llaca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los tiempos, áreas afectadas y volúmenes corresponden a simulaciones de escenarios posibles; no predicen que el desborde ocurrirá ni cuándo. La probabilidad se evaluó de manera cualitativa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon tres posibles aluviones en la subcuenca Casca usando datos sobre el terreno y la laguna Llaca.",
+    "quote": "Mediante simulaciones numéricas se evaluaron escenarios de aluvión de magnitud pequeña, mediana y grande, considerando la generación de oleajes por impactos de masa y la posible erosión del dique artificial y la morrena frontal de la laguna."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar una alerta temprana comunitaria para avisar a la población expuesta a un aluvión en la subcuenca Casca.",
+      "quote": "Implementar un Sistema de Alerta Temprana Comunitario (SATC) para el peligro de aluvión, que permita advertir oportunamente a la población expuesta sobre la posible ocurrencia de eventos críticos."
+    },
+    {
+      "text": "Actualizar los mapas de rutas de evacuación y zonas seguras de la subcuenca Casca con el mapa de peligro por aluvión.",
+      "quote": "Elaborar y/o actualizar los mapas de rutas de evacuación y zonas seguras, tomando como insumo principal el mapa de peligro por aluvión desarrollado en el presente estudio."
+    },
+    {
+      "text": "Evaluar y construir una obra de seguridad en la parte frontal de la laguna Llaca a cargo del Gobierno Regional de Áncash.",
+      "quote": "Evaluar e implementar una obra de seguridad en la zona frontal de la laguna Llaca, considerando explícitamente la dinámica del oleaje y los escenarios de desborde modelados en el presente estudio."
+    },
+    {
+      "text": "Colocar señales de prevención y evacuación en las zonas de mayor concurrencia y tránsito de la subcuenca Casca.",
+      "quote": "Implementar señalización preventiva y de evacuación en función de los niveles del peligro identificados, priorizando los sectores de mayor concurrencia poblacional y las áreas críticas de tránsito."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,9 +54,26 @@
       ],
       "place": "Perú",
       "period": "2022–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los camiones comparados trabajaron distintas horas y recorrieron rutas con pendientes diferentes, por lo que no se puede atribuir toda la diferencia a la versión del vehículo. El estudio no contó con la ubicación precisa de los camiones ni cuantificó emisiones directas como el dióxido de carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones de 367 camiones que transportaban combustible o trabajaban en minería en Perú durante dos años, con datos recogidos por un sistema de la flota.",
+    "quote": "La muestra para el modelo FH 6x4 T Aire fue de 112 camiones, el modelo FMX 6x4 R fue de 100, mientras que el FMX 8x4 R fue de 155."
+  },
+  "recommendations": [
+    {
+      "text": "Complementar el análisis con información más detallada sobre las rutas de los camiones.",
+      "quote": "Si bien estos datos proporcionan una visión general, es recomendable complementar este análisis con información más detallada sobre la ruta del camión en el futuro."
+    },
+    {
+      "text": "Analizar las emisiones de camiones a gas natural en Perú con una muestra mayor y durante más tiempo, cuando se haya implementado la tecnología.",
+      "quote": "En línea con el plan de sostenibilidad de Volvo, se propone, como estudio futuro, analizar las emisiones de camiones a gas natural comprimido (GNC) en Perú, una vez que esta tecnología se haya implementado completamente en el país, con una mayor muestra de camiones y un periodo de tiempo más largo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

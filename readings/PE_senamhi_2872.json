@@ -44,7 +44,8 @@
       ],
       "place": "Andes por encima de 4 000 metros",
       "period": "enero–abril 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Mazo Cruz, Puno, las heladas de abril alcanzaron los 14 grados bajo cero.",
@@ -67,7 +68,8 @@
       ],
       "place": "estación Mazo Cruz",
       "period": "enero–abril 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre enero y abril, tres friajes golpearon sobre todo la selva sur y bajaron bruscamente sus temperaturas.",
@@ -88,9 +90,22 @@
       ],
       "place": "selva sur",
       "period": "enero–abril 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe registra temperaturas en estaciones, pero no mide daños concretos en la salud, la agricultura o la ganadería. La Amazonía tiene menos puntos de observación, por lo que algunos cambios locales pueden no estar representados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros de temperaturas máximas y mínimas de estaciones de la costa, la sierra y la selva del Perú, de enero a abril de 2023.",
+    "quote": "Los datos utilizados corresponden a los registros de temperatura máxima y mí-nima del aire en los meses de la temporada de bajas temperaturas enero – abril 2023, tomados en las estaciones meteorológicas convencionales de la red del SENAMHI-Perú emplazadas a nivel nacional en las regiones de la costa, sierra y selva, siendo la región amazónica, la más extensa y de mayor uniformidad topo-gráfica, la que presenta una menor densidad de puntos de observación."
+  },
+  "recommendations": [
+    {
+      "text": "Consultar la información y los avisos del servicio meteorológico durante la temporada de bajas temperaturas en el Perú.",
+      "quote": "Se recomienda visitar los siguientes enlaces web para acceder a la información y servicios que el SENAMHI pone a disposición de la población durante la temporada de bajas temperaturas:"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

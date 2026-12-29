@@ -116,7 +116,10 @@
       ],
       "place": "distrito de Tabalosos, provincia de Lamas",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Tabalosos, el café con árboles de Inga almacenó casi cuatro veces más carbono que el café sin sombra.",
@@ -139,9 +142,24 @@
       ],
       "place": "distrito de Tabalosos, provincia de Lamas",
       "period": "2022–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las mediciones se hicieron una sola vez y hubo una parcela por sistema. Los resultados podrían cambiar con más años de seguimiento, más parcelas o si se mide también el dióxido de carbono emitido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono en cuatro tipos de cobertura vegetal de Tabalosos, con mediciones y muestras tomadas entre septiembre de 2022 y enero de 2023.",
+    "quote": "The study was carried out in the annexes of the Tabalosos District in the province of Lamas, San Martín region in the Peruvian Amazon between September 2022 and January 2023 ( Figure 1 )."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar durante varios años las reservas de carbono y las emisiones en distintos usos del suelo de la Amazonía peruana.",
+      "quote": "In order to fully understand carbon stocks and their variability in these endangered ecosystems, we suggest follow-up studies on carbon stocks and emissions across different land uses in the Peruvian Amazon rainforest, which can lead to proper policy recommendations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -151,7 +151,10 @@
       ],
       "place": "Perú",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, las emisiones de metano de los residuos serían 150 % mayores que las calculadas en el inventario oficial.",
@@ -169,9 +172,24 @@
       ],
       "place": "Perú",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación peruana depende en parte de observaciones trasladadas desde otras zonas, porque hay pocos datos satelitales sobre los Andes. Los autores advierten que la atribución por sector depende de cómo se distribuyen espacialmente las emisiones en los inventarios previos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de metano de Sudamérica con observaciones satelitales de 2021 y datos de registros de emisiones.",
+    "quote": "We use 2021 TROPOMI and GOSAT satellite observations of atmospheric methane in an analytical inversion to quantify national methane emissions from South America at up to 25 km × 25 km resolution."
+  },
+  "recommendations": [
+    {
+      "text": "Usar registros nacionales que muestren dónde se producen las emisiones en los futuros cálculos para Sudamérica, cuando estén disponibles.",
+      "quote": "Using national, gridded inventories as prior estimates when available would not only reduce a major source of uncer-tainty in the inversion but would also make top-down results more policy-relevant."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

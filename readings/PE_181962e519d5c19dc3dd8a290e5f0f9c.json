@@ -41,7 +41,8 @@
       ],
       "place": "bosque de Cañoncillo",
       "period": "2017–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cañoncillo, el verdor de la vegetación se asoció más con la temperatura que con la lluvia entre 2017 y 2024.",
@@ -61,9 +62,17 @@
       ],
       "place": "bosque de Cañoncillo",
       "period": "2017–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La correlación no permite afirmar que la temperatura cause por sí sola los cambios en la vegetación. El estudio tampoco identifica otros factores que podrían influir en el verdor del bosque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de vegetación y registros de temperatura y lluvia del bosque de Cañoncillo entre 2017 y 2024.",
+    "quote": "Para el análisis se emplearon imágenes satelitales multitemporales destinadas a la obtención de índices NDVI estacionales, así como registros de temperatura y precipitación provenientes de fuentes oficiales y satelitales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

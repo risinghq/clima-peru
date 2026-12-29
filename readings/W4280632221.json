@@ -62,7 +62,8 @@
       ],
       "place": "ciudad de Chachapoyas",
       "period": "2016–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chachapoyas hay más viento en la época seca, sobre todo entre junio y agosto, que durante los meses de lluvia.",
@@ -82,7 +83,10 @@
       ],
       "place": "ciudad de Chachapoyas",
       "period": "2016–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Chachapoyas podrían funcionar molinos pequeños de eje vertical, pero el viento no alcanza para un parque eólico.",
@@ -101,9 +105,28 @@
       ],
       "place": "ciudad de Chachapoyas",
       "period": "2016–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las conclusiones se basan en una sola estación ubicada en el campus universitario, por lo que no representan necesariamente toda la ciudad ni otras localidades andinas. El estudio tampoco demuestra el rendimiento real o el costo de instalar los molinos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la velocidad y dirección del viento con datos horarios de una estación de Chachapoyas entre 2016 y 2020.",
+    "quote": "This study analyzed the winds between 2016 and 2020 using Wind Roses based on the above considerations."
+  },
+  "recommendations": [
+    {
+      "text": "Usar en Chachapoyas molinos de eje vertical de baja potencia para generar energía.",
+      "quote": "VAWTs of the Savonius and Darreius types are the most recommended."
+    },
+    {
+      "text": "Investigar el potencial de las energías renovables en zonas de gran diversidad y bajos recursos.",
+      "quote": "However, more research is needed on the potential use of renewable energies, such as wind energy, in these areas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

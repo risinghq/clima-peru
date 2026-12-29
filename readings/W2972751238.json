@@ -57,7 +57,10 @@
       ],
       "place": "altiplano de Puno",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Puno, recibir información sobre el tiempo se asoció con menores pérdidas de cosecha entre pequeños agricultores.",
@@ -81,9 +84,36 @@
       ],
       "place": "altiplano de Puno",
       "period": "2015–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La encuesta recoge recuerdos y opiniones de los agricultores. La comparación entre quienes recibieron información y quienes no la recibieron no demuestra que esa información causara la diferencia en las cosechas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 726 pequeños agricultores en Puno en diciembre de 2016 y calcularon el valor de las alertas de heladas con un modelo basado en esos datos.",
+    "quote": "To that end, we collected primary data in December 2016 through a cross-sectional household survey based on a representative sample of 726 individuals in the region of Puno in south-eastern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la calidad de los datos, aumentar las estaciones y mejorar los servicios de información del tiempo en Puno.",
+      "quote": "To realize the potential economic bene t of the frost forecast, data quality, station density, and meteorological service provision needs to be improved in the study region."
+    },
+    {
+      "text": "Crear servicios fáciles de usar con las comunidades, especialistas y proveedores de información del tiempo.",
+      "quote": "Participatory approaches must therefore be envisaged to develop user-friendly services that involve the target communities, the sec-toral experts, as well as the providers of meteorological services."
+    },
+    {
+      "text": "Incluir a los hogares más pobres para que tengan acceso a los servicios de información del tiempo.",
+      "quote": "In order to ensure equitable access to the services, attention must be paid to the inclusion of the poorest households as they tend to be more vulnerable than their wealthy counterparts."
+    },
+    {
+      "text": "Facilitar servicios financieros a los pequeños agricultores vulnerables de Puno para ayudarles a recuperarse.",
+      "quote": "Next to improving farmers' preparedness through better access to meteorological services, appropriate nancial mechanisms should be made available in order to strengthen coping mechanisms in the aftermath of an adverse meteorological event."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

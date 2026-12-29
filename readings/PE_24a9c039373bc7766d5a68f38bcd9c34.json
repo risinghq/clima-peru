@@ -58,7 +58,8 @@
       ],
       "place": "Pantanos de Villa y Paraíso",
       "period": "2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el lago Junín, el ibis disminuyó con los años, sobre todo después de la sequía de 2004-2005.",
@@ -78,9 +79,22 @@
       ],
       "place": "lago altoandino de Junín",
       "period": "2004-2005",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con las sequías se presenta como aparente, no como una causa probada. El texto no permite saber si la disminución en Junín se debe solo a la sequía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron datos propios, información bibliográfica y registros de aves de 1992 a 2015 en Ecuador, Perú, Bolivia, Argentina y Chile.",
+    "quote": "Data from us, GBIF, bibliographic information and the Neotropical Waterbird Census (1992 to 2015) show that this species occurs in Ecuador, Peru, Bolivia, Argentina, and Chile, with a core area in Peru and Bolivia."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el posible cruce del ibis de la puna con otras especies del mismo género.",
+      "quote": "La expansión distribucional requiere investigar la posible hibridación con las otras especies del género antes alopátridas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

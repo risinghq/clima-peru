@@ -40,7 +40,8 @@
       ],
       "place": "canal Querococha 3 Bases",
       "period": "2010–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Qaqacancha y Chacaypampa, varias tomas desvían hacia pastos altos el agua destinada a tres bases del canal.",
@@ -61,7 +62,8 @@
       ],
       "place": "Qaqacancha y Chacaypampa",
       "period": "2010–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Qaqacancha, Chacaypampa y Huancapiún, pagar 400 soles frenó el acceso formal al agua del canal.",
@@ -85,9 +87,26 @@
       ],
       "place": "Querococha 3 Bases",
       "period": "2010–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no separa con precisión la variación natural de las lluvias de una tendencia climática de largo plazo. Tampoco calcula cuánto de la escasez se debe al retroceso glaciar y cuánto a los conflictos y desvíos locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recorrieron el canal Querococha 3 Bases, en Áncash, durante un año de trabajo de campo para conocer los problemas de agua.",
+    "quote": "Durante el año de trabajo de campo, rara-mente había agua en todo el trayecto del canal."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener el diálogo y el intercambio de experiencias entre la población local y los expertos de los Andes peruanos.",
+      "quote": "Lo que se requiere para enfrentar los próximos años de derretimiento continuo de los glaciares es una reinterpretación de las interfaces y un diálogo e intercambio de experiencias continuo entre la po-blación local y los expertos."
+    },
+    {
+      "text": "Investigar las relaciones sociales relacionadas con el manejo del agua a mayor escala en los Andes peruanos.",
+      "quote": "Mientras que los estudios a nivel comunal nos brindan una imagen meticulosa de lo que pasa dentro de la comunidad, aún nos falta entender antropológicamente lo que está pasando a mayor escala y las dinámicas sociales en juego."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "cuencas Yonan y Las Paltas, río Jequetepeque",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las lluvias de enero a abril se relacionan con el agua disponible en el estiaje de Yonan; en Las Paltas, la relación ocurre de febrero a mayo.",
@@ -64,9 +65,34 @@
       ],
       "place": "cuencas Yonan y Las Paltas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir toda la regulación del agua únicamente a los ecosistemas, porque también influyen los suelos, la pendiente, la geología y la lluvia. Tampoco permite saber cómo cambiará el caudal en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon métodos para separar el agua subterránea de la que corre por la superficie en las cuencas de Yonan y Las Paltas, con datos de sedimentos.",
+    "quote": "La investigación tiene como objetivo identificar y caracterizar la influencia de los ecosistemas de montaña en el caudal directo y caudal base de las cuencas de Yonan y Las Paltas, para lo cual se aplicaron diversas metodologías para la separación del caudal base, incluyendo métodos gráficos, de filtros digitales y un método con trazador con la concentración de sedimentos en suspensión (SSC) como indicador de escorrentía superficial."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar la jalca de la cuenca del Jequetepeque, en especial los suelos ricos en materia orgánica y las zonas que ayudan a regular el agua.",
+      "quote": "Es importante implementar medidas de conservación en los ecosistemas de montaña tipo Jalca de la cuenca del Jequetepeque, principalmente para preservar las áreas de suelos con alto contenido de materia orgánica y las áreas con características de acuífero favorables para la regulación hídrica."
+    },
+    {
+      "text": "Investigar a menor escala cómo regulan el agua la jalca y la puna, tanto en la superficie como bajo tierra.",
+      "quote": "Es importante continuar comprendiendo el rol de los ecosistemas de montaña en la regulación hídrica, para lo cual es necesario realizar estudios a menor escala para comprender la dinámica de ecosistemas en específico, como por ejemplo la Jalca y la Puna."
+    },
+    {
+      "text": "Investigar los efectos sobre el agua de las mejoras aplicadas en las zonas de intervención.",
+      "quote": "Pero a la vez continuar realizando investigaciones científicas en las zonas de intervención, para encontrar un equilibrio entre las implementaciones de mejora y los efectos que podrían generar, tales como una elevada evapotranspiración que afectaría el caudal en estiaje."
+    },
+    {
+      "text": "Investigar formas fáciles y económicas de distinguir el agua subterránea de la que corre por la superficie.",
+      "quote": "En el presentes estudio se plantea a la concentración de sedimentos en suspensión (SSC) como una opción, pero es necesario seguir estudiando la aplicación de otros trazadores que sean de fácil medición y de bajo costo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

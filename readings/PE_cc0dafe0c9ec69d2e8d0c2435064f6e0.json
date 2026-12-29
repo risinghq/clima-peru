@@ -46,7 +46,8 @@
       ],
       "place": "cuenca Sibinacocha",
       "period": "1984–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Sibinacocha, el área de los cuerpos de agua aumentó tras el represamiento de la laguna en 1996.",
@@ -70,7 +71,8 @@
       ],
       "place": "laguna Sibinacocha",
       "period": "1984–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Sibinacocha, humedales y pastizales tendieron a cambiar en sentido opuesto a lo largo de los años.",
@@ -93,9 +95,34 @@
       ],
       "place": "cuenca Sibinacocha",
       "period": "1984–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las correlaciones y regresiones no prueban que la temperatura haya causado por sí sola los cambios. El aumento del agua también estuvo ligado al represamiento de la laguna en 1996 y el clima fue estimado con un modelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las áreas de los ecosistemas con datos de lluvia y temperatura en la cuenca Sibinacocha entre 1984 y 2020.",
+    "quote": "El presente trabajo de investigación analiza la variación del área de los ecosistemas y el cambio climático en la cuenca Sibinacocha entre los años de 1984 al 2020, para determinar la relación entre ambas variables."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo los cambios del clima y de los ecosistemas afectan la regulación del agua en la cuenca Sibinacocha.",
+      "quote": "Se recomienda el desarrollo de investigaciones hidrológicas para conocer las implicancias de los cambios del clima y ecosistemas sobre los servicios de regulación hídrica de ecosistemas como los cuerpos de agua, humedales y pastizales."
+    },
+    {
+      "text": "Investigar los cambios en la cobertura de los ecosistemas de alta montaña del sur del Perú.",
+      "quote": "Se recomienda realizar mayores investigaciones respecto a los cambios en la cobertura de ecosistemas encontrados en alta montaña en la zona sur del Perú, donde se han encontrado pocas investigaciones realizadas en este ámbito."
+    },
+    {
+      "text": "Describir las características de las cuencas para identificar sus ecosistemas y comprender las alteraciones externas.",
+      "quote": "Dentro de las recomendaciones basados en los resultados de la presenta investigación, primeramente, se resalta la importancia de caracterizar las cuencas para los estudios de teledetección e identificación de ecosistemas."
+    },
+    {
+      "text": "Usar programas gratuitos para obtener y elaborar datos en futuras investigaciones sobre ecosistemas de alta montaña.",
+      "quote": "Para futuros estudios en ecosistemas de alta montaña relacionando a factores ecológicos, climáticos e hidrológicos, se recomienda el uso de software libre para la obtención y desarrollo de información."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

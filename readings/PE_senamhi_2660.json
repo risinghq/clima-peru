@@ -39,7 +39,8 @@
       ],
       "place": "Villa María del Triunfo",
       "period": "mayo de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Villa María del Triunfo, el monóxido de carbono tendió a bajar cuando aumentó la temperatura del aire.",
@@ -59,7 +60,8 @@
       ],
       "place": "Villa María del Triunfo",
       "period": "mayo de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Villa María del Triunfo, una mayor humedad coincidió con menos partículas en el aire, monóxido de carbono y dióxido de nitrógeno.",
@@ -79,9 +81,27 @@
       ],
       "place": "Villa María del Triunfo",
       "period": "mayo de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las asociaciones observadas no prueban que la temperatura, la humedad o el viento causen por sí solos los cambios en la contaminación. Los datos corresponden a mayo de 2018 y no permiten describir todo el año ni otras zonas de Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Instalar más estaciones de calidad del aire y del tiempo en los distritos de Lima Metropolitana.",
+      "quote": "Se recomienda implementar más estaciones de calidad de aire y meteorológica, para tener una mayor vigilancia en los distritos de Lima Metropolitana, en vista de que cada distrito tiene su propio contexto y problemas ambientales."
+    },
+    {
+      "text": "Usar instrumentos de gestión ambiental para planificar y seguir acciones en Villa María del Triunfo.",
+      "quote": "Se recomienda a las autoridades de la municipalidad de Villa María del Triunfo instrumentos de gestión como es el Plan Anual de Fiscalización Ambiental (PLANEFA) cumpliendo los lineamientos prácticos para la planificación y seguimiento de las acciones que se desarrollan para promover el cumplimiento ambiental y tomar decisiones respecto a la gestión de calidad de aire en el distrito, ayudando a disminuir la contaminación del aire previniendo daños en la salud de las personas y el ambiente."
+    },
+    {
+      "text": "Investigar con datos históricos la relación entre contaminantes y tiempo en las distintas zonas y estaciones de Lima Metropolitana.",
+      "quote": "Se recomienda que se realice estudios similares y comparativos con datos históricos en las diferentes zonas de Lima Metropolitana; ya que, esto ayudaría a entender con más precisión la relación existente entre los contaminantes atmosféricos y las variables meteorológicas en las distintas estaciones del año de esta manera se obtendrá patrones de comportamiento entre ellos y determinar que otros factores se ven involucrados en la relación de estos; promoviendo de esta manera investigaciones de nivel de causa – efecto."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

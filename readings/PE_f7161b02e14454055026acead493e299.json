@@ -40,9 +40,24 @@
       ],
       "place": "cordillera Blanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no cuantifica cuánto podrían fallar los proyectos ni mide sus efectos en la población. Presenta un análisis de caso y una revisión de avances, por lo que sus conclusiones no describen todas las montañas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron un caso en la cordillera Blanca y documentaron avances institucionales, científicos y de proyectos de adaptación en el Perú.",
+    "quote": "El presente estudio documenta los principales avances en tres ámbitos: el institucional, el de la generación de conocimiento científico y el de los proyectos de adaptación frente al cambio climático en el Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar y ejecutar proyectos de adaptación en el Perú que consideren las condiciones físicas y sociales locales y externas.",
+      "quote": "A partir de estas evidencias, se discute la importancia de estudiar los ecosistemas de montaña desde el concepto de cambio global y se identifican tres retos para la adaptación efectiva en el Perú: a) compatibilizar las activida¬des productivas y los modos de vida con la realidad hidrológica; b) elaborar y ejecutar proyectos de adaptación que tomen en cuenta la realidad física y social en su ámbito de estudio, así como las realidades externas; y c) integrar investigaciones físicas y sociales en las políticas públicas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

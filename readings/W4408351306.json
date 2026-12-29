@@ -65,9 +65,24 @@
       ],
       "place": "Nuevo San Pedro, Campo Verde",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los autores estudiaron una sola pareja de bosque y plantación, por lo que los resultados no representan necesariamente toda la Amazonía peruana. No midieron las emisiones de las pilas de hojas de palma ni las de la quema inicial.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron los gases del suelo en un bosque degradado y una plantación de palma de Ucayali durante 11 meses, con tres cantidades de abono.",
+    "quote": "GHG and environmental parameters were monitored monthly for 11 months and (bi)daily when fertilizing the OP, with measurements taken both near and far from trees/palms."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar el muestreo en bosques y plantaciones de palma de distintas edades para comprobar si la reducción de emisiones compensa la pérdida de carbono.",
+      "quote": "However, to determine whether this offset is a consistent trend, further sampling of additional degraded forests and oil palm plantations of varying age is necessary."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

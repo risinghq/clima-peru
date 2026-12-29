@@ -61,9 +61,22 @@
       ],
       "place": "Cordillera Huaytapallana",
       "period": "4–13 de septiembre de 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo espacial se ejecutó para un solo episodio de alta contaminación, entre agosto y septiembre de 2022. El estudio estima aportes potenciales, pero no demuestra cuánto hollín se depositó en el hielo ni cuánto aceleró su derretimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron observaciones de hollín de 2022 a 2023 con simulaciones y recorridos del aire para analizar su transporte hacia el Huaytapallana.",
+    "quote": "Para abordar este problema, este estudio combinó observaciones de BC recopiladas entre 2022 y 2023 con simulaciones del modelo WRF-Chem, y retrotrayectorias de HYSPLIT para analizar su transporte e identificar zonas de mayor influencia de fuentes emisoras de BC."
+  },
+  "recommendations": [
+    {
+      "text": "Reducir las emisiones de hollín asociadas a incendios forestales y actividades humanas locales en la alta montaña.",
+      "quote": "Los resultados de este estudio muestran que reducir sus emisiones, en particular las asociadas con incendios forestales y actividades humanas locales, es fundamental para disminuir sus impactos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

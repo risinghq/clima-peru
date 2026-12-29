@@ -53,7 +53,10 @@
       ],
       "place": "corredor minero Arequipa–Moquegua–Tacna",
       "period": "2026–2040",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el sur del Perú, la geotermia cubriría con alta confiabilidad la nueva demanda minera en 14% de los casos si coinciden cortes y menor producción.",
@@ -79,7 +82,10 @@
       ],
       "place": "corredor minero Arequipa–Moquegua–Tacna",
       "period": "hacia 2040",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Para las minas del sur peruano, un campo geotérmico sería más barato que el sol y el viento con almacenamiento en 81% de los casos.",
@@ -104,7 +110,10 @@
       ],
       "place": "corredor minero Arequipa–Moquegua–Tacna",
       "period": "desde 2033",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Para las minas del sur peruano, un campo geotérmico sería más barato que el sol y el viento con almacenamiento en 81% de los casos.",
@@ -129,9 +138,19 @@
       ],
       "place": "corredor minero Arequipa–Moquegua–Tacna",
       "period": "desde 2033",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las probabilidades dependen de supuestos sobre exploración, retrasos, demanda y fallas, porque los campos aún no tienen perforación profunda confirmatoria. La comparación de costos vale para minas cercanas y desde 2033; no incluye el costo del gasoducto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon con datos públicos la capacidad y los costos de ocho campos geotérmicos para abastecer la nueva demanda minera de Arequipa, Moquegua y Tacna entre 2026 y 2040.",
+    "quote": "We assessed whether, at what cost and by when eight geothermal fields of the Southern Volcanic Axis could supply the incremental mining demand of the Arequipa–Moquegua–Tacna corridor in 2026–2040, combining Monte Carlo simulation of correlated exploration success and schedules, a system levelized cost of electricity (LCOE) delivered to the mine, and an AHP–TOPSIS multi-criteria analysis."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

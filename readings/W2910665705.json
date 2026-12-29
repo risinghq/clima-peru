@@ -54,9 +54,28 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo no se basó en mediciones de la composición de los gases ni de los líquidos de cada relleno; los autores usaron datos bibliográficos. El estudio no comparó alternativas de manejo de residuos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los impactos de los rellenos sanitarios del Perú, considerando la composición de los residuos y las condiciones locales.",
+    "quote": "The main parameters of this model include waste composition and the characteristics and treatment of the leachate and landfill gas, taking into consideration local parameters such as temperature, humidity and precipitation intensity."
+  },
+  "recommendations": [
+    {
+      "text": "Reemplazar los botaderos abiertos por rellenos sanitarios en el Perú.",
+      "quote": "Efforts must be made to conduct a change from open dumpsites to sanitary landfills, reaching an adequate and sustainable waste management system."
+    },
+    {
+      "text": "Mejorar los rellenos sanitarios del Perú.",
+      "quote": "The removal of open dumpsites and the improvement of sanitary landfills are some of the challenges that Peru should meet in the not too distant future."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

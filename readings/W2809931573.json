@@ -62,7 +62,10 @@
       ],
       "place": "El Monte, distrito de Catache",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En El Monte, Cajamarca, un sistema solar con baterías podría reducir las emisiones durante los 25 años de vida previstos para el proyecto.",
@@ -85,9 +88,28 @@
       ],
       "place": "El Monte, distrito de Catache",
       "period": "25 años",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de una simulación y de un solo poblado, por lo que no permiten asegurar los mismos costos o reducciones de emisiones en todas las comunidades rurales del Perú. El propio artículo señala que falta estudiar las condiciones ambientales futuras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon siete sistemas de energía en El Monte, Cajamarca, con datos de demanda, recursos naturales y costos, mediante una simulación.",
+    "quote": "Surveys and field studies were used to evaluate the socioeconomic characteristics, availability of renewable energy resources, and energy demand of this region."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la relación entre instalar sistemas de energía y las condiciones ambientales que afrontarán las poblaciones rurales.",
+      "quote": "Therefore, it is recommended that future research is conducted on the relationship between the implementation of the HES and the environmental conditions to be faced by populations from these rural areas in the coming year."
+    },
+    {
+      "text": "Permitir que los programas de electrificación rural cubran necesidades de ingresos, entretenimiento y educación.",
+      "quote": "A successful rural electrification program should allow the diversified application of this energy, including money income, entertainment, and education."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

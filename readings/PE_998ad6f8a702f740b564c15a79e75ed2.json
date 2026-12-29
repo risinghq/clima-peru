@@ -55,9 +55,28 @@
       ],
       "place": "cuenca del río Piura",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El modelo solo pronostica el caudal en Los Ejidos y necesita al menos tres días seguidos de datos. No demuestra que evite inundaciones ni que funcione igual en otras cuencas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Ajustaron tres modelos para pronosticar el caudal en Los Ejidos, Piura, con datos de lluvia y caudal de estaciones durante 2017.",
+    "quote": "With the hydro-meteorological information of that year, three models of deterministic forecast of the flow in Los Ejidos have been adjusted by means of multiple linear regression, with 12 hours of anticipation for maximum events, starting from daily precipitation and upstream flows, coming from conventional and automatic stations."
+  },
+  "recommendations": [
+    {
+      "text": "Reforzar la difusión de datos de las estaciones de la cuenca del río Piura para mantenerla durante eventos extremos.",
+      "quote": "Asimismo es oportuno reforzar el sistema de difusión de la información, tanto de las estaciones convencionales como de las automáticas, para garantizar el funcionamiento ininterrumpido durante eventos extremos."
+    },
+    {
+      "text": "Simular la falta de datos de alguna estación en la cuenca del río Piura para mantener los pronósticos oportunos.",
+      "quote": "Se recomienda continuar profundizando el trabajo de modelación, simulando la eventual ausencia de datos de alguna estación, obteniendo nuevos parámetros que permitan seguir contando con las predicciones oportunas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

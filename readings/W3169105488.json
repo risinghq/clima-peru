@@ -118,7 +118,8 @@
       ],
       "place": "Iquitos, Amazonía peruana",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Tras lluvias torrenciales, el suelo del pantano boscoso de Iquitos liberó mucho óxido nitroso.",
@@ -141,9 +142,17 @@
       ],
       "place": "Iquitos, Amazonía peruana",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "No midieron la fotosíntesis, por lo que no pueden calcular el balance neto de dióxido de carbono. La campaña cubrió solo tres sitios y una medición en septiembre de 2019, así que no representa toda la Amazonía ni todas las estaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron gases con cámaras opacas y factores ambientales en tres lugares con distintas alteraciones, en Iquitos, durante septiembre de 2019.",
+    "quote": "We observed fluxes of the three GHGs using opaque chambers and measured potential environmental factors in three sites under various disturbance histories: 1) a Mauritia flexuosa palm-dominated swamp forest, 2) toe-slope swamp forest grown in 12 years on fallow pasture and banana plantation, and 3) slash-and-burn cassava field."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

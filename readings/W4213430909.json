@@ -118,7 +118,8 @@
       ],
       "place": "Reserva de Biosfera del Manu",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Manu, las plantas de frutos grandes podrían seguir mejor el calentamiento que las de frutos pequeños, según las simulaciones.",
@@ -140,9 +141,26 @@
       ],
       "place": "Reserva de Biosfera del Manu",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las distancias de transporte de semillas son simulaciones y necesitan más comprobación con observaciones. El cálculo no incluye el transporte por mamíferos ni las diferencias en los tiempos de maduración de las plantas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con simulaciones el transporte de semillas de 343 especies en el Manu y lo compararon con cambios previstos de temperatura hasta 2070.",
+    "quote": "Using simulations based on the functional traits of avian frugivores and fruiting plants, we quantified the number of long‐distance dispersal (LDD) events that woody plant species would require to track projected temperature shifts on a tropical mountain by the year 2070 under different greenhouse gas emission scenarios [representative concentration pathway (RCP) 2.6, 4.5 and 8.5]."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo los efectos de los animales en las plantas cambian su evolución y la composición de sus comunidades ante el cambio climático.",
+      "quote": "Further studies are required to test the extent to which such in-direct, animal-mediated effects on plant traits trigger changes in plant evolution and community structure under climate change (Nascimento et al., 2020; Sales et al., 2021)."
+    },
+    {
+      "text": "Analizar la relación entre las características de plantas y aves y sus interacciones en distintos sistemas de dispersión de semillas.",
+      "quote": "Nevertheless, anal-yses of the relationships between traits and interaction probabilities in different seed-dispersal systems, based on empirical interaction data, are needed and could inform future modelling studies by ad-justing the trait-matching model to different regional species pools."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

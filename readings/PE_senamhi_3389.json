@@ -42,7 +42,8 @@
       ],
       "place": "Portachuelo, Talara",
       "period": "enero de 1992",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Portachuelo, la potencia del viento alcanzó su mayor valor de enero a las 2 de la tarde.",
@@ -65,7 +66,8 @@
       ],
       "place": "Portachuelo, Talara",
       "period": "enero–marzo de 1992",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Portachuelo, el viento sopló desde el sur en tres de cada cuatro registros de enero.",
@@ -88,9 +90,17 @@
       ],
       "place": "Portachuelo, Talara",
       "period": "enero–marzo de 1992",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe solo analiza enero, febrero y marzo de 1992, por lo que no permite afirmar cómo es el viento durante todo el año ni en otros años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de viento de dos estaciones de Portachuelo y una del aeropuerto de Talara entre enero y marzo de 1992.",
+    "quote": "Al comparar las estaciones anemométricas Bateria 203 y 206 ubicadas en la zona de Portachuelo, se aprecia que la primera registró la mayor intensidad de viento durante el verano 92 (enero a marzo)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

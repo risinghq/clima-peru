@@ -43,9 +43,17 @@
       ],
       "place": "estación Arahuay, cuenca del río Chillón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se limitan a las estaciones y periodos revisados en la cuenca del Chillón y sus alrededores. El propio estudio señala que no existe un único método de completación que sea mejor para todos los casos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros mensuales de lluvia de 20 estaciones dentro y fuera de la cuenca del Chillón, con períodos variables.",
+    "quote": "La información pluviométrica usada corresponde a 20 estaciones alrededor del área de trabajo con un período variable"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

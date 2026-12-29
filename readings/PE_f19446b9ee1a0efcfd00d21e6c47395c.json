@@ -44,7 +44,10 @@
       ],
       "place": "finca cafetalera San Alberto, Oxapampa",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Alberto, procesar café aportó casi una cuarta parte de las emisiones; tratar las aguas residuales fue la actividad que más aportó en esa etapa.",
@@ -68,9 +71,33 @@
       ],
       "place": "finca cafetalera San Alberto, Oxapampa",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio corresponde a una sola finca y a un periodo de un año, por lo que no permite generalizar sus resultados a todo el café de Pasco o del Perú. Tampoco prueba qué medidas reducirían las emisiones, porque no evaluó alternativas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Investigar alternativas para reducir las emisiones del compostaje y del tratamiento de aguas residuales.",
+      "quote": "Realizar estudios sobre el análisis de alternativas que impliquen una reducción de las emisiones de GEI en los procesos de compostaje y en el tratamiento de las aguas residuales."
+    },
+    {
+      "text": "Investigar el efecto de un plan de fertilización que reduzca las emisiones de gases.",
+      "quote": "Considerar realizar un estudio sobre el efecto de un plan de fertilización que implique la disminución de las emisiones de GEI."
+    },
+    {
+      "text": "Medir en las parcelas las emisiones de las distintas fuentes de nitrógeno con cámaras estáticas.",
+      "quote": "Realizar estudios sobre las emisiones de GEI proveniente de las diferentes fuentes de la aplicación de fuentes de nitrógeno con cámaras estáticas en las parcelas, para recolectar las muestras de dióxido de nitrógeno, ya que otorga datos más precisos."
+    },
+    {
+      "text": "Investigar estrategias para reducir las emisiones de gases en la finca San Alberto.",
+      "quote": "Estudiar un plan de estrategias de reducción y mitigación de las emisiones de GEI para la Finca cafetalera orgánica “San Alberto”."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

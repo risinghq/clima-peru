@@ -61,9 +61,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto disponible no precisa qué zonas del Perú serían favorables ni para qué años se hicieron las proyecciones. Tener condiciones favorables para el insecto no significa que la plaga vaya a establecerse allí.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos climáticos dónde podría vivir la chicharrita del maíz en el mundo bajo distintos escenarios de cambio climático.",
+    "quote": "We modelled the effects of climate change on this pest using three Global Climate Models under two Representative Concentration Pathways (RCPs) using MaxEnt software."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,7 +54,8 @@
       ],
       "place": "cuenca del Pacífico peruana",
       "period": "1981–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las olas de calor y sequías repentinas simultáneas se concentran en la costa y partes del norte de la Amazonía peruana.",
@@ -74,7 +75,8 @@
       ],
       "place": "costa y norte de la Amazonía peruana",
       "period": "1981–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, las olas de calor fueron más severas durante los grandes fenómenos de El Niño de 1982–83 y 1997–98.",
@@ -91,9 +93,22 @@
       ],
       "place": "Perú",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica la coincidencia temporal entre calor y sequía, pero no demuestra dependencia estadística, causalidad ni el papel de la interacción entre suelo y atmósfera.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios de lluvia, temperaturas y evaporación potencial en todo el Perú entre 1981 y 2015 para identificar olas de calor y sequías repentinas.",
+    "quote": "To identify heatwaves and flash droughts, we used high-resolution gridded long-term historical daily climate data from 1981 to 2015, including precipitation, maximum and minimum temperature, and potential evapotranspiration data (Table 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen el transporte de aire a gran escala y la interacción entre la tierra y la atmósfera en los episodios simultáneos.",
+      "quote": "Future work could therefore investigate the relative Neuromatch Impact Scholars Program 2025 | July 18, 2026 6 of 8 | Vega-Jácome et al., 2026 roles of large-scale advection and local land–atmosphere feedbacks in driving the changes in compound FDHW extremes identified here."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

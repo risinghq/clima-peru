@@ -80,7 +80,8 @@
       ],
       "place": "costa central y selva alta del norte",
       "period": "2001–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa norte del Perú hubo 56 casos de dengue por cada 100 000 habitantes cuando coincidieron ciertas condiciones del clima.",
@@ -101,7 +102,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "2001–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En seis zonas del Perú, ciertas condiciones del clima podrían ayudar a anticipar aumentos del dengue con semanas de anticipación.",
@@ -125,9 +127,22 @@
       ],
       "place": "seis zonas climáticas con más dengue en Perú",
       "period": "2001–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las estaciones meteorológicas no representan por completo las diferencias climáticas locales. El análisis tampoco consideró medidas de control, condiciones sociales ni otros factores que influyen en el dengue.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos semanales del clima y casos de dengue en distritos de seis zonas del Perú, entre 2001 y 2022.",
+    "quote": "Average weekly climate variables along with weekly dengue incidence rates from 2001 and 2022 were analyzed in districts grouped by its climate zone."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar modelos que incluyan factores climáticos y no climáticos para comprender mejor los casos de dengue en el Perú.",
+      "quote": "To better capture the complexity of dengue incidence, epidemiological models that incorporate both climatic and non-climatic factors should be developed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

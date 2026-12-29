@@ -42,7 +42,8 @@
       ],
       "place": "cuenca del río Lurín",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Rímac, los picos de las crecidas podrían bajar hasta 36 %, mientras el caudal en época seca subiría hasta 38 %.",
@@ -65,7 +66,8 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Chillón, el agua anual podría aumentar, pero el Alto Chillón podría perder 13 % de su caudal promedio.",
@@ -88,7 +90,8 @@
       ],
       "place": "subcuenca Alto Chillón",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Alto Mantaro, el agua podría aumentar al inicio, pero disminuir 9 % durante los cinco años más secos.",
@@ -111,9 +114,34 @@
       ],
       "place": "cuenca alta del Mantaro",
       "period": "2041–2045",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones basadas en modelos y escenarios de emisiones, no mediciones del futuro. El estudio señala que falta comparar la oferta proyectada con la demanda futura de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la disponibilidad futura de agua con escenarios climáticos en las cuencas del Chillón, Rímac, Lurín y Alto Mantaro hasta 2045.",
+    "quote": "Asi, describir la relación entre la variabilidad del clima y los recursos hídricos es sin duda un tema complejo de investigación, y más aún cuando se quiere determinar una proyección a futuro; en esta oportunidad el SENAMHI ha logrado este objetivo utilizando escenarios climáticos del CMIP5 (5to reporte del IPCC), procesar esta información a escala de cuenca, utilizando técnicas avanzadas de modelamiento numérico obteniendo de esta manera simulaciones de la oferta hídrica hasta el nivel de subcuencas."
+  },
+  "recommendations": [
+    {
+      "text": "Usar las proyecciones de clima y agua para actualizar los planes maestros de la empresa de agua de Lima.",
+      "quote": "Los escenarios del clima y de la disponibilidad hídrica proyectados por quinquenio deberán ser utilizados para la actualización de los planes maestros de SEDAPAL; en ese sentido se recomienda tener en cuenta en la construcción de los escenarios de gestión hídrica los resultados de las variaciones más críticas de la oferta de agua obtenidos por cada quinquenio."
+    },
+    {
+      "text": "Proyectar la demanda de agua para el mismo periodo que las proyecciones de disponibilidad.",
+      "quote": "Para complementar el estudio se deben hacer proyecciones de demanda de agua para el mismo horizonte de los escenarios de disponibilidad hídrica elaborados."
+    },
+    {
+      "text": "Instalar estaciones de seguimiento del clima y el agua en las zonas con falta o exceso de agua.",
+      "quote": "En subcuencas críticas identificadas por deficiencia o excesos hídricos es importante establecer estaciones de monitoreo hidrometeorológico para hacer el seguimiento de las prácticas adaptativas que se implemente."
+    },
+    {
+      "text": "Priorizar sensores automáticos con transmisión en tiempo real en San Mateo y río blanco para alertar sobre inundaciones en el Rímac.",
+      "quote": "Se debe resolver la instrumentación hidrológica en los puntos de control de San Mateo y río blanco, que son estaciones convencionales del SENAMHI; la potenciación de dichas estaciones con sensores hidrométricos automáticos con transmisión en tiempo real debe priorizarse en apoyo al sistema de Monitoreo y Alerta Temprana de inundaciones en la cuenca del Rímac."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

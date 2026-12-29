@@ -43,7 +43,8 @@
       ],
       "place": "cuencas de los ríos Rímac y Mantaro",
       "period": "1970–2039",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pongor, en el Mantaro, el caudal podría bajar entre julio y noviembre, sobre todo en septiembre, según una simulación.",
@@ -66,7 +67,8 @@
       ],
       "place": "Pongor, cuenca del río Mantaro",
       "period": "2030–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quitaracsa, en la cuenca del Santa, el caudal de junio podría perder casi cuatro de cada diez partes de su volumen.",
@@ -89,9 +91,34 @@
       ],
       "place": "Quitaracsa, cuenca del río Santa",
       "period": "2030–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones para un escenario climático y no predicciones exactas. Los autores advierten incertidumbre en los caudales naturales del Rímac y que algunas variables se mantuvieron constantes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con simulaciones climáticas la disponibilidad de agua superficial en las cuencas del Santa, Rímac y Mantaro para 2030-2039.",
+    "quote": "Por último, se presenta y discute los resultados de la disponibilidad hídrica superficial para el horizonte 2030-39 en los puntos de control hidrológico más importantes considerados de las tres cuencas para el escenario A1B de los modelos climáticos antes mencionados."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar el agua superficial disponible en las cuencas con potencial para generar electricidad.",
+      "quote": "Evaluar la disponibilidad hídrica superficial, en las cuencas con potencial hidroenergético, a fin de conocer su distribución y variabilidad espacial y temporal."
+    },
+    {
+      "text": "Complementar los cálculos con la evolución de la generación de electricidad con agua y su valor económico.",
+      "quote": "Es importante que el estudio se complemente, con el comportamiento y tendencia de la generación de energía hidroeléctrica y su valoración económica."
+    },
+    {
+      "text": "Actualizar periódicamente los cálculos de las tres cuencas con nuevas proyecciones del clima y del agua.",
+      "quote": "Realizar las actualizaciones periódicas de estudio en base a nuevos escenarios hidroclimáticos que se generen."
+    },
+    {
+      "text": "Mejorar los cálculos para ajustar las proyecciones climáticas a cada cuenca.",
+      "quote": "Desarrollar nuevas mejoras a los procesos estadísticos y matemáticos, para la adecuación e interpolación de los escenarios climáticos a nivel de cuencas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

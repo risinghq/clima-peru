@@ -70,7 +70,8 @@
       ],
       "place": "costa de Perú y Chile",
       "period": "1993–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "A largo plazo, la energía de los remolinos disminuyó frente a Perú y aumentó frente al centro de Chile.",
@@ -94,9 +95,30 @@
       ],
       "place": "frente a Perú y Chile central",
       "period": "1958–2008",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio mide principalmente la actividad de remolinos en la superficie; sus efectos sobre oxígeno, pesca o productividad no se cuantifican directamente. Las tendencias de varias décadas provienen en buena parte de simulaciones y pueden estar afectadas por limitaciones del forzamiento atmosférico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 26 años de datos satelitales y usaron simulaciones del mar entre 1958 y 2008 frente a Perú y Chile.",
+    "quote": "Here we use 26 years of satellite altimeter data and regional oceanic modeling to investigate the modulation of eddy kinetic energy (EKE) off Peru and Chile by ENSO, the main mode of natural variability in the tropical Pacific."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar por qué los remolinos frente a Perú y Chile responden de formas distintas a los episodios fuertes de El Niño del Pacífico oriental.",
+      "quote": "The reasons why there is a diversity in the response of EKE to strong EP El Niño events would deserve further investigation."
+    },
+    {
+      "text": "Investigar si los datos representan bien las corrientes bajo la superficie del Pacífico ecuatorial oriental durante El Niño de 1972 y 1973.",
+      "quote": "Whether or not the SODA data accounts realistically for the subsurface circulation in the eastern equatorial Pacific during the 1972/1973 El Niño event would need further investigation, which is difficult to address owing to the paucity of data during that period."
+    },
+    {
+      "text": "Investigar cómo El Niño puede causar cambios en la zona con poco oxígeno del Pacífico sudeste.",
+      "quote": "Such a process of ENSO-induced variability of the OMZ would deserve further study from the same experimental set up used here16, which is planned for future work."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

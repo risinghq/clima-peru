@@ -50,7 +50,8 @@
       ],
       "place": "glaciar Huaytapallana",
       "period": "1987–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Huaytapallana, el hielo tiende a crecer con La Niña y a reducirse con El Niño, aunque la tendencia general es a la baja.",
@@ -71,9 +72,17 @@
       ],
       "place": "glaciar Huaytapallana",
       "period": "1987–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo estudia un solo glaciar y no permite atribuir toda la pérdida de hielo únicamente a El Niño, La Niña o al aumento de temperatura. Las imágenes corresponden a años puntuales, no a una medición continua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales del glaciar Huaytapallana en años de El Niño, La Niña y años normales, entre 1987 y 2010.",
+    "quote": "Aplicando la técnica multifractal, el método de la caja de contar, la diferencia normalizada del índice de nieve NDSI y la relación de bandas de imágenes satelitales 3/5 se analizó el comportamiento de la superficie glaciar del nevado Huaytapallana, ubicado en la cordillera Central de Perú en años en que se presentaron los eventos El Niño, La Niña y años normales desde 1987 al 2010."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

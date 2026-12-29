@@ -114,7 +114,8 @@
       ],
       "place": "bosques montanos nublados del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En bosques nublados del Perú, musgos, hepáticas y suelo de las copas pueden retener agua equivalente a una lluvia de 20 milímetros.",
@@ -135,9 +136,17 @@
       ],
       "place": "bosques montanos nublados del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber cómo cambiará en el futuro la altura de la base de las nubes. Solo propone usar los isótopos para seguir posibles cambios asociados al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la distribución de musgos y hepáticas en las copas de los árboles de nueve bosques del Perú, desde la Amazonía hasta los Andes.",
+    "quote": "Canopy access was used to analyse the distribution and vertical stratification of bryophyte epiphytes within tree crowns at nine forest sites across a 3400 m elevational gradient in Peru, from the Amazonian basin to the high Andes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

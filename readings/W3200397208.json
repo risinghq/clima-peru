@@ -74,7 +74,8 @@
       ],
       "place": "acuífero Caplina/Concordia",
       "period": "2002–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hasta 2040, el acuífero de Tacna podría seguir agotándose y el agua de mar podría avanzar bajo distintos escenarios de manejo y clima.",
@@ -94,9 +95,22 @@
       ],
       "place": "acuífero Caplina/Concordia",
       "period": "2020–2040",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que una medida específica resolverá el problema, porque todos los escenarios simulados mantuvieron la insostenibilidad. Tampoco separa cuánto del deterioro futuro se deberá al clima y cuánto a la extracción de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon ocho escenarios de manejo del agua y posibles cambios del clima en el acuífero compartido por Perú y Chile, entre 2020 y 2040.",
+    "quote": "Finally, eight scenarios, considering various water resource management options proposed by the authority and potential climatic trends (CMIP6), were simulated from 2020 to 2040."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir a las partes interesadas de Perú, Chile y Bolivia en las medidas para responder a la situación del acuífero.",
+      "quote": "The study concludes that the aquifer system will remain unsustainable for the next 20 years, regardless of the selected scenarios, and suggests that any mitigation measure requires the participation of stakeholders from Peru, Chile, and Bolivia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

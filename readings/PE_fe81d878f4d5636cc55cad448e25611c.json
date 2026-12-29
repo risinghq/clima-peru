@@ -67,7 +67,8 @@
       ],
       "place": null,
       "period": "verano 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Al sur de Mórrope dominaron algas microscópicas costeras; al norte, especies de aguas cálidas llegaron hasta 50 millas náuticas mar adentro.",
@@ -93,7 +94,8 @@
       ],
       "place": "Mórrope y litoral al sur",
       "period": "verano 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el mar peruano apareció un indicador de aguas frías, principalmente al sur del litoral y cerca de la costa.",
@@ -119,9 +121,17 @@
       ],
       "place": "Pisco–Punta Infiernillos",
       "period": "verano 2017",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio describe una campaña de marzo y abril de 2017, no todo el año ni todos los años. No permite medir directamente cuánto alimento recibieron los peces ni atribuir todos los cambios únicamente a El Niño Costero.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 183 muestras recogidas con red y 25 con botellas a 10 m de profundidad en el mar peruano, durante marzo y abril de 2017.",
+    "quote": "Se analizaron 183 muestras recolectadas con red estándar de fitoplancton y 25 muestras obtenidas con botellas Niskin a 10 m de profundidad."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

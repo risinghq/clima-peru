@@ -55,7 +55,8 @@
       ],
       "place": "cuenca media del río Chillón",
       "period": "septiembre 2024–abril 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Casapalca, cuenca alta del Rímac, se registró la lluvia diaria más intensa del periodo.",
@@ -78,7 +79,8 @@
       ],
       "place": "Casapalca, cuenca alta del río Rímac",
       "period": "28 de octubre de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Lurín, la lluvia de septiembre a abril duplicó lo normal en Santiago de Tuna.",
@@ -101,9 +103,17 @@
       ],
       "place": "Santiago de Tuna, cuenca media del río Lurín",
       "period": "septiembre 2024–abril 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe describe lo ocurrido entre septiembre de 2024 y abril de 2025; no permite pronosticar lluvias futuras. Tampoco mide daños, deslizamientos ni efectos directos en la población o la agricultura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros diarios de lluvia de estaciones en las cuencas del Chillón, Rímac y Lurín, del 1 de septiembre de 2024 al 30 de abril de 2025.",
+    "quote": "Se utilizaron las precipitaciones diarias (mm/día) registradas durante el período del 1 de septiembre de 2024 al 30 de abril de 2025."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

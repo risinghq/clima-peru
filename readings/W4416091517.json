@@ -83,7 +83,10 @@
       ],
       "place": "Lima",
       "period": "2019–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, la composición de la luz solar favoreció a los paneles de silicio amorfo, que ganaron 5,7 % de rendimiento.",
@@ -106,7 +109,10 @@
       ],
       "place": "Lima",
       "period": "2019–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, los paneles de silicio cristalino perdieron hasta 1,61 % de rendimiento por año, más que la mediana mundial reportada.",
@@ -129,9 +135,28 @@
       ],
       "place": "Lima",
       "period": "2019–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La proyección a 25 años supone que la pérdida seguirá una línea recta, aunque los autores advierten que el desgaste real puede cambiar. Los resultados describen este sitio y no aseguran el mismo desempeño en todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el rendimiento de ocho tipos de panel solar y las condiciones del tiempo en Lima durante más de cinco años.",
+    "quote": "We thoroughly analyzed both influential parameters over a period exceeding five years of operation."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar los resultados de los paneles solares en Lima también en términos económicos.",
+      "quote": "Additionally, it is imperative to contrast the results in economic terms, a consideration that extends beyond the current analysis."
+    },
+    {
+      "text": "Investigar cómo se comporta el método de cálculo de pérdidas de los paneles ante distintos climas y tecnologías.",
+      "quote": "Further investigation into the reliability of the ensemble approach is necessary to gain insights into its performance under various stress conditions, such as varying climate, variable number of pipelines, and different PV technologies [4]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -61,7 +61,10 @@
       ],
       "place": "empresas del índice bursátil de Lima",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la muestra peruana, los bancos reportaron mucho mejor sus emisiones que las empresas de construcción, industria y energía.",
@@ -79,7 +82,10 @@
       ],
       "place": "sectores económicos del Perú",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la muestra que incluye a Perú, casi ningún reporte empresarial explicó cuánta incertidumbre tenían sus cifras de emisiones.",
@@ -97,9 +103,28 @@
       ],
       "place": "empresas grandes de Perú y otros cuatro países latinoamericanos",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo revisó empresas grandes y cotizadas, no pequeñas empresas ni compañías privadas. Evaluó la calidad de lo publicado, pero no comprobó que las emisiones reportadas fueran exactas; además, México corresponde a 2022 y no se incluyeron Brasil ni Argentina.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron 103 informes empresariales de cinco países, incluido Perú, para medir la claridad de sus datos de emisiones.",
+    "quote": "This study provides the first multi-country assessment of the quality and rigor of carbon footprint disclosures in the Latin American context, analyzing 103 company reports across five countries (Chile, Colombia, Ecuador, Mexico, and Peru) with the Carbon Integrity Index, a 10-indicator standardized metric quantifying the transparency of Scopes 1, 2, and 3 and uncertainty disclosures."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la evaluación a pequeñas empresas y empresas privadas, e incluir a Brasil y Argentina.",
+      "quote": "Future research should expand CIX assessment to SMEs and private firms and incorporate other major economies such as Brazil and Argentina in order to provide truly comprehensive regional analysis."
+    },
+    {
+      "text": "Aplicar pruebas estadísticas para comprobar las diferencias observadas entre países.",
+      "quote": "Future research should employ such tests to validate the patterns identified here."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

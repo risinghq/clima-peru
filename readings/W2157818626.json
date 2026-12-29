@@ -87,9 +87,28 @@
       ],
       "place": "Tambopata",
       "period": "2005",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo de emisiones solo considera los viajes nacionales entre Cusco y los albergues; no incluye los vuelos internacionales ni todas las emisiones de la agricultura. La conclusión sobre el carbono supone que los albergues logran evitar la deforestación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el carbono almacenado en los bosques de 12 albergues de Tambopata y lo compararon con las emisiones de los viajes nacionales de sus visitantes en 2005.",
+    "quote": "We go on to calculate the carbon emissions from domestic airplane and boat travel by tourists and compare it to the amount of aboveground carbon sequestered by lodges on their privately managed concessions."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger con apoyo del Estado el bosque de Jorge Chávez-Loero, cerca de Puerto Maldonado, de la deforestación.",
+      "quote": "Because this area is not suitable for ecotourism, there is little individual incentive for lodges to protect the area, and state-led protection is required."
+    },
+    {
+      "text": "Incluir el turismo de naturaleza desde el inicio en los planes de uso del suelo.",
+      "quote": "So, ecotourism is unlikely to succeed on former ranchland, and ec otourism must be included in EEZ plans from the outset."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -89,7 +89,8 @@
       ],
       "place": "subcuenca alta del río Santa",
       "period": "2000–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Alto Santa, la superficie cubierta de nieve es menor en la época de lluvias y mayor en la estación seca.",
@@ -111,9 +112,26 @@
       ],
       "place": "subcuenca alta del río Santa",
       "period": "2000–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes satelitales no permiten medir por completo el grosor del glaciar ni la pérdida de hielo bajo la superficie. Los autores señalan que se necesita un periodo de seguimiento más largo para confirmar si la tendencia continúa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Procesaron 6 578 imágenes satelitales para calcular la cobertura de nieve en la subcuenca del Alto Santa entre 2000 y 2017.",
+    "quote": "Figure 3. Snow cover area processing, in Google Earth Engine (GEE) from 2000–2017, was calculated by analyzing 6578 MODIS Snow Cover MOD10A1 product images in km2in the Alto Santa sub-basin."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar por más tiempo la cobertura de nieve en el Alto Santa para saber si la disminución observada es duradera.",
+      "quote": "Moreover, it is important to keep monitoring the dynamics in the snow cover area over a longer time period to determine if the observed trend is part of a longer-term pattern or if it is a short-term fluctuation."
+    },
+    {
+      "text": "Considerar la radiación solar, el viento y otras variables del clima que podrían influir en la cobertura de nieve.",
+      "quote": "It is important to consider other factors that may be influencing the snow cover area, these could include solar radiation, VPD, wind, and other climatological variables but we have some limitations for example data collection in remote areas such as the Cordillera Blanca can be challenging, and there may be limitations in the amount and quality of data available in the study area."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

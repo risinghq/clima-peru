@@ -50,7 +50,10 @@
       ],
       "place": "comunidades aisladas de San Martín",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "El transporte representa casi una cuarta parte de la huella de carbono de los sistemas solares estudiados en San Martín.",
@@ -72,9 +75,19 @@
       ],
       "place": "comunidades aisladas de San Martín",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados dependen de una cantidad de electricidad fijada por la tarifa, no de la producción real medida. El análisis supone una vida útil de 20 años y el reemplazo de componentes a los 10 años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones y el consumo de agua de paneles solares domésticos en comunidades aisladas de San Martín durante 20 años, desde su fabricación hasta su desecho.",
+    "quote": "This study uses the Life Cycle Analysis (LCA) to evaluate the magnitude of the environmental impact, in terms of global warming potential, and water footprint throughout the 20 years of useful life of a rural electrical energy concession comprised of 120Wp Households photovoltaic systems (HPS) in the isolated communities of San Martin, in the Peruvian Amazon region."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

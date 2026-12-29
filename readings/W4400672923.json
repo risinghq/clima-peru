@@ -62,7 +62,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima, quienes creen que sus decisiones ayudan al ambiente muestran mayor disposición a pagar por gasolina mezclada con combustible hecho de residuos.",
@@ -82,9 +83,30 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los resultados provienen de una encuesta en Lima y no representan necesariamente a todos los conductores del país. La disposición declarada a pagar no demuestra que las personas compren realmente ese combustible.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 472 consumidores de gasolina premium y regular en Lima Metropolitana sobre cuánto pagarían por combustible hecho de residuos y su percepción del ambiente.",
+    "quote": "A total of 472 consumers of premium and regular gasohol in Metropolitan Lima were asked about their WTP for E2G, demographic characteristics, vehicle usage and level of perception related to the environment."
+  },
+  "recommendations": [
+    {
+      "text": "Orientar la política energética del Perú a fortalecer la industria nacional de combustibles hechos de materia orgánica.",
+      "quote": "In this sense, the public energy policy should be aimed at strengthening the national biofuels industry and further research of second-generation technologies."
+    },
+    {
+      "text": "Dar más información sobre el combustible hecho de residuos para promoverlo en el Perú.",
+      "quote": "This may indicate that to promote E2G in Peru, more information should be provided."
+    },
+    {
+      "text": "Investigar más las tecnologías para producir combustibles de segunda generación en el Perú.",
+      "quote": "In this sense, the public energy policy should be aimed at strengthening the national biofuels industry and further research of second-generation technologies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

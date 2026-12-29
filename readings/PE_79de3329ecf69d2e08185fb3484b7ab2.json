@@ -44,7 +44,10 @@
       ],
       "place": "distrito de Irazola, provincia de Padre Abad",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Irazola, la rotación de cultivos, cacao y terrenos donde vuelve a crecer la vegetación compensó parte del carbono perdido al convertir bosque.",
@@ -67,7 +70,10 @@
       ],
       "place": "distrito de Irazola, provincia de Padre Abad",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Irazola, las parcelas con más especies registraron más carbono, sin importar la edad ni el uso de la tierra.",
@@ -88,9 +94,25 @@
       ],
       "place": "distrito de Irazola, provincia de Padre Abad",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio representa a productores de cacao de Irazola, no a todos los agricultores de la Amazonía. Sus autores advierten que los resultados pueden cambiar por proyectos futuros y otros factores externos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Considerar las fincas de cacao de Irazola para restaurarlas con cultivos con árboles o rotación de terrenos en descanso.",
+      "quote": "En base a la ley vigente, se debe considerar las fincas de los productores de cacao por su ubicación espacial y la estructura de sus sistemas productivos, como áreas potenciales de restauración mediante la mejora de sus sistemas productivos y promoviendo la agroforestería o sistema rotativos de manejo de Purmas y evitar el avance de las fronteras agrícolas no sostenibles."
+    },
+    {
+      "text": "Incluir a productores que no cultivan cacao en proyectos de desarrollo alternativo para evitar la pérdida de bosque.",
+      "quote": "Sin embargo, existe otros grupos de productores no relacionados a la producción de cacao, que deben ser considerados en los proyectos de desarrollo alternativo para evitar el aumento de la pérdida de bosque."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

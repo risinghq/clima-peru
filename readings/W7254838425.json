@@ -63,7 +63,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1985–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Mantaro, un inicio más temprano de los cultivos se relaciona con indicadores de lluvia.",
@@ -87,7 +88,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1985–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Mantaro podrían aumentar las lluvias intensas si las emisiones siguen altas.",
@@ -112,9 +114,22 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "2025–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las imágenes pueden mezclar señales de distintos cultivos y no permiten separar con certeza el efecto de cada cultivo del clima local. Los cambios futuros en las fechas de crecimiento no se calcularon directamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y datos climáticos de siete localidades de la cuenca del Mantaro entre 1985 y 2024.",
+    "quote": "Using SENAMHI and BASD-CMIP6-PE data (1985–2024 for the historical climate baseline and phenological series), Landsat-derived Enhanced Vegetation Index (EVI) time series were integrated via DATimeS."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo distinguir los efectos de cada cultivo de las condiciones climáticas locales en la cuenca del Mantaro.",
+      "quote": "This limitation warrants further investigation, potentially utilizing higher spatial resolution imagery to further disentangle these crop-specific physiological signals."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

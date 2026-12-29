@@ -41,7 +41,8 @@
       ],
       "place": "montañas de Urubamba",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las montañas de Cusco, algunas plantas crecen en terrenos que quedan libres al retirarse los glaciares.",
@@ -62,9 +63,22 @@
       ],
       "place": "cordillera de Vilcanota",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El autor señala que faltan monitoreos prolongados para determinar con certeza los efectos del cambio climático sobre la flora. El estudio no precisa las fechas de inicio y fin de la medición del retroceso de la nieve.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada año el retroceso de los glaciares y observaron el avance de las plantas en las montañas del Valle Sagrado, desde 1989.",
+    "quote": "Con este propósito se realizan numerosas exploraciones a las áreas alto andinas que corresponden al Valle Sagrado de los Incas, ubicando las montañas, colocando las señalizaciones y midiendo anualmente las áreas del retiro glaciar; de igual forma, evaluando y monitoreando la flora vascular ascendente a través del tiempo."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar las especies de plantas propias de los Altos Andes del sur del Perú antes de que desaparezcan.",
+      "quote": "3. Los Altos Andes del Sur del Perú poseen una alta Fito diversidad poco estudiada, con endemismos sobresalientes de especies Xenophyllum digitatimi (tundra rocosa) Cord Vikanota: A. Tupayachi • 10 0 AÑOS Perezia coerukscens. (Asteraceae) A. T. 2009. vasculares adaptadas en condiciones de máxima altura y que requieren ser evaluadas antes de su extinción."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

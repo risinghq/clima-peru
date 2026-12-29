@@ -65,7 +65,8 @@
       ],
       "place": "Amazonía noroccidental peruana y Andes tropicales",
       "period": "1980–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los veranos estudiados, el calentamiento del Pacífico oriental se asoció con más lluvia en la costa norte del Perú y menos en el Altiplano y la Amazonía.",
@@ -86,7 +87,8 @@
       ],
       "place": "costa norte del Perú, Altiplano y Amazonía",
       "period": "1980–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si la franja de lluvias del Pacífico central se mueve al sur, la costa norte del Perú tiende a recibir menos lluvia en verano.",
@@ -105,9 +107,22 @@
       ],
       "place": "costa norte del Perú",
       "period": "1980–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre 37 veranos y los eventos extremos pueden pesar demasiado en los resultados. En la Amazonía, el estudio no separa por completo la influencia del océano Atlántico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura del mar, lluvia y atmósfera en Sudamérica durante los veranos de 1980 a 2016.",
+    "quote": "To address this, we performed linear regression analysis of E (eastern Pacific) and C (central Pacific) indices of sea surface temperature (SST), as well as precipitation indices for theSPCZandITCZ, with gridded precipitation and reanalysis data sets during the austral summer (December–February) for the 1980–2016 period."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se relacionan las lluvias de Sudamérica con las temperaturas del Pacífico, el Atlántico y el Indopacífico.",
+      "quote": "Further analysis must be developed in the near future to complete the characterization of the relation between rainfall anomalies over South Amer-ica and their relationship with Pacific SST anomalies, as well as other oceanic regions such as the Atlantic and Indo-Pacific Oceans (Yoon and Zeng, 2010; Lavado et al., 2012; Espinoza et al., 2014; Coelho et al., 2016)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

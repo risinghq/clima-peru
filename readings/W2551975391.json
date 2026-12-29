@@ -36,7 +36,8 @@
       ],
       "place": "mar frente a la costa peruana, entre 9°S y 18°S",
       "period": "octubre de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño de 2015, el mar frente al Perú tuvo menos óxido nitroso en superficie que en viajes anteriores.",
@@ -54,9 +55,17 @@
       ],
       "place": "mar frente al Perú",
       "period": "octubre de 2015",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los resultados del crucero son preliminares y corresponden a un periodo breve durante El Niño. La posible explicación de la menor cantidad de óxido nitroso no está confirmada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon gases medidos en aguas superficiales frente al Perú durante un crucero del 5 al 22 de octubre de 2015 con observaciones anteriores.",
+    "quote": "- generally, surface N2O during the SO-243 cruise was lower than previously observed, probably due to the reduced extent of upwelling events because of El Niño conditions"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

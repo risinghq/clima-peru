@@ -80,9 +80,19 @@
       ],
       "place": "Lima Metropolitana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Por su diseño no experimental y transversal, el estudio no demuestra que las medidas causaran por sí solas la reducción. Tampoco permite saber si el efecto se mantiene a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos numéricos de proyectos inmobiliarios para examinar el consumo de energía y las emisiones en edificios multifamiliares de Lima Metropolitana.",
+    "quote": "This study collected statistical information from real estate projects to identify the primary means of energy consumption and greenhouse gas emissions, such as carbon dioxide (CO2)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

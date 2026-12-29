@@ -44,7 +44,8 @@
       ],
       "place": "departamento de Lambayeque",
       "period": "1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, las temperaturas diurnas y nocturnas superaron sus promedios hasta en cinco grados entre junio y setiembre de 1997.",
@@ -66,7 +67,8 @@
       ],
       "place": "costa de Lambayeque",
       "period": "junio–setiembre de 1997",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las lluvias dañaron 67 establecimientos de salud en Lambayeque durante El Niño de 1997-1998.",
@@ -90,9 +92,27 @@
       ],
       "place": "departamento de Lambayeque",
       "period": "1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe lo ocurrido en 1997–1998 y no permite pronosticar cuándo se repetirá un evento igual. Tampoco resuelve qué originó exactamente ese episodio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Mejorar los programas de prevención de desastres por El Niño y otros fenómenos climáticos extremos.",
+      "quote": "Todo lo expuesto deberá servir para depurar los programas de prevención de desastres naturales derivados de eventos ENOS y episodios hidroclimáticos extremos, bajo la dirección del Instituto nacional de defensa civil con la intervención de los gobiernos regionales, municipales, instituciones estatales, sector privado, universidades y organismos no gubernamentales, entre otros."
+    },
+    {
+      "text": "Coordinar la entrega de información científica para atender fenómenos climáticos extremos.",
+      "quote": "Establecer una labor coordinada entre instituciones de ciencia y tecnología y los organismos ligados a la seguridad física, defensa civil y gestión de recursos naturales y medio ambiente, de forma que el suministro oportuno de información técnico científica en armonía con el marco legal, permita establecer oportunos y adecuados procedimientos para atender eventos hidrometeorológicos extremos."
+    },
+    {
+      "text": "Investigar las lluvias de enero a marzo en la costa norte y su relación con las del resto del Perú y Sudamérica.",
+      "quote": "Investigar los regímenes ligados a la variabilidad intraestacional convectiva en las fases enero - marzo en nuestra costa norte y sus interacciones con las precipitaciones en el resto del Perú y Sudamérica, según las influencias del océano y la actuación de los sistemas meteorológicos en superficie y altura, en correspondencia con la compleja configuración topográfica en el noroccidente peruano."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,7 +58,10 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, cambiar los pagos podría mejorar a la vez la relación entre conservación y costo y el reparto entre comunidades.",
@@ -76,9 +79,19 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio analiza escenarios hipotéticos antes de ampliar el programa, no resultados observados de su aplicación. No permite saber qué diseño funcionará mejor en la práctica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron posibles efectos de ampliar los pagos a comunidades nativas de la Amazonía peruana con datos de deforestación y costos de conservación.",
+    "quote": "Our spatially explicit impact assessment relied on remotely sensed deforestation data and field data-supported estimates of conservation opportunity costs."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

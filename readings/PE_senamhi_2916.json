@@ -40,7 +40,8 @@
       ],
       "place": null,
       "period": "septiembre 2022–agosto 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, el río Ramis llevó 69% menos agua de lo normal y el lago Titicaca estuvo por debajo de su nivel habitual en 2022-2023.",
@@ -63,9 +64,26 @@
       ],
       "place": "río Ramis y lago Titicaca",
       "period": "septiembre 2022–agosto 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los pronósticos pueden cambiar en los meses siguientes, especialmente cuanto más lejano es el periodo previsto. Los índices agrícolas muestran condiciones de humedad y estrés, pero no permiten medir por sí solos la pérdida exacta de cada parcela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias de estaciones de la sierra con sus valores habituales y revisaron los caudales y niveles de agua de septiembre de 2022 a agosto de 2023.",
+    "quote": "La Tabla Nº 04 presenta los caudales promedios mensuales durante septiembre 2022 a agosto 2023(21 de agosto), registrados en los ríos de la zona Sur de la RHP, la RHT y la zona central y sur de la Región Hidrográfica del Amazonas (RHA)."
+  },
+  "recommendations": [
+    {
+      "text": "Proveer alimentos, heno, vitaminas y medicamentos para el ganado de las zonas altoandinas.",
+      "quote": "Para la población pecuaria de las zonas altoandinas, proveer alimentos y pacas de heno, suplementos vitamínicos y medicamentos para protegerlos de las bajas temperaturas y la escasez de pastizales."
+    },
+    {
+      "text": "Limpiar y dar mantenimiento a los drenes y cauces de la costa ante posibles inundaciones.",
+      "quote": "Para la zona costera, realizar el mantenimiento y limpieza de drenes y cauces ante probables desbordes e inundaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

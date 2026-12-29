@@ -41,7 +41,8 @@
       ],
       "place": "alrededores de Recuay",
       "period": "1965–2006",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2030, la cuenca alta del Santa podría calentarse hasta 0,7 °C, con el mayor aumento en las zonas altas.",
@@ -65,9 +66,22 @@
       ],
       "place": "cuenca alta del río Santa",
       "period": "2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen del escenario de altas emisiones y tienen incertidumbres por la escasez de datos y los métodos de regionalización. Las tendencias de temperatura se analizaron solo con estaciones de Recuay y Chiquián.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias y temperaturas en la cuenca del río Santa entre 1965 y 2006, y calcularon proyecciones climáticas para 2030.",
+    "quote": "Para conocer las tendencias del clima en la cuenca del río Santa, se han utilizado datos totales diarios y mensuales de precipitación, así como temperaturas extremas diarias y medias mensuales, máximas y mínimas de la cuenca, para el período 1965 a 2006 (42 años)."
+  },
+  "recommendations": [
+    {
+      "text": "Asegurar el abastecimiento de agua para la vida y el desarrollo de las poblaciones afectadas de las cuencas glaciares.",
+      "quote": "Bajo este escenario crítico es necesario iniciar medidas de adaptación que impliquen asegurar el abastecimiento del agua necesaria para la vida y desarrollo de las poblaciones afectadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

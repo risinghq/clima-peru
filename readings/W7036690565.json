@@ -89,7 +89,8 @@
       ],
       "place": "América del Sur central",
       "period": "2022",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "Durante el invierno del hemisferio norte de 2022, gran parte del sur del Perú tuvo poca o ninguna lluvia.",
@@ -105,9 +106,14 @@
       ],
       "place": "sur del Perú",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no desagrega los resultados por departamento peruano ni cuantifica cuánto cambió la lluvia en el sur del Perú. Tampoco permite atribuir esa falta de lluvia a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

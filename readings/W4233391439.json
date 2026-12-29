@@ -97,7 +97,8 @@
       ],
       "place": "Pacífico tropical oriental",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Pacífico tropical oriental, que llega al norte del Perú, el hábitat de los peces pequeños podría volverse mucho menos favorable.",
@@ -121,7 +122,8 @@
       ],
       "place": "Pacífico tropical oriental",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, especies del sur del Pacífico tropical oriental, que llega al norte del Perú, podrían desplazarse al sureste unos 30 kilómetros por década.",
@@ -145,9 +147,22 @@
       ],
       "place": "Pacífico tropical oriental",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio proyecta cambios en la conveniencia del hábitat, no cuántos peces habrá ni cuánto se pescará. Sus autores señalan que hacen falta datos locales del océano y de la vida marina para precisar los cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon cambios en el hábitat de 505 especies de peces e invertebrados del Pacífico tropical oriental hacia mediados de siglo, con distintos niveles de emisiones.",
+    "quote": "Aim Project shifts in the habitat suitability of 505 fish and invertebrate species in the Eastern Tropical Pacific that are likely to occur by the mid‐21st century under “high greenhouse gas emissions” (RCP 8.5) and “strong mitigation” (RCP 2.6) scenarios."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los desplazamientos de las especies al diseñar medidas de conservación y manejo de recursos marinos en el Pacífico tropical oriental.",
+      "quote": "Main conclusions Our findings highlight the importance of local‐scale oceanographic and biological data to elucidate the multidimensional biogeographic shifts of key species, their potential impacts on fisheries in the region and the need to consider such shifts in the design of effective conservation and marine resource management measures."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

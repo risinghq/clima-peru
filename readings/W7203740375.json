@@ -66,9 +66,19 @@
       ],
       "place": "loma Amara, Ocucaje",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La cantidad de carbono para toda la loma se estimó a partir de muestras de 40 parcelas. El estudio no midió cuánto carbono se captura cada año.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras de plantas y suelo de 40 parcelas de la loma Amara y estimaron el carbono de toda la loma con un modelo.",
+    "quote": "To obtain carbon, 300 g of T. purpurea and 200 g of soil were extracted and processed in the Soil, Plant, Water, and Fertilizers Analysis Laboratory (LASPAF-UNALM) using the Walkley and Black technique; then the total amount for the hill was estimated through Kriging modeling using ArcGIS."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

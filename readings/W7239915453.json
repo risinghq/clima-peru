@@ -39,7 +39,8 @@
       ],
       "place": null,
       "period": "2001–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En departamentos del Perú con poco bosque podría darse una reducción de la deforestación al crecer la economía; con más bosque, no se observa en los datos.",
@@ -57,9 +58,22 @@
       ],
       "place": null,
       "period": "2001–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que el crecimiento económico reduzca por sí solo la deforestación. Tampoco demuestra que la reversión ocurra en departamentos con niveles medios o altos de bosque dentro del periodo analizado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de ingresos y pérdida de bosque entre departamentos del Perú durante el periodo 2001-2024.",
+    "quote": "Este estudio evalúa la validez empírica de la Curva Ambiental de Kuznets para deforestación (CAK-d) en el Perú, utilizando un panel departamental para el periodo 2001-2024."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar políticas diferenciadas por territorio frente a la deforestación.",
+      "quote": "En conjunto, la evidencia sugiere una dinámica heterogénea donde la deforestación resulta del efecto combinado de crecimiento, estructura ecológica y uso del suelo, lo que exige políticas diferenciadas por territorio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

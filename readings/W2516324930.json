@@ -47,9 +47,33 @@
       ],
       "place": "río Vilcanota, Santa Teresa",
       "period": "hacia 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La escasez y los vacíos de datos hidroclimáticos impiden precisar el futuro caudal y el momento exacto en que cambiará. El estudio también deja incertidumbres sobre el aporte del agua subterránea, los bofedales y la influencia de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información sobre la oferta y la demanda de agua en las cuencas de los ríos Santa y Vilcanota.",
+    "quote": "Este estudio analiza la situación actual de la oferta y demanda de agua en las cuencas de los ríos Santa (Áncash, La Libertad) y Vilcanota (Cusco)."
+  },
+  "recommendations": [
+    {
+      "text": "Transformar la gestión del agua en el Perú para incluir a todos los actores y redistribuir funciones y poder.",
+      "quote": "Frente al número significativo de conflictos socioambientales que tienen el potencial de perturbar la frágil paz social en el Perú, también el manejo de los recursos hídricos debe ser reexaminado y transformado hacia una gestión verdaderamente integrativa redistribuyendo funciones y poder."
+    },
+    {
+      "text": "Formar consejos de recursos hídricos en las cuencas y reforzar la supervisión para representar a todos los actores.",
+      "quote": "Para ello, la institucionalidad debe ser reforzada, por ejemplo mediante la formación inmediata de los CRHC y la supervisión e intervención del TNRHC representando los intereses de todos los actores en las diferentes cuencas."
+    },
+    {
+      "text": "Investigar cómo influyen los fenómenos de El Niño en el clima de la cordillera Vilcanota.",
+      "quote": "Más estudios regionales con alta resolución temporal y espacial deberían comprobar estas evidencias y responder varias de las interrogantes en la investigación climática en la región."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

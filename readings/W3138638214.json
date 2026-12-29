@@ -55,9 +55,28 @@
       ],
       "place": "Madre de Dios",
       "period": "2001–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no puede demostrar que la formalización causara los cambios observados, pues ocurrieron al mismo tiempo otros cambios políticos y de vigilancia. Las imágenes pueden pasar por alto áreas mineras muy pequeñas y no permitieron medir los efectos sobre el mercurio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales anuales para medir la pérdida de bosque por minería en Madre de Dios entre 2001 y 2014.",
+    "quote": "To map mining expansion, we classified annual Landsat imagery (table S2) and conducted post-classification map comparisons."
+  },
+  "recommendations": [
+    {
+      "text": "Adaptar las reglas y el proceso de formalización minera al contexto de Madre de Dios y a los intereses en conflicto.",
+      "quote": "For formalization to work as intended, the rules and process will need to be crafted in a way that attends to regional context and (conflicting) local and national agendas [48]."
+    },
+    {
+      "text": "Evaluar los efectos de la formalización minera cuando se obtienen derechos plenos para explotar una zona.",
+      "quote": "It will also be important to evaluate formalization efforts in which full rather than provisional titles are achieved, though ASM formalization is seldom fully implemen-ted in remote tropical regions [13] often because of the same obstacles documented at MdD (e.g. contra-dictory land rights, weak agencies) [5, 12, 18, 26]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

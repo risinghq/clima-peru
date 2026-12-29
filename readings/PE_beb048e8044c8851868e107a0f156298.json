@@ -39,9 +39,19 @@
       ],
       "place": "Sistema Eléctrico Interconectado Nacional",
       "period": "2019–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Al ser un estudio no experimental, no permite separar por completo el efecto del aislamiento de otros cambios en el sistema eléctrico. El efecto encontrado fue pequeño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones del sistema eléctrico peruano con datos de consumo de combustibles de 2019 a 2021 y compararon las emisiones antes y después del aislamiento.",
+    "quote": "Para determinar las cantidades de los gases de efecto invernadero dióxido de carbono, metano, óxido nitroso y también el dióxido de carbono equivalente (CO2, CH4, N2O y CO2e) se utilizó las directrices del IPCC en base a los combustibles quemados en el SEIN para generar energía eléctrica, la unidad de información del consumo de combustibles fue la base de datos del COES."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

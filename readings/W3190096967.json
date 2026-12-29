@@ -64,7 +64,8 @@
       ],
       "place": "reserva de biosfera Huascarán",
       "period": "2001–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la reserva del Huascarán, las alertas de fuego se concentraron al final de la temporada seca.",
@@ -85,9 +86,26 @@
       ],
       "place": "reserva de biosfera Huascarán",
       "period": "2001–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las alertas satelitales no equivalen necesariamente a incendios distintos: un incendio grande puede generar varias detecciones. La lluvia anual se midió en una sola estación y faltan datos de 2014.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de fuego de satélites y datos ambientales y de población en la reserva del Huascarán entre 2001 y 2020.",
+    "quote": "In this study, we assess the temporal and spatial pattern of MODIS and VIIRS Active Fire Data (AFD) and their relationships to 9 environmental conditions and human activities across the three zones of the Huascaran Biosphere Reserve (HBR), Ancash, Peru between 2001 and 2020."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar una estrategia de manejo del fuego a largo plazo con las comunidades locales en la reserva del Huascarán.",
+      "quote": "The development of long-term fire management strategy in cooperation with local communities is key to mitigate the negative effects of wildfires in biodiverse mountain systems like the Huascaran Biosphere Reserve."
+    },
+    {
+      "text": "Promover buenas prácticas de uso del fuego en la agricultura y la ganadería en la reserva del Huascarán.",
+      "quote": "We believe that it is necessary to empower good practices in the use of fire, mainly associated with livestock and agricultural practices, as well as to be able to differentiate between destructive and useful fire through controlled and prescribed burns."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

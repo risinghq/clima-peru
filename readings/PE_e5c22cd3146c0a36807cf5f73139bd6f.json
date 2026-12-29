@@ -50,7 +50,8 @@
       ],
       "place": "perfil marino entre San José e islas Lobos de Afuera",
       "period": "2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a Lambayeque, el fitoplancton tuvo mayor volumen entre 20 y 40 millas de la costa y alcanzó su máximo en noviembre.",
@@ -73,7 +74,8 @@
       ],
       "place": "mar entre San José e islas Lobos de Afuera",
       "period": "2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a Lambayeque, una corriente submarina se fortaleció en abril y se debilitó desde junio; en noviembre habría dejado de llegar.",
@@ -92,9 +94,17 @@
       ],
       "place": "mar frente a Lambayeque",
       "period": "2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo hizo cinco monitoreos en un solo perfil marino, por lo que no describe cada día ni toda la costa de Lambayeque. La presencia de la corriente se infirió principalmente por el oxígeno subsuperficial.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la temperatura y tomaron muestras de agua en siete estaciones entre San José y las islas Lobos de Afuera durante cinco campañas de 2010.",
+    "quote": "En cada estación se realizaron mediciones de tem-peratura superficial con un termómetro simple y en las profundidades preestablecidas (10, 25, 50, 75, 100 m) se trabajó con un termómetro de inversión; la sa-linidad, oxígeno, nutrientes y clorofila fueron deter-minados a partir de muestras de agua colectadas en las profundidades ya indicadas mediante una botella Niskin."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

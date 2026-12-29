@@ -41,9 +41,28 @@
       ],
       "place": "planta de harina de pescado en el norte del Perú",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son estimaciones de las mejoras propuestas, no resultados de una implementación ya realizada. El texto no identifica el departamento ni permite saber si los ahorros se mantendrán en otras plantas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Identificaron pérdidas de energía y usos ineficientes del vapor en una planta de harina de pescado del norte del Perú.",
+    "quote": "Se identificaron ineficiencias en los sistemas de generación de vapor, pérdidas energéticas en las líneas de distribución, así como un uso ineficiente del vapor en la etapa de utilización (equipos de proceso)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar un intercambiador de calor para recuperar energía en la sala de calderas de la planta.",
+      "quote": "Para reducir los costes energéticos debido a la generación de energía térmica, se propusieron estrategias para el mejor aprovechamiento de la energía: la instalación de un intercambiador de calor para recuperar la energía de vahos en la sala de calderas, la automatización de purgas de superficie en las calderas y un sistema de recuperación de energía de vapor flash, la implementación de sistema de trampeo para minimizar pérdidas de condensado, implementación de eliminadores de aire para sistemas de vapor y sistemas de evacuación de condensado para intercambiadores de calor."
+    },
+    {
+      "text": "Automatizar las purgas de las calderas e instalar un sistema para recuperar energía del vapor.",
+      "quote": "Para reducir los costes energéticos debido a la generación de energía térmica, se propusieron estrategias para el mejor aprovechamiento de la energía: la instalación de un intercambiador de calor para recuperar la energía de vahos en la sala de calderas, la automatización de purgas de superficie en las calderas y un sistema de recuperación de energía de vapor flash, la implementación de sistema de trampeo para minimizar pérdidas de condensado, implementación de eliminadores de aire para sistemas de vapor y sistemas de evacuación de condensado para intercambiadores de calor."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

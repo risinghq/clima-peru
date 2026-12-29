@@ -54,7 +54,8 @@
       ],
       "place": "Perú",
       "period": "2014–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, las lluvias fuertes podrían ser más frecuentes y acumular más agua bajo escenarios de cambio climático.",
@@ -71,9 +72,22 @@
       ],
       "place": "Perú",
       "period": "2035–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las estimaciones para lluvias con periodos de retorno mayores de 200 años requieren registros históricos más largos. Los autores también señalan que usaron pocos modelos climáticos para medir toda la incertidumbre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias extremas en Perú con registros de estaciones y compararon proyecciones climáticas con datos históricos.",
+    "quote": "Finalmente, se describe un marco para cuantificar los impactos del cambio climático en función de la magnitud y la frecuencia de los eventos de precipitaciones extremas utilizando extremos de precipitación proyectados multimodelo e históricos corregidos por sesgo."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar o modernizar los sistemas de agua en Perú teniendo en cuenta los cambios del clima.",
+      "quote": "Ahora se comprende que el clima histórico no será representativo de las condiciones futuras y los sistemas de recursos hídricos nuevos y existentes deben diseñarse o modernizarse para tener en cuenta las condiciones climáticas cambiantes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -49,9 +49,19 @@
       ],
       "place": "cuenca del Aguaytía",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara grupos de usos del suelo y simula una sucesión; no sigue los mismos terrenos durante años. Por eso no permite calcular cuánto tardará la recuperación ni atribuir una tasa exacta a cada intervención.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la biomasa y el carbono almacenado en seis usos del suelo de la cuenca del Aguaytía, con mediciones sobre y bajo el suelo.",
+    "quote": "El presente trabajo se realizó en la cuenca del Aguaytía, región Ucayali, tuvo como objetivo medir el efecto del cambio del uso del suelo en la biomasa y el carbono almacenado; para ello se formaron clústeres con los seis principales tipos de uso de la tierra, simulando una sucesión a partir de un bosque primario remanente, se utilizó metodologías establecidas por el IPCC para la biomasa aérea y de la Universidad de Gottingen para evaluaciones bajo el suelo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

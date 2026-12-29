@@ -53,9 +53,36 @@
       ],
       "place": "cuencas de los ríos Marañón y Ucayali",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se estudiaron solo ocho parcelas, elegidas por su accesibilidad y otras características. La comparación entre lugares no permite descartar que algunas diferencias se deban a las condiciones propias de cada sitio; tampoco se midieron las emisiones del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la vegetación en ocho parcelas de aguajales de Loreto y combinaron datos de campo con imágenes de satélite.",
+    "quote": "Se combinaron datos de campo y de teledetección de los satélites Landsat TM y ALOS/PALSAR para diferenciar entre áreas que tipifican PP densos con degradación baja, media y alta y bosques de tierra firme, restinga y PP mixtos (no dominados por M. flexuosa)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las pérdidas de vegetación, las emisiones de la turba y la extensión de la degradación en los aguajales de la Amazonia.",
+      "quote": "Las investigaciones futuras deberían considerar el desarrollo de criterios adicionales para identificar la degradación, refinar las estimaciones de pérdida de biomasa, medir las emisiones de GEI de turba asociadas con la degradación, y evaluar la extensión espacial de la degradación en los bosques dominados por Mauritia flexuosa en la Amazonia."
+    },
+    {
+      "text": "Ampliar el muestreo de campo para distinguir los bosques de varillales de los aguajales muy degradados.",
+      "quote": "Se requiere un muestreo de campo más exhaustivo para obtener una descripción precisa de los bosques de varillales y su posible confusión con los PP altamente degradados."
+    },
+    {
+      "text": "Investigar qué características explican las diferencias entre los dos tipos de aguajal mixto identificados.",
+      "quote": "También es necesario un trabajo adicional para comprender las características en el campo que producen diferencias en las respuestas espectrales entre las dos clases de PP mixto identificadas en el análisis."
+    },
+    {
+      "text": "Evaluar si se puede detectar la degradación de los aguajales a mayor escala en el Perú.",
+      "quote": "Dado el alcance local del análisis, se requiere un trabajo adicional para evaluar la viabilidad de detectar la degradación forestal de PP densos en una escala mayor en el Perú y evaluar la transferibilidad del método a los bosques pantanosos tropicales de turbera en otras regiones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

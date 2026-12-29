@@ -72,7 +72,10 @@
       ],
       "place": "Cajamarca, Chachapoyas, Huancayo y Tarapoto",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En zonas agroforestales previstas en Perú, el compost de ciudades cercanas alcanzaría para fertilizar menos del 4% del área.",
@@ -99,9 +102,34 @@
       ],
       "place": "concesiones agroforestales CUSAF",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras dependen de datos antiguos y valores estándar de compost, nutrientes y desperdicios. El estudio no evalúa costos, organización social ni resultados medidos en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones y calcularon cuánto terreno podría fertilizarse con abono de residuos de cuatro ciudades peruanas.",
+    "quote": "Given the potential role that soil organic amendments might play in sus-taining the establishment of agroforestry systems under the CUSAF mecha-nism, and the need for alternative FLW valorization strategies to reduce the carbon footprint of the Peruvian waste management sector, in the current study we explore the potential of valorizing FLW as compost to be used as soil amendment in agroforestry systems."
+  },
+  "recommendations": [
+    {
+      "text": "Promover el compostaje de residuos orgánicos municipales en Perú para reducir las emisiones del manejo de basura.",
+      "quote": "Although composting municipal food waste and loss may bring GHG benefits and should be promoted, its use as a fertilizer requires mixing with N-rich sources to improve its nutrient quality."
+    },
+    {
+      "text": "Mezclar el abono de residuos municipales con fuentes ricas en nitrógeno para mejorar su calidad como fertilizante.",
+      "quote": "Although composting municipal food waste and loss may bring GHG benefits and should be promoted, its use as a fertilizer requires mixing with N-rich sources to improve its nutrient quality."
+    },
+    {
+      "text": "Considerar subsidios u otros incentivos para que agricultores con concesiones agroforestales accedan a fertilizantes.",
+      "quote": "Thus, as farmers do not traditionally invest in fertilizers nor do they always have access to them (e.g., absence of local suppliers, lack of financial systems), future efforts targeting the adoption of fertilization practices for CUSAF (i.e., via compost and other sources) should contemplate the implementation of subsidies or other type of incentives to make them accessible."
+    },
+    {
+      "text": "Evaluar el efecto a largo plazo del abono mezclado con fuentes orgánicas ricas en nitrógeno sobre los cultivos y el suelo.",
+      "quote": "Future biophysical assessments should determine at a food systems level the fertilizer potential of biowaste compost mixed with available N-rich organic amendments (e.g., guano, animal manures, green manure), and long-term field trials should be performed to evaluate their effect on crop growth and soil health."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

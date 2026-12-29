@@ -41,7 +41,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Perú, se cuida menos el agua tras lluvias abundantes; varios años de poca lluvia tienden a acentuar esa reducción.",
@@ -58,9 +61,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio estima asociaciones entre golpes climáticos y decisiones posteriores, pero no demuestra que el clima sea la única causa de cada cambio. Sus resultados se refieren a agricultores de maíz y papa y no permiten afirmar qué ocurrirá con otros cultivos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon prácticas agrícolas en Perú con datos de tres rondas de la encuesta agrícola nacional y registros climáticos de largo plazo.",
+    "quote": "We combine three rounds of cross‐sectional data from the Peru National Agricultural Survey with long‐term climate data to construct georeferenced shocks of abnormal rainfall levels and variation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

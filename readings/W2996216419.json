@@ -85,7 +85,8 @@
       ],
       "place": "montañas de Pariacacá",
       "period": "1970–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pariacacá, la pérdida de hielo glaciar se volvió más lenta después de fines de los años noventa.",
@@ -105,7 +106,8 @@
       ],
       "place": "montañas de Pariacacá",
       "period": "1988–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pariacacá, grandes extensiones de hielo glaciar desaparecieron por debajo de los 5 000 metros de altura.",
@@ -125,9 +127,22 @@
       ],
       "place": "montañas de Pariacacá",
       "period": "1987–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La falta de datos climáticos locales confiables obligó a usar estimaciones para analizar la evolución del clima. Los autores señalan que se necesita investigar más cómo las depresiones en el hielo influyen en el deshielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite para seguir los cambios en la superficie de los glaciares de Pariacacá entre 1970 y 2018.",
+    "quote": "In this work, a set of remote sensing images were used to map, for the first time, the evolution of the glaciated area (from 1970 to 2018) in the Pariacacá Mountains (11º5’ S, 76º0’ W) in the Cordillera Central of Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se forman y evolucionan las depresiones en los glaciares de Pariacacá y cómo influyen en su deshielo.",
+      "quote": "Nonetheless, detailed analyses about the formation process and evolution, as well as their implication on glacier thawing, requires further research."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

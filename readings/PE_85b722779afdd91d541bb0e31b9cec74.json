@@ -66,7 +66,8 @@
       ],
       "place": "Paita, Chimbote, Callao y Pisco",
       "period": "diciembre 2016–mayo 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una microalga formó floraciones con temperaturas de 21 a 29 °C y podría permanecer en más lugares de la costa peruana.",
@@ -92,7 +93,8 @@
       ],
       "place": "Costa peruana",
       "period": "diciembre 2016–mayo 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pisco, las floraciones coincidieron con el calentamiento estacional, mientras entre Paita y Callao coincidieron más con aguas anormalmente cálidas.",
@@ -115,9 +117,22 @@
       ],
       "place": "Paita, Chimbote, Callao y Pisco",
       "period": "diciembre 2016–mayo 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio tomó muestras superficiales en cuatro lugares, así que no permite afirmar que los resultados representen toda la costa peruana. Sus autores señalan que faltan estudios sobre el efecto de las masas de agua y la estratificación térmica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recolectaron 40 muestras de agua y compararon las microalgas con la temperatura del mar en Paita, Chimbote, Callao y Pisco, de diciembre de 2016 a mayo de 2017.",
+    "quote": "Se recolectaron 40 muestras de agua a nivel de superficie con un balde, obteniéndose submuestras de 250 mL, para determinar y cuantificar las densidades celulares de las especies responsables de las FAN, en Paita, Chimbote, Callao y Pisco."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen las masas de agua y las capas de distinta temperatura en las microalgas que forman floraciones nocivas.",
+      "quote": "Sin embargo, más estudios son necesarios para caracterizar la influencia de las masas de agua y la estratificación térmica en la ecología de las especies formadoras de FAN."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

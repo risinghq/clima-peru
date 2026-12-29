@@ -42,7 +42,8 @@
       ],
       "place": "Centro de Lima",
       "period": "1992",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cusco, el humo de incendios amazónicos redujo la visibilidad y dejó sin viajar a unos ocho mil pasajeros.",
@@ -69,9 +70,30 @@
       ],
       "place": "Aeródromo del Cusco",
       "period": "agosto–septiembre de 1991",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El boletín presenta resultados preliminares y solo mide algunos contaminantes y lugares. Sus datos no permiten atribuir directamente enfermedades a una fuente específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Tomaron muestras de monóxido de carbono en las avenidas del centro de Lima y analizaron el tránsito y las condiciones del tiempo.",
+    "quote": "Igualmente durante el muestreo se analizan diferentes factores que influyen en losresultados, tales como la intensidad del tráfico vehicular según la hora y las condiciones meteorológicas del momento, como son el viento, temperatura, humedad relativa, nubosidad, etc."
+  },
+  "recommendations": [
+    {
+      "text": "Ubicar las futuras zonas industriales de Lima fuera del recorrido de los vientos y reducir las emisiones de las fábricas.",
+      "quote": "El área industrial del futuro deberá estar fuera del recorrido de los vientos; asimismo, losindustriales deberán aplicartecnologías más apropiadas para reducir al mínimo los contaminantes de lasemisiones de sus fábricas."
+    },
+    {
+      "text": "Establecer normas para reducir la contaminación de las industrias y los vehículos en Lima.",
+      "quote": "No podemos hablar en forma aislada y todos tienen que contribuir, el Estado tiene que fijar normas estrictas mediante las cuales se obligue a los industriales a utilizar técnicas menos contaminantes, a los automóviles que usen filtros o los que sean menos contaminantes y den altos rendimientos de recorrido por galón, paguen impuestos más bajos como incentivo."
+    },
+    {
+      "text": "Ampliar la investigación para medir otros contaminantes de la atmósfera.",
+      "quote": "Las instituciones tutelares de la Patria deben de crear mecanismos para que nosotros y nuestros semejantes preservenel medio ambiente, se requiere aún una mayor investigación para conocer la cuantificación de los otros contaminantes de la atmósfera."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

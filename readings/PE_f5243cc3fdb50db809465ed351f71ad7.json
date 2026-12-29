@@ -41,9 +41,24 @@
       ],
       "place": "provincia de Lauricocha",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuánto bajaron las emisiones ni los costos. Tampoco precisa qué técnica produjo la reducción ni la compara con una situación sin intervención.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 35 ganaderos de la asociación de Baños, en Lauricocha, y consideraron una muestra de 63 animales.",
+    "quote": "Se consideró como sujeto de estudio con 200 ganaderos, inscritos en la asociación de ganaderos de Baños y la cantidad de 100 cabezas de ganado, predominantemente ganado de raza Brown Swiss, con una muestra de 63 ganado y 35 ganaderos a los cuales se les aplicó un cuestionario de opinión."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar nuevas tecnologías para reducir las emisiones de gases que calientan el planeta.",
+      "quote": "De allí, que esta reducción se vio reflejada en costos económicos para los productores y la comunidad, por consiguiente, es necesario también implementar nuevas tecnologías para mitigar la emisión de gases de efecto invernadero."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

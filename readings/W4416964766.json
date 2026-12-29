@@ -50,7 +50,10 @@
       ],
       "place": "planta solar de Tacna",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la planta solar de Tacna, los eventos más graves dejaron déficits de generación mayores al 96 %.",
@@ -73,9 +76,19 @@
       ],
       "place": "planta solar de Tacna",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La pérdida económica se calculó con una tarifa de 50 dólares por megavatio-hora, que los autores dicen que debe validarse con datos regulatorios oficiales. Los resultados provienen de una sola planta y de 365 días, por lo que no permiten estimar la vulnerabilidad de toda la energía solar del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 365 días de datos de radiación solar de la planta solar de Tacna y usaron umbrales estadísticos para clasificar eventos extremos.",
+    "quote": "Using statistical thresholds and multi-percentile analysis (P5, P10, P90, P95), 365 days of solar irradiance data from the 20 MW Tacna Solar Plant in Peru were evaluated to characterize probabilistic risk and classify extreme events."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

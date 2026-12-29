@@ -63,7 +63,8 @@
       ],
       "place": "costa y valles interandinos del Perú",
       "period": "2003–2023",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En el sur del Perú, el agua subterránea bajó de cerca de 70% a 32% de su máximo entre 2003 y 2023, la mayor caída entre las zonas estudiadas.",
@@ -90,7 +91,8 @@
       ],
       "place": "zona sur del Perú",
       "period": "2003–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, la variabilidad climática explicó hasta 70% de los cambios en el agua almacenada entre 2003 y 2023.",
@@ -119,9 +121,34 @@
       ],
       "place": "cuenca amazónica del Perú",
       "period": "2003–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La resolución efectiva de los satélites es de unos 300 km, por lo que los resultados no describen con precisión cada acuífero o localidad. Los porcentajes expresan cambios relativos frente al periodo de referencia y no el volumen absoluto de agua almacenada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los cambios del agua subterránea en el Perú entre 2003 y 2023 con datos de satélites y pozos.",
+    "quote": "This study encompasses the entire Peruvian territory, analyzing GWS variability over two decades through satellite gravimetry and in situ observations."
+  },
+  "recommendations": [
+    {
+      "text": "Iniciar proyectos piloto para recargar acuíferos en zonas de alto riesgo del Perú.",
+      "quote": "1. Launching pilot projects for artificial aquifer recharge in high-risk areas."
+    },
+    {
+      "text": "Aplicar límites a la extracción de agua subterránea y usar riego eficiente en el Perú.",
+      "quote": "2. Enforcing strict groundwater extraction regulations, paired with efficient irrigation technologies."
+    },
+    {
+      "text": "Crear en el Perú un sistema nacional de vigilancia y alerta temprana con satélites y más pozos de observación.",
+      "quote": "3. Developing a national monitoring and early warning system based on GRACE data and an expanded network of observation wells."
+    },
+    {
+      "text": "Instalar al menos 50 pozos de vigilancia nuevos en acuíferos críticos del Perú.",
+      "quote": "Additionally, we recommend establishing at least 50 new monitoring wells strategically distributed across critical aquifers."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

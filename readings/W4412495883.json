@@ -42,7 +42,8 @@
       ],
       "place": "microcuenca de la quebrada Cachiyacu",
       "period": "2012–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En San Antonio de Cumbaza, casi nueve de cada diez encuestados aceptarían pagar para recuperar el caudal y proteger la quebrada.",
@@ -65,9 +66,36 @@
       ],
       "place": "quebrada Cachiyacu, distrito de San Antonio de Cumbaza",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La encuesta incluyó solo a 17 personas y fue levantada en un único momento, por lo que no representa necesariamente a toda la población. El estudio no demuestra que un cobro vaya a aumentar el caudal ni separa el efecto de la menor lluvia del de la deforestación y otras actividades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 17 pobladores de la microcuenca Cachiyacu y analizaron datos del tiempo y mapas, con registros meteorológicos de 2000 a 2021.",
+    "quote": "Se aplicaron encuestas a 17 pobladores distribuidos en las zonas alta, media y baja de la microcuenca, complementadas con datos meteorológicos y cartográficos."
+  },
+  "recommendations": [
+    {
+      "text": "Promover prácticas agrícolas sostenibles, recuperar la naturaleza y dar educación ambiental en la quebrada Cachiyacu.",
+      "quote": "Frente a esta situación, se reconoce la necesidad de implementar medidas integradas de gestión del territorio, priorizando la promoción de prácticas agrícolas sostenibles, la restauración ecológica y la educación ambiental comunitaria."
+    },
+    {
+      "text": "Vigilar el estado y la calidad del agua y promover la educación ambiental en San Antonio de Cumbaza.",
+      "quote": "Es fundamental promover programas de educación ambiental orientados a la población rural y urbana del distrito de San Antonio de Cumbaza, así como instaurar un sistema de monitoreo técnico-social del estado del recurso hídrico y su calidad."
+    },
+    {
+      "text": "Diseñar un sistema de cobro transparente y adecuado a las capacidades de las instituciones locales.",
+      "quote": "Este aspecto sugiere la necesidad de diseñar un esquema transparente y adaptado a las capacidades operativas de las instituciones locales."
+    },
+    {
+      "text": "Calcular el balance de agua de la microcuenca Cachiyacu con modelos que simulen cómo circula el agua.",
+      "quote": "A partir de los datos meteorológicos obtenidos —precipitación, temperatura, humedad relativa y evapotranspiración potencial— se propone la utilización de modelos de simulación hidrológica para estimar el balance hídrico de la microcuenca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

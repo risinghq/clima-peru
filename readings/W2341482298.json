@@ -42,9 +42,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no precisa cuánto aumentaría la disponibilidad de agua ni cuándo ocurriría la disminución futura. Tampoco permite comparar otras alternativas de saneamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el saneamiento convencional con una solución de baños secos en el Perú.",
+    "quote": "Esta basado en una comparacion de un saneamiento convencional (SaCo) con una solucion de saneamiento seco (SaSe)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

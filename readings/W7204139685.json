@@ -65,9 +65,34 @@
       ],
       "place": "sector pesquero del Perú",
       "period": "2001–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica una asociación, no demuestra que El Niño cause por sí solo la caída. Además, estudia el sector pesquero agregado y no distingue especies, zonas ni tipos de pesca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos trimestrales de la economía pesquera y los precios de exportación e importación del Perú entre 2001 y 2025, mediante un modelo que examina su relación a largo plazo.",
+    "quote": "The analysis employs the Johansen cointegration approach and a bivariate Vector Error Correction Model (VECM) using quarterly data for the period 2001–2025."
+  },
+  "recommendations": [
+    {
+      "text": "Invertir en vigilancia del mar, pronósticos, infraestructura resistente y recursos financieros para afrontar interrupciones de la pesca en Perú.",
+      "quote": "This finding reinforces the importance of investing in oceanographic monitor-ing, forecasting capabilities, resilient infrastructure and financial mechanisms capable of mitigating temporary disruptions to fishing activity [12,91]."
+    },
+    {
+      "text": "Destinar parte de los ingresos extraordinarios de la pesca peruana a fondos que ayuden a afrontar futuras etapas económicas adversas.",
+      "quote": "Periods characterised by favourable TOT may coincide with more supportive external conditions, suggesting that part of the extraordinary revenues associated with such episodes could be allocated to stabilisation mechanisms or contin-gency instruments capable of cushioning future adverse phases of the external cycle [89]."
+    },
+    {
+      "text": "Fortalecer la pesca para consumo humano, promover productos de mayor valor y ampliar gradualmente la acuicultura en Perú.",
+      "quote": "In this context, strengthening direct human consumption fisheries, promoting higher value-added activities, and gradually expanding aquaculture could help reduce the sector’s structural vulnerability [9]."
+    },
+    {
+      "text": "Investigar en Perú la relación entre los precios de exportación e importación y la producción de acuicultura.",
+      "quote": "Consequently, examining the relationship between TOT and aquaculture production would make it possible to assess whether the adjustment mechanisms identified in capture fisheries are also present in activities where biological cycles, production systems and technological conditions differ substantially."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

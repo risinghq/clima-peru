@@ -75,7 +75,8 @@
       ],
       "place": "distritos de Pacora e Íllimo",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pacora e Íllimo, seis de cada diez hogares encuestados aún usaban fogón tradicional, junto con otras cocinas.",
@@ -99,9 +100,17 @@
       ],
       "place": "zona rural de Lambayeque",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Fue una encuesta descriptiva y transversal a solo 52 hogares, por lo que no permite demostrar causas ni generalizar los resultados a todo Lambayeque. La información sobre el uso de las cocinas fue declarada por los hogares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron en 2017 a 52 hogares rurales de Pacora e Íllimo que habían recibido cocinas mejoradas entre 2005 y 2013.",
+    "quote": "A total of 52 homes were surveyed in the districts of Pacora and Íllimo where improved biomass stoves were introduced between 2005 and 2013."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

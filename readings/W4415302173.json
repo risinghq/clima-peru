@@ -45,7 +45,8 @@
       ],
       "place": "Andes peruanos y costa del Perú",
       "period": "1980–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño, las lluvias pueden inundar la costa y disminuir en el centro y sur del Perú, afectando infraestructura, cultivos y la actividad económica.",
@@ -65,9 +66,26 @@
       ],
       "place": "costa y centro-sureste del Perú",
       "period": "1971–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir al clima todo el crecimiento económico ni detalla los efectos en sectores individuales. También excluye la intervención del Gobierno, las fuerzas del mercado y los umbrales de impacto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los datos económicos del Perú y las condiciones climáticas de los ocho años de mayor crecimiento y los ocho de menor crecimiento.",
+    "quote": "Composite analysis was made with the eight highest minus the eight lowest years, representing a difference of ~ USD 40 B at current value."
+  },
+  "recommendations": [
+    {
+      "text": "Anticipar las inundaciones en la costa del Perú durante El Niño y ofrecer préstamos de bajo interés a agricultores durante La Niña.",
+      "quote": "Peru can take advantage of global efforts to predict the Southern Oscillation phase and amplitude [19] by anticipating coastal flooding during El Niño and by offering low-interest loans to farmers to enhance production during La Niña."
+    },
+    {
+      "text": "Investigar cómo afecta el clima regional a la agricultura, la pesca, el agua y la infraestructura del Perú.",
+      "quote": "Further work will analyze how the regional climate affects individual sectors: agriculture, fisheries, hydrology, and infrastructure."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

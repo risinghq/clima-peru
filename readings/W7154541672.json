@@ -40,9 +40,19 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación se limita a la estructura y a las etapas de construcción estudiadas. La producción local de madera contralaminada se plantea como un escenario hipotético.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon un edificio de concreto en Lima con alternativas que incorporan pisos de madera, y evaluaron sus emisiones, viabilidad técnica y costos.",
+    "quote": "El trabajo formula una comparación a partir de un edificio de referencia en hormigón armado y se contrastan alternativas que mantienen muros y cimentaciones de hormigón e introducen forjados de CLT, considerando tanto el abastecimiento importado como un escenario hipotético de producción local de CLT."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

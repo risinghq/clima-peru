@@ -37,9 +37,26 @@
       ],
       "place": null,
       "period": "2025",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La muestra escogió 107 tuits por criterio y no permite generalizar a todos los mensajes ni medir si las medidas se aplicaron o funcionaron. Tampoco estudió los efectos de los tuits en la población ni en las audiencias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 107 publicaciones sobre soluciones climáticas en la red social X, seleccionadas entre 2 543 publicaciones de Iberoamérica en 2025.",
+    "quote": "La población fue de 2543 tuits que se refieren a temas de cuidado ambiental, y se seleccionaron como muestra por criterio los tuits más apropiados con buenas soluciones, que fueron 107 tuits."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar que se repita la apertura de carreteras en zonas de la Amazonía para reuniones climáticas.",
+      "quote": "Es necesario evitar que este hecho lamentable se repita y tomar todas las precauciones y medidas para que jamás vuelva a ocurrir."
+    },
+    {
+      "text": "Enviar la investigación a los legisladores de países de habla española para que apliquen las soluciones que consideren apropiadas.",
+      "quote": "Se recomienda que esta investigación sea enviada a todos los legisladores de todos los países de habla española para que apliquen, de las diversas soluciones, las que les parezcan más útiles y apropiadas para garantizar un desarrollo y cuidado ambiental sostenible para beneficio de sus futuras generaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

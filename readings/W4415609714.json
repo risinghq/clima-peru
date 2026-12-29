@@ -51,7 +51,8 @@
       ],
       "place": "Huancayo, valle del Mantaro",
       "period": "2015–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La Amazonía fue la principal fuente de las masas de aire que llegaron a Huancayo en las trayectorias analizadas.",
@@ -76,7 +77,8 @@
       ],
       "place": "Huancayo y su zona de influencia",
       "period": "2016–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Huancayo, el humo de quemas pudo calentar el aire y reducir la radiación solar que llegó al suelo, sobre todo en noviembre.",
@@ -100,9 +102,30 @@
       ],
       "place": "Huancayo",
       "period": "2015–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El efecto de la radiación solo se calculó cuando hubo datos suficientes sobre las partículas; en La Paz solo hubo datos para septiembre y 2020. El estudio no permite estimar directamente daños en la salud ni afirmar que las quemas causaron por sí solas cambios del clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de partículas de Huancayo y La Paz entre 2015 y 2021 y calcularon cómo el humo de quemas afecta la radiación.",
+    "quote": "We characterize optical properties of biomass-burning (BB) and non-biomass-burning (NB) aerosols and quantify BB aerosol radiative forcing at two AERONET (AErosol RObotic NETwork) sites in Huancayo (Peru) and La Paz (Bolivia) during 2015–2021."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar políticas para reducir mucho las quemas de vegetación en la Amazonía y los Andes.",
+      "quote": "To mitigate the impact of aerosols on climate change, it is imperative to implement policies that dramatically reduce biomass burning in both the Amazon and the Andes."
+    },
+    {
+      "text": "Investigar con mediciones en campo cómo las partículas afectan el balance de energía y el cambio climático en zonas de alta montaña.",
+      "quote": "These discrepancies underscore the substantial variability of aerosol radiative forcing in high-mountain regions and highlight the urgent need for additional in situ studies to refine our understanding of their impacts on regional energy balance and climate change."
+    },
+    {
+      "text": "Dar educación ambiental integral en las comunidades andinas y amazónicas.",
+      "quote": "Without comprehensive environmental education in all Andean and Amazonian communi-ties, biomass burning will regrettably persist, thereby exacerbating climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -75,7 +75,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1986–2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, la temperatura máxima muestra un ciclo de tres años que no coincide con los ciclos de lluvia.",
@@ -98,9 +99,26 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1986–2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las coincidencias entre ciclos no demuestran que un fenómeno climático sea la causa de otro. Los autores también advierten que usaron series con distintas escalas de tiempo y algunos indicadores antiguos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los ritmos de la lluvia y la temperatura en la Cordillera Blanca entre 1986 y 2019 con los de distintos patrones climáticos.",
+    "quote": "To achieve this aim, a spectral analysis based on Lomb’s Periodogram was performed over meteorological records (1986–2019) and over different climate pattern indexes."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los ciclos de la alta de Bolivia y los vientos de baja altura del Caribe y del Chocó.",
+      "quote": "Further analysis has to be made in other climate patterns, such as the Bolivian High, Caribbean Low-Level Jet, and Chocó Low-Level Jet, revealing the periodicity of these phenomena due to the lack of long enough data series."
+    },
+    {
+      "text": "Investigar la posible relación del clima de la Cordillera Blanca con los ciclos de Ecuador, Kenia y Hungría.",
+      "quote": "Further investigation would be required in this regard."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

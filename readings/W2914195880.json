@@ -46,9 +46,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La corrección basada en el modelo no funcionó igual en todos los eventos: su eficacia cambió según los procesos físicos de cada lluvia. Por eso puede producir correcciones inconsistentes del sesgo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de satélites y de pluviómetros para 81 lluvias intensas en regiones montañosas de Colombia, Perú y Taiwán.",
+    "quote": "The study evaluated a numerical weather model (WRF)-based satellite precipitation adjustment technique with 81 heavy precipitation events that occurred in three tropical mountainous regions (Colombia, Peru, and Taiwan)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

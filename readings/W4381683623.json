@@ -50,7 +50,10 @@
       ],
       "place": "distrito de Alto Selva Alegre",
       "period": "2023–2037",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si opera 15 años, la planta de Alto Selva Alegre podría evitar emisiones al tratar residuos y generar energía renovable.",
@@ -73,7 +76,10 @@
       ],
       "place": "distrito de Alto Selva Alegre",
       "period": "2023–2037",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La planta propuesta en Alto Selva Alegre podría ser viable bajo distintas condiciones de venta de energía.",
@@ -96,9 +102,36 @@
       ],
       "place": "distrito de Alto Selva Alegre",
       "period": "2023–2028",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las cantidades de energía y emisiones son proyecciones basadas en la disponibilidad y composición estimadas de los residuos. La viabilidad económica depende de precios, tarifas y condiciones de mercado que pueden cambiar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el biogás posible con datos de los residuos orgánicos que generaría Alto Selva Alegre entre 2023 y 2037.",
+    "quote": "El cálculo se realizó tomando en cuenta las características del residuo y composición del biogás (Tobiasen et al., 2014; Wellinger, 2013)."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar el aprovechamiento de residuos y fortalecer la capacidad técnica de las autoridades locales en cuatro departamentos del Perú.",
+      "quote": "Frente a esta situación, se recomienda que el Ministerio del Ambiente (Minam) priorice la valorización de residuos en dichos departamentos y fortalezca la capacidad técnica en gestión integral de residuos sólidos a sus autoridades locales."
+    },
+    {
+      "text": "Establecer un plan nacional de transición energética que promueva el uso de biogás.",
+      "quote": "The principal recommendation is that it is necessary to strengthen the technical capacity of local governments in terms of waste recovery, and to establish a national energy transition plan that promotes the use of biogas."
+    },
+    {
+      "text": "Incluir una campaña, incentivos y seguimiento para promover la separación de residuos en Alto Selva Alegre.",
+      "quote": "En este sentido, se recomienda que la municipalidad incluya una campaña de sensibilización, así como incentivos para asegurar la participación de la población y un seguimiento adecuado de los resultados de la campaña, como parte del plan de manejo de residuos sólidos."
+    },
+    {
+      "text": "Evaluar una nueva subasta de energía renovable que incluya el biogás producido con residuos sólidos en el Perú.",
+      "quote": "Asimismo, tomando en cuenta los resultados del análisis del LCOE del proyecto, se propone evaluar una nueva subasta RER que incluya la tecnología de biogás a partir de residuos sólidos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

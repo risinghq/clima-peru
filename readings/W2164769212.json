@@ -65,7 +65,8 @@
       ],
       "place": "ríos del norte de la costa del Pacífico",
       "period": "1968–2006",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante La Niña moderada, algunos ríos peruanos aumentaron su caudal medio hasta 88 %.",
@@ -88,9 +89,17 @@
       ],
       "place": "río Sama",
       "period": "1968–2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "En la Amazonía también influye el Atlántico tropical, pero este análisis no separa ese efecto. Solo se estudiaron 20 estaciones entre 1968 y 2006, así que no describe cada río del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de caudal de 20 cuencas de la costa del Pacífico, el Titicaca y el Amazonas entre 1968 y 2006.",
+    "quote": "The El Niño and La Niña impacts on the hydrology of Peru were assessed based on discharge data (1968–2006) of 20 river catchments distributed over three drainage regions in Peru: 14 in the Pacific Coast (PC), 3 in the Lake Titicaca (TL) region, and 3 in the Amazonas (AM)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

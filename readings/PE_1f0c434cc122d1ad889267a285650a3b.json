@@ -45,9 +45,24 @@
       ],
       "place": "Reserva de Biosfera Huascarán",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no demuestra que la participación reduzca por sí sola los daños ni mide resultados a largo plazo. Tampoco establece qué formas de participación serían más efectivas en otros territorios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron las formas de ver el territorio y de intervenir de agencias de gobierno y organizaciones locales en la Reserva de Biosfera Huascarán, en Áncash.",
+    "quote": "Revisamos dos ópticas del territorio y modos de intervención: (i) las de las agencias de gobierno en el ámbito de la Reserva de Biosfera Huascarán en Áncash (ii) y las que despliegan organizaciones locales en el contexto de un proyecto de gestión de riesgo de desastres."
+  },
+  "recommendations": [
+    {
+      "text": "Crear espacios de aprendizaje conjunto entre agencias del Estado y comunidades para mejorar la prevención de desastres.",
+      "quote": "Se concluye que existe la necesidad de desarrollar espacios de aprendizaje colaborativo entre agencias del Estado y comunidades para mejorar la efectividad de instrumentos de política para la reducción del riesgo de desastres."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

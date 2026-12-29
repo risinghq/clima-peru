@@ -50,9 +50,19 @@
       ],
       "place": "cuenca media alta del río Huaura",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no precisa la capacidad exacta de cada represa ni demuestra su funcionamiento una vez construida. El resultado corresponde a escenarios simulados, no a una evaluación de obras ejecutadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el almacenamiento de agua en la cuenca media alta del río Huaura y lo ajustaron con datos históricos de la estación Sayán.",
+    "quote": "El modelo fue calibrado y validado usando datos históricos de la estación hidrométrica Sayán."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -45,9 +45,19 @@
       ],
       "place": "Chulucanas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no midió directamente cuánto se redujeron las emisiones ni evaluó el uso del biogás fuera de los digestores de 20 litros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Fermentaron estiércol de vaca y cerdo con residuos agrícolas en recipientes cerrados durante 90 días en Chulucanas y midieron el gas producido.",
+    "quote": "Se formuló la mezcla adecuada con una relación C25:N1 y 30 % de sólidos totales, se prefermentaron durante 4 días con agua de cal al 2 % a temperatura ambiente y luego la mezcla se fermentó anaeróbicamente en digestores de 20 L de capacidad durante 90 días, determinándose el volumen de biogás producido."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

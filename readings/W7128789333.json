@@ -104,7 +104,8 @@
       ],
       "place": "Lima",
       "period": "2014–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas más calientes de Lima durante el verano, se reportaron más problemas de ansiedad o depresión.",
@@ -125,9 +126,26 @@
       ],
       "place": "Lima",
       "period": "2014–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que el calor cause estos problemas porque fue realizado en un solo momento y usó una aproximación de la temperatura en la superficie, no la exposición personal. Tampoco permite saber si los resultados se aplican a otras ciudades o estaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 700 adultos de Lima entre noviembre de 2023 y enero de 2024 y compararon su salud declarada con temperaturas obtenidas de imágenes satelitales.",
+    "quote": "We assessed 700 randomly selected adults using structured interviews covering HRQOL, sociodemographic factors, behavioural habits, and non-communicable disease (NCD) prevalence, between December 2023 and January 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afecta el calor a las personas mayores y a quienes tienen enfermedades crónicas, con muestras más grandes.",
+      "quote": "Future studies should explore how heat disproportionately affects vulnerable groups, such as older adults and individuals with chronic conditions, and strengthen evidence through larger sample sizes."
+    },
+    {
+      "text": "Investigar las relaciones observadas entre temperatura y salud en lugares con distintas características geográficas.",
+      "quote": "Further research should investigate the observed associations across diverse geographic settings and develop targeted strategies to improve HRQOL in the context of rising global temperatures."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

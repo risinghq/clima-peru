@@ -42,7 +42,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Santa, el cambio climático podría cambiar la disponibilidad de agua durante las próximas décadas.",
@@ -63,9 +64,22 @@
       ],
       "place": "cuenca del río Santa",
       "period": "próximas décadas",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no calcula todavía cuánto disminuirá el agua ni en qué año ocurrirá. Los autores señalan que para preverlo hacen falta temperaturas futuras y una red hidrológica con datos confiables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la cobertura de los glaciares con los caudales y siguieron la lluvia, la temperatura y la escorrentía en la cuenca del río Santa.",
+    "quote": "Realizado en colaboración entre instituciones peruanas y francesas, el trabajo incluye el monitoreo de variables hidrológicas como precipitación, temperatura y escorrentía, así como la evolución de los glaciares."
+  },
+  "recommendations": [
+    {
+      "text": "Restablecer el funcionamiento de la red de medición de agua de la cuenca del río Santa.",
+      "quote": "Pero, por eso, ser¡a absolutamenle indbpensable que la red h¡drologica de la cuenca del r¡o Santa s€a muy rapidamente repuela en funccionamenlo cofecto, pofque sin dalos confiable no s€ podefian alcanzar las preüsiones potentialmenle pos¡bles que hemos suggeruo anles."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

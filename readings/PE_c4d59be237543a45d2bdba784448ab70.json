@@ -40,7 +40,8 @@
       ],
       "place": "provincia de Puno",
       "period": "2010–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, más partículas en el aire se asociaron con menos días de mayor lluvia.",
@@ -63,9 +64,30 @@
       ],
       "place": "provincia de Puno",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio observa asociaciones, no demuestra que los aerosoles causen menos lluvia. Sus autores piden investigar otros factores, como la altitud, el lago Titicaca y los vientos estacionales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de partículas del aire y de lluvias en la provincia de Puno entre 2010 y 2023, con información de satélites y una estación meteorológica.",
+    "quote": "En la primera parte, se analizaron los datos de MODIS para determinar la distribución espacial y temporal de los aerosoles atmosféricos y los datos climatológicos de los sensores Davis Pro-2 en la provincia de Puno."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar una estación para vigilar la calidad del aire en la provincia de Puno.",
+      "quote": "Para el estudio de los aerosoles atmosféricos que generan la contaminación del aire en la Provincia de puno no se tiene un registro de calidad de aire, por tanto, se recomienda la instalación de estación de monitoreo de la calidad de aire."
+    },
+    {
+      "text": "Investigar cómo influyen en las lluvias de Puno las partículas de la minería y la quema de biomasa.",
+      "quote": "Sin embargo, se requiere de mayor investigación para evaluar el papel de los aerosoles antropogénicos provenientes de las actividades mineras y de la quema de biomasa."
+    },
+    {
+      "text": "Investigar cómo influyen la altitud, el lago Titicaca y los vientos de cada estación en las lluvias.",
+      "quote": "Se recomienda realizar estudios adicionales como la influencia de otros factores climáticos locales, como la altitud, la presencia del lago Titicaca y los vientos estacionales, en la dinámica de la precipitación"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

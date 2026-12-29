@@ -111,7 +111,10 @@
       ],
       "place": "bosque secundario de Jepelacio",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín, los cafetales con cultivos mezclados y los bosques secundarios guardaban carbono en el suelo.",
@@ -131,7 +134,10 @@
       ],
       "place": "San Martín",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En suelos estudiados de tres distritos de San Martín, el carbono estaba cerca de un nivel considerado crítico.",
@@ -155,9 +161,19 @@
       ],
       "place": "Jepelacio, Soritor y Tabalosos",
       "period": "2022",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Solo midieron 36 muestras a 0–15 centímetros entre septiembre y noviembre de 2022. Por eso no permiten saber cómo cambia el carbono con los años ni demostrar que una cobertura cause por sí sola el aumento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono de 36 muestras de suelo de cafetales y bosques secundarios de tres distritos de San Martín, recogidas entre septiembre y noviembre de 2022.",
+    "quote": "On each site, three plots (5 m × 20 m) were established (36 plots), and a composed sample was taken by plot (36 soil samples analyzed)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

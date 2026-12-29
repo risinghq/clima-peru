@@ -46,9 +46,28 @@
       ],
       "place": null,
       "period": "2021–2023",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a una sola empresa y no permite estimar las emisiones de todo el sector de residuos en el Perú. Las medidas propuestas no fueron evaluadas en la práctica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones directas e indirectas de Praxis Ecology, una empresa de residuos sólidos, entre 2021 y 2023.",
+    "quote": "La presente tesis tuvo como objetivo principal cuantificar y analizar la huella de carbono generada por Praxis Ecology S.A.C., una empresa dedicada a la operación de residuos sólidos, durante el periodo 2021-2023."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener la flota de Praxis Ecology, optimizar las rutas de recolección y usar combustibles alternativos.",
+      "quote": "En base a estos resultados, se propusieron estrategias ambientales dirigidas a reducir la huella de carbono de Praxis Ecology S.A.C., entre las que destacan la implementación y seguimiento riguroso al programa de mantenimiento preventivo de la flota vehicular, la optimización de rutas de recolección y el uso de combustibles alternativos, la sensibilización del personal sobre el uso eficiente de la energía, y el reemplazo de luminarias halógenas por tecnología LED."
+    },
+    {
+      "text": "Capacitar al personal de Praxis Ecology en el uso eficiente de la energía y reemplazar las luces halógenas por luces de bajo consumo.",
+      "quote": "En base a estos resultados, se propusieron estrategias ambientales dirigidas a reducir la huella de carbono de Praxis Ecology S.A.C., entre las que destacan la implementación y seguimiento riguroso al programa de mantenimiento preventivo de la flota vehicular, la optimización de rutas de recolección y el uso de combustibles alternativos, la sensibilización del personal sobre el uso eficiente de la energía, y el reemplazo de luminarias halógenas por tecnología LED."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

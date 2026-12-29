@@ -39,7 +39,8 @@
       ],
       "place": "cuenca del río Tabaconas",
       "period": "1993–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El río Tabaconas tuvo un caudal promedio mensual estimado de 27,98 metros cúbicos por segundo.",
@@ -61,7 +62,8 @@
       ],
       "place": "cuenca del río Tabaconas",
       "period": "1993–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La cuenca del río Tabaconas almacena poca agua: su agotamiento fue clasificado como muy rápido.",
@@ -84,9 +86,26 @@
       ],
       "place": "cuenca del río Tabaconas",
       "period": "1993–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los caudales son estimaciones de un modelo y no mediciones directas continuas del río. Los autores recomiendan medir caudales para calibrar el modelo y profundizar el estudio de la cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los caudales mensuales del río Tabaconas con registros de lluvia y clima de tres estaciones entre 1993 y 2019.",
+    "quote": "Se utilizaron estaciones meteorológicas (Tabaconas, San Ignacio y Chirinos) con un registro histórico de 27 años (1993 - 2019) y el patrón determinístico – estocástico de Lutz Scholz."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar programas de medición de caudales en la cuenca del río Tabaconas para ajustar los cálculos de caudal.",
+      "quote": "Implementar en la cuenca programas de medición de caudales, para poder calibrar modelos de precipitación - escorrentía que son muy útiles cuando se estima los caudales."
+    },
+    {
+      "text": "Recorrer la cuenca y revisar fotos satelitales y delimitaciones de la Autoridad Nacional del Agua para delimitarla.",
+      "quote": "Para una adecuada delimitación de una cuenca se recomienda hacer un reconocimiento in situ de la cuenca en estudio, así como también un detallado recorrido en las fotos satelitales, además apoyarse en las delimitaciones realizadas por la Autoridad nacional del agua (ANA)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

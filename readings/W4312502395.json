@@ -53,7 +53,10 @@
       ],
       "place": "cuencas de Talara y Sechura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La formación Pariñas, en Talara, podría guardar unos 35 millones de toneladas de dióxido de carbono.",
@@ -76,7 +79,10 @@
       ],
       "place": "formación Pariñas, Talara",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Talara y Paita, personas consultadas apoyan almacenar dióxido de carbono si se protege la biodiversidad y mejoran sus ingresos.",
@@ -97,7 +103,10 @@
       ],
       "place": "zona Talara-Sechura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Perú, guardar dióxido de carbono bajo tierra aún no sería rentable, aunque podría serlo a mediano plazo.",
@@ -112,9 +121,36 @@
       ],
       "place": "Perú",
       "period": "mediano plazo",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio identifica potencial y usa modelos, pero no demuestra que un proyecto pueda operar sin fugas ni que sea rentable hoy. La opinión favorable depende de proteger la biodiversidad y mejorar las condiciones económicas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron zonas del Perú para guardar dióxido de carbono bajo tierra considerando la geología, los riesgos, los aspectos sociales y los costos.",
+    "quote": "Se han encontrado zonas con potencial de almacenamiento geológico de CO2 en el Perú mediante una metodología integral que ha considerado los riesgos naturales, los aspectos sociales, la caracterización geológica, la capacidad de almacenamiento, el tipo de monitoreo, el tiempo de vida del proyecto y la factibilidad económica (Carlotto et al., 2022)."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer zonas del Perú donde se puedan autorizar proyectos para guardar dióxido de carbono bajo tierra.",
+      "quote": "Establecer zonas para autorizar este tipo de proyectos con base en los mapas sectorizados desarrollados en el proyecto (Carlotto et al., 2022)."
+    },
+    {
+      "text": "Utilizar varios métodos para vigilar el comportamiento del dióxido de carbono en los lugares donde se almacene.",
+      "quote": "Si bien es cierto que la estructura geológica de los lotes identificados es adecuada para evitar generar altas presiones y tener un confinamiento que impida la migración o la fuga de CO2 del área de almacenamiento a la superficie o a aguas subterráneas potables, se recomienda utilizar múltiples métodos de monitoreo con los que se debe construir la representación más precisa posible del comportamiento del CO2 en el reservorio."
+    },
+    {
+      "text": "Informar con transparencia e incluir a la población desde las primeras etapas de los proyectos.",
+      "quote": "A partir del estudio de casos de otros lugares, se recomienda informar con trasparencia; además, la población debe participar en la formulación e implementación de los proyectos desde las primeras etapas."
+    },
+    {
+      "text": "Evaluar si es viable instalar y operar sistemas de captura y almacenamiento en las principales empresas generadoras de energía.",
+      "quote": "Por el momento, se recomienda hacer estudios de factibilidad técnica y pruebas in situ para la instalación y operación en las principales empresas generadoras de energía, con el propósito de realizar la inversión en los sistemas de CCS cuando las condiciones del mercado sean más favorables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

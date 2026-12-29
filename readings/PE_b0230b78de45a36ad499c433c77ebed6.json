@@ -51,7 +51,8 @@
       ],
       "place": "región Piura",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, la ayuda tardó en llegar a las localidades alejadas y varias carpas eran de baja calidad.",
@@ -72,9 +73,34 @@
       ],
       "place": "localidades alejadas de la región Piura",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio es cualitativo y recoge las opiniones de 5 directivos de INDECI y 9 dirigentes, por lo que no permite generalizar a toda la población de Piura. Tampoco demuestra que una sola falla haya causado por sí misma las demoras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 5 directivos de Defensa Civil y 9 dirigentes de zonas afectadas de Piura, y revisaron documentos sobre la respuesta al Niño Costero de 2017.",
+    "quote": "La técnica de recolección fue el análisis documental y la entrevista."
+  },
+  "recommendations": [
+    {
+      "text": "Crear un sistema de alerta temprana que avise a la población sobre fenómenos como el Niño Costero.",
+      "quote": "Fortalecer al SINAGERD con un nuevo plan de operación de emergencias para desastres de magnitud 5 como el Fenómeno El Niño Costero, que priorice e incluya un sistema de alerta temprana de desastres que comunique oportunamente a la población sobre la aparición de un evento meteorológico de esta naturaleza."
+    },
+    {
+      "text": "Crear un registro de personas expuestas al Niño en las zonas de riesgo para que la ayuda llegue más pronto.",
+      "quote": "Se debe gestionar la implementación de un padrón de pobladores, que están expuestos a los efectos del Fenómeno del Niño, para que de esta manera la ayuda sea más pronta y efectiva, tomando en cuenta la realidad geográfica y social de las zonas en riesgo."
+    },
+    {
+      "text": "Mejorar los trámites de recepción, almacenamiento y control de la ayuda para que llegue más rápido.",
+      "quote": "Respecto a la distribución de bienes de ayuda humanitaria, optimizar los trámites de recepción, almacenamiento y control, con sistemas de información que automaticen estos procedimientos, de tal manera que la respuesta sea más rápida, que incluya contar con personal competente."
+    },
+    {
+      "text": "Vigilar que los bienes de ayuda humanitaria comprados cumplan las características técnicas requeridas.",
+      "quote": "Además, podría implementarse un sistema de monitoreo que verifique los bienes adquiridos guarden relación con las características técnicas de un bien de ayuda humanitaria; establecer un gran cuadro de información actualizada con datos de bienes de ayuda humanitaria, articulado al COEN, siendo de imperativo y decretado su cumplimiento por los diferentes niveles de gobierno."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -73,7 +73,10 @@
       ],
       "place": "Lima",
       "period": "hacia 2040",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Aunque se hagan todas las obras, Lima podría quedarse corta si baja mucho el caudal o crece más la demanda.",
@@ -95,7 +98,10 @@
       ],
       "place": "Lima",
       "period": "hacia 2040",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Lima podría empezar con tres obras de agua por 794 millones de dólares, necesarias ante distintos escenarios de clima y demanda.",
@@ -118,9 +124,36 @@
       ],
       "place": "Lima",
       "period": "hacia 2040",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El análisis no evalúa de forma explícita las medidas de ahorro, eficiencia ni nuevas fuentes, sino principalmente obras para aumentar el abastecimiento. Tampoco predice qué clima o demanda ocurrirán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo las obras de agua de Lima en 300 escenarios de caudal y demanda para 2040.",
+    "quote": "We evaluated the performance of SEDAPAL’s current water management system in 2040 across 300 different plausible future scenarios of future supplies and demand using the water management model (Step 2, Figure 2-1)."
+  },
+  "recommendations": [
+    {
+      "text": "Facilitar la ejecución de las obras de Cañete y Chosica para asegurar el agua en Lima.",
+      "quote": "Thus, these two projects play a key role in meeting demand in the city and SEDAPAL should seek ways of reducing the barriers to implementing these projects."
+    },
+    {
+      "text": "Desarrollar en Lima medidas para reducir la necesidad de nuevas fuentes de agua.",
+      "quote": "Lastly, SEDAPAL should develop strategies that reduce the need for new water supplies, given that the Master Plan and related projects cannot ensure reliability under all plausible futures."
+    },
+    {
+      "text": "Vigilar el caudal y la demanda de agua en Lima para decidir las inversiones futuras.",
+      "quote": "In the longer term, SEDAPAL should monitor streamflow and demand and assess whether these conditions would fall in Region 2, 3, or 4 of Figure 7-1."
+    },
+    {
+      "text": "Evaluar en Lima medidas de ahorro y gestión de la demanda junto con obras de abastecimiento.",
+      "quote": "In Section 8, we recommend evaluating demand and efficiency actions alongside supply-side investments in a follow-on analysis to develop an integrated water resource management plan."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

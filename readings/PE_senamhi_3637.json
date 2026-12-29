@@ -35,7 +35,10 @@
       ],
       "place": null,
       "period": "2023–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del Santa, registros de caudal permitieron crear pronósticos hidrológicos mensuales para el sector agua.",
@@ -57,9 +60,28 @@
       ],
       "place": "cuenca del río Santa",
       "period": "1977–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "No mide si esas decisiones redujeron daños ni compara resultados con usuarios que no recibieron el servicio. Las respuestas son declaraciones de los usuarios y también señalan falta de registros de caudal en algunos ámbitos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron encuestas de satisfacción de los usuarios y reunieron buenas prácticas de los foros climáticos.",
+    "quote": "En ese contexto, se establece mejoras continuas a partir de la recolección de encuestas de satisfacción, sistematización de buenas prácticas y elaboración de un plan de escalamiento del sector energía."
+  },
+  "recommendations": [
+    {
+      "text": "Poner en funcionamiento pronósticos de varias semanas para cada cuenca.",
+      "quote": "Implementar operacionalmente el pronóstico a escala subestacional (semanas), por cuenca"
+    },
+    {
+      "text": "Aumentar los puntos de monitoreo en coordinación con la autoridad del agua.",
+      "quote": "Incrementar más puntos de monitoreo en coordinación con la ANA"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

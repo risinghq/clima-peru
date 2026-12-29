@@ -39,9 +39,19 @@
       ],
       "place": "La Joya Antigua",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las mediciones de los canales corresponden a momentos puntuales y no permiten afirmar que recibieran esa cantidad todo el año. Los cálculos de disponibilidad de agua dependen de supuestos y de las parcelas seleccionadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a agricultores de parcelas al final de dos canales de riego en La Joya Antigua, Arequipa, sobre sus cultivos y la falta de agua.",
+    "quote": "Interviews to the farmers on these farms revealed that half of the interviewed farmers had given up the traditional crops years ago due to the lack of irrigation water; the rest of the farmers confirmed that there is insufficient irrigation water on their farms while the prickly pear cactus has a much lower crop water demand than other crop types."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

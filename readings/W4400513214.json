@@ -76,7 +76,11 @@
       ],
       "place": "Miraflores, Lima",
       "period": "30 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     },
     {
       "message": "En el hotel proyectado de Miraflores, las medidas de ahorro podrían reducir el impacto asociado al consumo de agua.",
@@ -99,9 +103,19 @@
       ],
       "place": "Miraflores, Lima",
       "period": "30 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados son una comparación modelada de un hotel proyectado, no una medición de su funcionamiento real. El cálculo no incluye la fabricación de los materiales ni la demolición del edificio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con datos de materiales y consumo dos diseños de un hotel en Miraflores, considerando su construcción y uso durante 30 años.",
+    "quote": "Respecto del alcance, el estudio consideró las siguientes etapas: construcción, uso y funcionamiento, para un plazo de 30 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -51,9 +51,26 @@
       ],
       "place": "Piura, Lambayeque, Ica y Ucayali",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis compara la distribución del presupuesto con los casos y las muertes, pero no demuestra que el dinero asignado haya causado una mayor o menor letalidad. Tampoco calcula cuánto presupuesto habría necesitado cada departamento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon por departamento los casos y las muertes por dengue con el dinero asignado por persona para atender enfermedades transmitidas por vectores en 2023.",
+    "quote": "In order to evaluate the relevance of the budget allocation of SD 096-2023-EF, we carried out this analysis at the depart-mental level to compare the allocation of resources and the incidence and lethality of dengue."
+  },
+  "recommendations": [
+    {
+      "text": "Distribuir el presupuesto entre los departamentos según los casos y las muertes por dengue y sus necesidades actuales.",
+      "quote": "To begin with, budget allocations for transfers or allotments should be distributed considering real-time epidemiological criteria based on adequate monitoring and evaluation of the current and changing needs of each depart-ment, such as the current distribution of cases and lethality rate."
+    },
+    {
+      "text": "Considerar en futuros presupuestos los antecedentes de casos, la vigilancia y las previsiones de fenómenos como El Niño.",
+      "quote": "Furthermore, future budget allocations should consider, in addition to the history of cases and regions, and real-time epidemiological and entomological surveillance, projections based on climatic phenomena such as El Niño."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

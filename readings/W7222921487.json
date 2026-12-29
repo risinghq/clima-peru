@@ -75,7 +75,10 @@
       ],
       "place": null,
       "period": "2010–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, nueve de cada diez proyectos de carbono forestal están en territorios indígenas, tierras privadas, concesiones o áreas protegidas.",
@@ -94,7 +97,10 @@
       ],
       "place": null,
       "period": "2010–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, que un proyecto de carbono esté en territorio indígena no garantiza que la comunidad decida cómo se maneja.",
@@ -112,9 +118,28 @@
       ],
       "place": null,
       "period": "2010–2026",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio describe proyectos registrados hasta abril de 2026, pero no prueba que los créditos representen reducciones reales de emisiones. La información sobre compradores, beneficios compartidos y salvaguardas fue desigual y en algunos casos no pudo verificarse de forma independiente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de carbono, documentos y publicaciones sobre proyectos en Perú entre enero de 2010 y abril de 2026.",
+    "quote": "This study provides an integrated assessment of carbon projects implemented between 2010 and 2026 using a mixed-methods approach that combined carbon-registry records, institutional documentation, supplementary project information, and the scientific literature."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo los sistemas de certificación y protección abordan la participación indígena en las decisiones de los proyectos.",
+      "quote": "Future research should further examine how certification and safeguard systems address situations where territorial inclusion does not necessarily translate into gover-nance participation."
+    },
+    {
+      "text": "Investigar si los beneficios declarados difieren entre proyectos de conservación y de restauración de bosques.",
+      "quote": "Future studies based on more standardized datasets could evaluate whether the type and frequency of reported co-benefits differ among conservation-oriented and restoration-oriented carbon projects."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

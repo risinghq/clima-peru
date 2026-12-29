@@ -80,7 +80,8 @@
       ],
       "place": "bosques montanos andinos del Perú",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, el hábitat adecuado para el cedro se estima en 1 947 km² al considerar la pérdida de árboles.",
@@ -101,7 +102,8 @@
       ],
       "place": "bosques montanos andinos del Perú",
       "period": "actual",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Cajamarca, Junín, Apurímac y Cusco podrían conservar refugios para el cedro si cambia el clima.",
@@ -125,9 +127,34 @@
       ],
       "place": "Cajamarca, Junín, Apurímac y Cusco",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de modelos, no mediciones del hábitat futuro ni de las poblaciones de árboles. El análisis supone que la pérdida actual de bosque continúa a la misma tasa y no demuestra por sí solo que el clima cause cada cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos las áreas adecuadas para el cedro en cuatro países andinos, con datos del clima, el suelo, el relieve y la pérdida de árboles, hasta 2100.",
+    "quote": "We identified suitable areas for C. angustifolia trees under present and future climate scenarios (2040, 2070, and 2100 with SSP 3-7.0 and SSP 5-8.5), tree cover loss, and variables linked to soil and topography."
+  },
+  "recommendations": [
+    {
+      "text": "Crear áreas protegidas, restaurar hábitats y establecer corredores para conservar el cedro y otras especies relacionadas.",
+      "quote": "Therefore, it is crucial to emphasize the outcomes of our study, and consider the need to initiate conservation efforts for C. angustifolia (as an umbrella species), including the establishment of new protected areas, habitat restoration, and the creation of ecological corridors that benefit other related species."
+    },
+    {
+      "text": "Colaborar con las comunidades cercanas a los bosques para proteger las especies amenazadas y sus hábitats.",
+      "quote": "It is therefore crucial to collaborate with local communities living near forests to protect endangered and vulnerable CITES and IUCN species and their habitats, both inside and outside NPAs."
+    },
+    {
+      "text": "Vigilar y proteger los bosques fuera de las áreas protegidas frente a la tala y la explotación excesiva de madera.",
+      "quote": "In contrast, 75.72% of habitat suitability was detected outside the NPAs, indicating the need to develop forest management and monitoring strategies to protect these forests as they are more susceptible to selective logging and timber overexploitation, as we demonstrated by our results (Cotrina et al., 2021; SERFOR, 2020)."
+    },
+    {
+      "text": "Investigar cómo responden los árboles de los bosques andinos al cambio climático y a las actividades humanas.",
+      "quote": "Furthermore, we suggest that additional research on other aspects, such as phenology, functional ecology and spatio-temporal patterns, be conducted to gain a deeper understanding of how tree species in the Andean montane forest (AMF) are responding to the impacts of climate change and human activities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

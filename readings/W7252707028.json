@@ -56,7 +56,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima, las emisiones del tráfico se concentran en las horas punta y en zonas del centro, norte y oeste.",
@@ -76,9 +77,30 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los cálculos anuales se basan en conteos de vehículos de solo dos días representativos y presentan una incertidumbre considerable. El estudio abarcó 33 de los 50 distritos del área metropolitana y no evaluó medidas concretas para reducir la congestión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de los vehículos en Lima para 2023 con datos de tránsito y de la flota, y las compararon con escenarios de circulación más fluida.",
+    "quote": "While we used historical data to capture the evolution of Lima's vehicle fleet in our emission factors, we developed emission inventories for the year 2023 in accordance with traffic data availability (see Section 2.3)."
+  },
+  "recommendations": [
+    {
+      "text": "Recopilar y publicar datos de conteo de vehículos en zonas poco estudiadas y con mucha congestión.",
+      "quote": "This points to the need for organizations, such as the International Council on Clean Transportation (ICCT) and the International Transport Forum (ITF), to lead international efforts to compile and publish vehicle count data in understudied and highly congested regions and develop a consistent database to guide future research and reduce air pollution in cities globally (including both well studied and understudied)."
+    },
+    {
+      "text": "Ampliar en Lima el análisis a otros contaminantes del aire para conocer sus efectos ambientales y en la salud.",
+      "quote": "We focus here on GHG and PM emissions, but we highlight underestimations in air pollution and underscore the urgent need to extend analyses to other air pollutants (e.g., NH3, SO2, NOx, …) to fully understand the environmental and human health impacts of road transportation in the region."
+    },
+    {
+      "text": "Investigar los beneficios de pasar a vehículos eléctricos en Lima y otras ciudades del Sur Global.",
+      "quote": "Future research that investigates scenario-based and prospective LCA would be well-served to quantify the benefits of a transition to EVs in Lima and other cities in the Global South."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

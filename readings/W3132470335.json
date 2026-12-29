@@ -64,7 +64,10 @@
       ],
       "place": "río Marañón en San Regis",
       "period": "1999–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el río Piura, el pronóstico local habría activado preparativos correctamente 28 % más veces que las otras opciones en los años revisados.",
@@ -87,7 +90,10 @@
       ],
       "place": "río Piura en Puente Sánchez Cerro",
       "period": "1971–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Marañón, actuar ante un 50 % de probabilidad de caudal muy alto habría cubierto los cuatro años señalados, con una falsa alarma.",
@@ -110,9 +116,28 @@
       ],
       "place": "río Marañón en San Regis",
       "period": "1999–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no determina el umbral óptimo para activar ayuda ni demuestra que las acciones reduzcan daños. Un promedio estacional alto puede ocultar picos diarios de caudal que también causan inundaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pronósticos de caudal con registros históricos de los ríos Marañón y Piura para evaluar cuándo habrían activado preparativos ante inundaciones.",
+    "quote": "In this study, we evaluate the ability of statistical and physically based season-ahead prediction models to appropriately trigger flood early preparedness actions based on a 75 % or greater probability of surpassing the 80th percentile of historical seasonal streamflow for the flood-prone Marañón River and Piura River in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los cambios de caudal durante la temporada al decidir cuándo actuar ante una posible inundación del río Piura.",
+      "quote": "Operationally, a trigger mecha-nism for early action at the Piura River should account for increased within-season variability of flows, perhaps by low-ering the action threshold."
+    },
+    {
+      "text": "Aplicar los pronósticos anticipados a otros lugares propensos a inundaciones donde la capacidad de pronóstico sea limitada.",
+      "quote": "Continued efforts should focus on applying this season-ahead prediction framework to additional flood-prone locations where early actions may be warranted and current forecast capacity is limited."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

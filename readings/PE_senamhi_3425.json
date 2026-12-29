@@ -65,7 +65,8 @@
       ],
       "place": "Chiquián",
       "period": "1965–2006",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las zonas altas de la cuenca del Santa podrían calentarse hasta siete décimas de grado hacia 2030.",
@@ -91,9 +92,22 @@
       ],
       "place": "cuenca del río Santa",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que las proyecciones son solo una aproximación por la información histórica limitada y las incertidumbres de los modelos. El análisis de temperaturas extremas observadas se restringió por la escasez de datos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia y temperatura de la cuenca del río Santa de 1965 a 2006 y calcularon proyecciones del clima futuro.",
+    "quote": "Los datos utilizados en este estudio, incluyen referencias totales diarias y mensuales de precipitación, asÍ como temperaturas extremas diarias y medias mensuales, máximas y mÍnimas de la cuenca, para el periodo 1965 a 2006 (42 años)."
+  },
+  "recommendations": [
+    {
+      "text": "Iniciar medidas para asegurar el abastecimiento de agua a las poblaciones afectadas de la cuenca del río Santa.",
+      "quote": "Bajo este escenario crítico es necesario iniclar desde ya, medidas de adaptación que impliquen asegurar el abastecimiento del agua necesaria para la vida y desarrollo de las poblaciones afectadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

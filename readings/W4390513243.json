@@ -50,7 +50,8 @@
       ],
       "place": null,
       "period": "2012–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En alojamiento y servicios de comidas y bebidas del Perú, una de cada diez personas trabajaba en empresas con certificado ambiental en 2019.",
@@ -69,9 +70,26 @@
       ],
       "place": null,
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras de empleos ambientales son aproximadas y algunas categorías pueden superponerse. El modelo estima efectos ante aumentos de demanda, pero no demuestra cuántos empleos verdes nuevos se crearán ni descuenta los empleos que podrían perderse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon posibles empleos ambientales con datos de producción, productividad y trabajo agropecuario, y revisaron certificados de empresas peruanas en 2019.",
+    "quote": "Datos agregados de producción, productividad y un conjunto de indicadores laborales para el sector han sido utilizados para brindar un rango factible de los empleos ambientales en el sector:"
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar las condiciones laborales y promover empleos verdes en el sector agropecuario del Perú.",
+      "quote": "La promoción de empleos verdes y la mejora de las condiciones laborales en este sector son áreas clave que deben abordarse para garantizar un crecimiento sostenible y equitativo en el país."
+    },
+    {
+      "text": "Apoyar a las mujeres que trabajan en restaurantes y servicios móviles de alimentos en el Perú.",
+      "quote": "La sobrerrepresentación de mujeres en el sector de restaurantes y 33 servicios móviles de alimentos es notable sin embargo debido a los altos niveles de informalidad del sector se requiere se tome en cuenta para políticas de apoyo a esta población vulnerable."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

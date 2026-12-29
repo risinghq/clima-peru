@@ -87,7 +87,8 @@
       ],
       "place": "interior y costa del Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El cambio climático podría reducir ligeramente la economía peruana hacia 2050.",
@@ -106,9 +107,30 @@
       ],
       "place": "Perú",
       "period": "2010–2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones usan escenarios de emisiones muy altas y no representan bien la variabilidad creciente ni los eventos extremos. El análisis de género no capta las diferencias dentro de cada hogar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos los efectos de cambios en los cultivos y los precios mundiales en Perú, Brasil y México entre 2010 y 2050.",
+    "quote": "Changes in world food prices derived from IMPACT are communicated to the DCGE model to assess the impacts of climate change on the economic structure and consumption of representative household groups."
+  },
+  "recommendations": [
+    {
+      "text": "Invertir en educación, tecnología e infraestructura para apoyar el comercio y el suministro agrícola en Perú, Brasil y México.",
+      "quote": "These policies include investments in education, technology, and public infrastructure, particularly infrastructure to support efficient agricultural trade and supply chains."
+    },
+    {
+      "text": "Incorporar las preocupaciones de las mujeres en las políticas climáticas junto con los problemas ambientales que afectan a todos.",
+      "quote": "Climate change policy should seek to integrate women’s concerns but without insulating such issues from the wider discourses about the overall environmental constraints faced by everyone (Denton 2009)."
+    },
+    {
+      "text": "Considerar los aportes de las mujeres para ayudar a los hogares a recuperarse de los daños climáticos.",
+      "quote": "In fact, results from this study suggest that women may be less vulnerable than men, and it will be important to look at women as a source for solutions for improving resilience, also for male-headed households."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -38,7 +38,8 @@
       ],
       "place": null,
       "period": "1970–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chosica aumentaron las lluvias intensas y los días muy húmedos, y ocurrieron varios huaicos.",
@@ -57,7 +58,8 @@
       ],
       "place": "cuenca media del río Rímac",
       "period": "1970–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas bajas de las cuencas estudiadas en Lima disminuyeron las lluvias intensas y los días muy húmedos; la lluvia anual habría subido solo en dos estaciones.",
@@ -77,9 +79,30 @@
       ],
       "place": null,
       "period": "1970–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación entre lluvia y huaicos solo pudo revisarse para 2003–2018 y con reportes cercanos a tres estaciones. La falta de datos de temperatura y los vacíos en varias estaciones limitan las conclusiones para las partes media y alta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios de lluvia y temperatura de cuatro cuencas de Lima entre 1970 y 2019, y recopilaron información sobre huaicos.",
+    "quote": "Este estudio ha recopilado información diaria de precipitación y temperatura de estaciones meteorológicas de SENAMHI de 4 cuencas del departamento de Lima: Huaura, Chancay-Huaral, Chillón y Rímac, para el periodo del 01 de enero de 1970 al 31 de diciembre de 2019 (Ver Tablas 1 a 4)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones de lluvia y temperatura en las partes medias de las cuencas evaluadas, especialmente en la del Rímac.",
+      "quote": "Se recomienda instalar estaciones meteorológicas para el registro de las variables precipitación y temperatura en la parte media de las cuencas evaluadas puesto que existe un gran vacío de información, en especial en la cuenca media del Rímac ya que actualmente solo se tiene el registro de la precipitación en la estación Chosica y es la zona que registra mayor cantidad de huaicos durante la temporada de lluvias."
+    },
+    {
+      "text": "Solicitar a Defensa Civil que actualice los registros de emergencias e incluya la ubicación de los huaicos.",
+      "quote": "Solicitar al INDECI la actualización de la información histórica de emergencias por fenómeno, la que existe solo está disponible hasta el año 2018, asimismo siempre debe mostrar las coordenadas del lugar donde ocurrió el huaico."
+    },
+    {
+      "text": "Analizar las tendencias de lluvia y temperatura y su relación con los huaicos en otras regiones del Perú donde hayan ocurrido.",
+      "quote": "Realizar estudios similares en otras regiones del Perú donde también hayan ocurrido huaicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

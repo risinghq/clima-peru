@@ -77,9 +77,34 @@
       ],
       "place": "Perú",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las zonas aptas son estimaciones y no confirman que la caoba esté presente o pueda llegar a ellas. El cálculo tampoco consideró las interacciones con otras especies, como las plagas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las zonas aptas para la caoba desde México hasta Brasil con registros de la especie y datos de clima y suelo, y proyectaron cambios al 2070.",
+    "quote": "In the current study, we predict, for the very first time, the potential distribution of Mahogany based on data that reflect the total distribution of the species, climatic and edaphic variables, and a consensus model that combines the results of three statistical techniques."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar la presencia de caoba mediante inventarios forestales en las zonas donde podría encontrarse.",
+      "quote": "However, it will be essential to confirm the actual presence of Mahogany through the implementation of forest inventories to evaluate the present findings."
+    },
+    {
+      "text": "Mejorar la vigilancia de las áreas protegidas para detectar la deforestación y la tala selectiva.",
+      "quote": "However, it is also necessary to improve monitoring within PAs through new current initiatives based on the use of remote sensing for the detection of deforestation hotspots and selective logging [197,198], such as drones applied to monitoring the current state of forests [199,200]."
+    },
+    {
+      "text": "Aumentar la búsqueda de caoba en las zonas tropicales para mejorar los registros de la especie.",
+      "quote": "Therefore, it would be essential to increase botanical sampling efforts for the species in tropical areas."
+    },
+    {
+      "text": "Investigar cómo afecta la plaga de insectos a la distribución futura de la caoba.",
+      "quote": "We suggest that it would be necessary to explore in greater depth the influence of this pest on the distribu-tion of Mahogany through the participation of experts in different forest disciplines [165], with a view to precisely characterizing the possible negative effects of this interaction in the future."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "2040–2069",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En una zona agrícola del Perú, el gasto para controlar el tizón de la papa podría más que duplicarse con el cambio climático.",
@@ -63,9 +64,17 @@
       ],
       "place": "Altiplano peruano",
       "period": "2040–2069",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las cifras son estimaciones para un escenario climático futuro y no predicen cuánto gastará cada agricultor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el riesgo de tizón y las aplicaciones de fungicida en zonas productoras de papa del Perú, con datos de 2002 a 2007 y de 1975 a 2006 y un escenario climático futuro.",
+    "quote": "Se utilizó el modelo agroclimático GEOSIMCAST para generar mapas de riesgo con el número de aplicaciones necesarias de fungicidas para controlar la enfermedad en un cultivar susceptible y resistente, planteando escenarios basados en superficies climáticas a nivel diario generadas en el interpolador ANUSPLIN, con una resolución espacial de 1 Km, para las campañas agrícolas de la zona 1: 2002 al 2007, para la zona 2: 1975 al 2006 y considerando un escenario climático según la variación del modelo CCCMA-CGCM3.1 (SRESA2_2040-2069)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

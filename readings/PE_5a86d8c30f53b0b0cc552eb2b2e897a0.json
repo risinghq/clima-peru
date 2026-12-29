@@ -49,7 +49,8 @@
       ],
       "place": "zona sur del Perú",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2030, Palca, Tarata y parte de Capazo podrían ofrecer condiciones menos favorables para que el suri anide.",
@@ -70,9 +71,17 @@
       ],
       "place": "Palca, Tarata y Capazo",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones llegan hasta 2030 y se basan en estaciones meteorológicas del sur del Perú. El estudio no permite afirmar que el cambio climático sea la única causa de la posible desaparición del suri.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperatura y lluvia de estaciones de Moquegua, Puno y Tacna, y los proyectaron hasta 2030.",
+    "quote": "La metodología utilizada para la evaluación del comportamiento de los parámetros termopluviométricosconsistió en la recopilación de información de las series históricas de temperaturas máximas, mínimas y precipitación de las estaciones de Moquegua, Puno y Tacna; lugares que se denominan como el área de distribución del suri."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

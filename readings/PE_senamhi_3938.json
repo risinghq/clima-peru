@@ -63,7 +63,8 @@
       ],
       "place": "Área Metropolitana de Lima y Callao",
       "period": "febrero de 2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima y Callao, los gases de los vehículos habrían formado partículas finas equivalentes al 12,7 % del total.",
@@ -87,9 +88,22 @@
       ],
       "place": "Área Metropolitana de Lima y Callao",
       "period": "febrero de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre solo febrero de 2018 y no permite saber si estos aportes se mantienen durante todo el año. Los autores señalan que faltan mediciones verticales para validar completamente las simulaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos simulaciones de las emisiones del tráfico en Lima y Callao durante febrero de 2018, una con partículas y otra sin ellas.",
+    "quote": "We considered both trace gasses and aerosol emissions from on-road traffic for the baseline simulation (hereinafter referred to as “control”); gasses without particulate emissions from vehicles were considered for the sensitivity simulation (hereinafter referred to as WithoutAerosol)."
+  },
+  "recommendations": [
+    {
+      "text": "Medir la contaminación del aire a distintas alturas en las ciudades del Perú para comprobar las simulaciones.",
+      "quote": "Future studies must perform vertical measurements of atmospheric pollutants, mainly in the planetary boundary layer of the atmosphere of the urban cities in Peru, to validate the vertical simulations using the WRF-Chem model."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

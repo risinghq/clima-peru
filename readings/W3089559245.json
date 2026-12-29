@@ -79,7 +79,10 @@
       ],
       "place": "Amazonía peruana nororiental",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, el café con varias especies de sombra albergó 18 especies de árboles útiles para alimento, leña, madera, forraje y medicina.",
@@ -101,9 +104,19 @@
       ],
       "place": "Amazonía peruana nororiental",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara sistemas de café y no demuestra que la sombra, por sí sola, cause las diferencias de carbono. Tampoco permite saber si estos resultados se mantienen en toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono en árboles, madera muerta, hojarasca y suelo de distintos sistemas de café en la Amazonía peruana nororiental.",
+    "quote": "Carbon stocks in dead wood, litter and soil (upper 60 cm) were determined using field sampling and laboratory analysis."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "confluencia del río Napo con el Amazonas y Pampa Hermosa",
       "period": "1965–1984",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Loreto, Contamana es más calurosa que el norte, sobre todo durante el verano.",
@@ -64,7 +65,8 @@
       ],
       "place": "Contamana y norte de Loreto",
       "period": "1965–1984",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Loreto, la lluvia es mayor en verano al sur, pero en invierno domina hacia el norte del departamento.",
@@ -84,9 +86,22 @@
       ],
       "place": "Loreto, entre Juancito y Gueppi",
       "period": "1965–1984",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El atlas describe promedios y patrones de 1965 a 1984; no permite afirmar que el clima haya cambiado después ni pronosticar lluvias futuras. Algunas series tuvieron interrupciones y fueron completadas con métodos estadísticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos meteorológicos de 58 estaciones de Loreto y de zonas vecinas para elaborar mapas y gráficos del clima entre 1965 y 1984.",
+    "quote": "El atlas se basó en datos meteorológicos de 58 estaciones en Loreto, complementados con información de regiones vecinas y países limítrofes, e incluye mapas y gráficos de temperatura, precipitación y humedad entre 1965 y 1984, acompañados de explicaciones técnicas."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar estudios similares sobre el clima en las demás regiones del Perú.",
+      "quote": "Estamos seguros que el presente trabajo constituye una importante contribución a la mejor comprensión de una de las características más significativas de nuestro medio ambiente natural, como es el clima, pero su pretendida sabia utilización es una demostración igualmente de la necesidad de desplegar esfuerzos concertados para la realización de estudios similares en las demás regiones de nuestro país."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

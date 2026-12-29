@@ -69,7 +69,8 @@
       ],
       "place": "San Martín",
       "period": "2016–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En tres zonas cafetaleras del nororiente, los agricultores asociados tenían más acceso a semillas y capacitación.",
@@ -91,7 +92,10 @@
       ],
       "place": "Lonya Grande, San Ignacio y Moyobamba",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En las zonas bajas de tres distritos cafetaleros, agricultores reportaron más problemas de calor y sequía.",
@@ -113,9 +117,34 @@
       ],
       "place": "Lonya Grande, San Ignacio y Moyobamba",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de un escenario de emisiones y no predicen con certeza lo que ocurrirá en cada finca. Las entrevistas abarcaron tres distritos y la muestra de empresas fue pequeña.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 84 pequeños caficultores, entre otros participantes, en el nororiente del Perú de junio a noviembre de 2016.",
+    "quote": "The second stage comprised of semi-structured interviews/surveys with 84 smallholder farmers, 14 agricultural cooperatives/associations, 3 private companies and 12 regional government/agency representatives."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la inversión y compartir tecnología, información y opciones productivas con las entidades locales del nororiente peruano.",
+      "quote": "A coordinated effort that increases investment in and sharing of technology, information, and productive options from national and research agencies to local agencies, and a cohesive consideration of climate change in the delivery of services in the agricultural and development sectors will be required."
+    },
+    {
+      "text": "Fortalecer a los gobiernos locales para planificar y aplicar normas que protejan los bosques y las cuencas en zonas cafetaleras.",
+      "quote": "This requires both for actors along the value chain to be aware of territorial governance in their supplying territories and increased leadership and capacity of local governments to plan and enforce land policies that reconcile production with forests and watershed protection."
+    },
+    {
+      "text": "Llegar con apoyo a los agricultores organizados y no organizados en el nororiente del Perú.",
+      "quote": "Agencies and allied actors will need to access funds and invest in being innovative in reaching organized and unorganized farmers to achieve better outcomes territorially."
+    },
+    {
+      "text": "Incorporar la adaptación al cambio climático en las orientaciones para intervenciones locales de concesión agroforestal.",
+      "quote": "Principles of adaptation should be integrated in the guidelines that will orient the design of interventions at the local level, including investments by public agencies and private sector such as cooperatives and companies expected to support farmers in complying with the mechanism."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

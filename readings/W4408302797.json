@@ -42,7 +42,8 @@
       ],
       "place": "alrededores de Oxapampa",
       "period": "enero–febrero de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Oxapampa, el carbono del suelo está relacionado con su capacidad para retener y aprovechar agua.",
@@ -62,9 +63,24 @@
       ],
       "place": "alrededores de Oxapampa",
       "period": "enero–febrero de 2024",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que toda plantación agroforestal empeore el suelo: las parcelas de café habían sido pasturas y el cambio ocurrió hace 15–20 años. Además, las muestras se tomaron solo en enero y febrero de 2024.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de suelo de bosques, pasturas y cafetales a cuatro profundidades en Oxapampa, tomadas en enero y febrero de 2024.",
+    "quote": "Soil samples were taken during January and February of year 2024 in the form of 100cm3 volume Kopecky physical cylinders from depths of 0–5cm, 5–15cm, 15–25cm and 25–35cm."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar los bosques y procurar el desarrollo favorable de sus recursos naturales.",
+      "quote": "The implication of the results should therefore clearly be, especially in the current global climate change, to strive for the conservation of forest stands and to strive for their favou-rable nature resources development."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

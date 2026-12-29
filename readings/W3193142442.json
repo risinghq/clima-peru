@@ -76,9 +76,24 @@
       ],
       "place": "bosques montanos del norte-centro del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La editorial resume investigaciones distintas y no permite afirmar que todos los bosques montanos del Perú reaccionarán igual. Tampoco estima cuántas especies desaparecerán ni cuándo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el carbono sobre y bajo el suelo y en la materia orgánica del suelo de bosques del norte-centro del Perú y el sureste de Ecuador.",
+    "quote": "They calculated the amount of carbon in aboveground and belowground carbon stocks, and in soil organic matter, along two elevation gradients in the southeast of Ecuador and North-Central Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Prestar más atención a los bosques fragmentados al diseñar políticas de conservación.",
+      "quote": "These fragmented forests should receive more attention when designing conservation policies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

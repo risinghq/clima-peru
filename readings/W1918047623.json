@@ -80,7 +80,8 @@
       ],
       "place": "Huaraz y Recuay",
       "period": "1996–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Auqui, los agricultores creen que la lluvia se ha vuelto más irregular y dificulta sus cultivos.",
@@ -101,9 +102,22 @@
       ],
       "place": "cuenca del río Auqui",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones disponibles no permiten determinar si cambiaron las primeras lluvias suaves ni evaluar bien los aguaceros breves y locales. El estudio tampoco investigó todos los factores que podrían afectar la agricultura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los relatos de agricultores de la cuenca del Auqui con registros diarios de lluvia de Recuay de 1964 a 2013 y de Huaraz de 1996 a 2013.",
+    "quote": "Statistical analyses of daily precipitation records at nearby Recuay (1964 to 2013) and Huaraz (1996 to 2013) stations do not corroborate the perceived changes."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar las temperaturas extremas y la intensidad de las lluvias locales con datos de estaciones meteorológicas en la zona.",
+      "quote": "To extend information about climate impacts on rain-fed agriculture beyond the results presented in this study, it would be desirable to analyze local extremes in temperature and also precipitation intensities based on data collected by onsite automatic weather stations with high temporal resolu-tion in upcoming studies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

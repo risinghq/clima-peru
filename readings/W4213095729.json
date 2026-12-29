@@ -106,7 +106,8 @@
       ],
       "place": "margen peruano frente a Callao y Pisco",
       "period": "17 500–13 000 años atrás",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si continúa el deshielo de las capas de hielo, El Niño podría fortalecerse en el Pacífico oriental y afectar al Perú.",
@@ -126,9 +127,22 @@
       ],
       "place": "Pacífico oriental",
       "period": "futuro",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El último deshielo no equivale al calentamiento causado por las personas. Los autores señalan que los mecanismos aún no se entienden por completo y que los modelos climáticos podrían subestimar el efecto del agua dulce sobre El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron con rayos X el titanio en sedimentos marinos frente a Callao y Pisco, para comparar el último deshielo con el Holoceno tardío.",
+    "quote": "Here we present a record of ENSO-related interannual variability of river discharge in Peru during the last deglaciation (17.3-13 kyr) and the Late Holocene (2.7-1.3 kyr), based on high-resolution records of Titanium concentration in marine sediments from the Peruvian margin (Callao, 12°S and Pisco 14°S)."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar más simulaciones del último deshielo para evaluar si los modelos pueden predecir la respuesta de El Niño.",
+      "quote": "Additional transient simulations of the last deglaciation are urgently needed to better assess the ability of models to predict ENSO response."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

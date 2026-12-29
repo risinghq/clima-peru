@@ -44,7 +44,10 @@
       ],
       "place": "Andes del Norte y Centro",
       "period": "1981–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Hacia 2080, en años secos, las hidroeléctricas del Perú podrían asegurar hasta 21 % menos energía.",
@@ -64,9 +67,22 @@
       ],
       "place": "Perú",
       "period": "hacia 2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los sitios potenciales son una primera identificación y deben validarse con estudios de campo. El atlas no evalúa su viabilidad económica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el potencial de generar electricidad con agua en Perú usando datos de caudales diarios de 1981 a 2020 y proyecciones climáticas.",
+    "quote": "Por ello, para este estudio se consideraron simulaciones históricas de caudal diario para un período de 40 años (1981­2020)."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar estudios de campo para precisar la ubicación de las posibles centrales hidroeléctricas identificadas.",
+      "quote": "Finalmente, es necesario un estudio de campo para de-terminar la ubicación precisa de las RoR identificadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

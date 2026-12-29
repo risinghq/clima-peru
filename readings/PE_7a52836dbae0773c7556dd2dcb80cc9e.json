@@ -44,9 +44,29 @@
       ],
       "place": "parque Mora, Lima Metropolitana",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las cifras son estimaciones basadas en la altura y el diámetro de los árboles, no mediciones directas de carbono. El trabajo solo estudió parques de seis distritos de Lima y no permite generalizar a toda la ciudad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Investigar cómo influye el polvo en la captura de carbono de cada especie para elegir árboles para los parques.",
+      "quote": "Es necesario determinara la influencia del material particulado en el secuestro de carbono a nivel de especie."
+    },
+    {
+      "text": "Evaluar cómo influye la concentración de clorofila en la captura de carbono de árboles y otras plantas.",
+      "quote": "En la evaluación del estado fisiológico se tendría que considerar la concentración de la clorofila y su influencia en el secuestro de carbono en la vegetación arbórea y no arbórea debido a que es un parámetro directo para evaluar su influencia en el secuestro de carbono."
+    },
+    {
+      "text": "Determinar cuánto carbono almacena la vegetación que no es árbol en Lima.",
+      "quote": "Se requiere determinar el stock de la captura de carbono en la vegetación no arbórea en la vegetación de Lima."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

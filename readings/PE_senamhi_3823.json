@@ -51,7 +51,8 @@
       ],
       "place": "quebrada Pedregal, Lurigancho-Chosica",
       "period": "periodos de retorno de 2–5 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la quebrada Pedregal, una lluvia con probabilidad anual de una entre 500 podría exponer a un flujo peligroso más de una quinta parte del área urbana.",
@@ -75,9 +76,34 @@
       ],
       "place": "desembocadura de la quebrada Pedregal, Lurigancho-Chosica",
       "period": "periodos de retorno de 10–500 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones no pudieron validarse con mediciones de agua y sedimentos tomadas durante huaicos. Los resultados tampoco permiten fijar por sí solos umbrales confiables para una alerta temprana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 34 años de lluvias máximas de la estación Chosica y simularon el recorrido del agua y los sedimentos en la quebrada Pedregal.",
+    "quote": "El presente estudio analiza la vulnerabilidad de esta área ante huaicos, caracterizando los riesgos asociados con lluvias extremas mediante modelamientos hidrológico e hidráulico."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar alertas tempranas en la quebrada Pedregal según la intensidad y duración de las lluvias.",
+      "quote": "Se recomienda mejorar la red de estaciones pluviométricas, validar los modelos con mediciones en campo y desarrollar sistemas de alerta temprana con umbrales basados en intensidad y duración de lluvias."
+    },
+    {
+      "text": "Aumentar las estaciones que registran la lluvia en tiempo real cerca de la quebrada Pedregal.",
+      "quote": "Sin embargo, se recomienda estudiar la variabilidad espacial de las tormentas y aumentar la densidad de estaciones del registro de lluvia en tiempo real."
+    },
+    {
+      "text": "Realizar vuelos con dron antes y después de un huaico para ajustar las simulaciones en la quebrada Pedregal.",
+      "quote": "Para calibrar adecuadamente los procesos físicos, se recomienda emplear el método geomorfológico, que consiste en realizar vuelos con dron para capturar Modelos Digitales de Superficie (DSM) antes y después de un evento significativo de flujo de escombros."
+    },
+    {
+      "text": "Simular cuánto sedimento producen distintas lluvias en la quebrada Pedregal.",
+      "quote": "Asimismo, simular la producción de sedimentos asociada a diferentes periodos de retorno para que la concentración en volumen ingrese como entrada al modelo reológico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

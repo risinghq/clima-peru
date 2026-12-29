@@ -38,9 +38,32 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La observación no indica cuántas plantas se secaron ni cuánto duró la sequía. No permite medir cómo cambiará la especie ante futuras sequías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron el crecimiento del huacapú en bosques naturales y en fajas agroforestales de tierra firme y zonas inundables de la Amazonía peruana.",
+    "quote": "En las fajas agroforestales donde la especie creció a plena luz, en tierra firme y en zonas inundables, se necesitaron casi 11 años para que se alcanzaran las alturas dominantes de 7 m y DAP de 8 - 9 cm."
+  },
+  "recommendations": [
+    {
+      "text": "Cultivar huacapú con sombra parcial en sistemas agroforestales.",
+      "quote": "Sin embargo, se observó que durante un período largo de sequía algunas plantas de buen tamaño se secaban, sugiriendo que pueden ser susceptibles a la sequía y que deberían incluirse en sistemas agroforestales donde se trabaja con sombra parcial."
+    },
+    {
+      "text": "Establecer sistemas de manejo para el huacapú en bosques naturales y plantaciones agroforestales.",
+      "quote": "La reducción de las poblaciones naturales de Minquartia guianensis Aubl. y el riesgo de empobrecimiento genético debido a la extracción excesiva, exige el establecimiento de sistemas de manejo adaptados y orientados hacia los bosques naturales y a las plantaciones agroforestales."
+    },
+    {
+      "text": "Establecer huacapú en fajas agroforestales o plantaciones para atender la demanda de madera.",
+      "quote": "De cualquier manera, la gran demanda de madera de Minquartia guianensis nos sugiere que también es necesario establecer la especie en fajas agroforestales o en plantaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

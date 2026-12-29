@@ -41,9 +41,17 @@
       ],
       "place": "distrito de Yambrasbamba",
       "period": "1987–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto aumentaron los pastos y cultivos ni cuánto se redujeron los bosques. Tampoco permite atribuir el cambio a una actividad específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y material cartográfico para evaluar los cambios de uso del suelo en Yambrasbamba entre 1987 y 2019.",
+    "quote": "Se utilizó material cartográfico, imágenes satelitales y software de sistemas de información geográfica (SIG) y se realizó una clasificación supervisada en la que se consideró las siguientes clases: Áreas artificializadas (AA), pastos y cultivos (PC), tierra desnuda (TI), bosques (BO) y una clase adicional de nubes y sombras (NS)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

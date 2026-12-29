@@ -51,7 +51,8 @@
       ],
       "place": "Altiplano peruano",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el altiplano de Puno, la temperatura podría subir entre dos y cuatro grados, y más al norte del lago.",
@@ -75,9 +76,22 @@
       ],
       "place": "Altiplano peruano, al norte del lago Titicaca",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones y no predicciones exactas. Los autores las describen como una primera aproximación y advierten que los modelos tienen dificultades para representar la lluvia en los Andes y la transición hacia la Amazonía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias y temperaturas observadas en el altiplano de Puno entre 1961 y 1990 con cálculos de tres modelos y analizaron sus proyecciones para 2071 a 2100.",
+    "quote": "Inicialmente, se validó el clima presente (1961-1990) de estos tres modelos, en relación a la climatología observada y posteriormente se analizaron sus proyecciones futuras (2071-2100)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los cambios del clima en los ecosistemas andino amazónicos y sus efectos en la biodiversidad y las actividades humanas.",
+      "quote": "Por eso, es de crucial importancia invertir en investigaciones para evaluar con mayor certeza los cambios del clima en los ecosistemas andino amazónicos, y sus efectos en la biodiversidad, agricultura y pecuaria, infraestructura económica y social, generación de hidroelectricidad, turismo, entre otros sectores a ser afectados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -48,7 +48,8 @@
       ],
       "place": "Andes de Perú y Bolivia",
       "period": "2016–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas húmedas de los Andes peruanos, cientos de glaciares se redujeron hasta quedar muy pequeños o desaparecer.",
@@ -65,7 +66,8 @@
       ],
       "place": "Andes peruanos húmedos",
       "period": "1998–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes de Perú y Bolivia, medir glaciares después de El Niño ayudaría a distinguirlos de la nieve pasajera.",
@@ -83,9 +85,22 @@
       ],
       "place": "Andes de Perú y Bolivia",
       "period": "2016–2024",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las cifras conjuntas de pérdida incluyen glaciares de Perú y Bolivia y no permiten separar cuánto perdió cada país. Las imágenes no permiten determinar con certeza si los glaciares más pequeños desaparecieron por completo; la nieve pasajera también puede confundirse con hielo glaciar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los límites de los glaciares de los Andes de Perú y Bolivia entre 2016 y 2024, usando imágenes de satélite y datos del terreno.",
+    "quote": "The model integrates multispectral data from Sentinel-2, Synthetic Aperture Radar (SAR) backscatter intensity and coherence from Sentinel-1 and topographic information from the Copernicus Digital Elevation Model to segment both debris-free and debris-covered glacier areas."
+  },
+  "recommendations": [
+    {
+      "text": "Medir los glaciares de los Andes de Perú y Bolivia después de años de El Niño para distinguir el hielo de la nieve pasajera.",
+      "quote": "We emphasize that for an optimal mapping of glacier area, it should be performed after El Niño years."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

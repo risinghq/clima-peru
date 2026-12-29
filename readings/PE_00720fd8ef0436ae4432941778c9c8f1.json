@@ -36,7 +36,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Aunque es pequeño, el sector eléctrico peruano ofrece inversiones rentables que podrían ganar atractivo con ingresos por vender carbono.",
@@ -51,7 +54,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Perú, reforestar y conservar bosques ofrece el mayor potencial para proyectos de carbono y ayuda a proteger la biodiversidad.",
@@ -70,9 +76,24 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber cuánto se reducirían las emisiones ni cuánto dinero generarían los proyectos. Tampoco identifica departamentos concretos ni demuestra que las oportunidades de inversión se hayan materializado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron información dispersa sobre inversiones, barreras y oportunidades de los mercados de carbono en el Perú.",
+    "quote": "Thus, this paper also aims to join dispersed research efforts in order to make visible the current state, the trends of investments, as well as the barriers and opportunities that the carbon markets face in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar proyectos forestales en el Perú para proteger la biodiversidad.",
+      "quote": "Forest projects are needed, not only due to the business opportunities, but to avoid destroying one of the most valuable resources of the country: its biodiversity."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

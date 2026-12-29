@@ -107,9 +107,17 @@
       ],
       "place": "San Gabán y Tingo María",
       "period": "1975–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no incorporó deforestación, cambios de uso del suelo ni incendios. Los autores advierten que la interpolación pudo exagerar algunas lluvias y que la evapotranspiración quedó subestimada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el caudal de los ríos de la cuenca amazónica y compararon los cálculos con mediciones recogidas entre 1980 y 2000.",
+    "quote": "For this purpose, simulations are performed with a routing module including the influence of floodplains and swamps on river discharge and validated against on-site hydrological measurements collected within the HYBAM observatory over the 1980-2000 period."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

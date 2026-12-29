@@ -45,7 +45,8 @@
       ],
       "place": "distrito de Marcapata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Marcapata, las familias aún leen aves, plantas, la luna y las cabañuelas para anticipar lluvias y decidir cuándo sembrar.",
@@ -67,7 +68,10 @@
       ],
       "place": "distrito de Marcapata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Marcapata, las familias cuentan que el riego por aspersión y los canales ayudan a cuidar sus cultivos durante las sequías.",
@@ -89,9 +93,32 @@
       ],
       "place": "distrito de Marcapata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio encuentra relaciones entre conocimientos y adaptación, pero su diseño no permite afirmar que los saberes tradicionales causen una mejor adaptación. Tampoco permite generalizar los resultados fuera de las comunidades estudiadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron y entrevistaron a familias de Qollana, Marcapata y Unión Araza, en el distrito de Marcapata. Indican una muestra de 720 familias, aunque en otra sección mencionan 252.",
+    "quote": "Dentro de la metodología se ha tomado como unidad de análisis a las familias de las comunidades de Qollana, Marcapata y Unión Araza del distrito de Marcapata, como herramienta de análisis se ha utilizado la encuesta y la entrevista semiestructurada, considerando como muestra un total de 720 familias."
+  },
+  "recommendations": [
+    {
+      "text": "Organizar charlas y capacitaciones para adaptarse al cambio climático con la comunidad de Marcapata, las municipalidades y representantes sociales.",
+      "quote": "Segundo: Se recomienda hacer un trabajo conjunto entre la comunidad de Marcapata, para fomentar los conocimientos teóricos y el sector público, como municipalidades; y representantes sociales para realizar charlas y capacitaciones para adaptarse al cambio climático con el apoyo del presidente comunal, con la finalidad de obtener una asignación presupuestaria para esta materia por parte de los gobiernos."
+    },
+    {
+      "text": "Fomentar en Marcapata el intercambio entre conocimientos tradicionales y científicos para buscar soluciones al cambio climático.",
+      "quote": "Primero: En cuanto a los pobladores de Marcapata, debido a la conclusión obtenida, se les recomienda que deben de fomentar el intercambio interdisciplinario con conocimientos tradicionales e intercultural; y el enfoque integral para la búsqueda de soluciones a los problemas y situaciones relacionadas al cambio climático."
+    },
+    {
+      "text": "Reconocer los saberes prácticos de los antepasados para proteger los derechos y conocimientos tradicionales de las comunidades.",
+      "quote": "Tercero: Se debe de reconocer los saberes prácticos de los ancestros para fortalecer y proteger los derechos de las comunidades, en particular el conocimiento tradicional."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

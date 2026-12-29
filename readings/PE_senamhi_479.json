@@ -41,9 +41,34 @@
       ],
       "place": "estación Pisco",
       "period": "2004–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no describe con detalle toda la estructura vertical del jet porque usa un reanálisis de resolución limitada. Tampoco analiza los eventos extremos de viento del verano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos atmosféricos y observaciones de aeropuertos para estudiar los vientos costeros del Perú entre 2004 y 2014.",
+    "quote": "En este estudio, basado en datos de reanálisis del Era – Interim y observaciones aeronáuticas in – situ durante un período de 10 años (2004 – 2014), se analizaron las perspectivas climáticas y sinópticas del JCBNP."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar pruebas con globos de sondeo para medir la atmósfera en zonas costeras donde la corriente es frecuente, como Pisco.",
+      "quote": "Proponer pruebas de globos de sondeo piloto para mediciones del perfil vertical atmosférico en las zonas costeras donde la recurrencia del JCBN es significativa (ej. Pisco), con el fin de evaluar la dinámica (sinóptica – local) y el comportamiento real del JCBN respecto del terreno costero adyacente."
+    },
+    {
+      "text": "Analizar los vientos extremos de verano y las condiciones atmosféricas asociadas, y comparar los resultados con los encontrados.",
+      "quote": "Realizar una análisis de eventos extremos de vientos y su dinámica atmosférica asociada durante el periodo de verano y contrastar resultados con los encontrados en el presente estudio."
+    },
+    {
+      "text": "Estudiar la temperatura de la superficie del mar durante los episodios extremos de la corriente en la costa peruana.",
+      "quote": "Adicionalmente, estudiar el comportamiento de la temperatura superficial del mar durante los escenarios extremos del JCBN en la costa peruana."
+    },
+    {
+      "text": "Analizar con mayor detalle cómo cambia la corriente costera con la altura, usando un modelo que represente mejor el espacio y el tiempo.",
+      "quote": "Realizar un análisis más profundo de la estructura vertical del JCBN con el uso de un modelo de mayor resolución espacio – temporal y parametrizaciones físicas más robustas de mesoescala asociadas a la respuesta dinámica de la CLM."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

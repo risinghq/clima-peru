@@ -50,7 +50,8 @@
       ],
       "place": "Urubamba",
       "period": "1964–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las lluvias diarias de enero y febrero de 2010 no fueron las más fuertes registradas cerca del Cusco.",
@@ -70,7 +71,8 @@
       ],
       "place": "cerca a la ciudad del Cusco",
       "period": "1964–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Granja Kcayra, cerca del Cusco, aumentaron los días de lluvia muy intensa y la cantidad de lluvia en los días más húmedos.",
@@ -93,9 +95,26 @@
       ],
       "place": "Granja Kcayra",
       "period": "1964–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo tuvo datos de enero y febrero de 2010, por lo que no pudo calcular todos los extremos de ese año. Tampoco determina si el episodio fue causado por el cambio climático; los autores piden analizar la circulación atmosférica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros diarios de lluvia de cinco estaciones cercanas al Cusco entre 1964 y 2009.",
+    "quote": "En este estudio se analizaron las series de datos diarios de lluvias de cinco estaciones meteorológicas localizadas cerca a la ciudad del Cusco (Granja Kcayra, Acomayo, Pisac, Urubamba y Sicuani), del período 1964-2009."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar la circulación del aire y el clima de la región para comprender las causas de las lluvias consecutivas en Urubamba.",
+      "quote": "Un análisis más profundo sobre la circulación atmosférica y el clima regional será necesario para comprender las causas de dicho fenómeno, el cual podría ser una consecuencia más del cambio climático global."
+    },
+    {
+      "text": "Investigar cómo se movió el aire en la región durante enero y febrero de 2010.",
+      "quote": "Por consiguiente, en futuros trabajos será necesario analizar los patrones de circulación sinópticos y cómo estos patrones se comportaron durante enero-febrero del 2010."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

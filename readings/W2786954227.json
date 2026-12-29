@@ -67,7 +67,8 @@
       ],
       "place": "Shamboyacu, en la cuenca del Ponasa",
       "period": "2008–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Shamboyacu, las comunidades desplazaron la tala hacia zonas que habían destinado a la producción.",
@@ -86,9 +87,26 @@
       ],
       "place": "Shamboyacu, en la cuenca del Ponasa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que la zonificación, por sí sola, haya causado la caída de la deforestación. Sus autores señalan que harían falta más comunidades y un seguimiento más largo para confirmar sus efectos duraderos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la pérdida anual de bosque con datos de satélite entre seis comunidades de Shamboyacu y las demás comunidades del distrito, y separaron las áreas según su uso.",
+    "quote": "Furthermore, we calculate deforestation rates within each land-use zone developed by the ZPC and compare these between both groups of communities."
+  },
+  "recommendations": [
+    {
+      "text": "Reducir los incentivos legales para migrar a zonas de bosque libre o dirigir la migración hacia zonas destinadas a la agricultura.",
+      "quote": "Instead, a more promising strategy will be reducing legal incentives for immigration into free forest areas, or at least redirecting migration into areas designated for agriculture."
+    },
+    {
+      "text": "Investigar durante más tiempo y con más participantes los efectos de la planificación comunal en Shamboyacu.",
+      "quote": "A larger representation of actors, e.g., in a quantitative study, as well as an analysis over a larger time period could validate generated hypothesis and monitor long-term impacts of the ZPC process (as was done in [11])."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

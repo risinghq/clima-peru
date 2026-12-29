@@ -91,7 +91,8 @@
       ],
       "place": "Reserva Nacional Pacaya Samiria",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pacaya Samiria, los jaguares podrían recuperarse tras eventos extremos si sus presas tienen tiempo para estabilizarse.",
@@ -111,9 +112,17 @@
       ],
       "place": "Reserva Nacional Pacaya Samiria",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras provienen de simulaciones con datos escasos, no de un conteo directo de todos los jaguares. El modelo tampoco incluye la entrada o salida de jaguares y presas de la reserva, ni la presión de la caza humana sobre las presas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon cambios en la población de jaguares de Pacaya Samiria con datos publicados y entrevistas, considerando la disponibilidad de presas y distintos escenarios climáticos.",
+    "quote": "The model is calibrated using three substantive information sources, including a published census study, relevant figures extracted from other published literature, and interview data from park rangers and other Indigenous inhabitants of the area."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

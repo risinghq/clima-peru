@@ -39,9 +39,26 @@
       ],
       "place": null,
       "period": "1990–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las estaciones no tuvieron registros completos durante todo el periodo y una de ellas solo contó con datos de lluvia. Las mediciones de precipitación pueden variar por efecto del viento y la captación incompleta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de temperatura y lluvia de cinco estaciones de la Cordillera Blanca con la temperatura superficial del Pacífico entre 1990 y 2019.",
+    "quote": "Temperature and precipitation measurements pulled from ground based weather stations in the Rio Santa drainage basin were aggregated, synchronized, and correlated with the changes in the Pacific ocean SST o the coast of Peru and into the central Pacific."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo se relacionan la humedad y el punto de rocío con los datos recopilados.",
+      "quote": "Another project would be to look into how humidity and dewpoint are correlated with this data series."
+    },
+    {
+      "text": "Analizar la frecuencia de los cambios entre El Niño y La Niña durante los últimos 100 años y las dos últimas décadas.",
+      "quote": "A project for the future could be analyzing the freqency in oscillations of the ENSO events from the last 100 years to the past two decades."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -55,9 +55,22 @@
       ],
       "place": "zona urbana de Piura",
       "period": "4–12 horas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores recomiendan validar y calibrar el modelo con nuevos eventos y una topografía detallada de una mayor área. Por eso, los mapas no permiten afirmar con exactitud qué ocurrirá en cada calle durante una tormenta real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon 36 tormentas de 20 a 180 mm y de 4 a 12 horas en la ciudad de Piura, con datos horarios de lluvia de 2020 a 2025.",
+    "quote": "Se realizaron 36 simulaciones de inundaciones urbanas utilizando el modelo numérico FLO-2D, considerando escenarios de tormenta con láminas de precipitaciones comprendidas entre 20 mm y 180 mm y duraciones entre 4 y 12 horas."
+  },
+  "recommendations": [
+    {
+      "text": "Seguir evaluando cómo responde la ciudad de Piura a la lluvia, con nuevos eventos observados y más seguimiento mediante estaciones automáticas.",
+      "quote": "Se recomienda continuar evaluando la relación entre la precipitación y la respuesta hidráulica del entorno urbano de Piura, incorporando nuevos eventos observados y fortaleciendo el monitoreo hidrometeorológico mediante estaciones automáticas y otras fuentes de información disponibles."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

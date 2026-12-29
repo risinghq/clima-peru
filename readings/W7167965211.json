@@ -65,7 +65,8 @@
       ],
       "place": "vertiente del Pacífico y región del Titicaca",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En cuencas amazónicas y andinas húmedas del Perú, caudales simulados se mantienen altos más de 20 días seguidos.",
@@ -88,9 +89,17 @@
       ],
       "place": "Andes húmedos y cabeceras amazónicas",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras de caudal extremo se calcularon con simulaciones, no solo con mediciones directas. Las cuencas tienen registros de distinta duración y varias están conectadas entre sí, por lo que no son muestras totalmente independientes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron datos diarios de lluvia, temperatura y caudal observado y simulado de 136 cuencas del Perú, con registros entre 1981 y 2025.",
+    "quote": "The dataset includes observed and simulated streamflow, meteorological forcing variables, geospatial layers, and attributes describing topography, climate, hydrological behaviour, land cover, geology, soils, and human intervention."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

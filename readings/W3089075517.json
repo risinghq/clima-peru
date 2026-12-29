@@ -55,9 +55,17 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "1997–1998 y 2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes identifican cambios asociados a inundaciones, pero no todos corresponden a terrenos cubiertos por agua. El mapa de riesgo considera futuras inundaciones de gravedad similar a las observadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de radar de antes, durante y después de las inundaciones en la cuenca del río Rímac, en 1997–1998 y 2017–2018.",
+    "quote": "In this work, the complete archives of the European Space Agency (ESA)’s European Remote-Sensing (ERS-1/2) missions and European Commission’s Copernicus Sentinel-1 constellation were screened to select synthetic aperture radar (SAR) images covering the most severe and recent ENSO-related flooding events that affected Lima, the capital and largest city of Peru, in 1997–1998 and 2017–2018."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

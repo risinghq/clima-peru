@@ -63,7 +63,8 @@
       ],
       "place": "ríos Ucayali y Amazonas, Perú",
       "period": "diciembre de 2022–enero de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía suroccidental, incluido el sur peruano, llovió en promedio 41 milímetros menos al mes entre fines de 2022 e inicios de 2023.",
@@ -87,9 +88,22 @@
       ],
       "place": "Amazonía suroccidental",
       "period": "noviembre de 2022–febrero de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no separa todos sus resultados por departamento peruano. Tampoco demuestra cuánto de estos extremos se debe al calentamiento global o a la deforestación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias mensuales de la Amazonía con el promedio de 1982 a 2020 y revisaron niveles diarios de ríos peruanos.",
+    "quote": "In this study, monthly anomalies of rainfall and atmospheric variables are computed considering the period 1982–2020 as a climatological average, whereas SST and air temperature anomalies are computed using the period 1981–2020 as a climatological average."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyeron el calentamiento global y la deforestación en la sequía y el calor extremos de la Amazonía.",
+      "quote": "Therefore, further analysis is required to examine the influence of other global-scale processes (e.g., global warming31,32,39,40) or regional-scale factors, such as Amazon deforestation, in relation to this extreme dry and warm event."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

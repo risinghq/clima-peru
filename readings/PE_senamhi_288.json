@@ -57,9 +57,17 @@
       ],
       "place": "Amazonía peruana",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El conjunto no permite analizar con seguridad tendencias climáticas ni lluvias extremas. Sus autores advierten que las zonas con pocas estaciones, especialmente la Amazonía, pueden tener mayores sesgos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron datos de lluvia de estaciones, radar y satélites para estimar la lluvia diaria y mensual en todo el Perú entre 1981 y 2019.",
+    "quote": "PISCOp V.2.1 contains daily and monthly rain-fall grids at 0.1° computed for 1981–2019 covering the whole of Peru with an average latency of eight weeks."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

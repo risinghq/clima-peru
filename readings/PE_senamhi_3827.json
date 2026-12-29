@@ -49,7 +49,8 @@
       ],
       "place": "costa norte, Andes del sur y vertiente del Titicaca",
       "period": "1981–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En años de La Niña, algunas estaciones de la costa central y sur del Perú muestran más caudal en época seca que en años neutros.",
@@ -70,9 +71,17 @@
       ],
       "place": "costa central y costa sur del Perú",
       "period": "1981–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza caudales promedio, no crecidas ni sequías extremas. Además, parte de los caudales fue reconstruida con un modelo, y los autores consideran inconcluyentes las relaciones de largo alcance entre El Niño y los caudales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales mensuales de 44 estaciones del Perú entre 1981 y 2023, en años de El Niño, La Niña y condiciones neutras.",
+    "quote": "Para ello se recopilaron datos mensuales de caudales en 44 estaciones hidrométricas de las tres vertientes hidrográficas (Pacífico, Atlántico y Titicaca) para el periodo 1981-2023."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

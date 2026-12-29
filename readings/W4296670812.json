@@ -39,7 +39,8 @@
       ],
       "place": "vertiente del Pacífico",
       "period": "2035–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2035–2065, el caudal de algunos ríos del norte de la costa peruana podría aumentar.",
@@ -57,9 +58,17 @@
       ],
       "place": "vertiente norte del Pacífico",
       "period": "2035–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No permite afirmar que el agua aumentará o disminuirá igual en todo el país. El trabajo reconoce incertidumbres tanto en la simulación de los ríos como en los escenarios climáticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos los caudales de Perú entre 1981 y 2065 y compararon los de 2035 a 2065 con los de 1981 a 2016.",
+    "quote": "Based on these data, and using the delta change method, the streamflows generated in the period 2035-2065 versus 1981-2016 have been compared."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

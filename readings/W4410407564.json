@@ -82,9 +82,22 @@
       ],
       "place": "intercuenca Alto Huallaga",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe la intercuenca Alto Huallaga y no permite afirmar que estos cambios se deban al calentamiento global. Las estimaciones dependen de 20 estaciones y de la interpolación entre sus datos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la concentración de lluvias y su potencial de erosión con registros de 20 estaciones del Alto Huallaga, cada una con al menos 15 años de datos.",
+    "quote": "However, for the purposes of this investigation, only 20 stations were considered (Table 1), since it was decided to select a minimum record amount of 15 years and in each year the full 12 months for each station, as recommended by the SENAMHI (2018), using this criterion as a protocol for the collection and selection of precipitation information."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar las zonas vulnerables del centro y noroeste del Alto Huallaga en la planificación del agua.",
+      "quote": "Finally, it is recommended that water resource planners and authorities in the Alto Huallaga Interbasin prioritize vulnerable areas, particularly those located in the central and northwest regions, as they are the most affected by extreme events and floods."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

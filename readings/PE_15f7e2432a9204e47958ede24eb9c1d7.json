@@ -41,9 +41,22 @@
       ],
       "place": "microcuenca Quilcayhuanca",
       "period": "2014–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no entrega concentraciones exactas en el texto ni permite calificar con precisión el arsénico y el plomo en los suelos. Sus autores señalan que se necesita un muestreo más intenso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Muestrearon y analizaron metales pesados en aguas, suelos y rocas de la microcuenca Quilcayhuanca.",
+    "quote": "Se han muestreado y analizado por metales pesados: aguas, suelos y rocas."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar el muestreo de arsénico y plomo en los suelos de la planicie junto al río.",
+      "quote": "Para el mismo estándar As y Pb mostraron niveles fluctuantes y necesitan mayor intensidad de muestreo para una mejor calificación Tesis"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

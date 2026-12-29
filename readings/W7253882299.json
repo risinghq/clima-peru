@@ -71,9 +71,30 @@
       ],
       "place": "cuenca alta del río Utcubamba",
       "period": "2017–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El índice solo ordena los humedales detectados por el mapa y no confirma cuáles deben protegerse. Los autores señalan que hace falta verificación en campo antes de tomar decisiones por sitio o aplicarlo en otras cuencas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron imágenes satelitales de 2017 a 2025, otros datos y opiniones de siete especialistas para ordenar los bofedales de la cuenca alta del Utcubamba según su prioridad de conservación.",
+    "quote": "Nine subcriteria of ecohydrological integrity, threats and strategic conservation value, derived from 2017–2025 Sentinel-2 time series and ancillary data, were standardized with fuzzy membership and weighted by seven experts with the Best–Worst Method; a water-supply subcriterion was left out because its settlement–source links could not be verified."
+  },
+  "recommendations": [
+    {
+      "text": "Verificar en campo si las zonas prioritarias señaladas en la cuenca alta del Utcubamba son bofedales, empezando por Leimebamba.",
+      "quote": "Leimebamba contains the most wetland, but a small share of its domain cells reaches the upper classes; its large Level 1 area still makes it the natural place to start field verification."
+    },
+    {
+      "text": "Medir en las zonas candidatas el espesor de la turba, su densidad y su contenido de carbono.",
+      "quote": "Peat thickness, bulk density and carbon content measured in the candidate areas would allow SC3.1 to be replaced by an estimate of the carbon stored in each wetland."
+    },
+    {
+      "text": "Ubicar las fuentes de agua y sus cuencas para los principales sistemas de abastecimiento rural, empezando por las zonas candidatas.",
+      "quote": "Mapping the sources and catchments of the main rural supply systems, starting in the candidate areas, would allow a water-supply criterion to be restored on firmer ground."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

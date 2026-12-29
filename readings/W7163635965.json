@@ -263,9 +263,32 @@
       ],
       "place": "Andes y Amazonía peruana",
       "period": "2020–2060",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los escenarios describen futuros posibles, no pronósticos de lo que ocurrirá. Las proyecciones estiman cambios en las condiciones de los hábitats, no demuestran que las especies se desplazarán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos cómo podrían cambiar las condiciones para 225 especies en el Perú entre 2020 y 2060, bajo tres escenarios climáticos.",
+    "quote": "Figure 5 shows maps of the projected change in habitat suitability for 225 species across Peru between 2020 and 2060 under three SSP-RCP climate scenarios of increasing severity: SSP1-RCP2.6, SSP2-RCP4.5, and SSP5-RCP8.5."
+  },
+  "recommendations": [
+    {
+      "text": "Conectar áreas protegidas entre las tierras bajas amazónicas y las montañas para facilitar la conservación.",
+      "quote": "Given projected upward habitat shifts along the Andes, prioritize establishing or strengthening protected area corridors that span elevation gradients, particularly connecting lowland Amazonian areas to montane regions."
+    },
+    {
+      "text": "Priorizar las zonas de conservación en las que coinciden varios escenarios en el Perú.",
+      "quote": "Prioritize the consensus conservation areas immediately."
+    },
+    {
+      "text": "Incorporar la expansión minera en la planificación de la conservación en el Perú.",
+      "quote": "Integrate mining development into conservation planning rather than treating it as external."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

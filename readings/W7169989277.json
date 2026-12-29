@@ -43,9 +43,36 @@
       ],
       "place": "La Brea, Talara",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La cobertura anual estimada no garantiza suministro renovable continuo: el diseño prevé recurrir a la red cuando falte generación. El estudio no incluye el diseño completo ni los costos de la planta de metanol, y no calcula su huella de carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la energía necesaria para una planta de metanol en La Brea y analizaron datos de viento y sol, incluido un año típico de viento.",
+    "quote": "Los análisis del parque eólico se han llevado a cabo con WAsP y Windographer, incluyendo la generación de un año tipo representativo a partir de datos de la base ERA5."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la capacidad del parque eólico o solar de La Brea para contar con más margen de generación renovable.",
+      "quote": "De todas formas, sería interesante aumentar la potencia instalada del sistema híbrido, ya sea del parque eólico o del fotovoltaico, para así aumentar la producción renovable y tener más margen ante desviaciones de generación para poder asegurar que el metanol producido sea al 100% de origen renovable."
+    },
+    {
+      "text": "Evaluar el uso de baterías para dar estabilidad al suministro de la planta de metanol en La Brea.",
+      "quote": "También sería pertinente explorar la inclusión de sistemas de almacenamiento energético, como baterías, 89 que podrían mejorar la estabilidad del suministro a la planta de metanol en condiciones climáticas adversas o de baja producción simultánea de viento y sol."
+    },
+    {
+      "text": "Evaluar el impacto ambiental y la huella de carbono del sistema propuesto en La Brea.",
+      "quote": "Por último, se podría plantear como línea futura la realización de un análisis ambiental completo, basado en metodologías de ciclo de vida (LCA) y evaluación de huella de carbono."
+    },
+    {
+      "text": "Considerar los costos de construcción y funcionamiento de la planta de metanol de La Brea en un análisis financiero completo.",
+      "quote": "No obstante, para realizar un análisis financiero completo, sería necesario considerar también los costes de inversión y operación de la planta de metanol, los cuales no se incluyen en el alcance del presente trabajo, centrado exclusivamente en el diseño del sistema energético renovable asociado."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

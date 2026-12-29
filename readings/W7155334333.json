@@ -56,9 +56,19 @@
       ],
       "place": "habilitación urbana Oasis del Cucho",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no indica durante cuánto tiempo se midió el consumo ni cuánto se redujeron los costos. Tampoco permite afirmar una reducción concreta de emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el consumo de energía y diseñaron el proyecto de vivienda Oasis del Cucho, en Piura, con programas informáticos.",
+    "quote": "Para lograr el objetivo, se usarán diversos programas como el EnergyPlus, que sirve para medir el rendimiento energético y Revit para el diseño del proyecto."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

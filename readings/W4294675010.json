@@ -56,9 +56,19 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a una empresa de cuero de Lima y no permite afirmar que el mismo rendimiento se logre en todas las industrias o regiones. El texto tampoco detalla el costo total ni el tiempo necesario para recuperar la inversión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon e instalaron un sistema de paneles solares conectado a la red en una empresa de cuero de Lima.",
+    "quote": "This research article demonstrate a simulation and an implementation of an micro-grid on-grid in Peru; it demonstrate the minimum equipment required for a on-grid Photo-voltaic (PV) solar system applied in a leather company located in Lima with nominal power of 50.4 kWp with a on-line production of 84.15 MWh/year and a carbon emission reductions of up to 517.7 tCO2."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

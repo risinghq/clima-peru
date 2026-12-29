@@ -67,9 +67,22 @@
       ],
       "place": "Quincemil, Chontachaca, Espinar y Cusco",
       "period": "hacia 20 y 100 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las series fueron cortas en algunas zonas y hubo pocas estaciones en la Amazonía cusqueña. Para diseñar infraestructura, los autores piden considerar las bandas de confianza de las estimaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron datos de lluvia de 29 estaciones en Cusco y sus alrededores con datos de satélite de 2000 a 2019 para estimar lluvias extremas.",
+    "quote": "El conjunto de datos recopilado consiste en las precipitaciones diarias máximas anuales (PDMA), provenientes de 29 estaciones meteorológicas, distribuidas dentro y cerca de la región Cusco (Tabla 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar el número de estaciones meteorológicas en Cusco y el Perú.",
+      "quote": "Ante ello, resulta relevante incrementar el número de estaciones meteorológicas en el departamento del Cusco y del Perú (Rojas et al., 2021)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

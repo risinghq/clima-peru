@@ -61,7 +61,8 @@
       ],
       "place": "laguna Palcacocha y cuenca del Quilcay",
       "period": "1941",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "De Palcacocha a Huaraz, la crecida de 1941 habría tardado menos de hora y cuarto y llevado un caudal enorme, en la mayoría de escenarios simulados.",
@@ -85,7 +86,8 @@
       ],
       "place": "de laguna Palcacocha a Huaraz",
       "period": "1941",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Para prever otra crecida en Palcacocha, el caso de 1941 no basta: hoy el lago y la presa tienen condiciones distintas.",
@@ -106,9 +108,22 @@
       ],
       "place": "laguna Palcacocha",
       "period": "1941–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El desencadenante exacto del desastre no pudo confirmarse. Los tiempos y caudales no tienen mediciones directas, y los resultados no se pueden trasladar sin cuidado a futuros eventos porque las condiciones cambiaron.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reconstruyeron el terreno y simularon cuatro escenarios de la crecida de 1941 desde Palcacocha hasta Huaraz, con registros del desastre.",
+    "quote": "We chose an integrated approach to revisit the 1941 event in terms of topographic reconstruction and numerical back-calculation with the GIS-based open-source mass flow/process chain simulation framework r.avaflow, which builds on an enhanced version of the Pudasaini (2012) two-phase flow model."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con más detalle cómo impactan los deslizamientos en Palcacocha.",
+      "quote": "In general, the mechanisms of the landslide impact into the lake, which were not the focus of the present study, would require more detailed investigations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

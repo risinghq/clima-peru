@@ -44,7 +44,8 @@
       ],
       "place": "cuenca del río Jequetepeque",
       "period": "enero-marzo de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Contumazá, Cajamarca, algunos campos de maíz mostraron hasta 70% de marchitez por la menor disponibilidad de agua para riego.",
@@ -67,9 +68,22 @@
       ],
       "place": "Contumazá",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La pandemia redujo significativamente el número de estaciones que reportaron datos de lluvia. Los pronósticos tienen mayor incertidumbre cuanto más lejano es el periodo previsto y podían cambiar con nuevas actualizaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales promedio de los ríos del norte del Perú con sus valores normales entre enero y marzo y entre junio y agosto de 2020.",
+    "quote": "La Tabla 8 y Tabla 9 presentan los caudales promedios mensuales para la época húmeda (enero a Mazo – EFM) y seca (Junio a Agosto – JJA) del presente año, registrados en ríos de la Región Hidrográfica del Pacífico Zona Norte."
+  },
+  "recommendations": [
+    {
+      "text": "Seguir los avisos y las actualizaciones de los pronósticos del servicio meteorológico nacional.",
+      "quote": "La confiabilidad de los pronósticos aumenta conforme se acorta el tiempo de anticipación, por lo que se recomienda hacer seguimiento de los avisos y las actualizaciones de los pronósticos del SENAMHI."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

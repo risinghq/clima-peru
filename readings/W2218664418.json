@@ -66,7 +66,8 @@
       ],
       "place": "glaciar Huancané, Quelccaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante la Pequeña Edad de Hielo, Quelccaya habría tenido temperaturas alrededor de un grado menores que las actuales.",
@@ -87,9 +88,17 @@
       ],
       "place": "nevado Quelccaya",
       "period": "aproximadamente 1330–1850",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las temperaturas antiguas son estimaciones basadas en cálculos y dependen de supuestos sobre la lluvia y el movimiento del hielo. El registro de hielo usado para la Pequeña Edad de Hielo no alcanza hasta el periodo más antiguo estudiado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo avanzaba el glaciar Huancané de Quelccaya según la temperatura y la lluvia, y usaron registros del hielo para reconstruir climas pasados.",
+    "quote": "We produce Little Ice Age (LIA) and Younger Dryas (YD) paleoclimate reconstructions for the Huancané outlet glacier of the Quelccaya Ice Cap (QIC) and low-latitude southern hemisphere regional sea surface temperatures (SSTs) using a coupled ice-flow and energy balance model."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

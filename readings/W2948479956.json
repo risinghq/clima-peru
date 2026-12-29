@@ -80,9 +80,26 @@
       ],
       "place": "valle de Kosñipata, reserva de biosfera del Manú",
       "period": "hacia 2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones plantean escenarios hipotéticos y no buscan reproducir exactamente lo que ocurrirá. El estudio no incorpora las distintas capacidades de cada especie para tolerar el calor o desplazarse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon características de plantas y aves en el Manú y calcularon cómo podrían cambiar con el calentamiento hacia 2080.",
+    "quote": "We computed the functional diversity and identity of current and potential future plant and bird communities based on morphological traits that have been shown to be important for plant–frugivore interactions."
+  },
+  "recommendations": [
+    {
+      "text": "Planificar corredores en las montañas tropicales para que las especies puedan desplazarse hacia zonas más altas.",
+      "quote": "For conserving tropical mountain biodiversity, it might therefore be important to enable species to shift their ranges upslope and to plan for movement corridors along elevational gradi‐ ents (Moore, Robinson, Lovette, & Robinson, 2008)."
+    },
+    {
+      "text": "Investigar los cambios en las relaciones entre especies a lo largo del tiempo usando registros de su presencia.",
+      "quote": "A promising way forward could also be the use of time‐series data that document how occur‐ rences of interacting taxa have changed over time (Burkle, Marlin, & Knight, 2013), in order to quantify temporal variation in the func‐ tional associations between taxa."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

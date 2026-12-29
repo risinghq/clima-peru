@@ -45,7 +45,8 @@
       ],
       "place": "túneles Olmos Trasandino y Punta Olímpica",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En túneles andinos, reutilizar escombros con cemento alternativo y biocarbón podría lograr un balance climático negativo.",
@@ -66,7 +67,10 @@
       ],
       "place": "túneles andinos del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En escenarios para túneles andinos, la distancia de transporte pesa más en el balance climático de algunas opciones de reutilización.",
@@ -84,9 +88,28 @@
       ],
       "place": "túneles andinos del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los cálculos usan datos genéricos de Europa, no mediciones específicas del Perú. La captura de carbono se basa en ensayos europeos y podría cambiar por la altura y la temperatura andinas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos publicados sobre el manejo del material excavado en proyectos de túneles de doce países o regiones entre 2000 y 2026.",
+    "quote": "A systematic review of tunnelling projects with documented spoil management was conducted across twelve countries/regions."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar el reúso del material en el lugar o cerca de los túneles para reducir las emisiones del transporte.",
+      "quote": "This finding has direct practical implications: maximizing on-site or near-site reuse provides the greatest carbon dividend for scenarios without carbon-negative material integration, while long-distance transport becomes justifiable only when carbon-negative processing is applied at the destination."
+    },
+    {
+      "text": "Investigar el impacto climático de los túneles andinos con datos locales comprobados.",
+      "quote": "Future research should prioritize site-specific LCA for Andean tunnel projects using locally validated inventory data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

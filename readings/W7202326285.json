@@ -44,9 +44,28 @@
       ],
       "place": "Torre Banco de la Nación",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La fachada es una propuesta evaluada mediante cálculos, no una instalación probada en el edificio. Falta investigar su funcionamiento a largo plazo, el mantenimiento y la calidad del agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cuánta agua recogerían dos diseños de fachada en la Torre Banco de la Nación, en Lima, usando datos del clima, el viento y las superficies de las mallas.",
+    "quote": "The script evaluated collection potential based on surface area, climatic inputs, and wind directionality."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el rendimiento a largo plazo, el mantenimiento y la calidad del agua de las fachadas que recogen neblina en Lima.",
+      "quote": "While further research is needed to evaluate long-term performance, maintenance requirements, water quality, and urban-scale implementation, this project demonstrates that the atmosphere itself can become a source of water."
+    },
+    {
+      "text": "Evaluar cuánta agua podrían recoger los edificios de Lima en conjunto y su aporte ante la escasez de agua.",
+      "quote": "Future research could expand this analysis to the district or city scale to evaluate the collective water-harvesting capacity of Lima's building stock and assess its contribution to urban water resilience."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

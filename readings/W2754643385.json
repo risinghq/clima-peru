@@ -81,7 +81,8 @@
       ],
       "place": "Andes occidentales del Perú",
       "period": "1968–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes occidentales del Perú, durante El Niño extremo, entre 82 % y 97 % del sedimento anual en suspensión baja entre enero y abril.",
@@ -105,7 +106,8 @@
       ],
       "place": "Andes occidentales del Perú",
       "period": "1982–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte del Perú, las zonas secas junto al mar reciben hasta 170 veces más lluvia durante un El Niño extremo.",
@@ -132,7 +134,8 @@
       ],
       "place": "norte del Perú",
       "period": "1982–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el reservorio Poechos, casi dos tercios del sedimento acumulado llegaron durante los dos eventos extremos de El Niño.",
@@ -156,9 +159,22 @@
       ],
       "place": "reservorio Poechos",
       "period": "1976–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Algunas estaciones tienen periodos sin mediciones de sedimentos. La estimación del material que va por el fondo es aproximada y los autores señalan que faltan mediciones directas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron datos diarios de sedimentos de 20 cuencas de los Andes occidentales del Perú entre 1968 y 2012.",
+    "quote": "The impact of extreme El Niño events on sediment transport in the western Peruvian Andes (3–18°S) was investigated by compiling an extensive daily suspended sediment dataset (1968–2012) for 20 mountainous watersheds."
+  },
+  "recommendations": [
+    {
+      "text": "Cuantificar los sedimentos que se desplazan por el fondo de los ríos para calcular cuánto suelo se erosiona.",
+      "quote": "The quantification of bedload sediment transport is required to infer meaningful erosion rates."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

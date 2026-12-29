@@ -37,7 +37,8 @@
       ],
       "place": null,
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Ayacucho, las cosechas de haba, arveja y maíz para harina podrían disminuir hacia 2050.",
@@ -57,9 +58,34 @@
       ],
       "place": "departamento de Ayacucho",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio reconoce que muchos cultivos fueron descartados por falta de datos confiables o información agronómica. Sus proyecciones cambian según el departamento y no permiten afirmar que el cambio climático sea la única causa de los cambios en el rendimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las cosechas estimadas de cultivos del Perú para 1971-2000 con las calculadas para 2036-2065, usando proyecciones del clima.",
+    "quote": "Las predicciones fueron analizadas comparando el rendimiento histórico modelado del periodo 1971-2000 (Rdto 1971- 2000) con los rendimientos de los tres Modelos de Circulación General (Rdto CanESM2 (4.5 y 8.5); Rdto CNRM-CM5 (4.5 y 8.5) y Rdto MPI-ESM-MR (4.5 y 8.5)) en un periodo del 2036-2065 (Item 3.1)."
+  },
+  "recommendations": [
+    {
+      "text": "Conformar mesas de trabajo para investigar cómo el cambio climático afecta a las plagas y a los cultivos de maíz amarillo duro, papa y arroz.",
+      "quote": "Conformar mesas de trabajo para investigar los impactos del cambio climático en la dinámica poblacional de las plagas y sus consecuencias en el rendimiento y calidad en los cultivos de maíz amarillo duro, papa y arroz considerando las proyecciones futuras al 2050."
+    },
+    {
+      "text": "Investigar variedades de cultivos que se adapten al aumento previsto de temperatura y humedad.",
+      "quote": "Promover investigaciones orientadas a generar variedades que se adapten a un escenario climático de incremento de la temperatura y humedad proyectadas que ocasionarán problemas fitosanitarios."
+    },
+    {
+      "text": "Mejorar los caminos de la selva para transportar los excedentes de cosechas a la sierra y la costa.",
+      "quote": "Los planificadores de desarrollo de la región, podrían mejorar la infraestructura vial para transportar a la sierra y costa los excedentes de las cosechas y permitir que los productores tengan precios más justos."
+    },
+    {
+      "text": "Mejorar la calidad de los datos recogidos en campo sobre las cosechas de los cultivos.",
+      "quote": "Promover actividades que mejoren la calidad de la información básica de campo (rendimiento de cultivos)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

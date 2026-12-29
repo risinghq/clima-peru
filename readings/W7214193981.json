@@ -78,7 +78,10 @@
       ],
       "place": "granjas caprinas de Lima y Áncash",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La fermentación dentro del estómago de las cabras produjo cerca de tres cuartas partes de las emisiones de su leche en Lima y Áncash.",
@@ -102,9 +105,19 @@
       ],
       "place": "granjas caprinas de Lima y Áncash",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se evaluaron solo seis granjas por sistema y únicamente dos sistemas extensivos, por lo que los resultados no representan toda la crianza caprina del Perú. El estudio tampoco permite atribuir las diferencias estacionales a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de la producción de leche en seis granjas de cada sistema en Lima y Áncash, durante invierno y verano.",
+    "quote": "A cradle-to-farm-gate life cycle assessment was conducted on six farms per system during winter and summer."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

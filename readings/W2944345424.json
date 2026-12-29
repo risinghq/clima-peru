@@ -44,7 +44,8 @@
       ],
       "place": "glaciar Suyuparina, Cordillera Vilcanota",
       "period": "2010–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En puntos del glaciar Suyuparina se perdió menos hielo durante las lluvias, entre diciembre y mayo, que en la estación seca.",
@@ -65,7 +66,8 @@
       ],
       "place": "glaciar Suyuparina, Cordillera Vilcanota",
       "period": "2013–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Suyuparina, una pared de hielo avanzó unos dos metros en dos meses; cerca de estas paredes hubo mucho derretimiento.",
@@ -88,9 +90,30 @@
       ],
       "place": "glaciar Suyuparina, Cordillera Vilcanota",
       "period": "mayo–julio de 2014",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite calcular con precisión la pérdida total anual del glaciar porque las paredes y depresiones producen cambios muy distintos en lugares cercanos. Tampoco permite atribuir cada cambio observado a una causa climática específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la pérdida y acumulación de hielo con balizas y pozos en el glaciar Suyuparina durante 2010/11 y 2013/14.",
+    "quote": "La Figura 10 muestra el balance de masa puntual anual de cada baliza en función de la elevación para los dos años con mediciones 2010/11 y 2013/14."
+  },
+  "recommendations": [
+    {
+      "text": "Medir la pérdida de hielo en las paredes de hielo durante el seguimiento de los glaciares de la zona.",
+      "quote": "Consideramos importante incluir mediciones de ablación en esas paredes de hielo en el futuro monitoreo glaciar de la zona."
+    },
+    {
+      "text": "Desarrollar un método para calcular la pérdida o acumulación total de hielo en glaciares como el Suyuparina.",
+      "quote": "Futuras investigaciones deberían enfocarse en desarrollar un método para estimar el balance de masa total en este tipo de glaciares."
+    },
+    {
+      "text": "Investigar cómo influyen las paredes de hielo y la superficie irregular en la pérdida o acumulación total de hielo en Suyuparina y glaciares similares.",
+      "quote": "Para futuros estudios es importante entender el papel de la superficie irregular, sobre todo de los icefliffs, en el balance de masa total del glaciar Suyuparina y en similares glaciares en la Cordillera Vilcanota."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

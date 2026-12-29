@@ -44,9 +44,19 @@
       ],
       "place": "Yurimaguas",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde solo al primer año, a cuatro especies y a suelos degradados de Yurimaguas. No permite saber si el tahuarí seguirá siendo el mejor a mayor edad ni en otros suelos o lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la altura y el grosor de 1 600 árboles de cuatro especies en Yurimaguas y calcularon cuánto carbono almacenaban al cumplir un año.",
+    "quote": "Measurements of tree height and diameter at breast height (DBH) of 1600 individuals were recorded to estimate biomass and carbon sequestration using allometric equations."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

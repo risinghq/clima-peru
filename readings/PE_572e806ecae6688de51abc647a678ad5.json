@@ -46,7 +46,8 @@
       ],
       "place": "cuencas de aporte de las EPS",
       "period": "2036–2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La producción de sedimentos podría aumentar en Chancay-Lambayeque, Nanay y Crisnejas entre 2036 y 2065.",
@@ -70,9 +71,17 @@
       ],
       "place": "cuencas Chancay-Lambayeque, Nanay y Crisnejas",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra mucha incertidumbre: 29 EPS, equivalentes al 69 %, no muestran una señal clara de cambio. Sus proyecciones dependen de tres modelos climáticos y mantienen constantes varios factores del suelo y la conservación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la producción de sedimentos en cuencas que abastecen a empresas de agua, para 1984-2019 y 2036-2065, con datos de lluvia y vegetación y proyecciones del clima.",
+    "quote": "La producción de sedimentos se estimó en cuencas priorizadas donde se encuentran puntos de captación de las Empresas Prestadoras de Servicio (EPS)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

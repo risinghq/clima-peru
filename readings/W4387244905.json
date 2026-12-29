@@ -57,7 +57,10 @@
       ],
       "place": "Koriñahui y Carmen Alto",
       "period": "2015–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En dos comunidades de Puno, los agricultores evitan sembrar en zonas que reconocen como rutas del granizo.",
@@ -77,7 +80,10 @@
       ],
       "place": "Koriñahui y Carmen Alto",
       "period": "2015–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En dos comunidades de Puno, los agricultores perciben que las primeras lluvias llegan más tarde que antes.",
@@ -97,9 +103,28 @@
       ],
       "place": "Koriñahui y Carmen Alto",
       "period": "2015–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados recogen experiencias de personas mayores de 44 años en dos comunidades y no representan necesariamente a todo Puno. El estudio no midió la eficacia de las prácticas agrícolas ni verificó los cambios de lluvia con registros meteorológicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a agricultores mayores de 44 años y reunieron testimonios en Koriñahui y Carmen Alto, Puno, de 2015 a 2017.",
+    "quote": "En dos comunidades indígenas, Koriñahui y Carmen Alto, encima de 3910 m s. n. m., en el norte de la región de Puno en Perú, de 2015 a 2017, se realizó una investigación cualitativa con enfoque fenomenológico hermenéutico y con el uso de la entrevista a profundidad y otras técnicas con personas agricultoras mayores de 44 años."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir las capacidades de las comunidades en las políticas nacionales de adaptación para la pequeña agricultura de alta montaña.",
+      "quote": "Si se afianzaran las políticas nacionales de adaptación al cambio climático para pequeña agricultura de alta montaña, basada en la crianza de la agrobiodiversidad, deberían considerar estas capacidades comunales de adaptación, que entrañan la resiliencia ecológica y social, con la consideración de la perspectiva de adaptación basada en la comunidad."
+    },
+    {
+      "text": "Fortalecer los rituales para pedir lluvia y para la convivencia con la naturaleza en las comunidades.",
+      "quote": "Si bien la organización social para relacionarse con los extremos climáticos está débil, resulta fundamental vigorizar los rituales, especialmente aquellos para invocar la lluvia y para afianzar la convivencia armoniosa del ser humano con la naturaleza."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

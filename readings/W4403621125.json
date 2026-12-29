@@ -98,7 +98,10 @@
       ],
       "place": "INIA–Vista Florida, Picsi, Chiclayo",
       "period": "enero–junio de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Vista Florida, dejar bajar el agua 10 centímetros dio el mejor equilibrio entre cosecha y ahorro de agua.",
@@ -121,9 +124,19 @@
       ],
       "place": "INIA–Vista Florida, Picsi, Chiclayo",
       "period": "enero–junio de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El ensayo se hizo en una sola estación experimental, durante una campaña y con una variedad de arroz. Por eso, sus resultados no aseguran el mismo efecto en todos los suelos, variedades o años de Lambayeque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el riego inundado y el alternado en arrozales de Vista Florida, Lambayeque, en 2023, con datos de campo, clima e imágenes de dron.",
+    "quote": "Water balance, rice physiological data, and yield were measured in the field, and local weather data and thermal and multispectral images were collected with a meteorological station and a UAV (a total of 13 flights)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

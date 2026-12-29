@@ -50,9 +50,34 @@
       ],
       "place": "entorno del Parque Zonal Sinchi Roca",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Al ser un estudio no experimental y transversal, sus resultados muestran asociaciones y no prueban que los árboles causen por sí solos los cambios ambientales. Los autores también señalan que la disponibilidad parcial de datos de calidad del aire limitó algunas mediciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Superpusieron mapas de vegetación, temperatura, calidad del aire y acceso urbano en el entorno del parque Sinchi Roca, en Comas, durante 2025.",
+    "quote": "Se aplicó la técnica de superposición de mapas para integrar indicadores de cobertura vegetal, temperatura superficial, calidad del aire y accesibilidad urbana."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar los árboles y su continuidad en los sectores sur y oeste del parque Sinchi Roca.",
+      "quote": "En relación con el Objetivo 1 (regulación térmica y cobertura vegetal), se recomienda incrementar la densidad y continuidad del arbolado en los sectores Sur y Oeste del parque, donde se registraron los valores más bajos de NDVI y las temperaturas superficiales más altas."
+    },
+    {
+      "text": "Crear corredores verdes continuos alrededor del parque y en las vías hacia otras áreas verdes cercanas.",
+      "quote": "Respecto a la conectividad ecológica (Objetivo 1 y componente ecológico del objetivo general), se recomienda diseñar e implementar corredores verdes continuos a lo largo del perímetro del parque y en las vías que lo conectan con otras áreas verdes cercanas."
+    },
+    {
+      "text": "Instalar barreras de árboles y franjas de vegetación densa en los tramos más contaminados alrededor del parque.",
+      "quote": "En función de ello, se recomienda instalar barreras arbóreas y franjas vegetales densas en los segmentos perimetrales con mayores niveles de 44 CO₂ y PM₂.₅, priorizando especies con copas amplias y follaje persistente que optimicen la captura de contaminantes."
+    },
+    {
+      "text": "Mejorar los caminos para peatones en los sectores sur y oeste del parque.",
+      "quote": "Vinculado al Objetivo 3 (integración urbana sostenible y accesibilidad), se recomienda mejorar de manera prioritaria la infraestructura peatonal en los sectores Sur y Oeste, donde los mapas MR-09 y MR-10 evidenciaron discontinuidades, barreras viales y menor uso del parque."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

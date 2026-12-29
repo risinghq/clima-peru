@@ -57,7 +57,8 @@
       ],
       "place": "cuenca del río Pativilca",
       "period": "1981–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las cuencas más altas del Pativilca almacenan abundante agua en el suelo y alimentan las aguas subterráneas.",
@@ -77,7 +78,8 @@
       ],
       "place": "cuenca del río Pativilca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la época seca, las zonas intermedias y bajas del Pativilca dependen del agua que baja de las partes altas.",
@@ -100,9 +102,26 @@
       ],
       "place": "cuenca del río Pativilca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no proyecta cómo cambiará el agua con futuras emisiones o escenarios climáticos. La validación del modelo se hizo con caudales de una estación, en Cahua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo circula el agua en 77 subcuencas del Pativilca, usando datos diarios de lluvia y temperatura de 1981 a 2015, además de datos del terreno.",
+    "quote": "Seventy-seven watersheds across a mountainous region were analyzed using elevation data, land cover, soil type, and gridded meteorological products (RAIN4PE and PISCO) for hydrological simulations."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las épocas del año y la conexión entre subcuencas al evaluar el impacto del cambio climático en el agua del Pativilca.",
+      "quote": "Furthermore, seasonality and hydrological connectivity should be considered key elements in assessing climate change scenarios and their impact on regional water resources [60,61]."
+    },
+    {
+      "text": "Investigar cómo influyen la orientación del terreno y el clima local en la relación entre altura y lluvia en el Pativilca.",
+      "quote": "However, the non-linearity observed in the altitude–precipitation relationship suggests the presence of other factors, such as relief orientation and local climatic variability, warranting a more detailed analysis in future studies [47,48]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

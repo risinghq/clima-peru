@@ -80,7 +80,10 @@
       ],
       "place": "corredor Cabana-Juliaca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Huancavelica, repartir los turnos de riego en comunidad usó cerca de 40% menos agua por hectárea que el riego individual, sin bajar la cosecha.",
@@ -104,7 +107,10 @@
       ],
       "place": "Huancavelica",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del río Santa, extraer para riego más de una cuarta parte del caudal seco daña las riberas y reduce la diversidad de aves de humedal.",
@@ -125,9 +131,34 @@
       ],
       "place": "cuenca del río Santa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La revisión no creó ni analizó datos nuevos; reúne estudios previos y fuentes grises. Sus resultados no permiten atribuir todos los cambios a una sola causa ni asegurar que las medidas funcionen igual en todas las cuencas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones científicas y otros documentos de 2000 a 2025 sobre el uso del agua y su gestión en los Andes.",
+    "quote": "This study conducts a scoping review (PRISMA-ScR) of peer-reviewed and grey literature (2000–2025) to examine how water footprint (WF) management through its blue, green, and gray components can be operationalized within an Integrated Water Resource Management (IWRM) and Human Rights-Based Approach (HRBA) to ensure equitable access and ecological sustainability in the Andes."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar riego por goteo, revestir canales o diversificar cultivos en las cuencas andinas vulnerables.",
+      "quote": "High blue WF values should trigger regional efficiency measures such as drip irriga-tion, canal lining, or crop-mix diversification to reduce consumptive pressure on vulnerable basins."
+    },
+    {
+      "text": "Incluir la reforestación de cuencas y la conservación de humedales en los planes de adaptación de largo plazo en los Andes.",
+      "quote": "Long-term adaptation plans should combine WF monitoring with nature-based solu-tions: watershed reforestation, paramo restoration, and wetland conservation that stabilize hydrological flows."
+    },
+    {
+      "text": "Incorporar los derechos al agua en las políticas de las zonas altas de los Andes para asegurar un acceso justo.",
+      "quote": "Moreover, policy frameworks need to incorporate rights-based principles to ensure that indigenous and marginalized communities are granted fair access to water resources within high-altitude areas."
+    },
+    {
+      "text": "Investigar cómo el cambio climático puede alterar el equilibrio del agua en los terrenos de cultivo en andenes.",
+      "quote": "Further studies are needed to understand how climate change may alter the balance between blue and green water in terraced landscapes and to develop metrics that fully capture the socio-hydrological benefits of indigenous governance [81]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -37,9 +37,36 @@
       ],
       "place": null,
       "period": "próximos años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no indica cuánto aumentarían las emisiones ni hasta qué año. Tampoco permite saber qué sectores o actividades explican el aumento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos métodos para predecir las emisiones de dióxido de carbono en el Perú con datos anuales del Banco Mundial de 1960 a 2018.",
+    "quote": "El estudio se basó inicialmente en 59 observaciones de las emisiones totales anuales de CO2 en el Perú (es decir, 1960-2018)."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar en el Perú los impuestos a las empresas contaminantes, especialmente a las que usan combustibles fósiles.",
+      "quote": "El gobierno de Perú debería reducir la contaminación implementando acciones políticas tales como aumentar los impuestos a las empresas contaminantes, especialmente a aquellas que utilizan combustibles fósiles en sus actividades de producción."
+    },
+    {
+      "text": "Usar energías renovables en el Perú.",
+      "quote": "Se recomienda el uso de energías renovables en Perú."
+    },
+    {
+      "text": "Desarrollar o adquirir tecnologías más eficaces para ahorrar energía.",
+      "quote": "Es necesario desarrollar o adquirir tecnologías de ahorro de energía más eficaces."
+    },
+    {
+      "text": "Educar continuamente a la sociedad peruana sobre la reducción de la contaminación.",
+      "quote": "Se recomienda esforzarse por educar continuamente a la sociedad de Perú sobre la esencia de la reducción de los niveles de contaminación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

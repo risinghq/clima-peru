@@ -51,9 +51,28 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La revisión reúne resultados de estudios distintos y no permite calcular cuánto cambiará el clima o la producción en cada valle peruano. Sus autores señalan que factores no climáticos también influyen mucho en las prácticas agrícolas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron los aportes de diversos investigadores sobre los efectos del cambio climático en la agricultura de los Andes.",
+    "quote": "En el presente artículo de revisión, se detallan los principales aportes brindados por diversos investigadores respecto al impacto del cambio climático en la agricultura andina."
+  },
+  "recommendations": [
+    {
+      "text": "Crear instituciones que investiguen los sistemas agrícolas de los Andes y conserven los recursos genéticos de los cultivos.",
+      "quote": "También, deberá priorizarse la creación de instituciones que se dediquen a temas de investigación de sistemas agrícolas presentes en los Andes porque garantizarían una mayor diversidad genética de cultivos haciéndolas capaces de resistir a plagas y enfermedades, mediante el establecimiento de enfoques orientados a la conservación de recursos genéticos almacenados en el germoplasma y su posterior registro, según las preferencias y estrategias de siembra en estas zonas."
+    },
+    {
+      "text": "Aplicar métodos para identificar los sistemas agrícolas más vulnerables al cambio climático y priorizar medidas en esas zonas.",
+      "quote": "Finalmente, se hace necesaria la implementación de metodologías que permitan evaluar el índice de vulnerabilidad de los sistemas agrícolas, que ofrecen grandes ventajas a la hora de priorizar zonas que son altamente vulnerables a los impactos del cambio climático porque permiten establecer medidas más puntuales según el escenario agroclimático a evaluarse."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

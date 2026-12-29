@@ -132,7 +132,8 @@
       ],
       "place": "pantano de turba de Quistococha",
       "period": "septiembre de 2019–marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el pantano de Quistococha, el suelo aporta casi todo el metano que libera este bosque amazónico.",
@@ -155,9 +156,22 @@
       ],
       "place": "pantano de turba de Quistococha",
       "period": "septiembre de 2019–marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La estimación para todo el pantano amazónico es inicial y aproximada; los autores señalan que hace falta cubrir más lugares y fechas. La campaña duró menos de un año porque fue suspendida por problemas técnicos y por la pandemia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron gases en los troncos de palmeras y árboles y en el suelo de un pantano amazónico peruano, de septiembre de 2019 a marzo de 2020.",
+    "quote": "We measured stem CO 2, CH 4, and N 2 O fluxes from the different heights of widely spread aguaje palms (Mauritia flexuosa) and boarwoods (Symphonia globulifera) and the soil beneath the same trees in a Peruvian Amazon palm swamp using a static closed chamber technique from September 2019 to March 2020."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar qué características de las plantas influyen en sus emisiones de metano en los pantanos amazónicos.",
+      "quote": "We suggest that future studies focus on plant species composition, stem anatomy, stand density, and other key factors that control emissions of CH4 across Amazonian peatland plant species."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

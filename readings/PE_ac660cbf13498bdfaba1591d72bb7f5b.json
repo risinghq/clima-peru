@@ -51,9 +51,36 @@
       ],
       "place": null,
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La empresa aún no tiene una línea base de huella de carbono. Por eso, la reducción debe comprobarse con datos operativos durante la implementación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron entrevistas y documentos y realizaron proyecciones financieras sobre las operaciones de una operadora logística peruana.",
+    "quote": "La investigación, de enfoque descriptivo y aplicada, utilizó entrevistas, análisis documental y proyecciones financieras para identificar prácticas sostenibles implementadas, factores que impulsaron su adopción, resultados ambientales alcanzados, beneficios económicos proyectados, percepción de grupos de interés y desafíos para su continuidad."
+  },
+  "recommendations": [
+    {
+      "text": "Optimizar las rutas y evaluar a los proveedores de transporte y almacenamiento de la operadora logística peruana.",
+      "quote": "Ejecutar un plan de corto plazo enfocado en certificaciones ambientales, optimización de rutas y evaluación de proveedores críticos de transporte y almacenamiento, dado que estas operaciones concentran la mayor proporción de emisiones y ofrecen retornos tempranos."
+    },
+    {
+      "text": "Capacitar a los proveedores clave de la operadora y acordar con ellos mejoras progresivas en su desempeño.",
+      "quote": "Establecer un programa estructurado de capacitación técnica, transferencia de mejores prácticas ESG y acuerdos de desempeño progresivo con los proveedores clave de la empresa para asegurar el cumplimiento de estándares ambientales y sociales internacionales, eliminando la dependencia crítica identificada como principal desafío para la continuidad de la estrategia sostenible."
+    },
+    {
+      "text": "Crear un comité de sostenibilidad con representantes de todas las áreas operativas de la operadora.",
+      "quote": "Formalizar un Comité de Sostenibilidad con representación de todas las áreas operativas, asignación presupuestal y funciones claras de seguimiento de indicadores ESG, asegurando la institucionalización del proceso y la mejora continua."
+    },
+    {
+      "text": "Investigar las barreras y facilidades que encuentran los proveedores logísticos peruanos para cumplir estándares de sostenibilidad.",
+      "quote": "La investigación podría explorar las percepciones, barreras y facilitadores que enfrentan estos proveedores al ser requeridos por sus clientes (operadores logísticos) para implementar estándares ESG."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

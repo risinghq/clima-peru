@@ -70,7 +70,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1970–2003",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los glaciares pequeños y bajos de la Cordillera Blanca perdieron hielo más rápido que los grandes.",
@@ -91,9 +92,22 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1970–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El inventario de 1970 podría haber sobreestimado el área glaciar hasta en 10 %. El estudio no calcula cambios de volumen porque usó las mismas elevaciones de 1970 para ambos años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon fotografías aéreas de 1970 e imágenes de satélite de 2003 para medir cambios en los glaciares de la Cordillera Blanca.",
+    "quote": "We present spatial patterns of glacier fluctuations from the Cordillera Blanca, Peru, (glacier area, terminus elevations, median elevations and hypsography) at decadal timescales derived from 1970 aerial photography, 2003 SPOT5 satellite data, Geographic Information Systems (GIS) and statistical analyses."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer procedimientos comunes para medir cambios en los glaciares con datos de distintas fuentes.",
+      "quote": "This shows the need to establish standard processing protocols for deriving glacier change from various data sources, which is addressed by efforts within the framework of the GLIMS project."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

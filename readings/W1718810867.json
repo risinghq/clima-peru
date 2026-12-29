@@ -62,7 +62,8 @@
       ],
       "place": "cuenca del río Ilave",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se cumplen las proyecciones, la cuenca del río Ramis tendría hasta casi una quinta parte más de agua hacia fines de siglo.",
@@ -85,9 +86,17 @@
       ],
       "place": "cuenca del río Ramis",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las lluvias simuladas fueron mayores que las observadas, por lo que el tamaño exacto de los cambios futuros es incierto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon los caudales mensuales en las cuencas Ilave y Ramis, con datos climáticos de 1961 a 1990 y proyecciones para 2071 a 2100.",
+    "quote": "La investigación, se realizó en la región hidrográfica del Titicaca (lado peruano), cuyo objetivo fue evaluar la disponibilidad hídrica actual y futura en el contexto del cambio climático, donde se analiza la distribución temporal de la precipitación simulada en el Centro Hadley del Reino Unido con una base climática de 1961 – 1990 y con proyecciones para el horizonte 2071 – 2100."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

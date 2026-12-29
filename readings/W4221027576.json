@@ -70,9 +70,22 @@
       ],
       "place": "Reserva de Biosfera del Manú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio estimó la capacidad de desplazamiento y la variedad de frutos que podrían comer a partir de la forma de las alas y del pico. No midió directamente cómo responderán las aves al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 215 especies de aves fruteras del Manú con registros de Sudamérica y datos de temperatura y lluvia de 1979 a 2013.",
+    "quote": "We estimated species’ climatic niche breadth based on bioclimatic variables and species’ occurrences across South America; that is, we quantified species’ realized climatic niche breadth across the entire continent (Figure 1a)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si la sensibilidad de las especies al cambio climático se relaciona con otros aspectos de su capacidad de respuesta.",
+      "quote": "We encourage fu-ture studies to test whether species’ sensitivity to climate change is associated with other aspects of species’ adaptive capacity, for ex-ample with other parts of species’ ecological niches, or traits related to their evolutionary potential (Boutin & Lane, 2014)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

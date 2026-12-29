@@ -40,7 +40,8 @@
       ],
       "place": null,
       "period": "2040–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, los cambios en el uso del suelo podrían reducir más del 70% el área donde pueden vivir 13 plantas endémicas entre 2040 y 2080.",
@@ -59,7 +60,8 @@
       ],
       "place": null,
       "period": "2040–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Por el cambio climático, las áreas aptas para 12 plantas podrían desplazarse hacia el sur y el oriente del Perú, sobre todo hacia Arequipa.",
@@ -85,9 +87,17 @@
       ],
       "place": "sur y oriente del Perú",
       "period": "2040–2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio calcula áreas potenciales, no confirma que las especies ocupen esas zonas ni que desaparezcan. Los resultados dependen de los escenarios y umbrales usados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron el impacto del cambio climático y del uso del suelo en la distribución de 17 especies de plantas en 15 departamentos del Perú.",
+    "quote": "Se presenta el estudio del impacto del cambio climático y cambio del uso de suelo, en la distribución de 17 especies correspondientes a 14 géneros endémicos de Asteraceae del Perú, distribuidos en 15 departamentos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,9 +47,26 @@
       ],
       "place": "EEA-La Molina",
       "period": "2010–2099",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados sobre El Niño y La Niña se basan en rendimientos simulados y una sola campaña experimental. Las proyecciones corresponden a La Molina y cambian según el modelo climático, por lo que no describen todo el país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el rendimiento futuro de tres variedades de frijol en La Molina, con tres proyecciones climáticas y dos escenarios de emisiones hasta 2099.",
+    "quote": "Tabla 12: Proyecciones futuras de los rendimientos del frijol variedad Canario 2000 en la EEA-La Molina, para tres periodos futuros (2010-2039, 2040-2069 y 2070-2099) con el uso de tres modelos de circulación global y en dos escenarios de emisiones de gases de efecto invernadero medio (RCP 4.5) y alto (RCP 8.5)."
+  },
+  "recommendations": [
+    {
+      "text": "Repetir las pruebas con las mismas variedades de frijol en regiones del país con mayor variabilidad climática.",
+      "quote": "Se recomienda replicar estos trabajos de investigación, usando las mismas variedades, en otras regiones del país con mayor variabilidad climática lo que va 62 a permitir reajustar los actuales coeficientes genéticos a fin de obtener pronósticos confiables."
+    },
+    {
+      "text": "Considerar la variedad de frijol CIFAC 90105 para futuras producciones en La Molina hasta 2100.",
+      "quote": "Por consiguiente, se recomienda considerar a esta variedad para las futuras producciones hasta el 2 100."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

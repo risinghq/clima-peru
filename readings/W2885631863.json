@@ -55,9 +55,24 @@
       ],
       "place": "concesiones castañeras de Madre de Dios",
       "period": "2003–2007",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La producción de semillas se basó en estimaciones de los recolectores, no en mediciones directas. El estudio no comprobó las causas de las diferencias entre árboles ni si los resultados se aplican a otras especies.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de más de 135 000 castaños de Madre de Dios para relacionar su ubicación con la producción de semillas y la cantidad de madera.",
+    "quote": "Drawing on a dataset of >135,000 Brazil nut trees from concessions in the Peruvian Amazon of Madre de Dios we found evidence of negative effects of conspecific density and spatial aggregation on seed production and AGB."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los hongos y otros organismos dañinos explican el menor crecimiento de los castaños cercanos.",
+      "quote": "Further research is needed to test this hypothesis."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

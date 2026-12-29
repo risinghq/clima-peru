@@ -50,7 +50,8 @@
       ],
       "place": "ciudad de Lima",
       "period": "50 años de vida útil",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En dos viviendas de Lima, la construcción de la casa y el uso del edificio generan la mayor parte de sus emisiones.",
@@ -73,9 +74,19 @@
       ],
       "place": "ciudad de Lima",
       "period": "50 años de vida útil",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo se refiere a dos tipos de residencias de Lima y a una vida útil de 50 años. No permite afirmar que los mismos porcentajes se repitan en todas las viviendas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el consumo de energía y las emisiones de dos tipos de vivienda en Lima durante su construcción, uso y demolición a lo largo de 50 años.",
+    "quote": "Este modelo analiza las fases del ciclo de vida de la residencia, desde la fase de construcción, operación y demolición para estimar el consumo total de energía y la huella de carbono en 50 años de vida útil."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

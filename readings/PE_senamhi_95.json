@@ -69,7 +69,8 @@
       ],
       "place": "Andes centrales",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes centrales, 47 de 57 simulaciones sitúan la lluvia media de 2071–2100 fuera del rango natural preindustrial.",
@@ -91,9 +92,34 @@
       ],
       "place": "Andes centrales",
       "period": "2071–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación entre viento y lluvia explica solo una parte de la variación total, por lo que no permite calcular con precisión el agua disponible en cada localidad. Las proyecciones también tienen incertidumbres por la humedad proveniente de la Amazonía, El Niño y los cambios locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron mediciones, datos del clima pasado y 57 simulaciones para analizar la lluvia en los Andes centrales entre los años 1000 y 2100.",
+    "quote": "Here, we combine instrumental measurements, reanalysis and paleoclimate data, and a 57-member ensemble of CMIP5 model simulations to assess changes in Central Andes precipitation over the period AD 1000-2100."
+  },
+  "recommendations": [
+    {
+      "text": "Planificar la distribución del agua en los Andes centrales ante la disminución de la lluvia y el aumento de los años secos.",
+      "quote": "To face the projected decrease in average precipita-tion and increase in the probability of dry years, water allocation planning, increased water use efficiency, rainfall harvesting and water storage will be crucial ele-ments of climate change adaptation policies for the Central Andes."
+    },
+    {
+      "text": "Usar el agua con mayor eficiencia en los Andes centrales para afrontar la disminución de la lluvia.",
+      "quote": "To face the projected decrease in average precipita-tion and increase in the probability of dry years, water allocation planning, increased water use efficiency, rainfall harvesting and water storage will be crucial ele-ments of climate change adaptation policies for the Central Andes."
+    },
+    {
+      "text": "Recoger y almacenar agua de lluvia en los Andes centrales para afrontar el aumento de los años secos.",
+      "quote": "To face the projected decrease in average precipita-tion and increase in the probability of dry years, water allocation planning, increased water use efficiency, rainfall harvesting and water storage will be crucial ele-ments of climate change adaptation policies for the Central Andes."
+    },
+    {
+      "text": "Investigar cómo interactúan la humedad del aire y los vientos en la disminución de la lluvia en los Andes centrales.",
+      "quote": "While recent work suggests that changes in the air moisture content will not affect the wind-driven drying trend in the Central Andes (Min-vielle and Garreaud 2011), further inquiry is required to provide quantitative estimates of the interplay between these factors."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

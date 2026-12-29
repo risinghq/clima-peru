@@ -43,7 +43,8 @@
       ],
       "place": "distrito de Cutervo",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre abril y setiembre, la lluvia apenas alcanza para la arveja de Cutervo, por lo que el riego complementario resulta necesario.",
@@ -66,7 +67,10 @@
       ],
       "place": "distrito de Cutervo",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Pobladores de Cutervo perciben que la época de lluvias se acortó de nueve a siete meses y el período seco se alargó.",
@@ -90,9 +94,26 @@
       ],
       "place": "distrito de Cutervo",
       "period": "Últimos 15 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe condiciones promedio y percepciones locales; no permite atribuir los cambios a una causa específica ni pronosticar el clima futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas de Cutervo con las necesidades de los cultivos durante las campañas agrícolas, con datos de 1965 a 2012.",
+    "quote": "El análisis del comportamiento promedio de los parámetros climáticos se presenta para dos períodos agrícolas: octubre a abril, período donde se cultiva el fríjol para grano seco, maíz amarillo duro, maíz amiláceo y papa (mejorada y nativa dulce); y abril a setiembre, período donde se produce el cultivo de arveja para grano seco."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar riego complementario a la arveja en Cutervo durante las fases en que la falta de lluvia puede afectar sus flores y vainas.",
+      "quote": "Por lo que debe ser habitual que los productores agrarios apliquen riegos complementarios durante estas fases del cultivo, para atenuar el impacto de la falta de humedad en el suelo (Figura 16)."
+    },
+    {
+      "text": "Controlar las enfermedades de los cultivos en las zonas de Cutervo donde la lluvia acumulada supera los 950 mm.",
+      "quote": "Las áreas de producción de fríjol, maíz amiláceo, maíz amarillo duro y papa, donde los valores de precipitación acumulada varían entre 500 mm a 950 mm, presentan las mejores condiciones hídricas para los cultivos; sin embargo, se debe precisar que las zonas con precipitaciones fuera de este rango (mayor a 950 mm) son consideradas también adecuadas, con la salvedad que el manejo del cultivo (control de enfermedades) debe ser muy eficiente a fin de asegurar la cosecha de vainas, mazorcas y tubérculos (Mapa 3)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

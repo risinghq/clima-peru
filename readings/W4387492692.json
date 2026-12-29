@@ -63,7 +63,8 @@
       ],
       "place": "cuenca del río Cachi",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las cabeceras del Cachi, nueve de cada diez pobladores aceptarían 162,05 soles al mes por hectárea de bofedal a cambio de ceder derechos de propiedad.",
@@ -86,9 +87,24 @@
       ],
       "place": "cabeceras altoandinas de la cuenca del río Cachi",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Son respuestas a un mercado hipotético, no pagos realizados ni una tarifa comprobada. El estudio no demuestra cuánto aumentaría realmente el agua ni que la conservación cause por sí sola una mayor provisión en época seca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 381 productores y 75 pobladores de la cuenca del río Cachi sobre pagos y compensaciones por cuidar el agua en 2019.",
+    "quote": "A continuación, se presentan los resultados obtenidos de 381 encuestas para estimar la DAP y 75 encuestas censales para determinar la DAA."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cuánto cobrar por el volumen de agua para uso agropecuario en la cuenca del Cachi y cubrir los costos de la presa Cuchoquesera.",
+      "quote": "A fin de fomentar el uso eficiente y sostenible del recurso hídrico de la cuenca Cachi, se recomienda realizar futuras investigaciones que permita estimar la tarifa real volumétrica del agua para fines agropecuarios, que permita cubrir los costos de operación, conservación y mantenimiento de la infraestructura menor y mayor de la Presa Cuchoquesera."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

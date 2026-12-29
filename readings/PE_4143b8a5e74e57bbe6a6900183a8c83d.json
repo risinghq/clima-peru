@@ -41,7 +41,10 @@
       ],
       "place": "distrito de Ccapi, provincia de Paruro",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Ccapi, las comunidades y una organización recuperaron y protegieron 40 hectáreas de vegetación para cuidar el agua.",
@@ -65,9 +68,32 @@
       ],
       "place": "microcuenca Huancayllo y comunidades de Incacona y Callancha",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio fue transversal, no experimental y usó una muestra no probabilística. Por eso no permite demostrar causalidad ni generalizar los resultados a todas las comunidades del Cusco.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las formas de comunicación y las prácticas de adaptación con cuestionarios a 45 comuneros y 5 entrevistas en Ccapi, Cusco.",
+    "quote": "La unidad de análisis estuvo conformada por los comuneros y comuneras del distrito de Ccapi, provincia de Paruro-Cusco, considerados mediante un muestreo no probabilístico que asciende a un total de 45 comuneros y 5 entrevistas a profundidad."
+  },
+  "recommendations": [
+    {
+      "text": "Acompañar los proyectos de adaptación con diálogo cara a cara en espacios colectivos y personales.",
+      "quote": "Se recomienda a las instituciones privadas y públicas que en sus proyectos orientados a la adaptación al cambio climático acompañen las intervenciones con estrategias de comunicación que ponderen la comunicación interpersonal tanto para los espacios colectivos como para los espacios personales."
+    },
+    {
+      "text": "Incorporar el respeto a las distintas culturas en las intervenciones de instituciones y organizaciones públicas y privadas.",
+      "quote": "Finalmente, se recomienda a las autoridades, instituciones y organizaciones públicas y privadas a considerar el enfoque intercultural como política transversal en sus intervenciones."
+    },
+    {
+      "text": "Transmitir a las nuevas generaciones de Ccapi las costumbres, los valores, los saberes y el idioma de las comunidades.",
+      "quote": "Asimismo, a los comuneros y comuneras del mismo distrito se les recomienda mantener las 132 costumbres, los valores, los saberes, el idioma para conservar su identidad cultural que deben ser transmitidas a las nuevas generaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

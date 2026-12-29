@@ -54,7 +54,10 @@
       ],
       "place": "Cerro Verde, Villa María del Triunfo",
       "period": "1992–1993",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Cerro Verde, Villa María del Triunfo, se captaron hasta 17 litros de agua de niebla por metro cuadrado de superficie al día.",
@@ -77,9 +80,36 @@
       ],
       "place": "Cerro Verde, Villa María del Triunfo",
       "period": "1992–1993",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La toma de datos tuvo periodos sin mediciones y varios meses no fueron evaluados. El estudio advierte que la duración de la niebla puede cambiar con anomalías climáticas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada día el agua de niebla recogida con mallas en tres lugares de Cerro Verde, en Villa María del Triunfo.",
+    "quote": "Se eligieron tres lugares para la ubicación de las estaciones experimentales para determinar la captación de agua de niebla."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar captadores de agua de niebla en Cerro Verde para atender las necesidades urgentes de la población.",
+      "quote": "Y, por considerar la zona potencialmente productiva de agua de nieblas, recomendanos instalar captadores de aprovechamiento para suplir en gran parte las necesidades más urgentes de la población."
+    },
+    {
+      "text": "Dar un tratamiento especial al agua de niebla antes de consumirla si se instalan captadores para consumo humano.",
+      "quote": "En el caso de llevarse a cabo la instalación de captadores de aprovechamiento para Consumo humano, recomendamos dar un tratamiento especial al agua antes de ser consumida por la población."
+    },
+    {
+      "text": "Dar mantenimiento periódico a los captadores si se instalan para consumo humano en Cerro Verde.",
+      "quote": "- Recomendamos a la comunidad que, en el caso que se hicieran instalaciones de captadores de aprovechamiento para consumo hunanoa le den a dichos sistemas el mantenimiento adecuado cada cierto tiempo con la finalidad de prolongar el período de vida de los sistemas."
+    },
+    {
+      "text": "Incrementar los cultivos de árboles frutales y verduras que ya existen en Cerro Verde para el consumo de la población.",
+      "quote": "Por la buena calidad del suelo, además de su eficiencia en la retención de humedad, y por datos de la capa activa encontrados en la zona de estudio (Cuadro N2 3), recomendamos a la población incrementar sus cultivos de árboles frutales, verduras etc. ya existentes en la zona, para ser aprovechados en su Consumo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

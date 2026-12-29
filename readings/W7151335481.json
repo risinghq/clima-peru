@@ -67,7 +67,10 @@
       ],
       "place": "distrito de Namora",
       "period": "junio–agosto",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Namora, una pared que capta calor solar podría recuperar su costo adicional frente a unas ventanas en 46 días de la temporada fría.",
@@ -90,9 +93,28 @@
       ],
       "place": "distrito de Namora",
       "period": "junio–agosto",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de simulaciones para una casa representativa, no de mediciones prolongadas en viviendas habitadas. No permiten asegurar los ahorros reales ni los efectos en la salud de todas las familias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con mediciones y simulaciones por computadora dos sistemas de captación solar en viviendas de Namora, Cajamarca.",
+    "quote": "Performance and efficiency were evaluated through on-site measurements and computerized thermal simulations using EnergyPlus software."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar sistemas de calefacción en las viviendas de las regiones altoandinas del Perú.",
+      "quote": "It is concluded that the implementation of heating systems is extremely necessary in the high Andean regions of Peru, as these areas are prone to frequent frosts, which prevents homes from achieving adequate thermal comfort."
+    },
+    {
+      "text": "Incluir a las comunidades locales en el diseño y la puesta en práctica de soluciones para sus viviendas.",
+      "quote": "Therefore, it is essential to involve local communities in the design and implementation process of these solutions, ensuring that they are culturally appropriate and economically viable."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

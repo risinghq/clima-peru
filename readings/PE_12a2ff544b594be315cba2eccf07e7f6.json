@@ -50,7 +50,8 @@
       ],
       "place": "Bahía de Ancón",
       "period": "1983–1987",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Independencia, tras El Niño, dos especies de choro volvieron a las algas y una se extendió con ellas hacia aguas más profundas.",
@@ -73,9 +74,17 @@
       ],
       "place": "Bahía Independencia",
       "period": "1986–1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no permite saber cuánto influyó El Niño frente a otras causas. Describe la recolonización, pero no presenta una comparación causal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estudiaron la recuperación de dos especies de choro en las bahías de Ancón e Independencia después de agosto de 1983 y agosto de 1986, respectivamente.",
+    "quote": "Se estudia la recuperación de los bancos de los mitílidos Aulacomya ater y Semimytilus algosus después de agosto de 1983 en la Bahía de Ancón y después de agosto de 1986 en Bahía Independencia."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

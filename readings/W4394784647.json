@@ -84,9 +84,22 @@
       ],
       "place": "cuenca de Pitumarca",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis mide principalmente si hay suficiente agua y no evalúa los costos ni la aceptación social o ambiental de construir reservorios. El modelo tampoco muestra cómo se reparte el agua dentro de la cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo 12 000 situaciones posibles hasta 2050 en los Andes peruanos, con escenarios climáticos y sociales y datos sobre el agua.",
+    "quote": "Through a case study in the complex and data-scarce Peruvian Andes, we employed EMA to run 12,000 simulations by 2050, incorporating deep uncertainties from climate and socio-economic scenarios, and hydrological modeling parameters."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo incluir modelos que consideren la distribución del agua y los factores sociales para evaluar la gestión y la cultura del agua.",
+      "quote": "Further studies should 13 4096 Assessing Water Management Strategies in Data-Scarce Mountain… delve into the integration of semi-distributed socio-hydrological models in EMA to assess non-infrastructural-based policies, such as changes in governance and water culture."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

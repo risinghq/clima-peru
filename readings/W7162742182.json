@@ -42,9 +42,26 @@
       ],
       "place": "PTAR Portachuelos, río San Juan, Chincha Alta",
       "period": "2010–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánta superficie o qué partes específicas de la planta se inundarían. Tampoco demuestra cuánto reducirían el riesgo las medidas propuestas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el caudal máximo y mínimo del río San Juan para evaluar el riesgo en la planta Portachuelos, usando datos de 2010 a 2025 y un levantamiento con drones.",
+    "quote": "Segundo, se realizó la simulación en la herramienta HEC-RAS en dos contextos distintos, el primero considerando un caudal máximo en el rango de años estudiado y el otro con un caudal mínimo registrado."
+  },
+  "recommendations": [
+    {
+      "text": "Construir defensas junto al río, como diques y enrocados, y reforestar cerca de la planta Portachuelos para evitar desbordes y erosión.",
+      "quote": "Como recomendaciones finales se menciona la construcción de defensas ribereñas como diques, enrocados y reforestación con el fin de evitar desbordes y erosión de los limites cercanos a la PTAR, también se recomendó tener un plan de contingencia ante eventos extremos como la de tener pozos alternativos con el fin de tener reservas de agua y que la población de Chincha Alta no se vea afectada."
+    },
+    {
+      "text": "Preparar un plan ante eventos extremos que incluya pozos alternativos para tener reservas de agua para Chincha Alta.",
+      "quote": "Como recomendaciones finales se menciona la construcción de defensas ribereñas como diques, enrocados y reforestación con el fin de evitar desbordes y erosión de los limites cercanos a la PTAR, también se recomendó tener un plan de contingencia ante eventos extremos como la de tener pozos alternativos con el fin de tener reservas de agua y que la población de Chincha Alta no se vea afectada."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

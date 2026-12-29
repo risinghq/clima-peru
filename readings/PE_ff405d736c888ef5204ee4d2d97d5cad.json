@@ -43,9 +43,28 @@
       ],
       "place": "ciudad de Piura",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El diseño fue transversal y correlacional: no permite afirmar que la intervención de la aviación causó el desarrollo nacional. Los resultados se basan principalmente en una encuesta y no miden directamente las operaciones ni sus efectos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 383 personas de la Aviación del Ejército y damnificadas por El Niño en Piura, y también usaron la observación.",
+    "quote": "El muestreo fue aleatorio simple para estimar proporciones, obteniéndose una muestra óptima de 383 personas; además, se aplicó la técnica de la observación y el instrumento empleado fue la encuesta, estilo Likert, compuesta por 18 ítems, la cual estuvo dirigida a la muestra óptima."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar un manual para orientar la respuesta de la Aviación del Ejército ante desastres naturales.",
+      "quote": "Se recomienda a la dirección de la Aviación del Ejército elaborar un manual que contenga directrices sobre la participación para una respuesta eficaz de la Aviación del Ejército en caso que ocurran desastres naturales, con el propósito de actualizar y/o incrementar los conocimientos del personal involucrados en el apoyo a estas operaciones, con la finalidad de contribuir en forma efectiva y oportuna al desarrollo nacional y, de esta manera, minimizar las pérdidas de recursos humanos, económicos y materiales, los cuales pueden ser irrecuperables para nuestro país."
+    },
+    {
+      "text": "Capacitar al personal de la Aviación del Ejército para apoyar a la población ante inundaciones y otros peligros.",
+      "quote": "Finalmente, se recomienda que la dirección de la Aviación del Ejército incluya en su planeamiento actuali-zaciones y/o capacitaciones sobre peligros generados por fenómenos de hidrometeorologicos a cargo de personal especialista en gestión del riesgo de desastres, con la finalidad de actualizar y/o incrementar sus conocimientos sobre tormentas eléctricas, incendios forestales, deglaciación, inundaciones, entre otros fenó-menos hidrometeorológicos, para proveer un apoyo oportuno a la población de damnificados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

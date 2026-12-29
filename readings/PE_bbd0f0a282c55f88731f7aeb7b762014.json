@@ -39,7 +39,8 @@
       ],
       "place": "quebrada Pisquillo, distrito de Aucallama",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con lluvias extraordinarias, la quebrada podría desbordarse en Pisquillo y llevar lodo hacia Palpa, Matucana y San José Laguada.",
@@ -61,7 +62,8 @@
       ],
       "place": "quebrada Pisquillo y sectores Palpa, Matucana y San José Laguada",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pisquillo, el puente de acceso podría acumular rocas y troncos y provocar una crecida súbita durante lluvias intensas.",
@@ -81,9 +83,30 @@
       ],
       "place": "puente de acceso al centro poblado Pisquillo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber cuándo ocurrirá el próximo flujo ni qué cantidad de lluvia lo activará. Tampoco demuestra que El Niño o un ciclón tipo Yaku vayan a ocurrir.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron las capas de sedimentos en las terrazas del fondo de la quebrada Pisquillo, en Aucallama.",
+    "quote": "Las observaciones realizadas en las terrazas del fondo de valle han revelado una disposición sedimentaria cíclica, caracterizada por la alternancia de estratos potentes de gravas y bolones, indicativos de eventos de alta energía, intercalados con niveles de arenas y limos correspondientes a periodos de calma; esta evidencia confirma que la formación del abanico aluvial no es un evento aislado, sino el producto de una recurrencia histórica de flujos de detritos en la zona."
+  },
+  "recommendations": [
+    {
+      "text": "Limpiar periódicamente el cauce de la quebrada Pisquillo antes de las lluvias extraordinarias.",
+      "quote": "Finalmente, para la reducción del riesgo de desastres identificado, se recomienda implementar con carácter de urgencia un programa periódico de descolmatación y limpieza del cauce para recuperar su capacidad hidráulica antes de los periodos lluviosos (extraordinarios), así como coordinar con la Autoridad Nacional del Agua (ANA) la delimitación y monumentación de la faja marginal para frenar la expansión urbana en zonas de peligro, y establecer un Sistema de Alerta Temprana (SAT) comunal que capacite a la población en la identificación de señales precursoras para una evacuación oportuna."
+    },
+    {
+      "text": "Coordinar con la Autoridad Nacional del Agua para delimitar y marcar la zona junto al cauce y frenar la expansión urbana en áreas de peligro.",
+      "quote": "Finalmente, para la reducción del riesgo de desastres identificado, se recomienda implementar con carácter de urgencia un programa periódico de descolmatación y limpieza del cauce para recuperar su capacidad hidráulica antes de los periodos lluviosos (extraordinarios), así como coordinar con la Autoridad Nacional del Agua (ANA) la delimitación y monumentación de la faja marginal para frenar la expansión urbana en zonas de peligro, y establecer un Sistema de Alerta Temprana (SAT) comunal que capacite a la población en la identificación de señales precursoras para una evacuación oportuna."
+    },
+    {
+      "text": "Establecer una alerta temprana comunal y capacitar a la población para reconocer señales de peligro y evacuar a tiempo.",
+      "quote": "Finalmente, para la reducción del riesgo de desastres identificado, se recomienda implementar con carácter de urgencia un programa periódico de descolmatación y limpieza del cauce para recuperar su capacidad hidráulica antes de los periodos lluviosos (extraordinarios), así como coordinar con la Autoridad Nacional del Agua (ANA) la delimitación y monumentación de la faja marginal para frenar la expansión urbana en zonas de peligro, y establecer un Sistema de Alerta Temprana (SAT) comunal que capacite a la población en la identificación de señales precursoras para una evacuación oportuna."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

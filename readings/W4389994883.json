@@ -81,7 +81,11 @@
       ],
       "place": null,
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     },
     {
       "message": "En Huancavelica, el consejo regional de cambio climático no funciona y sus reuniones son esporádicas.",
@@ -99,7 +103,8 @@
       ],
       "place": null,
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ccasapata, Huancavelica, volvieron más de 400 variedades de semillas andinas para recuperar la diversidad de cultivos.",
@@ -123,9 +128,30 @@
       ],
       "place": "Ccasapata–Chopcca",
       "period": "2023–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe describe actividades y líneas de base, pero no mide todavía reducciones de emisiones ni mejoras climáticas concretas. También señala que hace falta más evidencia sobre cómo establecer pastos en distintos suelos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron información mediante un diagnóstico y visitas a hogares antes de iniciar el plan en Junín y Huancavelica.",
+    "quote": "La línea de base, el diagnóstico y las visitas domiciliarias iniciales nos permite obtener información real y oportuna de la situación \"antes de\" iniciarse el Plan de Implementación; y proyectar adecuadamente su desarrollo, generando datos cualitativos y cuantitativos objetivos, confiables y suficientes para medir los cambios y ajustar las metas y/o resultados esperados y estrategias de intervención"
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo establecer pastos con guano y distintas cantidades de semilla en diversos terrenos, sobre todo en los suelos más pobres.",
+      "quote": "Necesitamos mayor evidencia sobre las diferentes estrategias de establecimiento de los pastos (con guano, densidad de semilla) a través de diversos agroecosistemas, especialmente en suelos más pobres"
+    },
+    {
+      "text": "Investigar la disponibilidad de semillas, los mercados locales, las posibilidades de producción local y su procedencia.",
+      "quote": "Existe la necesidad de conocer sobre la disponibilidad de semilla (desafíos, mercados locales, posibilidades de producir localmente, entender la ruta de dónde viene)."
+    },
+    {
+      "text": "Crear redes locales y espacios de intercambio entre comunidades y regiones.",
+      "quote": "En su lugar se propone generar redes de intercambio más locales, y espacios de intercambio entre comunidades y regiones"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

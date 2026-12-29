@@ -39,7 +39,10 @@
       ],
       "place": null,
       "period": "1990–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, las emisiones por convertir bosques a otros usos fueron la mayor fuente entre las actividades forestales y agrícolas y aumentaron 19 % entre 2010 y 2020.",
@@ -60,7 +63,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2010–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, las leyes forestal y de consulta a pueblos indígenas no se aplican en la práctica para mejorar el manejo de los bosques y frenar la deforestación.",
@@ -78,9 +84,24 @@
       ],
       "place": "Amazonía peruana",
       "period": "2011–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio es exploratorio y no permite atribuir por sí solo el aumento de emisiones a una sola actividad o política. Tampoco demuestra que una ley específica haya causado los cambios observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las emisiones y las principales medidas para reducir la deforestación en Argentina, Brasil y Perú entre 1990 y 2020.",
+    "quote": "We present evidence of it by rebuilding the trajectory of LULUCF emissions and key policy initiatives to reduce deforestation in the three countries between 1990 and 2020."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los vínculos entre países de los grupos que influyen en las decisiones sobre el uso de la tierra y los bosques.",
+      "quote": "Future research on the transnational links of those coaltions, including their positions in global value chains, would deepen our understanding of those dynamics."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

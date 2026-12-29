@@ -76,9 +76,24 @@
       ],
       "place": "zonas tropicales deforestadas del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio reúne resultados de Perú, Indonesia y Camerún, por lo que no permite estimar una pérdida exacta para cada zona del Perú. Tampoco identifica departamentos peruanos específicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono del suelo hasta tres metros de profundidad en bosques y plantaciones vecinas de Indonesia, Camerún y Perú.",
+    "quote": "Using a space-for-time substitution approach, we compared SOC stocks from paired forests (n = 32) and adjacent plantations (n = 54)."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los bosques naturales sobre suelos minerales ricos en carbono en los trópicos húmedos.",
+      "quote": "Our results suggest that (i) the IPCC tier 1 method should be revised from its current SOC change factor of 1 to 0.6 ± 0.1 for oil palm and cacao agroforestry plantations and 0.8 ± 0.3 for rubber plantations in the humid tropics; and (ii) land use management policies should protect natural forests on carbon-rich mineral soils to minimize SOC losses."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

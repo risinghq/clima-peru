@@ -70,7 +70,8 @@
       ],
       "place": "cuenca del río Piura",
       "period": "1964–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En una zona del tramo medio de la cuenca del Piura, la lluvia diaria máxima llegó al 367 % del promedio de años neutrales durante El Niño.",
@@ -94,7 +95,8 @@
       ],
       "place": "tramo medio de la cuenca del río Piura",
       "period": "1950–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, las lluvias diarias más intensas podrían aumentar en toda la cuenca del río Piura.",
@@ -115,9 +117,34 @@
       ],
       "place": "cuenca del río Piura",
       "period": "2023–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La red de estaciones es escasa y los modelos tienen una resolución limitada. El registro de lluvias es corto para atribuir los cambios de largo plazo únicamente al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia de 16 estaciones de la cuenca del río Piura entre 1964 y 2023 para examinar sus cambios en el tiempo y entre zonas.",
+    "quote": "The time series of daily rainfall data (mm) recorded in the PRB from 1964 to 2023 by 16 meteorological stations were analyzed for space-time variability."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar las obras en la cuenca del Piura para soportar las lluvias más intensas durante El Niño.",
+      "quote": "Infrastructure must be designed to withstand the increased rainfall intensities observed during these periods to prevent damage and ensure resilience."
+    },
+    {
+      "text": "Revisar los planes de control de inundaciones y los diseños de obras de agua en la cuenca del Piura.",
+      "quote": "The frequent and intense rainfall associated with El Niño, particularly CEN events, calls for a reassessment of current hydrological designs and flood-management plans."
+    },
+    {
+      "text": "Ajustar la planificación y el reparto de recursos a las condiciones de cada zona de la cuenca del Piura.",
+      "quote": "Furthermore, the spatial variability in rainfall patterns during El Niño events suggests that regional planning and resource allocation must be tailored to the specific conditions of each HU within the PRB."
+    },
+    {
+      "text": "Investigar las consecuencias sociales y económicas de las lluvias variables y extremas en la cuenca del Piura.",
+      "quote": "Future research should address these limitations by incorporating higher-resolution data and exploring additional climatic variables to better model the extreme floods and asses the socioeconomic implications of rainfall variability and extreme events in the PRB."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

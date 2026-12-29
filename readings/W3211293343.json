@@ -70,7 +70,8 @@
       ],
       "place": "Cordillera Central",
       "period": "2002–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cordillera Volcánica, seis de cada diez masas de roca y hielo intactas están sobre la altura donde la temperatura media anual llega a cero grados.",
@@ -92,9 +93,17 @@
       ],
       "place": "Cordillera Volcánica",
       "period": "2002–2016",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El análisis solo cubre la Cordillera Central y la Cordillera Volcánica, no todos los Andes peruanos. La posición de la línea de cero grados podría indicar un deterioro del hielo permanente, pero el estudio no demuestra por sí sola que ese deterioro haya ocurrido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la temperatura media anual con datos de 20 estaciones meteorológicas de las cordilleras Central y Volcánica entre 2002 y 2016.",
+    "quote": "The study used air temperature data from 20 weather stations (2002–2016) to calculate the mean annual air temperature (MAAT), interpolated using a multiple linear regression model (MLRM) and digital elevation model (MERIT DEM)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

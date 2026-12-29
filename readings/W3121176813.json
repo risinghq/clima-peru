@@ -46,9 +46,19 @@
       ],
       "place": "distrito de riego Chancay-Lambayeque",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El seguro se evaluó mediante simulaciones, no mediante una prueba con agricultores. Las proyecciones de lluvia son inciertas y el seguro puede no coincidir exactamente con las pérdidas sufridas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el reparto de agua en Chancay-Lambayeque con datos de cultivos, lluvias y reservas, y con escenarios de cambio climático.",
+    "quote": "Yield and price data were collected from the MINAG, Dirección Regional de Lambayeque."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

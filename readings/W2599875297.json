@@ -38,7 +38,8 @@
       ],
       "place": "Perú",
       "period": "2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la visión recogida en Perú, los países desarrollados deben bajar emisiones y aportar dinero y tecnología ante el daño causado.",
@@ -54,7 +55,10 @@
       ],
       "place": "Perú",
       "period": "2009",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las entrevistas en Perú, adaptarse al cambio climático aparece como prioridad y reducir emisiones debería ser voluntario.",
@@ -70,9 +74,19 @@
       ],
       "place": "Perú",
       "period": "2009",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio analiza discursos de personas entrevistadas, no la opinión de toda la población peruana. No mide daños climáticos, emisiones ni los efectos de las políticas propuestas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a personas de distintos sectores en Perú en marzo y abril de 2009 y analizaron cómo hablaban de la justicia.",
+    "quote": "The research is based on interviews that were conducted in Peru in March and April of 2009 according to the general interview guide approach."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

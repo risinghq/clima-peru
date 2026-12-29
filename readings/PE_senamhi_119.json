@@ -45,7 +45,8 @@
       ],
       "place": "región de Cajamarca",
       "period": "1987–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cajamarca, varias sequías coincidieron con El Niño o La Niña, según el año y la zona.",
@@ -68,7 +69,8 @@
       ],
       "place": "región de Cajamarca y mar peruano",
       "period": "1991–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Contumazá, Cajamarca, hubo años secos en más de la mitad de los 30 años estudiados.",
@@ -92,9 +94,26 @@
       ],
       "place": "provincia de Contumazá",
       "period": "1987–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica coincidencias entre sequías y fenómenos del mar, pero no demuestra que uno cause al otro. Tampoco mide directamente los daños en cultivos, ganado, agua o población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las lluvias y determinaron los meses secos en la región de Cajamarca entre 1987 y 2016.",
+    "quote": "El objetivo del estudio fue determinar la relación existente entre la variabilidad climática y la ocurrencia de sequías en la región de Cajamarca, en el período 1987 – 2016, para lo cual se analizó la información pluviométrica y se determinaron los meses secos."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar el plan de contingencia ante sequías mediante los órganos técnicos del Gobierno Regional de Cajamarca.",
+      "quote": "Que, el Gobierno Regional de Cajamarca, a través de sus órganos técnicos, implemente el Plan de Contingencia ante las sequías, propuesto por el SENAMHI, en el presente estudio."
+    },
+    {
+      "text": "Investigar las causas de las sequías y su relación con el fenómeno de El Niño y la oscilación del sur.",
+      "quote": "Que, se siga investigando el tema de sequías, especialmente en lo concerniente a sus causas y su relación con el Niño – Oscilación Sur (ENOS)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

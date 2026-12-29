@@ -44,9 +44,36 @@
       ],
       "place": "microcuenca Mariño",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados son escenarios de un modelo para la microcuenca Mariño, no una predicción exacta para todo Apurímac. La tesis señala que deben construirse políticas más realistas con un análisis detallado de los canales y la distribución del agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo que reúne datos del agua y de la economía cómo respondería la agricultura de la microcuenca Mariño a cambios en el agua disponible.",
+    "quote": "El objetivo de esta investigación es evaluar la respuesta adaptativa de la agricultura andina frente a una variación de la disponibilidad hídrica debido al cambio climático, para lo cual se ha desarrollado un modelo hidro-económico que integra los módulos hidrológico y económico."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar con los agricultores de Mariño acciones para informarles sobre el cambio climático y sus impactos.",
+      "quote": "La Autoridad Administrativa del Agua (AAA) en Apurímac y el programa Agrorural del Ministerio de Agricultura y Riego, como entidades del gobierno nacional deberían coordinar con la Junta de Usuarios del Rio Mariño a fin de trabajar en conjunto con los productores en temas de sensibilización del cambio climático y sus impactos, del mismo modo, sería importante trabajar en herramientas de difusión de fácil acceso y comprensión para los agricultores, ello permitirá una adecuada planificación de las siembras y cosechas en función de los resultados del modelamiento hidroeconómico."
+    },
+    {
+      "text": "Actualizar las políticas agrarias para considerar el agua disponible, su uso y su reparto entre comunidades andinas.",
+      "quote": "Es importante que el Ministerio de Agricultura y Riego como ente rector, pueda modificar y/o actualizar las políticas agrarias que se vienen implementando, a fin de que se tenga claro cuáles serían los posibles escenarios que enfrentaría la agricultura andina bajo un marco de conservación productiva, tomando en cuenta las variables como la dotación de agua, disponibilidad de agua, uso de agua y transferencia de agua entre comunidades cuando existe un sistema de irrigación que las vincula."
+    },
+    {
+      "text": "Fortalecer la participación de las mujeres en la agricultura y el cuidado de la diversidad de cultivos.",
+      "quote": "Es importante afianzar el trabajo sobre el empoderamiento de la mujer, dado que cumple un rol fundamental en el desarrollo de la agricultura y en la preservación de la diversidad agrícola, por su gestión en el manejo de semillas."
+    },
+    {
+      "text": "Considerar la agricultura familiar al diseñar las políticas agrarias.",
+      "quote": "Asimismo, en el diseño de las políticas, se debe considerar la realidad de la agricultura familiar, más aún en esta época de crisis sanitaria producto de la pandemia originado por el COVID-19 donde la principal preocupación es garantizar el abastecimiento de alimentos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

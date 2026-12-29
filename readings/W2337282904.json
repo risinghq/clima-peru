@@ -40,7 +40,8 @@
       ],
       "place": "río Piura",
       "period": "1982–1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño de 1983, el río Jequetepeque transportó casi veinte veces el promedio de sedimentos de años anteriores.",
@@ -61,9 +62,17 @@
       ],
       "place": "río Jequetepeque",
       "period": "1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto plantea como probable, pero no demuestra, que otros ríos de la costa norte hayan sufrido procesos semejantes. La formación de los cordones litorales durante un solo evento de El Niño también se presenta como hipótesis.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron mensualmente el desgaste del cauce del río Piura durante El Niño de 1982-1983.",
+    "quote": "La socavación del cauce del río Piura se midió mensualmente alcanzando cinco metros de profundidad y noventa metros de ancho durante la máxima avenida del río."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

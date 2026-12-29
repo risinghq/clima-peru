@@ -65,9 +65,22 @@
       ],
       "place": "glaciar Shallap",
       "period": "1980–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se calcularon con datos de solo cuatro años de mediciones locales y corresponden al glaciar Shallap. La incertidumbre impide precisar cuánto cambió su pérdida de hielo a lo largo de las décadas o analizar con detalle cada episodio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los cambios de energía y masa del glaciar Shallap con datos locales de cuatro años y datos atmosféricos de 1980 a 2013.",
+    "quote": "These data are used to calibrate a regression-based downscaling model that links the local SEB/SMB fluxes to atmospheric reanalysis variables on a monthly basis, allowing an unprecedented quantification of the ENSO influence on the SEB/SMB at climatological time scales (1980–2013, ERA-Interim period)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los mecanismos atmosféricos de la relación entre El Niño y la masa de los glaciares, y cómo cambia según la latitud y la altitud.",
+      "quote": "While our study aimed at identifying the ENSO footprint on glacier The Cryosphere, 9, 1663–1683, 2015 www.the-cryosphere.net/9/1663/2015/ F. Maussion et al.: ENSO influence on Shallap Glacier, Cordillera Blanca 1677 60 40 20 0 20 40 60 W m ¡2 0.8 0.6 0.4 0.2 0.0 0.2 0.4 0.6 0.8 Correlation with Niño 3.4 SSTA SWNet LWNet QL QS QPS QC 2.0 1.5 1.0 0.5 0.0 0.5 1.0 1.5 2.0 10 3 kg m¡2 yr¡1 0.8 0.6 0.4 0.2 0.0 0.2 0.4 0.6 0.8 MMelt MSubli MSubs PRPCS Figure 13."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

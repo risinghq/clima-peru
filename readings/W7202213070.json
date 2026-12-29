@@ -90,7 +90,8 @@
       ],
       "place": "Chucuito, Callao",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El módulo hueco podría reducir entre 42 % y 58 % las emisiones de fabricar un bloque macizo para la costa de Callao.",
@@ -113,9 +114,36 @@
       ],
       "place": "Chucuito, Callao",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son resultados de simulaciones, sin pruebas de laboratorio ni de campo. No permiten asegurar la resistencia, duración, costo ni ausencia de liberación de microplásticos en el mar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mediante simulaciones un módulo hueco con rocas en una ladera de Chucuito y calcularon las emisiones de fabricarlo.",
+    "quote": "This study presents a screening-level numerical assessment of a hollow modular unit made of a recycled polyethylene terephthalate (PET)–concrete composite, proposed for coastal slope protection and stabilisation in Chucuito, Callao, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Completar las pruebas hidráulicas, de durabilidad, liberación de contaminantes y costos antes de hacer un proyecto piloto.",
+      "quote": "Any pilot should proceed only after hydraulic, durability, environmental-release, and economic validation are completed."
+    },
+    {
+      "text": "Evaluar la resistencia al desgaste y la liberación de microplásticos y sustancias de la mezcla en el mar.",
+      "quote": "Marine-durability assessment of the composite must therefore address both the polymer- and the matrix-side mechanisms together; their combined evolution determines the rate at which encapsulation is lost and structural degradation accumulates."
+    },
+    {
+      "text": "Evaluar el costo durante toda la vida útil por metro de costa protegida, desde los materiales hasta el fin de vida.",
+      "quote": "A dedicated whole-life-cost analysis should be performed per linear metre of protected coastline (rather than per unit) and should cover raw materials, precasting (mould fabrication and amortisation, curing, quality control), transport, installation, inspection and maintenance, partial replacement after storm events, and end-of-life management."
+    },
+    {
+      "text": "Probar el módulo con olas irregulares y de distintas direcciones acordes con el clima de Chucuito.",
+      "quote": "These values should be understood as equivalent CFD inlet velocities and FEA impact-velocity references adopted for controlled comparison, not as probabilistic representations of the local wave climate; future work should evaluate the unit under irregular wave trains, multiple periods and incidence directions consistent with the local climate."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

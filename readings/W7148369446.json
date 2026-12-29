@@ -46,7 +46,8 @@
       ],
       "place": "Trujillo y sus llanuras costeras",
       "period": "2001–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Trujillo, la temperatura máxima de la costa varía más entre años en invierno y la neblina dificulta los pronósticos.",
@@ -69,9 +70,17 @@
       ],
       "place": "Trujillo",
       "period": "2001–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio se concentra en la zona de Trujillo y no permite afirmar que los mismos cambios ocurran igual en toda la costa del Perú. La interpretación futura supone que las tendencias observadas continuarán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon temperaturas de estaciones y mediciones satelitales en una franja de la costa de Trujillo entre 2001 y 2024.",
+    "quote": "A cross-coast transect is analyzed for seasonal changes in maximum air temperature from SENAMHI station data interpolated with satellite infrared measurements."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

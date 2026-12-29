@@ -87,7 +87,10 @@
       ],
       "place": "complejo de turberas de Madre de Dios",
       "period": "1986–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Madre de Dios, más de la mitad de las turberas destruidas por la minería hasta 2023 se perdió en los dos años anteriores.",
@@ -110,7 +113,8 @@
       ],
       "place": "complejo de turberas de Madre de Dios",
       "period": "2021–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la llanura aluvial de Madre de Dios, las turberas podrían representar el 25% de la expansión minera anual hacia 2027.",
@@ -133,9 +137,17 @@
       ],
       "place": "llanura aluvial del río Madre de Dios",
       "period": "hacia 2027",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras son conservadoras porque algunos cuerpos de agua minados no fueron detectados. El análisis excluyó la franja cambiante del río, donde también puede haber minería.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Identificaron las zonas mineras en la llanura del río Madre de Dios mediante imágenes de satélite, desde 1986 hasta 2023.",
+    "quote": "The approach results in a dataset that pin-points where and when mines appear in the alluvial plain at 30 m pixel spatial resolution and at annual temporal resolution spanning from 1986 to 2023."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

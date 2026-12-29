@@ -80,7 +80,8 @@
       ],
       "place": "Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la selva central, las lluvias más intensas podrían disminuir hasta 51 mm hacia 2050.",
@@ -103,7 +104,8 @@
       ],
       "place": "selva central",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, los mayores cambios climáticos alcanzarían Loreto, el norte de Ucayali, partes de Cusco y las zonas altas del sur andino.",
@@ -132,9 +134,22 @@
       ],
       "place": "Loreto, Ucayali, Cusco y sur andino",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son escenarios bajo un supuesto de altas emisiones, no predicciones inevitables. La identificación de zonas críticas no mide por sí sola su vulnerabilidad social o económica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de lluvia y temperatura en el Perú entre 1981-2005 y 2036-2065, con cálculos para un futuro de altas emisiones.",
+    "quote": "Estos datos utilizados pertenecen a los períodos de 1981-2005 y 2036-2065, correspondientes a los experimentos HISTORICAL y RCP 8.5 respectivamente."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar acciones climáticas en Loreto, el norte de Ucayali, el norte y sur de Cusco y las zonas altas de Arequipa, Moquegua, Tacna y Puno.",
+      "quote": "Finalmente, los resultados en un contexto de altas emisiones de gases de efecto invernadero muestran regiones de máximos cambios en el clima futuro o hotspots, en Loreto, en el norte de Ucayali, el norte y sur de Cusco, las zonas altas de las regiones Arequipa, Moquegua, Tacna y Puno, donde se recomienda priorizar la implementación de acciones climáticas para enfrentar el cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

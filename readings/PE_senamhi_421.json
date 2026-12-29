@@ -43,7 +43,8 @@
       ],
       "place": "Estación Santo Tomás, Chumbivilcas",
       "period": "diciembre de 2017–febrero de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Santo Tomás, Chumbivilcas, llovió más de lo normal entre diciembre y febrero de 2017-2018, pero menos que en dos periodos anteriores.",
@@ -66,9 +67,17 @@
       ],
       "place": "Estación Santo Tomás, Chumbivilcas",
       "period": "diciembre de 2017–febrero de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe usa estaciones cercanas a Lutto, no mediciones instaladas dentro del centro poblado. No permite atribuir el deslizamiento solo a la lluvia ni estimar daños futuros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias registradas en Santo Tomás, cerca de Lutto, durante cinco temporadas, desde diciembre de 2013 hasta febrero de 2018.",
+    "quote": "Comparando el periodo lluvioso actual a periodos lluviosos pasados (2013-2014, 2014-2015, 2015-2016 y 2016-2017), se puede notar que el acumulado de diciembre a febrero es mayor durante el 2014-2015 llegándose acumular 588.1 mm, seguidos por el periodo 2013-2014 (558.1 mm) y el actual (496.3 mm)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

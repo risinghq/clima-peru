@@ -57,7 +57,10 @@
       ],
       "place": "cuenca alta del río Salcca",
       "period": "2020–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca alta del Salcca, los comuneros perciben lluvias más irregulares, sequías y heladas que reducen el agua y golpean cultivos y pastos.",
@@ -78,7 +81,8 @@
       ],
       "place": "cuenca alta del río Salcca",
       "period": "2020–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca alta del Salcca, los pobladores confían menos en el tiempo de agosto para anticipar cómo será el clima del año.",
@@ -99,9 +103,19 @@
       ],
       "place": "cuenca alta del río Salcca",
       "period": "2020–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge percepciones y saberes de 41 adultos elegidos intencionalmente, no mediciones climáticas ni una muestra representativa. Sus indicadores orientan probabilidades locales, pero no permiten predecir con exactitud el tiempo ni generalizar a todo Cusco.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 41 adultos y observaron la vida cotidiana en comunidades de la cuenca alta del río Salcca, en Cusco, entre 2020 y 2021.",
+    "quote": "La investigación, de enfoque cualitativo etnográfico, empleó técnicas de entrevista semiestructurada y observación participante."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

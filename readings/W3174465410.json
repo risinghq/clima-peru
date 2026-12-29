@@ -129,7 +129,10 @@
       ],
       "place": "provincia de La Convención",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si el bosque de La Convención mantiene su ritmo actual, podría tardar hasta 97 años en alcanzar la biomasa de los bosques montanos conservados.",
@@ -152,9 +155,32 @@
       ],
       "place": "bosque montano de Yanayaco",
       "period": "hacia 2089",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado proviene de una sola parcela secundaria y de una comparación con bosques de otro valle, por lo que no representa todos los bosques montanos del Perú. El estudio midió biomasa sobre el suelo, no todo el carbono del bosque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los árboles de una antigua plantación de té abandonada durante 30 años en La Convención con los de dos bosques conservados de altura similar.",
+    "quote": "We established a 1.5 ha plot at 1780 masl on a 30-year old abandoned agroforest and compared it against two control forest plots at similar elevations."
+  },
+  "recommendations": [
+    {
+      "text": "Retirar con ayuda las plantas de antiguos cultivos bajo los árboles para acelerar la recuperación de los bosques montanos.",
+      "quote": "If mitigation and adaptation by secondary TMF is to be promoted, the assisted removal of the agroforestry understories may be needed to accelerate its compositional, structural and carbon recoveries towards old growth TMF."
+    },
+    {
+      "text": "Dar más visibilidad y financiamiento a los incentivos para cuidar los bosques montanos y proteger su recuperación.",
+      "quote": "Incentives for montane forest management including the protection of secondary forest regrowth urgently need more visibility and finance."
+    },
+    {
+      "text": "Incluir los árboles pequeños al medir la biomasa de los bosques que vuelven a crecer.",
+      "quote": "This high contribution has been highlighted by several authors in secondary forest succession (Memiaghe et al., 2016; Puc Kauil et al., 2019; Spracklen and Righelato, 2016) and suggests the need to include small tree monitoring (2 ≥DBH<10 cm) when evaluating AGB in secondary forests."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -35,9 +35,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio presenta resultados preliminares de un modelo, no una prueba de que los agricultores adopten realmente estos proyectos. No precisa cuánto aumentarían sus ingresos ni en qué lugares del Perú ocurriría.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron con datos de hogares agricultores del Perú cómo los pagos por reducir carbono podrían cambiar sus decisiones e ingresos.",
+    "quote": "Through empirical evidence from Peru, this study assesses the impact of payments for carbon reductions and analyzes factors which can contribute to the adoption of these projects."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

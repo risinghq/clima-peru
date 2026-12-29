@@ -44,9 +44,19 @@
       ],
       "place": "zona rural de Jaén",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación se hizo para una vivienda y un sistema diseñado. No permite saber si la misma reducción se lograría en otras viviendas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el impacto ambiental de un humedal diseñado para una vivienda rural de Jaén con el del bombeo de agua desde una fuente distante.",
+    "quote": "The results obtained have been compared with the impacts generated in the current scenario, where the water used in the dwelling is pumped from a distant source."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

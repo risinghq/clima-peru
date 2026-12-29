@@ -112,7 +112,10 @@
       ],
       "place": "Perú",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, la extracción de recursos y el sobrepastoreo dañan humedales que acumulan materia vegetal y carbono; el cambio climático también los amenaza.",
@@ -129,7 +132,10 @@
       ],
       "place": "Perú",
       "period": "2020",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En 2020, Perú carecía de reglas específicas para las turberas, humedales que almacenan carbono, y de una inclusión explícita de estas en sus políticas climáticas.",
@@ -146,9 +152,33 @@
       ],
       "place": "Perú",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber cuántas turberas hay, dónde están exactamente ni cuánto carbono almacenan. Sus autores señalan que faltan cartografías, inventarios e investigaciones sobre sus propiedades y valores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Desarrollar reglas específicas para las turberas del Perú.",
+      "quote": "El marco normativo peruano incluye normas e instrumentos para una gestión sostenible de los humedales, pero falta desarrollar regulaciones específicas para las turberas."
+    },
+    {
+      "text": "Incluir explícitamente las turberas en las políticas peruanas frente al cambio climático.",
+      "quote": "Entre los avances recientes está la elaboración de una definición normativa nacional del término “turbera”; sin embargo, aún se requiere su inclusión explícita en políticas relativas al cambio climático, como REDD+ y las Contribuciones Nacionalmente Determinadas (NDC, por sus siglas en inglés)."
+    },
+    {
+      "text": "Ubicar las turberas peruanas en mapas, inventariarlas y conocer sus propiedades y valores.",
+      "quote": "En particular, se requiere cartografiarlas, inventariarlas y caracterizar sus propiedades ecológicas y sus valores económicos y sociales."
+    },
+    {
+      "text": "Identificar y valorar los conocimientos indígenas para gestionar las turberas de manera sostenible.",
+      "quote": "También es esencial identificar y revalorar los conocimientos que las comunidades indígenas ponen en práctica para gestionarlas de manera sostenible."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

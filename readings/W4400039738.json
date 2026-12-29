@@ -67,7 +67,8 @@
       ],
       "place": "Andes centrales del Perú",
       "period": "2050–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Apata, la fertilización recomendada duplicó la cosecha de olluco cuando hubo agua disponible.",
@@ -87,9 +88,34 @@
       ],
       "place": "San José de Apata, provincia de Jauja",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones corresponden a una parcela de Apata y son más pertinentes para zonas de altitud y suelos parecidos. El modelo no incluye los efectos de plagas ni enfermedades y no asegura que la lluvia futura caiga durante las etapas de mayor demanda del cultivo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las cosechas de olluco en Apata entre 2024 y 2100, usando datos del clima y del cultivo y tres escenarios de emisiones.",
+    "quote": "Simulations were carried out using current meteorological data, crop agronomic information, and simulations for SSP1-2.6, SSP3-7.0, and SSP5-8.5 of CMIP 6."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar variedades de olluco que resistan el calor y formen tubérculos a temperaturas más altas.",
+      "quote": "Furthermore, this is an opportunity to suggest future plant breeding programs that allow for tuberization at higher temperatures and achieve heat stress-resistant cultivars."
+    },
+    {
+      "text": "Recoger agua de lluvia y usar riego complementario para evitar la falta de agua en etapas críticas del cultivo.",
+      "quote": "Water management practices such as rain harvesting can be considered a way of storing exces-sive rainwater, and complimentary irrigation systems can prevent water shortage during critical phenological stages."
+    },
+    {
+      "text": "Instalar drenajes en las parcelas que se inundan con facilidad para evitar daños al cultivo.",
+      "quote": "On the other hand, excessive soil moisture could damage the crop; therefore, drainage systems can be included in plots that become easily flooded."
+    },
+    {
+      "text": "Ampliar los cálculos de los efectos del cambio climático sobre cultivos importantes para la alimentación.",
+      "quote": "Modeling studies should be increased to broaden the prediction of possible climate change effects on critical food security crops and regional agrobiodiversity conservation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

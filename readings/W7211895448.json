@@ -101,7 +101,8 @@
       ],
       "place": "región andina semiárida de Ayacucho",
       "period": "2000–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes de Ayacucho, la tierra puede seguir seca después de que la lluvia vuelva a acercarse a lo normal.",
@@ -126,7 +127,8 @@
       ],
       "place": "región andina semiárida de Ayacucho",
       "period": "2000–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Ayacucho, la humedad del suelo guarda una relación débil con el verdor de la vegetación tres a cuatro meses después.",
@@ -151,9 +153,22 @@
       ],
       "place": "región andina semiárida de Ayacucho",
       "period": "2000–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados son promedios de toda la zona estudiada, no describen por igual a cada comunidad o parcela de Ayacucho. El indicador integrado sirve para diagnóstico y no demuestra una causa única ni reemplaza un sistema operativo de alerta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de lluvia, humedad del suelo, verdor y temperatura superficial en Ayacucho entre febrero de 2000 y noviembre de 2025.",
+    "quote": "Accordingly, IDS construction and all direct monthly compar-isons among precipitation, soil moisture, NDVI, and LST were performed from February 2000 through November 2025 (n = 310 months)."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar las variaciones locales de la duración de las sequías en Ayacucho, por cuenca, altura o tipo de paisaje.",
+      "quote": "Spatially distributed analyses at grid-cell, elevation-band, catchment, or landscape-unit scales would be required to quantify local variations in drought persistence and represent an important direction for future work."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

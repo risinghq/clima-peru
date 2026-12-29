@@ -56,7 +56,10 @@
       ],
       "place": null,
       "period": "2002",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Durante El Niño, convendría impedir que aumente el número de pescadores de concha de abanico en el Perú.",
@@ -75,9 +78,32 @@
       ],
       "place": null,
       "period": "2002",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio usa modelos ecológicos cualitativos, por lo que no calcula cuánto cambiaría la pesca. Sus autores señalan que faltan variables sociales y económicas para representar mejor esta actividad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos cómo respondía la pesca de concha de abanico en el Perú a factores externos durante El Niño y periodos de surgencia.",
+    "quote": "Based on this theoretical framework, it was possible to estimate the local stability for each of these model systems and to follow the qualitative changes of the variables in response to external factors."
+  },
+  "recommendations": [
+    {
+      "text": "Capturar conchas de abanico de más de 70 milímetros durante El Niño en el Perú.",
+      "quote": "Based on our results, we suggest the following management policies to be implemented: (1) during ENSO events the size at the first capture of the scallops should be >70 mm and (2) the increase in the number of fishermen during ENSO events must be prevented."
+    },
+    {
+      "text": "Evitar que aumente el número de pescadores de concha de abanico durante El Niño en el Perú.",
+      "quote": "Based on our results, we suggest the following management policies to be implemented: (1) during ENSO events the size at the first capture of the scallops should be >70 mm and (2) the increase in the number of fishermen during ENSO events must be prevented."
+    },
+    {
+      "text": "Desarrollar modelos para la pesca de concha de abanico en el Perú que incluyan más factores sociales y económicos.",
+      "quote": "Finally, we suggest that more efforts must be focused on the development of extended eco‐social models, which incorporate further social and economic variables, increasing realism of the abstractions for this fishery activity."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

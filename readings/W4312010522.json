@@ -76,9 +76,32 @@
       ],
       "place": "bosques secos del norte del Perú",
       "period": "2021–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio reúne resultados de otras investigaciones y no prueba el uso de fibra de coco en hogares o negocios. Tampoco mide su eficiencia real, costos ni emisiones durante la combustión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el calor que producen la fibra de coco y la leña de algarrobo mediante la revisión de 24 fuentes.",
+    "quote": "Around 50 articles were identified; however, only 24 were analyzed given their suitability to the topic being addressed in this study."
+  },
+  "recommendations": [
+    {
+      "text": "Educar y sensibilizar a los consumidores para reemplazar la leña de algarrobo por alternativas sostenibles.",
+      "quote": "El poder calorífico de la fibra de coco es muy cercano al del algarrobo, resultando conveniente educar y sensibilizar a los consumidores en la necesidad de reemplazar la leña de algarrobo como combustible 19 Comparación del poder calorífico de la fibra de coco con la madera del algarrobo (Prosopis pallida). Ronald Omar Estela-Urbina, pp. 7-20, Revista entorno, diciembre 2021, número 72, ISSN: 2218-3345 por otras alternativas ecológicamente sostenibles."
+    },
+    {
+      "text": "Transformar los residuos agrícolas en bloques compactos para facilitar su almacenamiento y combustión.",
+      "quote": "Es recomendable transformar los residuos agrícolas y utilizarlos en forma de aglomerado, ya que contribuye a aumentar su capacidad de almacenamiento y combustión."
+    },
+    {
+      "text": "Mantener los residuos orgánicos entre 10 y 30 % de humedad para mejorar su rendimiento al quemarlos.",
+      "quote": "La biomasa, para un mejor rendimiento energético, debe poseer alrededor de entre el 10 y el 30 % de humedad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

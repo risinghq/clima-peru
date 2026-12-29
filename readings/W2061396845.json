@@ -64,9 +64,19 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto solo presenta un análisis económico local; no permite afirmar que la conversión se haya realizado ni que sus resultados se apliquen a toda la Amazonía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los costos y beneficios de convertir 500 ha de cultivos de coca en sistemas con árboles y cultivos sostenibles en la Amazonía.",
+    "quote": "Methods: A local cost–benefit analysis investigates the conversion of 500 ha of coca crops into sustainable agroforestry eligible under the Kyoto Protocol (afforestation/reforestation CDM) in the Amazon."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

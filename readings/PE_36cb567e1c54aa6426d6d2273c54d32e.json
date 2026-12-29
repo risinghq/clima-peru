@@ -63,7 +63,8 @@
       ],
       "place": "San Martín",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En tierras degradadas de Huánuco, Ucayali y San Martín aún hay espacio apto para cacao bajo todas las restricciones.",
@@ -88,9 +89,22 @@
       ],
       "place": "Tierras degradadas de Huánuco, Ucayali y San Martín",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El mapa refleja dónde ya se cultiva cacao, no necesariamente dónde produciría más o de manera sostenible. Su resolución nacional no permite decidir sobre parcelas; tampoco incorpora tenencia, mercados ni incentivos locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon qué zonas del Perú son aptas para cacao con datos de clima, suelo y relieve, y las cruzaron con mapas de biodiversidad, bosques y tierras degradadas.",
+    "quote": "Outputs were filtered to exclude biophysical barriers and overlaid with national-scale layers of species richness, protected areas, forest cover, and degraded lands through GIS-based spatial analysis to evaluate exclusion scenarios and trade-offs."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar el desarrollo agrícola con la protección de la biodiversidad mediante mejor vigilancia y gestión del territorio.",
+      "quote": "These risks highlight the need to reconcile agricultural development with biodiversity protection through improved monitoring, sustainable intensification, and landscape-based governance approaches."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -66,7 +66,8 @@
       ],
       "place": "glaciar Quelccaya",
       "period": "1985–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante dos episodios fuertes de El Niño, la nieve que cubría el Quelccaya se redujo casi a la mitad o más.",
@@ -87,9 +88,17 @@
       ],
       "place": "glaciar Quelccaya",
       "period": "1997–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "No hubo imágenes utilizables para algunos años por las nubes o nevadas recientes. El descenso de la nieve durante La Niña de 2021–2022 fue un solo caso y no permite afirmar que volverá a ocurrir.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales para medir la superficie cubierta de nieve y la superficie total del glaciar Quelccaya, en Perú, entre 1985 y 2023.",
+    "quote": "Using Landsat's near-infrared (NIR) band, we analyze snow cover area (SCA) and total area (TA) and calculate the accumulation area ratio (AAR) and equilibrium-line altitude (ELA) over nearly 40 years (1985–2023)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

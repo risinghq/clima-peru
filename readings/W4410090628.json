@@ -91,9 +91,24 @@
       ],
       "place": "plantación de algarrobo de la Estación Experimental Vista Florida, Picsi",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los autores señalan que todavía hace falta validar más estas estimaciones con biomasa medida en muestras extraídas. El estudio se realizó en una sola plantación y no permite generalizar los valores a todos los algarrobales del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron algarrobos en una plantación de Lambayeque con mediciones en tierra e imágenes tomadas desde un dron, y calcularon el carbono almacenado.",
+    "quote": "This study evaluates monitoring methodologies using multispectral and LiDAR images coupled to a UAV, to validate them and generate models to estimate carbon stocks."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar con muestras extraídas de algarrobos qué tan precisas son las estimaciones de carbono.",
+      "quote": "Sin em-bargo, para una mayor certeza de la eficiencia de estas estimaciones, se hace necesario realizar una validación más exhaustiva mediante la medición de biomasa cuantificada en muestras extraídas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

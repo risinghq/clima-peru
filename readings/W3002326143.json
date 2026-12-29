@@ -42,9 +42,28 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación se basa en facultades legales y cuenta también las que son parciales o compartidas. No evalúa si los gobiernos tienen la capacidad o la voluntad de ejercerlas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 14 facultades legales de gobiernos regionales en 30 países tropicales, con datos de constituciones y otras fuentes.",
+    "quote": "Here we systematically catalog whether second-tier governments in 30 tropical countries with high projected future emissions from deforestation possess 14 distinct types of general and forest-related authority."
+  },
+  "recommendations": [
+    {
+      "text": "Dar más apoyo a los gobiernos regionales del Perú para reducir la deforestación, considerando la situación del país.",
+      "quote": "International initiatives focused on supporting second-tier governments to reduce deforestation would do well to upweight support toward states and provinces in these countries, while also taking into account deeper country-specific knowledge."
+    },
+    {
+      "text": "Investigar las atribuciones de los gobiernos locales en los 30 países tropicales.",
+      "quote": "The authority of third-tier governments would be an interesting topic for future exploration."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

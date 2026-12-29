@@ -42,7 +42,8 @@
       ],
       "place": "Rica Playa",
       "period": "1978–1993",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Puerto Pizarro obtuvo la mejor calificación para cultivar vid entre las estaciones evaluadas en Tumbes.",
@@ -65,7 +66,8 @@
       ],
       "place": "Puerto Pizarro",
       "period": "1978–1993",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tumbes, ninguna zona evaluada alcanzó las condiciones óptimas para los cultivos estudiados.",
@@ -88,9 +90,34 @@
       ],
       "place": "Subregión Tumbes",
       "period": "1978–1993",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "No permite asegurar el rendimiento ni la rentabilidad de un cultivo, porque no evaluó la topografía, la salinidad, los nutrientes ni la napa freática. Los resultados representan las zonas cercanas a las estaciones estudiadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura, lluvia, altura y suelo de estaciones de Tumbes entre 1978 y 1993.",
+    "quote": "El presente estudio está basado en datos agrometeorológicos, geográficos y de suelos provenientes de estaciones seleccionadas en el ámbito de la sub región; habiéndose considerado para la elaboración de la información, el período comprendido entre 1978 a 1993."
+  },
+  "recommendations": [
+    {
+      "text": "Usar los resultados para planificar cultivos y programar pruebas de investigación aplicada en Tumbes.",
+      "quote": "Con el objeto de diversificar la agricultura en la Sub-Región, la Dirección Sub-Regional de Agricultura-Tumbes, deberá tomar en consideración los resultados para la planificación de cultivos, así como para la programación de pruebas de investigación aplicada."
+    },
+    {
+      "text": "Evaluar en Tumbes las condiciones para los cultivos, incluyendo otras características del suelo y etapas de desarrollo de las plantas.",
+      "quote": "Realizar estudios de calificación agroclimática de los cultivos en la Sub Región, considerando además de los parámetros ya evaluados, otros que consideren las diferentes características edáficas, así como, fenológicas de los cultivos."
+    },
+    {
+      "text": "Evaluar las condiciones para introducir otros cultivos en la subregión Tumbes.",
+      "quote": "Efectuar estudios de calificación agroclimáticas a nivel Sub Regional para la introducción de otros cultivos no considerados en el presente estudio."
+    },
+    {
+      "text": "Evaluar las condiciones para los cultivos en distintas zonas del país con la información climática existente.",
+      "quote": "Realizar estudios de calificación agroclimática en diferentes zonas del país aprovechando la información agroclimática existente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

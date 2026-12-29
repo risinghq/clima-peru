@@ -41,7 +41,8 @@
       ],
       "place": "Laguna de Junín",
       "period": "última época glacial",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Cerca de la laguna de Junín, hubo una etapa más cálida que hoy durante unos cuatro mil años tras la glaciación.",
@@ -63,9 +64,17 @@
       ],
       "place": "Laguna de Junín",
       "period": "7500 / 7000–3500 / 3000 años antes del presente",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El polen permite inferir principalmente la humedad local, no reconstruir todos los aspectos del clima. El periodo tardiglaciar no pudo identificarse mediante el polen.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras de polen de distintas profundidades cerca de la laguna de Junín para conocer de forma aproximada la evolución del clima.",
+    "quote": "Los resultados provenientes de las muestras de polen obtenidas a diferentes profundidades cerca de la Laguna de Junín (11°05' S, 76°07' W, 4100 m) nos van a dar también una idea aproximada de la evolución del clima."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

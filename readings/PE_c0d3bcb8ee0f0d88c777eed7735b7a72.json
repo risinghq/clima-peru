@@ -42,7 +42,10 @@
       ],
       "place": "subcuenca del río Toro",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la subcuenca del río Toro, las parcelas agroforestales mostraron la mayor recarga del acuífero entre los usos de suelo evaluados.",
@@ -62,7 +65,10 @@
       ],
       "place": "subcuenca del río Toro",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la subcuenca del río Toro, un modelo con café y árboles fue el más rentable de los evaluados, con una rentabilidad estimada de 38 %.",
@@ -85,9 +91,34 @@
       ],
       "place": "subcuenca del río Toro",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las parcelas comparan distintos usos de suelo, pero el diseño no demuestra por sí solo que la restauración haya causado todos los cambios observados. La rentabilidad depende de los costos, precios y condiciones de mercado considerados en el modelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 61 parcelas de cultivos, cultivos con árboles y bosques en regeneración y conservados en los Andes centrales del Perú.",
+    "quote": "Para el segundo objetivo, se instalaron 61 parcelas en cuatro usos de suelo: Cultivos (C), Sistemas Agroforestales (AF), Bosque Montano en Regeneración (BMR) y Bosque Montano Conservado (BMC)."
+  },
+  "recommendations": [
+    {
+      "text": "Asegurar la tenencia de la tierra para implementar el modelo de café y árboles propuesto.",
+      "quote": "Su implementación requiere fortalecer el marco normativo, asegurar la tenencia de la tierra, mejorar capacidades técnicas y promover mecanismos financieros que faciliten la inversión y mercados sostenibles."
+    },
+    {
+      "text": "Promover financiamiento que facilite la inversión inicial y los mercados sostenibles para el modelo de café y árboles.",
+      "quote": "Su implementación requiere fortalecer el marco normativo, asegurar la tenencia de la tierra, mejorar capacidades técnicas y promover mecanismos financieros que faciliten la inversión y mercados sostenibles."
+    },
+    {
+      "text": "Mejorar las capacidades técnicas para implementar el modelo de café y árboles propuesto.",
+      "quote": "Su implementación requiere fortalecer el marco normativo, asegurar la tenencia de la tierra, mejorar capacidades técnicas y promover mecanismos financieros que faciliten la inversión y mercados sostenibles."
+    },
+    {
+      "text": "Fortalecer las normas para implementar el modelo de café y árboles propuesto.",
+      "quote": "Su implementación requiere fortalecer el marco normativo, asegurar la tenencia de la tierra, mejorar capacidades técnicas y promover mecanismos financieros que faciliten la inversión y mercados sostenibles."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -45,7 +45,8 @@
       ],
       "place": "balneario de Chérrepe",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Chérrepe, las viviendas antiguas de tierra cruda cercanas al mar son vulnerables a la erosión.",
@@ -68,9 +69,34 @@
       ],
       "place": "sectores C y F de Chérrepe",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las inundaciones y la erosión son proyecciones de un escenario desfavorable, no mediciones del futuro. El estudio se concentra en Chérrepe y no demuestra que las propuestas ya funcionen.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron el entorno y revisaron información documental en Chérrepe para comparar la cercanía al mar y la antigüedad de las edificaciones.",
+    "quote": "Primera Etapa: Se documentaron las condiciones actuales de la comunidad mediante la observación directa del entorno natural y urbano, combinada con la recopilación de información documental para datos que no se pudieron recoger en campo."
+  },
+  "recommendations": [
+    {
+      "text": "Regular la extracción de algas y promover la participación de la comunidad en el cuidado de la costa de Chérrepe.",
+      "quote": "En este sentido, se recomienda iniciar acciones de fortalecimiento ecológico del litoral mediante programas de sensibilización y regulación de la extracción, promoviendo prácticas pesqueras sostenibles y la participación directa de la comunidad."
+    },
+    {
+      "text": "Desarrollar viviendas sociales resistentes en las zonas más vulnerables de Chérrepe.",
+      "quote": "Finalmente, en concordancia con las conclusiones de la tercera etapa, se recomienda implementar y desarrollar proyectos de vivienda social resiliente en Chérrepe, orientados a las zonas más vulnerables identificadas."
+    },
+    {
+      "text": "Promover una autoridad local o junta temporal en Chérrepe para resolver el conflicto limítrofe con Lambayeque.",
+      "quote": "Por ello, se sugiere que el Gobierno Regional de La Libertad, junto con la Defensoría del Pueblo, promueva la creación de una autoridad local o junta administrativa temporal en Chérrepe, para resolver el conflicto limítrofe con Lambayeque que ha impedido una gestión efectiva."
+    },
+    {
+      "text": "Vigilar la costa de Chérrepe con estudios periódicos del agua y seguimiento de la subida del mar.",
+      "quote": "En la misma línea, es necesario mantener una vigilancia continua del entorno costero, complementando la información del plano diagnóstico con estudios hidrológicos periódicos y monitoreos actualizados sobre el ascenso del nivel del mar."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

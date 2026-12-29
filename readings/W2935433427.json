@@ -51,7 +51,10 @@
       ],
       "place": "provincia de Satipo",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Satipo, el gas para calentar el tostador aportó la mayor parte de la huella del café producido con electricidad de la red y gas.",
@@ -74,9 +77,21 @@
       ],
       "place": "provincia de Satipo",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo compara dos empresas y el proceso entre la entrada y la salida de la planta. No permite estimar la huella de todo el café peruano ni incluye su cultivo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Mejorar el desempeño ambiental durante el tostado de café en las empresas involucradas.",
+      "quote": "As a result, the main focus of the companies involved should be to improve their environmental performance in this stage."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

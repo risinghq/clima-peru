@@ -50,7 +50,8 @@
       ],
       "place": "cuenca del río Ucayali",
       "period": "46 años de registros mensuales",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las subcuencas del Ucayali no responden igual a los cambios de lluvia: unas se parecen entre sí y otras mantienen patrones distintos.",
@@ -81,7 +82,8 @@
       ],
       "place": "subcuencas de la cuenca del río Ucayali",
       "period": "46 años de registros mensuales",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La cuenca del Ucayali ha tenido sequías y periodos muy lluviosos, mientras los años normales se repiten más recientemente.",
@@ -112,9 +114,26 @@
       ],
       "place": "cuenca del río Ucayali",
       "period": "46 años de registros mensuales",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica patrones y asociaciones, pero no demuestra que la deforestación u otras actividades humanas hayan causado por sí solas los cambios observados. Además, el texto señala errores observacionales y sistemáticos en parte de los registros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros mensuales de lluvia de estaciones de la cuenca del río Ucayali durante un periodo continuo de 46 años.",
+    "quote": "Proceso que ha permitido seleccionar la red de estaciones hidrológicas con información de Precipitaciones a nivel mensual para un período continuo de 46 años; la cual fue utilizada en la elaboración del presente trabajo de investigación."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar proyecciones de cambio climático para la cuenca amazónica y sus subcuencas.",
+      "quote": "Es importante desarrollar los escenarios de cambio climático, a nivel de cuenca amazónica y sub cuencas."
+    },
+    {
+      "text": "Evaluar continuamente los impactos en los ecosistemas amazónicos.",
+      "quote": "Mantener un proceso de evaluación continua de los impactos en los ecosistemas Amazónicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

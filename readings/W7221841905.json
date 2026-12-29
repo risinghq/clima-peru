@@ -46,7 +46,8 @@
       ],
       "place": "departamentos del Perú",
       "period": "2005–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre quienes trabajan en agricultura, vivir en un departamento afectado por un incendio muy intenso se asoció con más pobreza extrema.",
@@ -66,9 +67,26 @@
       ],
       "place": "departamentos del Perú",
       "period": "2005–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que todos los incendios aumenten la pobreza ni medir efectos mensuales. Sus autores también advierten que la pobreza podría influir en la ocurrencia de incendios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de incendios y encuestas de hogares de los 24 departamentos del Perú entre 2005 y 2024.",
+    "quote": "The study relies on a nationwide linkage of wildfire and socioeconomic data for Peru between 2005 and 2024."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las prácticas culturales en las políticas públicas sobre incendios en el Perú.",
+      "quote": "The cultural practice should be considered in the public policies related to wildfire, as an element that facilitates the application of plans to adapt and mitigate fire events."
+    },
+    {
+      "text": "Investigar los incendios y la agricultura con datos mensuales que permitan observar sus cambios según la temporada.",
+      "quote": "For future studies in the field, researchers should consider different geographic and time units, specifically, since we believe that monthly data is better suited in this case, considering the seasonal variations in wildfire and agriculture."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

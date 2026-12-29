@@ -45,9 +45,19 @@
       ],
       "place": "ciudad de Arequipa",
       "period": "2021–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo se basó en una muestra pequeña de estudiantes elegidos por conveniencia, por lo que no representa a todos los hogares de Arequipa. El estudio estimó la producción solar y las emisiones; no midió el funcionamiento de paneles instalados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el consumo eléctrico de 22 hogares de Arequipa, de agosto a octubre de 2022, con la producción estimada de un panel solar usando datos de 2021.",
+    "quote": "A fin de realizar los cálculos del consumo eléctrico en los hogares de la muestra seleccionada, se procedió a solicitar los recibos de consumo de energía eléctrica (kWh) de los meses de agosto a octubre (ver Tabla III)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

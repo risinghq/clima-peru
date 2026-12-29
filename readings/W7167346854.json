@@ -76,7 +76,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, el área con condiciones favorables para el mosquito podría llegar a 26,5 % del Perú en 2050.",
@@ -96,9 +97,17 @@
       ],
       "place": "Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El modelo estima condiciones adecuadas para el mosquito, pero no demuestra que aumenten los casos de enfermedad. Las cifras futuras dependen del escenario de emisiones y no son una predicción segura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 574 registros del mosquito en zonas fronterizas tropicales del Perú y usaron datos del clima y la altura para estimar su distribución actual y en 2050.",
+    "quote": "This research utilized geographic data on the malaria vector A. benarrochi in Peru to: a) estimate its current and potential future distribution in the year 2050 under two extreme climate change scenarios (RCP 2.6 and RCP 8.5); and b) assess the suitability risk associated with changes in area across different regions of the country."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

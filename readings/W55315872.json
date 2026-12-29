@@ -42,7 +42,8 @@
       ],
       "place": "glaciar Broggi",
       "period": "décadas de 1970 y 1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la quebrada Pachacoto, la lluvia tendió a disminuir cuando el Pacífico tropical estuvo más cálido.",
@@ -63,9 +64,30 @@
       ],
       "place": "quebrada Pachacoto",
       "period": "1965–1993",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio usó mediciones de glaciares realizadas por la Unidad de Glaciología de Electroperú. No contó con mediciones de nieve en las altas cumbres.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia de la quebrada Pachacoto con temperaturas de la superficie del Pacífico tropical, y revisaron datos de glaciares de la Cordillera Blanca.",
+    "quote": "El presente estudio que tiene una duración limitada (menos de un año) y objetivos establecidos de acuerdo a un Contrato, como es obvio, no puede abarcar el proceso de medición de balance de masas en los glaciares concurrentes a las lagunas estudiadas, por lo cual se han tomado los datos de los estudios realizados por la Unidad de Glaciología de Electroperú SA"
+  },
+  "recommendations": [
+    {
+      "text": "Planificar con anticipación el abastecimiento de agua para las generaciones futuras del Perú.",
+      "quote": "La variación de los ciclos hidrológicos y la presunta escasez del recurso hídrico en un país que ya vive en situación de stress hídrico, nos obliga a planificar con la debida anticipación el aprovisionamiento de agua para las generaciones futuras."
+    },
+    {
+      "text": "Elaborar programas para asegurar el agua de los ríos a nivel nacional.",
+      "quote": "Para poder satisfacer necesidades mínimas del requerimiento hídrico es necesario elaborar programas reales de afianzamiento hídrico de los ríos a nivel nacional, pues de ello dependerá la estabilidad de las poblaciones (la permanencia de sus habitantes en dichos lugares), ya que en caso contrario la migración crecerá espantosamente, superpoblando como se prevé las urbes costeras."
+    },
+    {
+      "text": "Modificar las normas del Parque Nacional Huascarán para facilitar obras de regulación de agua en los valles glaciares de la Cordillera Blanca.",
+      "quote": "Considerando que la cuenca alta del río Santa posee lugares adecuados para obras de regulación a costos razonables, es necesario que el Parque Nacional Huascarán, acorde con la época, con el clima y condiciones actuales y de acuerdo a la realidad económica nacional, modifique su normatividad, flexibilizando desde un punto de vista conservación-desarrollo la ejecución de obras de regulación en los vasos que para tal efecto existen en los valles glaciares de la Cordillera Blanca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

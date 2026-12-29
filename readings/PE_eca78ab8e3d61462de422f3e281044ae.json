@@ -70,7 +70,10 @@
       ],
       "place": "Chugay, provincia de Sánchez Carrión",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En once parcelas de Sánchez Carrión, La Libertad, la nueva papa produjo en promedio 47,11 toneladas por hectárea.",
@@ -92,9 +95,19 @@
       ],
       "place": "provincia de Sánchez Carrión",
       "period": "2013–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las pruebas se hicieron en parcelas altoandinas y no permiten asegurar el mismo rendimiento en todas las zonas del Perú. La rentabilidad calculada corresponde a la campaña 2014–2015 y puede cambiar con otros precios y costos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Aplicar fertilizantes a las hojas de las plantas de papa después de una helada.",
+      "quote": "Frost tolerance is measured through plant damage in per-centage and recovery capacity using the scales in Tables 5 and 6 (Estrada 2000), a genotype with a grad rating, for a frost of −4° C for more than an hour has good tolerance, after a frost it is recommended to apply foliar fertilizers, the main response variable is tuber yield."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

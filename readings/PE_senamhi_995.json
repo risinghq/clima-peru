@@ -47,7 +47,8 @@
       ],
       "place": "Zona Metropolitana de Lima-Callao",
       "period": "2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima-Callao, el polvo fue más intenso en verano y bajó a su menor nivel durante el invierno.",
@@ -72,7 +73,8 @@
       ],
       "place": "Zona Metropolitana de Lima-Callao",
       "period": "2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El polvo se concentró durante 2004 en tres sectores de Lima-Callao: los conos norte, centro-este y sur.",
@@ -94,9 +96,17 @@
       ],
       "place": "Conos norte, centro-este y sur de Lima-Callao",
       "period": "2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio solo mide polvo sedimentable durante 2004; no permite concluir cómo evolucionó en otros años ni describir toda la contaminación del aire. Tampoco mide directamente enfermedades ni efectos en la salud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de polvo de 24 estaciones de Lima-Callao con datos del tiempo del aeropuerto Jorge Chávez durante 2004.",
+    "quote": "Con respecto al análisis del comportamiento diario y horario de la componente meteorológica para la Zona Metropolitana de Lima y Callao, se ha utilizado la información proveniente de la estación automática y de radiosondaje A.I. Jorge Chávez para cada estación del año, analizándose la variación temporal de las variables Temperatura y Humedad Relativa máxima y mínima, viento y los sondajes atmosféricos para evaluar la altura de la base de la inversión térmica en las 4 estaciones del año 2004."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

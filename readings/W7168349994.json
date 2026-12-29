@@ -63,7 +63,8 @@
       ],
       "place": "Pampa Galeras Bárbara D’Achille National Reserve",
       "period": "1990–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pampa Galeras y zonas de conservación de San Cristóbal de Lucanas, cambiaría menos territorio hacia 2050 que en las últimas décadas.",
@@ -86,7 +87,8 @@
       ],
       "place": "áreas de conservación de vicuñas de Ayacucho",
       "period": "hacia 2050",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Pampa Galeras y zonas de conservación de San Cristóbal de Lucanas, los bofedales seguirían en riesgo y podrían recuperarse árboles y arbustos.",
@@ -107,9 +109,22 @@
       ],
       "place": "áreas de conservación de vicuñas de Ayacucho",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio relaciona los cambios con la variabilidad del clima y la actividad humana, pero no demuestra cuánto causó cada factor. Las proyecciones dependen del modelo y no aseguran que el futuro ocurra exactamente así.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y datos del terreno de zonas de conservación de vicuñas en Perú entre 1990 y 2020, y calcularon cambios hasta 2050.",
+    "quote": "Random Forest classification achieved high accuracy (94%, Kappa = 0.92), enabling reconstruction of land cover trajectories from 1990 to 2020 and projection to 2050 using a CA-Markov framework."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas de conservación adaptadas a cada ecosistema altoandino vulnerable.",
+      "quote": "These divergent trajectories highlight the need for ecosystem-specific adaptive management strategies to conserve vulnerable high-Andean ecosystems, safeguard ecosystem services, and inform Peru’s National Biodiversity Strategy and Action Plan (NBSAP), the National Plan for Vicuña Conservation and Management, and commitments under the Convention on Biological Diversity and the Paris Agreement on climate adaptation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,10 @@
       ],
       "place": "turbera Portuguesa, cabecera de la cuenca Cachi",
       "period": "últimos 3000 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Ayacucho, la turbera Portuguesa muestra una tendencia a acumular menos carbono y podría llegar a liberarlo.",
@@ -69,9 +72,24 @@
       ],
       "place": "turbera Portuguesa, cabecera de la cuenca Cachi",
       "period": "últimos 50 años",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no demuestra que el retroceso glaciar haya causado por sí solo la disminución del carbono. La posible conversión de la turbera en fuente de carbono es una proyección a largo plazo basada en un solo registro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron una muestra de turba y sedimentos de Ayacucho para conocer los cambios climáticos y ambientales de los últimos 3 000 años.",
+    "quote": "De esta manera, se presentó al registro POR1 (de la región Ayacucho, donde se desarrolla el Proyecto Hidráulico Especial \"Río Cachi\") como fuente de información de las variaciones climáticas y ambientales de los últimos 3000 años BP en los Andes, a partir de cambios en la acumulación de materia orgánica e inorgánica derivados de análisis geoquímicos."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger las turberas altoandinas frente a su degradación.",
+      "quote": "De esta manera, para salvaguardar los importantes servicios ecosistémicos que las turberas brindan y contribuir a la mitigación de su degradación por la aceleración del cambio climático y actividades antrópicas, estos ambientes altamente vulnerables deben ser estudiados y protegidos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

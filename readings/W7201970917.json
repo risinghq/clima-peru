@@ -70,7 +70,8 @@
       ],
       "place": "reserva comunal El Sira",
       "period": "2001–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huánuco, quitarle el reconocimiento comunal a Nueva Austria abrió paso a más de 165 parcelas para colonos en casi la mitad de su territorio.",
@@ -94,9 +95,34 @@
       ],
       "place": "Nueva Austria del Sira",
       "period": "2016–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El caso de El Sira no permite afirmar que todas las reservas comunales tengan la misma magnitud de deforestación. Las imágenes no captan por completo actividades superpuestas como coca, tala y minería.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de archivos, mapas y testimonios sobre los cambios de uso del suelo en El Sira y su zona de amortiguamiento.",
+    "quote": "This study utilizes archival, spatial, and ethnographic data to analyze the magnitude, drivers, and mechanisms of Land Use and Land Cover Change (LULCC) in El Sira Communal Reserve and its buffer zone."
+  },
+  "recommendations": [
+    {
+      "text": "Fijar plazos claros y requisitos transparentes para titular tierras indígenas y evitar la anulación arbitraria de comunidades reconocidas.",
+      "quote": "First, indigenous land titling procedures should be insulated from discretionary administrative delays through clearer deadlines, transparent evidentiary requirements and legal safeguards against the arbitrary revocation of legally recognized Native Communities."
+    },
+    {
+      "text": "Regular nuevos asentamientos, caminos y títulos individuales en zonas de amortiguamiento con reclamos indígenas pendientes.",
+      "quote": "Second, buffer-zone governance should be strengthened through binding land use rules that regulate the creation of new settlements, roads and individual land titles in areas where indig-enous claims remain unresolved or where such actions would undermine conservation objectives."
+    },
+    {
+      "text": "Exigir una revisión conjunta antes de otorgar derechos sobre tierras o autorizar obras cerca de reservas comunales.",
+      "quote": "On the other hand, coordination between SERNANP and Regional Agricultural Directorates should be institu-tionalized through mandatory review mechanisms before land rights, agricultural concessions, leases or infrastructure authorizations are granted in proximity to Communal Reserves."
+    },
+    {
+      "text": "Combinar mapas y registros administrativos para detectar la fragmentación de tierras y señales tempranas de despojo.",
+      "quote": "Finally, monitoring sys-tems should integrate spatial data with administrative records in order to detect land fragmentation, overlapping claims and early signs of state-backed dispossession before they become irreversible."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

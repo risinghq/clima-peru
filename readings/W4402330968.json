@@ -125,7 +125,8 @@
       ],
       "place": "ladera oriental de los Andes peruanos",
       "period": "2015–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía occidental cercana a los Andes centrales del Perú, las tormentas organizadas se forman sobre todo por la tarde.",
@@ -147,9 +148,22 @@
       ],
       "place": "cuenca amazónica occidental",
       "period": "2015–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los horarios se estimaron principalmente con productos de lluvia y simulaciones, porque las estaciones de observación son escasas. El estudio no permite afirmar que todas las tormentas futuras ocurrirán exactamente en esos horarios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon simulaciones y registros de lluvia en los Andes centrales del Perú y la Amazonía occidental durante 2015 a 2019.",
+    "quote": "The time period analyzed in this study spans 2015 through 2019, encompassing a total of five years."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las causas de los dos momentos de mayor lluvia en la zona de transición entre las faldas de los Andes y la Amazonía occidental.",
+      "quote": "This regional influence highlights the need for a more detailed examination of the underlying mechanisms driving this pattern in future studies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

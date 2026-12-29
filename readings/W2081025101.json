@@ -81,7 +81,8 @@
       ],
       "place": "cuencas de los ríos Ucayali, Pachitea, Tambo, Mantaro, Huallaga, Urubamba y Vilcanota",
       "period": "2020–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puerto Inca, Tambo y Mejorada, el caudal podría aumentar en todas las estaciones entre 2020 y 2099.",
@@ -102,7 +103,8 @@
       ],
       "place": "cuencas de Puerto Inca, Tambo y Mejorada",
       "period": "2020–2099",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El caudal podría bajar en otoño en Requena, en primavera en Pisac y en verano y otoño en Chazuta y Maldonadillo.",
@@ -125,9 +127,17 @@
       ],
       "place": "cuencas de Requena, Pisac, Chazuta y Maldonadillo",
       "period": "2020–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto aumentarían o disminuirían los caudales. Son proyecciones basadas en escenarios de emisiones y modelos climáticos, no mediciones del futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos las lluvias, la evaporación y los caudales en cuencas de la Amazonía y los Andes peruanos para tres periodos entre 2008 y 2099.",
+    "quote": "Projections are approximated by two simple scenarios (anomalies and horizon) and annual rainfall rates, evapotranspiration rates and discharge were estimated for the 2020s (2008–2040), 2050s (2041–2070) and 2080s (2071–2099)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

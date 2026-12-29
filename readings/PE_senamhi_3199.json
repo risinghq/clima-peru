@@ -42,7 +42,8 @@
       ],
       "place": "cuenca del río Chaman",
       "period": "1969–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Chaman, la lluvia queda 851,5 milímetros por debajo de la evaporación y transpiración estimadas.",
@@ -64,7 +65,8 @@
       ],
       "place": "cuenca del río Chaman hasta Cherrepe",
       "period": "1969–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Chaman, el agua no alcanza para cubrir la demanda y el río Zaña aporta parte de lo que falta, sobre todo durante las crecidas.",
@@ -86,9 +88,17 @@
       ],
       "place": "Cherrepe",
       "period": "1969–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El caudal de Cherrepe se estimó usando información de la estación Batan, ubicada en la cuenca del río Zaña. El balance no permite saber por sí solo cuánto consume cada usuario ni garantizar agua disponible en cada punto de la cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvia, temperatura, viento, humedad, horas de sol y caudales de estaciones alrededor de la cuenca del río Chaman, de 1969 a 1999.",
+    "quote": "El trabajo se inicia con la selección y recopilación de la información hidrológica y meteorológica de 17 estaciones (pluviométricas, climatológicas ordinarias, meteorológicas agrícolas principal e hidrológicas) del Senamhi, ubicadas en el entorno del área."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

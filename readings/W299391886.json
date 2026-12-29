@@ -41,9 +41,28 @@
       ],
       "place": "Bosque de Protección Alto Mayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis no cuantifica cuánto bosque se conservó gracias a la venta de créditos ni cuánto se redujeron las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron tres casos de venta voluntaria de créditos de carbono en África, Estados Unidos y Perú.",
+    "quote": "The three cases examined here showcase different traits and capabilities of the voluntary carbon market (VCM)."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar la participación de organizaciones sin fines de lucro en la venta voluntaria de créditos de carbono para conservar ecosistemas.",
+      "quote": "Finally, the case of the AMPF suggests Schreiber 64 that nonprofits should get more involved in the voluntary market, especially where it concerns conservation and ecosystem services."
+    },
+    {
+      "text": "Investigar cuánto contribuye la venta voluntaria de créditos de carbono a reducir el calentamiento y si puede apoyar la adaptación.",
+      "quote": "Most importantly, additional research is needed to better understand the VCM’s level of contribution to global climate change mitigation and if the VCM has the potential to become involved in climate change adaptation projects."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

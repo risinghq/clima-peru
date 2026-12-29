@@ -43,7 +43,8 @@
       ],
       "place": "valle de Kosñipata",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Kosñipata, los plantones del bosque nublado resistieron peor el traslado a zonas más cálidas que los de bosques más bajos.",
@@ -63,9 +64,22 @@
       ],
       "place": "valle de Kosñipata",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El experimento siguió plantones durante un año, por lo que no permite asegurar cómo responderán los árboles adultos ni qué especies desaparecerán. Los traslados cambiaron otras condiciones además de la temperatura, de modo que no se puede atribuir toda la respuesta al calor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Trasladaron plantones de once especies a distintas alturas en los Andes peruanos y midieron su supervivencia y crecimiento durante un año.",
+    "quote": "The experiment followed the transplanted seedlings of eleven species over a one year period, monitoring survival, growth and physiological stress (Fv/Fm) of individuals."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en más especies y ambientes tropicales cómo responden las hojas a la temperatura y cómo distribuyen sus nutrientes ante el calentamiento.",
+      "quote": "More mechanistic studies are therefore needed to ascertain if this trend hold across a broader range of tropical species and environments, investigating the underlying temperature-response of these parameters and alterations in within-leaf allocation of nutrients under warming scenarios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

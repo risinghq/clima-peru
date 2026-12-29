@@ -42,7 +42,8 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2041–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Vilcanota-Urubamba, mejorar el riego y frenar el crecimiento poblacional podría reducir casi a la mitad el faltante de agua hacia fines de siglo.",
@@ -66,9 +67,36 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2050–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no incluyó el agua subterránea ni el aporte de los glaciares Quisoquipina y Suyuparina. Sus proyecciones dependen de los escenarios climáticos y de supuestos sobre población, agricultura e infraestructura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la disponibilidad y demanda de agua en la cuenca Vilcanota-Urubamba, con datos climáticos y sociales y proyecciones hasta 2099.",
+    "quote": "Se tomaron en consideración escenarios socioeconómicos y de cambio climático utilizando la herramienta WEAP (“Water Evaluation and Planning System”) para realizar un modelo hidrológico distribuido."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar planes de gestión del agua en la cuenca Vilcanota-Urubamba con usuarios y responsables de decisiones.",
+      "quote": "Es necesario desarrollar planes de gesti´on del recurso h´ıdrico que involucren a todos los usuarios y tomadores de decisiones para poder hacer frente ante el incremento de la demanda de agua y los conflictos generados por la escasez."
+    },
+    {
+      "text": "Vigilar de forma constante la extracción y la calidad del agua superficial y subterránea en la cuenca.",
+      "quote": "La extracci´on y calidad del agua debe ser constantemente monitoreada, tanto su-perficial como subterr´anea."
+    },
+    {
+      "text": "Buscar fuentes adicionales de agua para la cuenca Vilcanota-Urubamba.",
+      "quote": "Ademas de la aplicaci´on de medidas socio econ´omicas, es necesario la b´usqueda de fuentes extras de agua para ser introducidas en el sistema de al cuenca."
+    },
+    {
+      "text": "Incluir en los cálculos de la cuenca el aporte de los glaciares Quisoquipina y Suyuparina y la relación entre aguas superficiales y subterráneas.",
+      "quote": "Se debe incluir en el modelamiento el aporte de los glaciares Quisoquipina y Suyuparina adem´as, la interacci´on del agua superficial y el agua subterr´anea."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

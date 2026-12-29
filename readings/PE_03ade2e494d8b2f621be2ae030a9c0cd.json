@@ -67,7 +67,8 @@
       ],
       "place": "costa frente a Lambayeque",
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, el desembarque de lisa llegó a 865 toneladas en marzo de 2017, muy por encima de lo habitual en verano.",
@@ -91,7 +92,8 @@
       ],
       "place": "litoral de Lambayeque",
       "period": "2000–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, el desembarque de cachema cayó 39% frente a los años previos, durante el Niño Costero.",
@@ -114,9 +116,17 @@
       ],
       "place": "litoral de Lambayeque",
       "period": "2000–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Durante la segunda semana de marzo no se midieron las condiciones marinas en profundidad. Por eso, el estudio no permite evaluar bien el impacto del Niño Costero bajo la superficie y en el fondo del mar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los desembarques, las tallas y datos sobre la reproducción de peces en Lambayeque entre 2017 y el periodo de 2000 a 2016.",
+    "quote": "Para un análisis comparativo, se revisaron valores estacionales del 2017 y promedios estacionales del periodo 2000 – 2016 de desembarques, estructura de tallas e Índice Gonadosomático (IGS)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

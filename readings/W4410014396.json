@@ -44,9 +44,24 @@
       ],
       "place": "zonas agrícolas del departamento de Arequipa",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El diseño transversal y no experimental permite identificar una relación, pero no probar que el sembrado de nubes causó el aumento. El estudio tampoco permite conocer sus impactos ambientales de largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia de zonas agrícolas donde se sembraron nubes y zonas de control en Arequipa durante 2024.",
+    "quote": "Employing a quantitative approach with a non-experimental cross-sectional design and correlational scope, precipitation data were collected from both seeded and control zones."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar a largo plazo los impactos ambientales del sembrado de nubes en Arequipa.",
+      "quote": "However, the study highlights the need for long-term monitoring of environmental impacts."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

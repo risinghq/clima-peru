@@ -63,7 +63,8 @@
       ],
       "place": "distrito de Quillo",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quillo, la medida que más agricultores consideran preventiva es construir reservorios o represas contra la sequía.",
@@ -87,9 +88,19 @@
       ],
       "place": "distrito de Quillo",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Estas respuestas describen lo que creen los agricultores, pero no prueban por sí solas qué causa los daños ni qué medida sería efectiva. El texto proporcionado no incluye los valores numéricos de los escenarios climáticos al 2050.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a residentes rurales de Quillo sobre los cambios del clima, sus efectos en los cultivos y las medidas para enfrentarlos.",
+    "quote": "Finalmente, a través, de encuestas, se analizó la percepción de la población residente en el área rural, respecto a la variabilidad climática, sus impactos en los sistemas de producción de cada cultivo priorizado y las medidas de mitigación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

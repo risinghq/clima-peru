@@ -82,9 +82,24 @@
       ],
       "place": "Pacaya Samiria",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio estimó el carbono a partir de mediciones aéreas y no evaluó en este trabajo la calibración de esas estimaciones con mediciones de campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon métodos para calcular el carbono de los bosques con datos aéreos y satelitales de 2011 en el norte del Perú.",
+    "quote": "Here, we evaluated the performance of Random Forest in upscaling airborne LiDAR (Light Detection and Ranging)-based carbon estimates compared to the stratification approach over a 16-million hectare focal area of the Western Amazon."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar otros métodos para calcular el carbono almacenado en los bosques tropicales.",
+      "quote": "Further, testing Random Forest against other modeling approach-es beyond stratification (e.g., k-nearest neighbor, maximum entropy) is also critical to determine its ultimate utility in carbon mapping."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "Pacífico Sudeste",
       "period": "Plio-Pleistoceno",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los cambios más variables de El Niño podrían haber ayudado a la concha de abanico peruana a soportar ambientes distintos.",
@@ -65,9 +66,17 @@
       ],
       "place": "Ecosistema de Humboldt",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que el enfriamiento del mar o El Niño hayan causado directamente esos cambios; los propone como explicaciones posibles. Tampoco estima cómo responderá la especie a futuras variaciones del clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reconstruyeron las relaciones evolutivas con 20 secuencias genéticas y datos de fósiles para estimar cuándo surgieron las especies.",
+    "quote": "Por ello, reconstruimos un árbol filogenético con 20 secuencias codificantes de mitogenomas completos de la familia Pectinidae, calibrándolo con información fósil bajo el modelo Fossilized Birth-Death Process y utilizando un reloj molecular relajado en el programa BEAST v2.6.5."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

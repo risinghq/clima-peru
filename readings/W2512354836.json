@@ -50,9 +50,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no precisa la ubicación de la planta dentro del Perú ni permite saber si el resultado se aplica a otras tecnologías solares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los impactos ambientales de una misma planta solar con datos de sus componentes y consumo eléctrico en seis países, incluido Perú.",
+    "quote": "The analysis has been conducted in six geographic locations with potential for this technology (Morocco, Peru, South Africa, United States, Mexico and Brazil) but showing differences in terms of availability of solar resource, nature of the national electricity mix, technology capacity to produce plant components, location and availability of natural resources for the manufacturing of these components, and average transportation distance of components and resources."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,9 +41,19 @@
       ],
       "place": "Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado proviene de una simulación; el texto disponible no demuestra que los diseños se hayan probado en Cusco. Tampoco permite calcular cuánto biogás adicional producirían allí.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el funcionamiento de tres diseños de biodigestor con datos de experimentos en Cusco y Port Harcourt, Nigeria.",
+    "quote": "The kinetic parameter values or the best kinetic equation obtained from the parameter estimation method were used as input in the biochemical model, which is combined with a thermal model to simulate the performance of different designs of the plastic bag digester in Port Harcourt In Nigeria and Cuzco in Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

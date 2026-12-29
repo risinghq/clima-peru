@@ -42,7 +42,8 @@
       ],
       "place": "cuencas de los ríos Huancané, Ramis, Coata e Ilave",
       "period": "1985–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En cuatro cuencas del Titicaca, casi siete de cada diez partes del agua de los ríos llegan desde el subsuelo.",
@@ -65,7 +66,8 @@
       ],
       "place": "región hidrográfica del Lago Titicaca",
       "period": "1985–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Ramis llueve más que en las otras tres cuencas estudiadas del Titicaca, pero la mayor parte de esa agua vuelve a la atmósfera.",
@@ -89,9 +91,22 @@
       ],
       "place": "cuenca del río Ramis",
       "period": "1985–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio calcula balances de agua, pero no demuestra por qué una cuenca rinde más que otra ni evalúa cambios futuros. Sus autores señalan que hacen falta estudios experimentales para estimar mejor el aporte del subsuelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el balance del agua en las cuencas de Huancané, Ramis, Coata e Ilave entre 1985 y 2015, y compararon caudales calculados y observados.",
+    "quote": "Los valores del promedio anual de los componentes del balance hídrico (periodo 1985-2015) se muestran en la Tabla 4-4 y a continuación se detalla el balance hídrico para cada cuenca."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar estudios en las cuencas del Titicaca para calcular mejor qué parte del agua de los ríos viene del subsuelo.",
+      "quote": "Sin embargo, es necesario estudios experimentales posteriores para tener mejor estimación del IBF."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

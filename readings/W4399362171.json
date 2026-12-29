@@ -108,9 +108,17 @@
       ],
       "place": "nevado Coropuna",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no indica qué porcentaje de agua proviene del deshielo en cada quebrada. Tampoco precisa cuándo quedarán sin hielo las cuencas ni cuánto cambiará su caudal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el agua subterránea y de los arroyos alrededor del nevado Coropuna con datos de su composición química y un cálculo de mezcla de aguas.",
+    "quote": "Using stable isotopes, solute concentrations, and radiocarbon activity, our results suggest that in remote ungauged systems, glacial input can be determined via geochemical analysis and a simple mixing model approach."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

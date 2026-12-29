@@ -66,9 +66,32 @@
       ],
       "place": "Pacífico de Perú y Colombia",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no precisa cuántos pescadores participaron ni dónde se realizaron las entrevistas. Tampoco presenta resultados separados para Perú y Colombia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a pescadores artesanales de comunidades del Pacífico de Colombia y Perú sobre el cambio climático y sus efectos.",
+    "quote": "Qualitative dimension: Semi-structured interviews were conducted with artisanal fishers in selected communities along the Colombian and Peruvian Pacific coast, featuring open-ended questions on perceptions of climate change and its effects."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar el turismo de naturaleza en la costa del Pacífico de Colombia y Perú como actividad complementaria a la pesca.",
+      "quote": "Economic diversification: Promote complementary activities like coastal ecotourism."
+    },
+    {
+      "text": "Fortalecer las normas de pesca en el Pacífico de Colombia y Perú para prevenir la pesca excesiva.",
+      "quote": "Effective public policies: Strengthen regulations to prevent overfishing and promote sustainable resource use."
+    },
+    {
+      "text": "Implementar sistemas de vigilancia ambiental y embarcaciones de bajo impacto en el Pacífico de Colombia y Perú.",
+      "quote": "Sustainable technologies: Implement environmental monitoring systems and low-impact vessels."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

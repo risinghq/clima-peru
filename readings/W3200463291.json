@@ -54,7 +54,8 @@
       ],
       "place": "río Virú",
       "period": "1968–2006",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño fuerte, bajaron los caudales de ríos de la costa central y sur del Perú, del Titicaca y del Amazonas.",
@@ -85,7 +86,8 @@
       ],
       "place": "río Ilave",
       "period": "1968–2006",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En años de La Niña, aumentaron los caudales de los ríos estudiados en el Perú, con algunas bajas en la costa central durante La Niña fuerte.",
@@ -105,7 +107,8 @@
       ],
       "place": null,
       "period": "1968–2006",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, el río Ilave llevó más agua en años de La Niña y menos en años de El Niño, a diferencia de otros dos ríos del Titicaca.",
@@ -125,9 +128,17 @@
       ],
       "place": "río Ilave, vertiente del lago Titicaca",
       "period": "1968–2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza 20 estaciones y no mide directamente lluvias ni temperaturas. Sus resultados describen patrones de caudal, pero no permiten generalizarlos a todos los ríos del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales de 20 ríos de las tres vertientes del Perú entre 1968 y 2006 durante años de El Niño y La Niña.",
+    "quote": "Los impactos de los años El Niña y La Niña en la hidrología del Perú son evaluados sobre los datos de caudales (1968-2006) de 20 ríos distribuidos sobre las tres vertientes del Perú: 14 en la del Pacífico (VP), 3 en la del Lago Titicaca (VT) y 3 en la del Amazonas (VA)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

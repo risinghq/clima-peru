@@ -36,7 +36,8 @@
       ],
       "place": null,
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú se atiende menos de la mitad de las líneas de adaptación y cerca de un tercio de las de reducción de emisiones de la estrategia climática.",
@@ -54,9 +55,20 @@
       ],
       "place": null,
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La revisión de documentos oficiales no permite afirmar que las acciones se hayan ejecutado ni que hayan producido resultados climáticos. Tampoco permite medir la calidad o el impacto de su implementación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el contenido de documentos oficiales sobre funciones y planes de doce entidades públicas del Perú.",
+    "quote": "La metodología empleada es analizar el contenido temático retrospectivo de materiales oficiales públicamente disponibles; obtenidos de los sitios web oficinales institucionales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

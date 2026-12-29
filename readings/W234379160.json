@@ -64,7 +64,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, los bosques talados almacenaban cada vez más carbono por superficie entre 2005 y 2010.",
@@ -82,9 +85,28 @@
       ],
       "place": "Amazonía peruana",
       "period": "2005–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las emisiones calculadas no incluyen los cambios en el carbono del suelo ni la recuperación de los bosques. Las estimaciones suponen que el carbono se libera inmediatamente al talar el bosque.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones anuales de carbono por deforestación en la cuenca amazónica entre 2000 y 2010 con imágenes de satélite y datos de carbono forestal.",
+    "quote": "MODIS indicators are calibrated by using a large sample of Landsat data to generate accurate deforestation rates, which are subsequently combined with a spatially explicit biomass dataset to calculate committed annual carbon emissions."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar la cobertura de los bosques y el carbono que almacenan de forma continua y por ubicación en la cuenca amazónica.",
+      "quote": "Spatially explicit and temporally consistent monitoring of forest cover and carbon stocks, like those used in this study, are needed to address this problem."
+    },
+    {
+      "text": "Considerar los cambios de las emisiones a lo largo del tiempo en cada país al fijar niveles de referencia.",
+      "quote": "While the scientific community has yet to reach a consensus on the methods for setting REL [60], we argue that any method selected should be flexible enough to account for the different temporal dynamics of deforestation emissions in different countries."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

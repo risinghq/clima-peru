@@ -44,7 +44,8 @@
       ],
       "place": "subcuenca de los ríos Porcón y Grande",
       "period": "1987",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la subcuenca de los ríos Porcón y Grande, las temperaturas máximas y medias bajan a medida que aumenta la altitud.",
@@ -65,7 +66,8 @@
       ],
       "place": "subcuenca de los ríos Porcón y Grande",
       "period": "1987",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En los ríos Porcón y Grande, las crecidas suelen ocurrir de octubre a abril y el caudal baja de mayo a septiembre.",
@@ -87,9 +89,22 @@
       ],
       "place": "ríos Porcón y Grande",
       "period": "1987",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El propio estudio advierte que sus promedios son preliminares porque las series tienen entre 5 y 20 años. No permite afirmar que estas condiciones representen cambios de largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia y temperatura de estaciones de Cajamarca, con períodos de 5 a 20 años.",
+    "quote": "Para la concretización del presente estudio, se empleó como información estadísticamente aprovechable, la generada por las estaciones meteorológicas de categoría CO y FE, que integran la red de observaciones de la Dirección Regional SENAMHI-Cajamarca y el CICAFOR, con un período de 5 a 20 años de registro meteorológico."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los principales cultivos de la subcuenca con siembras escalonadas para conocer sus mejores épocas de siembra.",
+      "quote": "Realizar estudios complementarios de los principeles cultivos, con siembrey esculonadas, cada 1> dí2s, de octubre a diciemtre, con fines de opti mizar las épocas de siembra y conocimiento fenológico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

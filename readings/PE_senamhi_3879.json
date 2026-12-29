@@ -43,7 +43,8 @@
       ],
       "place": "Tartar Grande",
       "period": "1978",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la subcuenca del río Porcón, el balance de agua muestra déficit de julio a septiembre y exceso de enero a marzo.",
@@ -64,9 +65,19 @@
       ],
       "place": "subcuenca del río Porcón",
       "period": "1989",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados agrícolas corresponden a ensayos y campañas concretas del valle de Cajamarca. No permiten asegurar que se repitan en otras zonas o años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Instalar estaciones meteorológicas en la provincia de Bolívar para conocer su clima.",
+      "quote": "En la provincia de Bolivar no se tiene estación meteorológica alguna, por lo que se sugiere la urgente instalación de estaciones, para caracterizar la climatología de esta provincia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

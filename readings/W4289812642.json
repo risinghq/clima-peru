@@ -50,7 +50,10 @@
       ],
       "place": "vivienda unifamiliar en Calacoa",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En una vivienda de Calacoa, la geotermia emitiría menos dióxido de carbono que el gas natural y la bomba de aire.",
@@ -73,7 +76,10 @@
       ],
       "place": "vivienda unifamiliar en Calacoa",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En una vivienda de Calacoa, el costo adicional de la geotermia frente al gas natural podría recuperarse en 8 años y 9 meses y medio.",
@@ -95,9 +101,19 @@
       ],
       "place": "vivienda unifamiliar en Calacoa",
       "period": "10 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Es una evaluación para una sola vivienda de Calacoa, no una prueba de que el sistema funcione igual en todo el Perú. La recuperación depende de los precios y supuestos usados, incluida una tasa de descuento de 6 % durante 10 años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el consumo de energía, los costos y las emisiones de sistemas de climatización para una vivienda de Calacoa.",
+    "quote": "Se hizo una comparativa entre una instalación geotérmica con otros sistemas convencionales para saber si nuestro trabajo realizado resulta beneficioso comparado con estos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

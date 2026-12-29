@@ -47,9 +47,19 @@
       ],
       "place": "planta cementera YURA S.A.",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no cuantifica cuánto bajarían las emisiones ni el consumo de combustibles fósiles. La viabilidad depende de controlar la variabilidad del combustible y adecuar la tecnología de la planta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las características de residuos usados como combustible y compararon su desempeño en los hornos de la cementera Yura con el de combustibles convencionales.",
+    "quote": "La metodología empleada comprende el análisis de las características físico-químicas del Combustible Derivado de Residuos, la evaluación de su comportamiento en el proceso de clinkerización y la comparación con combustibles convencionales en términos de eficiencia energética, emisiones atmosféricas y costos operativos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

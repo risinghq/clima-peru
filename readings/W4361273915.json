@@ -92,7 +92,8 @@
       ],
       "place": "Perú",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La zona apta para el jején que transmite el virus podría extenderse en el Perú hacia 2071–2100.",
@@ -115,7 +116,8 @@
       ],
       "place": "Perú",
       "period": "2071–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El riesgo alto de transmisión del virus de la lengua azul podría disminuir en el Perú, salvo en el noreste.",
@@ -134,9 +136,30 @@
       ],
       "place": "oriente del Perú",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los mapas no incorporaron la cantidad de ganado, que puede cambiar dónde se transmite el virus. Además, los autores señalan que podrían participar otros transmisores y que las pruebas serológicas no son perfectas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros del virus y del jején en el Perú con datos del clima actual y de dos escenarios futuros, usando cinco modelos climáticos.",
+    "quote": "Here, we analyzed BTV (n = 145) and C. insignis (n = 22) occurrence records under two shared socioeconomic pathway scenarios (SSP126 and SSP585) with five primary general circulation models (GCMs) using the kuenm R package v.1.1.9."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar las zonas aptas para el virus y su vector mediante programas de vigilancia pasiva a cargo del Servicio Nacional de Sanidad Agraria.",
+      "quote": "Therefore, these suitable areas should be monitored by SENASA to establish passive surveillance programs for BTV and its vectors."
+    },
+    {
+      "text": "Realizar muestreos más exhaustivos y usar trampas más eficaces para estimar la diversidad de jejenes asociados al ganado.",
+      "quote": "In addition, it is important to establish more exhaustive sampling and use more effective capture traps for an adequate estimate of the biodiversity of Culicoides associated with livestock."
+    },
+    {
+      "text": "Incorporar datos sobre la densidad de vacas, cabras y ovejas para mejorar la predicción de la distribución del virus y del jején.",
+      "quote": "Furthermore, we consider the importance of adding a density layer of cattle, goat and sheep to improve the prediction of BTV and C. insignis distribution, as this species is the most abundant and frequently associated with livestock facilities [10]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

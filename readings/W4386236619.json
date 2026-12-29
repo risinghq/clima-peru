@@ -85,9 +85,22 @@
       ],
       "place": "laguna de los Cóndores",
       "period": "después de 1200",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir el cambio en los incendios solo al clima, pues el uso del suelo también cambió. Muchos fragmentos de carbón no pudieron asociarse con una temperatura de referencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon restos de carbón de los sedimentos de la laguna de los Cóndores con datos de referencia para reconstruir incendios de los últimos 2 100 años.",
+    "quote": "We present a new approach to reconstruct past fire (pyrolysis) temperature, a metric of fire intensity, and reveal how human fire use changed and shaped biodiverse Andean montane forests over the last 2100 years."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar por qué algunos restos de carbón no encuentran equivalentes en los datos de referencia.",
+      "quote": "Further research is needed to explore these possibilities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

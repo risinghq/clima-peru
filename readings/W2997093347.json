@@ -71,7 +71,8 @@
       ],
       "place": "Amazonía y costa del Perú",
       "period": "enero de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En marzo de 2017, el mar muy cálido frente a la costa peruana debilitó los vientos y reforzó las lluvias extremas.",
@@ -91,9 +92,17 @@
       ],
       "place": "costa peruana",
       "period": "marzo de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no permite afirmar que este patrón se repetirá ni que el índice TNI sea su causa única. Tampoco cuantifica cuánto aportó cada condición a las lluvias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las condiciones del aire y del mar e hicieron experimentos con modelos para examinar su relación con las lluvias en Perú a comienzos de 2017.",
+    "quote": "Diagnostic analysis and model experiments suggest that an atmospheric forcing in early 2017, which was moderately linked to the Trans-Niño Index (TNI), initiated the local SST warming along coastal Peru that later expanded to the equator."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

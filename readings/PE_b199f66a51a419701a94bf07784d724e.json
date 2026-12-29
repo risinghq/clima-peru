@@ -50,7 +50,10 @@
       ],
       "place": "lagunas anaerobias de la planta de tratamiento de San José",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "El biogás de las lagunas de San José podría aprovecharse para generar electricidad.",
@@ -73,9 +76,19 @@
       ],
       "place": "planta de tratamiento de aguas residuales de San José",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son cálculos de prefactibilidad y un diseño preliminar, no una demostración de que la planta ya funcione. La cantidad de emisiones y energía dependerá de las condiciones reales de operación y de la instalación completa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron datos y visitaron la planta de tratamiento de San José, Lambayeque, para observar el tratamiento y entrevistar al responsable de su manejo.",
+    "quote": "Se realizó una visita técnica a la PTAR para la recopilación de datos, observación del tratamiento y entrevista con el responsable del manejo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

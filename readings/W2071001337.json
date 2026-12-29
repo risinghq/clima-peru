@@ -54,9 +54,22 @@
       ],
       "place": "montañas altas del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Hay pocas estaciones meteorológicas de altura para comprobar las proyecciones. El texto no precisa cuándo ocurrirían los cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon siete simulaciones de temperatura con el doble de dióxido de carbono con simulaciones de referencia, desde Alaska hasta el sur de Chile.",
+    "quote": "Analysis of 7 GCM simulations with 2x CO2 levels shows large and statistically significant free air temperature changes (compared to controls) along the axis of the American Cordillera (from Alaska to southern Chile)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar más estaciones de observación a gran altura en la cordillera americana.",
+      "quote": "The planned GCOS (Global Climate Observing System) surface network is not adequate to address the critical issues raised by these model simulations; additional high elevation observing stations are needed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

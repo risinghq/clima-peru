@@ -46,9 +46,34 @@
       ],
       "place": "San Marcos y ríos Cajamarca, Condebamba y Crisnejas",
       "period": "1966–1985",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio estima la demanda de agua de un cultivo de referencia, no las necesidades exactas de cada cultivo. Además, parte de los datos faltantes fue simulada y solo se usaron siete estaciones meteorológicas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el balance de agua del valle de Cajamarca con datos de lluvia, evaporación y agua en el suelo de siete estaciones durante 20 años.",
+    "quote": "El análisis es a través del comportamiento temporal de la evapotranspiración potencial y la precipitación, así como la capacidad de campo del suelo en el punto geográfico evaluado."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar el análisis del balance de agua a todo el departamento de Cajamarca y elaborar mapas mensuales.",
+      "quote": "Ampliar el alcance del estudio al departamento; reduciendo la escala de tiempo de los mapas al mes."
+    },
+    {
+      "text": "Evaluar las probabilidades de lluvia en el departamento de Cajamarca.",
+      "quote": "Realizar también a escala departamental la evaluación probabilística de las precipitaciones."
+    },
+    {
+      "text": "Preparar mapas de los periodos de crecimiento según la lluvia y la demanda potencial de agua.",
+      "quote": "Cartografiar los periodos de crecimiento en función de la evapotranspiración potencial y la precipitación."
+    },
+    {
+      "text": "Estudiar cómo varían las temperaturas mínimas en el valle de Cajamarca para orientar la distribución de los cultivos.",
+      "quote": "Se recomienda el relevamiento topoclimático del valle de Cajamarca que estaría destinado a la distribución de los cultivos en función de su sensibilidad al frío y el riesgo de determinados niveles de temperatura mínima, Este estudio contribu - irá, además al mejoramiento de condiciones térmicas adversas me diante el drenaje del aire frío,"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

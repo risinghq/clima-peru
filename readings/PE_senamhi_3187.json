@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "1963/64–1978/79",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El mayor faltante de lluvia se concentró en el oeste de Moquegua, Arequipa y Piura; Puno tuvo el menor.",
@@ -65,9 +66,26 @@
       ],
       "place": null,
       "period": "1963/64–1978/79",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis cubrió parcialmente el territorio nacional y usó solo datos de lluvia. Sus registros abarcan 16 años, por lo que no describen necesariamente todas las sequías del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de lluvia de estaciones de la costa y la sierra del Perú durante 16 años, entre 1963/64 y 1978/79.",
+    "quote": "El período de registro considerado se limitó a 16 años comprendidos entre 63/64 al 78/79."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las sequías en el Perú con datos de otras variables del agua y del clima.",
+      "quote": "Se recomienda hacer estudios de caracterización de sequías con información variables hidrometeorológicas adicionales."
+    },
+    {
+      "text": "Investigar las sequías con mayor detalle en las cuencas del Perú.",
+      "quote": "Para mayores detalles de caracterización de sequías, se debe hacer estudios a nivel de cuencas hidrográficas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

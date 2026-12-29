@@ -50,7 +50,8 @@
       ],
       "place": "provincia de Ica",
       "period": "2001–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La humedad del aire en Ica mostró una tendencia al alza entre 2001 y 2015.",
@@ -70,7 +71,8 @@
       ],
       "place": "provincia de Ica",
       "period": "2001–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ica, las horas de sol tendieron a disminuir entre 2001 y 2015.",
@@ -90,7 +92,8 @@
       ],
       "place": "provincia de Ica",
       "period": "2001–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ica, no se encontró una relación significativa entre el clima y la producción agrícola de 2001 a 2015.",
@@ -110,9 +113,27 @@
       ],
       "place": "provincia de Ica",
       "period": "2001–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio cubre solo la provincia de Ica y el periodo 2001–2015. Sus comparaciones no permiten atribuir causalidad a cada factor climático ni generalizar los resultados a otros cultivos o regiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Evitar la venta de tierras productivas y facilitar la labor de los agricultores en Ica.",
+      "quote": "Que las instituciones públicas y privadas consideren estos aportes, dando facilidades a los agricultores, evitando la venta de estas tierras productivas, que lamentablemente está ocurriendo en otras zonas del sur medio."
+    },
+    {
+      "text": "Dar recursos y equipos al servicio meteorológico nacional para ampliar sus estaciones de medición.",
+      "quote": "El Estado peruano debe dar mayores recursos de equipamiento y financieros al SENAMHI a fin de que pueda ampliar la cobertura de sus estaciones meteorológicas e hidrológicas con el objetivo de producir información estadística más detallada y oportuna."
+    },
+    {
+      "text": "Priorizar investigaciones sobre los efectos del clima en la producción agrícola de cada región y zona.",
+      "quote": "Para facilitar las acciones de los gobiernos regionales y locales orientadas a la ZEE y al cumplimiento de los Objetivos del Desarrollo Sostenible, se requiere identificar los efectos reales del clima sobre la producción agrícola; por lo cual, se recomienda a las Universidades y a los centros de investigación agrícola y meteorológica privilegiar las investigaciones sobre los efectos de clima de cada región y zona."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

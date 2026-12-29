@@ -56,7 +56,8 @@
       ],
       "place": "Perú",
       "period": "2000–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, la vulnerabilidad de los hogares agrícolas aumentó de forma marcada entre 2000 y 2018.",
@@ -79,7 +80,8 @@
       ],
       "place": "departamento de Puno",
       "period": "2000–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, la vulnerabilidad de los hogares agrícolas aumentó entre 2000 y 2018, aunque fluctuó durante ese periodo.",
@@ -103,9 +105,30 @@
       ],
       "place": "departamento de Piura",
       "period": "2000–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir los cambios únicamente a El Niño, porque usa comparaciones de encuestas y no un experimento. Sus resultados tampoco representan a todos los hogares rurales, pues solo incluye hogares agrícolas afectados por eventos extremos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon una medida de vulnerabilidad de hogares agrícolas en las regiones del Perú con datos de la Encuesta Nacional de Hogares de 2000 a 2018.",
+    "quote": "The research employs a Socio-Climatic Vulnerability Index (SCVI) constructed from microdata of the National Household Survey (ENAHO) covering the period 2000–2018."
+  },
+  "recommendations": [
+    {
+      "text": "Adaptar las políticas frente al cambio climático a las condiciones de cada territorio del Perú.",
+      "quote": "These findings highlight the need for territorially differentiated climate adaptation policies that strengthen human capital, diversify rural livelihoods, and improve institutional support to enhance long-term resilience in vulnerable rural communities."
+    },
+    {
+      "text": "Diversificar los medios de vida y mejorar el apoyo institucional en las comunidades rurales vulnerables del Perú.",
+      "quote": "These findings highlight the need for territorially differentiated climate adaptation policies that strengthen human capital, diversify rural livelihoods, and improve institutional support to enhance long-term resilience in vulnerable rural communities."
+    },
+    {
+      "text": "Facilitar a los hogares agrícolas del Perú el acceso a mecanismos formales de protección social y financiera.",
+      "quote": "Comprehensive strategies are particularly necessary in the agricultural household, combining investments in human capital, productive diversification, institutional strengthening, and facilitated access to formal social and financial protection mechanisms."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

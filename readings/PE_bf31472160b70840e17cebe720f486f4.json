@@ -41,7 +41,8 @@
       ],
       "place": "ciudad de Lima",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima, reducir el impacto de una vivienda multifamiliar exige revisar su estructura, acabados, volumen y estacionamientos.",
@@ -61,9 +62,32 @@
       ],
       "place": "ciudad de Lima",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis solo cubre materiales y construcción, no el uso, mantenimiento ni demolición de los edificios. Compara casos existentes, por lo que no permite estimar el impacto de todas las viviendas de Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el impacto ambiental de edificios existentes en Lima, según tres tipos de densidad urbana, hasta la fabricación de sus materiales.",
+    "quote": "La metodología empleada consiste en el ACV simplificado de las edificaciones, hasta la fase “cradle to gate“, que evidencia los niveles de impacto en energía incorporada y en emisiones de CO2."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar la cantidad y la ubicación de los estacionamientos previstos en las viviendas multifamiliares de Lima.",
+      "quote": "Ya que el espacio destinado a los automóviles tiene un mayor impacto que el de las personas, debe revaluarse la necesidad del número de estacionamientos proyectados y la estrategia para ubicarlos."
+    },
+    {
+      "text": "Modificar la estructura, los acabados y el volumen de las viviendas multifamiliares de Lima para reducir su impacto.",
+      "quote": "Se concluye que, para reducir el impacto, debe intervenirse en el sistema estructural y de acabados, así como en el volumen de la vivienda y estacionamientos."
+    },
+    {
+      "text": "Limitar el uso de materiales y evaluar su impacto al diseñar edificios en Lima.",
+      "quote": "Es necesario redefinir la habitabilidad desde el enfoque de la lucha contra el cambio climático, limitar el uso de los recursos materiales, y emplear el ACV como herramienta en el proceso de diseño para prever estrategias que se adapten a la demanda, resultando en edificaciones con menos impacto."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,7 +58,8 @@
       ],
       "place": "Observatorio de Huancayo",
       "period": "junio–diciembre de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el observatorio de Huancayo se registró más carbono negro en la temporada seca que en la lluviosa.",
@@ -78,7 +79,8 @@
       ],
       "place": "Observatorio de Huancayo",
       "period": "junio–diciembre de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el observatorio de Huancayo, las mayores concentraciones de carbono negro se asociaron principalmente a vientos del este.",
@@ -98,9 +100,17 @@
       ],
       "place": "Observatorio de Huancayo",
       "period": "junio–diciembre de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones abarcaron solo parte de 2015 y faltaron varios días por problemas de energía. En agosto se midió únicamente durante tres días, por lo que los autores consideran que el promedio de ese mes podría no ser representativo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono negro en el aire del observatorio de Huancayo entre junio y diciembre de 2015.",
+    "quote": "Este estudio muestra por primera vez los resultados de las mediciones de CN en los aerosoles atmosfericos colectados en el Observatorio de Huancayo (OHY) desde junio a diciembre del 2015."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

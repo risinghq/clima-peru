@@ -56,7 +56,8 @@
       ],
       "place": "Andes peruanos y bolivianos",
       "period": "hacia 2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, las áreas protegidas podrían perder parte del espacio con clima adecuado para el gato andino hacia 2080.",
@@ -76,9 +77,26 @@
       ],
       "place": "áreas protegidas del Perú",
       "period": "hacia 2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones describen condiciones climáticas adecuadas, no garantizan que el gato andino pueda llegar a esos lugares. El estudio no incluyó a la vizcacha peruana por falta de datos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los espacios adecuados para el gato andino y la vizcacha usando registros de presencia y datos climáticos de cuatro países andinos.",
+    "quote": "Using a robust set of presence records and corrected climate surfaces, we applied the Maxent algorithm to model habitat suitability for this carnivore and for its preferred prey, the mountain viscacha Lagidium viscacia."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener y mejorar la protección de las áreas de Perú y Bolivia que seguirían siendo adecuadas para el gato andino.",
+      "quote": "In Peru and Bolivia the impacts of climate change will render many protected areas ineffective, and there is a need for continued and improved protection of areas that are expected to remain suitable for the Andean cat in the future."
+    },
+    {
+      "text": "Reforzar la protección y la conexión entre áreas protegidas, también en la frontera entre Bolivia y Perú.",
+      "quote": "Options to enhance the protection of the Andean cat in the face of climate change include focusing on existing protected areas that are predicted to remain suitable in the future, and reinforcing habitat protection and connectivity between protected areas, including across international boundaries at the triple frontier of Argentina, Bolivia and Chile, and the frontier between Bolivia and Peru."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

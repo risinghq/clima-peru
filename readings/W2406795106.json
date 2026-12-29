@@ -44,9 +44,22 @@
       ],
       "place": "cuenca Pastaza-Marañón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los experimentos se realizaron en laboratorio y todavía no se conoce qué microorganismos consumen el gas ni qué producto generan. Falta investigar si el proceso también ocurre en otros humedales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Incubaron suelos de distintos lugares de la cuenca Pastaza-Marañón, con y sin microorganismos vivos y en ausencia de oxígeno.",
+    "quote": "We performed anoxic incubation experiments in batch cultures with soils from different sites in the Pastaza-Maranon foreland basin, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si el proceso observado en las turberas también ocurre en otros humedales.",
+      "quote": "The question if this pathway is unique to these peatlands or more widespread among wetlands requires further investigation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

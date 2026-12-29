@@ -44,7 +44,10 @@
       ],
       "place": "banco de germoplasma del INIA",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En un banco de germoplasma de Amazonas, las emisiones del cacao superaron ampliamente el carbono capturado en su biomasa.",
@@ -67,9 +70,36 @@
       ],
       "place": "banco de germoplasma del INIA",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio corresponde al banco de germoplasma del INIA y no permite afirmar que los resultados representen a toda la producción de cacao de Amazonas o del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron el carbono en la biomasa y los subproductos de la producción y el procesamiento de cacao en un banco de germoplasma de Amazonas, Perú.",
+    "quote": "En esta investigación se evaluó la huella de carbono en la biomasa aérea, biomasa terrestre, y los subproductos que deriva de la producción y procesamiento de cacao (Theobroma cacao L.) en el banco de germoplasma del INIA, Amazonas, Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Optimizar la fertilización del cacao en el banco de germoplasma de Amazonas.",
+      "quote": "Para mitigar estas emisiones, se proponen estrategias como la optimización de la fertilización, la mejora en el manejo de residuos de poda mediante su incorporación o compostaje, la implementación de sistemas eficientes en riego, y la reducción del consumo energético en el conchado."
+    },
+    {
+      "text": "Incorporar o convertir en abono los residuos de poda del cacao en el banco de germoplasma de Amazonas.",
+      "quote": "Para mitigar estas emisiones, se proponen estrategias como la optimización de la fertilización, la mejora en el manejo de residuos de poda mediante su incorporación o compostaje, la implementación de sistemas eficientes en riego, y la reducción del consumo energético en el conchado."
+    },
+    {
+      "text": "Implementar sistemas de riego eficientes para el cacao en el banco de germoplasma de Amazonas.",
+      "quote": "Para mitigar estas emisiones, se proponen estrategias como la optimización de la fertilización, la mejora en el manejo de residuos de poda mediante su incorporación o compostaje, la implementación de sistemas eficientes en riego, y la reducción del consumo energético en el conchado."
+    },
+    {
+      "text": "Reducir el consumo de energía al mezclar el cacao en el banco de germoplasma de Amazonas.",
+      "quote": "Para mitigar estas emisiones, se proponen estrategias como la optimización de la fertilización, la mejora en el manejo de residuos de poda mediante su incorporación o compostaje, la implementación de sistemas eficientes en riego, y la reducción del consumo energético en el conchado."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

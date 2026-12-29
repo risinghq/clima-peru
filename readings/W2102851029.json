@@ -85,7 +85,8 @@
       ],
       "place": "Madre de Dios",
       "period": "2007–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Tras la minería de oro, la señal de recuperación del bosque avanzó más lento que en zonas de pastoreo en Madre de Dios.",
@@ -105,9 +106,22 @@
       ],
       "place": "Madre de Dios",
       "period": "2007–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El método no detectó todos los daños: dejó fuera 37 % de las áreas agrícolas y pastoriles conocidas y detectó pocos claros pequeños de tala selectiva. Sus autores señalan que necesita calibración local y datos de campo para reducir errores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de radar tomadas cada año en Madre de Dios entre 2007 y 2010 para detectar cambios en los bosques.",
+    "quote": "Our research demonstrates a method to detect for-est cover change dynamics, including degradation, deforestation and succession, using annual radar ima-ges from 2007 to 2010."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar métodos que integren imágenes de radar para vigilar con frecuencia los daños en los bosques.",
+      "quote": "We hence urge the development of methods that integrate radar in such studies to aid frequent disturbance monitoring."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

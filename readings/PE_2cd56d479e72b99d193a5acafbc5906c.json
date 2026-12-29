@@ -49,9 +49,22 @@
       ],
       "place": "territorio peruano",
       "period": "2012–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El propio autor advierte que la clasificación no es definitiva porque se hizo con pocas estaciones meteorológicas. También señala que el método no considera el efecto del viento sobre la vegetación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron observaciones del clima en 41 estaciones meteorológicas del Perú durante cuatro años para clasificar las regiones climáticas.",
+    "quote": "Con un considerable esfuerzo observacional y con apoyo especializado de los programas académicos de Agronomía e Ingeniería Agrícola de la Universidad Nacional Pedro Ruiz Gallo de Lambayeque, se ha conseguido efectuar un total de 4320 observaciones, correspondientes a un promedio de tres observaciones por día, durante cuatro años y en 41 estaciones meteorológicas, del Perú, más de 46 fuentes sinópticas."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las masas de aire en el Perú para mejorar la clasificación de sus climas.",
+      "quote": "Para una mejor explicación de les fenómenos climatológicos en el Perú, se requiere estudios de, masas de aire, que corresponde a la Climatología Dinámica, que complementada con los estudios de Climatología Física y de la Bioclimatología nos darían 95 mejores resultados en la clasificación climática del Perú, que tiendan a un mejor uso y necesidades a nuestro desarrollo nacional."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

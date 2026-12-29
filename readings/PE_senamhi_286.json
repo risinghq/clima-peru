@@ -113,7 +113,8 @@
       ],
       "place": "Andes tropicales",
       "period": "últimas tres décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, los glaciares perdieron 27 % de su superficie entre los años sesenta y los dos mil.",
@@ -136,7 +137,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "décadas de 1960 a 2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes tropicales, incluidos los del Perú, muchos glaciares más bajos podrían desaparecer en una o dos décadas.",
@@ -157,9 +159,26 @@
       ],
       "place": "Andes tropicales",
       "period": "una o dos décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La revisión no calcula con detalle cómo cambiará el agua disponible ni los riesgos en cada cuenca. Sus proyecciones futuras son preliminares y no incorporan todos los factores meteorológicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron registros de cambios de los glaciares en los Andes tropicales durante los últimos 50 años y observaciones de campo de dos décadas.",
+    "quote": "This review of glacier changes over the last 50 yr and two decades of constant field observations of some representa-tive glaciers in the tropical Andes enabled us to highlight the following conclusions:"
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afectan el retroceso de los glaciares y el calentamiento a los peligros naturales en los Andes.",
+      "quote": "(4) Finally, the effects of glacier retreat and warm-ing on natural hazards need to be better understood in the Andes to be able to effectively reduce associated risks."
+    },
+    {
+      "text": "Ampliar el análisis de cómo la lluvia, la humedad y la radiación afectan la pérdida y acumulación de hielo en el glaciar Zongo.",
+      "quote": "However, these results are preliminary, and they need to be supplemented and expanded by the analysis of the sensitivity of mass balance and ELA to other meteorologi-cal parameters (precipitation, humidity, radiation) at longer timescales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

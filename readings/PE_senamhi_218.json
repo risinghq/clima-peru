@@ -51,7 +51,8 @@
       ],
       "place": "Huamaní, cuenca del río Ica",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, Ica podría calentarse hasta 1,4 grados hacia 2030, tanto de día como de noche.",
@@ -76,7 +77,8 @@
       ],
       "place": "región Ica",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, las lluvias de verano en el sur de Ica podrían bajar hasta 8% hacia 2030, dentro de la variación habitual.",
@@ -99,9 +101,26 @@
       ],
       "place": "sur de la región Ica",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son una aproximación y muestran señales de cambio, no valores exactos para cada localidad. La lluvia se evaluó con pocos puntos de observación y los propios autores piden análisis regionales más detallados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con cuatro modelos las lluvias y temperaturas previstas para Ica en 2016-2045 con las de 1971-2000, bajo emisiones altas.",
+    "quote": "Para el presente estudio se utilizaron 4 modelos climáticos globales del CMIP5 (Coupled Model Intercomparison Project Phase 5, Taylor et al, 2012), en dos experimentos: HISTORICAL, para el periodo histórico (1971 – 2000) y escenario RCP 8.5, para el periodo futuro (2016 – 2045), ver Tabla N°08."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar técnicas para obtener proyecciones del clima de Ica con mayor detalle local.",
+      "quote": "Debiéndose complementar el presente estudio en el plazo más próximo con técnicas de regionalización dinámicas y estadísticas que permitan ver la señal de cambio a nivel local."
+    },
+    {
+      "text": "Analizar las lluvias en más puntos de observación de Ica para evaluar mejor la región.",
+      "quote": "En el presente estudio solo se ha evaluado la estación San Camilo (Tabla N° 01), pero conociendo la alta variabilidad de la precipitación se hace necesario realizar un análisis Evaluación de los modelos CMIP5 del IPCC en el Perú: Proyecciones al año 2030 en la Región Ica “Servicio Nacional de Meteorología e Hidrología del Perú – SENAMHI – Ministerio del Ambiente - MINAM Proyecto PET 1194: Fortalecimiento de Capacidades Regionales en la Gestión del cambio climático” 14 en otros puntos de observación para tener una evaluación más detallada sobre la región."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

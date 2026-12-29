@@ -55,7 +55,8 @@
       ],
       "place": "área metropolitana de Lima-Callao",
       "period": "2012–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima-Callao, los vehículos a gasolina son la principal fuente de gases que pueden formar ozono.",
@@ -75,9 +76,22 @@
       ],
       "place": "área metropolitana de Lima-Callao",
       "period": "2015–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las mediciones de gases orgánicos y benceno fueron campañas exploratorias, no un monitoreo continuo de toda Lima. El riesgo de cáncer fue calculado para un escenario residencial y no demuestra casos reales en la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron en Lima y Callao los gases medidos en tres estaciones y los datos de globos meteorológicos de 1992 a 2014 y de 2009.",
+    "quote": "The vertical stability and diurnal evolution of the mixing layer were analyzed from radiosondes launched daily during 1992–2014 and from two intensive campaigns in 2009."
+  },
+  "recommendations": [
+    {
+      "text": "Reducir de manera equilibrada los óxidos de nitrógeno y los gases orgánicos volátiles en Lima y Callao.",
+      "quote": "Maintaining compliance with ozone standards over time, in a continuously growing city, will require effec-tive measures for the balanced reduction of both NOx and VOC concentrations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

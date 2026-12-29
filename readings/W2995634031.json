@@ -43,7 +43,8 @@
       ],
       "place": "Iquitos y Tarapoto",
       "period": "1952–1991",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En tres ciudades de la Amazonía peruana, las temperaturas extremas tendieron a subir en varios meses del año.",
@@ -64,9 +65,17 @@
       ],
       "place": "Iquitos, Yurimaguas y Tarapoto",
       "period": "1952–1991",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados proceden de tres estaciones y no necesariamente describen toda la Amazonía peruana. Los registros analizados terminan en 1991 y no permiten afirmar cómo cambiaron las temperaturas después.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos diarios de estaciones meteorológicas de Iquitos, Yurimaguas y Tarapoto, recogidos entre 1952 y 1991.",
+    "quote": "Daily information of three meteorological stations were used for this study."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

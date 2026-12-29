@@ -54,7 +54,8 @@
       ],
       "place": "Andes centrales del Perú, Bolivia y norte de Chile",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes centrales del Perú y países vecinos, el frío por sí solo no explicaría el antiguo descenso de la nieve en la cordillera occidental.",
@@ -72,9 +73,17 @@
       ],
       "place": "cordillera occidental de los Andes centrales",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La fecha exacta de la última gran glaciación regional es incierta porque faltan fechas que establezcan su límite más antiguo. Los cálculos abarcan los Andes centrales de varios países y no dan resultados separados para el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo respondería la altura de la nieve a cambios de temperatura y precipitación en los Andes centrales.",
+    "quote": "Snowline modeling demonstrates that snowlines in the eastern and western cordilleras of the central Andes respond differently to temperature and precipitation changes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

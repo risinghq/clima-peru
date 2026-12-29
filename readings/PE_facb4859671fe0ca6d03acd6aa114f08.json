@@ -42,7 +42,8 @@
       ],
       "place": "isla de los Uros, lago Titicaca",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la isla de los Uros, la comunidad quiere adaptarse al cambio climático, pero le faltan recursos y las instituciones tienen limitaciones técnicas y de presupuesto.",
@@ -62,9 +63,28 @@
       ],
       "place": "isla de los Uros, lago Titicaca",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge percepciones mediante encuestas, por lo que no permite medir cuánto bajó el lago ni cuánto disminuyó el turismo. Tampoco demuestra que el cambio climático sea la causa directa de esos cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a pobladores de la isla de los Uros y a instituciones vinculadas al turismo sobre riesgos, impactos y formas de adaptación.",
+    "quote": "A través de la aplicación de encuestas a instituciones vinculadas al turismo y a los propios pobladores de la isla, se identificaron los impactos ambientales más frecuentes, las percepciones sobre los riesgos climáticos y las estrategias de adaptación implementadas o necesarias."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar la gestión del clima en la isla de los Uros con participación de la comunidad y fortalecimiento de sus capacidades.",
+      "quote": "Se concluye que es imprescindible una gobernanza climática articulada, con participación activa de la comunidad, enfoque territorial y fortalecimiento de capacidades locales para garantizar la sostenibilidad turística de la isla."
+    },
+    {
+      "text": "Desarrollar normas para planificar el territorio considerando el clima, la fragilidad de los lagos y el conocimiento local.",
+      "quote": "Los hallazgos también resaltan la necesidad de desarrollar marcos normativos que promuevan una planificación territorial climáticamente inteligente, que considere la fragilidad de los ecosistemas lacustres y la importancia del conocimiento local."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

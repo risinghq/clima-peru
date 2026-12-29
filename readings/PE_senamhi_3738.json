@@ -39,7 +39,8 @@
       ],
       "place": "Tamshiyacu e Iquitos",
       "period": "7 de agosto de 2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El río Marañón llegó a alerta roja en Nauta durante la vaciante de Loreto.",
@@ -59,9 +60,22 @@
       ],
       "place": "Nauta",
       "period": "7 de agosto de 2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe una situación puntual y no permite afirmar cuánto durarán las alertas. Sus pronósticos trimestrales no estiman valores extremos diarios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de niveles de ríos de Loreto obtenidos del banco de información hidrológica.",
+    "quote": "Para el análisis del hidrograma se ha utilizado datos el banco de información hidrológica del Servicio Nacional de Meteorología e Hidrología del Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Consultar la página del Servicio Nacional de Meteorología e Hidrología del Perú para conocer las actualizaciones sobre los ríos y el clima.",
+      "quote": "Se recomienda visitar la página web del Servicio Nacional de Meteorología e Hidrología del Perú, para mantenerse informado sobre las próximas actualizaciones de los monitoreos hidrológicos, avisos y perspectivas climáticas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

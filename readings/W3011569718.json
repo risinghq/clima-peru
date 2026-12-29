@@ -55,7 +55,8 @@
       ],
       "place": "departamento de Tacna",
       "period": "2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tacna, tres plantas amenazadas podrían mantener o ampliar sus zonas de clima favorable hacia 2070.",
@@ -75,9 +76,26 @@
       ],
       "place": "zonas costeras, desérticas y de lomas de Tacna",
       "period": "2050–2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no incluyó el cambio de uso del suelo ni la infraestructura humana. Los autores advierten que puede haber más error en las zonas de mayor altitud por la variación climática en distancias cortas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las zonas favorables para cinco plantas en Tacna con datos de clima, radiación, altitud y presencia, y las proyectaron a 2050 y 2070.",
+    "quote": "Por ello, utilizando 19 variables bioclimáticas, cinco de radiación solar, altitud, software especializado (MaxEnt) y coordenadas geográficas de presencia de cinco especies de flora categorizada verificadas en campo se modelaron sus nichos ecológicos actuales y proyectados a los cuatro escenarios futuros de emisiones (2050 y 2070)."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar programas de forestación y reforestación en Tacna basados en investigaciones y adaptados a las condiciones sociales y económicas.",
+      "quote": "Siendo el nicho ecológico de B. coriacea el más variable en el tiempo, es ne-cesario desarrollar programas de forestación y re-forestación basadas en investigaciones científicas similares y aplicadas socioeconómicamente bajo la estrategia de adaptación basada en ecosistemas propuesta por la UICN mundialmente."
+    },
+    {
+      "text": "Investigar las actividades humanas en las lomas costeras y zonas desérticas de Tacna para precisar dónde se distribuyen las plantas evaluadas.",
+      "quote": "Asimis-mo, para las especies evaluadas que habitan lo-mas costeras y desérticas, cuyo desarrollo futuro no se ve influenciada por las RCP, será necesario complementar este estudio con información de las actividades antropogénica que se desarrollan y que aproximarían aún más la distribución actual Modelamiento de nichos ecológicos de flora amenazada para escenarios de cambio climático en el departamento de Tacna – Perú Navarro-Guzmán, M.A., Jove-Chipana, C.A. y Apaza, J.M."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

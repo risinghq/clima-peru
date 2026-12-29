@@ -66,9 +66,30 @@
       ],
       "place": "quebrada La Gloria, Uchumayo",
       "period": "26 de enero de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La lluvia no se midió con una estación en el lugar, sino que fue estimada con imágenes satelitales. El informe identifica el riesgo de nuevos huaycos, pero no calcula cuándo ocurrirían ni con qué frecuencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales y cálculos matemáticos, y visitaron la quebrada La Gloria, en Uchumayo.",
+    "quote": "El presente Informe Técnico, fue elaborado con información recopilada de imágenes satelitales y modelos matemáticos, complementándose con la visita a campo de los representantes de las siguientes entidades: Dirección Zonal 06 SENAMHI — PERU: Instituto Geológico Minero Metalúrgico — INGEMMET; Autoridad Nacional del Agua — ALA CHILI: Oficina Regional de Defensa Nacional y Defensa Civil."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar o rediseñar el tramo afectado de la carretera interoceánica para alejarlo de la quebrada La Gloria y construir obras para conducir el agua.",
+      "quote": "Es necesario que la entidad competente, reduzca el riesgo existente mediante la revisión ylo rediseño del trazo del tramo de la carretera interoceánica afectado por el ingreso del huayco el día 26 de enero del presente año, alejándolo del cauce de la quebrada; así como es necesario la construcción de cunetas, alcantarillas, pontones y puentes u otras obras y medidas necesarias."
+    },
+    {
+      "text": "Inspeccionar antes de las lluvias los cauces de las quebradas y sus afluentes para retirar la arena acumulada.",
+      "quote": "Antes de la época de lluvias, realizar inspecciones periódicas del cauce de las quebradas y afluentes con el fin de limpiarlos de la acumulación de arena que podría generar represamientos naturales con desbordes violentos."
+    },
+    {
+      "text": "Mantener atento al concesionario de la carretera a los avisos y alertas durante la época de lluvias.",
+      "quote": "Durante la época de lluvias el concesionario debe mantenerse atento a los avisos y las Ta alertas enviadas por las instituciones competentes y autoridades para tomar medidas de /* prevención y reducir riesgos asociados a lluvias y peligros conexos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -40,7 +40,10 @@
       ],
       "place": "sierra central",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "La mayoría de migrantes entrevistados que salieron de dos pueblos de la sierra afrontó carencias en las ciudades.",
@@ -61,9 +64,17 @@
       ],
       "place": "Lima y Huancayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa cuántas personas fueron entrevistadas. Los resultados corresponden a dos pueblos y a los migrantes entrevistados, por lo que no permiten generalizar a toda la sierra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Siguieron a migrantes desde dos pueblos de la sierra central hasta Huancayo y Lima, y recogieron sus experiencias en entrevistas.",
+    "quote": "The villages V1 and V2 were the starting points to trace migrants in the Regional and national capitals Huancayo and Lima."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

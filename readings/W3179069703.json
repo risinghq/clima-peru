@@ -77,7 +77,8 @@
       ],
       "place": "cordilleras Ampato, Vilcanota y La Viuda",
       "period": "1970–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ampato hay más glaciares de roca activos que inactivos; en Vilcanota y La Viuda ocurre lo contrario.",
@@ -98,7 +99,8 @@
       ],
       "place": "cordilleras Ampato, Vilcanota y La Viuda",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ampato, los glaciares de roca llegan a menor altura y están en un ambiente más frío que en Vilcanota y La Viuda.",
@@ -119,9 +121,17 @@
       ],
       "place": "cordillera Ampato",
       "period": "1970–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe la distribución y las condiciones climáticas de los glaciares de roca, pero no demuestra que un factor climático específico los haya causado. Los datos climáticos corresponden a 1970–2000 y no permiten afirmar cómo cambiarán en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Identificaron glaciares de roca con imágenes detalladas y datos del relieve en las tres cordilleras, y usaron datos de temperatura y lluvia de 1970 a 2000.",
+    "quote": "For this study, we used high-resolution images from Google Earth-Pro, SASPlanet and a DEM ALOS PALSAR (12.5 m) to identify and digitize the RG based on their geomorphological attributes, and we derived the potential incoming solar radiation (PISR), based on the DEM ."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

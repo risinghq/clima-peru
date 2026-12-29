@@ -60,7 +60,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Desde 2009, el Perú solo podría cumplir las mezclas de biodiésel si importa el aceite principal.",
@@ -75,9 +78,24 @@
       ],
       "place": null,
       "period": "hacia 2009",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo no calcula cuánto reduciría las emisiones el biodiésel ni demuestra sus efectos ambientales. Tampoco prueba que las estrategias recomendadas sean económicamente exitosas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la industria del biodiésel en el Perú, sus materias primas, su entorno y la norma sobre su consumo.",
+    "quote": "El análisis de la industria del biodiesel describe las características técnicas del diesel y del biodiesel, y los insumos y las materias primas que se pueden utilizar en el proceso productivo."
+  },
+  "recommendations": [
+    {
+      "text": "Integrar las etapas de producción del biodiésel en el Perú para manejar los costos de la materia prima.",
+      "quote": "Adicionalmente, se concluye que la industria del biodiesel es un negocio fundamentalmente de origen agrícola, por lo que se recomienda utilizar estrategias de integración vertical a fin de manejar los costos de la materia prima y ser menos vulnerable a las fluctuaciones de los precios internacionales del aceite vegetal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

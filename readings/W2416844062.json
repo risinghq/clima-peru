@@ -49,9 +49,24 @@
       ],
       "place": "bosques del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Es un ejercicio teórico: no usó datos nuevos de inventarios de campo y trató como referencia un mapa de carbono elaborado con sensores y parcelas previas. Solo evaluó dos métodos de muestreo y mapas con resolución de una hectárea.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos formas de muestreo simulado con un mapa de carbono de los bosques del Perú, con detalle de una hectárea.",
+    "quote": "Here, using Perú as an example country, we examine both systematic and stratified random field-based sampling designs with a LiDAR-estimated national carbon map spanning all 76 million ha of intact and recovering forest land (Fig. 1a) as a model of the country’s true carbon stocks (see ‘‘Methods’’ section for more detail)."
+  },
+  "recommendations": [
+    {
+      "text": "Usar sensores aéreos y espaciales para mejorar los mapas de carbono de los bosques de los países tropicales.",
+      "quote": "Instead tropical countries should look toward airborne and spaceborne sensors to fulfill the need for improved wall-to-wall aboveground carbon maps at hectare scales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

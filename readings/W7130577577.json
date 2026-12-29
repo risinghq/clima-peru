@@ -61,7 +61,10 @@
       ],
       "place": "bosques pantanosos de turba del Perú",
       "period": "hasta 80 años después de la perturbación",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las turberas peruanas, la degradación elevaría 121% las emisiones de dióxido de carbono durante la primera década.",
@@ -81,7 +84,10 @@
       ],
       "place": "turberas no drenadas del Perú",
       "period": "primera y segunda década después de la perturbación",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las turberas peruanas, la degradación elevaría 323% las emisiones de óxido nitroso y el aumento duraría cuatro décadas.",
@@ -101,9 +107,24 @@
       ],
       "place": "turberas no drenadas del Perú",
       "period": "hasta cuatro décadas después de la perturbación",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio presenta simulaciones, no mediciones directas en cada turbera peruana. No permite saber si estos tiempos y aumentos ocurrirán igual en todos los lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon la tala selectiva y el corte de palmeras en bosques pantanosos de turba del Perú y otras perturbaciones en Indonesia.",
+    "quote": "We simulated partial clearing for agroforestry and burning in Indonesia, and in Peru selective timber harvesting and Mauritia flexuosa palm cutting for fruit harvest."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir en los inventarios nacionales los aumentos de emisiones de las turberas tras las perturbaciones humanas.",
+      "quote": "Our results suggest elevation of peat GHG emissions in these forests up to four decades after anthropogenic disturbances that need accounting in national GHG inventories."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

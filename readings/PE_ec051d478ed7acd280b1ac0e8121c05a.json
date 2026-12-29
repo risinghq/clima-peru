@@ -42,7 +42,8 @@
       ],
       "place": "microcuencas Mishquiyacu, Rumiyacu y Almendra",
       "period": "últimas tres décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las microcuencas del Alto Mayo, los agricultores relacionan los años lluviosos con menos cosecha y más plagas.",
@@ -63,9 +64,30 @@
       ],
       "place": "microcuencas Mishquiyacu, Rumiyacu y Almendra",
       "period": "últimas tres décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La investigación no permite atribuir todos los cambios agrícolas al cambio climático: sus propios autores señalan contradicciones entre encuestas y registros. Además, concluyen que los datos científicos mostraron variabilidad climática, no necesariamente cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las respuestas de 56 agricultores de la cuenca alta del río Mayo con datos de lluvia y temperatura de las últimas tres décadas.",
+    "quote": "Para ello, se empleó datos de precipitación y temperatura de las últimas tres décadas esta información meteorológica se obtuvo de estaciones cercanas a las microcuencas, lo cual se contrastó con los datos obtenidos a partir de la percepción de los agricultores."
+  },
+  "recommendations": [
+    {
+      "text": "Restaurar las áreas de conservación y concientizar a los agricultores de la cuenca alta del río Mayo.",
+      "quote": "El estado debe tener iniciativa de restaurar estas áreas de conservación y al mismo tiempo concientizar de manera persistente a los agricultores, pensando siempre en las generaciones futuras de los afectados que en este caso son los agricultores y los pobladores de la ciudad de Moyobamba y distritos."
+    },
+    {
+      "text": "Capacitar a los pobladores de la cuenca alta del río Mayo en prácticas agrícolas respetuosas con el medio ambiente.",
+      "quote": "Las instituciones públicas y privadas que se encuentran involucradas en llevar a cabo la ejecución de proyectos ambientales en la cuenca alta del Rio Mayo, seguir con las estrategias de sensibilización como talleres o capacitaciones que ayuden a los pobladores sería beneficioso para la recuperación de la capacidad productiva de los suelos y la conservación de los bosques y los recursos hídricos aprender prácticas agrícolas que sean respetuosas con el medio ambiente."
+    },
+    {
+      "text": "Investigar cómo perciben los agricultores el cambio climático a nivel regional y local.",
+      "quote": "Se debe incentivar mayor investigación sobre la percepción del cambio climático de los agricultores a nivel regional y local, debido a que esos conocimientos adquiridos a través de los años, de generación en generación son fuente de información importante para la conservación de la agricultura mediante la preservación de costumbres y creencias."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -133,7 +133,8 @@
       ],
       "place": "Perú",
       "period": "2005–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En provincias del Perú con poca agua entubada, los periodos moderados o fuertes de El Niño coincidieron con más consultas por diarrea infantil.",
@@ -153,9 +154,17 @@
       ],
       "place": "Provincias con baja conexión de agua entubada",
       "period": "2005–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis relaciona datos de provincias y no permite probar que el calor o El Niño causen cada caso. Midió consultas en clínicas, no todos los episodios de diarrea, y no incluyó lluvias ni sequías directamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas y las consultas por diarrea infantil en 194 provincias del Perú entre 2005 y 2015.",
+    "quote": "We used generalized estimating equations to quantify the association between ambient temperature and childhood (< 5 years) weekly reported clinic visits for diarrhea from 2005 to 2015 in 194 of 195 Peruvian provinces."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

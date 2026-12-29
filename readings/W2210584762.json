@@ -41,7 +41,8 @@
       ],
       "place": "cuenca de Pisco",
       "period": "Eoceno tardío",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los sedimentos de Sechura apuntan a un mar más frío y corrientes más fuertes al final del Mioceno.",
@@ -62,9 +63,17 @@
       ],
       "place": "cuenca de Sechura",
       "period": "Mioceno tardío",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los cambios antiguos del mar se infieren a partir de sedimentos; no son mediciones directas de la temperatura ni de las corrientes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron sedimentos de las cuencas de Pisco Oriental y Sechura para estudiar cómo se formaron y cómo influyeron el clima y las corrientes marinas.",
+    "quote": "This work focuses on these (and similar older) sediments from two basins of western South America (East Pisco and Sechura Basins) and studies the effects of tectonism, climate, and oceanic circulation on their formation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,9 +43,22 @@
       ],
       "place": "Andes peruanos",
       "period": "julio de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no demuestra que la sequía haya causado por sí sola el aumento de incendios. Tampoco identifica qué departamentos concentraron las emergencias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de emergencias por incendios forestales en los Andes peruanos durante julio de 2020, 2005, 2010 y 2016.",
+    "quote": "En julio de 2020, el número de emergencias por incendios forestales registrado en los Andes peruanos aumentó 5 veces con respecto al mes de julio de los años de sequías extremas (2005, 2010 y 2016)."
+  },
+  "recommendations": [
+    {
+      "text": "Pedir a las autoridades regionales que exhorten a la población de alta montaña a evitar quemas que puedan provocar incendios.",
+      "quote": "Se insta a las autoridades regionales a exhortar a la población a evitar quemas que puedan ser detonantes para la ocurrencia de incendios forestales en regiones de alta montaña."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,7 +58,10 @@
       ],
       "place": "microcuenca del riachuelo Sullccapallcca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los pastizales altos de Ayacucho, las laderas más inclinadas se asociaron con menos carbono en el suelo.",
@@ -79,9 +82,28 @@
       ],
       "place": "microcuenca del riachuelo Sullccapallcca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo solo estudió una microcuenca y 16 pares de parcelas, por lo que sus resultados no representan a todos los Andes del Perú. Los autores señalan que aún deben investigarse los mecanismos de la pérdida de carbono y sus tendencias a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono en muestras de suelo de 16 pares de chacras y pastizales en la microcuenca de Sullccapallcca, Ayacucho.",
+    "quote": "In this study, we have analyzed the variation of SOC stocks to a depth of 20 cm in 16 paired cropland and grassland sites located in the Sullccapallcca stream micro-watershed (elevation > 3600 m.a.s.l., Ayacucho, Peru)."
+  },
+  "recommendations": [
+    {
+      "text": "Proponer formas de manejo que mantengan o aumenten el carbono del suelo en la región.",
+      "quote": "In this sense, it is essential to propose management strategies to maintain or increase SOC reserves and, thus, the sustainability of the agricultural and livestock production in the region."
+    },
+    {
+      "text": "Investigar qué procesos explican la pérdida de carbono y cómo cambia a más largo plazo en la región.",
+      "quote": "To this end, it will be necessary to carry out specific work to clarify the mechanisms responsible for the observed patterns and the longer-term trends."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

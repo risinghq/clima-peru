@@ -81,7 +81,10 @@
       ],
       "place": "sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En seis iniciativas peruanas de pago por cuidar la naturaleza, el arranque y la vigilancia consumen más del 40 % del gasto promedio.",
@@ -100,9 +103,28 @@
       ],
       "place": "seis iniciativas peruanas de pagos por servicios ambientales",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no identifica los departamentos de las iniciativas ni permite afirmar que el resultado de 15 % se aplique a todos los proyectos del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron cómo el cambio climático podría afectar las reservas de carbono de bosques intactos y un proyecto en el sur del Perú.",
+    "quote": "Second, we discuss the importance of understanding how the impact of climate change on the carbon stocks of intact forests may affect the emissions reductions achieved by any given project: we show that this may reduce the effectiveness of one carbon‐based PES project in southern Peru by 15%."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los efectos de los proyectos sobre la pérdida de bosques en las zonas cercanas.",
+      "quote": "We also discuss the need to assess project impacts on deforestation in the surrounding region and explore how different project designs influence the balance between the conservation of carbon and biodiversity."
+    },
+    {
+      "text": "Medir los procesos que hacen variar las reservas de carbono durante la pérdida y recuperación de los bosques.",
+      "quote": "First, we highlight the need to quantify the full range of processes that determine temporal variation in carbon stocks at a landscape‐scale due to cycles of forest disturbance and recovery."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

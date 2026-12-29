@@ -65,7 +65,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1960–2002",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el valle del Mantaro, las heladas ponen en riesgo moderado o alto a los cultivos, aunque su probabilidad es baja o media.",
@@ -86,9 +87,17 @@
       ],
       "place": "valle del Mantaro",
       "period": "1960–2002",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis no encontró una tendencia regional clara en la intensidad de las heladas. Además, los cambios de instrumentos o de ubicación de estaciones no pudieron corregirse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron temperaturas mínimas de 1960 a 2002 y datos del terreno para elaborar mapas del riesgo de heladas en la cuenca del Mantaro.",
+    "quote": "Maps of frost risk were determined for the entire river basin, by means of mathematical algorithms and GIS (Geographic Information Systems) tools, using minimum temperature – 1960 to 2002 period, geomorphology, slope, land-use, types of soils, vegetation and life zones, emphasizing the rainy season (September to April), when the impacts of frost on agriculture are most severe."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

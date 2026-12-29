@@ -48,9 +48,24 @@
       ],
       "place": "comunidad rural de Santa Rita de Calana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "No midieron directamente los efectos en la salud ni las emisiones contaminantes. El ahorro de leña es una estimación de la prueba y los autores señalan que falta evaluar el funcionamiento después de un uso prolongado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon una cocina tradicional y otra mejorada en Santa Rita, Tacna, midiendo la temperatura del agua y las pérdidas de calor bajo las mismas condiciones.",
+    "quote": "La evaluación consistió en tomar datos de temperatura del agua desde antes de iniciar la combustión hasta finalizar la combustión del ultimo trozo de leña que queda, midiendo a la vez las temperaturas del ambiente, de perdidas en los costados de las ollas y en la chimenea para evaluar el comportamiento, tanto de la curva de calentamiento, enfriamiento, como el de la eficiencia de ambas cocinas y conocer el tiempo que demora cada uno en llevar el agua a su máxima temperatura."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar el funcionamiento y las emisiones de las cocinas mejoradas después de distintos periodos de uso.",
+      "quote": "Adicionalmente, seria recomendable evaluar el funcionamiento y las emisiones de las estufas mejoradas después de su utilización en diferentes periodos de tiempo, ya que es necesario darles mantenimiento para mejorar su eficiencia y evitar la fuga de gases durante la combustión."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

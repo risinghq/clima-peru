@@ -39,7 +39,8 @@
       ],
       "place": null,
       "period": "2041–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se cumplen los escenarios estudiados, la lluvia aumentaría en la costa norte y centro, pero disminuiría en la costa sur del Perú.",
@@ -60,7 +61,8 @@
       ],
       "place": null,
       "period": "2041–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se cumplen los escenarios estudiados, la lluvia podría aumentar hasta 20% en los Andes del centro y sur del Perú.",
@@ -80,7 +82,8 @@
       ],
       "place": null,
       "period": "2041–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se cumplen los escenarios estudiados, la lluvia podría reducirse entre 12% y 20% en la selva baja del Perú.",
@@ -101,9 +104,17 @@
       ],
       "place": null,
       "period": "2041–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de cuatro modelos para dos escenarios, no predicciones exactas de lo que ocurrirá. El estudio no permite saber cómo cambiará la lluvia o la temperatura en cada localidad específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon mapas de lluvia y temperaturas para el Perú con cuatro modelos, comparando 2041-2070 con 1981-2005.",
+    "quote": "Las proyecciones bajo los dos escenarios están centradas en elperiodo futuro 2041-2070, tomando como periodo climático referencial 1981-2005."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

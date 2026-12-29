@@ -56,9 +56,17 @@
       ],
       "place": "Andes del sur",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio calcula la vulnerabilidad ante cambios de lluvia y temperatura, pero no afirma que esa caída de lluvias vaya a ocurrir. Tampoco identifica qué cuencas específicas del sur son las más sensibles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia, temperatura y evaporación obtenidos por satélite en cuencas del Perú para calcular cambios en el agua disponible y su incertidumbre.",
+    "quote": "Using new gridded datasets of precipitation and temperature, along with six global actual evapotranspiration estimations from remote sensing products, the vulnerability of water resources due to climate change is evaluated."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

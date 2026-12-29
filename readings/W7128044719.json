@@ -69,9 +69,24 @@
       ],
       "place": "universidad de Lima Norte",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a una sola universidad y a un solo año. No permite afirmar que la misma proporción se repita en todas las universidades de Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones directas e indirectas de una universidad de Lima Norte durante 2023.",
+    "quote": "The assessment was conducted in accordance with ISO 14064-1, the Greenhouse Gas (GHG) Protocol, and the guidelines of the Carbon Footprint Platform – Peru, ensuring the inclusion of both direct and indirect sources of emissions."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar políticas de movilidad sostenible en la universidad de Lima Norte.",
+      "quote": "Commuting by students, faculty, and staff represented 88.46% of the total, underscoring the central role of transportation in the institution’s footprint and the urgent need for sustainable mobility policies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

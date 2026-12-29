@@ -44,7 +44,10 @@
       ],
       "place": "Lima Metropolitana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, el auto eléctrico probado no emite por el tubo de escape y reduciría entre 60 y 70% la huella de carbono del recorrido.",
@@ -67,9 +70,19 @@
       ],
       "place": "Lima Metropolitana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las pruebas se hicieron en Lima Metropolitana con dos vehículos similares, por lo que los resultados no necesariamente representan otras ciudades, modelos o condiciones de circulación. La huella de carbono excluye las emisiones de fabricación de los vehículos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el consumo de energía y las emisiones de dos vehículos similares que circularon juntos por Lima Metropolitana.",
+    "quote": "Para ello, se instrumentaron dos vehículos similares, mismo modelo y marca, que circularon juntos por vías representativas de la ciudad."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

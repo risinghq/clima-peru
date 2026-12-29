@@ -44,7 +44,8 @@
       ],
       "place": "Central Hidroeléctrica Gallito Ciego",
       "period": "2005–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Piura, el caudal y el viento suelen ir en sentidos opuestos, lo que podría ayudar a sostener la generación eléctrica.",
@@ -67,9 +68,32 @@
       ],
       "place": "cuenca del río Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que El Niño o La Niña causen por sí solos los cambios en la generación. Sus resultados se concentran en la vertiente nor-Pacífico y en la central Gallito Ciego, por lo que no representan a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros mensuales de producción de Gallito Ciego de 2005 a 2019 y datos históricos de caudal y viento en el norte del Perú.",
+    "quote": "La metodología aplicada comprende la evaluación de registros históricos (velocidad de viento y caudales), el análisis de correlación y estimación de los potenciales hidroeléctrico y eólico."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar la variabilidad climática al elegir lugares para proyectos con alto potencial hidroeléctrico.",
+      "quote": "Incorporar la influencia de la variabilidad climática en la ubicación de proyectos que presenten un alto potencial hidroeléctrico."
+    },
+    {
+      "text": "Buscar y comprobar proyectos que combinen el agua con otras fuentes de energía renovable.",
+      "quote": "Búsqueda y comprobación de proyectos de complementariedad con el recurso hídrico y otras fuentes de energía renovables."
+    },
+    {
+      "text": "Investigar la influencia del clima en el caudal y la producción de energía mediante modelos de pronóstico.",
+      "quote": "Extender la influencia de los índices climáticos sobre el caudal y producción de energía en base a modelos de pronóstico de series de tiempo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

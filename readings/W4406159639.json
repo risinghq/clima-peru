@@ -39,9 +39,32 @@
       ],
       "place": "Posada Perú S.A.C.",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a una sola empresa y a sus actividades de 2021. No permite afirmar cuánto se reducirían las emisiones si se aplicaran las acciones propuestas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones de gases de las actividades de construcción y explotación de canteras de Posada Perú en 2021.",
+    "quote": "Se encontró que en el año 2021, Posada Perú S.A.C. generó un total de 5 812.02 toneladas de dióxido de carbono equivalente (tCO2 e) en sus actividades, con la categoría 1 representando el 95.06%, la categoría 3 el 4.9%, la categoría 2 el 0.03%, y la categoría 4 el 0.01%."
+  },
+  "recommendations": [
+    {
+      "text": "Usar fuentes de energía distintas de los combustibles fósiles en Posada Perú.",
+      "quote": "Por ello, las principales acciones a tomar por la empresa es la de implementar fuentes de energía distintas a la de la energía fósil, mejorar los planes de mantenimiento de los equipos que trabajan con hidrocarburos, instalación de paneles solares, entre otros."
+    },
+    {
+      "text": "Mejorar los planes de mantenimiento de los equipos que usan combustibles en Posada Perú.",
+      "quote": "Por ello, las principales acciones a tomar por la empresa es la de implementar fuentes de energía distintas a la de la energía fósil, mejorar los planes de mantenimiento de los equipos que trabajan con hidrocarburos, instalación de paneles solares, entre otros."
+    },
+    {
+      "text": "Instalar paneles solares en Posada Perú.",
+      "quote": "Por ello, las principales acciones a tomar por la empresa es la de implementar fuentes de energía distintas a la de la energía fósil, mejorar los planes de mantenimiento de los equipos que trabajan con hidrocarburos, instalación de paneles solares, entre otros."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

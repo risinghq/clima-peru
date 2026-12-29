@@ -43,9 +43,19 @@
       ],
       "place": null,
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis es estático y solo considera centrales hidroeléctricas instaladas; no evalúa la potencialidad futura ni nuevas centrales. El texto no permite saber qué cuencas aumentan o disminuyen su disponibilidad hídrica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo cómo los cambios en el agua disponible afectarían la generación de algunas centrales hidroeléctricas del Perú.",
+    "quote": "Las ecuaciones de comportamiento fisico de las centrales hidroelectricas hicieron posible el empleo de un modelo economico que se asemeja a una funcion de produccion de corto plazo, donde los factores son caudal y salto, el producto es energia electrica, la tecnologia es Pelton y la productividad del factor variable se expresa como unidades de energia."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -113,7 +113,10 @@
       ],
       "place": "bosque inundable de la región Loreto",
       "period": "2009–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En los bosques inundables de Loreto, peces, aves acuáticas y nutrias aumentaron durante las crecidas intensas; delfines y caimanes se mantuvieron estables.",
@@ -134,9 +137,17 @@
       ],
       "place": "bosque inundable de la región Loreto",
       "period": "2009–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio cubre una zona de bosque inundable de Loreto y no permite afirmar que estos cambios ocurran igual en toda la Amazonía peruana. No cuantifica cuánto aumentó la pesca ni cuánto mejoró el ingreso de las familias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Contaron animales terrestres, de los árboles y acuáticos en bosques inundables de Loreto durante las crecidas de 2009 y 2011 a 2015 y la sequía de 2010.",
+    "quote": "During these years, we surveyed populations of terrestrial, arboreal, and aquatic wildlife in a seasonally flooded Amazonian forest in the Loreto region of Peru (99,780 km2 ) to study the effects of intensification of natural climatic fluctuations on wildlife populations and in turn effects on resource use by local people."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

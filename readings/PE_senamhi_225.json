@@ -51,7 +51,8 @@
       ],
       "place": "Progreso",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2030, Puno podría calentarse cerca de dos grados, sobre todo en invierno y en el suroeste de la región.",
@@ -74,9 +75,30 @@
       ],
       "place": "suroeste de la región Puno",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son primeras aproximaciones de modelos globales y no representan bien los detalles locales. La lluvia es menos segura que la temperatura y falta regionalizar los resultados con métodos más detallados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperatura en Progreso entre 1965 y 2012 y compararon cuatro simulaciones del clima de Puno con datos de 1971 a 2000.",
+    "quote": "En esta sección se presentan los resultados de los cambios estacionales y anuales de la precipitación y las temperaturas máximas y mínimas del aire en la región Puno, proyectados para el time-slice 2016-2045 con promedios centrados en el año 2030, con referencia al periodo 1971- 2000."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar métodos de cálculo para obtener proyecciones del clima con mayor detalle en Puno.",
+      "quote": "La recomendación útil es: combinación de downscaling dinámico y estadístico para llegar a resoluciones aún mayores."
+    },
+    {
+      "text": "Recopilar más datos del clima y revisar la calidad de la red privada de observación en zonas altoandinas.",
+      "quote": "En el marco de la SCNCC el SENAMHI (2009) hizo hincapié en la necesidad de más y mejor información climática en importantes zonas del país, como por ejemplo, en las zonas altoandinas, por ello es necesario recopilar mayor cantidad de información, incluyendo la red de observación privada, verificar la calidad de ésta red con la finalidad de complementar los resultados de este trabajo."
+    },
+    {
+      "text": "Instalar más estaciones de observación del clima o fortalecer las existentes para comprender mejor el clima local.",
+      "quote": "Fomentar la implementación de un mayor número de estaciones o fortalecer las existentes pueden ser claramente acciones necesarias para mejorar el entendimiento de los factores físicos que modulan el clima local, identificar los procesos de retroalimentación y, principalmente, para determinar la proporción de la variabilidad del clima de largo plazo atribuida a los efectos antropogénicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

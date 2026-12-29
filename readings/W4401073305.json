@@ -49,9 +49,36 @@
       ],
       "place": "humedal Santa Rosa",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La medición se hizo en agosto y septiembre de 2021 y no permite saber cómo cambia la biomasa con el tiempo. El forraje no fue probado en animales y los autores lo consideran de baja calidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Pesaron la lechuga de agua en 50 parcelas del humedal Santa Rosa, en Chancay, y midieron su carbono entre agosto y septiembre de 2021.",
+    "quote": "To this end, the biomasses of 50 plots measuring 0.0625 m2 were weighed and georeferenced and the percentages of dry biomass (%DB) and total organic carbon in the biomass (%C) were quantified."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger el humedal Santa Rosa y otros ecosistemas similares de la costa peruana.",
+      "quote": "It is, therefore, recommended that measures be adopted in order to protect this and other similar ecosystems on the Peruvian coast and that further measures be implemented to enable the remuneration for ecosystem services like those studied in this research."
+    },
+    {
+      "text": "Involucrar a los ganaderos y a la autoridad de sanidad agraria para investigar y recoger la lechuga de agua del humedal Santa Rosa para el ganado.",
+      "quote": "Nonetheless, it is essential that the local Cattle Ranchers Association and the Servicio Nacional de Sanidad Agraria (SENASA-Huaral) be involved in order to encourage further research and the harvesting of this plant for cattle ranching purposes as a way of decolonizing the body of water."
+    },
+    {
+      "text": "Investigar cómo cambia con el tiempo la lechuga de agua y las condiciones de la laguna Santa Rosa.",
+      "quote": "Subsequent studies should consider focusing on the population dynamics of this species in order to assess changes over time in the biomass and the area’s physicochemical conditions."
+    },
+    {
+      "text": "Aplicar medidas para hacer posible el pago por los beneficios que brindan los ecosistemas de la costa peruana.",
+      "quote": "It is, therefore, recommended that measures be adopted in order to protect this and other similar ecosystems on the Peruvian coast and that further measures be implemented to enable the remuneration for ecosystem services like those studied in this research."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

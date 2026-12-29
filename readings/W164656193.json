@@ -60,7 +60,10 @@
       ],
       "place": "Perú",
       "period": "2012",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Aunque Perú tenía 41 proyectos estimados para reducir la deforestación, casi tres cuartas partes de las noticias analizadas trataron asuntos internacionales.",
@@ -79,7 +82,10 @@
       ],
       "place": "Perú",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, los artículos analizados sobre un mecanismo para reducir la deforestación destacaron los derechos indígenas, la pobreza y la biodiversidad.",
@@ -96,9 +102,19 @@
       ],
       "place": "Perú",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La revisión de periódicos no permite saber qué piensa la población ni cuánto influyó la cobertura. En los periódicos regionales, los textos fueron demasiado breves para evaluar sus enfoques con profundidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron noticias sobre la reducción de la deforestación en periódicos nacionales y de San Martín y Madre de Dios, en Perú.",
+    "quote": "En este estudio, hemos evaluado la cobertura periodística del mecanismo REDD en periódicos nacionales y subnacionales del Perú para entender mejor los mensajes que llegan a los lectores peruanos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

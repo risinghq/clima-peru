@@ -59,9 +59,17 @@
       ],
       "place": "once cuencas del Pacífico norte",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El resultado se refiere a una sequía teórica equivalente al 40% de la lluvia normal o histórica, no a todas las sequías posibles. La precisión de los mapas depende de la calidad del mapa de lluvia anual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia de 44 estaciones en once cuencas del norte del Perú; los registros tenían entre 10 y 48 años.",
+    "quote": "La longitud del período de registro medio fue de 30 años, con un mínimo de 10 años y un máximo de 48 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

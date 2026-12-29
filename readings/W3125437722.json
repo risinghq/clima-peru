@@ -68,7 +68,8 @@
       ],
       "place": "zonas altas del Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, los hogares encabezados por mujeres podrían resistir mejor los golpes del cambio climático.",
@@ -84,9 +85,22 @@
       ],
       "place": "hogares del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no incluyen los beneficios del dióxido de carbono ni cambios futuros en las zonas donde se cultiva. Tampoco permiten concluir cómo responderá cada hogar ante eventos climáticos extremos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cuatro escenarios climáticos hasta 2050 y analizaron encuestas de hogares en Brasil, México y Perú.",
+    "quote": "The report applies four climate models to illustrate the variability of results for three case-study countries: Brazil, Mexico, and Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Aprovechar en el Perú los posibles beneficios de precios agrícolas mundiales más altos y reducir las pérdidas por menores cosechas.",
+      "quote": "All three countries should try to maximize the benefits that may come with higher agricultural world market prices and to minimize the losses from reductions in agricultural yields."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

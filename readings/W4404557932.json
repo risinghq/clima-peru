@@ -44,7 +44,10 @@
       ],
       "place": "sector sur de la Reserva Nacional San Fernando",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el sur de San Fernando, unas 130 toneladas de carbono por metro cuadrado al año podrían quedar enterradas en el mar profundo.",
@@ -67,9 +70,19 @@
       ],
       "place": "sector sur de la Reserva Nacional San Fernando",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las cifras son estimaciones conservadoras para el invierno de 2021, no una medición de todo el año. El estudio calcula un secuestro potencial, pero no confirma cuánto carbono llegó efectivamente a los sedimentos profundos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estimaron el carbono de los bosques de aracanto palo en el sur de la Reserva Nacional San Fernando mediante imágenes, buceo científico y saberes de buzos artesanales durante el invierno de 2021.",
+    "quote": "Integrando teledetección, buceo científico y el conocimiento tradicional de buzos artesanales, realizamos una evaluación integral y estimaciones conservadoras del carbono capturado por estos bosques durante el invierno austral de 2021 utilizando los métodos de evaluación menos destructivos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

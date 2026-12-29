@@ -65,9 +65,17 @@
       ],
       "place": "sistema de afloramiento frente a Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio usa simulaciones estacionales de un modelo regional, no mediciones directas de todos los años. No permite afirmar cómo cambiarán los flujos futuros de carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon las estaciones frente a Perú y Baja California con un modelo regional que permite analizar el intercambio de carbono entre el mar y el aire.",
+    "quote": "Based on seasonal simulations of a regional biogeochemical model configured for the two regions, we characterise the seasonal variability of CO₂ fugacity (FCO₂) in these systems, and identify the processes driving this variability through a Taylor expansion of the flux formulation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

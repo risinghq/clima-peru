@@ -68,9 +68,22 @@
       ],
       "place": "glaciar Ausangate",
       "period": "2016–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis estudió un solo glaciar y solo tres años. Los autores dicen que no permite saber si el mismo comportamiento ocurre en todos los glaciares del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales del glaciar Ausangate, en Cusco, tomadas en 2016, 2017 y 2018.",
+    "quote": "The database is composed of three images from the Sentinel-2 satellite, considering low cloud coverage and identical temporal seasonality, corresponding to the months of July, June, and May, from 2016, 2017 and 2018, respectively."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar toda la cordillera Blanca para saber si sus glaciares se derriten y retroceden.",
+      "quote": "In order to assess if these is a constant behaviour on Peruvian glaciers, it would be important to perform a complete analysis over the entire “Cordillera Blanca”, so as to assess if the Peruvian glaciers are indeed melting and retreating, then, decision makers could get a better comprehension on the effects that climate changes and global warming are producing in our ecosystems."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

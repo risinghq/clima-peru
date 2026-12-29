@@ -51,9 +51,28 @@
       ],
       "place": null,
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis de vulnerabilidad no calcula cuánto podrían reducirse las emisiones ni incorpora las medidas de mitigación aplicadas por Perú. La exposición a posibles restricciones comerciales no significa que esas restricciones vayan a ocurrir.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de comercio y emisiones, informes y entrevistas en Colombia, Ecuador y Perú, con énfasis en cuatro sectores productivos.",
+    "quote": "This exercise relies on the analysis and processing of trade flow statistics and emission intensity, global and country-level databases on international competitiveness, and sector reports prepared by relevant national associations or international institutes."
+  },
+  "recommendations": [
+    {
+      "text": "Crear normas para promover la generación de electricidad con fuentes renovables en Perú.",
+      "quote": "The challenge of the long-term cross-cutting critical point is to put in place regulatory pathways for promoting electricity generation from innovative FNCER such as RED."
+    },
+    {
+      "text": "Crear en Perú un plan de comunicación sobre los beneficios de reducir emisiones y desperdiciar menos insumos.",
+      "quote": "Finally, it would be beneficial for the economy to have an awareness and communication plan so that the productive sector is aware of the benefits of reducing its carbon footprint and minimizing input wastage."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

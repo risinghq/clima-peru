@@ -86,9 +86,22 @@
       ],
       "place": "Reserva Nacional Tambopata",
       "period": "2003–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Con nueve parcelas y un periodo corto, el estudio no permite afirmar una tendencia de largo plazo ni atribuir con certeza la caída de biomasa a la sequía de 2010. Los autores advierten que la ecuación usada podría sobreestimar la biomasa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles y estimaron la masa de madera y hojas en nueve parcelas de la Reserva Nacional Tambopata entre 2003 y 2011.",
+    "quote": "En el presente trabajo se analiza la composición florística y se estima la biomasa aérea en 9 parcelas permanentes pre establecidas dentro de la Reserva Nacional Tambopata para el periodo de 2003 al 2011."
+  },
+  "recommendations": [
+    {
+      "text": "Crear fórmulas para la región que relacionen el diámetro y la altura de los árboles a partir de mediciones directas.",
+      "quote": "Ya que los árboles del suroeste de la Amazonia son más bajos en relación a los del este y centro de la Amazonia, surge la incertidumbre por la estimación de la biomasa área, por tanto se necesita generar ecuaciones alométricas regionales que relacionen el diámetro y la altura en base a mediciones directas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

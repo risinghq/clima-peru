@@ -58,7 +58,8 @@
       ],
       "place": "Andes del Perú",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Para la década de 2070, cuatro zonas altas del Perú aún podrían ofrecer refugio a la puya frente al cambio climático.",
@@ -85,9 +86,34 @@
       ],
       "place": "Cordillera Negra, cordillera Ampato y partes altas del sur del Perú",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no consideró la perturbación humana, la capacidad de dispersión de la especie ni sus interacciones con otras especies. Por eso, las áreas proyectadas no garantizan que la puya sobreviva allí.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo dónde podría vivir la puya en Perú y Bolivia, usando registros de su presencia y datos de lluvia y temperatura actuales y futuros.",
+    "quote": "Maxent es un software que funciona según el principio de máxima entropía para el modelado de distribución de especies en función a registros de solo presencia de la especie y capas bioclimáticas (Jaynes, 1957; Phillips, Anderson, & Schapire, 2006)."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la conservación de la puya en las cinco zonas que podrían seguir siendo adecuadas en Perú y Bolivia.",
+      "quote": "These results suggest that under climate change scenarios only five habitat patches will be suitable to host P. raimondii, therefore we propose that conservation measures should be prioritized to these areas."
+    },
+    {
+      "text": "Conectar las cinco zonas de refugio de la puya mediante corredores que permitan el intercambio entre poblaciones.",
+      "quote": "Estas cinco zonas tienen que estar conectados por corredores biológicos, con la finalidad de esto aseguraría el flujo de genes entre poblaciones (Thomas et al., 2014)."
+    },
+    {
+      "text": "Considerar la influencia de las actividades humanas en futuras investigaciones sobre la distribución de la puya.",
+      "quote": "Primero, en este estudio no se consideró el factor antrópico, ya que es uno de los factores más importantes en el cambio, fragmentación y perdida de ecosistema, se recomienda que para los próximos estudios se considere este factor importante."
+    },
+    {
+      "text": "Investigar en el futuro las relaciones de la puya con otras plantas, sus polinizadores y los animales que dispersan sus semillas.",
+      "quote": "Por lo tanto, los estudios futuros deben integrar las interacciones bióticas con otras especies de plantas, planta - polinizador, dispersores de semillas o hasta puede haber sitios en las que el hombre haya introducido y que estén bien adaptados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,9 +57,24 @@
       ],
       "place": "San Martín",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo prueba las briquetas en laboratorio y hace estimaciones para un modelo propuesto; no demuestra que ya se aplique a escala regional. Tampoco mide directamente una reducción de enfermedades respiratorias en la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon en un laboratorio briquetas de cáscara de arroz con leña y midieron su capacidad para calentar y su eficiencia al quemarse.",
+    "quote": "The first will be based on the energy analysis of the briquette prototypes and the comparison of their physi-cal–chemical properties with firewood through agglomeration and granulometry methods."
+  },
+  "recommendations": [
+    {
+      "text": "Separar las áreas de mezcla y molienda en la planta de producción de briquetas.",
+      "quote": "For example, mixing and grinding areas should be separated, because smoke from the grinder must not come into contact with the mixing process of binder and husk."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

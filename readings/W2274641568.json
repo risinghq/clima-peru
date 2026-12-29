@@ -45,7 +45,8 @@
       ],
       "place": "Bellavista, El Milagro, Bagua y El Parco",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si el cambio climático fuera muy severo, dos reptiles perderían territorio favorable y solo uno seguiría ampliándolo en Amazonas y Cajamarca.",
@@ -66,7 +67,8 @@
       ],
       "place": "límite regional entre Cajamarca y Amazonas",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Amazonas y Cajamarca, el avance agrícola fragmenta el paisaje y puede limitar el hábitat favorable para reptiles únicos.",
@@ -88,9 +90,17 @@
       ],
       "place": "Bosques secos del Marañón y límite del bosque de la Cordillera Real Oriental",
       "period": "1991–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio proyecta áreas climáticamente favorables, no la supervivencia real ni el tamaño futuro de las poblaciones. Tampoco demuestra que el cambio climático sea la única causa de los cambios observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los cambios del hábitat entre 1991 y 2015 en Bellavista y El Milagro, con imágenes, mapas y trabajo de campo.",
+    "quote": "En conjunto con el componente de análisis espacial mediante el empleo de técnicas de teledetección y sensores remotos, sistemas de información geográfica y trabajo de campo, expresados en el estudio multitemporal del estado del hábitat, canalizado a localizar en el territorio, caracterizar, y analizar las modificaciones de los usos del suelo, la cobertura vegetal y la estructura del paisaje en el periodo de 1991 – 2015."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

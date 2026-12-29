@@ -60,7 +60,8 @@
       ],
       "place": "cuenca del Vilcanota",
       "period": "2070–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si el clima cambia como proyectan los modelos, Vilcanota podría guardar menos agua y sufrir escasez en la época seca.",
@@ -83,9 +84,26 @@
       ],
       "place": "cuenca del Vilcanota",
       "period": "2010–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son inciertas porque los modelos climáticos dieron resultados distintos. El método no cambia la variabilidad diaria ni permite evaluar eventos extremos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua de la cuenca del Vilcanota entre 1998 y 2009, usando datos de lluvia medidos, estimaciones de satélite y datos atmosféricos.",
+    "quote": "We estimated water resources in the Vilcanota basin (Peru) for the 1998–2009 period with the semi-distributed hydrological model PREVAH using: (a) raingauge measurements; (b) satellite rainfall estimates from the TRMM Multi-satellite Precipitation Analysis (TMPA); and (c) ERA-Interim re-analysis data."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar la nueva versión de las estimaciones de lluvia por satélite y compararla con estos resultados.",
+      "quote": "In a further investigation, it would be interesting to test the performance of this version 7 product and compare it to the results of this study."
+    },
+    {
+      "text": "Investigar la calidad y disponibilidad de datos de lluvia por satélite y datos atmosféricos en zonas con pocas mediciones.",
+      "quote": "Therefore, further studies on the quality and availability of such satellite-based rainfall estimates and re-analysis data would be worthwhile, especially in poorly gauged areas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

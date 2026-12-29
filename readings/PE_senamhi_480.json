@@ -43,9 +43,34 @@
       ],
       "place": "tramo urbano de la quebrada Pindo, Perico",
       "period": "hacia crecidas máximas",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores consideran los planos de inundación como preliminares para proyectos definitivos. El estudio no incorporó el material de arrastre que puede llevar la quebrada durante una avenida.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las posibles inundaciones de la quebrada Pindo en Perico con datos del terreno y de lluvias de tres estaciones entre 1994 y 2018.",
+    "quote": "Luego se obtuvo la información pluviométrica de precipitaciones máximas en 24 horas (mm) de las estaciones meteorológicas que están más cercanas, que además tienen características topográficas y climatológicas semejantes al área de estudio, como son: la estación Jaén de Lat. 5° 40' 35.89\", Long. 78° 46' 27.05'' y Alt. 618 msnm; estación Chirinos de Lat. 5° 18' 30.59\", Long. 78° 53' 51.32'' y Alt. 1772 msnm y la estación San Ignacio de Lat. 5° 8' 42.49\", Long. 78° 59' 42.44'' y Alt. 1243 msnm, para estas tres estaciones se trabajó con datos de los años 1994 – 2018."
+  },
+  "recommendations": [
+    {
+      "text": "Construir obras para encauzar y proteger las riberas de la quebrada Pindo en la zona urbana de Perico.",
+      "quote": "Se debe efectuar obras de encauzamiento y de defensa ribereña en el tramo de la quebrada Pindo que involucra la zona urbana del centro poblado Perico para evitar el desborde de las aguas."
+    },
+    {
+      "text": "Capacitar a los pobladores de Perico sobre las zonas expuestas a inundaciones con apoyo de las autoridades locales y de defensa civil.",
+      "quote": "Que el Instituto Nacional de Defensa Civil (INDECI) en coordinación con las autoridades locales efectúen una capacitación a los pobladores de la zona con el fin de concientizar y poner en conocimiento de las zonas expuestas a inundaciones."
+    },
+    {
+      "text": "Usar los planos de inundación de Perico como referencia preliminar para proyectos de obras y planificación urbana.",
+      "quote": "Los planos que indican las zonas de inundación deben ser considerados de manera preliminar para la elaboración de proyectos ejecutivos: obras de arte (puentes, muros de encausamiento, etc.), zonificación y planeamiento urbano."
+    },
+    {
+      "text": "Considerar en próximos estudios el material que arrastran las crecidas máximas de la quebrada Pindo.",
+      "quote": "En próximos estudios se debe considerar el caudal sólido o material de arrastre que se presentan en el cauce ante eventos de avenidas máximas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

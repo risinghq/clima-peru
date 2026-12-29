@@ -47,7 +47,8 @@
       ],
       "place": "mar frente al Perú",
       "period": "1991–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La pesca de pota en el Perú fue mayor cuando hubo más aguas favorables para su posible eclosión cerca de Costa Rica en septiembre anterior.",
@@ -65,9 +66,19 @@
       ],
       "place": "mar frente al Perú y domo de Costa Rica",
       "period": "1991–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las relaciones observadas no demuestran que la temperatura haya causado los cambios en la pesca. La zona de eclosión cerca de Costa Rica es una hipótesis y la estructura de la población de pota aún no está clara.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Considerar la cantidad de clorofila, el nivel del mar y la dirección del viento al investigar la abundancia de pota y el ascenso de aguas frente al Perú.",
+      "quote": "Patterns of chlorophyll variability off South America have been shown to closely track surface-temperature patterns, so SST is likely to be a reason-able proxy for productivity in the region (Thomas et al. 2001); however, data on levels of chlorophyll and factors such as sea level and wind direction should be taken into account (Nixon & Thomas 2001, Carr et al. 2002) in further investigations of links between squid abundance and upwelling variability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

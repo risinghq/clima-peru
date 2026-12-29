@@ -36,9 +36,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber cuánto cambiaron las emisiones de Perú ni si cumplirá sus metas. Tampoco identifica qué medidas fueron más eficaces.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las tres versiones de los compromisos climáticos y las emisiones reales de Brasil, Perú y Colombia.",
+    "quote": "Para ello, se realiza un análisis comparativo basado en las tres versiones de las NDC de cada país, examinando sus medidas de mitigación, adaptación y medios de implementación, así como la trayectoria de sus emisiones reales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

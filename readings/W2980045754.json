@@ -75,7 +75,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las áreas sin categoría, las comunidades indígenas con títulos y las tierras rurales tuvieron la mayor pérdida de bosque en la Amazonía peruana.",
@@ -111,9 +112,34 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El método puede exagerar la pérdida al confundir cambios naturales del bosque y áreas pequeñas con deforestación. El estudio no permite atribuir la pérdida a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con datos oficiales la pérdida anual de bosque en 16 categorías territoriales de la Amazonía peruana entre 2001 y 2016.",
+    "quote": "The present study analyzes the patterns of forest loss in 16 territorial categories and two types of land tenure (public and private) and administration (public and private) based on the current official data on forest loss in the Peruvian Amazon during the 2001–2016 period."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer medidas para controlar, supervisar y usar de forma sostenible los bosques en zonas similares afectadas por la deforestación.",
+      "quote": "It is necessary to establish measures for similar areas to control, supervise, and sustainably use forest resources, especially for the public tenure categories affected by deforestation."
+    },
+    {
+      "text": "Aplicar una planificación territorial entre sectores y políticas acordes con la deforestación en el país.",
+      "quote": "Additionally, it is necessary to implement multisectoral territorial planning and coherent policies that respond to the actual national scenario of deforestation."
+    },
+    {
+      "text": "Asignar derechos claros sobre la tierra y los recursos naturales, y revisar las normas de acceso a los recursos.",
+      "quote": "Accordingly, the need to assign clear tenure and rights over natural resources is evidenced in addition to the need to examine the existing norms governing access to resources in the established territorial categories to have greater control over forest loss."
+    },
+    {
+      "text": "Revisar la definición oficial de zonas sin bosque y considerar los cambios naturales del bosque al clasificarlas.",
+      "quote": "It is urgent to revise the nonforest class defined by the official methodology of the Peruvian government and to consider natural processes and natural forest succession when defining forest/nonforest classes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

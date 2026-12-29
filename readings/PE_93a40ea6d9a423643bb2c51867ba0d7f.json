@@ -51,7 +51,8 @@
       ],
       "place": "Ananea y Sicuani",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las nevadas de 2018 afectaron a más de 300 000 personas y dejaron varias carreteras de los Andes sin paso.",
@@ -73,7 +74,8 @@
       ],
       "place": "Andes centrales y del sur del Perú",
       "period": "2018",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "La nieve cubrió los pastos y provocó la pérdida de más de 25 700 ovejas y 45 200 camélidos en los Andes peruanos.",
@@ -94,9 +96,17 @@
       ],
       "place": "Andes peruanos",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis considera siete nevadas fuertes o moderadas, por lo que no permite estimar la frecuencia futura de estos eventos. Las cifras de ganado son oficiales, pero el texto no precisa el desglose por departamento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron siete episodios de nevadas y las condiciones del aire en los Andes del sur del Perú durante 2018.",
+    "quote": "Meanwhile, in the mid-troposphere, composites of daily mixing ratio analysis at the 500-hPa level (Fig. SB7.5) during all 2018 snowfall events show anomalous moisture over the central and southern Peruvian Andes, associated with an anomalous localization of a trough over the eastern Pacific Ocean near Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

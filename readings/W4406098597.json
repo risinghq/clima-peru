@@ -80,7 +80,8 @@
       ],
       "place": "subcuenca del río Neshuya",
       "period": "2016–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la subcuenca de Neshuya, 107,96 km² de bosque pasaron a otros usos entre 2016 y 2022.",
@@ -104,7 +105,8 @@
       ],
       "place": "subcuenca del río Neshuya",
       "period": "2016–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la subcuenca de Neshuya, la erosión estimada superó el límite tolerable en 74,52 km².",
@@ -128,9 +130,26 @@
       ],
       "place": "subcuenca del río Neshuya",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La erosión fue estimada con un modelo, no medida directamente en cada parcela. Los resultados corresponden a una sola subcuenca y no permiten generalizar a toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la pérdida de suelo en la subcuenca de Neshuya para 2016 y 2022 con datos de lluvia, cobertura, suelo y pendientes.",
+    "quote": "This research applies the RUSLE hydrological model to determine erosion in a Geographic Information System (GIS) environment, and the factors that determine the model were obtained from properly handled satellite information and soil sampling, for the years 2016 and 2022 in the Neshuya sub-basin, Ucayali region, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar en lo posible los bosques de la subcuenca de Neshuya para reducir la erosión.",
+      "quote": "All of the above supports the idea that, in order to reduce erosion, areas covered by forest should be preserved as much as possible."
+    },
+    {
+      "text": "Aplicar prácticas de conservación del suelo y combinar árboles con cultivos en las tierras agrícolas de Neshuya.",
+      "quote": "And areas that have already been transformed for agricultural use should incorporate soil conservation and agroforestry practices to reduce erosion and therefore maintain their fertility levels."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

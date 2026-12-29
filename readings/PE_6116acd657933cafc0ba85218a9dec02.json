@@ -45,7 +45,8 @@
       ],
       "place": "microcuenca Antabamba",
       "period": "2000–2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Antabamba, la papa y el maíz podrían producir más hacia 2030 si sube la temperatura y bajan las lluvias.",
@@ -66,9 +67,17 @@
       ],
       "place": "microcuenca Antabamba",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Como el diseño no fue experimental, el estudio no permite afirmar que la temperatura por sí sola causó el aumento de la productividad. Las proyecciones para 2030 son posibilidades, no resultados ya observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura, lluvia y producción agrícola, y encuestaron a 29 personas en la microcuenca Antabamba.",
+    "quote": "Por ello, se emplearon datos históricos de temperatura y precipitación proporcionados por el Servicio Nacional de Meteorología e Hidrología, información sobre producción agrícola de la Dirección Regional Agraria de Apurímac y encuestas a 29 informantes calificados."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

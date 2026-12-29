@@ -86,9 +86,30 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "1983–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio advierte que las tendencias locales de las temperaturas mínimas pueden ser erróneas, incluso con signo opuesto. Las estimaciones son menos confiables en zonas de gran altura y donde hay pocas estaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperaturas máximas y mínimas en los Andes del sur del Perú entre 1981 y 2020.",
+    "quote": "Figure 10 shows the decadal rate of change for 10-year time windows from 1981 to 2020 for areas above 2000 masl in the Southern Andes of Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Corregir las diferencias en las tendencias de temperatura con métodos que ajusten los datos de las estaciones.",
+      "quote": "This is an issue that should be fixed by using homogenisation algorithms."
+    },
+    {
+      "text": "Investigar más indicadores de temperaturas extremas en el Perú que no se evaluaron.",
+      "quote": "Future assessments therefore need to focus on more indicators of climate extremes not assessed in this study."
+    },
+    {
+      "text": "Profundizar en el análisis de la niebla costera para entender mejor sus efectos en la temperatura del aire.",
+      "quote": "Nevertheless, more in-depth analysis is required for a better understanding of this phenomenon."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

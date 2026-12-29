@@ -41,7 +41,8 @@
       ],
       "place": "cuencas de Ica",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Moquegua, la caída de la producción agrícola en 1983 pudo estar relacionada con las escasas lluvias en la sierra.",
@@ -63,9 +64,17 @@
       ],
       "place": "sierra de Moquegua",
       "period": "1983",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos son históricos y describen promedios o condiciones normales; no permiten predecir una temporada futura ni atribuir cambios recientes al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon temperaturas y lluvias de las estaciones de Huancano y San Camilo, en Ica, con promedios de cada diez días entre 1964 y 1980 y entre 1971 y 1987, respectivamente.",
+    "quote": "Las variables meteorológicas a mencionar, representan los valores promedios de cada diez dias (década), comprendidos en el periodo 1964-1980 para la primera estación y 1971-1987 para la segunda."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

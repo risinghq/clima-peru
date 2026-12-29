@@ -46,7 +46,8 @@
       ],
       "place": "cuenca Coata",
       "period": "1990–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las tendencias observadas continúan, Coata podría ser más caliente y recibir mucha menos lluvia hacia 2050.",
@@ -70,9 +71,30 @@
       ],
       "place": "cuenca Coata",
       "period": "1990–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las cifras hacia 2050 son proyecciones y no certezas. El propio estudio señala que los errores aumentan cuanto más lejano es el año proyectado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y datos de temperatura y lluvia de la cuenca Coata entre 1990 y 2024, y proyectaron los cambios hasta 2050.",
+    "quote": "En la parte predictiva, se utilizaron modelos de simulación climática y ecológica que integrarán datos históricos de clima y cambios en la cobertura terrestre para proyectar posibles escenarios futuros (2025 al 2050) bajo diferentes supuestos de cambio climático."
+  },
+  "recommendations": [
+    {
+      "text": "Intensificar la conservación y recuperación de los ecosistemas más vulnerables de la cuenca Coata por parte del Ministerio del Ambiente.",
+      "quote": "Se recomienda al Ministerio del Ambiente (MINAM) intensificar sus acciones de conservación y recuperación en la cuenca Coata, priorizando los ecosistemas más vulnerables como los acuáticos, arbustales, bofedales, glaciares y pastizales, cuya degradación se ha incrementado de forma constante desde 1990 y se proyecta de manera crítica hacia 2050."
+    },
+    {
+      "text": "Promover el uso eficiente del agua y fortalecer las capacidades locales en la cuenca Coata.",
+      "quote": "Por tanto, es clave promover el uso eficiente del recurso hídrico, fortalecer capacidades locales, impulsar soluciones basadas en la naturaleza e incorporar estos factores en la planificación territorial para aumentar la resiliencia climática."
+    },
+    {
+      "text": "Reforestar la cuenca Coata como parte de las medidas de cuidado de la vegetación.",
+      "quote": "Frente al crecimiento exponencial de la pérdida de vegetación, se recomienda establecer medidas urgentes de gestión sostenible, incluyendo reforestación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

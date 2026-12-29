@@ -51,7 +51,8 @@
       ],
       "place": "bofedales de la comunidad de Ancomarca",
       "period": "1990–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Tras caer hasta 2005, el bofedal de Ancomarca, en Tacna, recuperó parte de su superficie hacia 2021, aunque no volvió al nivel de 1990.",
@@ -74,7 +75,8 @@
       ],
       "place": "bofedales de la comunidad de Ancomarca",
       "period": "2005–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En tres años evaluados, predominó la vegetación de bajo vigor en el bofedal de Ancomarca, en Tacna.",
@@ -95,9 +97,17 @@
       ],
       "place": "bofedales de la comunidad de Ancomarca",
       "period": "1990–2021",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que la extracción de agua, el pastoreo o el cambio climático hayan causado la pérdida, porque no determinó una relación causal. Solo evaluó imágenes de 1990, 2005 y 2021.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales del bofedal de Ancomarca, en Tacna, de 1990, 2005 y 2021, y clasificaron la vegetación según su vigor.",
+    "quote": "Se utilizaron imágenes satelitales obtenidas de la plataforma USGS (Servicio Geológico de Estados Unidos), descargadas de la página web https://earthexplorer.usgs.gov/ para los años 1990, 2005 y 2021, y software ArcGis 10.2 y Erdas Imagine 2014 para el pre-procesamiento y procesamiento de las imágenes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,7 +54,8 @@
       ],
       "place": "plataforma frente a la costa norte del Perú",
       "period": "1979–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa norte del Perú, el calor del mediodía favorece lluvias cerca del atardecer cuando el aire húmedo sube hacia los Andes.",
@@ -79,9 +80,17 @@
       ],
       "place": "valles occidentales de los Andes frente a la costa norte",
       "period": "2014–2015 y 2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las relaciones encontradas no prueban por sí solas que el calentamiento del mar cause cada inundación. Los pronósticos de febrero y marzo tienen poca precisión con varios meses de anticipación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios de caudal, lluvia, viento, temperatura del mar y evaporación potencial en la zona de Moche entre 1979 y 2023.",
+    "quote": "Daily time series data for 1979–2023 for Moche area (8S, 79W) river discharge, rainfall, wind, sea surface temperature (SST) and potential evaporation are evaluated for departures from the average."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

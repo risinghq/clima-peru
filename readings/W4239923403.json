@@ -43,7 +43,8 @@
       ],
       "place": null,
       "period": "2010–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, el bioetanol habría reducido ligeramente algunos contaminantes ligados al uso y la transformación de energía.",
@@ -62,9 +63,33 @@
       ],
       "place": null,
       "period": "2016",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La política habría reducido los gases de efecto invernadero, pero el estudio no puede calcular cuánto porque desconoce el ciclo de vida del bioetanol importado. Además, la falta de metas cuantificables impide saber si se cumplieron las expectativas originales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Crear una comisión que coordine el mercado de biocombustibles en Perú e incluya al programa de promoción de inversiones.",
+      "quote": "Se propone crear una comisión multisectorial como organismo articulador del mercado de biocom-bustibles e incluir al Probiocom dentro su estructura."
+    },
+    {
+      "text": "Incluir la reducción del calentamiento global entre los objetivos de la política peruana sobre bioetanol.",
+      "quote": "Sin embargo, se debe formalizar el objetivo de reducir el calentamiento global."
+    },
+    {
+      "text": "Comparar las emisiones contaminantes durante los ciclos de vida de los combustibles.",
+      "quote": "En este punto, se recomienda realizar una comparación de las emisiones contaminantes durante los ciclos de vida."
+    },
+    {
+      "text": "Cuantificar los objetivos de la política peruana sobre bioetanol para poder evaluarla mejor.",
+      "quote": "Se recomienda cuantificar los objetivos para una mejor evaluación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

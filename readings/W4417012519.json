@@ -144,7 +144,10 @@
       ],
       "place": null,
       "period": "tres años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Un tipo de panel solar rindió bien solo en el seco Tacna; en Lima, Arequipa y Juliaca perdió mucho rendimiento.",
@@ -172,7 +175,10 @@
       ],
       "place": "Lima, Arequipa, Tacna y Juliaca",
       "period": "tres años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Arequipa y Tacna, un tipo de panel solar rindió menos y mostró señales de deterioro.",
@@ -194,9 +200,28 @@
       ],
       "place": "Arequipa y Tacna",
       "period": "tres años",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no demuestra que la humedad o los cambios de temperatura sean por sí solos la causa del deterioro; los autores los presentan como factores probables. Tampoco evalúa costos, ciclo de vida ni equidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon durante tres años la producción de tres tipos de paneles solares instalados en cinco ciudades del Perú.",
+    "quote": "This study fills that gap with a three-year, multi-site evaluation of three commercial PV technologies—PERC, HIT, and CIGS—deployed in five climatically distinct Peruvian cities: Lima (coastal desert), Chachapoyas (tropical montane forest), Arequipa (arid highlands), Tacna (hot desert), and Juliaca (high-altitude Andes)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la causa del deterioro de los paneles solares observados en Tacna.",
+      "quote": "The PERC system requires further analysis to identify the cause of the degradation."
+    },
+    {
+      "text": "Ampliar la comparación a los costos, el ciclo de vida, la equidad y la conexión de paneles solares con edificios y redes eléctricas.",
+      "quote": "Future work should extend this multi-climate performance benchmark to include economic, life-cycle, and equity metrics, as well as studies on building-integrated PV and grid interaction."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

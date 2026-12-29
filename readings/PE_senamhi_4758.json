@@ -43,7 +43,8 @@
       ],
       "place": "selva de Junín",
       "period": "enero de 1988",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una granizada en Carhuacallanga, Junín, hizo perder 234 hectáreas de cebada.",
@@ -67,7 +68,8 @@
       ],
       "place": "Carhuacallanga",
       "period": "mayo de 1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Junín, la falta de lluvia y el calor marchitaban el maíz en 30 a 40% del área sembrada a fines de octubre.",
@@ -91,9 +93,17 @@
       ],
       "place": "departamento de Junín",
       "period": "noviembre de 1988",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe no permite atribuir todos los daños únicamente al clima, porque también menciona plagas, costos de insumos y problemas de transporte. Sus resultados corresponden a Junín y no permiten generalizar al resto del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron datos agrícolas y meteorológicos de Junín para evaluar el impacto del clima entre enero y noviembre de 1988, en los meses incluidos en el informe.",
+    "quote": "El documento recopila la evaluación departamental del impacto agroclimático de la Región Agraria XVI Junín durante los meses de enero-marzo, mayo-agosto, octubre y noviembre de 1988."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

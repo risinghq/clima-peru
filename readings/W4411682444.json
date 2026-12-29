@@ -77,7 +77,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "desde 2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, las mayores pérdidas de hielo ocurrieron durante las fases fuertes más recientes de El Niño.",
@@ -98,9 +99,17 @@
       ],
       "place": "Cordillera Blanca",
       "period": "1984–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con la temperatura y El Niño no demuestra por sí sola que sean la causa de cada pérdida. El estudio tampoco calcula cuánta agua futura tendrán los ríos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales para identificar el hielo limpio y las zonas de nieve acumulada en la Cordillera Blanca entre 1984 y 2023.",
+    "quote": "To this end, we used multispectral Landsat imagery to identify clean glaciers and distinguish accumulation areas by calculating the Normalized Water Differential Index."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,9 +47,34 @@
       ],
       "place": "localidad de Obrajillo, cuenca del río Chillón",
       "period": "2025–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones basadas en escenarios climáticos, un modelo y crecimiento poblacional estimado; no garantizan que esos valores ocurran ni prueban que el clima sea la única causa. Los autores recomiendan recalibrar el modelo con datos recientes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de clima y caudales de 2005 a 2024 con proyecciones para 2025 a 2050 en Obrajillo.",
+    "quote": "A partir del análisis de datos climáticos e hidrológicos observados (2005–2024) y de las proyecciones realizadas para el período 2025–2050, los resultados muestran que el cambio climático modificará de manera profunda la dinámica del agua en la zona, tanto en su oferta como en su demanda."
+  },
+  "recommendations": [
+    {
+      "text": "Promover el riego tecnificado y el uso de dispositivos de ahorro de agua en las viviendas de Obrajillo.",
+      "quote": "Debido a la tendencia decreciente del recurso hídrico, es necesario promover sistemas de riego tecnificado, uso de dispositivos de ahorro de agua en viviendas, y campañas de educación ambiental dirigidas a la población y a los sectores productivos."
+    },
+    {
+      "text": "Fortalecer la medición permanente de caudales, lluvias y temperatura en la cuenca media del río Chillón.",
+      "quote": "Se recomienda fortalecer el monitoreo permanente de caudales, precipitaciones y temperatura en la cuenca media del río Chillón ya que esto permitirá actualizar periódicamente las proyecciones hidrológicas y detectar oportunamente tendencias críticas asociadas al cambio climático."
+    },
+    {
+      "text": "Gestionar el agua considerando su disponibilidad, el crecimiento de la población y las actividades económicas de Obrajillo.",
+      "quote": "Se recomienda que las autoridades locales y regionales adopten un enfoque de gestión integrada que considere simultáneamente la disponibilidad hídrica, el crecimiento poblacional y las actividades económicas, priorizando medidas de eficiencia, conservación y uso responsable del agua."
+    },
+    {
+      "text": "Coordinar entre entidades y organizaciones locales el intercambio de datos y las medidas de adaptación.",
+      "quote": "Se recomienda que entidades como SENAMHI, ANA, INDECI, municipalidades y organizaciones locales trabajen de manera coordinada para intercambiar datos actualizados, estandarizar metodologías y diseñar estrategias conjuntas de adaptación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

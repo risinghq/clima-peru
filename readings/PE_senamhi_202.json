@@ -50,7 +50,8 @@
       ],
       "place": "sur de Ucayali",
       "period": "14 de noviembre de 2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la selva peruana, el aire seco desplazó la humedad hacia el norte y favoreció una gran tormenta.",
@@ -72,9 +73,17 @@
       ],
       "place": "selva sur del Perú",
       "period": "14 de noviembre de 2003",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza un solo caso, ocurrido el 14 de noviembre de 2003. La lluvia no se midió en tierra: el acumulado proviene de una estimación satelital y de un reporte verbal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la formación de una tormenta en Perú con cálculos del comportamiento de la atmósfera del 14 de noviembre de 2003.",
+    "quote": "Para la realización del estudio se tomó información del 14 de noviembre del 2003 del análisis y pronóstico de 6 horas de intervalo del modelo regional Eta/SENAMHI."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

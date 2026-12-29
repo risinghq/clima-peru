@@ -44,7 +44,10 @@
       ],
       "place": "carretera Tingo-Kuélap y telecabinas hacia Kuélap",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Kuélap, usar el tramo de carretera de 3 kilómetros aporta más de la mitad del impacto ambiental del sistema de telecabinas.",
@@ -67,7 +70,8 @@
       ],
       "place": "tramo de carretera de 3 km hacia Kuélap",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Kuélap, usar buses eléctricos en los 3 kilómetros de carretera reduciría casi la mitad del impacto de operar el sistema de telecabinas.",
@@ -90,9 +94,17 @@
       ],
       "place": "carretera de 3 km del sistema de telecabinas de Kuélap",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación corresponde al acceso a Kuélap y a un viaje de ida y vuelta por pasajero; no permite afirmar que todas las telecabinas tengan el mismo impacto. La reducción con buses eléctricos se refiere solo a la fase de operación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los impactos de construir, usar y mantener la carretera Tingo-Kuélap y las telecabinas que dan acceso a Kuélap.",
+    "quote": "En este contexto, se realizó un Análisis de Ciclo de Vida Comparativo para contrastar los impactos ambientales de dos alternativas de infraestructuras de transporte que permiten el acceso al Complejo Arqueológico de Kuélap."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

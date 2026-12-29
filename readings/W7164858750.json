@@ -80,7 +80,8 @@
       ],
       "place": "Chilaco-Lancones, Sullana",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Chilaco-Lancones, aun con el clima habitual, el cultivo de mango podría dejar pérdidas promedio de 22 958,77 soles.",
@@ -103,9 +104,22 @@
       ],
       "place": "Chilaco-Lancones, Sullana",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se basan en 12 productores y en una base climática limitada, por lo que no representan necesariamente a todos los agricultores de la zona. El modelo no fue validado con series históricas más amplias ni con validación cruzada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon posibles resultados económicos en Chilaco-Lancones con datos climáticos de 2023 a 2024 y registros de 12 agricultores.",
+    "quote": "Se aplicó un diseño no experimental y un enfoque mixto con analisis de datos climáticos 2023–2024 y registros de 12 agricultores locales."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar los datos climáticos y validar las simulaciones del riesgo climático en la agricultura.",
+      "quote": "En este sentido, futuras investigaciones podrían integrar bases de datos climáticas de mayor extensión temporal y aplicar técnicas adicionales de validación para fortalecer la capacidad predictiva de los modelos de simulación aplicados al análisis del riesgo climático en sistemas agrícolas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -46,7 +46,8 @@
       ],
       "place": "río Tumbes, estación El Tigre",
       "period": "2006–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Puyango-Tumbes, el satélite calcula menos lluvia de la que cae, sobre todo a mayor altitud; sus datos deben corregirse.",
@@ -67,9 +68,24 @@
       ],
       "place": "cuenca Puyango-Tumbes",
       "period": "2004–2006",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio trabajó principalmente con datos archivados del satélite y solo esperaba que la metodología funcionara con datos en tiempo casi real. Las curvas usadas para relacionar el nivel y el caudal corresponden a 2006 y 2007, porque no había información más reciente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia del satélite con la de estaciones de la cuenca Puyango-Tumbes y probaron una corrección.",
+    "quote": "También se comparó la información del satélite TRMM 3B42 V6 con las estaciones convencionales a nivel mensual."
+  },
+  "recommendations": [
+    {
+      "text": "Emitir la primera alerta en el río Tumbes cuando el caudal pronosticado supere los 450 m3/s.",
+      "quote": "El primer mensaje de alerta deberá ser emitido cuando el caudal pronosticado exceda los 450 m3/s."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

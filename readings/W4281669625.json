@@ -47,9 +47,26 @@
       ],
       "place": "Pampa Grande",
       "period": "hacia 750",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las fechas de los restos arqueológicos y de los cambios del clima tienen márgenes de incertidumbre. La coincidencia en el tiempo no basta para demostrar que el clima causó los cambios en las sociedades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon fechas de cambios culturales en Lambayeque con registros del clima antiguo de Perú y Ecuador entre los años 600 y 1540.",
+    "quote": "Here, we examined the correlations between regional climatic change over the final millennium (600–1540 AD) of pre-European societies in the Lambayeque Valley in northern Peru, the largest contiguous area of irrigable land on the Peruvian coast, specifically the major cultural transitions at about 750 AD, 1100 AD, and 1532 AD (the Spanish Conquest)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con más detalle la relación entre los cambios del clima en la cuenca de Cariaco y los registros de Perú y Ecuador.",
+      "quote": "Future research should investigate these correlations in greater detail."
+    },
+    {
+      "text": "Buscar datos que permitan comprobar si los cambios del clima causaron cambios culturales.",
+      "quote": "In such cases, it is then incumbent on us and other archaeologists to seek data to test the hypothesis of causation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,7 +58,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "15 años después de la tala",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Reducir la cantidad de árboles siete años después de la tala no cambió el balance de carbono en las franjas estudiadas de la Amazonía peruana.",
@@ -75,9 +78,19 @@
       ],
       "place": "Amazonía peruana",
       "period": "7 años después de la tala",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo siguió solo dos franjas, por lo que sus resultados no representan toda la Amazonía peruana. Tampoco permite saber qué pasaría con otras formas de tala o manejo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estimaron el movimiento del carbono de los árboles en dos franjas taladas de la Amazonía peruana durante 15 años después de la tala.",
+    "quote": "Aboveground carbon dynamics were estimated in two strips (30 m × 150 m) clear‐cut in the Peruvian Amazon following 15 years after clearing."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

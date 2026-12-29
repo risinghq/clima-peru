@@ -42,7 +42,8 @@
       ],
       "place": "sierra sur del Perú",
       "period": "enero de 2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la estación de Angostura, en la sierra sur del Perú, cayó hasta 60 milímetros de lluvia en un día entre el 1 y el 12 de febrero.",
@@ -68,9 +69,17 @@
       ],
       "place": "estación de la Angostura",
       "period": "1–12 de febrero de 2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Es un estudio de caso de un episodio y no permite atribuir todas las lluvias del sur peruano a este vórtice. Los registros de lluvia provienen de solo cinco estaciones, por lo que no describen cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes de satélite y registros de lluvia de cinco estaciones de la sierra sur del Perú, junto con cálculos de las primeras 24 horas de un modelo del tiempo.",
+    "quote": "Así también se analizó las imágenes de satélite GOES08, y los registros de precipitación de 5 estaciones meteorológicas de la sierra sur del Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

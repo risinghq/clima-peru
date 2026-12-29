@@ -54,9 +54,22 @@
       ],
       "place": "paso de Porculla",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio modela condiciones climáticas favorables, pero no midió directamente el movimiento de aves ni el intercambio de genes. Sus reconstrucciones del pasado dependen de que las preferencias climáticas de las especies se hayan mantenido.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con datos del clima actual y pasado dónde podrían vivir 41 especies de aves y cruzar los Andes.",
+    "quote": "Empleamos modelos de la distribución potencial de especies basados en datos de clima actual e histórico para examinar escenarios de dispersión a través de los Andes en 41 especies de aves neotropicales de tierras bajas con diferentes afinidades de hábitat."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con detalle el intercambio genético entre poblaciones de aves a través de los Andes.",
+      "quote": "Following the era of documenting general patterns of population structure across the Andes (Smith et al., 2014 and references therein), a fruitful area of inquiry for future work in the field would be to examine fine-grain patterns of genetic exchange integrating tools from landscape genetics with species distribution modeling."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

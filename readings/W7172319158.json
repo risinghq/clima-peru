@@ -118,7 +118,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2005–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, las concesiones no maderables y tierras indígenas frenaron parte de la pérdida de bosque esperada.",
@@ -140,7 +143,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2005–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, las concesiones mineras tuvieron más emisiones por pérdida de bosque que zonas comparables.",
@@ -162,9 +168,36 @@
       ],
       "place": "Amazonía peruana",
       "period": "2005–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis no incluyó todas las formas de conservación posibles en la Amazonía peruana. Las emisiones de carbono son estimadas y no incluyen el carbono bajo tierra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mapas de pérdida de bosque y datos de carbono de zonas similares de la Amazonía peruana entre 2005 y 2021.",
+    "quote": "Specifically, we quantify and compare the impacts of PAs, ILs, NTCs, LCs, and MCs on forest loss and associated carbon emissions between 2005 and 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Apoyar a las comunidades indígenas de la Amazonía peruana para acceder a ingresos del bosque mediante actividades que cuiden la biodiversidad.",
+      "quote": "It is thus key to support Indigenous Communities in co-designing and accessing financial mechanisms that allow them to receive forest-based income through activities that do not harm biodiversity."
+    },
+    {
+      "text": "Apoyar a las comunidades indígenas de la Amazonía peruana para vigilar la biodiversidad y controlar la extracción insostenible y las actividades ilegales.",
+      "quote": "It is also crucial to support these Indigenous Communities in the monitoring of biodiversity outcomes and in the control of unsustainable extractive activities like mining or logging, and of illegal activities like cultivation of illicit crops, which are harmful to biodiversity78–80."
+    },
+    {
+      "text": "Dar a los pueblos indígenas participación directa en las políticas ambientales y forestales y fondos para gestionar sus tierras.",
+      "quote": "Acknowledging their contribution through the opening of spaces for their direct participation in environmental and forestry policy-making and through the provision of funding to support their manifold approaches to land governance is necessary."
+    },
+    {
+      "text": "Investigar qué prácticas de manejo y condiciones ayudan a reducir la pérdida de bosque en las concesiones maderables.",
+      "quote": "While there is evidence that the effectiveness of LCs in preventing forest loss is higher in areas with higher deforestation pressure82, more studies on LCs are needed to understand what factors and which management conditions help reducing forest loss."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

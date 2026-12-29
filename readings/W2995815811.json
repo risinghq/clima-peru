@@ -131,7 +131,8 @@
       ],
       "place": "región MAP",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los incendios dejan pérdidas estimadas en unos 16 millones de dólares al año en Madre de Dios, Acre y Pando.",
@@ -154,7 +155,8 @@
       ],
       "place": "frontera de Madre de Dios, Acre y Pando",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las acciones públicas para prevenir incendios están más coordinadas en Acre que en Madre de Dios y Pando.",
@@ -175,9 +177,17 @@
       ],
       "place": "región MAP",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El aumento del riesgo corresponde a un escenario pesimista de clima y uso de la tierra, no a una predicción segura. Las pérdidas económicas son estimadas y el proyecto aún esperaba evaluar las estrategias comunitarias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la probabilidad de incendios con una proyección de cambios del clima y del uso de la tierra en Madre de Dios, Acre y Pando.",
+    "quote": "Our results of a pessimistic climate‐land‐use projection suggest an increase of more than 100% of the area with high fire probability."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

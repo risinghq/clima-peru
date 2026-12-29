@@ -41,7 +41,10 @@
       ],
       "place": "alrededores de Oxapampa",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Cerca de Oxapampa, los bosques almacenan más carbono en las capas superiores del suelo que los otros terrenos estudiados.",
@@ -61,9 +64,19 @@
       ],
       "place": "alrededores de Oxapampa",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación se hizo en parcelas cercanas a Oxapampa y no permite generalizar los resultados a todo el Perú. No encontrar una diferencia estadística en la vegetación no prueba que las cantidades sean idénticas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 47 parcelas de cafetales con árboles, bosques y pastizales con árboles cerca de Oxapampa en 2022, y estimaron el carbono en plantas, raíces y suelo.",
+    "quote": "Research was conducted in the autumn of 2022 with focus on three main types of land use: coffee agroforestry plantations, montane tropical forests and silvopastoral systems."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

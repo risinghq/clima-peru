@@ -87,7 +87,10 @@
       ],
       "place": "turbera del sur-centro de los Andes peruanos",
       "period": "últimos 2500 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las últimas décadas, el calentamiento coincidió con más sedimentos en una turbera del sur de los Andes peruanos.",
@@ -105,9 +108,17 @@
       ],
       "place": "turbera del sur-centro de los Andes peruanos",
       "period": "últimas décadas",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite separar cuánto del aumento de minerales se debe al cambio de lluvia a nieve y cuánto al uso del suelo. Se analizó una sola turbera, por lo que los resultados no necesariamente representan a todas las turberas andinas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reconstruyeron unos 2 500 años de cambios en la materia orgánica de una turbera de los Andes peruanos usando una muestra de 96 cm de profundidad.",
+    "quote": "Here we reconstruct Late Holocene changes in organic matter (OM) accumulation and preservation over the last ∼2500 years in a peatland of the south-central Peruvian Andes (4210 m a.s.l.) using the 96-cm APA01 core."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

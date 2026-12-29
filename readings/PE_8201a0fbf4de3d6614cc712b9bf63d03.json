@@ -42,7 +42,8 @@
       ],
       "place": "Jayllihuaya, Puno",
       "period": "junio–septiembre de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, convertir la basura orgánica en abono podría cubrir una necesidad de nitrógeno de cultivos en 3 125 hectáreas al año.",
@@ -65,9 +66,22 @@
       ],
       "place": "ciudad de Puno",
       "period": "por año",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El ensayo fue piloto en Jayllihuaya y no midió directamente cuánto metano o gases de efecto invernadero se evitó. Tampoco probó el compost en cultivos ni verificó que toda la basura orgánica de la ciudad pueda segregarse y procesarse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la descomposición de residuos orgánicos en pilas dentro y fuera de un invernadero en Jayllihuaya, Puno, durante tres meses.",
+    "quote": "Compost piles were evaluated at different compositions to take advantage of household organic waste from the city of Puno in the period from June to September 2015."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la separación de residuos en Puno mediante sensibilización, multas y otros incentivos económicos.",
+      "quote": "Este hecho nos hace concluir que se debe aplicar instrumentos de sensibilización con mayor intensidad aplicando multas y otros incentivos económicos, pero también generar condiciones para que la segregación sea eficiente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

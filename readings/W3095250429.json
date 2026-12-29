@@ -71,7 +71,10 @@
       ],
       "place": "Ucayali",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En distritos de Ucayali, la pérdida de bosque coincide con la producción de palma aceitera.",
@@ -91,9 +94,34 @@
       ],
       "place": "distritos de Ucayali",
       "period": "2013–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La coincidencia entre palma y deforestación no demuestra que el cultivo haya causado la pérdida de bosque. Las emisiones por convertir bosques en palmares son estimaciones de un escenario, no mediciones de una conversión real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon en distritos de Ucayali la ubicación de la pérdida de bosque y de los cultivos, incluida la palma aceitera.",
+    "quote": "Análisis espacialmente explícitos para distritos de la región de Ucayali indican asociaciones geográficamente dispersas entre la deforestación y la producción de commodities agropecuarios, donde se incluye la palma aceitera."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer nuevas plantaciones de palma en zonas ya deforestadas y degradadas de Ucayali y evitar convertir bosques.",
+      "quote": "Los planes regionales deben estar enfocados al establecimiento de nuevas plantaciones en zonas ya deforestadas y degradadas, principalmente praderas, y evitar la conversión de nuevas áreas de bosque primario o zonas en regeneración."
+    },
+    {
+      "text": "Usar los fertilizantes de manera racional en los cultivos de palma de Ucayali.",
+      "quote": "Las prácticas de manejo del cultivo para la reducción de emisiones deben ser orientadas a la reducción de las emisiones por el cambio en el uso del suelo y al manejo racional de fertilizantes."
+    },
+    {
+      "text": "Identificar las cantidades de fertilizante más convenientes para los suelos de Ucayali y los insumos más rentables.",
+      "quote": "Es necesario identificar los niveles económicamente óptimos de fertilización, así como los insumos más costo-eficientes para la región, de acuerdo con las características de sus suelos."
+    },
+    {
+      "text": "Diversificar la producción en las chacras de Ucayali para reducir los riesgos de mercado y de enfermedades de los cultivos.",
+      "quote": "Se recomienda la diversificación productiva en la chacra para mitigar los riesgos de mercado y fitosanitarios, dada su alta sensibilidad a las caídas de precio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

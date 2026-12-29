@@ -44,7 +44,10 @@
       ],
       "place": "distrito de Pampas de Hospital",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Pampas de Hospital, cuatro de cada diez personas quedaron disconformes con quienes revisaron los daños de sus viviendas para dar ayuda.",
@@ -67,9 +70,36 @@
       ],
       "place": "distrito de Pampas de Hospital",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La encuesta midió percepciones en un solo momento y el análisis fue correlacional; no permite afirmar que la ayuda causó la satisfacción ni generalizar a todo Tumbes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 294 familias que recibieron ayuda en Pampas de Hospital tras el Niño costero de 2017, con 40 preguntas sobre la ayuda y su satisfacción.",
+    "quote": "En la presente investigación se ha considerado como muestra a 294 familias beneficiarias con ayuda humanitaria durante el fenómeno el niño costero en el distrito de Pampas de Hospital; con quienes se ha elaborado una investigación descriptiva correlacional, utilizando como instrumento una encuesta de 40 interrogantes de dos variables y sus respectivas dimensiones que nos ayudarán a obtener información relevante acerca de la satisfacción de la población con referencia a la ayuda humanitaria;"
+  },
+  "recommendations": [
+    {
+      "text": "Crear brigadas comunitarias de defensa civil en los sectores y caseríos para responder con rapidez a emergencias.",
+      "quote": "6.3 Promover la implementación de brigadas comunitarias de defensa civil en los diferentes sectores o caseríos donde se quiera brindar atención oportuna de inmediata respuesta ante cualquier evento de origen natural que se pueda suscitar en dicha jurisdicción."
+    },
+    {
+      "text": "Actualizar periódicamente los planes de respuesta ante lluvias, sismos y otros eventos recurrentes.",
+      "quote": "6.2 Actualizar periódicamente los Planes de Contingencia ante cualquier evento recurrente que se pueda presentar (precipitaciones, sismos, tsunami, activación de quebradas, etc.)."
+    },
+    {
+      "text": "Promover la coordinación permanente entre los grupos de trabajo y las plataformas de defensa civil para vigilar posibles emergencias.",
+      "quote": "6.1 Las autoridades deben promover la permanente interacción de los Grupos de Trabajo Regional, Provinciales y Distritales de Gestión del Riesgo de Desastres y las Plataformas Regional, Provinciales y Distritales de Defensa Civil, la cual permitirá mostrarse en constante monitoreo ante cualquier evento de origen natural que se pueda suscitar en nuestra Región."
+    },
+    {
+      "text": "Conocer los recursos disponibles para atender a las localidades afectadas por eventos naturales.",
+      "quote": "6.4 Conocer muy de cerca los recursos movilizables con que cuentan para poder brindar una atención oportuna a la jurisdicción que sufra alguna alteración por los embates de la naturaleza."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

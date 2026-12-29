@@ -78,9 +78,24 @@
       ],
       "place": "Tamshiyacu",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El modelo no permite afirmar que la diversificación funcionará igual para todos los hogares. Los efectos también dependen del tipo de trabajo, la cercanía a los ríos y el relieve local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon cómo cambian los medios de vida ante distintos escenarios de sequía e inundación en Tamshiyacu, en la Amazonía peruana.",
+    "quote": "Using a system dynamics model, we simulate shifts in livelihoods under varying drought-flood scenarios."
+  },
+  "recommendations": [
+    {
+      "text": "Promover políticas públicas que diversifiquen los medios de vida y aseguren el uso sostenible de los recursos en Tamshiyacu.",
+      "quote": "The results also highlight the need for public policies that promote economic diversification and sustainable resource management to enhance community resilience in the face of increasing climate extremes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -50,9 +50,19 @@
       ],
       "place": "Miraflores",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuánto carbono adicional se almacena con la rotación ni permite calcular cuánto reduce el cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono de suelos con distintos usos y examinaron la composición de su materia orgánica en la zona de Miraflores, en los Andes peruanos.",
+    "quote": "This system alternates 2-4 years of cultivation with 9-11 years of regeneration, In our study, we quantified soil carbon stocks in several soil carbon fractions—total organic carbon, labile carbon, soluble organic carbon—as well as associated aluminium, iron and calcium pools."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

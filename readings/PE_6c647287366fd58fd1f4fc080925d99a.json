@@ -38,9 +38,23 @@
       ],
       "place": "Perú",
       "period": "1981–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El mapa describe condiciones promedio de 1981–2010 y no predice por sí solo cómo cambiará el clima. Los resultados de salud solo corresponden a las zonas y periodos estudiados; no permiten generalizar a todo Piura o Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Aumentar la información de estaciones meteorológicas distribuidas en el Perú para mejorar las estimaciones de lluvia y temperatura.",
+      "quote": "Para obtener una mejor estimación en la interpolación espacial de las variables meteorológicas, se debería aumentar la cantidad de información climática de estaciones meteorológicas convencionales distribuidas en el país, con lo cual incrementaría la habilidad de estimación de la variable a explicar en el modelo de regresión lineal múltiple."
+    },
+    {
+      "text": "Investigar cómo afectan las olas de calor a la salud humana en las zonas evaluadas.",
+      "quote": "Dichos resultados señalan la necesidad de seguir investigando la dinámica en el efecto de las olas de calor y la salud humana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

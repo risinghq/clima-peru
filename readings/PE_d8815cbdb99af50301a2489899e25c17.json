@@ -45,7 +45,8 @@
       ],
       "place": "región Amazonas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si el desarrollo sigue como en esos escenarios, Amazonas podría calentarse hasta 10 °C, con menos lluvia al norte y más al suroeste.",
@@ -70,9 +71,17 @@
       ],
       "place": "región Amazonas",
       "period": "2041–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio modela la aptitud territorial, pero no mide la producción real de miel ni la respuesta de las abejas. Sus mapas no permiten saber cuánto disminuirá la cosecha.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la aptitud para criar abejas en Amazonas con mapas basados en 11 criterios climáticos, topográficos y ambientales.",
+    "quote": "Los mapas de aptitud se generaron utilizando 11 criterios: cuatro climáticos, tres topográficos, y cuatro ambientales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

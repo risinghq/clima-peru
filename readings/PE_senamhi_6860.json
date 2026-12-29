@@ -67,7 +67,8 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una alerta contra las heladas podría generar 2,7 millones de dólares al año para la quinua de Puno.",
@@ -90,7 +91,10 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En dos comunidades de Puno, los talleres hicieron que los agricultores confiaran más en los pronósticos.",
@@ -111,9 +115,32 @@
       ],
       "place": "Churo López y Ccamara, Puno",
       "period": "2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los talleres se probaron solo en dos comunidades, por lo que no permiten afirmar que el resultado se repita en todo Puno. El valor de la alerta supone que los agricultores la entienden, confían en ella y aplican medidas preventivas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 726 pequeños agricultores en 15 distritos de Puno y realizaron talleres mensuales en dos comunidades durante la campaña agrícola 2017-18.",
+    "quote": "To gain evidence for the intervention, we conducted a repre­sentative survey with 726 small-scale farmers in 15 districts in the Puno region."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el acceso de los agricultores a servicios financieros, mercados, protección social y ayuda del Gobierno.",
+      "quote": "The evidence brought forth by the project made it clear that ac-cess to formal financial services, crop markets, social protecti-on and governmental aid have to be strengthened in order to mitigate the long-term negative consequences arising from these events."
+    },
+    {
+      "text": "Dar atención especial a la descentralización de los servicios meteorológicos en los países donde se aplican.",
+      "quote": "Particular attention must therefore be paid to the decentralization of meteoro-logical services in the implementation countries."
+    },
+    {
+      "text": "Adaptar los servicios climáticos a las necesidades de las personas pobres, con menos educación y de las mujeres.",
+      "quote": "In other words, we should strive to make climate services more inclusive, by paying particular attention to the needs and constraints of the most vulnerable and marginalized popu-lation groups, which encompass the poor, the low-educa-ted and women, as underlined by the evidence gained in this project."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -37,7 +37,8 @@
       ],
       "place": "mar frente a Ecuador y Perú",
       "period": "1935–1957",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño de 1939, el agua cálida se acercó más a la costa norte del Perú en otoño que en verano.",
@@ -57,9 +58,30 @@
       ],
       "place": "mar frente al norte del Perú",
       "period": "1938–1939",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones en mar abierto fueron escasas y algunos años estuvieron poco representados. El autor señala que hacen falta más observaciones para explicar con seguridad cómo se desarrolla El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron temperaturas de la superficie del mar registradas por barcos comerciales en el Pacífico tropical oriental entre 1935 y 1957.",
+    "quote": "The plotted averages are simply the arithmetic mean of all individual measurements during 1935­ 57 for each season within each square."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener la observación continua de las temperaturas del agua frente a Costa Rica.",
+      "quote": "Estas relaciones hacen aparecer el caso valioso para que en el futuro se mantenga en observación los regis-tros continuos de las temperaturas del agua frente a Costa Rica."
+    },
+    {
+      "text": "Investigar futuros fenómenos de El Niño con mejores datos del aire y del océano.",
+      "quote": "Muchos futuros fenómenos de \"El Niño\" deben ser investigados con mejores recolecciones de datos, tanto atmosféricos como oceánicos, antes de que uno se puede sentir seguro para establecer una teoría comprensiva sobre \"El Niño\"."
+    },
+    {
+      "text": "Investigar si el movimiento de aguas profundas hacia la superficie puede mantener ciclos de dos años.",
+      "quote": "Sugiero que se considere si el modelo de afloramiento oceánico es capaz de mantener oscilaciones internas de un período de dos años o no."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": "2004–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Santa, la disminución del agua apareció en la mayoría de conflictos que tuvieron violencia.",
@@ -69,9 +70,26 @@
       ],
       "place": "cuenca del río Santa",
       "period": "2004–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis se basó en un número pequeño de conflictos y no permite establecer relaciones de causa y efecto. Los reportes de la Defensoría podrían no haber registrado todos los actos de violencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron 23 conflictos socioambientales de la cuenca del Santa en los reportes mensuales de la Defensoría del Pueblo entre 2004 y 2019.",
+    "quote": "The article identified and examined 23 socio-environmental conflicts in the Peruvian Ombudsman’s monthly reports between 2004 and 2019."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar por qué los reportes de la Defensoría del Pueblo no mencionan factores climáticos.",
+      "quote": "Further qualitative exploration into why the Ombudsman reports fail to mention climatic factors should be conducted by analysing the Peruvian political and social considerations surrounding the Ombudsman’s Office itself."
+    },
+    {
+      "text": "Investigar los vínculos entre los problemas ambientales y la cooperación entre partes enfrentadas.",
+      "quote": "Further research, including regression modelling, would be needed to explore fully the causal links between environmental problems triggering cooperation among normally hostile parties."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

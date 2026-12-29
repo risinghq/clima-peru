@@ -60,7 +60,8 @@
       ],
       "place": "ciudad de Tacna",
       "period": "últimas dos décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tacna, las superficies de asentamientos informales llegan a estar 4,7 °C más calientes que las de zonas urbanas formales.",
@@ -84,7 +85,8 @@
       ],
       "place": "asentamientos informales de Tacna",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Tacna no tiene una entidad que dirija de forma integrada la respuesta al calor urbano, y las acciones quedan repartidas entre varias oficinas.",
@@ -104,9 +106,36 @@
       ],
       "place": "Tacna",
       "period": "2015–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las temperaturas son de la superficie, no necesariamente del aire que sienten las personas. El estudio no demuestra cuánto reducirían el calor las propuestas ni sus efectos directos en la salud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes térmicas de Tacna, revisaron planes de 2015 a 2025 y consultaron a 25 representantes del gobierno, la academia y la sociedad civil.",
+    "quote": "A mixed-methods methodology was employed, combining the analysis of high-resolution thermal imagery with an institutional assessment and 25 semi-structured interviews with key stakeholders from local government, academia, and civil society."
+  },
+  "recommendations": [
+    {
+      "text": "Crear en Tacna una oficina que coordine la respuesta al calor urbano entre distintos sectores.",
+      "quote": "First, the creation of an Urban Climate Resilience Office is proposed, an autonomous technical entity with multisectoral coordination capacity."
+    },
+    {
+      "text": "Establecer en Tacna normas de construcción que tengan en cuenta el clima.",
+      "quote": "Second, the development of bioclimatic design ordinances is recommended."
+    },
+    {
+      "text": "Crear en Tacna espacios donde vecinos, estudiantes y especialistas midan juntos el calor.",
+      "quote": "Third, the establishment of citizen laboratories for participatory thermal monitoring is encouraged."
+    },
+    {
+      "text": "Explorar formas de financiar proyectos contra el calor en las zonas más vulnerables de Tacna.",
+      "quote": "Additionally, innovative climate financing mechanisms should be explored, such as municipal green bonds or decentralized adaptation funds, enabling the allocation of resources to specific UHI mitigation projects, particularly in the most vulnerable areas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

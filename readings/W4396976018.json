@@ -84,7 +84,8 @@
       ],
       "place": "cuenca del río Jequetepeque, aguas arriba del reservorio Gallito Ciego",
       "period": "2021–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Jequetepeque, el caudal anual podría subir 43% en promedio hasta 2080, sin variar por el uso de la tierra.",
@@ -108,9 +109,17 @@
       ],
       "place": "cuenca del río Jequetepeque, aguas arriba del reservorio Gallito Ciego",
       "period": "2021–2080",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de un modelo bajo escenarios específicos, no mediciones futuras. El texto no permite afirmar que las medidas verdes eliminarán la erosión o el sedimento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las condiciones de 1981 a 2010 y escenarios de clima y uso de la tierra para 2021 a 2080, aguas arriba del embalse Gallito Ciego.",
+    "quote": "Climate change scenarios (SSP2-4.5 and SSP5-8.5) and land use scenarios [three green measures scenarios (GMSs) and one trend scenario] were simulated for the period 2021−2080."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

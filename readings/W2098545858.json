@@ -58,9 +58,30 @@
       ],
       "place": "El Caucho, Bosque Nacional de Tumbes",
       "period": "1983–1988",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las visitas fueron puntuales y no permiten medir tendencias climáticas de largo plazo. Tampoco permiten atribuir todos los cambios de presencia de las aves únicamente al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron aves en el Bosque Nacional de Tumbes durante visitas entre febrero y marzo de 1986 y en julio de 1988, y grabaron sus cantos.",
+    "quote": "The area was revisited by M.K. (25 February to 3 March 1986) and by T.A.P. and W.H.W. (23-27 July 1988)."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger por completo las plantas y los animales del Bosque Nacional de Tumbes.",
+      "quote": "For these reasons, we strongly recommend that steps be taken fully to protect the flora and fauna of this critical area."
+    },
+    {
+      "text": "Examinar las poblaciones de aves de los bosques secos del valle del Marañón.",
+      "quote": "A survey of the Maranon Valley population of this and other dry forest species is also recommended."
+    },
+    {
+      "text": "Realizar un inventario de las plantas del Bosque Nacional de Tumbes.",
+      "quote": "A botanical survey of the area is urgently needed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

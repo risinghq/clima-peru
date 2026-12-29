@@ -51,7 +51,8 @@
       ],
       "place": "costa del Perú",
       "period": "1991",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El Niño podría haber aumentado el contagio del cólera en el Perú después del inicio de la epidemia, en el verano de 1992.",
@@ -69,9 +70,17 @@
       ],
       "place": "costa del Perú",
       "period": "1992",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio plantea hipótesis y no demuestra que El Niño haya causado la epidemia. Tampoco permite atribuir el brote a una sola vía o zona del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron la relación entre el ciclo de El Niño y el cólera en el Perú desde una perspectiva que considera las distintas dimensiones del ciclo.",
+    "quote": "A “climate affairs” approach is employed as a conceptual framework to incorporate ENSO’s multidimensional nature and to generate new hypotheses about the ENSO and cholera association in Peru."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

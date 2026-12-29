@@ -42,7 +42,8 @@
       ],
       "place": "Valle de los Volcanes, Andagua",
       "period": "octubre de 1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Andagua, el sol llegó a brillar once horas y media durante la campaña de medición de octubre de 1998.",
@@ -65,9 +66,26 @@
       ],
       "place": "Valle de los Volcanes, Andagua",
       "period": "octubre de 1998",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las mediciones duraron solo diez días y se hicieron en una época poco adecuada para evaluar viento y radiación. Por eso no representan todo el año ni permiten confirmar por sí solas el potencial energético permanente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada hora el viento, la radiación, las nubes y las horas de sol durante diez días en Andagua, Arequipa.",
+    "quote": "Para la recolección de información se procedió a realizar observaciones horarias de los parámetros de velocidad y dirección del viento, rad¡ac¡ón solar, nubosidad y horas de brillo solar, (Ver fotos No 9 y 10)."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar viajes de medición de forma continua en épocas favorables para conocer mejor el viento y la radiación solar.",
+      "quote": "Como dijéramos anteriormente, la red de estaciones meteorológicas del SENAMHI no fue diseñada con la finalidad de evaluar la energía solar y eólica y es por eso que las condiciones reales de estos recursos se estaría subest¡mando de alguna manera, por lo tanto se sug¡ere que los viaies de prospecrión se real¡cen de manera crntínua, en épocas donde las condiciones meteorológicas sean favorables para contar con información real y confiable y compararla con la cl¡matológica que tenemos."
+    },
+    {
+      "text": "Dar al servicio meteorológico un sistema de cómputo para crear una base de datos.",
+      "quote": "En tal sentido se sugiere apoyar esta actividad, proporc¡onando un sistema cle cómputo para la implementacion de una base de datos, ya que finalmente será el SENAIT¿IH| guien proporc¡one al Sector de Energía y Minas, ¡nstrumentos tácnicos que favorezcan la ¡mplem€ntación de políticas compatibles con objetivos de Desanollo Sustentable."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

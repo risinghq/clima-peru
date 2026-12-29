@@ -39,9 +39,28 @@
       ],
       "place": "mar peruano",
       "period": "a largo plazo",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Por su enfoque cualitativo y exploratorio, la tesis no permite calcular cuánta energía producirían los parques ni cuánto costaría desarrollarlos. Tampoco demuestra que los proyectos sean económicamente viables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron entrevistas y conferencias de actores del sector para identificar condiciones para desarrollar parques eólicos marinos en Perú.",
+    "quote": "El estudio tiene tres objetivos específicos: desarrollar un marco exploratorio que contemple los factores clave para el desarrollo de parques eólicos offshore; recolectar reflexiones y experiencias de actores relevantes mediante entrevistas y conferencias; y analizar la información recolectada para identificar implicancias en el mercado eólico offshore y delinear acciones que promuevan su desarrollo sostenible."
+  },
+  "recommendations": [
+    {
+      "text": "Adaptar la infraestructura eléctrica y desarrollar capacidades locales para los parques eólicos marinos en Perú.",
+      "quote": "Se proponen acciones para adaptar la infraestructura eléctrica, desarrollar capacidades locales y fomentar la diversificación energética."
+    },
+    {
+      "text": "Crear un mapa detallado del viento marino para desarrollar parques eólicos en Perú.",
+      "quote": "Se concluye que el desarrollo de parques eólicos offshore en Perú tiene un considerable potencial a largo plazo, pero requiere inversión en infraestructura y la creación de un atlas eólico marino detallado."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

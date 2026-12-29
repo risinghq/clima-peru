@@ -45,9 +45,24 @@
       ],
       "place": "laguna Palcacocha y Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El análisis depende de escenarios y variables inciertas. No permite predecir cuándo ocurriría un desborde.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon escenarios de inundación, sus consecuencias y los costos de medidas para las lagunas Palcacocha, en Perú, e Imja, en Nepal.",
+    "quote": "The decision making methodology consists of 1) identifying flooding scenarios, 2) evaluating the consequences of flooding scenarios, and 3) a nuanced (in terms of the inclusion of intangibles and probabilistic events) economic analysis of flood consequences and adaptation options."
+  },
+  "recommendations": [
+    {
+      "text": "Bajar la laguna Palcacocha 30 m e instalar un sistema de alerta de emergencia para reducir el riesgo de inundación en Huaraz.",
+      "quote": "At Lake Palcacocha it was determined that a GLOF would result in substantial damage to the city of Huaraz and the best decision is to lower the lake 30 m and install an emergency warning system (EWS)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -46,7 +46,8 @@
       ],
       "place": "quebrada Cusipata",
       "period": "14 de marzo de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Tras Yaku, una simulación mostró que los diques dañados de Cusipata dejaban pasar el huayco hacia las zonas media y baja.",
@@ -66,7 +67,8 @@
       ],
       "place": "quebrada Cusipata",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Cusipata, conocer cuánta lluvia puede activar un huayco ayudaría a alertar, pero hacen falta más datos para afinar el cálculo.",
@@ -86,9 +88,32 @@
       ],
       "place": "quebrada Cusipata",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El umbral se estimó con los datos de una sola temporada y los autores indican que debe ajustarse con más eventos. El estudio no permite saber cuántos huaycos ocurrirán en el futuro ni extrapolar estos resultados a otras quebradas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el recorrido del huayco en Cusipata durante Yaku, con datos de lluvia, mapas del terreno y estudios previos.",
+    "quote": "La investigación se llevó a cabo en dos fases: simulación hidrológica para estimar la escorrentía con el software Lekan y modelado del flujo de detritos con el software RAMMS."
+  },
+  "recommendations": [
+    {
+      "text": "Usar los límites de lluvia calculados para Cusipata para mejorar las alertas tempranas.",
+      "quote": "Se propone usar los umbrales de lluvia definidos a escala local en este estudio para mejorar los sistemas de alerta temprana."
+    },
+    {
+      "text": "Revisar la infraestructura de protección de Cusipata ante eventos extremos.",
+      "quote": "El evento generó la falla de uno de los diques, destacando la necesidad de revaluar la infraestructura en contextos de eventos extremos."
+    },
+    {
+      "text": "Analizar cómo varían las lluvias entre lugares y evaluar diseños de diques para reducir riesgos en Cusipata.",
+      "quote": "A futuro, se recomienda incorporar análisis de variabilidad espacial de las precipitaciones y evaluar estrategias de mitigación, como el diseño óptimo de diques, para reducir riesgos en eventos similares."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

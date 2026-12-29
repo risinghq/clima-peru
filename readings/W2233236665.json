@@ -55,9 +55,19 @@
       ],
       "place": "Perú y Alemania",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no precisa de qué zonas del Perú procedían los espárragos ni los años de los datos. La comparación se refiere al abastecimiento del mercado alemán.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones de espárragos de Alemania y de otros países, incluido Perú, con datos de fincas y cadenas de suministro durante 11 años de cultivo.",
+    "quote": "These included four Asparagus sources to extent the short cultivation period in Germany a) forcing local asparagus by soil heating, or sourcing of imports b) from e.g. Turkey or Greece by truck or by c) ship or d) plane from Peru, different supply chains and the unproductive first years after planting within 11 years of an asparagus plantation according to PAS 2050 for horticulture (BSI, 2012), using 1 kg asparagus as functional unit with system boundaries from plantlet to end of life at consumer stage."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,9 +58,22 @@
       ],
       "place": "cuenca baja del río Piura",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio usa un solo evento y condiciones de flujo estable, por lo que no permite representar bien inundaciones que cambian con el tiempo o tienen varios picos. La validación satelital se basó en profundidades reconstruidas y tuvo incertidumbre interpretativa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon profundidades simuladas con estimaciones obtenidas de una imagen satelital de la inundación del 10 de abril de 2017 en el bajo Piura.",
+    "quote": "The methodology relied on the visual delineation of the flood extent and elevation-based reconstruction of water depths along 6 cross-sections, providing a feasible proxy for model evaluation in the absence of in-situ measurements."
+  },
+  "recommendations": [
+    {
+      "text": "Enviar equipos de respuesta rápida a recoger marcas de agua o perfiles del terreno tras las inundaciones.",
+      "quote": "Rapid-response field teams should be deployed to collect post-event high-water marks or Global Navigation Satellite System (GNSS) profiles along flooded areas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

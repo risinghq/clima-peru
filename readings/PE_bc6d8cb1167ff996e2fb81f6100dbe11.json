@@ -51,9 +51,20 @@
       ],
       "place": "localidad rural de la región Arequipa",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no informa si el sistema fue instalado ni si alcanzó la temperatura prevista en viviendas reales. Tampoco permite saber cuánto costaría o cuánta energía produciría.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las condiciones geográficas y del tiempo de un poblado rural de Arequipa y simularon un sistema de calefacción.",
+    "quote": "This study analyzes and researches the geographical and meteorological conditions of the region, for validating, through theory and simulations, whether the proposed system can supply the thermal energy required to maintain the indoor temperature at a minimum of 15 °C under extreme conditions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

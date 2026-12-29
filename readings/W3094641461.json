@@ -70,7 +70,8 @@
       ],
       "place": "zona occidental del Perú",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, los caudales podrían subir hacia fines de siglo en puntos del Perú, con cambios distintos según la época del año.",
@@ -89,9 +90,22 @@
       ],
       "place": "Perú",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza cambios en los caudales medios, pero no permite saber cómo cambiarán las inundaciones o sequías extremas. Tampoco evalúa directamente la producción hidroeléctrica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de lluvia y temperatura de 1981 a 2010 con proyecciones futuras y calcularon los caudales en Bolivia, Colombia, Ecuador y Perú.",
+    "quote": "Se ha analizado el periodo histórico 1980-2010, y se han generado proyecciones de cambio climático para el corto plazo (2011-2040), el medio plazo (2041-2070) y el largo plazo (2071-2100) para los escenarios RCP4.5 y RCP8.5 utilizados en el 5° informe del IPCC (Panel Intergubernamental para el Cambio Climático)."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar en detalle los efectos de los cambios previstos sobre los sistemas hidroeléctricos de los países andinos.",
+      "quote": "A partir de estos resultados, sería necesario analizar el efecto sobre el recurso hidroeléctrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

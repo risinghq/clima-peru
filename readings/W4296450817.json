@@ -81,7 +81,10 @@
       ],
       "place": "sistemas agroforestales de cacao de Amazonas",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los cacaotales de Amazonas de más de 29 años, el suelo guarda más carbono que la vegetación sobre él.",
@@ -104,7 +107,10 @@
       ],
       "place": "sistemas agroforestales de cacao de Amazonas",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los cacaotales adultos de Amazonas, los árboles de cordia guardan más carbono que las plantas de cacao.",
@@ -127,9 +133,24 @@
       ],
       "place": "sistemas agroforestales adultos de cacao de Amazonas",
       "period": "2022",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio comparó solo 15 chacras y no permite afirmar que la edad cause por sí sola un mayor almacenamiento. Tampoco representa necesariamente a todos los cacaotales del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el carbono almacenado en árboles, hojas caídas y suelo de 15 chacras de cacao de distintas edades en Amazonas.",
+    "quote": "This study therefore estimated the carbon sequestration in two components, aboveground (cocoa trees, other tree species, and leaf litter) and soil, in 15 fine aroma cocoa AFSs in Amazonas, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Reducir al mínimo la labranza en los cacaotales con cultivos permanentes para conservar el suelo.",
+      "quote": "Conversely, soil degradation, misuse, and mismanagement can result in the depletion of carbon stocks in this component [47]; therefore, cocoa AFSs with perennial crops need minimal tillage for soil conservation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

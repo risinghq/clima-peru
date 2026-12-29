@@ -85,9 +85,30 @@
       ],
       "place": "costa peruana",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones frente a un escenario sin El Niño, no una predicción del crecimiento real del país. El modelo usa datos hasta 2019 y no permite atribuir el resultado a una región o sector específico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo escenarios con y sin El Niño en países andinos, usando datos económicos hasta 2019 y registros de temperatura del mar.",
+    "quote": "Para cuantificar el impacto, se calculan las desviaciones de diferentes proyecciones de escenarios con distintas magnitudes de FEN respecto a un escenario base sin la presencia del fenómeno."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar inversiones en infraestructura que resista fenómenos climáticos extremos en la región andina.",
+      "quote": "Asimismo, se destaca la importancia de priorizar inversiones en infraestructuras resilientes a eventos climáticos extremos, reduciendo la vulnerabilidad de los sectores económicos clave."
+    },
+    {
+      "text": "Formular estrategias de adaptación para ayudar a las economías andinas a recuperarse de los efectos del clima.",
+      "quote": "Por tal motivo, se resalta la necesidad de formular estrategias de adaptación específicas con el objetivo de promover la resiliencia económica y la capacidad de recuperación."
+    },
+    {
+      "text": "Promover el intercambio de prácticas, datos e información entre los países de la región andina.",
+      "quote": "En ese sentido, fomentar la colaboración entre países de la región andina resulta primordial a través de la promoción del intercambio de mejores prácticas, datos e información, entre otros."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

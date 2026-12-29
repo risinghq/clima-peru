@@ -52,7 +52,8 @@
       ],
       "place": "Proyecto Chira-Piura",
       "period": "noviembre de 1982–junio de 1983",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los alrededores de Chulucanas, sobre todo hacia el este, fueron una zona donde parecían iniciarse tormentas intensas.",
@@ -72,9 +73,17 @@
       ],
       "place": "Chulucanas",
       "period": "noviembre de 1982–junio de 1983",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La comparación abarca solo los dos años anteriores y los dos posteriores al periodo de El Niño. La explicación de cómo se originaron y evolucionaron las tormentas se presenta como un escenario posible.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios de lluvia de 66 estaciones del noroeste del Perú entre noviembre de 1982 y junio de 1983 con los de dos años anteriores y dos posteriores.",
+    "quote": "Using rainfall data from 66 stations within the Chira‐Piura Project of northwestern Peru, we have prepared an atlas of histograms and contour maps describing the daily rainfall characteristics of the region during the El Niño period from November 1982 to June 1983."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

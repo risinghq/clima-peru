@@ -75,7 +75,11 @@
       ],
       "place": "estación Vista Florida, Lambayeque",
       "period": "enero–junio de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     },
     {
       "message": "En Vista Florida, Lambayeque, alternar el riego bajó mucho el metano, pero aumentó otro gas que calienta la atmósfera.",
@@ -98,9 +102,24 @@
       ],
       "place": "estación Vista Florida, Lambayeque",
       "period": "enero–junio de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La prueba se hizo en una sola campaña y en una estación experimental de Lambayeque. Lluvias anormales del ciclón Yaku y una interrupción del canal alteraron las condiciones, por lo que los resultados no necesariamente se repiten en todos los campos o temporadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el riego continuo con tres formas de alternar el agua, midiendo gases y cosecha en Vista Florida, Lambayeque, de enero a junio de 2023.",
+    "quote": "Thus, it was analyzed the effect of AWD irrigation at different depths (5, 10, and less than 20 cm below the surface) compared to CF control on methane (CH4) and nitrous oxide (N2O) emissions and rice grain yield."
+  },
+  "recommendations": [
+    {
+      "text": "Centrar las medidas para reducir los gases que calientan el planeta en los cultivos de arroz en reducir las emisiones de metano.",
+      "quote": "Therefore, the most effective measures to reduce GWP and greenhouse gas emissions in rice cultivation should focus on reducing CH4 emissions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

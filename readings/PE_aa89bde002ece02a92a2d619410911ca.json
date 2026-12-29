@@ -65,7 +65,10 @@
       ],
       "place": "Bahía de Ancón",
       "period": "diciembre de 1996–agosto de 1998",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la bahía de Ancón, el impacto biológico de El Niño 1997-98 fue menor que el de 1982-83, aunque ambos eventos tuvieron intensidad similar.",
@@ -86,7 +89,8 @@
       ],
       "place": "Bahía de Ancón",
       "period": "1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la bahía de Ancón, los efectos de El Niño continuaron después del evento, con cambios complejos en las comunidades marinas.",
@@ -107,9 +111,17 @@
       ],
       "place": "Bahía de Ancón",
       "period": "1997–1998",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio se realizó en una sola bahía y en aguas someras, por lo que no permite afirmar que los mismos efectos ocurrieron en toda la costa o el mar peruano. También describe respuestas ecológicas, pero no identifica por separado todas sus causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el plancton, las algas de la orilla y los animales del fondo de la bahía de Ancón entre diciembre de 1996 y agosto de 1998.",
+    "quote": "Se analizó las características de intensidad y precocidad de las respuestas a \"El Niño 1997-98\" manifestada por el fitoplancton superficial, macroalgas de la orilla rocosa y macrobentos de fondo blando en la Bahía de Ancón (11º46' LS y 77211' LW), entre diciembre de 1996 y agosto de 1998."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

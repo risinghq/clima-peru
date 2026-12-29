@@ -42,7 +42,10 @@
       ],
       "place": "Comunidad Nativa Bélgica",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la comunidad nativa Bélgica, las lluvias de 2012 arrasaron el caserío junto al río y llevaron a los pobladores a reubicar sus viviendas en zonas altas.",
@@ -63,9 +66,19 @@
       ],
       "place": "Comunidad Nativa Bélgica",
       "period": "2012–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio analiza principalmente una comunidad y no permite generalizar sus resultados a toda la Amazonía peruana. Sus registros describen asociaciones entre cambios del clima y daños, pero no prueban por sí solos que el cambio climático haya causado cada evento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información previa y realizaron entrevistas y observaciones en la comunidad nativa Bélgica, en Madre de Dios.",
+    "quote": "Se ha revisado la información de trabajos de línea de base social anteriores, se realizó extensivas entrevistas a su presidente y coordinador, y por medio de observaciones en campo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

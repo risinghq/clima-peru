@@ -44,7 +44,8 @@
       ],
       "place": "cuenca del río Chancay-Huaral",
       "period": "1969–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chancay-Huaral, Vichaycocha, Baños y Carac serían las subcuencas que más agua aportan entre diciembre y abril.",
@@ -68,9 +69,26 @@
       ],
       "place": "subcuencas Vichaycocha, Baños y Carac",
       "period": "1969–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La escasez de datos sobre reservorios y otras variables hace que los resultados deban usarse como referencia, no como valores exactos. El estudio no permite estimar con precisión el efecto de cada reservorio sobre los caudales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales en la cuenca Chancay-Huaral, usando datos del clima y de los ríos de 1969 a 2012.",
+    "quote": "La caracterización pluviométrica en la cuenca Chancay-Huaral, se realizó en función de las estaciones pluviométricas: Huayan, Pallac, Carac, y Santa Cruz, incluyendo las estaciones ubicadas en cuencas vecinas: Huamantanga, Huaros, Pariacancha, Pachamachay, Tupe y Yantac, con esta información se elaboró la distribución espacial de la lluvia sobre la cuenca, para el periodo 1969-2012."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar una red de estaciones para medir los caudales en la cuenca Chancay-Huaral.",
+      "quote": "De esta forma se recomienda la implementación de una red hidrométrica en la cuenca Chancay-Huaral."
+    },
+    {
+      "text": "Recoger datos sobre la altura, el área y el volumen de las lagunas embalsadas para conocer su capacidad de almacenamiento.",
+      "quote": "Complementando la primera recomendación, es necesario realizar un levantamiento de la información (altura, área, volumen, etc.) de las lagunas embalsadas, que permitan determinar la capacidad real de almacenamiento para un mejor uso y aprovechamiento del recurso hídrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

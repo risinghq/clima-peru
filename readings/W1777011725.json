@@ -63,7 +63,10 @@
       ],
       "place": "Chato Grande",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En las comunidades consultadas de Piura, los episodios fuertes de El Niño eran más reconocidos que los moderados.",
@@ -84,9 +87,34 @@
       ],
       "place": null,
       "period": "1982–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las consultas reflejan las percepciones de las comunidades en un momento determinado. Sus resultados no necesariamente representan a todas las comunidades de Piura y Puno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron las opiniones de comunidades de Piura y Puno sobre los riesgos climáticos, sus formas de afrontarlos y los cambios en su entorno.",
+    "quote": "Specifically, the TFESSD study set out to capture the perspectives and opinions of communities concerning their vulnerability to climatic hazards, and the role of weather and climate information in relation to other nonformal information sources for anticipating and adapting to climatic extremes."
+  },
+  "recommendations": [
+    {
+      "text": "Adecuar las alertas de El Niño a lo que las comunidades de Piura reconocen como ese fenómeno.",
+      "quote": "This has to be reflected in the dissemination of early warnings of ENSO events."
+    },
+    {
+      "text": "Vincular los pronósticos y las alertas con los conocimientos y las decisiones de las comunidades.",
+      "quote": "Climate forecasts and early-warning systems need to be linked to traditional knowledge systems and decision-making bodies."
+    },
+    {
+      "text": "Mantener la medición de las condiciones del clima en Piura y Puno.",
+      "quote": "Given the sensitivity of Piura and Puno to changes in water resources, it is important that a continuous monitoring of relevant climatic parameters is ensured in the regions."
+    },
+    {
+      "text": "Evaluar si las señales del entorno que usan las comunidades de Piura y Puno ayudan a pronosticar el clima.",
+      "quote": "Given the importance of environmental signals to the acceptance of climate forecasts, further efforts should include a systematic assessment of the validity of promising biophysical indicators."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

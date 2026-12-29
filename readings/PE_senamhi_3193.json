@@ -42,7 +42,8 @@
       ],
       "place": "Costa Verde, Chorrillos",
       "period": "1994–1996",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Costa Verde las nieblas suelen aparecer de abril a setiembre y se estima que duran más de cinco horas al día.",
@@ -65,9 +66,22 @@
       ],
       "place": "Costa Verde, Chorrillos",
       "period": "1994–1996",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La diagnosis es referencial porque no había una estación climática en Costa Verde; usó la estación más cercana. Los periodos medidos son cortos y no permiten describir toda la variabilidad climática de la zona.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de estaciones meteorológicas de Lima para describir el clima de Costa Verde, en Chorrillos, entre julio de 1994 y julio de 1996.",
+    "quote": "La Diagnosis de nieblas y neblinas, se efectúa para las cuatro estaciones, cuyo período de registro es de Julio 1994 a Julio 1996."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones climáticas en Costa Verde y mantenerlas funcionando al menos un año para obtener información de la zona.",
+      "quote": "Para el estudio climático de Ciudad Costa Verde, es necesario la instalación de estaciones climáticas en la zona, que permita generar información meteorológica real con un récord mínimo de funcionamiento de un año, teniendo en cuenta que no existe una estación climática de medida, cuya diagnosis climática que se ha efectuado para Ciudad Costa Verde es solamente referencial."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

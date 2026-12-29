@@ -42,7 +42,10 @@
       ],
       "place": "Andes peruanos",
       "period": "1994–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En las zonas más frías de los Andes centrales y del norte, los ingresos no agrícolas tendieron a subir con la variabilidad del clima.",
@@ -64,7 +67,10 @@
       ],
       "place": "Andes centrales y del norte",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En los Andes centrales y del sur, la familia que vive lejos podría abrir oportunidades fuera de la agricultura ante una mayor variación de temperatura.",
@@ -83,9 +89,19 @@
       ],
       "place": "Andes centrales y del sur",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "No permite afirmar que la variabilidad climática causó por sí sola estos cambios ni que la respuesta sea igual en todos los hogares andinos. Tampoco evalúa qué medidas externas de adaptación funcionarían mejor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon censos agrarios de 1994 y 2012 por distrito y analizaron datos de hogares representativos de provincias rurales andinas.",
+    "quote": "Based on fixed effects models that use a district panel of 1994 and 2012 agrarian censuses, the study finds that households in colder areas (<11˚C during the crop growing season) adapt to increases in climate variability by concentrating their portfolio into more tolerant crops and reducing intercropping (a practice potentially efficient at controlling pest and disease)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

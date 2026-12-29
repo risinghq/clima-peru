@@ -76,7 +76,8 @@
       ],
       "place": "cuenca del río Huallaga",
       "period": "2069–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Incluso con menos lluvia promedio, las crecidas frecuentes podrían crecer en la cuenca del Huallaga hacia fines de siglo.",
@@ -102,7 +103,8 @@
       ],
       "place": "noroeste de la cuenca del río Huallaga",
       "period": "2069–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En zonas de Huallaga, Rioja y Moyobamba podría crecer el área inundada: 7 u 8 de 8 modelos coinciden.",
@@ -125,9 +127,22 @@
       ],
       "place": "provincias de Huallaga, Rioja y Moyobamba",
       "period": "2035–2099",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones varían mucho entre modelos y escenarios. El área inundada no pudo validarse directamente porque no hay observaciones sistemáticas de inundaciones habituales en la cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales y áreas inundadas en la cuenca del Huallaga, usando proyecciones climáticas para 2035–2065 y 2069–2099.",
+    "quote": "We used the hydrological and hydrodynamic model MGB and an approach to select four CMIP6 global climate models (GCMs) representative of extreme conditions (Cold-dry, Cold-wet, Warm-dry, and Warm-wet) for the scenarios SSP2-4.5 and SSP5-8.5, analyzed in two future periods (2035–2065 and 2069–2099)."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar varios escenarios en el ordenamiento territorial y la gestión del riesgo de desastres en la cuenca del Huallaga.",
+      "quote": "This perspective underscores the importance of considering multiple scenarios in land-use planning and disaster risk management, particularly in regions with high climatic and hydrological variability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

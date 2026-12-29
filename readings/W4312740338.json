@@ -49,9 +49,17 @@
       ],
       "place": "Puerto Maldonado",
       "period": "1970–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los datos provienen de una sola estación meteorológica, por lo que no describen necesariamente todo Madre de Dios. El análisis identifica tendencias, pero no demuestra que una causa específica las haya provocado ni permite proyectar el clima futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperatura y lluvia de la estación de Puerto Maldonado entre 1970 y 2017 para calcular sus cambios con el tiempo.",
+    "quote": "Se utilizaron series de temperatura media (Tmean), temperatura máxima (Tmax), temperatura mínima (Tmin) y precipitación (1970-2017) de la estación meteorológica Puerto Maldonado."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

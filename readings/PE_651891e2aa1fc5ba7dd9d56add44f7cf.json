@@ -51,9 +51,22 @@
       ],
       "place": "cuenca de Lima",
       "period": "1997–2001",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no indica si El Niño aumentó o redujo la producción máxima. Sus resultados provienen de cinco establos de Lima y no necesariamente representan a todas las vacas del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon modelos que describen la producción de leche durante la lactación con 8 763 registros de cinco establos de Lima, entre 1997 y 2001.",
+    "quote": "Se usaron 8,763 registros de producción correspondientes a 770 lactaciones, provenientes de 5 establos de Lima, entre los años 1997-2001."
+  },
+  "recommendations": [
+    {
+      "text": "Usar el modelo recomendado para describir la producción de leche durante la lactación en establos de Lima.",
+      "quote": "Sin embargo, el modelo polinomial mostró un EE,, relativamente alto, una tendencia a sobreestimar rendimientos en la lactación tardía y un requerimiento comparativamente alto en el número de registros por lactación, lo cual deja como opción recomendable al modelo gamma incompleto."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

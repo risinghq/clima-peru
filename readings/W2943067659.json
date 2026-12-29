@@ -125,7 +125,8 @@
       ],
       "place": "18 cordilleras peruanas",
       "period": "1970–2010",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "Entre 1970 y 2000, el deshielo aportó un estimado del 7% del agua del río Santa a su paso por Condorcerro, en Áncash.",
@@ -150,7 +151,8 @@
       ],
       "place": "río Santa, Cordillera Blanca",
       "period": "1970–2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, si la temperatura sigue subiendo, habría más agua de deshielo al inicio y menos cuando los glaciares se reduzcan.",
@@ -170,9 +172,17 @@
       ],
       "place": "sub-cuencas altas de los Andes peruanos",
       "period": "futuro",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no permite saber cuándo ocurrirá la reducción del aporte glaciar ni cuánto disminuirá el agua disponible. Tampoco demuestra que el aumento de temperatura sea la única causa del retroceso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los cambios en la superficie de los glaciares de 18 cordilleras peruanas desde los años setenta, con imágenes satelitales y fotografías aéreas.",
+    "quote": "Usando imágenes satelitales y fotografías aéreas, ha sido posible calcular las variaciones en la extensión de los glaciares de las 18 cordilleras peruanas desde los años 1970s."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,7 +41,8 @@
       ],
       "place": "Lomas de Lachay",
       "period": "1998–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Para vigilar el estado de las Lomas de Lachay, la propuesta recomienda seguir plantas nativas, escarabajos y aves.",
@@ -62,9 +63,22 @@
       ],
       "place": "Lomas de Lachay",
       "period": "1998–2010",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio se realizó solo en las Lomas de Lachay y en años específicos, por lo que sus resultados no representan a todas las lomas del Perú. Las comparaciones no permiten atribuir todos los cambios directamente a El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de plantas, aves y escarabajos de 31 parcelas de la Reserva Nacional de Lachay, tomados entre 1998 y 2002 y en 2010.",
+    "quote": "Se emplearon los datos registrados en campo entre 1998-2001, y 2010 en 31 parcelas con 3 niveles de perturbación antrópica (12B, 8M, 11A), 15 muestreos para plantas y aves, y 19 muestreos para coleópteros porque se incorporan datos del 2002."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar las plantas nativas y propias de las Lomas de Lachay para seguir los cambios en su diversidad.",
+      "quote": "La mayoría de las variables evaluadas presentaron una alta variabilidad al parecer por la alta variabilidad de algunos factores abióticos como la precipitación influenciadas por el ENSO y el Anticiclon del Pacifico Sur, para monitorear se proponen las variables Cinv Abundancia, Cinv Cobertura, Cinv IVI considerando si son nativas y/o endémicas, se aprecia su incremento luego de un ENSO sugiriendo que los ENSOs son activadores de la memoria histórica de los ecosistemas de Lomas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

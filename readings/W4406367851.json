@@ -42,9 +42,19 @@
       ],
       "place": "Neshuya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no cuantifica cuánto se reducen las emisiones frente a los combustibles fósiles. Tampoco permite saber si el resultado se repite en otras zonas o a mayor escala.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cuatro mezclas de exudado de cacao y estiércol de vaca en biodigestores en Neshuya, durante 70 días.",
+    "quote": "Para ello, se construyeron biodigestores de tipo Batch, donde se llevaron a cabo los procesos de digestión anaeróbica durante 70 días."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

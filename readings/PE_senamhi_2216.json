@@ -43,7 +43,8 @@
       ],
       "place": "Madre de Dios",
       "period": "21–22 de agosto de 2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "El humo de incendios podía afectar la calidad del aire en Tambopata y Tahuamanu, en Madre de Dios.",
@@ -63,9 +64,30 @@
       ],
       "place": "Provincias de Tambopata y Tahuamanu",
       "period": "agosto de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los pronósticos describen condiciones esperadas para agosto de 2019 y no permiten afirmar que el aire haya alcanzado esos niveles en todas las provincias. El reporte tampoco mide daños concretos en la salud de la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Elaboraron pronósticos de calidad del aire para la zona afectada con pronósticos del tiempo e imágenes de satélite.",
+    "quote": "Así mismo, con la información de los pronósticos meteorológicos generados por el SENAMHI y con ayuda de imágenes satelitales de agencias internacionales se ha elaborado pronósticos de la calidad del aire (índices de calidad del aire) para la zona afectada (Figura 6)."
+  },
+  "recommendations": [
+    {
+      "text": "Pasar el menor tiempo posible al aire libre en las zonas afectadas.",
+      "quote": "Las poblaciones de las zonas afectadas deben tratar de estar el menor tiempo expuesto a la intemperie."
+    },
+    {
+      "text": "Evitar la quema de bosques y pastizales en las zonas afectadas.",
+      "quote": "Evitar la quema de áreas forestales y/o pastizales, porque las condiciones meteorológicas serán favorables para la propagación del fuego."
+    },
+    {
+      "text": "Mantenerse informado mediante la página y los canales oficiales del servicio meteorológico.",
+      "quote": "Mantenerse informado de lo concerniente al tema en mención, a través de la página web y los canales oficiales del Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -66,9 +66,32 @@
       ],
       "place": "Chugay",
       "period": "2023–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los ensayos se hicieron en parcelas pequeñas y durante poco tiempo. No permiten saber cómo cambiará el carbono del suelo a largo plazo ni si los resultados se mantendrán a mayor escala.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la cosecha, los costos y las emisiones de papa en tres ensayos y 18 parcelas demostrativas en Chugay, La Libertad.",
+    "quote": "The research integrated three experimental trials and 18 demonstration trials on farmers’ fields, assessing fresh tuber yield (FTY), profitability, and carbon footprint (CF)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar cómo cambia el carbono del suelo a largo plazo al cultivar papa removiendo poco la tierra y cubriéndola con restos vegetales.",
+      "quote": "For scaling up, it is recommended to optimize profitability at larger scales, assess long-term soil carbon dynamics, and conduct socio-economic studies to facilitate sustained adoption."
+    },
+    {
+      "text": "Investigar qué facilita o dificulta que las familias adopten estas prácticas de forma duradera.",
+      "quote": "The pending research agenda should address: i) the economic optimization of these practices at a larger scale, overcoming the current limitation of small plots (<150 m²); ii) long-term studies to monitor soil carbon dynamics and agroecosystem health; and iii) in-depth socio-anthropological research to understand the factors that facilitate or hinder the permanent adoption of these technologies, with particular attention to gender dynamics and local governance."
+    },
+    {
+      "text": "Investigar a largo plazo cuánto carbono puede guardar el suelo al sembrar papa sin remover la tierra.",
+      "quote": "However, long-term studies are encouraged to provide insights into the potential benefit of ZT in other outcomes like soil C sequestration."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

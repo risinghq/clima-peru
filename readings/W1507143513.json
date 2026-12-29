@@ -118,7 +118,8 @@
       ],
       "place": "costa del Pacífico peruano, de la zona norte al centro",
       "period": "1964–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Dos grandes fenómenos de El Niño marcaron la relación con la lluvia en la costa norte y central del Perú.",
@@ -145,7 +146,8 @@
       ],
       "place": "costa del Pacífico peruano, de la zona norte al centro",
       "period": "1964–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte de la costa peruana, una mayor actividad atmosférica tropical se relacionó con más lluvia en los últimos años.",
@@ -169,9 +171,26 @@
       ],
       "place": "regiones norteñas de la costa peruana",
       "period": "2000–2011",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las correlaciones no permiten afirmar que un fenómeno haya causado directamente los cambios de lluvia. Los resultados cubren la costa peruana del norte al centro y no representan todo el país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias de 52 estaciones de la costa norte y central del Perú con distintos tipos de El Niño entre 1964 y 2011.",
+    "quote": "The relationship between El Niño Southern Oscillation (ENSO) and precipitation along the Peruvian Pacific coast is investigated over 1964–2011 on the basis of a variety of indices accounting for the different types of El Niño events and atmospheric and oceanographic manifestations of the interannual variability in the tropical Pacific."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influye el océano en el aire cercano a la costa peruana cuando el mar está más frío.",
+      "quote": "It calls for better understanding the oceanic influence on the marine boundary layer considering cooler SST along the coast tends to stabilize the marine boundary layer and lead to drier conditions near-shore."
+    },
+    {
+      "text": "Investigar la circulación del aire en las regiones estudiadas para identificar qué factores se relacionan con la lluvia a distintas alturas.",
+      "quote": "A better under-standing of the regional atmospheric circulation in this region is required, which will help in better identifying key indices that can be related to precipitation variability at different altitude along the coast."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

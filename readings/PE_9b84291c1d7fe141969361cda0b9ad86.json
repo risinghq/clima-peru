@@ -38,7 +38,8 @@
       ],
       "place": "zonas periurbanas de ocho ciudades amazónicas",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En ocho ciudades amazónicas del Perú, la expansión menos densa y la mayor oferta de segundas viviendas amenazan los bosques.",
@@ -56,7 +57,8 @@
       ],
       "place": "nuevas zonas de expansión de ciudades amazónicas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En ocho ciudades de la Amazonía peruana, la deforestación y la expansión urbana prevista se concentran cerca de las carreteras.",
@@ -75,9 +77,26 @@
       ],
       "place": "carreteras periurbanas de ciudades amazónicas",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica relaciones entre la expansión urbana y la pérdida de bosques, pero no demuestra que una dinámica específica sea la causa única. El texto no permite saber cuántas hectáreas se perdieron ni qué ciudades concentran cada efecto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de población y espacio y analizaron el crecimiento urbano reciente sobre bosques en las zonas cercanas a ocho ciudades amazónicas.",
+    "quote": "Para ello, se realiza el análisis comparativo de indicadores demográficos y espaciales, así como el análisis espacial del crecimiento urbano reciente sobre zonas forestales."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la evaluación del impacto ambiental de las carreteras cercanas a las ocho ciudades amazónicas.",
+      "quote": "Las carreteras periurbanas concentran las áreas de deforestación y futura expansión urbana, por lo que es necesario mejorar los mecanismos de evaluación de impacto ambiental de la infraestructura vial y concentrar los esfuerzos en medidas de gestión sostenible del territorio en estas zonas."
+    },
+    {
+      "text": "Concentrar los esfuerzos de gestión sostenible del territorio en las zonas cercanas a las carreteras de las ciudades amazónicas.",
+      "quote": "Las carreteras periurbanas concentran las áreas de deforestación y futura expansión urbana, por lo que es necesario mejorar los mecanismos de evaluación de impacto ambiental de la infraestructura vial y concentrar los esfuerzos en medidas de gestión sostenible del territorio en estas zonas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

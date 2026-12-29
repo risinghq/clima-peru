@@ -62,7 +62,8 @@
       ],
       "place": "costa de Talara",
       "period": "2014–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Tras la primera corriente fuerte, el agua del fondo marino de Talara se calentó varios grados durante El Niño.",
@@ -87,7 +88,8 @@
       ],
       "place": "costa de Talara",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Talara, ondas costeras llevaron aguas cálidas ecuatoriales al fondo del mar durante El Niño.",
@@ -108,9 +110,22 @@
       ],
       "place": "costa de Talara",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones provinieron de una sola plataforma, por lo que no describen necesariamente toda la costa peruana. La cadena de temperatura solo entregó datos hasta el 30 de diciembre de 2015.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la temperatura y las corrientes frente a Talara con equipos instalados entre diciembre de 2014 y mayo de 2016.",
+    "quote": "Temperatures and currents were measured using equipment moored on an oil platform (4° 26.90' S, 81° 20.13' W) off Talara, Peru (Fig. 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el ciclo de las ondas costeras cuando ocurren corrientes fuertes en la costa.",
+      "quote": "Further research is required on the cycle of coastal Kelvin waves, when strong coastal currents events."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

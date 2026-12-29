@@ -70,7 +70,8 @@
       ],
       "place": "departamento de Puno",
       "period": "1931–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Altiplano de Puno, el intervalo medio estimado entre sequías es de al menos cuatro años; para las moderadas suele superar los seis.",
@@ -93,7 +94,8 @@
       ],
       "place": "Altiplano de Puno",
       "period": "1931–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las estaciones del norte de Puno apuntan a condiciones más húmedas; la de Capazo, al sur, muestra una débil tendencia a mayor sequedad.",
@@ -113,9 +115,31 @@
       ],
       "place": "estación Capazo, Puno",
       "period": "1964–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio mide la falta de lluvias, pero no permite afirmar por sí sola que hubo sequía agrícola ni falta de agua en ríos, lagos o acuíferos. Las tendencias positivas en los distritos priorizados no fueron significativas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Analizar con mayor detalle los años secos de Puno que tuvieron una circulación de aire distinta a la habitual en sequías.",
+      "quote": "Por ello, se recomienda analizar este grupo de años, pues no exhibieron la circulación típica de los años asociados a sequías."
+    },
+    {
+      "text": "Incluir las variaciones de varias décadas al preparar escenarios de cambio climático y planes futuros.",
+      "quote": "Finalmente, se recomienda que, en la generación de escenarios de cambio climático y en la planificación futura, se incluya la variabilidad multi-decadal como la analizada en este estudio."
+    },
+    {
+      "text": "Investigar cómo se relacionan los vientos sobre los Andes centrales con las variaciones de las sequías en Puno.",
+      "quote": "Por ende, se recomienda realizar el mismo análisis con vientos zonales a 200 hPa."
+    },
+    {
+      "text": "Evaluar con modelos y distintos plazos qué tan bien se pueden pronosticar los periodos secos.",
+      "quote": "Por ese motivo, para buscar la probabilidad de pronosticar de manera correcta un periodo seco, se recomienda evaluar un skill real empleando los modelos numéricos con diferentes rangos temporales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

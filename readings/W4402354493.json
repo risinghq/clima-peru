@@ -74,7 +74,10 @@
       ],
       "place": "Roque, margen derecho del río Mayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los suelos de Roque, los terrones grandes tenían más carbono y una sustancia producida por hongos que los pequeños.",
@@ -97,9 +100,16 @@
       ],
       "place": "Roque, margen derecho del río Mayo",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El muestreo se hizo en una sola localidad y solo en los primeros 20 centímetros del suelo, por lo que los resultados no representan toda la Amazonia peruana. La comparación entre ambientes no demuestra por sí sola que un cambio de uso haya causado cada diferencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

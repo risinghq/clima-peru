@@ -55,7 +55,8 @@
       ],
       "place": "sur del Perú",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La mayor amenaza de sequías se concentra en 72 distritos del sur del Perú, con otros 299 en nivel alto.",
@@ -91,7 +92,8 @@
       ],
       "place": "sur del Perú",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Casi la mitad de los distritos del sur peruano tiene vulnerabilidad alta ante sequías.",
@@ -127,9 +129,22 @@
       ],
       "place": "sur del Perú",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio estima niveles relativos de riesgo y no mide las pérdidas reales que provocaría una sequía. La vulnerabilidad depende de los factores y pesos elegidos por los autores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el riesgo de sequía en el sur del Perú con datos de lluvia de 1981 a 2016 y factores físicos, ambientales y sociales.",
+    "quote": "Para este propósito se utilizó la base de datos de precipitación grillada del SENAMHI, PISCO V1.1 (Peruvian Interpolated data of the SENAMHIs Climatological and Hydrological Observations) e información espacializada de factores físicos, ambientales y socioeconómicos."
+  },
+  "recommendations": [
+    {
+      "text": "Dar especial atención a los distritos del sur del Perú con riesgo alto y muy alto al actuar para reducir los impactos de las sequías.",
+      "quote": "Por tanto, se concluye que el riesgo en 24 distritos fueron catalogados con un nivel de riesgo muy alto, así como los 210 distritos con un nivel de riesgo alto, los cuales deben ser de especial interés ante la ocurrencia de eventos de sequías en la zona sur del país, si se desea realizar acciones de mitigación de posibles impactos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

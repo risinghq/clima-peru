@@ -62,7 +62,8 @@
       ],
       "place": "cuenca del río Santa Eulalia",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca de Santa Eulalia, el agua no alcanzaría la parte baja del puente en las crecidas extremas simuladas.",
@@ -85,9 +86,17 @@
       ],
       "place": "cuenca del río Santa Eulalia",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La simulación no calcula cuántas personas, viviendas o bienes resultarían dañados. Tampoco permite afirmar que el puente esté libre de otros riesgos, porque solo compara el nivel del agua con su altura de diseño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon posibles crecidas en la cuenca del río Santa Eulalia con datos de lluvias máximas diarias de cinco estaciones entre 1988 y 2017.",
+    "quote": "Based on data from 30 years of maximum daily rainfall (1988-2017) obtained from the 5 pluviometric stations: Santa Eulalia, Autisha, Carampoma, Sheque and Canchacalla, registered by the National Service of Meteorology and Hydrology (SENAMHI), possible floods in the margins of the Santa Eulalia river basin were evaluated."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

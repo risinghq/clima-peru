@@ -45,7 +45,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "2015–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En 2018, la lluvia y el estado de la vegetación dieron señales distintas de sequía en la cuenca del Mantaro.",
@@ -71,7 +72,10 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del Mantaro, combinar señales de lluvia, vegetación y humedad mejoró algo la detección de sequías.",
@@ -95,9 +99,24 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "2015–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio solo revisó los años 2015–2018 y usó tres señales. Sus resultados no permiten generalizar la detección a todo el Perú ni a otros periodos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon señales de lluvia, vegetación y humedad con datos de lluvia e imágenes satelitales en la cuenca del Mantaro entre 2015 y 2018.",
+    "quote": "La descarga del índice de precipitación estandarizado se realiza directamente del Servicio Nacional de Meteorología e Hidrología del Perú, mientras que la obtención de imágenes para la construcción del índice de condición de vegetación y del índice de humedad de diferencia normalizada es gracias a la misión MODIS del satélite TERRA, paso seguido las imágenes son procesadas con ayuda Software Rstudio, obteniendo los índices mencionados."
+  },
+  "recommendations": [
+    {
+      "text": "Usar más señales de sequía y mejorar la señal de lluvia a nivel regional para fortalecer las alertas tempranas.",
+      "quote": "Evidenciándose la necesidad del uso de mayor número de índices y mejora a nivel regional del índice SPI, todo esto en favor del fortalecimiento de los sistemas regionales de alerta temprana de sequías."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

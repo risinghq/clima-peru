@@ -54,7 +54,8 @@
       ],
       "place": "costa peruana",
       "period": "2050 y 2090",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La otra concha comercial podría perder casi dos tercios de su hábitat adecuado en el Perú, y mucho menos en México.",
@@ -75,9 +76,17 @@
       ],
       "place": "costa peruana",
       "period": "2050 y 2090",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no incluyen extremos climáticos episódicos, como los eventos de El Niño. No permiten afirmar directamente que caerán las poblaciones ni que aumentará la vulnerabilidad de la acuicultura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las zonas favorables para dos conchas del Pacífico oriental en dos escenarios climáticos para 2050 y 2090.",
+    "quote": "We modeled environmental suitability for Argopecten purpuratus and A. ventricosus under two Shared Socioeconomic Pathways (SSP126 and SSP585) for 2050 and 2090."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

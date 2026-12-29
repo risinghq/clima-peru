@@ -43,7 +43,8 @@
       ],
       "place": "sector de Quiralquichqui, microcuenca de la Quebrada Tacsanapampa",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Quiralquichqui, casi dos tercios de las viviendas son muy vulnerables ante huaycos.",
@@ -66,7 +67,8 @@
       ],
       "place": "sector de Quiralquichqui, microcuenca de la Quebrada Tacsanapampa",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Quiralquichqui, lluvias extremas como las de El Niño podrían ocurrir, en promedio, cada quince años.",
@@ -90,9 +92,30 @@
       ],
       "place": "microcuenca de la Quebrada Tacsanapampa",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio estima niveles de peligro, vulnerabilidad y riesgo, pero no demuestra cuándo ocurrirá un huayco ni cuánto daño causaría. Tampoco prueba que las medidas propuestas reduzcan efectivamente el riesgo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron el peligro, la vulnerabilidad y el riesgo de las 47 viviendas de Quiralquichqui, en Huancavelica, mediante un método de comparación.",
+    "quote": "Ante la ausencia de evaluaciones integrales de riesgo y el crecimiento urbano no planificado (47 viviendas en zona urbanizable), esta investigación aplicó el método de Saaty (Proceso Analítico Jerárquico) siguiendo el manual del CENEPRED para determinar niveles de peligro, vulnerabilidad y riesgo."
+  },
+  "recommendations": [
+    {
+      "text": "Construir drenajes para la lluvia en Quiralquichqui.",
+      "quote": "Conclusiones: La homogeneidad del peligro alto exige medidas estructurales (drenajes pluviales, reforestación en laderas inestables, construcción de viviendas sismo resistentes)."
+    },
+    {
+      "text": "Reforestar las laderas inestables de Quiralquichqui.",
+      "quote": "Conclusiones: La homogeneidad del peligro alto exige medidas estructurales (drenajes pluviales, reforestación en laderas inestables, construcción de viviendas sismo resistentes)."
+    },
+    {
+      "text": "Construir viviendas resistentes a los sismos en Quiralquichqui.",
+      "quote": "Conclusiones: La homogeneidad del peligro alto exige medidas estructurales (drenajes pluviales, reforestación en laderas inestables, construcción de viviendas sismo resistentes)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

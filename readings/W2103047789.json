@@ -48,7 +48,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cuencas andinas de la Amazonía peruana podría crecer el riesgo de contaminación del agua si se amplía la minería.",
@@ -66,9 +67,26 @@
       ],
       "place": "cuencas andinas de la Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados dependen de escenarios y no predicen lo que ocurrirá; las proyecciones de lluvia son especialmente inciertas. El estudio estima el riesgo de contaminación a partir de actividades humanas, sin medir directamente la calidad del agua ni el acceso de distintos grupos sociales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los efectos sobre el agua de distintos escenarios de clima, población y uso del suelo en la Amazonía peruana.",
+    "quote": "By applying single and combined plausible scenarios of climate change, deforestation around existing and planned roads, population growth and rural–urban migration, mining and oil and gas exploitation, we explore the potential combined impacts of these multiple changes on water resources in the Peruvian Amazon."
+  },
+  "recommendations": [
+    {
+      "text": "Regular estrictamente el desarrollo minero, petrolero y gasífero y sus efectos en la Amazonía peruana.",
+      "quote": "With such a large area of the region under mining and oil and gas concessions, strict management and regulation of development and its cascad-ing impacts will be essential to protect the region from seri-ous environmental and water resource degradation."
+    },
+    {
+      "text": "Analizar datos sociales, políticos y económicos para conocer el acceso al agua de distintos grupos en la Amazonía peruana.",
+      "quote": "Additional analysis using social, political and economic data sets would be required to address these issues."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

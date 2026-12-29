@@ -44,9 +44,28 @@
       ],
       "place": "Amazonía peruana",
       "period": "1980–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La captura de carbono se estimó a partir de parcelas distribuidas por la Amazonía y de estimaciones de superficie forestal. Las emisiones por cambios de uso del suelo tienen incertidumbres y una cobertura desigual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de parcelas de bosques maduros de nueve países amazónicos con emisiones nacionales de carbono durante tres décadas.",
+    "quote": "Specifically, using results from a large long-term network of forest plots, we estimate the Amazon biomass carbon balance over the last three decades for the different regions and nine nations of Amazonia, and evaluate the magnitude and trajectory of these differentiated balances in relation to major national anthropogenic carbon emissions."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la inversión en el seguimiento de los bosques tropicales, especialmente en las áreas protegidas.",
+      "quote": "This in turn requires a significant increase in the level of investment in tropical forest monitoring, combining ground-based and remotely-sensing tech-niques, especially so in protected areas."
+    },
+    {
+      "text": "Investigar mejor las emisiones de carbono de los bosques en zonas donde cambia rápidamente el uso del suelo.",
+      "quote": "Clearly, a research pri-ority for the future must be to better understand the dynamics of forest carbon emissions in landscapes undergoing rapid land use change, including fragmenta-tion, regrowth, deforestation, and degradation processes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

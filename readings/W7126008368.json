@@ -72,7 +72,8 @@
       ],
       "place": null,
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En comunidades de Huánuco, los campesinos contaron que las sequías y tormentas dañan el maíz y la papa.",
@@ -92,9 +93,26 @@
       ],
       "place": null,
       "period": "2021–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados se basan principalmente en testimonios de comunidades estudiadas en Huánuco y no permiten afirmar que representen a todas las comunidades del país. Las entrevistas no permiten establecer por sí solas cuánto han cambiado las sequías o las tormentas ni atribuir esos cambios al calentamiento global.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a personas y organizaron grupos de conversación en comunidades campesinas de tres zonas de Huánuco entre 2021 y 2023.",
+    "quote": "We conducted interviews and focus groups between 2021 and 2023 that generate four main results."
+  },
+  "recommendations": [
+    {
+      "text": "Orientar las compras públicas hacia alimentos locales saludables y variados para generar mercados e ingresos para los agricultores.",
+      "quote": "En primer lugar, se podría redireccionar los programas de compras públicas de alimentos, adquiriendo productos locales saludables y diversos (como el programa Qaliwarmi de ayuda alimentaria), desarrollando, Resiliencia y crisis: el nexo agrobiodiversidad-alimentación-nutrición en la pandemia del covid-19 373 entre comunidades campesinas del Perú y los Andes así, mercados para la agrobiodiversidad e ingresos para los agricultores."
+    },
+    {
+      "text": "Incorporar técnicas agrícolas apropiadas para cada lugar que generen nutrientes y reduzcan la dependencia de fertilizantes químicos.",
+      "quote": "En segundo lugar, se podría considerar incorporar técnicas agroecológicas localmente apropiadas, para generar nutrientes que disminuyan la dependencia de los fertilizantes químicos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

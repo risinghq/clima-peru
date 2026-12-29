@@ -43,7 +43,8 @@
       ],
       "place": "cuenca alta del río Ica",
       "period": "enero de 1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Boza Alta y Boza Baja, el río Chancay-Huaral concentra el mayor peligro de inundación del tramo estudiado.",
@@ -66,9 +67,30 @@
       ],
       "place": "río Chancay-Huaral, Boza Alta y Boza Baja",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "En el río Pachitea, los autores advierten que la curva de caudal se construyó con solo cuatro campañas de aforo y que los parámetros del modelo eran referenciales. Por ello, sus caudales simulados no deben tomarse como mediciones directas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias mensuales de dos estaciones de la cuenca alta del río Ica durante los episodios de El Niño entre 1970 y 2000.",
+    "quote": "Luego se analizarán cuantitativamente los porcentajes de variación."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar una estación de medición del caudal en la desembocadura del río Chancay-Huaral.",
+      "quote": "Instalar una estación hidrométrica en la desembocadura del río Chancay-Huaral (Bocatoma Chancay-Huaral), para evaluar mejor los registros de caudales."
+    },
+    {
+      "text": "Mejorar el mantenimiento y la revisión de las estaciones de lluvia de la cuenca del río Chancay-Huaral.",
+      "quote": "Mejorar el manejo de las estaciones pluviométricas de la cuenca, realizando un mantenimiento y calibración del instrumental adecuado, así como realizar periódicas AMBROSIO 4 Senomini Py inspecciones."
+    },
+    {
+      "text": "Medir los sedimentos en otros puntos de la cuenca del río Chancay-Huaral con estaciones de medición del caudal.",
+      "quote": "Realizar mediciones de sedimentos en otros lugares de la cuenca que cuentan con estaciones hidrométricas, con el fin de encontrar relaciones que permitan obtener el transporte de sedimentos en otros puntos del río."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

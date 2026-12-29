@@ -47,7 +47,8 @@
       ],
       "place": "distritos amazónicos",
       "period": "2011–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, si el calentamiento sigue, el ingreso por persona podría caer 9 % hacia 2050.",
@@ -67,7 +68,8 @@
       ],
       "place": "Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, pasar a vehículos sin emisiones podría dejar un beneficio neto anual de 0,6 % del producto en el mediano plazo.",
@@ -92,9 +94,36 @@
       ],
       "place": "transporte por carretera",
       "period": "mediano plazo",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Varias proyecciones dependen de supuestos sobre el clima, la economía y las políticas futuras. Las asociaciones entre informalidad y pérdida de bosque no prueban por sí solas una causa única.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Relacionaron datos de empleo informal y cobertura forestal en los distritos del Perú entre 2011 y 2020.",
+    "quote": "This analysis combines main economic activity and informality measures from the ENAHO survey, and forest cover estimations gathered through Global Forest Watch."
+  },
+  "recommendations": [
+    {
+      "text": "Invertir en transporte público y ampliar el sistema de buses rápidos en Lima y ciudades intermedias.",
+      "quote": "Invest in public transport including NMT in Lima and intermediate cities, and expanding the BRT system; last-mile bike-based freight system in Lima"
+    },
+    {
+      "text": "Mejorar la seguridad de la tenencia de tierras y la vigilancia de la deforestación en Perú.",
+      "quote": "Improving land tenure security and real time monitoring of deforestation through increased law enforcement"
+    },
+    {
+      "text": "Invertir en agua, saneamiento, almacenamiento de agua, riego y drenaje en Perú.",
+      "quote": "Invest in water supply and sanitation; multipurpose water storage; irrigation support; drainage systems"
+    },
+    {
+      "text": "Mejorar la vigilancia y el control de la propagación de enfermedades en Perú.",
+      "quote": "Deliver technical assistance to farmers, and enhance systems for monitoring and mitigating vector and disease spread"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

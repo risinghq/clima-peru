@@ -58,7 +58,8 @@
       ],
       "place": "Andes del sur del Perú",
       "period": "1964–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa sur, la lluvia aumenta hacia el interior y luego disminuye hasta valores muy bajos.",
@@ -81,9 +82,22 @@
       ],
       "place": "lomas de la costa sur",
       "period": "1964–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La lluvia estimada en las lomas no pudo verificarse directamente porque solo había dos estaciones allí. Estas superficies describen el clima observado y no proyectan cómo cambiará en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron y ajustaron datos de temperatura y lluvia de 119 estaciones de Arequipa, Moquegua y Tacna, entre 1964 y 2018, para elaborar mapas climáticos.",
+    "quote": "Temperature and precipitation data from 119 stations were obtained and homogenized; then, using geographic and orographic covariates, models were prepared so as to obtain maximum and minimum temperature and precipitation surfaces."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la relación entre la lluvia y la vegetación en los ecosistemas de lomas.",
+      "quote": "Further studies are needed to understand the relationship between precipitation and NDVI in lomas ecosystems."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

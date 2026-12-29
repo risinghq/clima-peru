@@ -48,9 +48,22 @@
       ],
       "place": "Reserva Nacional de Tumbes",
       "period": "1986–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no comprobó en campo la humedad, la sequía ni sus efectos sobre la vegetación y el suelo. Tampoco permite atribuir los resultados al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 1986 a 2019 con dos medidas de humedad y sequía en la Reserva Nacional de Tumbes.",
+    "quote": "Images were obtained from the United States Geological Survey (USGS), selected from 1986 to 2019."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar la sequía y sus efectos en la vegetación y el suelo de la Reserva Nacional de Tumbes mediante puntos de control en el lugar.",
+      "quote": "En la reserva nacional de Tumbes se deberían realizarse evaluaciones de la sequía y sus impactos en la vegetación y en el suelo y comprobar sus efectos mediante el establecimiento de puntos de control in situ y de esta forma conocer la cobertura vegetal y la erosión del suelo y determinar la eficiencia del uso de las herramientas SIG."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

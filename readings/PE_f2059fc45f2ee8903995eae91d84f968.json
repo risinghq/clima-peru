@@ -43,7 +43,10 @@
       ],
       "place": "Arequipa",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Iray, la leche fresca concentra casi nueve de cada diez partes de la huella del queso.",
@@ -65,9 +68,19 @@
       ],
       "place": "distrito de Iray, Condesuyos",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo evaluó un concentrado de fruta y un queso; no permite generalizar sus resultados a todos los productos de Arequipa. Tampoco compara medidas para reducir esas huellas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con una herramienta informática las emisiones de un concentrado de fruta de Arequipa y de un queso de Condesuyos.",
+    "quote": "En el presente estudio se pone de manifiesto como la utilización de una herramienta informática en el cálculo de la huella de carbono nos facilita y nos guía en el proceso de determinar nuestras emisiones de GEI sea este un producto o una organización."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

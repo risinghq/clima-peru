@@ -56,7 +56,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "enero–marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En marzo de 2017, nubes que pasaron por el norte de Brasil llegaron al centro y norte del Perú y coincidieron con lluvias.",
@@ -82,9 +83,26 @@
       ],
       "place": "centro y norte del Perú",
       "period": "marzo de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis compara principalmente 2016 y 2017, por lo que no permite generalizar el comportamiento a otros años. La proyección usa datos de enero de 2017 y los autores señalan que no buscan aplicarla a otros periodos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura del mar del Pacífico de 2016 y 2017 y compararon imágenes satelitales de marzo de 2017 en el norte del Perú.",
+    "quote": "Likewise, satellite images from the Weather Channel (WC) have been used to carry out a qualitative analysis and for comparison to determine the displacement of cloud masses from the ITCZ to the South American continent."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo cambia el océano Pacífico y su posible influencia en la aparición de El Niño Modoki.",
+      "quote": "Likewise, research is suggested on the behavior of PDO and its probable influence on the generation of “El Niño Modoki”."
+    },
+    {
+      "text": "Investigar cuáles son las mejores medidas para predecir El Niño y cómo distinguir sus tipos con modelos del aire.",
+      "quote": "Future research is proposed related to the systematization of the best types of indices that can predict the occurrence of an ENSO, as well as atmospheric modeling to predict and differentiate types of ENSO (Canonical and Modoki) and their variants."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

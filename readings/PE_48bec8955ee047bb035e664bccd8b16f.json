@@ -68,7 +68,8 @@
       ],
       "place": "departamentos de Ancash y Cusco",
       "period": "1996–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Áncash y Cusco, la temperatura del mar fue la señal climática más relacionada con la evolución de la bartonelosis entre 1996 y 1999.",
@@ -91,9 +92,26 @@
       ],
       "place": "provincias de Carhuaz y Urubamba",
       "period": "1996–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra una asociación, pero no demuestra que El Niño haya causado directamente los casos. Sus autores piden analizar más zonas, otros eventos de El Niño y series de tiempo para crear modelos predictivos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los casos mensuales confirmados de bartonelosis con datos del clima de Urubamba y Carhuaz entre 1996 y 1999.",
+    "quote": "Se obtuvo información mensual climática de Urubamba y Carhuaz del SENAMHI, así como reporte de casos mensuales confirmados de la OGE, entre 1996 y 1999."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar otras zonas donde existe bartonelosis y más de un fenómeno de El Niño para mejorar el análisis.",
+      "quote": "Estudios adicionales basados en análisis de series de tiempo serán requeridos para el diseño de modelos predictivos (40), así como el estudio de otras zonas endémicas de bartonelosis y más de un fenómeno El Niño para un mejor análisis."
+    },
+    {
+      "text": "Investigar cómo cambia la capacidad de la bacteria de causar daño y si hay personas o animales que la albergan en distintas zonas del Perú.",
+      "quote": "Adicionalmente a estudios concernientes al vector de la bartonelosis, factores como las diferencias en la virulencia de B. bacilliformis en diversas zonas del Perú, incluyendo regiones recientemente afectadas (37), así como la presencia de potenciales reservorios animales o humanos cuyas migraciones se intensifiquen por las inclemencias asociadas a El Niño, son factores que deberían ser considerados para el cabal entendimiento de los cambios en la epidemiología de la Bartonelosis humana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

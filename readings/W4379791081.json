@@ -69,7 +69,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2017–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los barrios con menos recursos de Lima soportan más calor en la superficie que los barrios con mejores condiciones económicas.",
@@ -91,7 +92,8 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2017–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima, 12 407 manzanas combinan bajos recursos y mayor calor superficial; la mayoría está en la periferia o en barrios nuevos.",
@@ -116,9 +118,30 @@
       ],
       "place": "Zonas periurbanas de Lima Metropolitana",
       "period": "2017–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio midió el calor de la superficie, que puede diferir de la temperatura del aire. Sus datos fueron transversales y solo reflejaron la exposición en casa, no los desplazamientos diarios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas de superficie de 69 618 manzanas de Lima entre 2017 y 2021 con datos sociales y económicos del censo de 2017.",
+    "quote": "Baseline socioeconomic data were obtained from the most recent Peruvian census (2017), carried out by the Peruvian National Institute of Statistics and Informatics (INEI by its Spanish acronym)."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar a las poblaciones desfavorecidas al diseñar medidas contra el calor en Lima y sus distintas zonas.",
+      "quote": "Urban adaptation strategies aiming at reducing the burden associated with extreme heat should take into consideration the socioeconomic disadvantaged populations and its disproportionate exposure to SUHI to better design specific adapta-tion strategies and prevent heat-related health effects, considering within-city variability."
+    },
+    {
+      "text": "Aplicar medidas contra el calor en toda la ciudad, con especial atención a las poblaciones vulnerables.",
+      "quote": "It is essential to implement heat mitig-ation strategies both at individual and urban levels; however, the same efforts should be made to imple-ment these strategies homogeneously across the city with a special focus on heat-vulnerable populations."
+    },
+    {
+      "text": "Investigar la relación entre la exposición prolongada al calor superficial y la mortalidad.",
+      "quote": "However, more studies are needed to stablish a solid relationship between long term SUHI exposure and mortality."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

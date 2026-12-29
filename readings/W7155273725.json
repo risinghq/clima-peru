@@ -53,7 +53,8 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el agro peruano, hay empresas que innovan frente al cambio climático sin conexión con el sistema estatal de innovación agraria.",
@@ -70,9 +71,34 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Por su enfoque cualitativo y sus cinco casos, el estudio no mide el impacto nacional del sistema ni permite generalizar sus resultados a todos los productores. Tampoco prueba que la falta de coordinación cause por sí sola una menor sostenibilidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron documentos y cinco casos de innovación agraria en el Perú, y entrevistaron a tres profesionales del sector.",
+    "quote": "El cuarto capítulo presenta el marco metodológico de la investigación, para la cual se ha aplicado un enfoque cualitativo, en la que se combina el análisis documental, análisis de casos de estudio y entrevistas a actores relevantes."
+  },
+  "recommendations": [
+    {
+      "text": "Elaborar una política nacional de innovación agraria dirigida por el Ministerio de Desarrollo Agrario y Riego, con objetivos claros y recursos adecuados.",
+      "quote": "b) Elaborar una Política Nacional Multisectorial de Innovación Agraria, liderada por MIDAGRI, con objetivos claros y recursos adecuados."
+    },
+    {
+      "text": "Modificar el Decreto Legislativo 1060 para dar mayor importancia al cuidado ambiental en el agro peruano.",
+      "quote": "a) Modificar el Decreto Legislativo 1060 para dar mayor relevancia a la sostenibilidad."
+    },
+    {
+      "text": "Crear mesas o grupos de trabajo para coordinar soluciones frente al cambio climático en distintos tipos de agricultura.",
+      "quote": "c) Crear Mesas Ejecutivas o Grupos de Trabajo para coordinar soluciones de mitigación al cambio climático en diferentes tipos de agricultura."
+    },
+    {
+      "text": "Reactivar el Programa Nacional de Innovación Agraria para aplicar la futura política nacional y promover el cuidado ambiental en el agro.",
+      "quote": "d) Reactivar el Programa Nacional de Innovación Agraria para implementar la futura política nacional y fomentar la innovación para la sostenibilidad agraria."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

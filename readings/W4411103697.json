@@ -57,7 +57,10 @@
       ],
       "place": "distrito de Inambari",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los cacaotales estudiados de Inambari, el combustible fue la principal fuente de emisiones y llegó a explicar casi todas.",
@@ -80,7 +83,10 @@
       ],
       "place": "distrito de Inambari",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los cacaotales estudiados de Inambari se almacenaron entre 7,7 y 13,7 toneladas de carbono por hectárea sobre el suelo.",
@@ -103,9 +109,19 @@
       ],
       "place": "distrito de Inambari",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo evaluó nueve sistemas de cacao de cuatro a siete años en Inambari, por lo que sus resultados no representan a todos los cacaotales del Perú. Las emisiones se estimaron con entrevistas y el carbono medido fue principalmente el que está sobre el suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones con entrevistas a propietarios y el carbono almacenado en nueve cacaotales de Inambari, de cuatro a siete años de edad.",
+    "quote": "CO2 emissions were estimates based on interviews with landowners, considering fuels, fertilizers, herbicides, and domestic use of firewood, charcoal, gas and electricity."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

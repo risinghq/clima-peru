@@ -68,7 +68,10 @@
       ],
       "place": "alrededores de Pucallpa",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Cerca de Pucallpa, los bosques que vuelven a crecer son más propensos a ser talados alrededor de los cinco años.",
@@ -87,7 +90,10 @@
       ],
       "place": "alrededores de Pucallpa",
       "period": "1985–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Cerca de Pucallpa, los bosques que vuelven a crecer podrían almacenar una cuarta parte menos de carbono si continúa la tala.",
@@ -109,9 +115,28 @@
       ],
       "place": "alrededores de Pucallpa",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados corresponden a una zona cercana a Pucallpa y no se pueden trasladar directamente a otras regiones. Los cálculos futuros no incluyen algunos daños al bosque, como los causados por incendios o vientos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de bosques que volvieron a crecer en la Amazonía peruana durante 28 años, entre 1985 y 2013.",
+    "quote": "In this study, we used remotely sensed imagery from a landscape in the Peruvian Amazon to examine patterns of second-growth forest regrowth and permanence over 28 years (1985–2013)."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar qué sucede con los nuevos bosques que vuelven a crecer para asegurar que puedan acumular carbono.",
+      "quote": "Monitoring the fate of new second-growth forests will also be important to ensure that the carbon promise of second-growth forests can be achieved."
+    },
+    {
+      "text": "Incorporar datos sobre precios, tamaño y tenencia de la tierra e historia de uso en futuras investigaciones sobre estos bosques.",
+      "quote": "Future studies of these dynamics would also benefit from the integration of socioeconomic data, such as land prices, land holding size, land tenure, and more detailed information about prior land use."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

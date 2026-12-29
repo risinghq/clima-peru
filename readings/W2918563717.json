@@ -40,9 +40,30 @@
       ],
       "place": "turbera de Quistococha",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La producción pasada de metano se infirió a partir de sustancias conservadas en la turba, no se midió directamente. Los autores señalan que hacen falta más análisis para confirmar el origen de esas sustancias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron sustancias en muestras de superficie y de distintas profundidades de tres turberas de la cuenca Pastaza-Marañón, en el norte del Perú.",
+    "quote": "We focused on surface and core samples from Pastaza-Marañón Foreland Basin, northern Peru with samples associated with three vegetation types, providing thus a wide view over these dynamic ecosystems."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar mezclar muestras de superficie de las turberas y considerar el relieve, la vegetación y el paisaje al recogerlas.",
+      "quote": "We recommend that further surface sampling strategies avoid combining samples and take into account peatland topography, vegetation gradients and landscape components (i.e. proximity to lakes, rivers, terraces)."
+    },
+    {
+      "text": "Investigar cómo afecta el nivel del agua a la liberación de metano en burbujas durante la estación seca en Buena Vista.",
+      "quote": "Further studies should assess the impact of water table on ebullition during the dry season, relating both atmospheric and hydrostatic pressure."
+    },
+    {
+      "text": "Tomar muestras profundas cercanas y lejanas dentro de una misma turbera para comparar sus características.",
+      "quote": "In order to confirm this hypothesis, two cores are recommended to be taken from a restricted area (e.g. 200-400 m2) and one core from a distnat area within the same peatland."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

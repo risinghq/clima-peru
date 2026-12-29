@@ -62,7 +62,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "enero–abril de 1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa norte del Perú, los vientos del oeste más fuertes de lo habitual se asociaron con más nubes que avanzaron hacia el este entre enero y abril.",
@@ -87,9 +88,17 @@
       ],
       "place": "costa de Ecuador y norte del Perú",
       "period": "enero–abril de 1990–2005",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El trabajo encuentra una asociación modesta entre los vientos del oeste y la lluvia, no demuestra que esos vientos la causen. El análisis se concentra en enero–abril y en el episodio de El Niño de 1997/98.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros diarios de lluvia de la costa norte del Perú y Ecuador durante enero a abril de 1998.",
+    "quote": "Using data from a network of routine rain gauges and special gauges established just prior to the onset of heavy rains, it is shown that large variations in the daily rainfall on quasi-weekly time scales occurred during the period January–April 1998."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

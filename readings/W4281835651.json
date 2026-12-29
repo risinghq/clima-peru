@@ -57,7 +57,8 @@
       ],
       "place": "Perú",
       "period": "diez años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Reforzar rutas alternas en la Costa Norte y Lima podría reducir el golpe económico de los daños por lluvias del Niño.",
@@ -78,9 +79,28 @@
       ],
       "place": "Costa Norte y Lima",
       "period": "diez años",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El cálculo solo considera daños en carreteras y por eso probablemente subestima el riesgo real. Usa daños de 1997–98 y 2017 y mantiene constante la variabilidad histórica, sin considerar que el calentamiento podría cambiar la frecuencia o intensidad de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos posibles episodios de El Niño y sus efectos económicos en el Perú durante diez años, usando datos climáticos históricos y datos de empresas y hogares.",
+    "quote": "The dynamic of occurrence of events is modelled as a stochastic process with a vector autoregressive representation based on historical climatic data, and simulated over a 10-year period with a non-parametric bootstrap procedure."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar las rutas alternas en la Costa Norte y Lima para que sean equivalentes a las carreteras principales.",
+      "quote": "Similarly, given its positive externality effects on activity productivity, extending the current primary road network by upgrading extant second-best roads should be preferred to upgrading the most fragile primary regional roads."
+    },
+    {
+      "text": "Investigar cómo afecta el calentamiento del clima a la frecuencia de episodios intensos de El Niño en el Perú.",
+      "quote": "An alternative approach, where SST anomalies dispersion is modelled by means of a conditional heteroskedasticity framework, could certainly usefully be explored in order to better consider this potential recent (and future) influence of climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

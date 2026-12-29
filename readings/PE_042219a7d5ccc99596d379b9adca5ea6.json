@@ -55,7 +55,8 @@
       ],
       "place": "laguna Palcacocha, Cordillera Blanca",
       "period": "1984–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La laguna Palcacocha se expandió junto con el aumento anual de la temperatura media global.",
@@ -76,7 +77,8 @@
       ],
       "place": "laguna Palcacocha, Cordillera Blanca",
       "period": "1984–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante un episodio fuerte de El Niño, Palcacocha creció con más lluvia y un mayor retroceso de los glaciares.",
@@ -97,9 +99,17 @@
       ],
       "place": "laguna Palcacocha, Cordillera Blanca",
       "period": "1984–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica relaciones, pero no demuestra que la temperatura global sea la única causa de la expansión. Tampoco calcula la probabilidad exacta de un desborde ni el tamaño de una posible inundación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y datos meteorológicos para medir la laguna Palcacocha y los glaciares de su microcuenca entre 1984 y 2022.",
+    "quote": "For this, the surface of the lakes and the area of the glacier were calculated with multispectral Landsat images and compared with the result of the processing of meteorological data from the Recuay, Milpo, and Anta stations, using the data obtained from the Google Earth Engine application and data reported in bibliographic sources, for validation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

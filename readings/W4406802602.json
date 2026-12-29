@@ -44,9 +44,22 @@
       ],
       "place": null,
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El índice resume principalmente daños pasados, cambios recientes del clima y preparación; no predice por sí solo los daños futuros. La relación con la pobreza no demuestra que la pobreza cause el riesgo climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas recientes de las regiones del Perú con sus promedios de 1993 a 2013, usando datos de estadísticas regionales.",
+    "quote": "Esta información forma parte del indicador a modo de desvíos respecto de sus promedios históricos entre 1993 y 2013 (periodo al que nos referiremos como la norma)."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar y continuar programas como Reconstrucción con Cambios para gestionar los impactos climáticos en la economía peruana.",
+      "quote": "Este tipo de programas tiene que mejorarse y continuar para mejorar la gestión de los impactos climáticos sobre la economía peruana."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -39,9 +39,19 @@
       ],
       "place": "relavera Mesapata",
       "period": "hacia finales de siglo",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El resultado proviene de modelamientos y no de una prueba de campo. Solo considera el escenario climático SSP5-8.5, por lo que no permite comparar otras trayectorias de emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la filtración de agua a través de distintas coberturas en la relavera Mesapata, usando proyecciones de lluvia y temperatura y propiedades de los materiales.",
+    "quote": "Posteriormente, las series climáticas corregidas son empleadas en el software Hydrologic Evaluation of Landfill Performance (HELP v4.0), junto con las propiedades hidráulicas de materiales no saturados, para desarrollar balances hídricos y estimar la percolación en diferentes configuraciones de cobertura."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

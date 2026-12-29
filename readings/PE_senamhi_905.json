@@ -74,7 +74,8 @@
       ],
       "place": "Chosica, valle del río Rímac",
       "period": "5 de abril de 2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La humedad de la lluvia intensa en Chosica habría llegado de la Amazonía y de la ladera occidental de los Andes.",
@@ -95,9 +96,22 @@
       ],
       "place": "Chosica, valle del río Rímac",
       "period": "1–5 de abril de 2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe principalmente un solo episodio de lluvia extrema. Los autores señalan que una baja costera persistente pudo contribuir a desestabilizar la atmósfera, pero dicen que esto requiere más investigación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos del tiempo en el Pacífico sudoriental y el Perú para seguir la evolución de un sistema de baja presión a comienzos de abril de 2012.",
+    "quote": "In this study, the life cycle of a COL in the southeastern Pacific at the beginning of April 2012 was analysed using the ERA-Interim reanalysis dataset."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si la franja de baja presión en la costa occidental de Sudamérica contribuyó a desestabilizar la atmósfera sobre los Andes occidentales.",
+      "quote": "This would need further research in futures studies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

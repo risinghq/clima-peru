@@ -47,7 +47,8 @@
       ],
       "place": "microcuenca Los Molinos, Ayabaca",
       "period": "1976–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Los Molinos, agricultores señalan que cinco plantas están desapareciendo, entre ellas el guayacán y el nogal.",
@@ -67,9 +68,17 @@
       ],
       "place": "microcuenca Los Molinos, Ayabaca",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite separar cuánto del cambio en las especies se debe al clima y cuánto a otras causas. Tampoco demuestra que cada especie mencionada vaya a extinguirse.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos meteorológicos de cuarenta años y registraron plantas en parcelas de la microcuenca Los Molinos, en Ayabaca, Piura.",
+    "quote": "Del análisis estadístico de los datos meteorológicos de los últimos cuarenta años, se concluye que la temperatura atmosférica en la microcuenca, se incrementó en 4,63 °C, la precipitacion en 183 mm y la humedad relativa en 2%; alterando los ecosistemas con repercusión en las especies vegetales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

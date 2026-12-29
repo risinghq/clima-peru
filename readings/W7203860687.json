@@ -128,7 +128,10 @@
       ],
       "place": "sector Tacshitea, Parque Nacional Sierra del Divisor",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Tacshitea, las características de los árboles explican mejor las diferencias de carbono entre parcelas que la variedad de especies.",
@@ -151,9 +154,24 @@
       ],
       "place": "sector Tacshitea, Parque Nacional Sierra del Divisor",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Cada unidad se muestreó en un solo bloque continuo, por lo que sus efectos se mezclan con la ubicación. Las comparaciones describen los cuatro bosques evaluados en Tacshitea, no todos los bosques de esos tipos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles de al menos 10 cm de diámetro y calcularon el carbono sobre el suelo en una hectárea de cada una de cuatro unidades de vegetación de Tacshitea.",
+    "quote": "In each unit we established a contiguous 5 × 5 grid of 20 × 20 m plots (25 plots, 1 ha sampled per unit) and assessed all individuals with diameter at breast height (DBH) ≥ 10 cm, using allometric equations validated for Amazonian ecosystems."
+  },
+  "recommendations": [
+    {
+      "text": "Integrar las diferencias en la estructura de los bosques en las estrategias de conservación del Parque Nacional Sierra del Divisor.",
+      "quote": "These results support the relevance of Sierra del Divisor National Park as a carbon reservoir in the western Peruvian Amazon and underscore the necessity of conservation strategies that integrate the structural heterogeneity of the forest mosaic."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

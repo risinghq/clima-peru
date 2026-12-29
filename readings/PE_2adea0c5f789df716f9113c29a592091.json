@@ -44,7 +44,8 @@
       ],
       "place": "cuenca glaciar Alayripampa",
       "period": "2013–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los caudales calculados en Alayripampa estuvieron entre menos de uno y poco más de un metro cúbico por segundo.",
@@ -68,7 +69,8 @@
       ],
       "place": "cuenca glaciar Alayripampa",
       "period": "1964–2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "La superficie de bofedal en Alayripampa aumentó entre 2014 y 2019 frente a 2013, según el análisis de campo y satélite.",
@@ -88,9 +90,17 @@
       ],
       "place": "bofedal de la cuenca glaciar Alayripampa",
       "period": "2013–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto se redujo el área glaciar ni cuánto aumentó el bofedal. La relación entre retroceso glaciar y caudal es moderada, por lo que no prueba que uno cause el otro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de la cuenca glaciar Alayripampa, en Canchis, entre 2013 y 2019, para medir el retroceso de sus glaciares.",
+    "quote": "El área de la cuenca glaciar es 55.19 Km2, ubicado en los distritos de Checacupe y Pitumarca, Provincia de Canchis, Departamento de Cusco, La investigación abarca tres componentes:1° Cuenca glaciar (retroceso glaciar, se identificó mediante imágenes satelitales, con el cálculo del índice NDSI); la cuenca; las imágenes obtenidas de Landsat 8-OLI y TIRS desde el año 2013 al 2019; en la cual se hizo el análisis del retroceso de los glaciares: Quisoquipina y Suyoparina;"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -37,9 +37,24 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio revisa leyes y actores, pero no mide las emisiones reales ni los efectos ambientales de la producción peruana. Sus autores advierten que lo escrito en las leyes puede diferir de lo que ocurre en la práctica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las normas sobre biocombustibles y las relaciones entre las instituciones de Colombia, Ecuador y Perú.",
+    "quote": "For this analysis, a review of the state of the art of first and second generation bioethanol in the three countries were developed, including a social network analysis to understand the interactions that have enhanced or delayed the achievement of their blending objectives as countries."
+  },
+  "recommendations": [
+    {
+      "text": "Basar las políticas sobre biocombustibles en un análisis de los alimentos, las materias primas y la energía disponible en cada país.",
+      "quote": "To ensure bioethanol industry development and sustainability, biofuel policy must be based on an exhaustive analysis of the country’s context, including food security, feedstocks and bioenergy potential."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

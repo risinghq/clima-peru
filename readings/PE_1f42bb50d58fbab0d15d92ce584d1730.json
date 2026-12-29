@@ -42,7 +42,8 @@
       ],
       "place": "mar frente a Paita",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chicama, una zona con poco oxígeno limitó dónde podían vivir algunas especies de diminutos organismos marinos.",
@@ -62,7 +63,8 @@
       ],
       "place": "mar frente a Chicama",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Paita, la concha de un diminuto organismo marino pesó más en relación con su tamaño durante el calentamiento de 2019.",
@@ -82,9 +84,26 @@
       ],
       "place": "mar frente a Paita",
       "period": "2018–2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber si estos resultados representan todos los eventos de El Niño o un verano típico. Los autores señalan que hacen falta más muestreos para confirmar el uso de estas especies como indicadores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron muestras de organismos marinos cada dos meses en Paita y Chicama durante 14 meses y midieron las condiciones del agua hasta 150 metros.",
+    "quote": "Se recopilaron parámetros comunitarios de FP por estratos de profundidad y se registró la temperatura, salinidad, oxígeno disuelto y clorofila-a a lo largo de los primeros 150 m de la columna de agua."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar muestras de organismos marinos con mayor frecuencia en el litoral peruano y probar el arrastre superficial en Callao.",
+      "quote": "El estudio de los FP en el litoral peruano debe continuar con mayor frecuencia y precisión logística, pudiendo implementarse métodos como el muestreo por arrastre superficial en Callao donde el muestreo realizado en esta tesis no resultó efectivo."
+    },
+    {
+      "text": "Vigilar la acidificación del mar y los cambios en las zonas de afloramiento de aguas profundas, y estudiar sus efectos en los organismos.",
+      "quote": "La acidificación del océano (respuesta de FP ante disminución de pH) o cambios en los ecosistemas de surgencia deben ser monitoreados y los impactos sobre la ecología estudiados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -76,7 +76,8 @@
       ],
       "place": "departamento de Áncash",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En La Libertad, los climas áridos y semiáridos ocupan cerca de tres quintas partes del territorio; hacia los Andes hay climas más húmedos.",
@@ -101,9 +102,26 @@
       ],
       "place": "departamento de La Libertad",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo analiza mapas elaborados por estudiantes y usa una evaluación cualitativa, no mediciones climáticas nuevas. Por eso no permite estimar cambios futuros ni atribuir directamente estos patrones al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mapas climáticos de Huancavelica, Áncash y La Libertad elaborados por estudiantes, evaluando su precisión y claridad.",
+    "quote": "Se analizaron los mapas desde criterios cualitativos que incluyeron precisión, coherencia, creatividad y riqueza interpretativa."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar métodos que permitan representar los cambios locales del clima en Áncash.",
+      "quote": "Así, la zonificación climática de Áncash confirma la necesidad de aplicar técnicas especiales refinadas para representar con precisión una realidad ambiental altamente heterogénea."
+    },
+    {
+      "text": "Aplicar métodos para convertir datos de puntos en mapas continuos del clima de La Libertad.",
+      "quote": "Frente a esta compleja realidad, es crucial aplicar métodos avanzados de interpolación espacial para traducir datos puntuales en superficies continuas precisas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

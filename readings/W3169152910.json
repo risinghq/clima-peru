@@ -44,9 +44,17 @@
       ],
       "place": "cumbre del nevado Pisco",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El cálculo no incluye las nevadas ni la pérdida de nieve que pasa directamente a vapor. La cantidad de partículas que llega desde el aire es incierta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el deshielo y la acumulación de partículas en el nevado Pisco durante 45 días, usando muestras de nieve de 2012.",
+    "quote": "45-day simulations were run for the col and the summit in order to simulate eBC concentration changes within the system between June 15th and August 1st, 2012."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

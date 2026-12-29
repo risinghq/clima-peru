@@ -43,7 +43,8 @@
       ],
       "place": "planicie costera de Tumbes y Piura",
       "period": "1982–1983 y 1997–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Dos días antes de las lluvias extremas, la humedad avanzó desde el noroeste hacia la costa norte del Perú.",
@@ -66,9 +67,17 @@
       ],
       "place": "costa norte del Perú",
       "period": "1982–1983 y 1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se concentra en el norte del Perú y en dos eventos extraordinarios de El Niño; no permite afirmar que estos patrones aparezcan en todas las lluvias ni que predigan por sí solos un evento futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias diarias con los promedios mensuales de estaciones del norte peruano durante días muy lluviosos.",
+    "quote": "Las anomalías diarias de precipitación fueron calculadas para los días cero en base a la razón entre el dato diario y su valor climatológico acumulado mensual."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

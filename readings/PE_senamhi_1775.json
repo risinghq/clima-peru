@@ -94,7 +94,8 @@
       ],
       "place": "Mazocruz, El Collao",
       "period": "julio",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la isla de Taquile, al noroeste del Titicaca, llueve alrededor de 1350 milímetros al año.",
@@ -117,7 +118,8 @@
       ],
       "place": "isla de Taquile",
       "period": "anual",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el lago Titicaca se evapora una capa de agua de 1300 milímetros al año, sobre todo entre abril y setiembre.",
@@ -140,9 +142,17 @@
       ],
       "place": "lago Titicaca",
       "period": "anual",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El atlas describe condiciones climáticas y balances de agua, pero no permite predecir el tiempo de un día específico. Tampoco demuestra que los cambios observados se deban únicamente al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura, lluvia y otros elementos del clima recogidos durante años en estaciones de Puno y del altiplano fronterizo.",
+    "quote": "La información meteorológica recopilada y analizada, insumo princi-pal de este Atlas Climático, proviene de las observaciones meteoro-lógicas en las estaciones convencionales de la red observacional del SENAMHI-Perú, ubicadas en el departamento de Puno, así como in-formación de estaciones meteorológicas en los ámbitos altiplánicos fronterizos de Perú, Bolivia y Chile disponibles por el proyecto DECADE1."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

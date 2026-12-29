@@ -49,7 +49,8 @@
       ],
       "place": "vertientes del Pacífico, del Titicaca y del Amazonas",
       "period": "1965–2007",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En años de La Niña, suele llover más en gran parte del Perú, aunque hay excepciones cerca del mar al norte y en el centro-norte del Titicaca.",
@@ -69,7 +70,8 @@
       ],
       "place": "vertientes del Pacífico y del Titicaca",
       "period": "1965–2007",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En primavera, las lluvias tienden a ser mayores con El Niño y menores con La Niña en casi todo el Perú.",
@@ -86,9 +88,17 @@
       ],
       "place": "Perú",
       "period": "1965–2007",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La descripción es general y cambia según la vertiente, la estación y la intensidad del evento. La relación con las lluvias fue insignificante en la vertiente amazónica según el análisis de componentes principales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias mensuales de 155 estaciones en las tres vertientes del Perú entre 1965 y 2007, según la intensidad de El Niño y La Niña.",
+    "quote": "Los impactos de El Nino (EN) y La Nina (LN) en la hidrologia del Peru son evaluados sobre los datos de precipitaciones mensuales (1965-2007) de 155 estaciones distribuidos sobre las tres vertientes del Peru: 85 en la del Pacifico (VP), 21 en la del Lago Titicaca (VT) y 49 en la del Amazonas (VA)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

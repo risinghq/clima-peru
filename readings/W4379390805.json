@@ -39,7 +39,8 @@
       ],
       "place": "cuenca del río Quillcay",
       "period": "2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Quillcay, agricultores con apoyo para construir canales y reservorios dijeron tener suficiente agua.",
@@ -60,7 +61,10 @@
       ],
       "place": "cuenca del río Quillcay",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Quillcay, la pérdida de hielo de los glaciares se relacionó con una menor superficie cosechada de trigo.",
@@ -81,9 +85,26 @@
       ],
       "place": "cuenca del río Quillcay",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las entrevistas recogen recuerdos de un grupo pequeño de agricultores, que podrían verse influidos por el tiempo reciente. El análisis no incluyó todos los factores sociales, económicos y políticos que pueden afectar sus medios de vida.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistó a 16 pequeños agricultores del Quillcay entre febrero y abril de 2016 y comparó datos de glaciares, lluvias y agricultura.",
+    "quote": "Between February and April in 2016, I conducted semi-structured interviews with 16 small-scale farmers (11 men, 5 women) living in the Quillcay River Basin."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar políticas de adaptación que mejoren la educación y las condiciones sociales y económicas de los pequeños agricultores.",
+      "quote": "Lastly, in order to mitigate vulnerability on a policy level, it would be essential to design adaptation strategies that focus on improving educational, social and economic capacities of the smallholders to be better prepared for climatic threats."
+    },
+    {
+      "text": "Investigar cómo incluir factores históricos, sociales, económicos, políticos y ambientales al evaluar la vulnerabilidad al clima en los Andes.",
+      "quote": "Future studies are therefore encouraged to explore how complex dynamics of historical, social, economic, political and environmental factors could be coherently embedded in evaluations on climate vulnerability of marginalized populations in the Andes and other regions with similar concerns."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

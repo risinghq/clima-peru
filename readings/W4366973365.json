@@ -53,7 +53,8 @@
       ],
       "place": "cuenca del río Quillcay",
       "period": "1986–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Quillcay, los glaciares podrían perder hacia 2056 más de dos tercios del volumen que tenían en 1986.",
@@ -75,9 +76,22 @@
       ],
       "place": "cuenca del río Quillcay",
       "period": "1986–2056",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El volumen de hielo se estimó a partir de la superficie observada, no se midió directamente. La proyección supone que continúa la tendencia calculada y no permite saber con certeza cuánto hielo quedará.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de la superficie de nieve en la cuenca del río Quillcay entre 1986 y 2021.",
+    "quote": "The changes that occurred through a multi-temporal analysis of the snow surface in the Quillcay River sub-basin during 1986 to 2021 are identified using satellite images from the Landsat 5, 8 and 9 collection 2 of the Google Earth Engine data catalog and processing spatial data using the rgee Application Programming Interface (API)."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar distintas formas de identificar nieve y agua para mejorar la estimación de la nieve en la cuenca del Quillcay.",
+      "quote": "To improve the estimation of snow cover for the sub-basin, a comparison with traditional snow and water calculation indices such as the Normalized Differential Snow Index (NDSI) and the Normalized Differential Water Index (NDWI) is necessary."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

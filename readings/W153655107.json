@@ -44,7 +44,8 @@
       ],
       "place": "ladera suroeste del nevado Coropuna",
       "period": "1955–2007",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el suroeste del Coropuna, el límite entre la zona que gana hielo y la que lo pierde subió 13 metros entre 1955 y 2007.",
@@ -67,9 +68,17 @@
       ],
       "place": "ladera suroeste del nevado Coropuna",
       "period": "1955–2007",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El trabajo estudia solo la ladera suroeste del nevado Coropuna y no calcula cuánta agua perdió la población. Tampoco proyecta cómo cambiarán los glaciares en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Delimitaron los glaciares del suroeste del nevado Coropuna con fotografías aéreas de 1955 e imágenes de 2007, y calcularon su superficie y la altura de equilibrio.",
+    "quote": "Modern glaciers from 1955 and 2007 were also delimited using aerial photographs for 1955 glaciers and Google Earth image mosaic for 2007 glaciers."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

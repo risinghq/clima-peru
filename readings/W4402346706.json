@@ -111,7 +111,10 @@
       ],
       "place": "bofedales de la Reserva Nacional de Junín",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Reserva Nacional de Junín, la proporción de superficies que almacenan carbono con suelos ricos en este elemento sería cuatro veces mayor que en la zona de amortiguamiento.",
@@ -134,9 +137,28 @@
       ],
       "place": "Reserva Nacional de Junín y zona de amortiguamiento",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara usos de tierra en un momento determinado, por lo que no demuestra por sí solo que un cambio específico haya causado la pérdida de carbono. El mapa se basó en pocas muestras y su clasificación tuvo un desempeño menor fuera del entrenamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 198 muestras de suelo y usaron imágenes satelitales y datos del clima para estimar el carbono del suelo en las tierras altas de Junín.",
+    "quote": "Four ML algorithms-random forest (RF), support vector machine (SVM), artificial neural networks (ANNs), and eXtreme gradient boosting (XGB)-were used to model SOC variables using remote sensing data, land-use and land-cover (LULC, nine categories), climate topography, and sampled physical-chemical soil variables."
+  },
+  "recommendations": [
+    {
+      "text": "Restaurar los bofedales de la zona de estudio afectados por la extracción de vegetación y el pastoreo excesivo.",
+      "quote": "Because “bofedales” are affected by strong perturbations (extraction of vegetation and part of the topsoil—“champeo,”, overgrazing) in the study area, it is recommended to establish restoration activities to guarantee ecosystem services from those ecosystems."
+    },
+    {
+      "text": "Dar incentivos económicos y sociales a los pastores para promover el pastoreo por turnos y la recuperación de bofedales y pastizales.",
+      "quote": "Economic and social incentives for pastoralists must be implemented to guarantee the establishment of best management practices (rotational grazing, improved fallows with legumes, water harvesting, wetland, and grassland restoration) to avoid the expansion of the agricultural frontier."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

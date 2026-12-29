@@ -60,9 +60,19 @@
       ],
       "place": "Altiplano peruano",
       "period": "julio–octubre y noviembre–febrero",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde a un caso de gran altura en el Altiplano peruano. No permite afirmar que la diferencia sea igual en todo el país ni en otras alturas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la producción de un sistema solar y midieron la radiación solar en las temporadas seca y lluviosa del Altiplano peruano a gran altura.",
+    "quote": "For the development of this research, a photovoltaic system was implemented to capture solar irradiation, a solar irradiation sensor connected to a programmable logic controller (PLC) for data acquisition, installed in varied climatic conditions in this area, and a principal component analysis (PCA) method was used to determine the differences in seasonal electricity production."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

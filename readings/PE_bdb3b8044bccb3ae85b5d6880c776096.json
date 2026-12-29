@@ -42,7 +42,10 @@
       ],
       "place": "Selva Alta del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la selva alta del Perú, los toretes perdieron una mayor proporción de la energía del alimento en forma de metano durante la época seca que durante las lluvias.",
@@ -63,9 +66,19 @@
       ],
       "place": "Selva Alta del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados corresponden a 14 toretes Brahman y a una mezcla específica de pastos, por lo que no representan a todo el ganado ni a todos los sistemas de pastoreo del Perú. No prueban qué medida reduciría las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron las emisiones de metano de 14 toretes al pastoreo en la selva alta del Perú durante periodos de mayor y menor lluvia.",
+    "quote": "El objetivo fue determinar las emisiones de metano (CH4) entérico generadas por toretes al pastoreo en condiciones de selva alta del Perú durante el periodo de mayor y menor precipitación pluvial."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -59,7 +59,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En comunidades de la cuenca del río Santa, la mayoría percibe que los glaciares retroceden muy rápido.",
@@ -80,9 +81,17 @@
       ],
       "place": "cuenca del río Santa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las entrevistas recogen percepciones de hogares de dos cuencas y no permiten generalizar sus respuestas a toda la región. El aporte de agua subterránea es un promedio y puede variar entre lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la composición química del agua y entrevistaron a hogares elegidos al azar y a personas clave en la cuenca del río Santa durante dos años.",
+    "quote": "This article presents results from two years of transdisciplinary collaborative research evaluating the complex relationships between coupled environmental and social change in the region."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

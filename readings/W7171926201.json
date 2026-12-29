@@ -56,7 +56,8 @@
       ],
       "place": "cuenca del río Chancay-Lambayeque",
       "period": "1914–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En 2017, el río Chancay llegó a 161,08 metros cúbicos por segundo y superó el caudal estimado para una crecida de 50 años.",
@@ -81,7 +82,8 @@
       ],
       "place": "río Chancay-Lambayeque",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El túnel Chotano hizo más parejo el caudal del río Chancay, pero no evitó que los fenómenos de El Niño provocaran crecidas extremas.",
@@ -106,9 +108,26 @@
       ],
       "place": "cuenca del río Chancay-Lambayeque",
       "period": "1959–1982",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las brechas del siglo XX fueron reconstruidas y dejan incertidumbre, sobre todo en los extremos antiguos. El análisis usa una sola estación de aforo y no separa las subcuencas ni las tomas intermedias.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros diarios del caudal del río Chancay entre 1914 y 2024, agrupados en tres periodos según las obras que regulaban el agua.",
+    "quote": "Se procesaron 110 años de registros diarios (1914–2024), organizados en tres subperiodos de regulación, mediante pruebas de tendencia y detección de cambios estructurales, y análisis de frecuencia de caudales extremos."
+  },
+  "recommendations": [
+    {
+      "text": "Restaurar pastizales nativos, bofedales y amunas mediante un programa piloto en las subcuencas Chotano y Conchano.",
+      "quote": "Se recomienda un programa piloto de SbN en las subcuencas Chotano y Conchano, con restauración de pastizales nativos, bofedales y amunas."
+    },
+    {
+      "text": "Actualizar las normas para diseñar las obras hidráulicas de la cuenca ante los cambios en el caudal.",
+      "quote": "Actualizar los estándares hidráulicos bajo no-estacionariedad es una necesidad urgente para la seguridad de la infraestructura y las poblaciones de la cuenca baja."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

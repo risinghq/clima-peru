@@ -87,7 +87,10 @@
       ],
       "place": "Parque Nacional del Manu",
       "period": "2007–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la puna del Manu, el crecimiento de los pastos sobre el suelo alcanza su punto máximo al empezar las lluvias y luego se concentra más en las raíces.",
@@ -107,9 +110,26 @@
       ],
       "place": "Wayqecha y Acjanaco",
       "period": "2010–2012",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los datos provienen de solo dos zonas de los Andes del sur del Perú. Los autores no pueden atribuir las diferencias de productividad entre parcelas al pastoreo o al fuego porque no midieron cuánta biomasa retiró el ganado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron durante dos años el crecimiento de plantas y la respiración del suelo en dos punas, y los compararon con bosques cercanos del Manu.",
+    "quote": "At each grassland site, we selected a burnt and an unburnt area, installed unfenced and fenced transects in each area, and monitored above-ground productivity (NPP AG ), below-ground productivity (NPP BG ) and soil respiration ( R s ) for 2 yr."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer medidas eficaces para proteger los suelos de los pastizales de altura.",
+      "quote": "There is an urgent need to better understand the carbon and water ecosystem services (Buytaert et al 2011, Muñoz et al 2013) provided by high elevation grasslands, and establish effective soil protection actions."
+    },
+    {
+      "text": "Investigar cómo se relacionan las alteraciones de los pastizales con el almacenamiento de carbono.",
+      "quote": "Although these results are from two study areas in the southern Peruvian Andes, they are in accordance with studies being published in other parts of the tropical Andes, and provide a starting point for further investigation of the rela-tionship between disturbances and carbon storage, as well as for the ecological implications of such productive systems on the grassland to forest transition dynamics."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

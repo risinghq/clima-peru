@@ -43,7 +43,8 @@
       ],
       "place": "cuenca del río Piura",
       "period": "setiembre–abril",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los periodos lluviosos de El Niño de 1982/83 y 1997/98, Yapatera acumuló en promedio 3 950 mm de lluvia.",
@@ -67,7 +68,8 @@
       ],
       "place": "subcuenca de Yapatera",
       "period": "1982/83 y 1997/98",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura, marzo aporta el 26% de la lluvia del periodo lluvioso en Bajo Piura, el 46% en San Francisco y el 36% en Yapatera.",
@@ -91,9 +93,17 @@
       ],
       "place": "cuenca del río Piura",
       "period": "periodo lluvioso",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe patrones observados y episodios pasados; no permite pronosticar cuánto lloverá en un próximo El Niño. Tampoco demuestra que El Niño sea la causa única de cada variación local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la lluvia y la temperatura en la cuenca del río Piura con registros de 40 estaciones meteorológicas, cada una con al menos 10 años de datos.",
+    "quote": "Para evaluar la distribución espacial de las temperaturas extremas (máximas y mínimas) del aire y precipitación, se consideraron los registros de datos de 30 estaciones meteorológicas dentro de la cuenca, y 10 estaciones que se encuentran en el entorno de la cuenca."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

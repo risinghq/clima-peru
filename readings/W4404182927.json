@@ -73,7 +73,8 @@
       ],
       "place": "Perú",
       "period": "1994–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En cepas de Vibrio de Perú y otros países sudamericanos, un modelo vinculó un gen que ayuda a pegarse al plancton con El Niño.",
@@ -93,9 +94,30 @@
       ],
       "place": "costa occidental de Sudamérica",
       "period": "1997–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los aislamientos clínicos subestiman las infecciones porque muchos casos son leves y no buscan atención. La relación del gen con el transporte sobre el plancton es exploratoria: hacen falta más genomas, muestras directas y estudios de expresión para confirmar el mecanismo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de Vibrio en Perú entre 1994 y 2017 y datos genéticos y ambientales de Sudamérica entre 1997 y 2019.",
+    "quote": "Our exploratory analysis tested the potential of two modern methodologies to answer key questions surrounding the associations between El Niño events and Vibrio dynamics in South America, using surveillance and genomic data."
+  },
+  "recommendations": [
+    {
+      "text": "Reforzar la vigilancia genética de Vibrio durante distintos ciclos de El Niño y La Niña en Sudamérica.",
+      "quote": "Forming more robust conclusions in the future requires higher genomic surveillance across a range of ENSO cycles, gene expression studies to characterize how VpST3 responds to changing plankton communities and dispersion models accompanied by in situ sampling to identify dispersal patterns of plankton-attached marine bacteria."
+    },
+    {
+      "text": "Investigar cómo responde Vibrio a los cambios en las comunidades de plancton en Sudamérica.",
+      "quote": "Forming more robust conclusions in the future requires higher genomic surveillance across a range of ENSO cycles, gene expression studies to characterize how VpST3 responds to changing plankton communities and dispersion models accompanied by in situ sampling to identify dispersal patterns of plankton-attached marine bacteria."
+    },
+    {
+      "text": "Analizar con modelos y muestras en el lugar cómo se dispersan las bacterias marinas adheridas al plancton.",
+      "quote": "Forming more robust conclusions in the future requires higher genomic surveillance across a range of ENSO cycles, gene expression studies to characterize how VpST3 responds to changing plankton communities and dispersion models accompanied by in situ sampling to identify dispersal patterns of plankton-attached marine bacteria."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

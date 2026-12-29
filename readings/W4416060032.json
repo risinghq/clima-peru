@@ -75,7 +75,8 @@
       ],
       "place": "valle de Arhuaycancha, Parque Nacional Huascarán",
       "period": "2040–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, los humedales del valle de Arhuaycancha podrían tener hasta 44% más suelo desnudo que en 2020.",
@@ -100,7 +101,8 @@
       ],
       "place": "valle de Arhuaycancha, Parque Nacional Huascarán",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, desde 2050 casi todos los ecosistemas del valle de Arhuaycancha podrían producir menos, salvo los bosques.",
@@ -120,9 +122,26 @@
       ],
       "place": "valle de Arhuaycancha, Parque Nacional Huascarán",
       "period": "desde 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no representa la dinámica de los glaciares ni los cambios en las aguas subterráneas, por lo que sus efectos sobre los humedales siguen siendo inciertos. Tampoco permite saber si el aumento de producción corresponde a plantas útiles o no para el ganado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la respuesta de los ecosistemas del valle de Arhuaycancha al clima, con datos del suelo, la vegetación y el clima, de 2020 a 2070.",
+    "quote": "L-Range requires climate,soil, and vegetation data to estimate ecosystem processesfor different cover classes(e.g., grasslands andwetlands)."
+  },
+  "recommendations": [
+    {
+      "text": "Recuperar la vegetación de los humedales de Arhuaycancha y excluir el pastoreo de las zonas degradadas.",
+      "quote": "Forinstance,wetlands, identified as highly sensitive ecosystemsto climate change impacts,should be prioritized forspecialized management measures,such asrevegetation and, in degraded areas, grazing exclusion to reduce or preventfurther degradation."
+    },
+    {
+      "text": "Desarrollar estrategias de adaptación para que las comunidades locales protejan sus medios de vida.",
+      "quote": "Therefore, itis equally criticalto develop adaptation strategiesthat enable local com-munitiesto adjustto these changes,safeguard theirlivelihoods, and promote sustainable land management."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

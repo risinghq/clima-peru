@@ -44,7 +44,8 @@
       ],
       "place": "cuenca del río Huallaga",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Huallaga, los registros de inundaciones se concentraron en los valles bajos, por debajo de los mil metros de altura.",
@@ -69,9 +70,30 @@
       ],
       "place": "parte baja de la cuenca del Huallaga",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no calcula cuándo ocurrirá una inundación ni cuánto daño causará cada evento. Sus autores recomiendan verificar los resultados en campo y actualizar los registros de inundaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron cálculos de lluvia e inundaciones con registros de eventos para identificar zonas propensas a inundarse en la cuenca del Huallaga.",
+    "quote": "El estudio combina el modelo hidrológico RRI (rainfall-runoff-inundation) con un modelo de clasificación Random Forest para caracterizar espacialmente la susceptibilidad de ocurrencia de inundaciones en toda la cuenca del Huallaga, utilizando registros de eventos proporcionados por CENEPRED a partir de fuentes como ANA, INGEMMET y el Ministerio de Transporte y Comunicaciones."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener actualizados y bien ubicados los registros de inundaciones en la cuenca del Huallaga.",
+      "quote": "Recopilar, sistematizar y mantener actualizada la mayor cantidad de información referida a las ocurrencias de inundaciones, que estas sean adecuadamente georreferenciadas."
+    },
+    {
+      "text": "Verificar en campo los resultados de los cálculos de inundación en la cuenca del Huallaga.",
+      "quote": "Realizar trabajos de verificación en campo de los resultados obtenidos de los modelos propuestos (RRI-modelo susceptibilidad)."
+    },
+    {
+      "text": "Mejorar los mapas de las formas del terreno en las zonas más propensas a inundaciones de la cuenca del Huallaga.",
+      "quote": "Mejorar la representación cartográfica referente a la geomorfología, tener una información más detallada sobre todo en las zonas que fueron identificadas como de alta y muy alta susceptibilidad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

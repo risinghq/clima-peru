@@ -122,7 +122,8 @@
       ],
       "place": "frente al Callao",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente al Callao, la clorofila superó 3,0 microgramos por litro en abril y fue menor en agosto.",
@@ -145,9 +146,22 @@
       ],
       "place": "frente al Callao",
       "period": "abril-agosto de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo compara solo dos cruceros, realizados en abril y agosto, y no permite describir todos los meses ni toda la costa peruana. Los autores señalan que aún no identifican con claridad los umbrales que determinan las floraciones del plancton.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las condiciones del mar frente al Callao con datos de dos viajes realizados en abril y agosto de 2018.",
+    "quote": "Las condiciones de abril y agosto 2018, permiten contrastar dos períodos bajo la influencia del afloramiento costero con diferentes intensidades y las respuestas químicas y biológicas asociadas."
+  },
+  "recommendations": [
+    {
+      "text": "Seguir observando la distribución de los organismos desde la costa hacia el mar abierto e identificar qué determina la productividad.",
+      "quote": "Es importante continuar observando esta distribución costa-océano e identificar indicadores y umbrales físico-químicos que la condicionan y finalmente determinan la productividad."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

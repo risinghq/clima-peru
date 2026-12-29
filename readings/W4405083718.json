@@ -56,7 +56,8 @@
       ],
       "place": "quebrada 09 de Octubre-La Ronda, Ricardo Palma",
       "period": "hacia un periodo de retorno de 100 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En La Ronda, menos de una sexta parte de los vecinos consultados dice tener condiciones para enfrentar lluvias intensas.",
@@ -80,9 +81,24 @@
       ],
       "place": "asentamiento humano 9 de Octubre-La Ronda, Ricardo Palma",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El propio artículo advierte que sus resultados no permiten afirmar cuáles serán los impactos de futuros cambios climáticos. El área inundable proviene de una simulación para caudales de diseño, no de una inundación futura observada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las zonas inundables en La Ronda con registros de lluvia diaria de 27 años y simulaciones de caudales.",
+    "quote": "The input data are the records of maximum daily precipitation for the last 27 years, from the SENAMHI station located in Chosica."
+  },
+  "recommendations": [
+    {
+      "text": "Coordinar el trabajo de las autoridades para afrontar el aumento de viviendas en quebradas como La Ronda.",
+      "quote": "Coordinated work is necessary on the part of government authorities to responsibly face the increase in housing construction in ravine areas, which are highly sensitive areas to periodic flooding, and El Niño events, as is the case from the Ravine 09 de October-La Ronda."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

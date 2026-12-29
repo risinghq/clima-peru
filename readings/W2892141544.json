@@ -55,9 +55,19 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las pruebas se hicieron con gas licuado de petróleo y en un banco de ensayos. No permiten saber el ahorro real en restaurantes ni la reducción de emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el rendimiento de una cocina prototipo con el de varias cocinas industriales del mercado peruano mediante ensayos.",
+    "quote": "Luego se determinó las potencias y rendimientos de varias cocinas industriales del mercado peruano para comparar con el diseño de la cocina prototipo siguiendo la metodología experimental de 02 normas internacionales, una latinoamericana y otra asiática."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

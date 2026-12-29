@@ -54,7 +54,8 @@
       ],
       "place": "cuenca de la laguna Sibinacocha",
       "period": "1992–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Phinaya, siete de cada diez personas encuestadas percibieron un retroceso glaciar más rápido en años recientes.",
@@ -78,9 +79,17 @@
       ],
       "place": "Phinaya",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La encuesta recoge las percepciones de habitantes de Phinaya y no permite afirmar que representen a toda la población de la cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes de satélite de 1992 a 2020 para estimar el retroceso glaciar en la cuenca de Sibinacocha, en Cusco.",
+    "quote": "The study is based on a multitemporal analysis (1992-2020) of Landsat 8 satellite images, in which, through spectral indices and manual corrections, an average retreat of 30% was estimated in the study basin."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,7 +47,8 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las chacras peruanas, el uso de información sobre el clima y la agricultura se asoció con menores pérdidas de producción.",
@@ -63,9 +64,24 @@
       ],
       "place": null,
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los datos corresponden a un solo año, por lo que no permiten saber si los efectos se mantienen a largo plazo. En la sierra no se encontró un efecto estadísticamente claro del cambio climático sobre la productividad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los efectos del clima y la transferencia tecnológica en las unidades agropecuarias del Perú, usando datos de una encuesta de 2024.",
+    "quote": "Para ello, se utilizaron los datos de la Encuesta Nacional Agraria (ENA) 2024 y se aplicó un modelo de Seemingly Unrelated Regressions (SUR), permitiendo estimar simultáneamente los efectos del cambio climático y de la transferencia tecnológica, tanto a nivel nacional como regional (Costa, Selva y Sierra)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los efectos a largo plazo mediante estudios que hagan seguimiento a lo largo del tiempo.",
+      "quote": "Se recomienda replicar este análisis en otros contextos y explorar estudios longitudinales para evaluar efectos a largo plazo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

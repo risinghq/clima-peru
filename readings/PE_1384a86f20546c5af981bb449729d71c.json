@@ -43,7 +43,10 @@
       ],
       "place": "La Molina y Junín-Jauja",
       "period": "2012–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En La Molina y Junín-Jauja, los trigos más precoces bajo sequía obtuvieron mayor peso de grano.",
@@ -65,9 +68,17 @@
       ],
       "place": "La Molina y Junín-Jauja",
       "period": "2012–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se obtuvieron en La Molina y Junín-Jauja y con sequía aplicada en la etapa de bota; no permiten asegurar el mismo desempeño en todas las zonas del Perú ni durante toda la campaña.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 18 tipos de trigo con y sin falta de agua en La Molina y Junín-Jauja durante dos campañas; evaluaron seis de ellos en la segunda.",
+    "quote": "Se empleó el diseño experimental de bloques completamente al azar con tres repeticiones, en La Molina y Junín-Jauja, durante dos estaciones de cultivo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

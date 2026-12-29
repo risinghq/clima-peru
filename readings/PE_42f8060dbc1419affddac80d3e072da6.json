@@ -45,7 +45,8 @@
       ],
       "place": "bosque reservado de la Universidad Nacional Agraria de la Selva, Tingo María",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una parcela de Tingo María, una especie destacó por su abundancia y el espacio que ocupaba en el bosque.",
@@ -68,9 +69,17 @@
       ],
       "place": "bosque reservado de la Universidad Nacional Agraria de la Selva, Tingo María",
       "period": "2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El trabajo midió una sola parcela de una hectárea y árboles con troncos de al menos 10 centímetros. No permite estimar cuánto carbono almacena todo el bosque ni demostrar que estos rasgos sean una respuesta al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la altura y el grosor de árboles de una parcela de una hectárea en el bosque reservado de Tingo María, y evaluaron su biomasa sobre el suelo.",
+    "quote": "Se redimensionó la PPM y se evaluaron variables como altura total, altura comercial, el diámetro (dap), diámetro de copa, densidad básica y la biomasa aérea de las especies con dap ≥10 cm."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

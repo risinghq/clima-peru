@@ -42,9 +42,24 @@
       ],
       "place": "valle del Urubamba",
       "period": "1965–1980",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio usa registros principalmente de 1965 a 1985 y no permite afirmar cómo han cambiado estas condiciones después. Sus balances dependen de estimaciones de la demanda de agua y de la capacidad de almacenamiento de los suelos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la disponibilidad de agua en Cusco con registros de lluvia, temperatura y humedad de estaciones meteorológicas entre 1965 y 1985.",
+    "quote": "Se utilizaron registros de temperatura mínima, temperatura máxima, temperatura media, humedad relativa y precipitación."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar riego complementario para desarrollar la agricultura en el valle del Urubamba.",
+      "quote": "Es de importancia remarcar que el área tradicionalmente agrícola de la zona (valle del Urubamba) es predominantemente deficitaria, por lo que para el desarrollo de la agricultura es necesario riego complementario."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

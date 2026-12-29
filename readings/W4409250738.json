@@ -39,7 +39,10 @@
       ],
       "place": "dos comunidades de tierras altas del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En dos comunidades andinas del Perú, más personas dejan de desplazarse a medida que viven más años, mientras otras se van, regresan o llegan.",
@@ -57,9 +60,17 @@
       ],
       "place": "dos comunidades de tierras altas del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El artículo estudia solo dos comunidades de tierras altas y no permite generalizar sus cambios demográficos a todo el Perú. Tampoco permite afirmar que el cambio climático sea la causa principal de cada migración.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron censos y datos recogidos sobre la vida de las personas en dos comunidades de las tierras altas del Perú.",
+    "quote": "Reviewing census material and ethnographic data from Peru the article discusses how climate change impacts mobility and demography in two highland communities."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

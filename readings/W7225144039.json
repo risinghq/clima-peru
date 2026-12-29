@@ -67,7 +67,8 @@
       ],
       "place": null,
       "period": "1981–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Mayo aumentaron de forma consistente las lluvias muy intensas y la intensidad de los días lluviosos.",
@@ -91,7 +92,8 @@
       ],
       "place": "cuenca del Mayo",
       "period": "1981–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre 1981 y 2025 no apareció una señal consistente de mayor sequedad en ninguna de las nueve cuencas estudiadas del Perú.",
@@ -124,9 +126,26 @@
       ],
       "place": null,
       "period": "1981–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no valida las tendencias con una red densa de estaciones ni con caudales, y sus promedios de cuenca pueden ocultar cambios locales. Tampoco demuestra causas humanas, impactos, vulnerabilidad ni cambios futuros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros diarios de lluvia y temperaturas en nueve cuencas del Perú entre 1981 y 2025.",
+    "quote": "Este estudio desarrolló un marco de evaluación basado en múltiples productos para nueve cuencas contrastantes en el periodo 1981-2025, que utilizó precipitación diaria de CHIRPS, PISCOp v3.0 y ERA5-Land, junto con temperaturas mínima, media y máxima de ERA5-Land."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar con más detalle el drenaje, la erosión, el manejo de cultivos y el acceso durante lluvias intensas en la cuenca del Mayo.",
+      "quote": "The Mayo basin combined the strongest wet-pressure profile with the largest agricultural fraction, supporting the need for more detailed evaluation of drainage, erosion, crop management and accessibility during intense rainfall."
+    },
+    {
+      "text": "Evaluar los registros de estaciones locales y los datos de lluvia en las cuencas de Chancay-Lambayeque y Piura.",
+      "quote": "The Chancay-Lambayeque and Piura basins had large agricultural fractions, but also displayed inconclusive wet-dry profiles, indicating that local station assessment and product evaluation would be necessary, before firmer conclusions could be drawn."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

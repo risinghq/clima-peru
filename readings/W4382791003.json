@@ -69,7 +69,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "2006–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Marcapomacocha, la composición de la lluvia cambió durante la sequía amazónica de 2010, aunque no llovió mucho menos.",
@@ -93,9 +94,22 @@
       ],
       "place": "estación Marcapomacocha",
       "period": "2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las trayectorias del viento no consideran por sí solas la condensación, la lluvia ni la evaporación durante el viaje, por lo que no prueban exactamente el origen de toda la humedad. El registro cubre ocho años y dos estaciones, así que no permite representar todas las variaciones del país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron durante ocho años la composición de la lluvia en dos lugares de la cuenca del Mantaro y la compararon con datos climáticos locales y regionales.",
+    "quote": "The present study was based on an eight-year-long period of monitoring stable iso-topes (δ 18O and δD) in rainfall at two locations within the MRB."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir análisis de la composición del agua en más investigaciones sobre su ciclo en la cuenca del Mantaro.",
+      "quote": "In light of these results, it would seem advantageous to develop more studies in which such isotopic analyses form part of investigations of the hydrological cycle."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

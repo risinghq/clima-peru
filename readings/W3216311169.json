@@ -71,7 +71,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Ucayali, Madre de Dios, Huánuco y Loreto concentraron dos tercios de la deforestación amazónica registrada en 2019.",
@@ -97,7 +98,8 @@
       ],
       "place": "Ucayali, Madre de Dios, Huánuco y Loreto",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Una proyección estimó que la Amazonía peruana podría perder 178 992 hectáreas de bosque en 2022.",
@@ -130,9 +132,17 @@
       ],
       "place": "Bosques amazónicos del Perú",
       "period": "2022",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La proyección supone que la tendencia de 2007 a 2019 continúa y no demuestra que la pérdida vaya a ocurrir exactamente así. El estudio revisa fuentes existentes y no evalúa en campo si el plan de incentivos redujo la deforestación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron documentos de instituciones públicas y privadas y datos de pérdida de bosque en la Amazonía peruana entre 2001 y 2019.",
+    "quote": "Deforestation rate for the calculation of the annual deforestation rate was obtained from historical data that allowed the analysis in the period 2001-2019, with the following equation:"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -66,9 +66,28 @@
       ],
       "place": "Amazonía peruana",
       "period": "2001–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no incluye factores como carreteras, huella humana, condiciones económicas ni aspectos ecológicos. Por eso, no permite atribuir la pérdida a una sola causa ni predecir por sí solo lo que ocurrirá después de 2021.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Clasificaron el riesgo de pérdida de bosques en 400 distritos de la Amazonía peruana con datos de bosques, clima y territorio de 2001 a 2021.",
+    "quote": "This database comprised historical data from 2001 to 2021, encompassing 400 districts located in the Amazon rainforest and distributed across 15 departments."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener la vigilancia en los distritos de la Amazonía peruana con riesgo muy alto o extremo de perder bosques.",
+      "quote": "We strongly recommend maintaining vigilance, particularly in districts classified as a very high or extremely high risk of losing forest cover."
+    },
+    {
+      "text": "Vigilar continuamente los caminos y los factores humanos, sociales, económicos y ecológicos que influyen en la pérdida de bosques.",
+      "quote": "It is important to continuously monitor these factors."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

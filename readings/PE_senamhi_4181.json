@@ -45,9 +45,19 @@
       ],
       "place": "cuenca del río Huallaga",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no demuestra que el sistema haya reducido pérdidas, daños o evacuaciones. La evaluación del pronóstico se concentró en diciembre de 2023 y en las estaciones Taruca y Tocache.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales de la cuenca del río Huallaga y usaron los datos simulados entre 1991 y 2020 para establecer una referencia.",
+    "quote": "Esta serie de tiempo fue calculado para los caudales simulados para el periodo de referencia entre 1991 al 2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

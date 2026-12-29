@@ -86,7 +86,10 @@
       ],
       "place": "altiplano de Puno, junto al lago Titicaca",
       "period": "octubre de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Puno, la luz solar aprovechable fue casi igual con o sin limpieza del panel durante octubre.",
@@ -109,7 +112,10 @@
       ],
       "place": "altiplano de Puno, junto al lago Titicaca",
       "period": "octubre de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los paneles del altiplano puneño, los picos repentinos pueden activar la protección eléctrica como si fueran una falla.",
@@ -129,9 +135,19 @@
       ],
       "place": "altiplano de Puno, junto al lago Titicaca",
       "period": "octubre de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las mediciones se hicieron en un solo lugar y durante un mes, por lo que no permiten representar todo el año ni todo el Altiplano. El posible desgaste de los paneles no fue medido directamente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada segundo la luz solar con dos paneles, uno con limpieza periódica y otro sin ella, junto al lago Titicaca en octubre de 2019.",
+    "quote": "Para realizar esta investigación se midió en cada segundo la irradiancia solar en un módulo fotovoltaico de 120 W determinado su comportamiento durante un mes en octubre del 2019, considerando su limpieza periódica en un módulo fotovoltaico y en el otro sin limpieza."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

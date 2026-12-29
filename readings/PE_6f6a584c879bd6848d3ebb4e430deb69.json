@@ -50,7 +50,8 @@
       ],
       "place": "Región Loreto",
       "period": "hacia 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Al considerar el relieve y la geología, tres frutales ganarían espacio en Loreto hacia 2020 y otros tres lo perderían.",
@@ -73,9 +74,17 @@
       ],
       "place": "Región Loreto",
       "period": "hacia 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son áreas potenciales calculadas por un modelo, no cambios ya observados en el terreno. El estudio se limita a la Región Loreto y no permite afirmar qué ocurrirá en otros departamentos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon mapas de distribución de seis frutales en Loreto con 888 registros y cuatro escenarios de clima actual y futuro a 2020.",
+    "quote": "El objetivo de este estudio fue generar mapas de distribución biogeográfica potencial de seis especies de frutales nativos: Garcinia macrophylla Mart. (charichuelo liso), Garcinia madruno (charichuelo rugoso), Oenocarpus bataua Mart (ungurahui), Plinia clausa (anihuayo), Spondias mombin L. (ubos), Theobroma subincanum Mart. (cacahuillo) de la Región Loreto, utilizando 888 registros georeferenciados y ensayando cuatro escenarios climáticos: actual; actual con variables físicas (fisiografía, geología y geomorfología); futuro al año 2020 y futuro con variables físicas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,7 +43,8 @@
       ],
       "place": "cuencas de los ríos Coata e Ilave",
       "period": "1964–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lampa, estación referencial de la cuenca del Coata, las lluvias superaron los 10 milímetros durante 70 días al año.",
@@ -67,9 +68,30 @@
       ],
       "place": "estación Lampa, cuenca del río Coata",
       "period": "1964–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica umbrales, pero no analiza si las lluvias o temperaturas cambiaron con el tiempo. Sus resultados dependen de las estaciones disponibles y no representan con igual detalle las zonas altas de la cuenca del Ilave.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros diarios de lluvia y temperatura de 9 estaciones dentro y alrededor de las cuencas de los ríos Coata e Ilave, para el periodo disponible de cada estación.",
+    "quote": "El tema, se aborda a partir del análisis de consistencia de datos diarios de las temperaturas máximas y mínimas y de precipitación registradas en 9 estaciones meteorológicas y pluviométricas ubicadas dentro y alrededor de las cuencas de los ríos Coata e Ilave para el periodo de datos de cada estación."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones meteorológicas en las zonas altas de la cuenca del Ilave, en San Antonio de Esquilache y Jancolaya.",
+      "quote": "Desde este punto de vista la ubicación de estaciones nuevas como propuesta serian en el Centro poblado de San Antonio de Esquilache y Jancolaya, ubicados a 4 670 m.sn.m., y 4 430 m.s.n.m., respectivamente."
+    },
+    {
+      "text": "Analizar cómo cambiaron con el tiempo las medidas de lluvia y temperatura en las cuencas del Coata y el Ilave.",
+      "quote": "Se analizaron los índices para un periodo determinado los cuales dependieron del total de registros con el que contaba cada estación, sin embargo no se realizó un análisis de la evolución temporal de los índices con el fin de identificar cambios, se recomienda completar el presente estudio con dicho análisis."
+    },
+    {
+      "text": "Analizar otras medidas de lluvia y temperatura para identificar las más representativas de las cuencas del Coata y el Ilave.",
+      "quote": "Sin embargo existen numeroso índices que deben ser analizados con el fin de determinar las tendencias de las precipitaciones pluviales y las temperaturas en el tiempo, y así poder identificar cuáles son los índices más representativos para el área de estudio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

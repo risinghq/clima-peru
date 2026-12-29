@@ -68,7 +68,8 @@
       ],
       "place": "Iquitos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Iquitos, controlar solo las larvas difícilmente bastaría para frenar el dengue; también habría que reducir los mosquitos adultos.",
@@ -88,7 +89,8 @@
       ],
       "place": "Iquitos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Iquitos, casi nueve de cada diez mosquitos en la etapa previa a ser adultos salieron de recipientes destapados al aire libre que recogían lluvia.",
@@ -112,7 +114,8 @@
       ],
       "place": "Iquitos",
       "period": "1998–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Iquitos, fumigar en la primera mitad de la temporada de dengue se asoció con menos transmisión; más tarde no se observó el mismo efecto.",
@@ -135,9 +138,34 @@
       ],
       "place": "Iquitos",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La mayoría de las investigaciones se hizo en Iquitos, por lo que sus resultados no necesariamente sirven para otras regiones del Perú. En la costa, por ejemplo, los recipientes donde se almacena agua podrían ser más importantes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Reunieron y resumieron investigaciones realizadas en Perú sobre las medidas para controlar los mosquitos que transmiten el dengue.",
+    "quote": "We synthesize information from vector control research studies conducted in Peru to identify promising strate-gies and discuss lessons learned from evaluated approaches."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar el control de larvas con medidas contra los mosquitos adultos en los programas del Gobierno.",
+      "quote": "Trials conducted in Iquitos have shown that larval control alone is not sufficient to control Ae. aegypti, urging that government programs must consider integrated vector management."
+    },
+    {
+      "text": "Extender con urgencia la vigilancia de mosquitos a las comunidades rurales cercanas a Iquitos.",
+      "quote": "Contingency plans to expand entomological surveillance to these areas should be an urgent priority."
+    },
+    {
+      "text": "Aplicar las medidas de emergencia contra los mosquitos en toda la ciudad para reducir el dengue.",
+      "quote": "Rather, focal control is ineffective and emergency vector control measures require area-wide implementation across cities to lower dengue transmission."
+    },
+    {
+      "text": "Investigar qué recipientes producen más mosquitos adultos para adaptar las medidas de control a cada lugar.",
+      "quote": "Additional basic studies, especially container productivity analyses, are needed to identify the most productive container types for adult Ae. aegypti and develop customized local strategies to eliminate or treat the mosquitoes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

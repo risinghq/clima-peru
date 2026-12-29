@@ -41,9 +41,19 @@
       ],
       "place": "ciudad del Cusco",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La investigación se basó en una simulación y una encuesta, no en una instalación solar funcionando. Por eso no permite afirmar cuánto se reducirían realmente las emisiones o el gasto eléctrico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Aplicaron un cuestionario y simularon la conexión de paneles solares al sistema eléctrico del Cusco para abastecer la carga estudiada.",
+    "quote": "Se aplicó un cuestionario, así como la modelación eléctrica de la penetración de las nuevas tecnologías, estableciendo como resultados, el emplazamiento de generación distribuida solar, como suministro eléctrico aislado para la carga estudiada, dispone de elementos favorables en términos técnico (mejora sustantiva), ambiental (las emisiones contaminantes se inhiben en la atmósfera), social, normativo y económico (ahorro potencial del servicio eléctrico)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

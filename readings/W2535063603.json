@@ -63,7 +63,10 @@
       ],
       "place": "Perú",
       "period": "2014–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Los tres concursos de renovables reunieron 46 proyectos y 4 405 millones de kilovatios hora anuales adjudicados para la red peruana.",
@@ -81,7 +84,10 @@
       ],
       "place": "Sistema Eléctrico Interconectado Nacional",
       "period": "2010–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los concursos peruanos, la energía hidráulica y la del viento resultaron más baratas que la solar y la biomasa.",
@@ -99,9 +105,24 @@
       ],
       "place": "Perú",
       "period": "2010–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El artículo no demuestra que los proyectos se hayan completado ni que hayan reducido las emisiones. Sus cambios futuros dependen de las fechas previstas de entrada en operación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron la legislación y los datos de producción de electricidad por fuente para analizar los efectos de los concursos de energías renovables en el Perú.",
+    "quote": "O presente artigo faz uma revisão e analises do efeito que os leilões em Recursos Energéticos Renováveis (RER) têm na matriz energética no pais de Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Modificar la legislación peruana para permitir el consumo de electricidad generada por pequeños sistemas aislados en ciudades y zonas rurales.",
+      "quote": "No entanto para a massificação das energias renováveis na matriz energética se precisam de mudanças na legislação existente que permita, além de venda de energia por subastas, o autoconsumo de energias gerada proveniente de pequenos sistemas elétricos isolados nas cidades e nas zonas rurais, preferentemente nas zonas onde o abastecimento de energia pode ser difícil pela condições de acesso como o caso da Amazônia peruana (COELLO; ACOSTA; VELÁSQUEZ, 2009)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,9 +57,30 @@
       ],
       "place": "costa central del Perú",
       "period": "2014–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo se probó con datos de diez puntos de la costa central y no permite afirmar que funcionará igual en otras ciudades del Perú. Además, su acierto disminuye cuando se pronostican dos o tres días adelante.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pronósticos de temperatura con datos observados en la costa central del Perú y ajustaron cálculos con datos de 2000 a 2013, que probaron entre 2014 y 2019.",
+    "quote": "We developed empirical models, fitted to data from the 2000–13 period, and verified their skill for the 2014–19 period."
+  },
+  "recommendations": [
+    {
+      "text": "Probar qué tan bien predice la temperatura el modelo en otras ciudades del Perú.",
+      "quote": "Future work should be aimed at testing the skill of this model for forecasting in other cities of Peru."
+    },
+    {
+      "text": "Considerar más datos locales para mejorar los pronósticos de temperatura en la costa central del Perú.",
+      "quote": "Therefore, it is necessary to consider more local-scale predictors that could better contribute to the forecast."
+    },
+    {
+      "text": "Profundizar en el estudio del remolino de vientos bajos y considerar su identificación automática.",
+      "quote": "We recommend FIG. 13. Daily variation of the errors of SENAMHI operational forecast (blue) and of the empirical model (red) from January 2014 to January 2019."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

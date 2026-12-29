@@ -72,9 +72,30 @@
       ],
       "place": "Perú, Ecuador y Colombia",
       "period": "1970–2000 frente a 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de modelos, no pronósticos exactos. El cambio anual de lluvia no indica por sí solo si habrá lluvias más intensas, sequías o cambios locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura y lluvia de 1970 a 2000 con proyecciones para 2050 en Perú, Ecuador y Colombia y tres regiones naturales.",
+    "quote": "A literature review and exploratory analysis of changes for two variables, temperature (°C) and annual precipitation (mm) for a baseline (1970–2000) and Climate Change Scenarios for 2050 (RCPs 2.6, 4.5, and 8.5) in three countries (Peru, Ecuador, and Colombia) and ecoregions (Sechura Desert, Páramos, and Napo Tropical Forest) were carried out."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo cambian las intensidades de lluvia y cómo afectan la lluvia anual en cada zona estudiada.",
+      "quote": "It is also necessary to further investigate the change in rainfall intensities in scenarios of climate change and to see what effects these have on the changes in the annual precipitation value for each study zone."
+    },
+    {
+      "text": "Investigar la relación del agua entre los Andes y la selva amazónica ante el cambio climático.",
+      "quote": "More studies are needed to understand the hydrological relationship between the Andes and the Amazon rainforest in the context of climate change."
+    },
+    {
+      "text": "Analizar los eventos de El Niño y La Niña en Sudamérica y sus posibles efectos en la temperatura y la lluvia.",
+      "quote": "However, it is suggested to analyze El Niño and La Niña events in South America, as they are increasingly recurrent and could alter temperature and precipitation patterns on an annual basis [12]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -67,7 +67,10 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la Amazonía peruana, el suelo del cultivo con más insumos emitió metano en vez de absorberlo.",
@@ -82,9 +85,19 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no precisa la duración total de las mediciones ni la ubicación exacta de los sistemas estudiados. Los resultados no permiten afirmar que todos los cultivos de la Amazonía peruana se comporten igual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada mes los gases del suelo en dos sistemas de cultivo, tres sistemas con árboles y un bosque secundario de la Amazonía peruana.",
+    "quote": "This study from the Peruvian Amazon includes monthly nitrous oxide and methane fluxes from two cropping systems, three tree‐based systems, and a 23‐year secondary forest control."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

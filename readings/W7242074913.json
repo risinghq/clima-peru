@@ -45,7 +45,8 @@
       ],
       "place": "terminal portuario Perú LNG Melchorita",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Melchorita, el pez más consumido por el cormorán perdió presencia en su dieta durante El Niño costero de 2023.",
@@ -68,9 +69,26 @@
       ],
       "place": "terminal portuario Perú LNG Melchorita",
       "period": "2022–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que El Niño causó por sí solo los cambios, porque compara una sola fase fría y una cálida y no midió directamente la disponibilidad de presas. Los datos provienen de una sola localidad, por lo que no se pueden generalizar a toda la costa peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 916 restos expulsados por cormoranes, recogidos en Melchorita entre enero de 2022 y noviembre de 2023, para identificar los peces que comían.",
+    "quote": "Se analizaron 916 egagrópilas de N. brasilianum (426 en la fase fría y 490 en la fase cálida), colectadas en 16 muestreos realizados entre enero de 2022 y noviembre de 2023 en las zonas de percha de las instalaciones portuarias de Perú LNG."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los cambios en la dieta se deben a la flexibilidad de cada cormorán o a diferencias entre individuos.",
+      "quote": "Distinguir entre ambas posibilidades con marcadores individuales, como los isótopos estables, es una línea prioritaria (Bearhop et al., 2004)."
+    },
+    {
+      "text": "Comprobar si la dieta del cormorán sirve como indicador mediante muestreos de sus presas a lo largo de más de un ciclo de El Niño y La Niña.",
+      "quote": "Su condición de indicador complementario se basa en una hipótesis que requiere validación mediante muestreos independientes de presas a lo largo de más de un ciclo de ENSO."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

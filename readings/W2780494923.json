@@ -57,9 +57,19 @@
       ],
       "place": "zonas agrícolas rurales de San Martín",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto presenta una posibilidad de reducción de la deforestación, pero no mide una reducción real en los bosques. Tampoco informa cuántos hogares reemplazarían la leña por briquetas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Fabricaron briquetas mediante la compactación y el secado de cáscaras de arroz y midieron su poder calorífico y eficiencia de combustión.",
+    "quote": "Based on a compaction and drying process, briquettes were obtained with 4,040 kcal / kg of heat power and 80.39% combustion efficiency, allowing the little use of biofuel compared to firewood, and consequently, the utilization of this biofuel would reduce levels of deforestation."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

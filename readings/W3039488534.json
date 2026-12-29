@@ -52,9 +52,34 @@
       ],
       "place": "subcuenca del río Ancash, Yungay",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La evaluación considera la lluvia entre varios factores y no permite atribuir el riesgo al cambio climático. Los autores recomiendan evaluar por separado el riesgo por sismos y estudiar escenarios climáticos futuros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron datos de lluvia, terreno y vulnerabilidad social, económica y ambiental para calcular el riesgo de movimientos de tierra en la subcuenca del río Ancash, en Yungay.",
+    "quote": "El estudio se realizó con la metodología de “Proceso de Análisis Jerárquico” (PAJ) que permitió medir los criterios cuantitativos y cualitativos mediante un escala común, el cual se utilizó para ponderar la información base como pendiente, geología, geomorfología, cobertura y uso actual de tierras y la precipitación para obtener el mapa de peligros; de la misma forma para el análisis de la vulnerabilidad en la dimensión social, económica y ambiental, obteniendo como producto el mapa de riesgos por movimientos en masa de la subcuenca del río Ancash en un nivel alto."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar el riesgo por sismos en la subcuenca del río Ancash.",
+      "quote": "Se recomienda realizar la evaluación del riesgo por sismo debido a que en la subcuenca del río Ancash se encuentra la falla geológica de la Cordillera Blanca."
+    },
+    {
+      "text": "Evaluar el riesgo de los ecosistemas de montaña de la subcuenca del río Ancash.",
+      "quote": "Se recomienda realizar la evaluación del riesgo de los ecosistemas de montaña ya que la cabecera de la subcuenca del río Ancash es Área Natural Protegida (ANP) que pertenece al Parque Nacional de Huascarán."
+    },
+    {
+      "text": "Construir 55 metros de muros de contención en dos puntos de la carretera en Panash.",
+      "quote": "En Panash existen 2 punto críticos que afectan la carretera con deslizamiento es necesario la construcción de 55 metros lineales necesario intervenir."
+    },
+    {
+      "text": "Estudiar los posibles escenarios futuros del cambio climático en la subcuenca del río Ancash y establecer medidas de adaptación.",
+      "quote": "Realizar estudios similares para determinar escenarios futuros del cambio climático en la subcuenca del río Ancash y establecer medidas de adaptación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

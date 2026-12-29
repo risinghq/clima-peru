@@ -44,7 +44,8 @@
       ],
       "place": "Piura",
       "period": "2000–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Piura, el calor y la lluvia se asocian con mayor producción de banano, pero el exceso de lluvia puede cambiar esa relación.",
@@ -66,9 +67,17 @@
       ],
       "place": "Piura",
       "period": "2000–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite conocer con exactitud qué variable impulsa por sí sola la producción, porque el clima, otros factores y el ciclo de la planta interactúan. Además, la lluvia se promedió en periodos de cuatro meses, lo que puede suavizar sus efectos extremos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la producción de banano con datos del clima de Piura, agrupados cada cuatro meses, entre enero de 1999 y diciembre de 2022.",
+    "quote": "Las 72 observaciones se tomaron en grupos de 4 meses (data tetramestral) desde enero de 1999 hasta diciembre de 2022."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

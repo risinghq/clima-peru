@@ -103,7 +103,8 @@
       ],
       "place": "cuencas de la región Vilcanota-Urubamba",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes del Perú, antiguos sistemas que infiltran agua en las laderas podrían aumentar hasta un tercio el caudal río abajo en época seca.",
@@ -126,9 +127,19 @@
       ],
       "place": "cabeceras de la cuenca Vilcanota-Urubamba",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no permite atribuir todos los cambios solo al clima, porque también intervienen el uso de la tierra, la demanda de agua y otros factores. Tampoco permite generalizar los resultados a todas las cuencas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron datos sobre el agua con participación local e incorporaron soluciones ancestrales y actuales basadas en la naturaleza.",
+    "quote": "Here, we implemented hydrological data collection using participatory monitoring approaches and integrated ancestral and contemporary nature-based solutions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

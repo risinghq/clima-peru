@@ -87,7 +87,8 @@
       ],
       "place": "costa del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con aguas más cálidas, el agua que sube frente a las costas de Perú y Chile vendría de menor profundidad y podría afectar la vida marina.",
@@ -105,9 +106,17 @@
       ],
       "place": "sistema de la corriente Perú-Chile",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no cuantifica cuánto cambiaría la productividad biológica ni sus efectos sobre la pesca. Tampoco indica un año concreto para estos cambios futuros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo del mar frente a Perú y Chile cómo cambiaría la circulación bajo escenarios con distintas concentraciones de dióxido de carbono.",
+    "quote": "We performed a dynamical downscaling of climate scenarios from the IPSL‐CM4 Coupled General Circulation Model (CGCM), corresponding to various levels of CO2 concentrations in the atmosphere."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

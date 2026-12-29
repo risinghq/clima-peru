@@ -39,7 +39,8 @@
       ],
       "place": "zona del proyecto en Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú y a nivel internacional, la adaptación al cambio climático reutiliza prácticas del desarrollo y podría mantener la marginación histórica.",
@@ -57,9 +58,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La tesis analiza discursos y un proyecto local en Cusco; no demuestra que todos los proyectos de adaptación en Perú tengan esos efectos. Tampoco mide directamente si la vulnerabilidad aumentó o disminuyó después del proyecto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron discursos, fondos y políticas desde el ámbito internacional hasta el Perú, y realizaron trabajo de campo en un proyecto de Cusco.",
+    "quote": "Based on in-depth fieldwork, a local case study of an adaptation project in Cusco demonstrates the concrete implications of the way that adaptation is being conceived."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

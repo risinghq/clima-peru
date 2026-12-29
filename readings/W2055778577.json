@@ -58,7 +58,8 @@
       ],
       "place": "valle de Kosñipata",
       "period": "1963–2005",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el valle de Kosñipata, el borde del bosque podría quedarse muy rezagado si la temperatura sube hacia 2100.",
@@ -82,9 +83,26 @@
       ],
       "place": "valle de Kosñipata",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La comparación entre zonas protegidas y no protegidas no permite separar los efectos del fuego y del ganado. La proyección supone un calentamiento de 5 °C y que el ritmo observado de avance del bosque se mantiene; ese ritmo podría cambiar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon fotografías aéreas de 1963 con imágenes satelitales de 2005 para calcular el avance del borde del bosque en zonas protegidas y no protegidas de los Andes peruanos.",
+    "quote": "We examined a 42-year span of aerial photographs and high resolution satellite imagery to calculate migration rates of timberline--the grassland-forest ecotone-inside and outside of protected areas in the high Peruvian Andes."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas más intensivas para favorecer el avance de los árboles jóvenes del bosque nublado.",
+      "quote": "More intensive management to promote migration of cloud forest tree seedlings may be necessary to minimize population losses in the upcoming century."
+    },
+    {
+      "text": "Investigar en campo cómo se comportan los árboles jóvenes en los pastizales de puna.",
+      "quote": "Further field investigations on the behavior of tree seedlings in puna grassland will help elucidate both biotic and abiotic controls over migration, as well as provide guidance for adaptive management."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

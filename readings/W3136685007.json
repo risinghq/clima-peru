@@ -56,7 +56,8 @@
       ],
       "place": "Santuario Nacional Los Manglares de Tumbes",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2014, los extractores de los manglares de Tumbes recordaban lluvias más fuertes una década antes.",
@@ -76,7 +77,8 @@
       ],
       "place": "Santuario Nacional Los Manglares de Tumbes",
       "period": "2004–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El sistema de alerta de los ríos Tumbes y Zarumilla carecía de un protocolo de funcionamiento.",
@@ -96,9 +98,24 @@
       ],
       "place": "ríos Tumbes y Zarumilla",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados sobre las amenazas y los cambios observados por los extractores se basan en sus testimonios y pueden estar influidos por emociones, desacuerdos y preferencias. El informe no permite afirmar que esas percepciones representen a todos los extractores de Tumbes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon amenazas y recursos con extractores de los manglares de Tumbes y entrevistaron a especialistas locales.",
+    "quote": "El CVCA (Capacity and Vulnerability Climate Analysis), tiene un enfoque de Adaptación Basado en Comunidades (CbA, por sus siglas en inglés) y consta de una serie de herramientas participativas aplicadas a la población objetivo de análisis de la información sistematizada que incluye entrevistas a especialistas locales."
+  },
+  "recommendations": [
+    {
+      "text": "Dar a la población y a las autoridades acceso a la base de datos sobre recursos para atender desastres en Tumbes.",
+      "quote": "En la actualidad, el proyecto “Preparación para la Respuesta y Recuperación Temprana ante Escenarios Multiriesgos” (DIPECHO)14 está trabajando el SIRAD (Sistema de Información sobre Recursos para Atención de Desastres), una base de datos que sistematiza los recursos esenciales para la respuesta y recuperación temprana ante la ocurrencia de un evento extremo y los recursos que podrían verse afectados, la cual debería estar al acceso de la toda la población civil y de las autoridades15."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

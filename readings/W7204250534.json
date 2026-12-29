@@ -39,7 +39,8 @@
       ],
       "place": "mar frente a Perú",
       "period": "2002–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el modelo, los vientos más fuertes hicieron aflorar agua fría cerca de la costa peruana en junio y julio de 2002.",
@@ -57,9 +58,17 @@
       ],
       "place": "costa peruana",
       "period": "junio–julio de 2002",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo usa forzantes atmosféricos regionales y no incluye forzantes remotos, por lo que no permite atribuir igual comportamiento a otros eventos de El Niño. Sus resultados dependen también de las condiciones iniciales y de un modelo simplificado de una sola capa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la evolución del mar frente al Perú durante 2002 y 2003, usando datos regionales de calor y viento.",
+    "quote": "Solutions are forced by time dependent regional heat fluxes (short wave radiation and long wave back radiation) and wind data derived from the “European Centre for Medium-Range Weather Forecasts (ECMWF)”."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

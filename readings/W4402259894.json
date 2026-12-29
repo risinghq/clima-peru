@@ -67,7 +67,8 @@
       ],
       "place": "pampa de Nasca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Un paso de agua bajo la Panamericana podría reducir el peligro de erosión para los geoglifos de Nasca.",
@@ -87,9 +88,24 @@
       ],
       "place": "pampa de Nasca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La simulación inicial no representa situaciones en que el agua se divide en varios cauces. No se sabe cuántos geoglifos han sido destruidos por inundaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el recorrido del agua en Nasca con datos de elevación y visitaron la zona con especialistas del Ministerio de Cultura.",
+    "quote": "To examine the simulation results, we conducted a field survey with specialists from the Peruvian Ministry of Culture."
+  },
+  "recommendations": [
+    {
+      "text": "Construir un paso de agua bajo la carretera Panamericana en Nasca para recuperar el recorrido original del agua.",
+      "quote": "To prevent further destruction, we propose restoring the original path of the water by building a culvert under the highway."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -53,9 +53,22 @@
       ],
       "place": "laguna Palcacocha",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La estimación es preliminar y se basa en datos limitados de otras regiones montañosas. Los autores señalan que solo permite calcular el orden de magnitud de la probabilidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la probabilidad de avalanchas en las laderas de tres lagunas con datos de los Alpes europeos y un parque de Alaska.",
+    "quote": "Applying these results to the slopes in the catchment of three glacial lakes of high practical interest provides probabilities of ocurrence per year of 0.01 to 0.001 for Laguna Palcacocha (Cordillera Blanca, Peru), 0.1 to 0.01 for Lower Barun Lake (Nepal Himalaya) and 0.1 to 0.01 for the system of lakes which is likely to form during the coming decades at Great Aletsch glacier (Swiss Alps) where presently no lake exists."
+  },
+  "recommendations": [
+    {
+      "text": "Recopilar datos sobre grandes avalanchas y otros movimientos de tierra y hielo en montañas frías y analizar los factores ambientales.",
+      "quote": "Such first estimates indicate important possibilities for quantitative hazard and risk assessments but need further improvement by systematic data collection about large catastrophic mass flows in cold mountains and by analysing the key environmental factors in a more differentiated way."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

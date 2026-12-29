@@ -71,7 +71,8 @@
       ],
       "place": "pie oriental de los Andes del sur del Perú",
       "period": "2000–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El agua que llega al final de la cuenca del Ucayali podría reducirse hasta la mitad si cambia el uso de zonas clave para sus lluvias.",
@@ -93,9 +94,26 @@
       ],
       "place": "desembocadura de la cuenca del río Ucayali",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los cálculos usan promedios de 2000 a 2010 y no muestran cómo varían los efectos entre estaciones o años. Los escenarios suponen que los patrones principales de viento se mantienen y dejan fuera otros procesos que podrían alterar la lluvia y el agua disponible.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo cambiarían la lluvia y el agua de los ríos en la Amazonía con distintos usos del suelo, usando datos de 2000 a 2010.",
+    "quote": "We apply land use scenarios in upwind moisture sources and quantify the corresponding rainfall and runoff changes in downwind moisture sinks."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar el uso del suelo fuera de las cuencas al gestionar el agua en los países amazónicos.",
+      "quote": "At a national level, we suggest that a crucial step towards the Amazon countries’ sustainable usage of water (resonat-ing the fulfilment of SDGs 6 and 15) is to include the influ-ence of land activity in water management."
+    },
+    {
+      "text": "Investigar cómo cambian las zonas que aportan humedad durante el periodo de crecimiento de cultivos de secano.",
+      "quote": "Still, further studies that fo-cus on seasonal specific purposes such as rain-fed agriculture should take the growing season’s precipitationshed shift into account."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

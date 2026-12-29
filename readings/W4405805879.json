@@ -52,7 +52,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, un auto eléctrico con la electricidad del país emitiría por persona y kilómetro cerca de la mitad que uno a gasolina.",
@@ -71,7 +74,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, compartir un auto a gasolina entre cuatro personas reduciría las emisiones por persona y kilómetro de 180 a 45 gramos.",
@@ -90,9 +96,32 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo usa un auto sedán de cuatro pasajeros y no incluye la fabricación del vehículo ni el abastecimiento de gasolina o electricidad. Por eso, no permite comparar todos los tipos de vehículos ni la huella completa de cada sistema.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones de distintas fuentes de electricidad y calcularon cuánto emitiría un auto sedán con cada una en el Perú.",
+    "quote": "A partir de los valores estimados de emisiones según tipo de fuente de generación eléctrica (renovable o térmica), se han realizado escenarios para el cálculo de emisiones bajo condición de electromovilidad."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar políticas públicas para reducir el uso de combustibles fósiles en la energía del Perú y promover los vehículos eléctricos.",
+      "quote": "Impulsar la descarbonización de la matriz energética del Perú a través de políticas públicas e incentivar el uso de vehículos eléctricos, esto, con el fin de reducir la HC del transporte del país."
+    },
+    {
+      "text": "Considerar la electricidad para impulsar vehículos y prestar mayor atención a la electricidad renovable.",
+      "quote": "Considerar la energía eléctrica como fuente de energía alternativa para impulsar el movimiento de los vehículos, además de ser más económicos, resultan ser sostenibles."
+    },
+    {
+      "text": "Investigar el uso de fuentes de energía alternativas en vehículos de carga y su sostenibilidad económica y ambiental.",
+      "quote": "En un estudio posterior, hacer el estudio para los vehículos de transporte de carga con fuentes de energía alternativas buscando que sean sostenibles económica y ambientalmente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

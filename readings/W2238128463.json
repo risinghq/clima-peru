@@ -89,7 +89,8 @@
       ],
       "place": "frente al Callao",
       "period": "1996–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre 1999 y 2011, el límite de las aguas pobres en oxígeno frente al Callao descendió a razón de 0,64 metros por década.",
@@ -112,7 +113,8 @@
       ],
       "place": "frente al Callao",
       "period": "1999–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente al Callao, El Niño del Pacífico central se asoció con más nitrato en el mar y pocos cambios en el ascenso de aguas profundas.",
@@ -133,9 +135,22 @@
       ],
       "place": "frente al Callao",
       "period": "2000–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones fueron tomadas en una sola estación frente al Callao, por lo que no permiten extender estos cambios a toda la costa peruana. Los autores también advierten que el periodo corto y los datos faltantes pueden distorsionar las variaciones de baja frecuencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron mediciones de temperatura, salinidad, oxígeno y nutrientes tomadas frente al Callao entre 1996 y 2011.",
+    "quote": "The data for temperature, salinity, oxygen and nutrients be-tween 1996 and 2011 in the central area of the Peruvian upwelling system reveal a rich spectrum of variability."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar con modelos si existen los dos regímenes de aguas pobres en oxígeno frente al Perú.",
+      "quote": "The existence of the two regimes suggested here needs to be tested from global or regional models, which could provide a pathway for understanding the sensitivity of the OMZ to climate variability and lead to a better prediction of global change scenarios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

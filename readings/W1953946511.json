@@ -43,7 +43,8 @@
       ],
       "place": "Cusco y poblaciones aledañas",
       "period": "1714–1720",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño de 1791 a 1794, la temperatura promedio de Lima subió 1,25 °C y las malas condiciones sanitarias favorecieron epidemias.",
@@ -67,9 +68,17 @@
       ],
       "place": "Lima",
       "period": "1791–1794",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite probar que el frío o el aumento de temperatura causaran por sí solos las epidemias. Para la epidemia de 1720, los autores citados tampoco determinan con certeza qué enfermedad fue.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron tres casos de desastres y epidemias en el Perú del siglo XVIII, entre ellos el frío extremo de 1714 a 1720 y El Niño de 1791 a 1794.",
+    "quote": "El artículo analiza tres casos: el período recurrente de frío extremo en los meses de invierno desde 1714 hasta 1720, que posibilitó una gran epidemia que asoló el sur de los Andes; el terremoto de 1746 en Lima, que marcó un hito en la sociedad, debido a la magnitud de su destrucción, y el fenómeno de ‘el niño’ (o ENSO) de 1791 a 1794, uno de los que más daños generó, sobretodo en la costa norte del país."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

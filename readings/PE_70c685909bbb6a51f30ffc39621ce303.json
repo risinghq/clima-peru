@@ -45,7 +45,10 @@
       ],
       "place": "humedales de Ventanilla y Puerto Viejo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Después de los noventa, predominó la materia orgánica de origen continental en los sedimentos de Ventanilla y Puerto Viejo.",
@@ -66,9 +69,34 @@
       ],
       "place": "humedales de Ventanilla y Puerto Viejo",
       "period": "después de 1990",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio solo examinó Ventanilla y Puerto Viejo, por lo que no permite generalizar sus resultados a todos los humedales del Perú. Sus autores recomiendan estudiar otros humedales costeros y andinos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron carbono y nitrógeno en muestras de sedimento de los humedales de Ventanilla y Puerto Viejo, cuya antigüedad calcularon con plomo.",
+    "quote": "Este estudio analiza la acumulación de carbono orgánico total (COT) y nitrógeno total (NT) en humedales tipo marisma de Ventanilla y Puerto Viejo, mediante testigos de sedimento datados con la técnica de 210Pb."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los humedales de Ventanilla y Puerto Viejo para ayudar a reducir el calentamiento global.",
+      "quote": "El estudio resalta la importancia de estos humedales en la acumulación de carbono y subraya la necesidad de protegerlos para mitigar el cambio climático."
+    },
+    {
+      "text": "Investigar cuánto carbono acumulan otros humedales costeros y andinos del Perú.",
+      "quote": "Se recomienda que futuros trabajos continúen estudiando el aporte de los humedales en la acumulación de carbono, este trabajo se centró en los humedales de Ventanilla y Puerto Viejo ubicados en la costa central del Perú; se recomienda que futuros trabajos incorporen información de otros humedales costeros y andinos."
+    },
+    {
+      "text": "Crear laboratorios especializados en Perú para medir las formas de carbono y nitrógeno presentes en los humedales.",
+      "quote": "Dada la importancia de analizar el contenido de carbono y nitrógeno de los humedales se recomienda la implementación futura de laboratorios especializados de medición isotópica en Perú con la finalidad de agilizar la obtención de resultados y poder rentar el servicio de medición isotópica a nivel latinoamericano."
+    },
+    {
+      "text": "Analizar el tamaño de los granos de sedimento en futuros trabajos para determinar su textura.",
+      "quote": "Futuros trabajos deberían incluir análisis de granulometría para determinar la textura de los sedimentos y complementar la información de las variables geoquímicas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

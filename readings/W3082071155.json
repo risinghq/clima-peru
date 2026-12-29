@@ -60,9 +60,24 @@
       ],
       "place": "La Molina, Lima",
       "period": "diciembre de 2017–abril de 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El ensayo se hizo en un solo lugar, con una variedad de arroz y una campaña. El calendario optimizado fue simulado, por lo que no demuestra el mismo ahorro en todos los campos o años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cuatro formas de riego del arroz y usaron los datos para ajustar y comprobar un modelo en La Molina, entre 2017 y 2018.",
+    "quote": "A completely randomized experimental de-sign was applied using four different AWD ir-rigation regimes applied under drip irriga-tion, with three replicates."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los efectos ambientales y económicos sobre el uso eficiente del agua.",
+      "quote": "Environmental and economic impacts on WUE should be considered in further studies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

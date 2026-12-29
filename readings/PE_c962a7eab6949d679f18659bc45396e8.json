@@ -68,7 +68,8 @@
       ],
       "place": "mar frente a Puerto Pizarro y Chimbote",
       "period": "27 de mayo–15 de junio de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a Chimbote, la concentración de clorofila alcanzó un máximo de 23,08 microgramos por litro de agua.",
@@ -92,7 +93,8 @@
       ],
       "place": "mar frente a Chimbote",
       "period": "27 de mayo–15 de junio de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre Talara y Chicama, aguas profundas y ricas en nutrientes llegaron cerca de la superficie en varios tramos.",
@@ -117,9 +119,17 @@
       ],
       "place": "franja marina entre Talara y Chicama",
       "period": "otoño de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo describe condiciones del mar en el norte y centro del Perú durante un crucero de 2017. No permite afirmar que esas condiciones se mantengan hoy ni que causen por sí solas cambios en la pesca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron oxígeno, clorofila y nutrientes en el mar frente a la costa peruana del 27 de mayo al 15 de junio de 2017.",
+    "quote": "Se presentan resultados de distribución de los parámetros químicos oxígeno, clorofila-a y nutrientes a lo largo de la costa peruana, obtenidos en otoño 2017 (27 de mayo - 15 de junio) dentro de 100 millas náuticas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

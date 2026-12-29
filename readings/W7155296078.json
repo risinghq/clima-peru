@@ -44,9 +44,19 @@
       ],
       "place": "áreas verdes del distrito de Iquitos",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio estima capacidades potenciales mediante fórmulas y no mide directamente la captura real de carbono ni sus cambios a lo largo del tiempo. La correlación reportada no permite afirmar que la densidad de la madera cause por sí sola una mayor prestación del servicio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inventariaron los árboles de los distritos urbanos de Iquitos y calcularon sus reservas de carbono con fórmulas y datos de densidad de la madera.",
+    "quote": "The tree inventory for each urban district was to know the population by diameter class and value the eco-systemic services through allometric formulas designed for the lowland forest region and relate it by their basic densities and the rho spearman correlation has been applied."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

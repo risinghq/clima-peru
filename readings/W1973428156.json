@@ -112,7 +112,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "1999–2009",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En una zona de la Amazonía peruana, la degradación del bosque elevó 47 % las emisiones frente a la deforestación sola.",
@@ -133,9 +136,19 @@
       ],
       "place": "Amazonía peruana",
       "period": "1999–2009",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no permite atribuir las emisiones a departamentos específicos. Tampoco demuestra que la degradación ocurra de la misma manera en toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron imágenes de satélite, mediciones desde aviones y parcelas de campo para cartografiar el carbono sobre el suelo y las emisiones en 4,3 millones de hectáreas de la Amazonía peruana.",
+    "quote": "With a new integrated use of satellite imaging, airborne light detection and ranging, and field plots, we mapped aboveground carbon stocks and emissions at 0.1-ha resolution over 4.3 million ha of the Peruvian Amazon, an area twice that of all forests in Costa Rica, to reveal the determinants of forest carbon density and to demonstrate the feasibility of mapping carbon emissions for REDD."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

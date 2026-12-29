@@ -38,7 +38,8 @@
       ],
       "place": null,
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El 45% de las empresas de agua evaluadas en el Perú podría enfrentar una caída de su producción de agua hacia 2065.",
@@ -57,9 +58,22 @@
       ],
       "place": null,
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "En 40% de las EPS no hubo una señal clara de cambio o existió mucha incertidumbre. Los autores señalan que se necesitan estudios más detallados para obtener resultados más sólidos en cada EPS.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la producción de agua en el Perú con datos de lluvia y de agua que podría evaporarse, y con proyecciones climáticas para 1982-2011 y 2036-2065.",
+    "quote": "En este trabajo se utiliza datos de precipitación (P) y evapotranspiración potencial (PE) para la estimación del escurrimiento (Q) en el tiempo presente (1982-2011) y futuro (2036-2065) mediante las proyecciones futuras de tres modelos regionales de cambio climático de la quinta fase del Proyecto de Intercomparación de Modelos Acoplados (CMIP5)."
+  },
+  "recommendations": [
+    {
+      "text": "Realizar estudios más detallados en las zonas que aportan agua a las empresas de agua para obtener resultados más sólidos.",
+      "quote": "Sin embargo, consideramos que estudios a un nivel más detallado debe ser realizado en el ámbito de influencia de producción de agua de las EPS, para obtener resultados más robustos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

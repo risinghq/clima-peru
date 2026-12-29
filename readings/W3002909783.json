@@ -49,9 +49,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado proviene de simulaciones de prototipos digitales, no de edificios construidos y ocupados. El texto no precisa qué localidades o climas fríos cumplen exactamente la norma.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con simulaciones el desempeño térmico de prototipos digitales de tierra alivianada, adobe y ladrillo en distintos climas del Perú.",
+    "quote": "Es por lo que se indaga sobre la capacidad de la tierra alivianada de brindar confort térmico en los edificios, considerando los diferentes climas del territorio peruano y comparándola con los sistemas constructivos más comunes en el medio: el adobe y la albañilería de ladrillo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

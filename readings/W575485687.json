@@ -39,9 +39,22 @@
       ],
       "place": "Andes peruanos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto disponible no precisa los lugares ni los años de medición. El resultado sobre las heladas se refiere a algunas especies, no necesariamente a todos los árboles de la zona.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones y usaron observaciones y experimentos, incluido un trasplante de árboles jóvenes a gran escala.",
+    "quote": "In Chapters 2-4, I begin to explore these potential mechanisms through the use of observational and experimental methods."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir las temperaturas extremas y los factores no climáticos al predecir los cambios en el límite de los bosques tropicales.",
+      "quote": "This work demonstrates that mean temperature is a poor predictor of tropical treelines and that temperature extremes, especially low temperatures, and non-climatic variables should be included in predictions of current and future tropical treeline dynamics."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

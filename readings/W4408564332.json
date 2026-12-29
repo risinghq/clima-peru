@@ -77,7 +77,8 @@
       ],
       "place": "Isla Guañape Norte",
       "period": "2016–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Isla Guañape Norte, todas las muestras de ambos años contenían anchoveta, incluso durante El Niño débil de 2016.",
@@ -101,9 +102,30 @@
       ],
       "place": "Isla Guañape Norte",
       "period": "2016–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados describen solo a las aves que decidieron reproducirse, no a toda la población. La pequeña muestra de aves rastreadas en 2016 impide confirmar con firmeza cambios en su búsqueda de alimento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las medidas corporales, los recorridos, la alimentación y muestras de sangre de piqueros de Isla Guañape Norte en 2016 y 2019.",
+    "quote": "The goal of our study is to assess sex-based variation in the foraging and trophic niches of Peruvian boobies."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo varía la búsqueda de alimento entre machos y hembras en distintas colonias y condiciones de El Niño y La Niña.",
+      "quote": "Future studies of Peruvian boobies would benefit from assessing foraging ecology across a wider range of ENSO conditions and colonies to shed light on if and how the foraging and trophic niches of Peruvian boobies varies between sexes relative to food availability across their geographic distribution."
+    },
+    {
+      "text": "Analizar las plumas de los piqueros para evaluar si machos y hembras se alimentan de forma distinta fuera de la época de reproducción.",
+      "quote": "Future studies examining feather stable isotopes are needed to assess this possibility."
+    },
+    {
+      "text": "Ampliar el número de aves observadas para confirmar si machos y hembras usan zonas distintas para buscar alimento.",
+      "quote": "Future studies with increased sample sizes would be beneficial to confirm our findings, though low breeding propensity during poor conditions will make the goal of tracking a higher number of individuals and trips challenging."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

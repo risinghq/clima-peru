@@ -54,9 +54,30 @@
       ],
       "place": "cuenca del río Vilcanota",
       "period": "2043–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones tienen una gran incertidumbre por los modelos y los cambios sociales y económicos. Para evaluar cada parte de la cuenca se necesita un análisis más detallado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los caudales y la demanda de agua en la cuenca del Vilcanota con datos históricos de 1990 a 2006 y escenarios futuros hasta 2050.",
+    "quote": "The analysis consists of the hydrological simulation at a monthly time step from September 2043 to August 2050 using a simple glacio-hydrological model."
+  },
+  "recommendations": [
+    {
+      "text": "Actualizar continuamente los datos sobre el agua y la situación social y económica.",
+      "quote": "Due to the great uncertainty of the modelling and changes in the socioeconomic situation, the data should be continuously updated."
+    },
+    {
+      "text": "Calcular los caudales por separado para las distintas subcuencas del Vilcanota.",
+      "quote": "In order to construct a locally sustainable water management system, the modelling needs to be further downscaled to the different subcatchments in the Vilcanota catchment."
+    },
+    {
+      "text": "Incluir a todos los sectores interesados en la gestión del agua y asegurar que puedan beneficiarse.",
+      "quote": "Sustainable water management requires the cooperation of all stakeholders and all stakeholders should be able to benefit from it so that they will support future projects."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

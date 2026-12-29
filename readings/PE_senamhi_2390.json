@@ -71,7 +71,8 @@
       ],
       "place": "Contumazá, Jesús, Cajamarca, Namora y Cachachi",
       "period": "enero de 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Chontali, Cajamarca, cayó en marzo de 2022 una cantidad de lluvia diaria sin precedentes.",
@@ -94,9 +95,17 @@
       ],
       "place": "Chontali, Cajamarca",
       "period": "2 de marzo de 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe analiza principalmente las lluvias observadas entre setiembre de 2021 y abril de 2022, no permite generalizar estos resultados a otros años. Usó información del 83 % de las estaciones disponibles y señala que la Amazonía tuvo menor densidad de observaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia de estaciones meteorológicas del Perú, entre el 1 de setiembre de 2021 y el 30 de abril de 2022.",
+    "quote": "Los datos utilizados son los registros observados de precipitación del 1 de setiembre del 2021 al 30 de abril del 2022, tomados en las estaciones meteorológicas convencionales de la red del SENAMHI-Perú emplazadas a nivel nacional en las regiones andino-costera y andino-amazónica, siendo la región amazónica la que presenta una menor densidad de puntos de observación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

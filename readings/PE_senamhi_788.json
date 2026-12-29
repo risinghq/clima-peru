@@ -91,7 +91,8 @@
       ],
       "place": "norte del Perú",
       "period": "enero–marzo de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En marzo, los ríos del norte llevaron mucho menos agua, sobre todo el Jequetepeque y el Chicama.",
@@ -116,7 +117,8 @@
       ],
       "place": "cuencas de los ríos Jequetepeque y Chicama",
       "period": "marzo de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La sequía dejó poca agua guardada en Tinajones y Gallito Ciego, en Lambayeque y La Libertad.",
@@ -143,7 +145,8 @@
       ],
       "place": "represas Tinajones y Gallito Ciego",
       "period": "31 de marzo de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La falta de agua perjudicó la campaña de papa en la sierra noroccidental del Perú.",
@@ -166,9 +169,22 @@
       ],
       "place": "sierra noroccidental",
       "period": "campaña 2019–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe principalmente las cuencas del norte y no permite medir por sí solo el impacto económico total de la sequía. El pronóstico de abril a junio es una perspectiva, no una certeza.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Contaron los días secos con datos de estaciones de la sierra norte, entre diciembre de 2019 y marzo de 2020.",
+    "quote": "En la Tabla 1 se puede observar la frecuencia de días secos en las estaciones meteorológicas de la sierra norte occidental y oriental para el periodo diciembre 2019 – marzo 2020 (*hasta el 29 de marzo)."
+  },
+  "recommendations": [
+    {
+      "text": "Prever acciones para reducir los efectos de la falta de agua en el norte y priorizar el consumo humano.",
+      "quote": "Las deficiencias hídricas que ya se están poniendo de manifiesto en la región hidrográfica del Pacifico – zona norte estaría ocasionando una limitada oferta hídrica con potenciales impactos en la atención de la demanda multisectorial del agua, por lo que el SENAMHI recomienda a instancias competentes a prever acciones que contribuyan a reducir los impactos de la deficiencia hídrica, priorizándose la seguridad hídrica para consumo humano."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

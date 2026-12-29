@@ -40,7 +40,8 @@
       ],
       "place": "Andes peruanos",
       "period": "2019–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, los saberes locales y la participación indígena ayudan a diseñar políticas climáticas más legítimas y duraderas.",
@@ -60,7 +61,10 @@
       ],
       "place": "comunidades altoandinas del Perú",
       "period": "2019–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En los Andes peruanos, las limitaciones técnicas y la falta de dinero e información climática frenan la continuidad de las políticas de adaptación.",
@@ -80,9 +84,32 @@
       ],
       "place": "territorios rurales altoandinos del Perú",
       "period": "2019–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La revisión encontró pocos estudios empíricos recientes sobre zonas rurales latinoamericanas, por lo que no permite comparar bien los cambios a lo largo del tiempo. La diversidad de métodos entre artículos también limita la comparación directa de sus resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron 25 publicaciones de 2019 a 2025 sobre políticas públicas y capacidad de respuesta al clima en los Andes peruanos.",
+    "quote": "Las búsquedas destinadas a la elaboración de los resultados y la discusión se efectuaron en las bases de datos SciELO, ScienceDirect y Dialnet, considerando publicaciones comprendidas entre los años 2019 y 2025."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar la igualdad de género y el respeto a las culturas en las políticas climáticas de los Andes peruanos.",
+      "quote": "Las políticas deben incorporar enfoque de género e interculturalidad para garantizar liderazgo femenino y participación equitativa."
+    },
+    {
+      "text": "Crear sistemas de información accesibles y formas de comunicación entre culturas para apoyar la adaptación rural.",
+      "quote": "Se requieren sistemas de información accesibles y estrategias interculturales que fortalezcan el aprendizaje social."
+    },
+    {
+      "text": "Investigar cómo influye la cooperación entre instituciones en la capacidad de respuesta al clima.",
+      "quote": "Futuras investigaciones deberían profundizar en el diseño de modelos de gobernanza multiescalar y en la evaluación del impacto de la cooperación institucional sobre la resiliencia climática."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

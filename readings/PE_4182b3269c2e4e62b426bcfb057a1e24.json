@@ -44,7 +44,8 @@
       ],
       "place": "cuenca Shocol",
       "period": "1900–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca alta de Shocol, se estima que los suelos de protección convertidos en pastizales producen hasta 30 toneladas de sedimentos por hectárea al año.",
@@ -68,7 +69,8 @@
       ],
       "place": "cuenca alta de Shocol",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca baja de Shocol se inundaron más de 246 hectáreas en seis años, con daños a cultivos, pastizales, viviendas y caminos.",
@@ -92,9 +94,34 @@
       ],
       "place": "cuenca baja del río Shocol",
       "period": "últimos 6 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio es observacional y estima la erosión con un modelo, por lo que no demuestra por sí solo que la deforestación haya causado cada inundación. La información sobre la población proviene del censo de 2017 y los datos meteorológicos, de estaciones cercanas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mapas de 1975, 2000 y 2020, calcularon la pérdida de suelo y midieron el caudal de diez afluentes en la cuenca Shocol.",
+    "quote": "La cuantificación de la superficie de los bosques deforestados, se realizó empleando el mapa Google Earth Pro de los años 1975, 2000 y 2020; la estimación de la pérdida de suelos, se realizó aplicando la Ecuación Universal de Pérdida de Suelos USLE, complementándose con el uso del Sistema de Información Geográfica (SIG); la determinación del volumen de agua producido en la cuenca se realizó mediante el aforo de los 10 principales tributarios."
+  },
+  "recommendations": [
+    {
+      "text": "Restaurar los suelos deforestados de la cuenca Shocol con proyectos de reforestación y conservación del suelo.",
+      "quote": "Restaurar los suelos de aptitud forestal y de protección deforestados implementando proyectos integrales de reforestación y conservación de suelos empleando especies nativas y exóticas; gestionando su financiamiento ante las instancias nacionales, regionales y locales."
+    },
+    {
+      "text": "Proteger los bosques que quedan en suelos de protección de Shocol mediante una ordenanza que prohíba su tala.",
+      "quote": "Proteger los bosques remanentes ubicados en suelos de protección, emitiendo una ordenanza de mancomunidad para prohibir su deforestación."
+    },
+    {
+      "text": "Gestionar ante Defensa Civil la limpieza de las salidas de agua tapadas y la construcción de drenajes en Shocol.",
+      "quote": "Gestionar el apoyo de Defensa Civil para implementar el programa de limpieza de sumideros taponados y la construcción de drenes hacia los sumideros inutilizados."
+    },
+    {
+      "text": "Realizar una evaluación de las posibilidades y limitaciones ecológicas y económicas de la cuenca Shocol.",
+      "quote": "Realizar el estudio de zonificación ecológica económica (ZEE) de la cuenca, considerando sus potencialidades y limitaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

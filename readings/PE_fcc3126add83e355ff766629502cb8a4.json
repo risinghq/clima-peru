@@ -40,7 +40,8 @@
       ],
       "place": "valle del río Mantaro",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el valle del Mantaro, muchos agricultores pasan de los cultivos a la crianza de cuyes ante la escasez de agua.",
@@ -61,7 +62,10 @@
       ],
       "place": "valle del río Mantaro",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Junín, la inversión regional dejó en segundo plano la agricultura y la adaptación climática frente a otras obras.",
@@ -82,9 +86,19 @@
       ],
       "place": "departamento de Junín",
       "period": "2020–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio se basa en un caso cualitativo del valle del Mantaro, por lo que no permite generalizar sus resultados a toda la sierra peruana. Tampoco mide estadísticamente cuánto influyó cada política en las pérdidas o en la adaptación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a agricultores y funcionarios, observaron reuniones y revisaron documentos en el valle del Mantaro, con trabajo de campo entre febrero y julio de 2019.",
+    "quote": "El análisis emplea un estudio de caso llevado a cabo en el valle del río Mantaro, en la sierra central del Perú, utilizando métodos cualitativos: entrevistas abiertas, observación participante y análisis de documentos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

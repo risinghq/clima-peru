@@ -141,7 +141,8 @@
       ],
       "place": "cuencas del río Santa y Vilcanota-Urubamba",
       "period": "2062–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, los meses de sequía casi se duplicarían hacia fines de siglo en las cuencas del Santa y Vilcanota-Urubamba.",
@@ -167,7 +168,8 @@
       ],
       "place": "cuencas del río Santa y Vilcanota-Urubamba",
       "period": "2062–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Aunque llueva más, el hielo disminuiría en cinco puntos de glaciares de las cuencas del Santa y Vilcanota-Urubamba.",
@@ -191,9 +193,26 @@
       ],
       "place": "glaciares de las cuencas del río Santa y Vilcanota-Urubamba",
       "period": "2062–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La sequía podría estar sobreestimada porque se usó evaporación potencial, que puede ser mayor que la real cuando llueve poco. El estudio no proyecta directamente las sequías hidrológicas ni sus efectos sociales y económicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la lluvia y la temperatura entre 1980 y 2018 en las cuencas del Santa y Vilcanota-Urubamba, y ajustaron los resultados con datos de estaciones meteorológicas.",
+    "quote": "To determine precipitation and temperature in the recent past we run the Weather Research and Forecasting (WRF) model over the upper Rio Santa basin (in the Cordillera Blanca, hereafter referred to as Rio Santa), and the Vilcanota-Urubamba basin (Fig. 1a) from 1980 to 2018 at high spatial resolution (4 km)."
+  },
+  "recommendations": [
+    {
+      "text": "Reducir las emisiones de gases que calientan el planeta.",
+      "quote": "The clear divergence between the two RCP scenarios reiterates the necessity of reducing global emissions."
+    },
+    {
+      "text": "Investigar cómo las sequías afectan el agua, los medios de vida, la agricultura y la energía hidroeléctrica en los Andes del Perú.",
+      "quote": "Further work is now needed for hydrological and societal modelling to determine the impact of meteorological droughts on hydrological changes, livelihoods, agriculture and hydroelectric power, and to provide scenarios of changes in the combined physical and socio-economic systems that are able to account for the very high variability in climatic changes identified in this study."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,7 +54,10 @@
       ],
       "place": "Piura",
       "period": "1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Caja Piura aumentó la proporción de préstamos con pagos modificados antes de las inundaciones de 1998.",
@@ -72,9 +75,32 @@
       ],
       "place": "Piura",
       "period": "1997–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El análisis corresponde a una sola entidad y a un solo episodio de El Niño, por lo que sus resultados no necesariamente se aplican a otras instituciones o desastres. El texto presenta dos cifras distintas para el efecto total: el resumen dice 3,6 % y el análisis y las conclusiones, 3,8 %.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros mensuales de préstamos de Caja Piura, en Piura, de enero de 1994 a octubre de 2008.",
+    "quote": "The data used in these analyses are monthly, bank-level data from January 1994 to October 2008 (resulting in 178 time-series observations) for a municipal bank in Piura, Caja Piura."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar mecanismos parecidos a un seguro para una entidad de pequeños préstamos.",
+      "quote": "Future research could build on these results by modeling insurance‐type mechanisms for the MFI."
+    },
+    {
+      "text": "Repetir los análisis en otras entidades que hayan sufrido desastres diferentes.",
+      "quote": "Thus, these methods could be replicated for lenders that have experienced other disasters, which may lead to problem loans and the need for restructuring."
+    },
+    {
+      "text": "Comparar los resultados con datos de fenómenos de El Niño extremos anteriores, como el de 1982-83.",
+      "quote": "Additionally, each occurrence of the same natural disaster can have significantly different effects (Jobst, 2007); therefore, comparing these findings to analyses using data for previous extreme El Niño events, such as the one in 1982-83, may be insightful."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

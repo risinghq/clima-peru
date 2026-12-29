@@ -56,7 +56,8 @@
       ],
       "place": null,
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas bajas del Perú, la propensión del terreno a acumular agua ayudó a distinguir los daños en viviendas durante El Niño.",
@@ -75,7 +76,8 @@
       ],
       "place": null,
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, más lluvia se relacionó con mayores daños sin colapso; los colapsos también aparecieron cerca de cursos de agua rurales.",
@@ -95,9 +97,22 @@
       ],
       "place": null,
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El mapa presentado solo prueba que la técnica es posible y no debe usarse para gestionar riesgos. La resolución de los datos y el desempeño moderado del modelo limitan la precisión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los daños en viviendas del Perú tras El Niño de 2017 con datos satelitales y datos abiertos sobre el terreno y la lluvia.",
+    "quote": "A nationwide building survey in Peru after the El Niño event 2017 – which caused intense rainfall, ponding water, flash floods and landslides – enables us to apply data-mining methods for statistical groundwork, using explanatory features generated from remote sensing products and open data."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar la propensión del terreno a acumular agua en los mapas de peligros, especialmente donde llueve mucho.",
+      "quote": "TWI is clearly selected as the most important topographic feature, especially in regions of strong rainfall, which should be considered for hazard maps."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

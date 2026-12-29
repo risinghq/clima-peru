@@ -38,7 +38,8 @@
       ],
       "place": "Perú",
       "period": "2012–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, los impactos de las emergencias disminuyeron a medida que aumentó la altitud.",
@@ -54,9 +55,22 @@
       ],
       "place": "Cuencas del Perú",
       "period": "2003–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir el aumento de emergencias al cambio climático. Sus autores señalan que no incorporó datos de precipitación, por lo que tampoco relaciona directamente cada daño con la cantidad de lluvia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los daños de las emergencias en distritos, provincias y departamentos del Perú con registros de 2003 a 2018.",
+    "quote": "La base de datos utilizada en la presente investigación corresponde a las emergencias ocurridas en el Perú durante el Período 2003 – 2018, la cual está conformada por un total de 69423 datos que describen los impactos generados por las diferentes emergencias ocurridas a nivel de distritos, provincias y departamentos."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir datos de lluvia en futuras investigaciones sobre emergencias en el Perú.",
+      "quote": "Sin embargo, consideramos que el trabajo se puede enriquecer aún más, si en los análisis se pudiera contemplar los datos de precipitaciones, para una próxima investigación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

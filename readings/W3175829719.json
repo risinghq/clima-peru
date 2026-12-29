@@ -213,7 +213,8 @@
       ],
       "place": "cuenca del río Tigre",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Loreto, solo el 15 % del área de estos bosques de turbera está dentro de áreas protegidas.",
@@ -237,9 +238,30 @@
       ],
       "place": "cuenca del río Tigre",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El mapa todavía confunde algunos bosques de turbera con aguajales, especialmente en zonas de transición. Por eso, las áreas estimadas para esas clases pueden cambiar con más mediciones de campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la vegetación, el grosor de la turba y el carbono almacenado en 102 parcelas y 53 recorridos de la Amazonía peruana del norte.",
+    "quote": "To address this knowledge gap, we quantified variation in the floristic composition, peat thickness, and the amount of carbon stored above and below ground of 102 forest plots and 53 transects in northern Peruvian Amazonia."
+  },
+  "recommendations": [
+    {
+      "text": "Dar prioridad a la conservación de la cuenca del río Tigre ante las amenazas que enfrenta.",
+      "quote": "The Tigre basin contains large areas of peatland pole forest, and due to current threats, this region should be a priority for conservation."
+    },
+    {
+      "text": "Reforzar los valores culturales, conocimientos y tradiciones indígenas en los proyectos de conservación de la cuenca del Tigre.",
+      "quote": "Such projects should also reinforce the cultural values, knowledge, and tradi-tions of indigenous communities [6, 11]."
+    },
+    {
+      "text": "Investigar si los cambios en la vegetación de la cuenca del Tigre corresponden a cambios en las fuentes de agua que la alimentan.",
+      "quote": "Further studies in the Tigre basin may enable us to understand whether, and to what extent this variation in floristic composition corresponds to changes from/to minerotrophic (river, run-off and ground water fed) to/from ombrotrophic (rain fed) conditions (e.g. [44])."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

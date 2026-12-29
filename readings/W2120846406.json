@@ -86,9 +86,17 @@
       ],
       "place": "Andes del sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo estima dónde podrían estar las especies, pero no confirma que allí existan todos los bosques. Tampoco calcula cuánto cambiaría su distribución en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo dónde podrían crecer dos especies de árboles andinos, usando datos del clima y del ambiente obtenidos a distancia.",
+    "quote": "This study utilized the program Maxent, climate and remotely sensed environmental layers at 1 km resolution."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

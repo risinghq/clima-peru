@@ -54,7 +54,8 @@
       ],
       "place": "región San Martín",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En San Martín, las lluvias podrían cambiar poco hacia 2030, dentro de la variación normal de la región.",
@@ -78,9 +79,30 @@
       ],
       "place": "región San Martín",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones usan un solo escenario de emisiones y no aplican reducción de escala. Por eso indican señales generales, pero no cambios exactos para cada localidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con cuatro modelos los cambios de temperatura y lluvia en San Martín para 2016–2045 frente a 1971–2000, usando un escenario de emisiones.",
+    "quote": "En esta sección se presentan los resultados de los cambios estacionales y anuales de laprecipitación y las temperaturasmáxima y mínima del aire en la región San Martín, proyectados para el time-slice 2016- 2045con promedios centrados en el año 2030, con referencia al periodo 1971-2000."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar más estaciones de observación climática o fortalecer las existentes en San Martín.",
+      "quote": "En ese sentido, es importante fomentar la implementación de un mayor número de estaciones o fortalecer las existentes para mejorar el entendimiento de los factores físicos que modulan el clima local, identificar los procesos de retroalimentación y, principalmente, para determinar la proporción de la variabilidad del clima de largo plazo atribuida a los efectos antropogénicos."
+    },
+    {
+      "text": "Recopilar más información climática en la cuenca del río Mayo, incluida la de estaciones privadas, y verificar su calidad.",
+      "quote": "En el marco de la SCNCC el SENAMHI (2009) hizo hincapié en la necesidad de más y mejor información climática en importantes zonas del país, como por ejemplo, en la Región San Martín (cuenca del río Mayo), por ello es necesario recopilar mayor cantidad de información, incluyendo la red de observación privada, verificar la calidad de ésta red con la finalidad de complementar los resultados de este trabajo."
+    },
+    {
+      "text": "Combinar técnicas de cálculo para obtener proyecciones climáticas más detalladas en San Martín.",
+      "quote": "La recomendación útil es: combinación de downscaling dinámico y estadístico para llegar a resoluciones aún mayores."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

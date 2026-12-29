@@ -59,7 +59,8 @@
       ],
       "place": "Carretera Central, Piura y sur de la Panamericana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En tramos críticos de la Panamericana, un corte podría causar desvíos de 300 kilómetros en promedio y costar casi 3 millones de dólares diarios.",
@@ -81,9 +82,34 @@
       ],
       "place": "Panamericana al norte de Arequipa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no incluye pérdidas indirectas, como mercancías perecibles, horas de trabajo perdidas o congestión. Tampoco calcula pérdidas por inundaciones costeras porque no tenía datos probabilísticos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon cortes en carreteras del Perú y calcularon sus costos con datos de tránsito y mapas de inundaciones y deslizamientos.",
+    "quote": "Then, for the critical links exposed to floods and landslides, we assessed the disruption risk under many possible scenarios and compared alternative interventions to reduce this risk."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar tramos de las rutas alternativas a la Carretera Central para contar con otras vías ante los cortes.",
+      "quote": "Here again, the regret of targeted increased redundancy becomes null if traffic increases by 3% per year (Figure 13 in the Annex), so this intervention should be implemented no matter what happens."
+    },
+    {
+      "text": "Considerar la construcción de un túnel en la Carretera Central para evitar pérdidas por deslizamientos.",
+      "quote": "But discount rates are usually lower than 10 percent for public infrastructure investments so this option is still quite robust and should be considered by the local authorities or the government."
+    },
+    {
+      "text": "Recoger más datos sobre los costos económicos y sociales de los cortes en las carreteras vulnerables del Perú.",
+      "quote": "More data are needed to evaluate the full economic and social costs of disruptions and improve the economic analysis on the most vulnerable links of Peru’s road networks."
+    },
+    {
+      "text": "Analizar con más detalle qué tramos de las rutas alternativas a la Panamericana y Piura conviene mejorar.",
+      "quote": "These results suggest that a further, more detailed analysis about which segments of the second-best routes would be most critical to upgrade may be useful."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

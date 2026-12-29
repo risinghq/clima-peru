@@ -63,9 +63,30 @@
       ],
       "place": "cuenca del río Puyango-Tumbes",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La revisión advierte que la falta de registros continuos en zonas remotas aumenta la incertidumbre de las simulaciones. La proyección depende de los cambios de clima y uso del suelo considerados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron 58 publicaciones científicas de 2011 a 2025 sobre el agua en las cuencas altoandinas de Perú y Ecuador.",
+    "quote": "This study presents an integrative narrative review of 58 peer-reviewed scientific publications published between 2011 and 2025, focusing on hydrological modeling, cryospheric dynamics, hydrometeorological monitoring, climate change impacts, and ecohydrological processes in tropical Andean mountain systems."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar y restaurar los páramos, bofedales y bosques de montaña para mantener la regulación del agua.",
+      "quote": "Therefore, the conservation and restoration of páramos, bofedales, and montane forests must be considered a priority strategy to sustain water regulation, reduce vulnerability during the dry season, and improve the adaptive capacity of basins facing environmental change scenarios."
+    },
+    {
+      "text": "Crear bases de datos compartidas y redes de vigilancia del agua entre Perú y Ecuador.",
+      "quote": "Sustainable water management demands shared databases, binational monitoring networks, common validation protocols, and scientific training programs between both countries."
+    },
+    {
+      "text": "Investigar cómo se combinan el retroceso de los glaciares, la demanda de agua y las opciones de adaptación.",
+      "quote": "Therefore, future research should integrate glacier monitoring, hydrological modeling, environmental flow requirements, water demand, and adaptation scenarios to anticipate changes in the water security of territories dependent on cryospheric sources."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

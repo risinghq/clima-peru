@@ -64,7 +64,10 @@
       ],
       "place": "Parque Nacional Cordillera Azul",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín, una corte falló a favor de una comunidad kichwa en su disputa por territorio, consulta y conservación.",
@@ -85,9 +88,30 @@
       ],
       "place": "Puerto Franco, San Martín",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio es cualitativo y analiza casos específicos, por lo que no permite afirmar que estos problemas ocurran igual en todo el Perú. Tampoco prueba que el esquema de carbono haya causado por sí solo las restricciones descritas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 42 personas y compararon documentos y observaciones comunitarias en Perú, Ecuador y Colombia.",
+    "quote": "A total of 42 key informants participated in the primary data collection, comprising 15 participants in Peru, primarily in relation to Cordillera Azul; 14 in Ecuador, focusing on Sarayaku and Yasuní; and 13 in Colombia, particularly in Amazonas and Guainía."
+  },
+  "recommendations": [
+    {
+      "text": "Garantizar información, consulta y participación a las comunidades antes de aplicar o modificar proyectos climáticos en territorios en disputa.",
+      "quote": "Where climate projects overlap with unresolved territorial claims, affected communities should have meaningful access to information, consultation, decision-making processes, and legal remedies before projects are implemented or substantially modified."
+    },
+    {
+      "text": "Incluir la salud mental y el bienestar emocional en las políticas de respuesta al cambio climático.",
+      "quote": "Finally, climate mitigation and adaptation policies should more systematically incorporate mental health and psychosocial well-being."
+    },
+    {
+      "text": "Dar a las instituciones indígenas acceso directo a fondos para participar en el cuidado del ambiente.",
+      "quote": "Climate adaptation and conservation finance should be structured in ways that enable Indigenous territorial institutions to participate directly in environmental governance while maintaining appropriate mechanisms for transparency and accountability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

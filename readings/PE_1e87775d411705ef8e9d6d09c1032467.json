@@ -37,9 +37,17 @@
       ],
       "place": null,
       "period": "1960–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La tesis no permite afirmar cuánto cae el producto por habitante ni que el efecto negativo de corto plazo sea permanente. El aumento de largo plazo no fue estadísticamente significativo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la relación entre desastres naturales y producto por habitante en Perú, de 1960 a 2017.",
+    "quote": "Con un modelo autorregresivo con retardos distribuidos (ARDL) y el enfoque de límites para determinar la cointegración de las variables, se concluye que el PBI per cápita a corto y largo plazo disminuyen como consecuencia del agregado de todos los desastres naturales cuando se usa la variable de desastres de daños económicos; sin embargo, esa reducción no es estadísticamente significativa."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

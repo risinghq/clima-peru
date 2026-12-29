@@ -43,9 +43,34 @@
       ],
       "place": "Punta San Juan",
       "period": "2015–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La tesis no demuestra que el calentamiento haya causado por sí solo el declive poblacional: reconoce otros posibles competidores. En los machos, las condiciones ambientales se superponen mucho y las conclusiones deben tomarse con cautela.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la alimentación de lobos marinos finos y chuscos mediante muestras de excrementos recogidas en Punta San Juan entre 2015 y 2018.",
+    "quote": "Table 2. 1 Number of collected and proportion of scat samples with content (in brackets) for South American fur seal (SAFS) and South American sea lion (SASL) per year (2015 - 2018), season (sum = summer, fal = fall, win = winter and spr = spring) and total."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar estudios sobre la alimentación de los depredadores al fijar cuotas de pesca para dejar alimento disponible en el mar.",
+      "quote": "Thus, we recommend the incorporation of trophic ecology studies of top predators to further inform the generation of quotas to improve the level of biomass left available in the oceans for the predator populations to recover from decline."
+    },
+    {
+      "text": "Seguir recogiendo datos sobre la alimentación, la búsqueda de presas y las poblaciones de depredadores.",
+      "quote": "Monitoring programs on top predators should continue to collect information on diet composition, foraging behavior and populations dynamics."
+    },
+    {
+      "text": "Investigar si los lobos marinos finos compiten con la pota por alimento en la corriente de Humboldt.",
+      "quote": "Potential competition between SAFS and D. gigas should be further explored to determine if recent changes in predator guilds can help explain reduced population abundance of SAFS."
+    },
+    {
+      "text": "Investigar si las hembras cambian su forma de buscar alimento según la temporada y el número y la edad de sus crías.",
+      "quote": "In the realm of foraging strategies, I recommend to determine if female foraging behavior changes according to breeding or non-breeding season as well as offspring number and age (Drago et al., 2010, 2015, 2021; Franco-Trecu et al., 2012)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

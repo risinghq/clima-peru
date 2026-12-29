@@ -43,9 +43,30 @@
       ],
       "place": "provincias de Bellavista, El Dorado y Picota",
       "period": "2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El valor económico es una estimación basada en encuestas y modelos, no una ganancia garantizada para cada agricultor. El estudio se realizó en Bellavista, El Dorado y Picota, por lo que no necesariamente representa a todo San Martín.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 345 productores de maíz amarillo duro de Bellavista, El Dorado y Picota entre el 25 de octubre y el 3 de noviembre de 2024 sobre sus condiciones de vida, riesgos climáticos y uso de información del clima.",
+    "quote": "La fase de campo se desarrolló del 25 de octubre al 3 de noviembre del 2024, mediante encuestas semiestructuradas relacionadas a las características socioeconómicas, la exposición a riesgos climáticos, las estrategias de afrontamiento, así como el uso y barreras de servicios climáticos a 345 productores de MAD de las provincias de Bellavista, El Dorado y Picota, que en conjunto representan el 80.7 % de la producción de MAD (ver Tabla 5)."
+  },
+  "recommendations": [
+    {
+      "text": "Promover proyectos de riego tecnificado para parcelas pequeñas en San Martín, con especial atención a agricultores de subsistencia.",
+      "quote": "Ante la reducción de 50% o más del rendimiento del MAD por condiciones bajo secano, es importante promover proyectos de inversión en sistemas de riego tecnificado adaptados al minifundio (menos de 5 ha) y el fortalecimiento de capacidades estratégicas de acción, con especial atención en los agricultores de subsistencia."
+    },
+    {
+      "text": "Mejorar la información climática para agricultores de San Martín con lenguaje sencillo, radios locales y conocimientos ancestrales.",
+      "quote": "Es fundamental fortalecer la cadena de valor de los servicios climáticos, por ejemplo, mediante la mejora en cantidad y calidad de los datos, traducción de la información técnica a un lenguaje sencillo, alfabetización climática, canales accesibles para la provisión (WhatsApp y radios locales), la integración los conocimientos ancestrales que el agricultor ya valora y las mejoras en las capacidades de respuesta ante los riesgos climáticos."
+    },
+    {
+      "text": "Promover la diversificación de los ingresos en San Martín como una reserva para los agricultores.",
+      "quote": "Se debe promover la diversificación económica local, no como una estrategia reactiva, sino como un fondo de reserva."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

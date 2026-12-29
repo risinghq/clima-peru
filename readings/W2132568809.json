@@ -66,7 +66,8 @@
       ],
       "place": "Perú",
       "period": "1971–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, las muertes por desastres climáticos se mantuvieron aproximadamente estables entre 1971 y 2010.",
@@ -83,9 +84,22 @@
       ],
       "place": "Perú",
       "period": "1971–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos no permiten determinar con certeza por qué aumentó la cantidad de personas afectadas ni atribuir ese cambio al clima. Las bases de datos tienen criterios y coberturas diferentes, por lo que sus cifras no son directamente comparables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de tres bases de datos sobre desastres en Perú, a escala nacional y local, durante distintas décadas y episodios.",
+    "quote": "Here, we analyze three different disaster databases in the developing-country context of Peru: a global database (Emergency Events Database: EM-DAT), a multinational Latin American database (DesInventar) and a national database (Peruvian National Information System for the Prevention of Disasters: SINPAD)."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los criterios para registrar desastres y reforzar su documentación.",
+      "quote": "We conclude and recommend that the type, method and source of documentation should be carefully evaluated for any analysis of disaster databases; reporting criteria should be improved and documentation efforts strengthened."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

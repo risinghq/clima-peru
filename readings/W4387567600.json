@@ -52,9 +52,17 @@
       ],
       "place": "Bahía del Callao",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica cambios en la línea costera, pero no permite separar cuánto se debe a causas naturales y cuánto a la actividad humana. Tampoco demuestra que un solo factor haya causado cada cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de la bahía del Callao para calcular los cambios de la línea costera entre 2001 y 2020.",
+    "quote": "Se aplicaron herramientas de análisis estadísticos del complemento DSAS 5.0 (Digital Shoreline Análisis System), obteniéndose tasas promedio de la evolución de la costa para un periodo de 20 años (2001 – 2020) y por décadas (2001 – 2010 y 2011 – 2020)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

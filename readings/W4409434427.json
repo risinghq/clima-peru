@@ -42,9 +42,17 @@
       ],
       "place": "Perú",
       "period": "2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las cifras de vulnerabilidad son estimaciones, no un conteo de personas que efectivamente cayeron en pobreza por un desastre. Los datos no permiten ubicar dentro de cada departamento a las personas vulnerables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el riesgo de caer en la pobreza en 15 países, usando encuestas de hogares y datos de desastres y clima.",
+    "quote": "We use household-level data from the Socio-Economic Database for Latin America and the Caribbean (SEDLAC), along with various natural disaster and extreme weather data sources, such as EM-DAT, ThinkHazard! Platform, and Climate Change Knowledge Portal (CCKP)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

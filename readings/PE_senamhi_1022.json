@@ -48,9 +48,22 @@
       ],
       "place": "cuenca del río Vilcanota",
       "period": "2001–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo no cuantifica cuánto aumentó el aporte de la nieve ni demuestra que el retroceso de glaciares sea la única causa. Sus resultados se refieren a la cuenca del Vilcanota y al periodo analizado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos modelos que calculan el caudal diario en la cuenca del Vilcanota entre 2001 y 2018, y evaluaron sus cálculos con mediciones de estaciones.",
+    "quote": "The GR4] rainfall-runoff model was calibrated (using global optimization) and applied to simulate the daily discharge and compared with the Distributed Hydrology and Vegetation Model with Glacier Dynamics (DHSVM-GDM) over the 2001-2018 period."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar nuevas estrategias de gestión y planificación del agua en la cuenca del Vilcanota.",
+      "quote": "The results show that the snow-runoff have increased in recent years, so new water management and planning strategies should be developed in the basin."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

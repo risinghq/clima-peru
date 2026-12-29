@@ -52,7 +52,10 @@
       ],
       "place": "mar peruano",
       "period": "1992–1994",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Tras El Niño de 1997-1998, la pota comenzaba a distribuirse otra vez por todo el litoral peruano hacia fines de 1999.",
@@ -71,7 +74,8 @@
       ],
       "place": "litoral peruano",
       "period": "1997–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Desde 2014, bajaron los desembarques de pota en el Perú durante un periodo cálido y hubo conflictos por escasez en la principal zona de pesca.",
@@ -91,9 +95,30 @@
       ],
       "place": "principal zona de pesca de pota en el Perú",
       "period": "2014–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El trabajo no permite separar con precisión cuánto cambió la abundancia de la pota y cuánto cambió solo su ubicación. Tampoco evalúa directamente los efectos sociales y económicos de las medidas de ordenación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones científicas sobre la pota y documentos de pesca del Perú para reconstruir casi 30 años de normas pesqueras.",
+    "quote": "En la elaboración de este trabajo se ha revisado una parte significativa de las publicaciones científicas más importantes sobre el calamar gigante o pota, para poder entender su ciclo biológico y las implicancias para la ordenación."
+  },
+  "recommendations": [
+    {
+      "text": "Administrar con prudencia la pesca de pota en el Perú, identificando sus periodos de alta y baja abundancia.",
+      "quote": "Por tanto, su explotación debe ser prudentemente administrada para que sea sostenible, identificando los pulsos de alta y baja abundancia, así como las distintas manifestaciones fenotípicas, en las apropiadas escalas espacio-temporales."
+    },
+    {
+      "text": "Investigar qué poblaciones de pota habitan la corriente del Perú y la alta mar cercana.",
+      "quote": "Hay también aspectos fundamentales que requieren más investigación, como por ejemplo la determinación de la o las unidades poblacionales que habitan el sistema de la corriente del Perú y la altamar adyacente, ya que la caracterización de la unidad poblacional es la materia prima que permite moldear la ordenación pesquera (Gulland 1971, Hilborn y Walters 1992)."
+    },
+    {
+      "text": "Cambiar la clasificación de la pota como recurso de oportunidad en el reglamento pesquero peruano.",
+      "quote": "A pesar que en el campo científico esa percepción ha cambiado ya desde varios años atrás, esta caracterización continua en el actual Reglamento de Ordenación Pesquera, y debe modificarse."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

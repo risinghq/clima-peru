@@ -45,7 +45,8 @@
       ],
       "place": "laguna Arhuaycocha, subcuenca Santa Cruz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el peor escenario, Arhuaycocha podría soltar 19,6 millones de metros cúbicos y erosionar el dique hasta 104 metros de profundidad en Áncash.",
@@ -69,9 +70,17 @@
       ],
       "place": "laguna Arhuaycocha, subcuenca Santa Cruz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones no dicen cuándo ocurriría una avalancha ni con qué probabilidad. Tampoco precisan por sí solas qué poblaciones serían inundadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon avalanchas de hielo, las olas que producirían y la posible rotura del dique de la laguna Arhuaycocha bajo tres escenarios.",
+    "quote": "Se empleó el modelo Ramms Avalanche para la simulación de las avalanchas de hielo y el modelo Flow-3D Hydro 2024 para la simulación de la generación y propagación de las ondas de impulso, así como el desborde y la rotura del dique morrénico para los escenarios pesimista, intermedio y optimista."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

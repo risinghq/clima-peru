@@ -41,7 +41,10 @@
       ],
       "place": "comunidad campesina de Sucasco, distrito de Coata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Sucasco, muchas variedades de papa han desaparecido y los comuneros señalan las heladas y sequías como una de las causas.",
@@ -62,9 +65,30 @@
       ],
       "place": "comunidad campesina de Sucasco, distrito de Coata",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Es un estudio cualitativo de una sola comunidad y no calcula cuántas familias perdieron variedades ni cuánto cayó la producción. Tampoco permite separar el efecto del clima del de la migración, la tecnología y otros cambios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron las prácticas y entrevistaron a comuneros de Sucasco, en Puno, de forma individual y en grupos.",
+    "quote": "El diseño metodológico se enmarca dentro del paradigma cualitativo, con el uso de las técnicas de observación participante, entrevista a profundidad y grupos focales."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener los saberes y las costumbres de los comuneros de Sucasco para manejar el clima y cultivar la papa.",
+      "quote": "A los comuneros.- Continuar con la práctica de las tradiciones y sabidurías tecnológicas en el manejo del clima, la agricultura tradicional y fomentar el fortalecimiento de las costumbres que se practican en el proceso de la crianza de la papa."
+    },
+    {
+      "text": "Involucrar a instituciones públicas y privadas para capacitar a los productores de papa de Sucasco.",
+      "quote": "A las autoridades políticas.- Involucrar a instituciones públicas y privadas para obtener capacitación técnica y profesional, y así tener una mejor calidad y cantidad en la producción de la papa."
+    },
+    {
+      "text": "Combinar los conocimientos antiguos y las técnicas modernas para mejorar la producción de papa en Sucasco.",
+      "quote": "A los agricultores productores.- Mejorar la producción de la papa teniendo un adecuado nivel de conocimiento acerca de la actividad agrícola, combinando la tecnología ancestral con la tecnología moderna."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

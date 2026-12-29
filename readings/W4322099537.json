@@ -59,7 +59,8 @@
       ],
       "place": "Andes del sur del Perú y este de los Andes en Ecuador",
       "period": "1981–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú y Ecuador, tres de las cuatro sequías más extremas de cada país coincidieron con El Niño o La Niña.",
@@ -76,9 +77,17 @@
       ],
       "place": "Perú y Ecuador",
       "period": "1981–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica relaciones estadísticas, pero no demuestra que esos patrones causen las sequías. No ofrece pronósticos de sequías, aunque sus resultados podrían servir como base para desarrollarlos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las sequías con datos de lluvia de Perú y Ecuador entre 1981 y 2020, y compararon sus características con patrones del océano y la atmósfera.",
+    "quote": "This study aims to characterize the spatiotemporal variability of droughts across Peru and Ecuador over the last four decades (1981-2020) and evaluate the relationship with the ocean-atmospheric circulation patterns."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

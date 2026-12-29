@@ -71,7 +71,8 @@
       ],
       "place": "Yurimaguas",
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Agricultores de Yurimaguas contaron que las lluvias intensas pudren la yuca, el maíz y el plátano.",
@@ -91,9 +92,29 @@
       ],
       "place": "Yurimaguas",
       "period": "2015",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La comparación de hogares no permite afirmar que diversificar las actividades haya causado una menor vulnerabilidad. El estudio tampoco permite concluir cómo se relacionan las prácticas agroecológicas con la vulnerabilidad, pues la mayoría de hogares usaba pocas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Apoyar a los hogares rurales vulnerables para que diversifiquen sus actividades y afronten mejor el cambio climático.",
+      "quote": "It is recommended that future interven-tions focus on strengthening vulnerable households’ adaptive capacity through supporting rural livelihood diversification."
+    },
+    {
+      "text": "Incluir la infraestructura en los planes de los gobiernos para afrontar el cambio climático.",
+      "quote": "Hence, this study’s results suggest that infrastructure is a determinant factor in household vulnerability and should be included in government’s climate change adaptation plans."
+    },
+    {
+      "text": "Investigar los posibles beneficios de combinar prácticas agroecológicas con una mayor variedad de actividades rurales.",
+      "quote": "Also, additional research could focus on the potential benefits of integrating agroecological management practices with livelihood diversification as a strategy for climate adaptation in these regions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

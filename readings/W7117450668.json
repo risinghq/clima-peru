@@ -80,7 +80,8 @@
       ],
       "place": "cooperativas cafetaleras de Amazonas",
       "period": "1979–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2030, Bagua Grande y la cooperativa COOPARM, en Amazonas, podrían tener menos lluvia, mientras Alta Montaña y Ocumal seguirían muy húmedas.",
@@ -104,7 +105,8 @@
       ],
       "place": "cooperativas cafetaleras de Amazonas",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Aunque aumentó el calor en Amazonas, solo 46 % de los caficultores encuestados en cuatro cooperativas percibe que hace más calor que antes.",
@@ -128,9 +130,34 @@
       ],
       "place": "cooperativas cafetaleras de Amazonas",
       "period": "1979–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no incorporan factores fisiológicos, económicos ni de manejo del café. Los datos satelitales tampoco captan bien las diferencias entre parcelas, y el estudio no midió rendimientos de café.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos climáticos de 1979 a 2024 y encuestaron a caficultores de cuatro cooperativas de Amazonas para comparar sus percepciones con los registros.",
+    "quote": "This study analyzed historical climate data from 1979 to 2024 to project trends up to 2030, integrating local perceptions from coffee producers to identify trends, anomalies, and future scenarios within four coffee cooperatives in northern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el manejo del agua y la cobertura vegetal en Bagua Grande y COOPARM, y controlar el exceso de humedad en Alta Montaña y Ocumal.",
+      "quote": "For instance, while Bagua Grande and COOPARM need to enhance water management and vegetation cover to address water shortages, Alta Montaña and Ocumal require measures to manage excess moisture and reduce the risk of low temperatures."
+    },
+    {
+      "text": "Fortalecer la capacitación sobre el clima y usar información climática para la agricultura en las cooperativas cafetaleras.",
+      "quote": "To address these challenges, it is essential to strengthen climate training programs, utilize agroclimatic information systems, and promote adaptation practices within coop-eratives."
+    },
+    {
+      "text": "Combinar la información científica con procesos de educación participativa en los programas de adaptación.",
+      "quote": "Therefore, adaptation programs must blend scientific information with participatory educational processes, fostering the co-creation of knowledge."
+    },
+    {
+      "text": "Investigar cómo se relacionan el clima, el suelo y el manejo agrícola mediante modelos que integren esos factores.",
+      "quote": "Future research should consider integrating multi-variate or machine learning models that incorporate climatic, edaphic, and management factors to improve our understanding of the interactions between these elements."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

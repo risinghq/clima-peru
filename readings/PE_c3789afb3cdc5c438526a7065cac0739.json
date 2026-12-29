@@ -40,9 +40,33 @@
       ],
       "place": "irrigación Majes",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El metano no se midió directamente: se estimó con un modelo. Las relaciones fueron débiles, por lo que no permiten afirmar que un nutriente cause más o menos emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Comparar las emisiones estimadas de metano con las medidas mediante marcadores.",
+      "quote": "2. Iniciar estudios de investigación para contrastar las emisiones estimadas de metano y las determinadas mediante marcadores (como SF6)"
+    },
+    {
+      "text": "Investigar cómo afectan los prebióticos del alimento a la producción de metano.",
+      "quote": "3. Determinar el papel de aditivos (prebióticos) en el alimento y su efecto sobre la metanogénesis."
+    },
+    {
+      "text": "Medir las emisiones de metano de animales nativos como los camélidos.",
+      "quote": "4. Determinar la emisión de metano en especies animales nativas como camélidos."
+    },
+    {
+      "text": "Medir las emisiones de metano de los sistemas de producción de animales rumiantes.",
+      "quote": "1. Iniciar estudios conducentes a determinar cuantitativamente la emisión de metano entérico originada por los sistemas de producción de especies rumiantes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

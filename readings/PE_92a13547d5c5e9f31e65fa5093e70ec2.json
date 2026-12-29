@@ -49,7 +49,8 @@
       ],
       "place": "cordilleras Chonta y Chila",
       "period": "1955/1962–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Ampato conserva la mayor reserva de hielo de estas cordilleras, aunque perdió gran parte de su superficie glaciar desde 1955 o 1962.",
@@ -72,9 +73,17 @@
       ],
       "place": "cordillera Ampato",
       "period": "1955/1962–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio compara mediciones actuales con años de referencia distintos, 1955 o 1962. No permite saber cuánta agua estará disponible en el futuro ni atribuir por sí solo la pérdida a una causa específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 2022 y 2023 con datos recogidos en campo para identificar glaciares en Chonta, Chila, Huanzo y Ampato.",
+    "quote": "En el proceso de obtención de cuantificación de glaciares se utilizaron las imágenes satelitales de los años 2022 y 2023 de Sentinel-2A y Sentinel-2B que permiten aplicar la interpretación digital en Sistemas de Información Geográfica (SIG) y teledetección para la identificación de cobertura de agua sólida y a la vez fue corroborado con trabajos de campo de información espacial registrada en gabinete."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

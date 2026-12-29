@@ -39,7 +39,8 @@
       ],
       "place": "sur amazónico del Perú",
       "period": "1989–2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La expansión urbana podría poner bajo fuerte presión el área protegida de Tambopata, en Madre de Dios.",
@@ -60,9 +61,17 @@
       ],
       "place": "Tambopata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio proyecta tendencias de deforestación, pero no cuantifica cuánto aumentaría ni cuándo ocurriría. Sus resultados dependen de las dinámicas sociales y económicas propias de cada país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y calcularon con un modelo la deforestación en la zona de la carretera Interoceánica antes de 1989 y entre 1989 y 2000.",
+    "quote": "By applying remote sensing techniques and a statistical logistic regression model I was able to depict deforestation prior to 1989, the increase between 1989 and 2000 and the cumulative effect by the year 2000, in the area of the Inter-Oceanic highway and other related human infrastructure."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

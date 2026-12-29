@@ -55,7 +55,10 @@
       ],
       "place": "refinería La Pampilla, Ventanilla",
       "period": "10 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, la radiación solar varía poco de un año a otro, lo que facilita calcular la energía de futuros paneles solares.",
@@ -78,9 +81,19 @@
       ],
       "place": "Lima",
       "period": "2005–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados económicos son proyecciones basadas en supuestos sobre tarifas, costos, consumo y radiación. El caso corresponde a una sola refinería y no permite afirmar que la misma rentabilidad se repita en todas las instalaciones del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un programa la energía solar y los costos en la refinería La Pampilla, usando datos de consumo de 2011 a 2025 y de radiación de 2005 a 2025.",
+    "quote": "La metodología incluye la estimación del potencial de generación solar a partir de datos climáticos y de consumo energético, para la simulación en distintos niveles de integración fotovoltaica en zonas estratégicas del Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

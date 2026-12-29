@@ -61,7 +61,8 @@
       ],
       "place": null,
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huánuco, Junín y Huancavelica, los agricultores prefirieron dos papas por su apariencia, sabor y textura; podrían ser nuevas variedades.",
@@ -83,9 +84,22 @@
       ],
       "place": null,
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La evaluación cubrió ocho localidades y una campaña agrícola, por lo que no permite asegurar que estos resultados se repitan en todo el país o en otros años. Tampoco prueba por sí sola cómo responderán los clones a futuros cambios del clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres papas en evaluación y dos variedades comerciales en ocho localidades de Huánuco, Junín y Huancavelica durante 2016-2017, con participación de agricultores.",
+    "quote": "During 2016-2017, three potato clones (CIP393079.4, CIP387096.2 and CIP396034.268) and two commercial varieties (Unica, Canchan) were evaluated at eight Peruvian locations in three regions (Huánuco, Junín and Huancavelica)."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar la futura liberación de las papas CIP387096.2 y CIP393079.4 como nuevas variedades.",
+      "quote": "The last two clones (CIP387096.2 and CIP393079.4) should be considered for a future release."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

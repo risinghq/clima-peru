@@ -42,7 +42,8 @@
       ],
       "place": "glaciar Quisoquipina",
       "period": "1990–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre noviembre y febrero, la luz solar aporta entre 60% y 80% de la radiación neta del glaciar Quisoquipina, en Cusco.",
@@ -65,7 +66,8 @@
       ],
       "place": "glaciar Quisoquipina",
       "period": "mayo de 2012–abril de 2014",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En Cusco, el glaciar Quisoquipina presenta su mayor pérdida de hielo entre setiembre y diciembre, según su balance diario de energía.",
@@ -85,9 +87,22 @@
       ],
       "place": "glaciar Quisoquipina",
       "period": "mayo de 2012–abril de 2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El volumen glaciar fue estimado indirectamente y los autores señalan un margen de error de aproximadamente ±30 %. El balance energético no incluyó las entradas de calor sensible y latente, y las mediciones climáticas solo cubrieron dos años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite de 1990 a 2010 y datos de una estación climática durante dos años en el glaciar Quisoquipina, en Cusco.",
+    "quote": "Los datos utilizados corresponden a los recolectados por la estación climática “Quisoquipina” la cual tiene información a paso de tiempo de 30 minutos, la serie utilizada tiene su inicio el 01 de mayo del 2012 hasta 31 de mayo del 2014, dicha información se encuentra disponible mediante transmisión vía satélite GOES al receptor central en la ciudad de Lima."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar si el viento ventila suficientemente el instrumento de temperatura e instalar uno ventilado si no lo hace.",
+      "quote": "Para futuros estudios habría que considerar si el viento es suficiente para ventilar es instrumento suficientemente (constantemente sobre 3.5 m/s) y, si no es el caso, instalar un instrumento ventilado."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

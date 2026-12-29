@@ -44,7 +44,8 @@
       ],
       "place": "cuenca Chonta",
       "period": "1984–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Chonta, Madre de Dios, la agricultura fue la actividad que más fragmentó el bosque entre 1984 y 2019.",
@@ -64,9 +65,34 @@
       ],
       "place": "cuenca Chonta",
       "period": "1984–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no midió directamente la desaparición de especies ni sus efectos sobre el clima o las emisiones. La atribución de las pérdidas a cada actividad combina imágenes con una revisión bibliográfica y no prueba por sí sola una causa única.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de seis años entre 1984 y 2019 para analizar los cambios en los bosques de la cuenca Chonta, en Madre de Dios.",
+    "quote": "Para ello, se procesaron imágenes de Landsat 5 y 8 OLI del período 1984-2019 utilizando los programas ENVI y ArcMap."
+  },
+  "recommendations": [
+    {
+      "text": "Reforestar entre las partes separadas del bosque en la cuenca Chonta.",
+      "quote": "Este hallazgo subraya la urgente necesidad de implementar iniciativas de reforestación entre los parches fragmentados."
+    },
+    {
+      "text": "Investigar cómo afecta la pérdida y división del hábitat a especies emblemáticas o en peligro en la cuenca Chonta.",
+      "quote": "Se requiere una evaluación de impactos específicos en la biodiversidad: Investigar cómo la pérdida y fragmentación del hábitat están afectando a especies emblemáticas o en peligro de extinción en la cuenca Chonta."
+    },
+    {
+      "text": "Evaluar si las medidas de restauración y las normas ambientales reducen la deforestación en la cuenca Chonta.",
+      "quote": "Realizar un análisis de la efectividad de medidas de mitigación: Evaluar críticamente la efectividad de las medidas de mitigación existentes, como programas de restauración del paisaje y regulaciones ambientales, en la reducción de la deforestación y la conservación de la biodiversidad en la cuenca Chonta."
+    },
+    {
+      "text": "Investigar las causas sociales y económicas de la deforestación en la cuenca Chonta.",
+      "quote": "Realizar investigaciones interdisciplinarias que integren datos socioeconómicos con análisis ambientales para comprender mejor los impulsores subyacentes de la deforestación en la cuenca Chonta."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

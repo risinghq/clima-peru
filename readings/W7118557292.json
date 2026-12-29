@@ -137,9 +137,36 @@
       ],
       "place": "territorios Shawi",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las 17 entrevistas no representan a todas las comunidades indígenas ni recogen directamente todas sus voces. El estudio tampoco explica cómo aplicar en la práctica las vías identificadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 17 personas que colaboran con comunidades indígenas de 11 países, incluido Perú, entre marzo y mayo de 2024.",
+    "quote": "We collaborated with the Indigenous Peoples' Observatory Network (IPON) and conducted key informant interviews (n = 17) with partners who maintain ongoing collaborations with Indigenous communities across 11 countries: Australia, Canada, Fiji, Ghana, India, Kyrgyzstan, Namibia, Peru, South Africa, Sri Lanka, and Uganda."
+  },
+  "recommendations": [
+    {
+      "text": "Involucrar a las comunidades indígenas durante todo el proceso de investigación.",
+      "quote": "Based on insights from key informants, Indigenous communi­ ties must be engaged throughout the research process to benefit from it."
+    },
+    {
+      "text": "Incorporar la cultura y las prácticas de curación indígenas en los libros escolares y cursos superiores.",
+      "quote": "Incorporating chapters on Indigenous culture and healing techniques into school textbooks and college-level courses is therefore encouraged."
+    },
+    {
+      "text": "Escuchar e incorporar plenamente la participación indígena en las políticas de salud.",
+      "quote": "The inclusion of Indigenous Peoples should not be nominal; instead, their participation should be fully listened to and incorporated."
+    },
+    {
+      "text": "Preparar a personas de comunidades indígenas en detección de enfermedades, emergencias y atención primaria.",
+      "quote": "Providing comprehensive training on different aspects of healthcare (e.g., disease detection, emergency services, and primary care) is essential in fostering an Indigenous-inclusive health workforce."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -45,7 +45,10 @@
       ],
       "place": null,
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Lima Metropolitana, cinco de los doce sistemas de alerta no funcionaban en 2023.",
@@ -70,9 +73,22 @@
       ],
       "place": "Lima Metropolitana",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La base de 2023 era información sin control de calidad y tuvo registros duplicados, errores de ubicación y datos omitidos. Lima provincias no fue incluida por falta de información.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron los registros nacionales de sistemas de alerta de 2022 y 2023, con énfasis en San Martín y Lima.",
+    "quote": "Para la elaboración se utiliza el insumo matriz de Sistema de Alerta Temprana (SAT) a nivel nacional, en sus versiones 2022, respecto a datos generales, y 2023, respectos a datos generales y a nivel de departamentos (incluye Lima Metropolitana)."
+  },
+  "recommendations": [
+    {
+      "text": "Registrar los peligros y el estado de los sistemas de alerta con opciones previamente establecidas.",
+      "quote": "Es importante que el llenado considere alternativas cualitativas previamente establecidas, de tal forma que el registro de cada SAT sea lineal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

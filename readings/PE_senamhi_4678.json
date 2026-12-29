@@ -55,7 +55,8 @@
       ],
       "place": "cuenca Piuray-Ccorimarca",
       "period": "2031–2060",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Aun con los cambios previstos, ocho zonas de la cuenca Piuray-Ccorimarca seguirían en estado crítico, limitadas sobre todo por el agua en el suelo.",
@@ -79,9 +80,17 @@
       ],
       "place": "cuenca Piuray-Ccorimarca",
       "period": "2031–2060",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras futuras son proyecciones de un modelo para 2031–2060, no mediciones directas ni predicciones exactas. Dependen de los escenarios de emisiones y de los cambios previstos en el uso del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo del ciclo del agua en la cuenca Piuray-Ccorimarca, Cusco, usando proyecciones del clima y de cambios en el territorio.",
+    "quote": "Este estudio evaluó los impactos individuales y combinados sobre la funcionalidad hidrológica de la cuenca Piuray-Ccorimarca (Cusco, Perú) utilizando un modelo SWAT calibrado, analizando el rendimiento hídrico, el almacenamiento de agua en el suelo y el transporte de sedimentos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

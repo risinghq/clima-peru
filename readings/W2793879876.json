@@ -48,7 +48,8 @@
       ],
       "place": "Puno",
       "period": "1977–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Un seguro propuesto para la oca en Puno dejaría gran parte de las pérdidas por sequía sin cubrir en años sin El Niño.",
@@ -70,7 +71,10 @@
       ],
       "place": "Puno",
       "period": "1977–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "El seguro propuesto para la oca en Puno podría adelantar los pagos si se usa un pronóstico de El Niño.",
@@ -91,9 +95,36 @@
       ],
       "place": "Puno",
       "period": "1977–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El seguro se evaluó con datos históricos y no se probó con agricultores. Los resultados corresponden a la oca en Puno y no se pueden trasladar directamente a otros cultivos o lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de cosecha de oca, lluvia y condiciones de El Niño en Puno entre 1977 y 2014 para evaluar un seguro ante sequías.",
+    "quote": "The product we present in this work is developed and evaluated specifically for oca production in a sub-departmental extent of Puno and conditioned on yield data from 1977 to 2014."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar cada seguro a las condiciones de cada cultivo y lugar.",
+      "quote": "Therefore, it is imperative that any index-based insurance product is as finely tailored as possible to the given circumstance."
+    },
+    {
+      "text": "Combinar las señales de El Niño con otras señales climáticas para cubrir más sequías en Puno.",
+      "quote": "To further reduce this basis risk, another index, such as a large-scale climate index, an observational time series, or a remotely-sensed index (e.g., Normalized Difference Vegetation Index), could be paired with Niño 3.4 to form a multi-index-based insurance product that may better capture expected extreme conditions resulting from a variety of climate drivers."
+    },
+    {
+      "text": "Probar el seguro de oca a pequeña escala para conocer su eficacia y cuántos agricultores participarían.",
+      "quote": "A pilot study, or a small-scale trial of the product, could be conducted to understand the nuances of offering such products, rates of uptake, and overall effectiveness in reducing vulnerability to precipitation variability."
+    },
+    {
+      "text": "Centrar las investigaciones de este tipo en cultivos que dependen de la lluvia.",
+      "quote": "Further, it is recommended to focus any study of this scope on rain-fed agriculture only."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

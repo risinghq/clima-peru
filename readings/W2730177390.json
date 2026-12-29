@@ -43,9 +43,19 @@
       ],
       "place": "CIEFOR Puerto Almendras, Iquitos",
       "period": "2013",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo compara solo tres plantaciones de distintas edades y no permite generalizar a todos los bosques de la Amazonía. El valor económico depende de la cotización de una bolsa de carbono usada como referencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inventariaron todos los árboles y midieron su diámetro y altura en tres plantaciones de 43, 27 y 34 años en Puerto Almendra, Iquitos.",
+    "quote": "All tree individuals were inventoried in each plantation; DBH and height of trees were recorded, then the total biomass, the carbon stock and the CO2 sequestration was calculated and then economically valued."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

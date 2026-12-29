@@ -44,7 +44,8 @@
       ],
       "place": "distrito de Yunguyo",
       "period": "2003–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cabanillas, junio y julio destacaron entre los meses más fríos, y noviembre entre los más cálidos.",
@@ -67,9 +68,30 @@
       ],
       "place": "distrito de Cabanillas",
       "period": "2003–2018",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Solo se estudiaron Yunguyo y Cabanillas, con una muestra elegida por conveniencia. La relación estadística no demuestra que la temperatura cause por sí sola los cambios en el rendimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas medias mensuales y su relación con el rendimiento de la quinua en Yunguyo y Cabanillas entre 2003 y 2018.",
+    "quote": "La muestra fue no probabilística conformado en el periodo de tiempo de 2003 a 2018 y en los distritos de Yunguyo con la variedad Tahuaco I y Cabanillas con la variedad Kankolla."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar modelos para pronosticar y tomar decisiones en las instituciones.",
+      "quote": "Aplicar los modelos ARIMA para realizar pronósticos y tomar decisiones en las diferentes instituciones."
+    },
+    {
+      "text": "Establecer convenios para obtener datos y estudiar más de una variable.",
+      "quote": "Al doctorado en estadística aplicada realizar convenios con SENAMHI para obtener datos y tener investigaciones con más de una variable."
+    },
+    {
+      "text": "Aplicar modelos para buscar patrones en los datos a lo largo del tiempo y hacer predicciones.",
+      "quote": "Aplicar los modelos SARIMA para buscar patrones en las series temporales y luego realizar predicciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

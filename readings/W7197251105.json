@@ -41,7 +41,8 @@
       ],
       "place": "frente a la costa peruana",
       "period": "hacia fines del siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre Piura y Lambayeque, el hábitat costero de la anchoveta podría empezar a perderse entre 2030 y 2040.",
@@ -65,9 +66,30 @@
       ],
       "place": "zona marina entre Piura y Lambayeque",
       "period": "2030–2040",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no calcula directamente la biomasa futura ni prueba qué medidas de manejo funcionarían. Sus proyecciones no incluyen el oxígeno ni la clorofila del mar, y la zona entre Pisco y Ático requeriría evaluaciones adicionales para confirmarla como refugio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos el hábitat de anchovetas juveniles y adultas frente al Perú, usando registros acústicos de 2010 a 2020 y escenarios climáticos futuros.",
+    "quote": "Se entrenaron modelos de distribución específicos para juveniles y adultos haciendo uso de Conditional Inference Random Forest y utilizando datos provenientes de las evaluaciones hidroacústicas llevadas a cabo por el Instituto del mar del Perú entre el 2010 y el 2020."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar las consecuencias de la pérdida de hábitat en la costa norte para la pesca de menor escala.",
+      "quote": "Debido a que existe una mayor cantidad de puestos de trabajo asociados a la flota de menor escala, parece ser importante la evaluación de las consecuencias socioeconómicas que la reducción del hábitat en la costa norte podría tener sobre esta flota, que frecuenta la zona entre los 6°S y 9°S."
+    },
+    {
+      "text": "Evaluar si la zona entre la bahía de Pisco y Ático puede servir como refugio climático para la anchoveta.",
+      "quote": "Sin embargo, la viabilidad de esta área necesitaría de evaluaciones adicionales, debido a que históricamente la anchoveta ha estado ausente en esta zona durante el último periodo cálido del mar peruano (1973-1983)."
+    },
+    {
+      "text": "Buscar formas de proteger a las anchovetas juveniles frente a los efectos del cambio climático.",
+      "quote": "Debido a que durante el presente observamos que más del 90% del hábitat de los juveniles es compartido con los adultos y que proyectamos efectos más drásticos sobre el hábitat de los juveniles en comparación a los adultos, resulta necesaria la búsqueda de estrategias de manejo enfocadas al amortiguamiento de los efectos negativos que el cambio climático tendrá sobre este estadio."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

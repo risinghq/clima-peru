@@ -59,9 +59,34 @@
       ],
       "place": "cuenca del río Puyango-Tumbes",
       "period": "hacia 2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones de un modelo, no mediciones del futuro. Los autores señalan que harían falta otros escenarios de emisiones para mejorar la simulación de la lluvia y reducir la incertidumbre.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con proyecciones del clima y datos de caudal cómo cambiarían el agua y los sedimentos en la cuenca Puyango-Tumbes entre 2035 y 2100.",
+    "quote": "The SWAT model estimated future flow and sediment production for two periods (2035-2065 and 2070-2100), following model calibration and validation against the reference period 1981-2015 at three hydrometric stations: Pindo, Puyango, and El Tigre, located in Ecuador and Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas para controlar las inundaciones en la cuenca Puyango-Tumbes.",
+      "quote": "These values suggest that responsible decision-makers should implement measures for flood management and avoid land use/land cover change transitions."
+    },
+    {
+      "text": "Mejorar el manejo de la tierra y las obras de agua en la cuenca Puyango-Tumbes.",
+      "quote": "The results highlight the urgent need for implementing adaptation measures, such as improved land use management and hydrological infrastructure, to enhance social resilience and mitigate the impacts of climate change in the watershed."
+    },
+    {
+      "text": "Incorporar los efectos de los cambios de uso del suelo en las decisiones sobre el agua en la cuenca Puyango-Tumbes.",
+      "quote": "As the demand for LULC modifications within the basin continues to escalate, it is imperative to systematically incorporate assessments of their impacts on the projected runoff and erosion regimes into the water resource decision-making processes."
+    },
+    {
+      "text": "Investigar otros escenarios futuros para mejorar la simulación de lluvias en Puyango-Tumbes.",
+      "quote": "Future studies are needed to use other SSPs to improve precipitation simulation for Puyango Tumbes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

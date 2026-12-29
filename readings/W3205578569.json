@@ -49,7 +49,8 @@
       ],
       "place": "Reserva Nacional de Tumbes",
       "period": "1986–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la mayor parte de la Reserva Nacional de Tumbes, las imágenes mostraron zonas con poca sequía y otras con baja humedad.",
@@ -69,9 +70,17 @@
       ],
       "place": "Reserva Nacional de Tumbes",
       "period": "1986–2019",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que la sequía haya causado la pérdida o recuperación de vegetación. Además, analiza imágenes de años seleccionados, no una medición continua de cada año.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de distintos años entre 1986 y 2019 para medir la sequía y la vegetación forestal en la Reserva Nacional de Tumbes.",
+    "quote": "La presente investigación se realizó en la reserva nacional de Tumbes(RNT), con la finalidad de observar el grado de deforestación y la sequía en esta reserva, se emplearon imágenes de diferentes años desde el año 1986 al año 2019, las imágenes fueron seleccionadas, algunas imágenes obtenidas de Landsat 7, fueron corregidas mediante la herramienta gap fill, para determinar la sequía se utilizó el NDWI (Índice de agua diferencial normalizado) y para determinar la vegetación forestal se utilizó el NDVI"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

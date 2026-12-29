@@ -67,7 +67,10 @@
       ],
       "place": "provincia de Chachapoyas",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Los sistemas con árboles en los pastos podrían evitar emisiones equivalentes a 75 480 toneladas de dióxido de carbono al año en Chachapoyas, Amazonas.",
@@ -90,7 +93,10 @@
       ],
       "place": "provincia de Chachapoyas",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Compostar residuos orgánicos sería la forma más barata de evitar cada tonelada de emisiones en Chachapoyas durante diez años.",
@@ -112,7 +118,10 @@
       ],
       "place": "provincia de Chachapoyas",
       "period": "diez años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Cambiar a luces led recuperaría la inversión en menos de un año en la provincia de Chachapoyas, Amazonas.",
@@ -134,9 +143,19 @@
       ],
       "place": "provincia de Chachapoyas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las reducciones y los costos son cálculos previos a la aplicación de las medidas. El estudio no demuestra cuánto se reducirían realmente las emisiones después de ejecutarlas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones anuales de la agricultura, la energía y los residuos sólidos en Chachapoyas, Perú, y evaluaron los costos y beneficios de medidas para reducirlas.",
+    "quote": "This study analyzes decarbonization pathways in a dualistic subnational economy by developing the first comprehensive greenhouse gas inventory for the province of Chachapoyas, Peru, and evaluating sectoral mitigation strategies through an ex-ante cost–benefit framework."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

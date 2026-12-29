@@ -45,7 +45,8 @@
       ],
       "place": "Piura y Castilla",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Piura y Castilla, el 25 % de la zona estudiada corresponde a zonas hundidas que acumulan agua con las lluvias.",
@@ -68,7 +69,8 @@
       ],
       "place": "Piura y Castilla",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 1,5 kilómetros de ribera del río Piura, poco más de una cuarta parte tiene árboles que dan sombra y ayudan a regular el calor.",
@@ -91,9 +93,34 @@
       ],
       "place": "Ribera del río Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio formula estrategias de diseño, pero no mide si reducen realmente las inundaciones. Tampoco recoge de forma directa las opiniones y necesidades de los habitantes, pues recomienda hacer entrevistas y talleres en futuras investigaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron la ribera del río Piura con visitas de campo, mapas, fotografías y documentos, y analizaron casos de espacios ribereños.",
+    "quote": "Se evaluaron los espacios verdes y los espacios públicos existentes a través de visitas de campo, los tipos de vías tanto peatonal como vehicular, el uso de suelos, la contaminación, la infraestructura azul existente en el sector."
+  },
+  "recommendations": [
+    {
+      "text": "Construir plataformas escalonadas en la ribera de Piura para controlar la erosión y reducir el impacto de inundaciones.",
+      "quote": "Por ello, se recomienda la construcción de plataformas escalonadas para controlar la erosión y mitigar las consecuencias de posibles inundaciones en la ciudad."
+    },
+    {
+      "text": "Promover que el Gobierno Regional de Piura use vegetación nativa en la ribera del río para prevenir inundaciones.",
+      "quote": "R04: Se recomienda al Gobierno Regional de Piura formular e implementar estrategias a nivel regional y nacional, para ello es esencial que lidere la reintroducción de la naturaleza a lo largo del borde ribereño del río Piura promoviendo la planificación de la infraestructura verde y el uso de vegetación nativa de la zona, a fin de evitar futuros eventos de inundaciones."
+    },
+    {
+      "text": "Realizar talleres, mapas y entrevistas con habitantes para conocer sus necesidades y propuestas para la ribera del río Piura.",
+      "quote": "Por lo que se recomienda en la investigación profundizar en el tema de un diagnóstico participativo, a través de talleres, mapas participativos y entrevistas, que permitirán identificar las percepciones, necesidades y propuestas de los habitantes, enriqueciendo así la comprensión de la realidad local y a su vez garantizar la legitimidad de las soluciones propuestas a llevar a cabo."
+    },
+    {
+      "text": "Prevenir y corregir conexiones de alcantarillado defectuosas que puedan afectar al río Piura.",
+      "quote": "En consecuencia, es importante prevenir y corregir conexiones defectuosas de alcantarillado que podrían tener un impacto negativo en el río Piura."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

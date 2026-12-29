@@ -81,7 +81,8 @@
       ],
       "place": "departamento de Loreto",
       "period": "2000–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Tras el control en Loreto, la lluvia y la evaporación se vincularon más con una forma de malaria que con otra.",
@@ -101,9 +102,30 @@
       ],
       "place": "departamento de Loreto",
       "period": "2000–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos registran principalmente a las personas con síntomas que acudieron a los servicios de salud, por lo que pueden subestimar los casos. El estudio no permite saber si el mismo patrón ocurre entre personas sin síntomas ni medir el efecto de otros factores, como el viento o crisis políticas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los casos mensuales de malaria con datos del clima obtenidos de imágenes satelitales en Loreto durante 18 años.",
+    "quote": "We conducted a retrospective panel data analysis using secondary data of monthly malaria incidence in Loreto, Peru, and meteorological data derived from satellite imagery data to analyze the climate-malaria relationship over an 18-year period."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar el control de la malaria como un gasto continuo y necesario.",
+      "quote": "Despite decreases in funding from international entities and global funds, we strongly recommend that intervention be considered an ongoing and necessary expense (65)."
+    },
+    {
+      "text": "Usar los cambios en la relación entre clima y malaria para actualizar los sistemas de alerta temprana.",
+      "quote": "Also, the time-varying effect of meteorological factors on malaria incidence should be used to inform and update EWS in the context of climate change projections."
+    },
+    {
+      "text": "Investigar si los mismos patrones de malaria y clima se observan en personas sin síntomas.",
+      "quote": "Hence the results of these findings are relevant only for clinical cases, and further studies are required to understand whether the same patterns are observed for asymptomatic cases, which contribute to the maintenance of parasite transmission (69)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

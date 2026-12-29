@@ -80,7 +80,8 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente al Perú, las olas de calor marinas fueron más frecuentes y duraderas en 35 años, pero su calentamiento medio bajó.",
@@ -102,9 +103,17 @@
       ],
       "place": "costa peruana",
       "period": "últimos 35 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": null,
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura del mar obtenidos por satélites para analizar olas de calor frente a la costa peruana y su evolución durante 35 años.",
+    "quote": "Several sea surface temperature satellite products are compared to test the sensitivity of the results."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

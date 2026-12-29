@@ -59,7 +59,8 @@
       ],
       "place": "Piura",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, la agricultura siguió creciendo pese al Niño Costero, gracias a más arándanos y nuevas áreas sembradas.",
@@ -83,9 +84,26 @@
       ],
       "place": "Lambayeque",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El diseño documental y no experimental identifica relaciones, pero no demuestra que el cambio climático haya causado cada caída o aumento. Los valores de 2019 y 2020 aparecen como proyectados en varias tablas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron datos oficiales sobre el clima y el crecimiento de la economía en el Perú durante 2015-2020.",
+    "quote": "En este estudio se ha empleado como herramienta la técnica del análisis documental de la base de datos digital existente en documentos oficiales del Banco Central de Reserva del Perú (BCRP), Instituto Nacional de Estadística e Informática (INEI), Ministerio de Economía y Finanzas (MEF) y del Servicio Nacional de Meteorología e Hidrología (SENAMHI)."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar estrategias para preparar a la pesca y la agricultura del Perú ante El Niño y La Niña.",
+      "quote": "Frente a la vulnerabilidad del País a los embates del cambio climático por su ubicación geográfica, es menester desarrollar investigaciones científicas y desarrollar estrategias para que esos sectores pesca y agricultura estén mejor preparados ante la presencia de los fenómenos del Niño y de la Niña para mitigar las pérdidas económicas"
+    },
+    {
+      "text": "Investigar en el Perú cómo se comportan los recursos del mar y cómo se adaptan los cultivos.",
+      "quote": "La información vía investigación respecto al comportamiento de los recursos hidrobiológicos y el comportamiento de la agricultura sobre mecanismos de adaptación en los cultivos, también pueden contribuirá a enfrentar en mejores condiciones los efectos del cambio climático en el País."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

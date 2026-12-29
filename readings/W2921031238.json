@@ -41,9 +41,17 @@
       ],
       "place": "Villa Rica",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Al medir un solo árbol, el resultado no permite afirmar que ocurra igual en todos los pinos de Villa Rica. No demuestra que la temperatura o la humedad sean la causa del cambio del tronco.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron cada hora el tronco de un pino y las condiciones del aire y del suelo en Villa Rica durante 2015.",
+    "quote": "Each hour change of stem was measured by band dendrometer even climatic values like air temperature, air humidity, soil temperature and soil water availability were measured every hour too."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

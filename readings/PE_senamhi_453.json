@@ -43,7 +43,8 @@
       ],
       "place": "región Cusco",
       "period": "1964–2009",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En gran parte de los cultivos de Cusco, las lluvias no alcanzan al inicio y hace falta riego complementario.",
@@ -62,7 +63,10 @@
       ],
       "place": "región Cusco",
       "period": "1964–2009",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Huacrahuacho, dos tercios de las tierras no son aptas para cebada por el frío, la lluvia insuficiente y las pendientes.",
@@ -83,9 +87,22 @@
       ],
       "place": "microcuenca de Huacrahuacho",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe condiciones agroclimáticas y aptitud de tierras, pero no demuestra que el cambio climático haya causado esos resultados. Tampoco prueba que una medida de adaptación aumente los rendimientos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros diarios de clima de estaciones de Cusco correspondientes al período de 1964 a 2009.",
+    "quote": "Para la caracterización se ha utilizado las series históricas diarias de la red estaciones meteorológicas del SENAMHI ubicadas en la región Cusco, de los parámetros climáticos: humedad relativa, horas de sol, precipitación, temperatura mínima, temperatura máxima y velocidad de viento."
+  },
+  "recommendations": [
+    {
+      "text": "Usar riego complementario al inicio del crecimiento de los cultivos en Cusco.",
+      "quote": "Asimismo se ha encontrado que para gran parte de los cultivos, la precipitación no cubre sus requerimientos hídricos durante la fase inicial de establecimiento y crecimiento de los cultivos, siendo necesario recurrir al riego complementario."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

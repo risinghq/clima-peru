@@ -44,7 +44,8 @@
       ],
       "place": "río Motupe",
       "period": "avenida de 25 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una simulación del río Motupe, los sedimentos arrastrados por el agua redujeron en 14 % el caudal desviado por la obra.",
@@ -67,9 +68,26 @@
       ],
       "place": "río Motupe",
       "period": "avenida de 25 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras corresponden a simulaciones de una alternativa de obra y a una avenida con período de retorno de 25 años. No permiten asegurar el desempeño de la estructura en otros eventos ni después de construirla.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos el flujo del río Motupe y compararon el movimiento de sedimentos, usando datos de lluvia y marcas de agua.",
+    "quote": "Se desarrolla un análisis hidrológico en HEC HMS calibrado por marcas de agua en una cooperación mutua con el modelo hidráulico Iber; una vez obtenido el modelo hidráulico calibrado se planifica una estructura de captación que deriva parte del caudal de avenida."
+  },
+  "recommendations": [
+    {
+      "text": "Usar simulaciones de sedimentos suspendidos en el agua para calcular el tamaño de obras de desvío.",
+      "quote": "Estos resultados recomiendan utilizar escenarios de transporte de sedimentos en suspensión para el dimensionamiento de obras de derivación, mientras que el escenario de transporte total para identificar zonas susceptibles a la sedimentación."
+    },
+    {
+      "text": "Usar simulaciones del transporte total de sedimentos para identificar zonas donde podrían acumularse.",
+      "quote": "Estos resultados recomiendan utilizar escenarios de transporte de sedimentos en suspensión para el dimensionamiento de obras de derivación, mientras que el escenario de transporte total para identificar zonas susceptibles a la sedimentación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

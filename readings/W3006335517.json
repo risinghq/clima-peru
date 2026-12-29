@@ -39,7 +39,8 @@
       ],
       "place": null,
       "period": "2004–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En 2018, Lima y Callao concentraban el 92 % de las conexiones domiciliarias de gas natural del Perú.",
@@ -64,7 +65,8 @@
       ],
       "place": "Lima y Callao",
       "period": "hasta 2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el transporte terrestre peruano, el gas natural generó el 3,82 % de las emisiones acumuladas entre 2005 y 2012.",
@@ -85,9 +87,32 @@
       ],
       "place": "transporte terrestre del Perú",
       "period": "2005–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no demuestra que usar más gas natural reduzca por sí solo las emisiones en todos los sectores. Las cifras de 2014, 2016 y 2017 son estimaciones propias del autor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon estadísticas de producción y consumo de gas natural en los sectores económicos del Perú durante los últimos 15 años.",
+    "quote": "Luego se presenta un análisis detallado basado en las estadísticas energéticas del Perú de la producción de gas natural como energía primaria y secundaria, así como su utilización en los diferentes sectores de consumo final."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar las centrales hidroeléctricas, solares y eólicas al ampliar la generación eléctrica en el Perú.",
+      "quote": "por lo tanto, la expansión futura de la potencia instalada de generación eléctrica debería mante-ner el siguiente orden de prelación: 1) hidráulica, 2) solar y eólica y 3) térmicas."
+    },
+    {
+      "text": "Promover en la industria peruana sistemas que combinen gas natural y energías renovables para generar electricidad.",
+      "quote": "Asimismo, se debería promocionar y fomentar mucho más a nivel industrial, los sistemas eléctricos de potencia “híbridos”14 con base en el gas natural y las energías renovables para la autogeneración eléctrica (generación distribuida en sistemas aislados)."
+    },
+    {
+      "text": "Investigar formas de ampliar el suministro de gas natural combinado con energías renovables en el Perú.",
+      "quote": "Futuras inves-tigaciones podrían examinar y proponer nuevos modelos de negocios que permitan acelerar la expansión y cobertura del suministro del gas natural tanto al sector industrial como a los sectores transporte, residencial y comercial, en combinación con las energías renovables (biogás), proporcionando así mayores evidencias de la complementariedad del gas natural con las energías renovables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

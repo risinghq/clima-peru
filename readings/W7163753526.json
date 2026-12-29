@@ -92,9 +92,17 @@
       ],
       "place": "provincias de Jaén y San Ignacio",
       "period": "2050–2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio estima áreas aptas, pero no permite saber cuánto producirán realmente los cultivos. Sus resultados dependen de los escenarios climáticos y de los factores incluidos en el modelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la distribución actual y futura de plátano y papaya en Jaén y San Ignacio, usando registros de presencia y datos de clima, suelo y terreno para 2050 y 2070.",
+    "quote": "This study modeled the current and future potential distribution (2050 and 2070) of both crops in the provinces of Jaén and San Ignacio under the SSP1-2.6, SSP2-4.5, and SSP5-8.5 scenarios, using 262 occurrence records for plantain and 125 for papaya, together with bioclimatic, edaphic, and topographic predictors standardized to a spatial resolution of 1 km."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

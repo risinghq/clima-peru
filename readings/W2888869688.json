@@ -50,7 +50,8 @@
       ],
       "place": "costa de la provincia de Pacasmayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pacasmayo, la vulnerabilidad alta llega a casi un tercio del litoral al considerar solo las condiciones físicas.",
@@ -73,9 +74,17 @@
       ],
       "place": "costa de la provincia de Pacasmayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza solo la costa de la provincia de Pacasmayo, por lo que sus resultados no representan a todo el litoral peruano. No permite estimar cuándo ocurrirá la erosión ni cuánto terreno se perderá.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la costa de Pacasmayo con datos de campo e imágenes a distancia, combinando condiciones físicas y ocupación humana para evaluar su vulnerabilidad a la erosión.",
+    "quote": "El IVC se utilizó para analizar la costa de la provincia de Pacasmayo (región La Libertad, Perú), con datos obtenidos por levantamientos de campo y teledetección, incorporados a un Sistema de Información Geográfica -SIG."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

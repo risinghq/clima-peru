@@ -74,7 +74,8 @@
       ],
       "place": "bosques secos del norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los algarrobos tierra adentro del norte del Perú responden más a los cambios del clima y a El Niño que los cercanos a la costa.",
@@ -93,9 +94,17 @@
       ],
       "place": "bosques secos del norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo compara solo tres poblaciones y no permite atribuir cada cambio de crecimiento únicamente a El Niño. Tampoco permite generalizar los resultados a todos los bosques secos del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los anillos de algarrobos de tres poblaciones del norte del Perú con las temperaturas, las lluvias y los eventos de El Niño.",
+    "quote": "Tree-ring data were correlated with the monthly temperature and precipitation from each location and with the 3.4 and 1 + 2 ENSO indices."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

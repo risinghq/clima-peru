@@ -76,7 +76,8 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2000–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Vilcanota-Urubamba, los glaciares pequeños de baja altura retrocederían más rápido que los pequeños de mayor altura.",
@@ -95,9 +96,22 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2020–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones mantienen fija la radiación futura y el modelo no reproduce bien el oscurecimiento estacional de la nieve. Además, el modelo sobrestimó la pérdida observada de hielo entre 2000 y 2018 en la cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los cambios de los glaciares de la cuenca Vilcanota-Urubamba y compararon sus cálculos con mediciones de cambios de masa.",
+    "quote": "The model is evaluated against available glaciological and geodetic mass balance observations to assess the potential for using the modelling workflow to simulate tropical glacier evolution over decadal timescales."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar un método para identificar las fuentes de error y la sensibilidad del modelo de evolución glaciar.",
+      "quote": "Implementing a framework akin to Aguayo et al. (2024) using JULES–OGGM should be a priority for developing this understanding."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

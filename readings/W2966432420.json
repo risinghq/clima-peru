@@ -72,7 +72,10 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En muestras de suelo calizo superficial de Áncash, el carbono se descompuso más rápido en el laboratorio que en las de la zona más lluviosa.",
@@ -93,9 +96,24 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se compararon solo dos zonas y dos tipos de roca, por lo que los resultados no representan todos los pastizales andinos. Las diferencias entre zonas no permiten afirmar por sí solas qué ocurrirá si cambia la lluvia en un mismo lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de suelos calizos y de roca ígnea de pastizales de Cajamarca y Áncash, y las mantuvieron 76 días en laboratorio.",
+    "quote": "We used a dry-sieving method to quantify aggregate-size distribution and applied a 76 d soil incubation with intact and crushed aggregates to investigate SOC stability's dependence on aggregation."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el carbono del suelo en los Andes con más tipos de roca y niveles de lluvia.",
+      "quote": "Further studies are required for more lithology types and more precipitation levels."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

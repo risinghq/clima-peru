@@ -39,9 +39,28 @@
       ],
       "place": "sector de residuos del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El documento no cuantifica cuánto aumentarían las emisiones en todo el país ni prueba que la capacitación, por sí sola, reduzca las emisiones. Sus resultados se concentran en el sistema de medición y en la línea de referencia del sector de residuos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 156 personas y visitaron instalaciones para conocer el uso del sistema de seguimiento de residuos en el Perú.",
+    "quote": "Via interviews with 156 stakeholders and site visits it was determined that the main reason for this situation was a lack of training of key staff."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar la reducción de emisiones en la planificación del reemplazo de botaderos por rellenos sanitarios en el Perú.",
+      "quote": "In order to avoid this situation, mitigation considerations need to be mainstreamed into the planning process."
+    },
+    {
+      "text": "Capacitar a largo plazo al personal que usa los sistemas de seguimiento de emisiones, incluso con módulos en línea.",
+      "quote": "Therefore, a long-term approach to training, including online modules, is needed to sustain the capacities of the staff."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -47,7 +47,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, las pérdidas esperadas en créditos empresariales serían de entre 0,4 % y 0,6 % hasta 2030 en escenarios de transición climática.",
@@ -67,9 +68,26 @@
       ],
       "place": null,
       "period": "2025–2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las pérdidas estimadas corresponden al segmento empresarial y dependen de escenarios de corto plazo. El resultado agregado no muestra cuánto perdería cada sector o grupo de prestatarios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Clasificaron los créditos administrativos de bancos peruanos según la vulnerabilidad de los sectores a cambios asociados con la transición climática.",
+    "quote": "First, we apply the Climate Policy Relevant Sectors (CPRS) classification to administrative credit data, mapping exposures to sectors whose business models, technologies, or input–output linkages make them potentially vulnerable to transition-related shocks."
+  },
+  "recommendations": [
+    {
+      "text": "Prestar mayor atención a los riesgos de la transición climática en la supervisión de los bancos peruanos.",
+      "quote": "These findings suggest that, although system-wide losses appear contained, transition-related vulnerabilities are unevenly distributed across sectors and borrower groups, warranting closer supervisory attention and the development of scenario-based stress-testing tools."
+    },
+    {
+      "text": "Desarrollar herramientas que permitan evaluar la resistencia de los bancos peruanos ante distintos escenarios.",
+      "quote": "These findings suggest that, although system-wide losses appear contained, transition-related vulnerabilities are unevenly distributed across sectors and borrower groups, warranting closer supervisory attention and the development of scenario-based stress-testing tools."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

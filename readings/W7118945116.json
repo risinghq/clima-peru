@@ -145,7 +145,8 @@
       ],
       "place": "cuenca de Kosñipata",
       "period": "2017–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el bosque nublado de Kosñipata, cinco años con menos agua dejaron a las hojas con menos nutrientes.",
@@ -165,9 +166,30 @@
       ],
       "place": "cuenca de Kosñipata",
       "period": "2017–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El experimento tuvo una sola parcela tratada, por lo que sus resultados no permiten representar todos los bosques nublados del Perú. Solo evaluó la falta de agua en el suelo durante cinco años, no la reducción de neblina, el aumento de temperatura ni sus efectos combinados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la caída de frutos y los nutrientes de las hojas en dos parcelas del bosque de Kosñipata, una con menos agua durante cinco años.",
+    "quote": "We implemented a 5-year throughfall exclusion (TFE) experiment in a Peruvian TMCF, reducing soil moisture by 69.1% across a 0.09 ha plot."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo actúan juntas la sequía del suelo y la falta de humedad en el aire en los bosques nublados.",
+      "quote": "Future work should prioritise factorial drought experiments and trait‐based modelling to identify interactive effects of soil and atmospheric drought in TMCFs, and to predict species and functional groups most at risk."
+    },
+    {
+      "text": "Combinar experimentos de sequía con cambios de temperatura y fuego en los bosques nublados.",
+      "quote": "Additionally, drought experiments should be combined with other risk factors, such as changes in temperature and fire, to better predict how environmental change will impact TMCFs."
+    },
+    {
+      "text": "Investigar cómo circulan el carbono y los nutrientes en las plantas que crecen sobre otras plantas en los bosques nublados.",
+      "quote": "Further work is required to disentangle the C and nutrient dynamics of epiphytes in the TFE experiment, and TCMFs more widely."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

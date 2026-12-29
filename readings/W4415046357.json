@@ -49,7 +49,8 @@
       ],
       "place": "predios agrícolas de Puno",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2070, el ingreso agrícola neto por hectárea en Puno podría caer 15,6 % en un escenario severo y 8,5 % en uno moderado.",
@@ -74,7 +75,8 @@
       ],
       "place": "departamento de Puno",
       "period": "hacia 2070",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2070, en Puno podría aumentar la elección de quinua, alfalfa, café y cañihua, sobre todo de cañihua y alfalfa.",
@@ -96,9 +98,26 @@
       ],
       "place": "departamento de Puno",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis usa una encuesta de 2022 y supone que cada unidad elige un solo cultivo principal. Las proyecciones dependen de los escenarios climáticos y no aseguran qué hará cada agricultor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la elección de cultivos en 3 359 predios de Puno con datos de una encuesta agropecuaria de 2022.",
+    "quote": "El presente artículo está basado en el análisis de la elección de cultivos al cambio climático, aplicada en los predios agrícolas de Puno, usando información de la Encuesta Nacional Agropecuaria (ENA) 2022 de una muestra de 3 359 unidades agropecuarias, se estimaron a través del modelo de logit multinomial la elección de cultivos de los agricultores."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar políticas con los agricultores para anticipar cambios de cultivos según las zonas agrícolas de Puno.",
+      "quote": "Por lo tanto, los distintos niveles de gobierno local, regional y nacional, en coordina-ción con los agricultores deben diseñar estrategias de políticas que permitan anticipar la necesidad de cambiar los cultivos según zonas agroecológicas, en lugar de conservar los cultivos antiguos más sen-sibles al cambio climático."
+    },
+    {
+      "text": "Invertir en variedades de cultivos resistentes a la sequía y de corta maduración, y apoyar a quienes las adopten.",
+      "quote": "Por lo tanto, el gobierno debe inver-tir más en la investigación y el desarrollo de nuevas variedades que sean más tolerantes a la sequía y de corta maduración, acompañado por los servicios de extensión en la adopción de las nuevas variedades de cultivos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -51,7 +51,8 @@
       ],
       "place": "mar frente a la costa peruana",
       "period": "1950–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño, los vientos frente a la costa peruana fueron más intensos, especialmente frente a Pisco.",
@@ -72,7 +73,8 @@
       ],
       "place": "mar frente a Pisco",
       "period": "1950–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a Pisco y Marcona, los vientos junto a la costa alcanzaron su mayor intensidad durante el invierno.",
@@ -92,9 +94,17 @@
       ],
       "place": "mar frente a Pisco y Marcona",
       "period": "1950–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos de siete décadas no bastan para describir en detalle cómo cambian los vientos con las oscilaciones del Pacífico que duran varias décadas. El estudio identifica relaciones entre el viento y la temperatura del mar, pero estas no prueban por sí solas una causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de viento y temperatura de la superficie del mar frente a la costa peruana entre 1950 y 2019.",
+    "quote": "The ERA5 surface level wind field and sea surface temperature (SST) products for the period of 1950–2019 are used."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

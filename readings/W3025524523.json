@@ -46,9 +46,22 @@
       ],
       "place": "Perú y Ecuador",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La asociación no demuestra que la lluvia o la humedad hayan causado las diferencias genéticas. Se necesitan experimentos para comprobar cómo responden las plantas a esas condiciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los genes de 140 muestras de tomate silvestre de Perú y Ecuador con datos del clima y de sus lugares de origen.",
+    "quote": "Here we use redundancy analysis (RDA) and other multivariate statistical methods (structural equation modelling [SEM] and generalized dissimilarity modelling [GDM]) to quantify the relationship of genomic variation (6,830 single nucleotide polymorphisms [SNPs]) with climate and geography, among 140 wild accessions."
+  },
+  "recommendations": [
+    {
+      "text": "Hacer experimentos con tomates silvestres para conocer cómo influyen la radiación solar y el suelo en su adaptación al clima.",
+      "quote": "Further common garden manipulation experiments would be helpful to understand the exact role these forces have in shaping local climatic adaptation in S. pimpinellifolium."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -71,7 +71,8 @@
       ],
       "place": "Santuario arqueológico de Pachacamac",
       "period": "siglos II–XVI",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pachacamac, el relieve del terreno influye sobre todo en cuánto viento y radiación solar reciben las ruinas.",
@@ -90,9 +91,17 @@
       ],
       "place": "Santuario arqueológico de Pachacamac",
       "period": "siglos II–XVI",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica la exposición potencial, pero no mide daños concretos en las ruinas. Tampoco permite afirmar cómo cambiará esa exposición en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron un modelo digital de la superficie, obtenido de fotografías, para calcular la exposición a la lluvia, el viento y el sol en Pachacamac.",
+    "quote": "We use a 30 cm resolution Digital Surface Model obtained from orthophotogrammetric data and perform a morphometric analysis using geomorphological, hydrological, and climatic quantitative parameters."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

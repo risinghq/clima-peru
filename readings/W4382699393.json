@@ -85,7 +85,10 @@
       ],
       "place": "microcuenca Colpanemayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En las zonas altas de Colpanemayo sin agricultura, el suelo conserva entre 5 y 6,8 kilogramos de carbono por metro cuadrado.",
@@ -107,9 +110,28 @@
       ],
       "place": "microcuenca Colpanemayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados describen una sola microcuenca y no permiten generalizar a todo Puno. Además, las asociaciones encontradas no prueban que la agricultura haya causado la pérdida de carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 53 muestras de suelo de la microcuenca de Colpanemayo y relacionaron el carbono con datos del clima, la altitud y el uso de la tierra.",
+    "quote": "The methodology consisted of obtaining 53 soil samples from depths of 0 to 105 cm, which were analyzed to obtain SOC (Kg/m2) and organic matter (OM) (%)."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar las zonas sin agricultura de Colpanemayo para mantener el carbono del suelo.",
+      "quote": "Highlights are the importance of preserving these areas to maintain SOC levels and promote carbon sequestration."
+    },
+    {
+      "text": "Proteger el carbono de las capas superficiales del suelo y reducir su pérdida en las capas profundas de Colpanemayo.",
+      "quote": "It highlights the need to focus on preserving and enhancing SOC reserves in the surface layers, where they are more abundant, and adopting practices that minimize SOC depletion in deeper soil horizons."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

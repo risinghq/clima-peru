@@ -44,9 +44,19 @@
       ],
       "place": "Humedal de Santa Rosa",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio cuantifica la reserva de carbono en un momento determinado, pero no permite saber cuánto tiempo permanecerá almacenada. Tampoco demuestra que el humedal reduzca por sí solo las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recolectaron plantas y suelo de 36 parcelas a dos profundidades en el Humedal de Santa Rosa, Lima, y calcularon cuánto carbono guardaban las comunidades vegetales.",
+    "quote": "Para ello, se hicieron 36 parcelas de 0.25 m2, donde se recolectó la biomasa vegetal aérea y suelo en dos profundidades (0-10 cm; 10-20 cm); posteriormente se cuantificó el porcentaje de carbono en las muestras y se escaló en función del área de cada formación vegetal."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

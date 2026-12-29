@@ -45,7 +45,8 @@
       ],
       "place": "Pisos altitudinales Suni y Puna, Puno",
       "period": "2009–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la zona Suni de Puno, las semanas más frías y secas se asociaron con más infecciones respiratorias en niños pequeños.",
@@ -68,9 +69,30 @@
       ],
       "place": "Piso altitudinal Suni, Puno",
       "period": "2009–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio es observacional y usa semanas y pisos altitudinales, por lo que no prueba que el clima cause directamente las enfermedades en cada niño. No encontró una relación significativa entre el clima y la muerte por neumonía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cada semana datos de enfermedades y del clima en las zonas Suni y Puna de Puno, entre 2009 y 2012.",
+    "quote": "Se emplearon los datos de morbilidad de la Dirección General de Epidemiología (DGE), y meteorológicos del Servicio Nacional de Meteorología e Hidrología (SENAMHI)."
+  },
+  "recommendations": [
+    {
+      "text": "Emitir alertas meteorológicas en Puno para prevenir infecciones respiratorias y muertes por neumonía.",
+      "quote": "Implementar medidas preventivas destinadas a evitar o disminuir los episodios de IRAs y muerte por neumonía, causados por las variaciones climatológicas, mediante la emisión de alertas meteorológicas, la provisión de implementos que ayuden a modificar la exposición a los periodos de friaje y sequía en poblaciones vulnerables, así como la educación a los padres de familia y la capacitación al personal de salud en temas de atención sanitaria eficaz para evitar la letalidad por estas enfermedades en la región."
+    },
+    {
+      "text": "Proveer a las poblaciones vulnerables de Puno implementos que ayuden a reducir su exposición al friaje y la sequía.",
+      "quote": "Implementar medidas preventivas destinadas a evitar o disminuir los episodios de IRAs y muerte por neumonía, causados por las variaciones climatológicas, mediante la emisión de alertas meteorológicas, la provisión de implementos que ayuden a modificar la exposición a los periodos de friaje y sequía en poblaciones vulnerables, así como la educación a los padres de familia y la capacitación al personal de salud en temas de atención sanitaria eficaz para evitar la letalidad por estas enfermedades en la región."
+    },
+    {
+      "text": "Educar a los padres y capacitar al personal de salud de Puno para evitar muertes por estas enfermedades.",
+      "quote": "Implementar medidas preventivas destinadas a evitar o disminuir los episodios de IRAs y muerte por neumonía, causados por las variaciones climatológicas, mediante la emisión de alertas meteorológicas, la provisión de implementos que ayuden a modificar la exposición a los periodos de friaje y sequía en poblaciones vulnerables, así como la educación a los padres de familia y la capacitación al personal de salud en temas de atención sanitaria eficaz para evitar la letalidad por estas enfermedades en la región."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

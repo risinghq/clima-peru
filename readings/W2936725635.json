@@ -69,9 +69,24 @@
       ],
       "place": "provincia de Rodríguez de Mendoza",
       "period": "1987–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio identifica asociaciones espaciales y factores probables, pero no demuestra que cada carretera haya causado una pérdida concreta. Además, el propio estudio advierte confusiones entre bosques y cultivos de café bajo sombra, y que algunas imágenes de verificación no coincidieron exactamente con la fecha analizada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite para identificar cambios en los bosques y usos del suelo de Rodríguez de Mendoza entre 1987 y 2016.",
+    "quote": "Este trabajo evaluó los Cambios de Cobertura y Uso del Suelo (CCUS) en la provincia de Rodríguez de Mendoza, mediante los métodos de clasificación supervisada de máxima probabilidad e interpretación visual interdependiente de imágenes del satélite Landsat, entre los períodos 1987–2001 y 2001–2016."
+  },
+  "recommendations": [
+    {
+      "text": "Prestar más atención a las zonas vulnerables con mayor concentración de pérdida de bosque en Rodríguez de Mendoza.",
+      "quote": "Lo que sugiere que se debe prestar un mayor interés en estas áreas vulnerables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

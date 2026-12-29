@@ -96,9 +96,24 @@
       ],
       "place": "cuenca del río Santa",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las proyecciones dependen de escenarios climáticos y de posibles cambios en la demanda de agua. El estudio señala una incertidumbre amplia en los cambios proyectados del caudal en época seca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el balance de agua en la cuenca del río Santa hasta 2050, combinando posibles cambios climáticos y sociales y económicos.",
+    "quote": "We developed a conceptual integrated water balance model that combines hydro-climatic and socio-economic scenarios, in order to analyze variability of water resources and water availability in the Santa River basin until 2050."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el uso eficiente del agua, la infraestructura y la capacidad de almacenamiento en la cuenca del río Santa.",
+      "quote": "The increase of wet season and the decrease of dry season discharge call for different adaptation measures including improvements in water use efficiency, infrastructure and storage capacities."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

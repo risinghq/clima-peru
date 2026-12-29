@@ -44,7 +44,8 @@
       ],
       "place": "cuencas de los ríos Mantaro y Urubamba",
       "period": "1998, 2007 y 2009",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si el calentamiento global continúa, podrían aumentar los episodios de calor extremo en los glaciares de los Andes peruanos.",
@@ -62,9 +63,17 @@
       ],
       "place": "Andes del centro y sur del Perú",
       "period": "próximas décadas",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite calcular cuánto retrocederá cada glaciar en el futuro. Sus autores advierten que los modelos climáticos todavía no simulan con suficiente precisión varios procesos del Pacífico.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos del tiempo e imágenes de satélite sobre episodios cálidos en los Andes del centro y sur del Perú.",
+    "quote": "De esta manera, información proveniente de observaciones locales se conjugarán con aquellas proporcionadas por los Reanalisis (Kalnay et al., 1996) y posteriormente con imágenes de Satélites, para obtener nuestras conclusiones."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

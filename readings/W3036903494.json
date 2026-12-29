@@ -54,9 +54,19 @@
       ],
       "place": "Imata",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La comparación se hizo en módulos experimentales; el texto no indica cuánto duraron las mediciones ni permite asegurar el mismo resultado en otras viviendas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas dentro de dos viviendas experimentales en Imata, Arequipa, una con invernadero adosado y otra sin él, y usaron un programa para simular su comportamiento térmico.",
+    "quote": "For the simulation work and the validation of the energetic behavior, both modules were equipped for the acquisition of the temperatures in the interior, and for the simulation, the EnergyPlus software was used."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

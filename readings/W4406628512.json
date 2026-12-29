@@ -62,7 +62,8 @@
       ],
       "place": "volcán Pichu Pichu",
       "period": "2018–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pichu Pichu, el fuego no eliminó la repelencia natural del suelo al agua, que puede aumentar la escorrentía y la erosión.",
@@ -82,9 +83,30 @@
       ],
       "place": "volcán Pichu Pichu",
       "period": "2018–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio se hizo en un solo incendio y en suelos de una zona del volcán Pichu Pichu, por lo que no permite afirmar que los mismos cambios ocurran en todos los Andes. Tampoco permite saber cuánto tardará la recuperación a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de suelo quemado y no quemado bajo dos plantas en Pichu Pichu, tres y cuatro años después del incendio.",
+    "quote": "At each sampling, 40 soil samples were collected from the first 5 cm depth of mineral soils, 20 from burned areas and 20 from unburned areas."
+  },
+  "recommendations": [
+    {
+      "text": "Intensificar la prevención de incendios y priorizar la protección del suelo después del fuego en los Andes peruanos.",
+      "quote": "The results highlight the importance of intensifying wildfire prevention efforts and prioritizing post-fire soil protection measures by wildlife conservation agencies to safeguard these fragile and valuable ecosystems."
+    },
+    {
+      "text": "Elegir con cuidado el material para cubrir el suelo quemado y evitar introducir semillas externas.",
+      "quote": "One of the most effective strategies for controlling soil erosion in fire-affected areas is mulching (Girona-García et al., 2021); however, it is essential to carefully select the mulching material to avoid introducing external seeds that could disrupt the ecological restoration process."
+    },
+    {
+      "text": "Investigar los efectos del fuego a mediano y largo plazo en los ecosistemas áridos y su recuperación.",
+      "quote": "However, further research in these arid ecosystems is essential to better understand the mid- and long-term effects of fire in arid ecosystems, to better assess their recovery over time."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "nevados Oq'obamba y Moyoq",
       "period": "2000–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Cuatro glaciares de los nevados Oq'obamba y Moyoq, en la cordillera de Vilcabamba, perdieron casi toda su superficie de hielo.",
@@ -65,9 +66,23 @@
       ],
       "place": "cordillera de Vilcabamba",
       "period": "hasta 2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite descartar aportes de agua bajo la superficie, porque señala que requieren más investigación. La correlación analizada tampoco permite afirmar que el retroceso glaciar sea la causa de los cambios en el caudal.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Investigar si los fragmentos de hielo de Oq'obamba aportan agua por debajo del suelo.",
+      "quote": "Podrían estar aportando mediante flujos subsuperficiales, lo cual requiere mayores investigaciones."
+    },
+    {
+      "text": "Iniciar políticas de adaptación al cambio climático en la cordillera de Vilcabamba, Cusco.",
+      "quote": "Como medida de solución a este fenómeno se propone iniciar políticas de adecuación al inevitable cambio climático y hacer conocer a la comunidad internacional sobre el retroceso acelerado de los glaciares en la cordillera de Vilcabamba en la región cusco-Perú."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

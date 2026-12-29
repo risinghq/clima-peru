@@ -68,7 +68,8 @@
       ],
       "place": "valle Los Pescadores",
       "period": "periodo de retorno de 200 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Un dique y un puente podrían proteger los cultivos y mantener abierta la Panamericana Sur en el valle Los Pescadores.",
@@ -91,9 +92,28 @@
       ],
       "place": "valle Los Pescadores",
       "period": "periodo de retorno de 200 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El valle no tiene estaciones que midan directamente sus caudales máximos, por lo que estos se estimaron a partir de lluvias y simulaciones. La propuesta fue evaluada para un caudal de 241,70 metros cúbicos por segundo y no permite asegurar qué ocurrirá con crecidas mayores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon una crecida de barro en el valle Los Pescadores con datos del terreno, el suelo y las lluvias, y compararon el resultado con y sin las obras propuestas.",
+    "quote": "Subsequently, the mudflow was simulated again with the proposed hydraulic structures, obtaining a satisfactory solution."
+  },
+  "recommendations": [
+    {
+      "text": "Canalizar el río con un dique y construir un puente sobre la Panamericana Sur en el valle Los Pescadores.",
+      "quote": "After calibrating the simulation, a solution proposal is presented, in which it is proposed to channel the river that crosses this valley with an embankment dam and the construction of a bridge over the main road."
+    },
+    {
+      "text": "Instalar estaciones para medir el caudal en puntos estratégicos del río del valle Los Pescadores.",
+      "quote": "It is recommended to install flow capacity stations in strategic points of the river since there is a lack of those."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

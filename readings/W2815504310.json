@@ -74,7 +74,10 @@
       ],
       "place": "pastizales altos de Cajamarca",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En los pastizales altos de Cajamarca, el tipo de roca se relaciona con el carbono guardado en el suelo, incluso con igual profundidad y humedad.",
@@ -94,9 +97,32 @@
       ],
       "place": "pastizales altos de Cajamarca",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio se realizó en una sola zona de Cajamarca y en un momento de muestreo, por lo que no permite generalizar a todos los Andes ni demostrar por sí solo que el pastoreo cause la pérdida de carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Tomaron muestras de suelo en 69 parcelas de pastizales altos de Cajamarca hasta llegar a la roca o al material original y calcularon el carbono almacenado.",
+    "quote": "We sampled 69 plots up to the parent material to measure soil properties and to calculate SOC stocks, in relation to lithology, land use, grazing intensity, slope angle, slope position and altitude."
+  },
+  "recommendations": [
+    {
+      "text": "Tomar muestras de todo el suelo hasta la roca o el material original al calcular el carbono almacenado.",
+      "quote": "Therefore, when studying SOC stocks, we recommend sampling the entire soil profile up to the C or R horizon, instead of sampling with a limited constant depth."
+    },
+    {
+      "text": "Restringir el pastoreo intensivo en los pastizales altos de Cajamarca para reducir el riesgo de pérdida de carbono y suelo.",
+      "quote": "In addition, intensive grazing activities may be restricted, because these activities may increase risks of SOC loss and erosion induced topsoil material removal."
+    },
+    {
+      "text": "Investigar cómo los minerales del suelo influyen en la captura de carbono y la conservación de materia orgánica en Cajamarca.",
+      "quote": "As lithology is closely related to mineralogy linked OM stabilizations, further research on mineralogy related mechanisms of SOC sequestration and SOM stabilization may be useful to give applicable information for the management of this region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

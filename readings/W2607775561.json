@@ -96,7 +96,8 @@
       ],
       "place": "cordilleras Blanca y Vilcanota",
       "period": "1980–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones bajan mucho, los glaciares de Áncash y Cusco podrían perder al menos la mitad de su área hacia fines de siglo.",
@@ -116,7 +117,8 @@
       ],
       "place": "cordilleras Blanca y Vilcanota",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, solo quedarían hielos en las cumbres más altas de Áncash y Cusco hacia fines de siglo.",
@@ -139,9 +141,22 @@
       ],
       "place": "cordilleras Blanca y Vilcanota",
       "period": "2071–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones describen el área glaciar de cada cordillera, no el futuro de cada glaciar. Suponen que la relación entre el nivel de congelamiento y la extensión glaciar se mantendrá y no incorporan todos los cambios posibles en lluvias y dinámica del hielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos del clima, estaciones y radares en las cordilleras Blanca y Vilcanota, y calcularon cambios futuros con modelos.",
+    "quote": "Here we assessed the FLHs and their spatiotemporal variability, as well as the related snow/rain transition in the two largest glacier‐covered regions in Peru by combining data from two climate reanalysis products, Tropical Rainfall Measuring Mission (TRMM) Precipitation Radar Bright Band data, Micro Rain Radar data, and meteorological ground station measurements."
+  },
+  "recommendations": [
+    {
+      "text": "Usar las estimaciones de la altura de congelamiento para calcular con mayor precisión el retroceso futuro de los glaciares y sus incertidumbres.",
+      "quote": "In upcoming research our estimates of present-day and future FLHs could be implemented in energy and mass balance models in order to estimate more accurately the future retreat of these glaciers, the timing, and the corresponding uncertainties."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

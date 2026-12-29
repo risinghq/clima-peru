@@ -51,7 +51,8 @@
       ],
       "place": "lago Titicaca",
       "period": "1934–1944",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el lago Titicaca, los cambios del nivel del agua estuvieron asociados con cambios en el océano Pacífico.",
@@ -72,9 +73,22 @@
       ],
       "place": "Altiplano peruano",
       "period": "1914–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación con los cambios del Pacífico es una asociación, no demuestra que estos sean la única causa de las sequías. Los autores señalan que también influyen otras condiciones atmosféricas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos del nivel del lago Titicaca y de las variaciones del océano Pacífico entre 1914 y 2015.",
+    "quote": "The study utilizes water level data for Lake Titicaca and IPO data from 1914 to 2015."
+  },
+  "recommendations": [
+    {
+      "text": "Estudiar juntas las variaciones del océano Pacífico y de El Niño y La Niña para entender sus efectos en el clima.",
+      "quote": "Therefore, the IPO and ENSO should be studied and analyzed together in order to fully understand their impacts on climate variability and weather patterns."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -58,7 +58,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Cordillera Blanca, la cantidad máxima de agua que podría salir de un lago en un desborde varía mucho según cómo se calcule.",
@@ -79,9 +80,17 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El volumen de 706 lagos se estimó con ecuaciones, no mediante mediciones directas. Los caudales corresponden a posibles desbordes y no predicen cuándo ocurrirán ni cuánto daño causarían.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la profundidad de 124 lagos glaciares con una embarcación equipada y calcularon sus volúmenes y posibles caudales de desborde en la Cordillera Blanca.",
+    "quote": "Here we present unprecedented bathymetric studies of 124 glacial lakes in the Cordillera Blanca, Huallanca, Huayhuash and Raura in the regions of Ancash, Huanuco and Lima."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

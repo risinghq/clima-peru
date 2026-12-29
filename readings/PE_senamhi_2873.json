@@ -42,7 +42,8 @@
       ],
       "place": "estación Chachapoyas, cerca del distrito de Tingo",
       "period": "1 de febrero–10 de abril de 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre septiembre de 2021 y abril de 2022, Chachapoyas acumuló lluvias ligeramente por encima de lo habitual.",
@@ -62,9 +63,22 @@
       ],
       "place": "estación Chachapoyas, cerca del distrito de Tingo",
       "period": "1 de septiembre de 2021–10 de abril de 2022",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las mediciones corresponden a la estación de Chachapoyas, ubicada a 20 kilómetros de Tingo, y se usan como referencia. El informe no permite afirmar que las lluvias fueron iguales en cada punto del distrito.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros de lluvia de la estación de Chachapoyas, a 20 kilómetros de Tingo, del 1 de febrero al 10 de abril de 2022.",
+    "quote": "Por consiguiente, en la tabla 2 se analiza la frecuencia e intensidad de la precipitación del 1 de febrero al 10 de abril 2022, para la estación Chachapoyas."
+  },
+  "recommendations": [
+    {
+      "text": "Revisar periódicamente los avisos meteorológicos del Servicio Nacional de Meteorología e Hidrología del Perú.",
+      "quote": "Se recomienda revisar periódicamente los avisos meteorológicos que emite el Senamhi, para contar con información oportuna sobre la ocurrencia de eventos meteorológicos severos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

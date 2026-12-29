@@ -91,7 +91,10 @@
       ],
       "place": "gradiente entre los Andes peruanos y la Amazonía",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el bosque de niebla peruano, el crecimiento de raíces cambia más entre estaciones y probablemente sigue el ritmo de la luz solar.",
@@ -109,9 +112,17 @@
       ],
       "place": "zona de inmersión de nubes del bosque montano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación entre el crecimiento de raíces y la luz solar es una explicación probable, no una causa demostrada. El método podría subestimar las raíces más finas hasta en 31 %.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono de raíces y suelo y la producción de raíces finas con muestras de suelo y cámaras, desde los Andes peruanos hasta la Amazonía baja.",
+    "quote": "Root and soil carbon stocks were measured by means of soil cores, and fine root productivity was recorded using rhizotron chambers and ingrowth cores."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

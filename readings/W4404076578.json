@@ -50,9 +50,19 @@
       ],
       "place": "Miraflores",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El resultado corresponde al edificio AMOF y a oficinas de Miraflores bajo condiciones térmicas y de iluminación adversas. No permite afirmar que la misma reducción ocurrirá en todos los edificios de Lima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las condiciones de calor y luz en edificios de oficinas de Miraflores, incluido el edificio AMOF.",
+    "quote": "It has been developed, with a methodological approach based on the principles of bioclimatic architecture, the analysis of the variables that allow to study this influence, in the office buildings in Miraflores (Lima, Peru), considering the AMOF building under adverse thermal and light conditions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

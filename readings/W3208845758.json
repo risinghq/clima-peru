@@ -43,9 +43,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo se basa en simulaciones, no en pruebas de almacenamiento y distribución en cada localidad. Solo evalúa dos productos pesqueros modelo y el deterioro asociado al aumento de humedad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura y humedad de 24 estaciones del Perú y simularon la absorción de humedad de dos productos en distintos envases.",
+    "quote": "Los datos procesados fueron usados en la predicción del incremento de humedad de dos productos pesqueros envasados en bolsas confeccionadas con diferentes materiales plásticos flexibles, simulándose su almacenamiento y distribución en lugares con diferentes condiciones climáticas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

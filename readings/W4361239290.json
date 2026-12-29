@@ -99,7 +99,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "1984–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, los bosques dañados recuperaron materia vegetal sobre el suelo durante los primeros 20 años.",
@@ -120,7 +121,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "Primeros 20 años tras la alteración",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, los bosques con daños más fuertes tenían menos especies de árboles.",
@@ -142,9 +144,26 @@
       ],
       "place": "Amazonía peruana",
       "period": "1984–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes no permitieron distinguir si cada alteración fue natural o causada por personas. Las parcelas no fueron medidas repetidamente, y los bosques considerados sin alteración podrían haberse estado recuperando de daños anteriores a 1984.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de árboles de 1 840 parcelas de la Amazonía peruana con imágenes satelitales de cambios en los bosques entre 1984 y 2019.",
+    "quote": "In this study, we evaluate the degree of general forest disturbance in Peruvian Amazonia during the years of 1984–2019, by in-tegrating forest plot data from Peru's NFI with Landsat-based time series analysis of forest change dynamics."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar los daños de los bosques en las acciones para reducir el calentamiento, combinando datos forestales e imágenes satelitales.",
+      "quote": "Moving forward, we recommend that forest-based climate change mitigation endeavours consider forest disturbance through the integration of forest inventory data with remote sensing methods."
+    },
+    {
+      "text": "Confirmar los resultados en la Amazonía peruana con parcelas más grandes medidas varias veces.",
+      "quote": "Thus, our results should be confirmed by future studies, which use larger, repeatedly-measured plots."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

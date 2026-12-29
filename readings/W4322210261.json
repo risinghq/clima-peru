@@ -100,7 +100,8 @@
       ],
       "place": "turberas tropicales del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, las medidas ambientales para la actividad petrolera se han vuelto más estrictas, pero no han evitado los derrames.",
@@ -118,9 +119,22 @@
       ],
       "place": "turberas tropicales del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El artículo no cuantifica cuánto carbono pierden las turberas por estas actividades. Además, señala que algunos efectos sociales y ecológicos parecen ocurrir, pero no demuestra que el petróleo sea su única causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la exposición de las turberas tropicales a la industria petrolera y de gas y revisaron lo que se sabe sobre su sensibilidad a esas actividades.",
+    "quote": "Here we present an analysis of the exposure of tropical peatlands to the oil and gas industry and review what is known of the peatlands’ sensitivity to that exposure."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los efectos directos de las actividades petroleras y de gas sobre el carbono almacenado en las turberas.",
+      "quote": "We conclude by identifying key areas where further research is needed, notably in exploring the direct effects of oil and gas industry activities on the carbon storage function of peatlands."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

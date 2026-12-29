@@ -246,7 +246,8 @@
       ],
       "place": null,
       "period": "1951–1960 a 2013–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2021, Perú informó que tenía en desarrollo un plan nacional de salud frente al cambio climático.",
@@ -262,9 +263,33 @@
       ],
       "place": null,
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El informe usa principalmente datos nacionales y reconoce que no reflejan toda la diversidad de paisajes y vulnerabilidades del Perú. La relación entre clima y dengue respalda un vínculo, pero no demuestra por sí sola que el cambio climático haya causado cada caso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Eliminar los subsidios a los combustibles fósiles en América Latina y subsidiar alternativas más limpias, incluidas las energías renovables.",
+      "quote": "Eliminate all fossil fuel subsidies and start subsidising cleaner alternatives, including renewable energy sources."
+    },
+    {
+      "text": "Aumentar la financiación climática en América Latina mediante compromisos fiscales permanentes y bancos de desarrollo multilateral.",
+      "quote": "Latin American countries need to increase climate finance through permanent fiscal commitments and multilateral development banks to pave climate-resilient development pathways."
+    },
+    {
+      "text": "Evaluar en América Latina la vulnerabilidad y las posibilidades de adaptación para afrontar los riesgos climáticos.",
+      "quote": "The findings show that adaptation policies in Latin America remain weak, with a pressing need for robust vulnerability and adaptation (V&A) assessments to address climate risks effectively."
+    },
+    {
+      "text": "Acelerar en América Latina la transición hacia fuentes de energía que prioricen la salud y reduzcan la contaminación del aire.",
+      "quote": "Latin American countries need to accelerate an energy transition that prioritises people's health and wellbeing, reduces energy poverty and air pollution, and maximises health and economic gains."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

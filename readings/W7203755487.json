@@ -72,7 +72,10 @@
       ],
       "place": "Amazonía central del Perú",
       "period": "enero de 2021–agosto de 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Mujeres asháninkas de Junín observan que las lluvias son menos predecibles y el calor ha aumentado.",
@@ -92,7 +95,8 @@
       ],
       "place": "Amazonía central del Perú",
       "period": "2020–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Shankivironi, mujeres asháninkas usan 20 hectáreas de bosque nativo para transmitir saberes y recuperar alimentos y medicinas.",
@@ -116,9 +120,28 @@
       ],
       "place": "Shankivironi",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no representa a todas las comunidades asháninkas, porque se concentró en propuestas de OMIAASEC y en pocas participantes. Tampoco profundiza en los significados y diferencias generacionales de su visión del mundo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron testimonios mediante entrevistas, videos y observación de actividades de mujeres asháninkas en la Amazonía central del Perú durante 18 meses.",
+    "quote": "We present a case study of Ashaninka women in the Central Amazon Rainforest of Peru, drawing upon one and a half years of qualitative research using participant observation, participatory video, and longitudinal interviews."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las relaciones de poder dentro de las comunidades indígenas para entender los desacuerdos sobre la adaptación.",
+      "quote": "Although adaptation research has focused on analyzing top-down intervention resistance in Indigenous communities (Mills-Novoa et al. 2023, Dorji et al. 2024), our case study highlights that Indigenous-led bottom-up adaptation proposals are also contested within Indigenous Peoples and that in-depth community-based research must be undertaken to understand intra-community power dynamics further."
+    },
+    {
+      "text": "Investigar cómo entienden los asháninkas las relaciones entre la sociedad y la naturaleza.",
+      "quote": "Future research is therefore needed to engage more purposively with Ashaninka ontologies as holistic conceptualizations of social-ecological relations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

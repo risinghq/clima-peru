@@ -93,7 +93,8 @@
       ],
       "place": "Reserva Nacional Tambopata",
       "period": "1983–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tambopata, la temperatura estimada de las hojas subió más rápido que la del aire y su capacidad de enfriarse habría disminuido.",
@@ -117,7 +118,8 @@
       ],
       "place": "Reserva Nacional Tambopata",
       "period": "1984–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tambopata, la temperatura máxima estimada de las hojas promedió 37,5 °C en 2023, posiblemente cerca del límite de su buen funcionamiento.",
@@ -140,9 +142,26 @@
       ],
       "place": "Reserva Nacional Tambopata",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio calcula temperaturas máximas teóricas y reconoce incertidumbre en las mediciones de hojas conservadas. No demuestra que estos cambios ocurran igual en todos los bosques tropicales ni que la sequía sea la única causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon hojas de los mismos árboles de Tambopata recolectadas entre 1984 y 2023 y relacionaron sus cambios con el clima local.",
+    "quote": "In this study, we leveraged historical and contemporary botanical specimens collected from the same individual trees in the southern Peruvian Amazon, measured a suite of leaf traits to test for individual-level trait changes over nearly 40 years, and then related these changes to concurrent changes in local climate."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cambios en las hojas de árboles de bosques tropicales con distintas lluvias y de bosques de montaña.",
+      "quote": "Similar studies in forests with contrasting precipitation regimes and in higher elevation montane tropical forests are called for."
+    },
+    {
+      "text": "Evaluar cómo la recolección, el secado y la conservación afectan las mediciones de las hojas.",
+      "quote": "It would be valuable for future studies to test different treatments of collection, drying, and preservation on functional trait measurements."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -105,7 +105,8 @@
       ],
       "place": "Quelcaya",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Nevado Coropuna, el hielo retrocede rápido al norte y muy poco al sur, donde queda cubierto por rocas.",
@@ -125,9 +126,17 @@
       ],
       "place": "Nevado Coropuna",
       "period": "década de 1950–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El proyecto sigue en curso y estos son resultados preliminares. El texto no da una fecha ni una cantidad exacta para el retroceso futuro; el modelo aún debe ajustarse con más mediciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Estudiaron las formas del terreno descubiertas por el retroceso del hielo en Quelcaya y el Nevado Coropuna desde los años cincuenta.",
+    "quote": "In this contribution we present preliminary results on the 1950’s-present deglaciation landsystems and discuss their potential feed into glacier modelling."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

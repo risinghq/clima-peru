@@ -70,7 +70,10 @@
       ],
       "place": "cuenca del Alto Huallaga",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Los productores del Alto Huallaga percibieron más lluvia, pero los registros no muestran una tendencia clara en el valle.",
@@ -91,9 +94,22 @@
       ],
       "place": "cuenca del Alto Huallaga",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La encuesta incluyó a 73 productores y el análisis climático se basó en solo tres estaciones, por lo que los resultados no representan necesariamente a todo el valle. La comparación permite evaluar coincidencias, pero no demuestra que una percepción haya causado una acción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 73 productores de banano del Alto Huallaga y compararon sus respuestas con los datos de tres estaciones meteorológicas del valle.",
+    "quote": "The work was carried out at two levels: (i) we interviewed 73 banana producers in the valley, (ii) we estimated the alterations and trends in temperature and precipitation recorded by the only three available meteorological stations within the valley."
+  },
+  "recommendations": [
+    {
+      "text": "Financiar y coordinar desde la autoridad local la difusión de las prácticas de adaptación en el Alto Huallaga mediante un plan de desarrollo rural.",
+      "quote": "Funding and coordinating the dissemination of these adaptation practices by the local authority through a rural development plan could certainly strengthen the population’s effort."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

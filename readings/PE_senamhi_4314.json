@@ -45,7 +45,8 @@
       ],
       "place": null,
       "period": "1972–1981",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La costa peruana evapora más en diciembre y enero; la sierra tiene sus picos entre agosto y noviembre.",
@@ -65,9 +66,26 @@
       ],
       "place": null,
       "period": "1972–1981",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Es una primera aproximación y el propio atlas estima una inexactitud cercana al 10 % en las zonas bajas. En la sierra y la selva, la escasez de estaciones obliga a extrapolar más y reduce la precisión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de evaporación de 64 estaciones del Perú, recogidos en tanques entre 1972 y 1981.",
+    "quote": "El Atlas de Evaporación en el Perú, presenta un estudio detallado sobre la distribución espacial y temporal de la evaporación en el país, utilizando datos recolectados de tanques de evaporación clase \"A\" entre 1972 y 1981."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en cada localidad por qué algunas estaciones de Piura, Arequipa, Tacna y Puno muestran un comportamiento distinto.",
+      "quote": "Finalmente, cabe mencionar el comportamiento especial de algunas estaciones que no siguen el mismo régimen de las estaciones ubicadas en su zona, como Sausal de Culucán y La Tina en Piura, Pampa de Majes en Arequipa, Calana en Tacna y Conima en Puno, las cuales requieren una investigación a nivel local."
+    },
+    {
+      "text": "Analizar con más detalle la relación entre las mediciones de evaporación, la radiación y el viento, en especial en la sierra y la selva.",
+      "quote": "Conforme se disponga de más estaciones y datos con mayor exactitud, particularmente en la sierra y selva, es necesario que los futuros estudios sobre este tema, involucren análisis más detallados de la relación entre datos del tanque Clase \"A\" y el evaporímetro Piché, con factores tan importantes como la radiación y el viento, y con los datos obtenidos mediante fórmulas teóricas y empíricas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

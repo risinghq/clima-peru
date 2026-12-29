@@ -79,7 +79,8 @@
       ],
       "place": "Reserva de Biosfera Avireri-Vraem",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Avireri-Vraem, los árboles grandes son nidos clave para estas abejas y varios están entre los más talados ilegalmente.",
@@ -100,9 +101,34 @@
       ],
       "place": "Reserva de Biosfera Avireri-Vraem",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite medir cuánto han disminuido las poblaciones ni demostrar que la deforestación sea la única causa. Tampoco cuantifica cuánto mejorarían las abejas con corredores o prácticas forestales sostenibles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones, observaron el terreno y usaron GPS para evaluar la distribución, los riesgos de deforestación y los árboles de anidación en Avireri-Vraem.",
+    "quote": "Using literature reviews, field observations, and GPS surveys, we assessed species distribution patterns, deforestation risks, and nesting tree associations."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los árboles clave donde anidan las abejas sin aguijón y crear corredores biológicos.",
+      "quote": "Our findings emphasize the urgent need for targeted conservation strategies, including the preservation of key nesting trees, the establishment of biological corridors, and the promotion of sustainable forestry practices."
+    },
+    {
+      "text": "Promover prácticas forestales sostenibles para conservar las abejas sin aguijón.",
+      "quote": "Our findings emphasize the urgent need for targeted conservation strategies, including the preservation of key nesting trees, the establishment of biological corridors, and the promotion of sustainable forestry practices."
+    },
+    {
+      "text": "Fortalecer la conservación dirigida por las comunidades en las zonas de alto riesgo.",
+      "quote": "Furthermore, strengthening community-led conservation efforts in high-risk areas can enhance long-term resilience."
+    },
+    {
+      "text": "Reconocer los hábitats de las abejas sin aguijón bajo un marco de derechos de la naturaleza.",
+      "quote": "Recognizing stingless bee habitats under a Rights of Nature framework would provide a legal mechanism to safeguard their nesting sites from further exploitation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

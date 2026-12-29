@@ -38,7 +38,8 @@
       ],
       "place": "sistema de afloramiento peruano",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "Frente a Perú, el encuentro de aguas oceánicas podría llevar más oxígeno a zonas profundas durante el invierno.",
@@ -56,7 +57,8 @@
       ],
       "place": "sistema de afloramiento peruano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño, se encontraron zonas de encuentro entre aguas oceánicas a mayor profundidad frente a Perú.",
@@ -74,9 +76,22 @@
       ],
       "place": "frente a Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Para completar la comparación de todas las estaciones, el estudio recurrió en parte a resultados de un modelo porque hubo pocos registros directos en algunas épocas y zonas. Sus autores piden más mediciones durante todo el año para confirmar o refutar estos resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de vehículos submarinos con simulaciones del mar en distintas fechas y zonas frente a Perú.",
+    "quote": "Usando datos de vehículos submarinos autónomos (gliders) desplegados en diferentes fechas y en diferentes zonas del SAP en combinación con resultados de un modelo regional numérico de alta resolución (dx ~ 500 m), este estudio se enfoca en caracterizar la variabilidad espacial y temporal de los frentes de submesoescala (~1 -10 km) y su posible impacto en la ZMO y clorofila."
+  },
+  "recommendations": [
+    {
+      "text": "Enviar vehículos submarinos todo el año frente a Perú, especialmente en invierno en las zonas central y sur.",
+      "quote": "Por ello recomendaríamos seguir realizando despliegues glider durante todo el año, especialmente donde no se tiene muchos registros glider (p. ej., en la temporada de invierno, tanto para la parte centro, como para la parte sur)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -60,7 +60,8 @@
       ],
       "place": "lago Shallap, Cordillera Blanca",
       "period": "los últimos cien años, especialmente desde los años ochenta",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la zona del lago Shallap, el retroceso del glaciar expone rocas que pueden acidificar el agua de deshielo.",
@@ -80,9 +81,17 @@
       ],
       "place": "lago Shallap, Cordillera Blanca",
       "period": "el último siglo, especialmente desde los años ochenta",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El registro de sedimentos sugiere una relación entre El Niño, el retroceso glaciar y la calidad del agua, pero no demuestra por sí solo que El Niño sea la única causa. Tampoco cuantifica cuánto disminuirá el agua disponible ni cuándo ocurrirá.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron sedimentos del lago Shallap, en la Cordillera Blanca, que registran los últimos 100 años.",
+    "quote": "We examined a 100-year sediment record obtained from the proglacial Lake Shallap in the Cordillera Blanca to evaluate the effects of recent climate change and ENSO on glacial activity and meltwater quality."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

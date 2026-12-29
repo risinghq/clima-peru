@@ -62,7 +62,8 @@
       ],
       "place": "distritos de Huancayo, Pucará, Viques y Chongos Alto",
       "period": "septiembre de 2020–febrero de 2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre septiembre de 2020 y febrero de 2021, Chongos Alto registró una mínima de 8 grados bajo cero.",
@@ -85,9 +86,26 @@
       ],
       "place": "Chongos Alto",
       "period": "septiembre de 2020–febrero de 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Por su diseño transversal y el periodo de pandemia, el estudio no demuestra que el clima haya causado la inseguridad alimentaria. Solo estudió cuatro distritos y sus autores reconocen dificultades para recoger los datos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 272 hogares de cuatro distritos de Huancayo y usaron datos de estaciones meteorológicas de septiembre de 2020 a febrero de 2021.",
+    "quote": "Food security data were collected through questionnaires, and climatic variables (temperature, humidity, and precipitation) were obtained from CEPREANDES weather stations between September 2020 and February 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la atención a los hogares encabezados por mujeres y a los de menor nivel educativo para reducir la falta de alimentos.",
+      "quote": "Prioritization of female-headed households and those with low levels of education is essential to address the inequalities that perpetuate food insecurity."
+    },
+    {
+      "text": "Establecer sistemas de vigilancia del clima y medidas de adaptación para mantener estable la producción de alimentos.",
+      "quote": "This highlights the need for climate monitoring systems and adaptive strategies to ensure stable production in the face of climate change."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

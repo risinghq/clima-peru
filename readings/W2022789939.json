@@ -64,7 +64,8 @@
       ],
       "place": "Bahía Independencia, Pisco",
       "period": "1997–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Bahía Independencia, el crecimiento en peso de la población de conchas de abanico fue más de cuatro veces mayor durante El Niño que durante La Niña.",
@@ -88,7 +89,8 @@
       ],
       "place": "Bahía Independencia, Pisco",
       "period": "1997–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Bahía Independencia hubo cuatro veces más conchas de abanico por metro cuadrado durante El Niño que durante La Niña.",
@@ -112,9 +114,17 @@
       ],
       "place": "Bahía Independencia, Pisco",
       "period": "1997–2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio compara una sola estación de Bahía Independencia y un periodo de El Niño con uno de La Niña. No permite afirmar que el mismo efecto ocurra en todas las bahías ni que la producción calculada equivalga directamente a las capturas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras mensuales de conchas de abanico de Bahía Independencia, tomadas entre junio de 1997 y julio de 1998 y entre marzo de 1999 y marzo de 2000.",
+    "quote": "La toma de muestras se realizó mensualmente en una estación fija (14º 15´S; 76º 10´W), durante un período cálido El Niño (EN), de junio de 1997 a julio de 1998 (13 muestras); y durante un período frío La Niña (LN), de marzo de 1999 a marzo de 2000 (13 muestras)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "puna del sur del Perú",
       "period": "80 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la puna del sur peruano, los bofedales fueron más frecuentes en las cuencas con glaciares.",
@@ -61,9 +62,26 @@
       ],
       "place": "puna del sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La proyección calcula el cambio de la línea de heladas; no demuestra que los bofedales desaparecerán. La relación entre glaciares y bofedales no prueba que estos dependan del deshielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con imágenes satelitales y sitios verificados en campo dónde había bofedales en el sur del Perú y cómo les afectaría la temperatura durante 80 años.",
+    "quote": "With the threat of climate change predicted for the Andes, we modeled the presence of peatland habitat for a large area of southern Peru using ground-truthed study sites and assessed the effects of the temperature change for these peatlands."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la conservación de los bofedales de las cordilleras Vilcanota y Ampato para proteger el agua y el pastoreo.",
+      "quote": "These unprotected areas are recommended priorities for conservation action to protect water sources, cultural pastoralism, and native peatlands."
+    },
+    {
+      "text": "Investigar la relación entre los bofedales y los glaciares en las cuencas del sur del Perú.",
+      "quote": "On the other hand there were many peatlands in non-glaciated peatlands and this relationship deserves additional scrutiny."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

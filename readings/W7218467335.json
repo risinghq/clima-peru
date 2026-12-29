@@ -74,7 +74,8 @@
       ],
       "place": "San Juan de Lurigancho, Lima",
       "period": "enero–mayo de 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima, el equipo de compresión gastó entre tres y seis veces menos energía por litro que el equipo termoeléctrico.",
@@ -97,7 +98,10 @@
       ],
       "place": "San Juan de Lurigancho, Lima",
       "period": "enero–mayo de 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Con baja humedad en Lima, el equipo termoeléctrico produjo mucha menos agua que el equipo de compresión.",
@@ -120,9 +124,26 @@
       ],
       "place": "San Juan de Lurigancho, Lima",
       "period": "marzo–abril de 2026",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las pruebas se hicieron en dos prototipos y en una terraza de San Juan de Lurigancho, por lo que no permiten asegurar el mismo rendimiento en todo el Perú ni en equipos comerciales. La temperatura no fue calibrada con un patrón y no se registraron las variables de control, así que no se puede explicar por completo la variación del gasto de energía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos equipos que obtienen agua del aire en Lima y registraron temperatura, humedad, energía y agua en tres series de pruebas, de enero a mayo de 2026.",
+    "quote": "Three test series of 12, 4, and 3 h (n=16, 16, and 15 trials) were conducted, recording temperature (T), relative humidity (RH), energy consumption, and volume produced."
+  },
+  "recommendations": [
+    {
+      "text": "Registrar los datos de control y usar sensores calibrados en futuras pruebas de los equipos.",
+      "quote": "Future work should record setpoint tracking data, apply calibrated sensors, refine heat exchanger geometry, and consider the levelized cost of water [18, 26] as a decision-support metric for actual deployment."
+    },
+    {
+      "text": "Mejorar las piezas que intercambian calor en futuras pruebas de los equipos.",
+      "quote": "Future studies should focus on optimizing the heat exchangers and incorporating calibrated sensors."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -63,7 +63,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "2006–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la zona estudiada de la Amazonía peruana, la degradación afectó casi la mitad más de bosque que la deforestación entre 2006 y 2011.",
@@ -84,7 +87,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2006–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, el deterioro del bosque fue mayor cerca de asentamientos y caminos, y su cercanía a zonas deforestadas ayudó a predecirlo.",
@@ -103,9 +107,26 @@
       ],
       "place": "Amazonía peruana",
       "period": "2006–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que un régimen de conservación siempre sea mejor que otro frente a concesiones madereras o mineras. Tampoco muestra si estos resultados se mantuvieron después de 2011.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon zonas de la Amazonía peruana entre 2006 y 2011 con imágenes satelitales y datos ambientales y sociales.",
+    "quote": "We integrated remote-sensing data with environmental and socio-economic datasets, and used propensity-score matching to assess: (i) how deforestation and degradation varied across governance regimes between 2006-2011; (ii) their proximate drivers; and (iii) whether state PAs, CCs and ITs avoided deforestation and degradation compared with logging and mining concessions, and the unprotected landscape."
+  },
+  "recommendations": [
+    {
+      "text": "Facilitar los trámites para establecer concesiones de conservación y territorios indígenas en el Perú.",
+      "quote": "Given these conservation benefits, we advocate for the relevant authorities to address issues related to the designation of CCs and ITs in Peru."
+    },
+    {
+      "text": "Investigar si los resultados sobre la conservación de bosques también se cumplen con datos posteriores a 2011.",
+      "quote": "It would be valuable for future research to assess whether the results reported here also apply to data collected post-2011."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

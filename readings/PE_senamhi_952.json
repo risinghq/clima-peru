@@ -63,7 +63,8 @@
       ],
       "place": "vertiente del Pacífico",
       "period": "febrero de 1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la región Atlántico 7 del Perú, gran parte del territorio tuvo menos lluvia de lo normal en febrero de 1998.",
@@ -88,9 +89,17 @@
       ],
       "place": "región Atlántico 7",
       "period": "febrero de 1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio compara solo dos eventos y periodos de tres meses; no permite afirmar que todos los eventos Niño producirán el mismo patrón. Tampoco mide directamente daños, caudales ni pérdidas para la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales de lluvia en las regiones del Perú durante períodos de tres meses terminados en febrero y marzo de 1983 y 1998.",
+    "quote": "Para nuestro análisis se ha seleccionado las salidas del SPI-3 evaluados a febrero y marzo de 1983 y febrero y marzo de 1998."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

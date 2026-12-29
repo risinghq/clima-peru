@@ -67,7 +67,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1965–2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Mantaro, El Niño se asocia con un inicio más tardío y un final más temprano de las lluvias.",
@@ -92,9 +93,26 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1965–2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis no permite atribuir por sí solo el acortamiento al cambio climático ni predecir la fecha exacta de las lluvias cada año. Los datos de radiación usados como apoyo solo dan una aproximación de esas fechas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros diarios de lluvia de 19 estaciones de la cuenca del Mantaro entre 1965 y 2013.",
+    "quote": "To asses that, we used daily datasets of observed rainfall during the 1965–2013 period."
+  },
+  "recommendations": [
+    {
+      "text": "Seleccionar cultivos de ciclo corto en la cuenca del Mantaro para adaptarse a temporadas de lluvia más cortas.",
+      "quote": "Hence, we must select crops that have a short cycle as an adaptation measure."
+    },
+    {
+      "text": "Investigar cómo pronosticar el inicio de las lluvias en los Andes peruanos.",
+      "quote": "According to this study, new studies could be carried out on forecasts of the date of onset of rain in the Peruvian Andes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

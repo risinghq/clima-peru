@@ -42,7 +42,8 @@
       ],
       "place": "Valle de Pisco",
       "period": "1987–1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Valle de Pisco subieron las temperaturas máximas y bajaron mucho las mínimas entre 1987 y 1990.",
@@ -62,7 +63,8 @@
       ],
       "place": "Valle de Pisco",
       "period": "1987–1990",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La falta de agua y el clima redujeron la siembra programada y el rendimiento de los cultivos en el Valle de Pisco.",
@@ -82,9 +84,22 @@
       ],
       "place": "Valle de Pisco",
       "period": "1987–1990",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe un periodo específico, de 1987 a 1990, por lo que no permite afirmar que los mismos cambios ocurran siempre. Tampoco separa cuánto del daño se debió a la falta de agua y cuánto a las variaciones de temperatura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron las variables del clima y sus efectos en la agricultura del valle de Pisco entre 1987 y 1990.",
+    "quote": "El informe técnico del SENAMHI evalúa el impacto de las variables agroclimáticas en el Valle de Pisco entre 1987 y 1990, periodo en el que la cuenca enfrentó una severa escasez de recursos hídricos debido a la continua disminución del caudal del río Pisco, situación que obligó a implementar quiebres temporales en las tomas altas para abastecer áreas estratégicas como la irrigación de Cabeza de Toro."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la gestión del agua en el valle de Pisco para afrontar futuras dificultades climáticas.",
+      "quote": "Ante este escenario, las entidades técnicas recomendaron la aplicación de tratamientos específicos para proteger las semillas de plagas y hongos, resaltando finalmente la necesidad de optimizar la gestión hídrica para mitigar futuras contingencias climáticas en el valle."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

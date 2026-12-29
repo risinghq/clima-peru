@@ -44,7 +44,8 @@
       ],
       "place": "ferias sabatinas de la ciudad de Puno",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puno, casi la mitad de los compradores encuestados dice conocer algo sobre el cambio climático.",
@@ -67,9 +68,22 @@
       ],
       "place": "ciudad de Puno",
       "period": "2014",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La encuesta se hizo solo a 120 compradores de dos centros de abastos y en dos fechas. Sus resultados no permiten afirmar que representen a toda la población de Puno ni establecer qué causa las conductas observadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 120 compradores en la feria sabatina de la avenida Simón Bolívar y el Mercado Central de Puno, en dos fechas.",
+    "quote": "El muestreo fue aleatorio al azar y realizado en dos fechas."
+  },
+  "recommendations": [
+    {
+      "text": "Mostrar en los envases de productos ecológicos una referencia al organismo que los certifica.",
+      "quote": "El etiquetado de un producto ecológico debe estar visible en el envase y contener una referencia al organismo de control que certifica ese producto."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

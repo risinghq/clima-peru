@@ -74,7 +74,8 @@
       ],
       "place": "cuenca del río Huancané",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Huancané, el escenario más seco recortaría el caudal hasta 85 % durante la época seca.",
@@ -97,7 +98,8 @@
       ],
       "place": "cuenca del río Huancané",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Huancané, el sureste seguiría aportando más agua en los escenarios extremos de lluvia y sequía.",
@@ -116,9 +118,26 @@
       ],
       "place": "extremo sureste de la cuenca del río Huancané",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones tienen alta incertidumbre porque se basan en modelos climáticos globales. El estudio no analizó qué ocurriría si aumentan las demandas de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales de la cuenca del río Huancané para 30 situaciones de lluvia y temperatura, usando registros de 1977 a 2013.",
+    "quote": "A partir de la implementación del Modelo Integrado de Cambio Climático y Recursos Hídricos (HydroBID) se evaluaron 30 escenarios climáticos que consideraron cambios en la precipitación entre -20 y +20 %, temperatura entre 0 y 6 °C, y combinaciones de éstos formulados según las proyecciones para el área de estudio disponibles en la literatura."
+  },
+  "recommendations": [
+    {
+      "text": "Restaurar y proteger las riberas, los humedales y las cabeceras de la cuenca del río Huancané.",
+      "quote": "Entre dichas intervenciones puede mencionarse la restauración y protección de las riberas de los ríos, los humedales y las cabeceras de cuencas, a fin de reducir la erosión y propiciar el incremento de la producción de agua en la cuenca."
+    },
+    {
+      "text": "Investigar cómo afectaría al agua disponible un aumento de la demanda en la cuenca del río Huancané y evaluar medidas de protección de la naturaleza.",
+      "quote": "No obstante, esta situación podría cambiar de producirse incrementos importantes en las demandas hídricas de la CRH que actualmente alcanzan los 33.83 hm3 (ANA, 2010), tal situación no fue analizada en la investigación, y debe ser abordada en futuras investigaciones que además consideren escenarios de intervención con medidas y acciones comprendidas en SbN."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

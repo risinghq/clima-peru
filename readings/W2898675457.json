@@ -39,9 +39,30 @@
       ],
       "place": "Perú",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que las fallas de gobernanza causen por sí solas la deforestación. Además, la evaluación se hizo antes de la fase de pagos por resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron datos oficiales sobre pérdida de bosques en el Perú, encuestaron por internet a participantes y entrevistaron a especialistas.",
+    "quote": "Based on an assessment of the latest official data on Peruvian forests loss, virtual surveys to measure stakeholders' perception on forest governance, and interviews to specialists, the study points to a double failure."
+  },
+  "recommendations": [
+    {
+      "text": "Informar a los pueblos indígenas y darles condiciones para participar de forma efectiva en el programa forestal del Perú.",
+      "quote": "All of them, since the preparation phase, must be properly informed and the necessary conditions must be provided for effective representation."
+    },
+    {
+      "text": "Hacer más transparentes las decisiones del programa forestal peruano y facilitar el acceso de los participantes a las autoridades.",
+      "quote": "A more determined effort is required from Peru to make REDD+ decision-making processes more transparent, as well as to make authorities accessible to all stakeholders."
+    },
+    {
+      "text": "Investigar en el Perú cómo afecta el programa forestal a la biodiversidad y cómo ayuda esta a mantener el carbono almacenado.",
+      "quote": "In the future, more research will be required to understand not only the impacts of REDD+ on biodiversity but also on the importance of biodiversity to maintain carbon storage."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

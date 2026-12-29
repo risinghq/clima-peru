@@ -94,7 +94,8 @@
       ],
       "place": "distritos del Perú por debajo de 2 500 metros",
       "period": "2000–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, El Niño costero se relacionó con más brotes de dengue en la costa y la selva alta, pero con menos en la selva baja.",
@@ -116,7 +117,8 @@
       ],
       "place": "Costa, Selva Alta, Selva Baja y Sierra",
       "period": "2000–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, El Niño costero se relacionó con más brotes de dengue en verano e invierno, con una relación mayor en verano.",
@@ -138,9 +140,24 @@
       ],
       "place": "Perú",
       "period": "2000–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "No permite afirmar que el clima cause cada brote ni estimar el riesgo de una persona, porque analiza asociaciones por distrito y mes. Los datos pueden subestimar casos y no incluyen las medidas de prevención.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de dengue, tiempo atmosférico y El Niño en distritos del Perú por debajo de 2 500 metros, de enero de 2000 a septiembre de 2018.",
+    "quote": "We conducted a time-series analysis at the level of the district-month, using surveillance data collected from January 2000 to September 2018 from all districts with a mean elevation suitable to survival of the mosquito vector (<2,500m), and ENSO and weather data from publicly-available datasets maintained by national and international agencies."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la relación entre la lluvia y los brotes de dengue en el Perú a escala más local y teniendo en cuenta los retrasos.",
+      "quote": "Future studies to examine the effect of rainfall on dengue outbreaks in Peru may warrant a more localized or flexible approach, including lags."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -43,7 +43,8 @@
       ],
       "place": "valle del Marañón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los bosques secos del Marañón, el crecimiento de los árboles también sigue los cambios de El Niño.",
@@ -65,7 +66,8 @@
       ],
       "place": "valle del Marañón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cajabamba, los anillos del palo santo permitieron reconstruir las lluvias de febrero a abril desde 1912.",
@@ -85,9 +87,17 @@
       ],
       "place": "Cajabamba",
       "period": "1912–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra asociaciones entre el crecimiento y el clima, pero no demuestra que un solo factor cause por sí mismo los cambios. Las reconstrucciones se refieren a las zonas y periodos analizados, no a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los anillos de tres especies de árboles de los bosques secos del Marañón con datos climáticos medidos y calculados.",
+    "quote": "En esta región se encuentran los bosques estacionalmente secos (BES) del Marañón, uno de los biomas más amenazados, de donde se colectó muestras de árboles por el método destructivo y no destructivo para caracterizar los anillos de crecimiento de las especies Bursera graveolens, Cedrela kuelapensis y Eriotheca peruviana, con el objetivo de identificar si su crecimiento se asocia a procesos climáticos locales y globales; además de reconstruir el clima del pasado."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

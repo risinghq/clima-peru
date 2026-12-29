@@ -83,9 +83,34 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El cálculo no incluye la energía usada dentro de la vivienda ni muebles, instalaciones y otros elementos. Tampoco representa el manejo real actual de residuos en Lima: compara escenarios supuestos de relleno, reciclaje y desmontaje.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con modelos los impactos de reutilizar, reciclar o desechar materiales de viviendas típicas de Lima y Montreal.",
+    "quote": "Three EoL scenarios were considered and modelled, with the aim of highlighting the potential benefits of, respectively, reusing and/or recycling some of the building materials or complete assemblies: (i) selective deconstruction (allowing reuse and recycling where appli-cable), (ii) recycling, and (iii) landfilling."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar edificios para que duren más y sus materiales puedan desmontarse, reciclarse y reutilizarse.",
+      "quote": "Designing for extended service-life, disassembly, deconstruction, N. Keena et al. Cleaner Engineering and Technology 17 (2023) 100684 12 recycling, and reuse should all be encouraged."
+    },
+    {
+      "text": "Promover centros de reutilización de materiales de construcción y personal especializado en desmontarlos.",
+      "quote": "There is a necessity to promote a reuse market, involving in-centives for the creation of CRD reuse centers that concentrate materials in a “one-stop shop” and the promotion of specialized contractors (Forrest, 2021)."
+    },
+    {
+      "text": "Crear normas que garanticen la calidad y eficacia de los materiales reutilizados.",
+      "quote": "For example, there is a need to develop standards to ensure the quality and efficacy of secondary ma-terials."
+    },
+    {
+      "text": "Investigar cómo mejorar el reciclaje de madera y evitar que se contamine con aditivos sintéticos.",
+      "quote": "Hence, more research is needed to refine the recycling processes of wood products and to avoid contamination of the biobased materials with synthetic additives."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

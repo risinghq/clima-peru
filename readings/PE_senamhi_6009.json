@@ -41,7 +41,8 @@
       ],
       "place": "Costa Central",
       "period": "1987",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "A inicios de 1987, el calor persistente en la costa norte y central afectó al algodón y haría bajar ligeramente el rendimiento del arroz y el maíz.",
@@ -64,9 +65,17 @@
       ],
       "place": "costa norte y central",
       "period": "febrero de 1987",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe periodos y lugares concretos de 1987; no permite extrapolar estos resultados a otros años. Tampoco permite atribuir todos los daños únicamente al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas del aire con sus valores normales y reunieron datos de las principales condiciones del clima agrícola en el Perú durante 1987.",
+    "quote": "Este informe decadal de 1987, desarrollado conjuntamente por el SENAMHI y el Ministerio de Agricultura, sintetiza el comportamiento de las principales variables agroclimáticas en el Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

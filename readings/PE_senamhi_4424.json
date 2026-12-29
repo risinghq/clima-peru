@@ -43,7 +43,8 @@
       ],
       "place": "San Camilo, Ica",
       "period": "12 de febrero de 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El nivel del lago Titicaca subió 1,36 metros entre enero y mayo de 2025.",
@@ -67,7 +68,8 @@
       ],
       "place": "lago Titicaca",
       "period": "enero–mayo de 2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante el verano, siete de cada diez estaciones del país registraron lluvias por encima de lo normal.",
@@ -87,9 +89,30 @@
       ],
       "place": null,
       "period": "enero–marzo de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El informe describe lo ocurrido entre septiembre de 2024 y abril de 2025; no permite afirmar que el mismo patrón se repetirá en próximas temporadas. Las mediciones provienen de estaciones meteorológicas, con menor densidad en la Amazonía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros diarios de lluvia de estaciones del Perú entre el 1 de septiembre de 2024 y el 30 de abril de 2025.",
+    "quote": "Se utilizaron registros diarios de precipitación recopilados entre el 1 de septiembre de 2024 y el 30 de abril de 2025, provenientes de estaciones meteorológicas convencionales que forman parte de la red nacional del Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI)."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener activas las medidas de prevención y reducción del riesgo antes de las próximas lluvias en el Perú.",
+      "quote": "Ante estos escenarios cambiantes y repentinos observados se recomienda mantener activos los mecanismos de prevención y/o reducción del riesgo antes del inicio de las próximas lluvias, y se debe hacer seguimiento a los avisos meteorológicos y pronósticos estacionales emitidos por el SENAMHI."
+    },
+    {
+      "text": "Seguir los avisos del tiempo y los pronósticos de lluvias para las próximas temporadas en el Perú.",
+      "quote": "Ante estos escenarios cambiantes y repentinos observados se recomienda mantener activos los mecanismos de prevención y/o reducción del riesgo antes del inicio de las próximas lluvias, y se debe hacer seguimiento a los avisos meteorológicos y pronósticos estacionales emitidos por el SENAMHI."
+    },
+    {
+      "text": "Actualizar las herramientas de pronóstico en el Perú para que respondan mejor a los cambios del clima.",
+      "quote": "Adicionalmente, desde un enfoque de cambio climático, es necesario actualizar los modelos actuales para que puedan responder mejor a un clima que ya no sigue patrones estables."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

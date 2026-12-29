@@ -51,7 +51,8 @@
       ],
       "place": "valle del Mantaro",
       "period": "1990–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En cinco de seis estaciones del valle del Mantaro, las sequías agrícolas a seis meses fueron más probables durante La Niña.",
@@ -75,9 +76,30 @@
       ],
       "place": "valle del Mantaro",
       "period": "1990–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra coincidencias entre sequías y fases de El Niño o La Niña, pero no demuestra que una cause la otra. La relación cambia entre estaciones y la severidad tuvo una correlación débil.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las sequías agrícolas con los eventos de El Niño y La Niña, usando datos de lluvia y temperatura de seis estaciones del valle del Mantaro entre 1990 y 2021.",
+    "quote": "On the first hand, for SPEI, data were collected from six different meteorological stations with different data set periods due to availability in temperature and precipitation values, as follows: Chupaca (Huayao: 1990- 2021), Huancayo (Santa Ana: 1996-2021 & Viques: 2003- 2021), Concepción (Ingenio: 2002-2021), and Jauja (Jauja: 1990-2021 & Ricran: 2003-2021)."
+  },
+  "recommendations": [
+    {
+      "text": "Seguir los pronósticos de El Niño y La Niña y mejorar la gestión del agua en el valle del Mantaro.",
+      "quote": "Finally, since agricultural drought is highly probable to occur when ENSO events are present, it is important to follow accurate ENSO forecasts as well to improve water management systems, which goes along with (Ganguli & Janga Reddy, 2013) thought and take into great consideration indigenous knowledge from the Andean population to rise adaptive capacity."
+    },
+    {
+      "text": "Aplicar medidas para adaptarse en el valle del Mantaro que combinen los conocimientos de la población andina con tecnologías actuales.",
+      "quote": "Furthermore, it is crucial to follow ENSO forecasting to implement adaptive measure under indigenous knowledge and integrate it with current technologies, which will guarantee crop production and food security in Peru and the world."
+    },
+    {
+      "text": "Seguir analizando las estaciones del valle del Mantaro que tienen pocos datos.",
+      "quote": "Finally, it is strongly recommended to keep analyzing those stations with few data since its deportment can be changing given a different scenario understanding, as well as to track improved ENSO forecasting methods worldwide which will be useful since it can provide enough time for the formulation, implementation, and monitoring measures."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

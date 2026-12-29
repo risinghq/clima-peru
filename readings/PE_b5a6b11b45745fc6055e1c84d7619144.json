@@ -44,7 +44,8 @@
       ],
       "place": "Apata, distrito de Jauja",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Apata, la avena con menos lluvia tuvo más proteína, pero produjo menos forraje.",
@@ -67,7 +68,8 @@
       ],
       "place": "Apata, distrito de Jauja",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Apata, la avena Junín-Jauja negra y la Centenario fueron las más resistentes a la sequía en la prueba.",
@@ -87,9 +89,33 @@
       ],
       "place": "Apata, distrito de Jauja",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El ensayo se hizo en una sola localidad, durante una sola temporada y con una restricción artificial de lluvia. Sus resultados no permiten asegurar que estos genotipos rindan igual en otros departamentos o en sequías futuras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Utilizar y difundir la avena Junín-Jauja negra y la Centenario, y probar su resistencia a la sequía en otros departamentos del Perú.",
+      "quote": "Empezar a utilizar y difundir los genotipos NN03 y AC01 (Centenario) ya que resisten la sequía y probar su comportamiento en otros departamentos del Perú para determinar si mantienen esta característica."
+    },
+    {
+      "text": "Conservar las semillas de tipos locales de avena que podrían resistir la sequía.",
+      "quote": "Valorar y mantener las semillas de genotipos locales ya que, como es el caso de la NN03, podrían demostrar resistencia a la sequia."
+    },
+    {
+      "text": "Sembrar la avena forrajera al inicio de la época de lluvia.",
+      "quote": "Mantener la época de siembra de la avena forrajera que es al inicio de la época de lluvia."
+    },
+    {
+      "text": "Usar semillas con más de 80 por ciento de germinación en una próxima investigación.",
+      "quote": "Para un siguiente estudio, utilizar semillas que tengan un alto porcentaje de germinación (mayor a 80 por ciento)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

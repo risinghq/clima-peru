@@ -43,7 +43,8 @@
       ],
       "place": "subcuenca del río Santa Eulalia",
       "period": "setiembre–diciembre de 1997",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El río Rímac llegó a 200 metros cúbicos por segundo en marzo de 1998, más que durante la gran crecida de 1983.",
@@ -66,9 +67,17 @@
       ],
       "place": "río Rímac, estación de Chosica",
       "period": "diciembre de 1997–abril de 1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio describe lo ocurrido en estaciones representativas de la cuenca y no permite generalizar los resultados a todo el país. Tampoco permite atribuir cada daño únicamente a la lluvia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros históricos de estaciones de la cuenca del río Rímac y las condiciones del océano y la atmósfera durante 1997 y 1998.",
+    "quote": "Con tal propósito, el análisis se realizó en base a una serie de registros históricos de estaciones representativas (en la cuenca alta, media y baja), del análisis sinóptico de los sistemas atmosféricos generadores de precipitación y de la interacción océano-atmosfera en el Pacífico."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

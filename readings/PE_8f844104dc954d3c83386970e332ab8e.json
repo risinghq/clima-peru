@@ -63,7 +63,8 @@
       ],
       "place": "cuenca del río Ica",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si la lluvia baja en la cuenca del río Ica, los grandes productores tendrían una utilidad bruta mayor que la del año base.",
@@ -87,7 +88,8 @@
       ],
       "place": "cuenca del río Ica",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Con más calor, los pequeños y medianos agricultores de la cuenca baja y media del río Ica tendrían una utilidad ligeramente menor.",
@@ -111,9 +113,17 @@
       ],
       "place": "parte baja y media de la cuenca del río Ica",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son estimaciones para tipos de productores de la cuenca del río Ica, no resultados para toda la agricultura peruana. El estudio usa encuestas y datos de corte transversal, por lo que no permite afirmar que el clima sea la única causa de los cambios económicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo influyen el clima y las condiciones productivas y económicas en la utilidad agrícola de la cuenca del río Ica, con datos de encuestas.",
+    "quote": "El impacto de los efectos del cambio climático en los resultados económicos del productor agrícola, se determinó mediante el modelo econométrico Ricardiano, que xvi considera la incidencia de las variables climáticas, productivas y socioeconómicas en la utilidad bruta del agricultor, a partir de datos de corte transversal registrados en encuestas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

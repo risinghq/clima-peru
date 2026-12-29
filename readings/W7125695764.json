@@ -128,7 +128,10 @@
       ],
       "place": "cinco bosques de San Martín",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín, el bosque Huallaga tenía casi cuatro veces más carbono sobre el suelo que Ojos de Agua.",
@@ -150,9 +153,28 @@
       ],
       "place": "bosque Huallaga y bosque Ojos de Agua",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las cifras son estimaciones basadas en 535 árboles de cinco bosques de San Martín, no en toda la Amazonía peruana. El trabajo no siguió los árboles en el tiempo ni midió cuánto carbono se libera al talarlos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron 535 árboles en 100 parcelas de cinco bosques de San Martín para estimar el carbono que almacenan.",
+    "quote": "To study carbon storage in large trees in these Amazonian forests, total of 100 plots (20 plots per forest site (Figure 1), each plot of 500 m2) were selected."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar en los bosques de la Amazonía peruana los árboles de más de 41 cm de diámetro.",
+      "quote": "It was concluded that given the urgency of keeping carbon reserves out of the atmosphere, it is necessary to conserve trees larger than 41 cm, this also allows conserving forest biodiversity and microfauna by buffering the microclimate in the face of future climate changes."
+    },
+    {
+      "text": "Investigar cómo las características de los árboles y sus raíces explican la acumulación de carbono de cada especie en San Martín.",
+      "quote": "Based on these finding, a next step in this research will be to assess those functional traits (Menezes et al., 2025) but also belowground traits that might explain species-specific carbon accumulation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

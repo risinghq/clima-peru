@@ -45,9 +45,32 @@
       ],
       "place": "amuna Senega–Tambo, San Pedro de Casta",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El aumento es una estimación basada en una simulación, no una medición directa en Senega–Tambo. Los autores señalan que se necesitan más mediciones para precisar cuánto aumenta el caudal durante la estación seca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con cálculos el agua que llega al subsuelo con y sin la amuna Senega-Tambo, usando datos diarios del clima, del suelo y del acuífero para 2018–2019.",
+    "quote": "Daily climate series, soil parameters, basin land cover, and aquifer parameters were used in two scenarios (baseline and with amuna), ensuring temporal and physical consistency in the simulations."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar estaciones en San Pedro de Casta para medir la lluvia, el caudal y la calidad del agua durante más tiempo.",
+      "quote": "En este sentido, una posible línea de trabajo futuro podría ser la instrumentación progresiva de la cuenca por ejemplo estaciones para medir la precipitación, caudal y calidad de agua en la zona de San Pedro de Casta, con el fin de contar con series temporales más largas y detalladas."
+    },
+    {
+      "text": "Investigar cómo se mueve el agua en el acuífero mediante pruebas de bombeo, cálculos detallados y mediciones en manantiales.",
+      "quote": "Realizar investigaciones adicionales sobre la dinámica del acuífero, incluyendo pruebas de bombeo, modelación hidrogeológica detallada e instrumentación de manantiales."
+    },
+    {
+      "text": "Calcular el balance de agua de toda la cuenca, incluyendo el agua disponible, la demanda y los faltantes.",
+      "quote": "Se recomienda incorporar un balance hídrico integral de la cuenca, que incluya la oferta, demanda y déficits, a fin de contextualizar la relevancia de la recarga estimada y su contribución a la seguridad hídrica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

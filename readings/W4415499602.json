@@ -45,7 +45,8 @@
       ],
       "place": null,
       "period": "2007–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa y los Andes, el calor recorta las horas de trabajo de informales tanto bajo techo como al aire libre.",
@@ -65,7 +66,8 @@
       ],
       "place": null,
       "period": "2007–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, el calor reduce las horas trabajadas en la semana, sin señales de que se recuperen en la siguiente.",
@@ -85,9 +87,26 @@
       ],
       "place": null,
       "period": "2007–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio cubre la costa y las zonas altas, no la selva, y analiza efectos de corto plazo. No permite saber cómo cambiarían las horas trabajadas después de adaptaciones de largo plazo ni separar por completo sus causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las horas trabajadas con datos de encuestas y del tiempo en la costa y los Andes del Perú entre 2007 y 2015.",
+    "quote": "This paper combines longitudinal microdata on workers from household surveys with meteorological reanalysis data for Peru from 2007 to 2015."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo responden los trabajadores al calor a largo plazo y mejorar la identificación de quienes trabajan al aire libre.",
+      "quote": "Future research should explore these behavioural responses in greater depth and develop improved methods for identify-ing workers exposed to outdoor conditions, as this group is particularly vulnerable to temperature shocks."
+    },
+    {
+      "text": "Usar nuevas fuentes de datos para ubicar mejor los lugares de trabajo y calcular con más precisión el efecto del calor en las horas trabajadas.",
+      "quote": "Additionally, future studies should incorporate modern big data sources to more precisely identify individ-uals’ workplace locations and refine estimates of temperature shocks on time spent at work."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

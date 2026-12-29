@@ -54,7 +54,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": "2040–2050 y 2090–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, el retroceso glaciar elevaría en alrededor de 15% las pérdidas económicas de la central Cañón del Pato.",
@@ -79,7 +80,8 @@
       ],
       "place": "central hidroeléctrica Cañón del Pato",
       "period": "2040–2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El retroceso de los glaciares podría costar unos 170 millones de dólares adicionales hacia 2050 en la cuenca del río Santa.",
@@ -104,9 +106,17 @@
       ],
       "place": "cuenca del río Santa",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El cálculo se limita a la cuenca del río Santa y a los sectores de agricultura irrigada e hidroelectricidad. No permite estimar las pérdidas de todos los sectores ni de otras cuencas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los caudales y las pérdidas económicas futuras con y sin retroceso glaciar en la cuenca del río Santa, para 2040–2050 y 2090–2100.",
+    "quote": "This study quantifies the economic losses attributable specifically to glacier retreat in the hydropower and irrigation sectors of the Santa River Basin (Peru) for two future horizons (2040–2050 and 2090–2100) under three climate and socioeconomic scenarios (SSP1-2.6, SSP3-7.0, SSP5-8.5)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "sierra norte del Perú",
       "period": "1993–1994",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En febrero de 1997, las lluvias del sur provocaron desbordes y desastres en el Altiplano y Arequipa.",
@@ -67,9 +68,22 @@
       ],
       "place": "Altiplano y Arequipa",
       "period": "febrero de 1997",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis usó estaciones representativas, por lo que no describe cada localidad del país. Sus acumulados por mes pueden ocultar veranillos o lluvias intensas de pocos días.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de lluvia de estaciones de la sierra y la selva del Perú con sus valores normales durante cuatro periodos lluviosos, de 1993 a 1997.",
+    "quote": "Se evalúa el comportamiento pluviométrico a partir de registros de estaciones meteorológicas representativas y su comparación con los patrones climáticos normales."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar las lluvias en el Perú en periodos más cortos para detectar días secos o de lluvias intensas.",
+      "quote": "Dada la alt.a variabilidad de las precipitaciones en ef país, se recomienda realizar eI anáIisis de esta variable en una escala de tiempo menor, ya que en un análisis mensual evenEos tales como 1os veranillos o días con precipitaciones intensas no pueden ser detectados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

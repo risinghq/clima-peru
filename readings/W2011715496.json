@@ -42,7 +42,10 @@
       ],
       "place": "altiplano peruano y boliviano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En comunidades del altiplano peruano y boliviano, pocos agricultores elaboran sus propios pronósticos del tiempo.",
@@ -61,9 +64,19 @@
       ],
       "place": "altiplano peruano y boliviano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto presenta los resultados conjuntos de comunidades de Perú y Bolivia, sin distinguir cuáles corresponden a cada país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron las redes que usan agricultores de tres comunidades indígenas del altiplano peruano y boliviano para acceder a pronósticos del tiempo.",
+    "quote": "This research looks at the sources of forecast information used by farmers in three indigenous communities in the Bolivian and Peruvian Altiplano by examining networks used to access weather forecasts."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

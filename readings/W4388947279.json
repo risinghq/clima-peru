@@ -61,9 +61,19 @@
       ],
       "place": "Talara, Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo se basa en simulaciones y datos climáticos, no en una turbina probada en campo. No permite afirmar cuánta electricidad produciría realmente ni cuánto reduciría la contaminación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron por computadora el diseño de las aspas de una turbina en Piura con datos del Atlas Mundial del Viento y del aeropuerto de Talara.",
+    "quote": "Climatological data from the Global Wind Atlas and the Capitán FAP Víctor Montes Arias Airport in Talara, Piura, were used."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

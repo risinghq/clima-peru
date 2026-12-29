@@ -71,7 +71,10 @@
       ],
       "place": "finca San Alberto, Oxapampa",
       "period": "2024",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Oxapampa se desarrolló una forma de estimar el carbono en la parte aérea de pinos de sombra en cafetales sin talarlos.",
@@ -91,9 +94,24 @@
       ],
       "place": "finca San Alberto, Oxapampa",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se estudiaron 22 pinos de una sola finca y no se midieron sus raíces. Para aplicar las ecuaciones en lugares o árboles distintos de los estudiados, los autores recomiendan validarlas o ajustarlas con datos locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron y pesaron 22 pinos de sombra en un cafetal de Oxapampa entre enero y febrero de 2024 para calcular el peso seco de sus partes sobre el suelo.",
+    "quote": "The study was carried out during January and Feb-ruary 2024 at the San Alberto coffee plantation (10°34.2322´ S; 75°23.1897´ W; 1,900 m a.s.l.), located on the edge of the municipality of Oxapampa (Pasco region, Peru)."
+  },
+  "recommendations": [
+    {
+      "text": "Medir árboles de sombra de distintas regiones y evaluar las características de otras especies importantes de sombra.",
+      "quote": "To advance knowl-edge of agroforestry systems, future research should 276 Page 12 of 14 Agroforest Syst (2026) 100:276 Vol:. (1234567890) include measurements of the shade tree species from various regions and evaluate structural traits of other major shade tree species."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

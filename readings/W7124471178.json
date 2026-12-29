@@ -68,7 +68,10 @@
       ],
       "place": "comunidad de Cahuide, distrito de Huamachuco",
       "period": "2023–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Cahuide, el rendimiento de papa, cebada, quinua y habas subió 52% en promedio después de las obras de agua.",
@@ -91,7 +94,10 @@
       ],
       "place": "comunidad de Cahuide, distrito de Huamachuco",
       "period": "2023–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Cahuide, nueve vecinos, cuatro de ellos mujeres, formaron un comité para cuidar y ordenar el uso del agua.",
@@ -114,9 +120,24 @@
       ],
       "place": "comunidad de Cahuide, distrito de Huamachuco",
       "period": "2023–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no tuvo un grupo de comparación y solo siguió los cambios durante 18 meses. Por eso, no permite confirmar cuánto durarán los beneficios ni cómo funcionaría el sistema frente a sequías severas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mediciones de agua y cosechas antes y después de las obras, con seguimiento a 42 familias de Cahuide durante 18 meses.",
+    "quote": "Se implementó un diseño cuasi-experimental con zanjas de infiltración, qochas y sistemas de captación pluvial, monitoreando durante 18 meses a 42 familias."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si los beneficios de las obras en Cahuide se mantienen durante sequías severas y otros eventos climáticos extremos.",
+      "quote": "Si bien la magnitud de los cambios sugiere causalidad, se requieren estudios longitudinales para confirmar la persistencia de los beneficios frente a eventos climáticos extremos, como las sequías severas (21)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

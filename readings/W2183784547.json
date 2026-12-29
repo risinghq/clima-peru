@@ -41,7 +41,8 @@
       ],
       "place": "Sechura",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pisco, El Niño puede traer una bonanza económica cuando aumenta la pesca de concha de abanico.",
@@ -63,7 +64,8 @@
       ],
       "place": "Pisco",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los pescadores de Sechura y Pisco dependen mucho del mar y tienen pocas actividades alternativas para enfrentar los golpes.",
@@ -86,9 +88,34 @@
       ],
       "place": "Sechura y Pisco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo estudió solo dos comunidades, Sechura y Pisco, por lo que sus resultados no representan automáticamente a toda la pesca del Perú. No permite estimar cuánto aumentarán los eventos de El Niño ni atribuir cada cambio de ingresos únicamente al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Caracterizaron los medios de vida y las respuestas de pescadores ante El Niño en Sechura y Pisco, en el norte y el sur del Perú.",
+    "quote": "The thesis characterized fishermen livelihoods and how they responded to El Niño events in two sites in the North (Sechura) and South (Pisco) of Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar iniciativas para reducir el riesgo de desastres en las comunidades pesqueras del norte.",
+      "quote": "Additionally, the damages of the devastating floods in the North poses considerable strain on livelihoods and disaster risk reduction initiatives in these communities are needed."
+    },
+    {
+      "text": "Aplicar una gestión que se adapte a los cambios y se centre en diversificar los medios de vida, la migración y los derechos de propiedad.",
+      "quote": "With El Niño being a recurrent phenomenon on the Peruvian shores, expected to increase in frequency due to global climate change, adaptive management strategies focusing on diversification of livelihoods, migration and property rights are imperative."
+    },
+    {
+      "text": "Evaluar con cuidado los cambios en el régimen de acceso a la pesca antes de aplicarlos.",
+      "quote": "With the current chorus of dissatisfaction and trend towards regionalization of the fishery, changes in this property right regime should be carefully evaluated before being implemented."
+    },
+    {
+      "text": "Incorporar los hallazgos en investigaciones ecológicas y biológicas sobre la pesca artesanal, especialmente durante El Niño.",
+      "quote": "This work is, hitherto, one of the few empirical studies exploring fishermen livelihoods in Peru and further research is warranted as well as the incorporation of the findings into ecological and biological studies looking at the dynamics of the artisanal fisheries, especially in the context of El Niño."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

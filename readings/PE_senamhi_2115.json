@@ -43,7 +43,8 @@
       ],
       "place": "Sicuani",
       "period": "2030-2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pampas, Apurímac y Urubamba, podría llover más en verano y menos durante los meses secos hacia 2030-2039.",
@@ -61,7 +62,8 @@
       ],
       "place": "cuencas Pampas, Apurímac y Urubamba",
       "period": "2030-2039",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cuencas Pampas, Apurímac y Urubamba, las sequías podrían durar menos y afectar menos territorio entre 2012 y 2059.",
@@ -79,9 +81,19 @@
       ],
       "place": "cuencas Pampas, Apurímac y Urubamba",
       "period": "2012-2059",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las cifras futuras son simulaciones bajo el escenario A1B, no predicciones seguras. Los autores piden tomar con mucha precaución los resultados de Angostura y revisar los datos del río Paucartambo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Incluir la demanda de agua en cálculos posteriores para los puntos Km 105, Pte. Cayac y Pampas.",
+      "quote": "Para los puntos de Km 105, Pte. Cayac y Pampas se tiene buenos resultados y se recomendaría mejorar los cálculos considerando la inclusión de la demanda en una etapa posterior."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

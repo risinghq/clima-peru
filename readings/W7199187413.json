@@ -44,7 +44,8 @@
       ],
       "place": "caserío El Arenal, Jayanca",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En El Arenal, en Jayanca, la calamina y las pocas aberturas contribuyen al calor dentro de las viviendas.",
@@ -64,7 +65,8 @@
       ],
       "place": "caserío El Arenal, Jayanca",
       "period": "enero–diciembre de 2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En El Arenal, un prototipo de vivienda adaptada al clima alcanzaría una temperatura interior de 24 °C.",
@@ -87,9 +89,28 @@
       ],
       "place": "caserío El Arenal, Jayanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio analizó seis viviendas y recomienda medir el clima durante al menos cinco años. El prototipo fue simulado y presentado a los pobladores, pero no se construyó ni se comprobó su desempeño real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la temperatura en seis viviendas de El Arenal, Jayanca, durante 2022, y analizaron datos del clima y las características de las viviendas.",
+    "quote": "Tabla 1: Análisis de la temperatura al interior de cada una de las viviendas, analizadas durante los meses de enero a diciembre del 2022."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer normas de vivienda para cada región del país que respondan al clima de cada lugar.",
+      "quote": "Se sugiere ampliar el reglamento EM110 ligados a las infraestructuras de vivienda, por lo que se rige un mismo diseño para todos, puesto que el criterio de diseño de cada sector correspondería a un clima diferente, se aconseja una normativa para vivienda por cada región del país, con la finalidad que cada diseño de vivienda responda coherentemente al clima de cada lugar y así elegir de mejor manera la materialidad de cada proyecto respondiendo a los parámetros climáticos de cada cuidad."
+    },
+    {
+      "text": "Analizar los cambios del clima durante entre 5 y 20 años en futuras investigaciones, incluidos los fenómenos de El Niño.",
+      "quote": "Para futuras investigaciones se recomienda que los parámetros climáticos sean analizados en un rango mínimo de 5 años y un máximo de 20 años, a fin de contrastar de manera más precisa los cambios climáticos que sea suscitados en ese periodo de tiempo incluyendo los fenómenos del niño."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

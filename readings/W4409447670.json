@@ -63,7 +63,8 @@
       ],
       "place": "costa peruana entre 4°S y 18°S",
       "period": "2003–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a Perú, el área donde suben aguas profundas se reduce con El Niño fuerte y crece con La Niña fuerte.",
@@ -93,7 +94,8 @@
       ],
       "place": "costa peruana entre 4°S y 18°S",
       "period": "2003–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre 2003 y 2019, el área donde suben aguas profundas frente a Perú mostró una tendencia a disminuir.",
@@ -123,9 +125,17 @@
       ],
       "place": "costa peruana entre 4°S y 18°S",
       "period": "2003–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El índice representa la extensión física del afloramiento, no mide directamente la abundancia de peces, el plancton ni la productividad marina. La tendencia solo cubre 2003–2019 y no permite afirmar que continuará igual en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el área entre la costa y el frente de aguas frías frente al Perú con datos satelitales de temperatura del mar, de 2003 a 2019.",
+    "quote": "La posición del FT se obtuvo de la ubicación del máximo gradiente de temperatura superficial del mar (TSM), por latitud, entre los 4°S –18°S, utilizando datos satelitales de TSM de MUR-JPL-L4-GLOB-v4.1, entre 2003 y 2019."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

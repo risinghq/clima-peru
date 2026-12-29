@@ -75,7 +75,10 @@
       ],
       "place": "valle del Chillón",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el valle del Chillón, enterrar un tanque para producir biogás a 1,1 metros ayudó a mantener estable su temperatura.",
@@ -98,9 +101,24 @@
       ],
       "place": "valle del Chillón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo prueba el diseño en un caso del valle del Chillón, por lo que no confirma el mismo rendimiento en otras regiones o escalas. Los autores señalan que aún falta evaluar su efecto en las cadenas agrícolas y en la economía local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mezclas de residuos y estiércol con cálculos y midieron el biogás, el metano y la temperatura en el valle del Chillón.",
+    "quote": "The PCA data were obtained by combining direct experimental measurements and theoretical estimates based on the Buswell equation."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el uso de sensores para vigilar el biodigestor en tiempo real y su impacto en la agricultura y la economía local.",
+      "quote": "Future research should explore the integration of advanced technologies, such as sensors for real-time monitoring, and evaluate the impact of the biodigester on agricultural value chains and local economic systems."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

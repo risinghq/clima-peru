@@ -37,7 +37,8 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana había retrasos en acuerdos de tierras para cultivar junto a árboles y criar animales.",
@@ -56,9 +57,17 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La revisión se basa en la información disponible y no determina si las limitaciones se deben al diseño legal y organizativo o a problemas de gestión. Tampoco permite medir cuánto han cambiado la deforestación o el uso de especies.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información disponible sobre la gestión de los bosques en el Perú, en particular en la Amazonía, y su marco legal y de gobierno.",
+    "quote": "A review of the situation of forest management in Peru is carried out, particularly in the Amazon region, using the United Nations' definition of sustainable forest management as a reference."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

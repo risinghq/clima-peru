@@ -99,9 +99,28 @@
       ],
       "place": null,
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no separa los resultados de Perú de los de Canadá y Uganda. Tampoco mide cambios concretos en la salud de las comunidades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 114 personas y conversaron en 23 grupos con 177 participantes vinculados al proyecto en Canadá, Uganda y Perú.",
+    "quote": "Semi-structured interviews (n = 114) and focus groups (n = 23, 177 participants) were conducted with faculty-based researchers, institutional partners, community members, students, and trainees involved in the IHACC project in Canada, Uganda, and Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Dedicar tiempo a desarrollar el trabajo de adaptación con los aliados.",
+      "quote": "CBA holds significant promise in a health adaptation context, but only in the ‘right’ circumstances, where considerable time is spent developing the work with partners."
+    },
+    {
+      "text": "Dar seguimiento y evaluar continuamente el avance del trabajo de adaptación.",
+      "quote": "There are also significant challenges of conducting CBA which can have unintended negative consequences, with results emphasizing the importance of managing the tension between health research and tangible and immediate benefits; developing a working architecture for collective impact, including team building, identification of common goals, and meaningful engagement of knowledge users; and the need to continuously monitor and evaluate progress."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

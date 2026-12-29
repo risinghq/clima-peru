@@ -59,7 +59,8 @@
       ],
       "place": "distrito de Santiago de Surco",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Aunque Santiago de Surco tiene muchas áreas verdes, no alcanza el mínimo recomendado de ocho metros cuadrados por habitante.",
@@ -82,9 +83,17 @@
       ],
       "place": "distrito de Santiago de Surco",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide directamente cuánto baja la temperatura en los parques ni demuestra que reduzcan el calor en Surco. La evaluación detallada se hizo en ocho parques, por lo que sus resultados no describen necesariamente cada parque del distrito.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron ocho parques y su distribución en Santiago de Surco, Lima, y compararon los resultados con los niveles de ingreso del distrito.",
+    "quote": "Para hacerla, se han evaluado ocho parques y su distribución, integrando los resultados de esta evaluación con los niveles socioeconómicos del distrito."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

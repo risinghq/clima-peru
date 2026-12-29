@@ -44,9 +44,30 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "1969–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El balance solo considera agua superficial; no incluye aportes subterráneos ni los efectos de El Niño y La Niña. Por eso no representa necesariamente las condiciones de cada lugar ni los años extremos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvia, temperatura, viento, sol, humedad y caudales de la cuenca del Rímac entre 1969 y 1999.",
+    "quote": "En el trabajo de gabinete se realiza el procesamiento automático de la información de precipitación, temperatura, viento, horas de sol, humedad relativa y caudales medios mensuales de la cuenca del río Rímac, con el fin de caracterizar el régimen hidrológico y meteorológico de la cuenca, para lo cual se seleccionó como período el comprendido entre 1969 hasta 1999, abarcando un total de 31 años."
+  },
+  "recommendations": [
+    {
+      "text": "Comparar los resultados sobre el agua superficial del Rímac con mediciones tomadas en la zona.",
+      "quote": "Los resultados obtenidos del análisis efectuado en gabinete, es recomendable contrastarlos con información de campo, ya que el balance hídrico superficial han sido obtenidas mediante análisis regionales que nos permiten de una manera practica representar el comportamiento espacial y temporal de cada una de las variables analizadas, sin embargo e indispensable contar con información medida de la zona para su contraste."
+    },
+    {
+      "text": "Actualizar el cálculo del agua superficial disponible en la cuenca del Rímac.",
+      "quote": "Considerándose, la ocurrencia de eventos extremos como son el Fenómeno El Niño y La Niña, aunado las condiciones hidráulicas hidrológicas dinámicas de la cuenca pueden modificar las series de tiempo, por lo que es recomendable actualizar el estudio del balance hídrico superficial."
+    },
+    {
+      "text": "Mantener actualizada la base de datos de la cuenca del Rímac para renovar los resultados periódicamente.",
+      "quote": "Es importante que se mantenga actualizado la base de datos, que se ha elaborado para el desarrollo del presente estudio bajo el sistema de Información Geográfica, con el fin de poder actualizar los resultados en forma periódica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

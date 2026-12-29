@@ -59,7 +59,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Al final de la última glaciación, los hielos de la Cordillera Blanca avanzaron en dos momentos separados.",
@@ -79,9 +80,17 @@
       ],
       "place": "Cordillera Blanca",
       "period": "hace aproximadamente 29 000 y 16 500 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las edades de los depósitos son estimaciones calculadas a partir de muestras. El texto disponible no precisa la incertidumbre de esas estimaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las edades de tres grupos de depósitos glaciares en la Cordillera Blanca del centro de Perú con datos nuevos de esos depósitos.",
+    "quote": "Based on new 10Be data for moraines in the Cordillera Blanca of central Peru, we have calculated model ages of three sets of Pleistocene glacial moraines."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

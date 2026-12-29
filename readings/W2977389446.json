@@ -42,7 +42,8 @@
       ],
       "place": null,
       "period": "2007–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, más lluvia dos semanas antes se relacionó con muchos más casos agudos en posibles brotes de 2000 a 2006.",
@@ -64,9 +65,26 @@
       ],
       "place": null,
       "period": "2000–2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio encontró asociaciones, no permite afirmar que la temperatura o la lluvia causen los brotes. No incluyó la cantidad de mosquitos y sus autores señalan que incorporarla permitiría estimar mejor la relación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los casos registrados de enfermedad de Carrión con datos semanales de temperatura y lluvia en los distritos del Perú entre 2000 y 2016.",
+    "quote": "Se empleó la base de datos del sistema de vigilancia de la Bartonelosis del Centro de Control y Prevención de Enfermedades del Perú, durante el periodo 2000 – 2016, y los datos de temperatura ambiental (ºC) y precipitaciones pluviales (mm/día), obtenidos de satélites y modelos atmosféricos de la NASA por semana epidemiológica (SE)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar la relación entre el clima y la enfermedad de Carrión tomando en cuenta la cantidad de mosquitos transmisores.",
+      "quote": "Sin embargo, se sugiere estudios que involucren la densidad vectorial como parte del modelo para tener una mejor estimación de dicha asociación."
+    },
+    {
+      "text": "Evaluar a profundidad la relación entre el clima y la enfermedad de Carrión en otras zonas donde la enfermedad es frecuente.",
+      "quote": "Aunque la asociación entre factores climáticos y Bartonelosis debe evaluarse a profundidad y en otras áreas donde la enfermedad es prevalente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -64,7 +64,8 @@
       ],
       "place": "Perú",
       "period": "2000–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los factores relacionados con la deforestación no pesan igual en la costa, los Andes y las selvas del Perú.",
@@ -85,9 +86,22 @@
       ],
       "place": "Perú",
       "period": "2000–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que la calidad y disponibilidad de los datos nacionales todavía limita la comprensión de este proceso. El análisis identifica relaciones, pero no demuestra que cada factor sea la causa única de la deforestación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon nueve factores con la pérdida de bosques en distritos del Perú, a escala nacional y en cuatro regiones, entre 2000 y 2020.",
+    "quote": "We conducted five path analyses, one for the national scale and the others for the four regions, using the district as a spatial unit."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la calidad y disponibilidad de los datos nacionales sobre la deforestación.",
+      "quote": "However, improving the quality and availability of national data is essential for further advancing our understanding of this complex process."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

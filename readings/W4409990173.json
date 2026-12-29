@@ -56,7 +56,8 @@
       ],
       "place": "Characato",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Reforestar con queñuales podría mejorar el abastecimiento de agua en Characato, incluso si disminuyen las lluvias.",
@@ -80,7 +81,10 @@
       ],
       "place": "Characato",
       "period": "hacia 2035",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Characato, reforestar no bastaría para cubrir toda el agua que necesita la agricultura si disminuyen las lluvias.",
@@ -105,9 +109,36 @@
       ],
       "place": "Characato",
       "period": "hacia 2035",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados sobre el agua son estimaciones basadas en datos limitados y pocos escenarios; no son una predicción segura. Los autores señalan que hacen falta mediciones en campo para comprobar cómo los bosques contribuyen a reponer el agua subterránea.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo escenarios de pérdida y recuperación de bosques y menor lluvia en la cuenca oriental del Chili, usando datos de lluvia de 1970 a 2020.",
+    "quote": "The “Baseline scenario” simulates the hydrological system under conditions of land cover representative of 2018 and it uses historical monthly climate data for the period 1970–2020."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar y reforestar las zonas degradadas de las cabeceras de la cuenca oriental del Chili.",
+      "quote": "The results underscore the urgent need for conservation and refor-estation efforts in degraded headwater areas, reinforcing the role of Polylepis forests as a key component of climate adaptation in Andean basins."
+    },
+    {
+      "text": "Hacer seguimiento a largo plazo de la reforestación y del manejo de la cuenca oriental del Chili.",
+      "quote": "Long-term monitoring of reforestation initiatives and watershed management interventions is essential to assess their impact on water security and climate resilience in the eastern sub-basin of the Chili River."
+    },
+    {
+      "text": "Investigar en campo cómo se infiltra y almacena el agua en los suelos y cómo se recargan las aguas subterráneas.",
+      "quote": "Further field-based research is needed to substantiate these results with empirical data on infiltration, soil moisture retention and recharge processes."
+    },
+    {
+      "text": "Investigar los niveles de falta de agua para ajustar los límites que permiten evaluar la resistencia del sistema.",
+      "quote": "Future research should focus on refining drought thresholds to better reflect the resilience of the water system to different levels of unmet demand."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

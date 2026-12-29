@@ -41,7 +41,8 @@
       ],
       "place": "costa peruana",
       "period": "abril-junio de 1994",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tumbes, la lluvia de enero superó en 512 % lo normal, mientras marzo también fue más lluvioso.",
@@ -64,9 +65,17 @@
       ],
       "place": "Tumbes",
       "period": "enero-marzo de 1994",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe condiciones observadas durante el verano y otoño de 1994, pero no permite saber si estos cambios se mantuvieron después ni atribuir impactos concretos en la población o la producción.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos internacionales sobre las condiciones del mar y de la atmósfera en el Pacífico tropical durante el verano y otoño de 1994.",
+    "quote": "El documento, elaborado con datos internacionales, sirvió para alertar sobre patrones climáticos atípicos y su impacto en el Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

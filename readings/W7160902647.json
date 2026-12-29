@@ -118,9 +118,22 @@
       ],
       "place": "meseta de Sibinacocha",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide directamente cuánta agua aporta cada fuente a cada bofedal. Además, el inventario de bofedales tuvo validación limitada y podría sobreestimar su superficie.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Mapearon los bofedales y las formas del terreno en Vilcanota y Quelccaya con imágenes satelitales y visitas de campo en 2023 y 2024.",
+    "quote": "We used these data sets to produce a new geomorphological map in ESRI ArcMap Pro of the Cordillera Vilcanota and Quelccaya area, focusing on lacustrine and fluvial landforms and bofedales wet-lands, alongside the glacial geomorphology."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar los bofedales en las estrategias de adaptación a largo plazo para reducir el riesgo de escasez de agua en los Andes tropicales.",
+      "quote": "Therefore, bofedales wetlands should be inte-grated into long-term adaptation strategies to counteract the risk of mountain water insecurity across the tropical Andes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

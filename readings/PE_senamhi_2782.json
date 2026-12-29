@@ -51,7 +51,8 @@
       ],
       "place": "Santa Anita y Ñaña",
       "period": "2018–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante la ola de calor, San Juan de Lurigancho estuvo hasta 3,5 °C más caliente de noche que una zona rural.",
@@ -75,9 +76,34 @@
       ],
       "place": "San Juan de Lurigancho",
       "period": "28–30 de enero de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las estaciones cubrieron solo seis distritos urbanos y dos zonas rurales, por lo que los resultados no representan por igual toda la provincia. La tendencia histórica se estimó con datos interpolados y debe tomarse como una aproximación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon temperaturas horarias de seis estaciones urbanas y dos rurales en la provincia de Lima, de enero de 2018 a marzo de 2020.",
+    "quote": "La ICU se calculó mediante la diferencia de lastemperaturas del aire cada hora entre el espacio urbano y rural, también llamada ICU atmosférica porque utiliza la temperatura del aire."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar un sistema de vigilancia del calor urbano en la provincia de Lima y mejorar la red de estaciones meteorológicas.",
+      "quote": "La existencia de ICU en la provincia de Lima es un hecho, por ende, es necesario implementar un sistema de vigilancia de ICU, optimizando la red de observación meteorológica automática, además de modelos urbanos parametrizados de ICU, sumado a variables demográficas, espaciales y ambientales que sirvan como herramientas de gestión y sostenibilidad urbana."
+    },
+    {
+      "text": "Aumentar la cantidad de estaciones meteorológicas automáticas en la provincia de Lima.",
+      "quote": "Se recomienda incrementar la cobertura de estaciones meteorológicas automáticas en la provincia de Lima para continuar con el desarrollo de estudios en el campo de la climatología urbana, considerando que solo los registros amplios y continuos de datos permitirán profundizar las investigaciones sobre potenciales impactos de la variabilidad climática y las ICU."
+    },
+    {
+      "text": "Investigar cómo se comporta el calor urbano en Lima ante temperaturas extremas y olas de calor.",
+      "quote": "La relación de las ICU y las temperaturas máximas del aire pueden tener una relación no lineal, siendo necesario profundizar los estudios sobre la dinámica de la meteorología urbana, a fin de conocer el comportamiento de las ICU respecto a valores extremos de la temperatura del aire y olas de calor."
+    },
+    {
+      "text": "Evaluar los efectos del calor urbano en la contaminación del aire de la provincia de Lima.",
+      "quote": "Finalmente, se recomienda continuar con el desarrollo de estudios complementarios, como la evaluación de proyecciones de ICU con los escenarios climáticos en la ciudad de la provincia de Lima, dado que el calentamiento urbano es uno de los aspectos más resaltantes en la lista de riesgos debido al cambio climático; asimismo, evaluar los efectos de las ICU en los niveles de contaminación atmosférica, dado sus impactos en la salud de la población."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

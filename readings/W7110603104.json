@@ -41,9 +41,22 @@
       ],
       "place": "Carhuaz, valle del río Santa",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La evaluación compara la vulnerabilidad de las comunidades, pero no permite afirmar cuándo ocurrirá un desborde ni cuál será su magnitud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la vulnerabilidad de las comunidades del valle del río Santa con datos del censo, información cualitativa y una revisión de publicaciones.",
+    "quote": "This thesis integrates a comprehensive literature review on vulnerability and risk assessments linked to GLOFs and glacier-related hazards, a secondary qualitative analysis, and the application of a Social Vulnerability Index (SVI) that integrates both quantitative census data and qualitative insights to assess vulnerability at the community level."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar la infraestructura para aumentar la resistencia de las comunidades del valle del río Santa.",
+      "quote": "Recommendations include infrastructure improvement projects to increase resilience."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

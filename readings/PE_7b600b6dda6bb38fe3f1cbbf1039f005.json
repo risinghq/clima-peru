@@ -44,7 +44,8 @@
       ],
       "place": "Pimentel",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En aguas estancadas de Lambayeque se encontraron bacterias que resistían varios medicamentos de uso común.",
@@ -65,9 +66,22 @@
       ],
       "place": "Lambayeque",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Solo se tomaron muestras en cuatro distritos y no se siguieron los cambios de los microorganismos con el tiempo. Los autores tampoco confirmaron mediante análisis molecular los genes relacionados con la resistencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras de agua estancada de cuatro zonas de Lambayeque durante la emergencia por El Niño costero.",
+    "quote": "Nuestro objetivo fue evaluar la calidad microbiológica de las aguas estancadas en la región de Lambayeque, Perú, durante el estado de emergencia causado por el fenómeno El Niño-costero mediante un estudio transversal realizado en cuatro distritos de Lambayeque: (Centro de Chiclayo, Mocupe, San José y Pimentel), Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar de forma continua en Perú la aparición y reaparición de enfermedades infecciosas asociadas con fenómenos climáticos.",
+      "quote": "It is necessary in Peru, a country with a high prevalence of infectious diseases and vulnerable to climate change, that continuous monitoring of emergencies and re-emergencies of infectious diseases associated with climatic phenomena be developed in order to prevent and mitigate their consequences for health and environmental (Ogden, 2018)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

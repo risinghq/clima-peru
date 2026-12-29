@@ -64,9 +64,36 @@
       ],
       "place": "Regiones amazónicas del Perú",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las proyecciones suponen que las tendencias actuales continúan; no son una predicción segura. El análisis tampoco demuestra que el compromiso voluntario haya causado la reducción observada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos oficiales de deforestación de 30 regiones de Brasil, Indonesia, México y Perú, con datos peruanos hasta 2018.",
+    "quote": "We obtained deforestation data from the official forest monitoring systems of Brazil, Indonesia, Mexico, and Peru, respectively (Stickler et al., 2018b; Supplementary Text S1)."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar las metas de deforestación y sus puntos de partida a la historia de cada región.",
+      "quote": "However, we argue that it would be important to tailor targets and the baselines they use to recognize jurisdictions’ different histories, such that they are ambitious but realistic."
+    },
+    {
+      "text": "Investigar cómo se gastaron los fondos recibidos y cuánto dinero público se destinó a reducir la deforestación.",
+      "quote": "These represent important areas of future research to help understand more clearly why some jurisdictions may not be able to fulfill commitments such as the RBD."
+    },
+    {
+      "text": "Investigar la aplicación y los efectos de las medidas para proteger bosques y promover prácticas sostenibles.",
+      "quote": "An important area for further research into the policy conditions that favor achievement of voluntary commitments is the type, quality, implementation, and impact of interventions created to protect forests or encourage stakeholders to engage in sustainable practices."
+    },
+    {
+      "text": "Investigar la capacidad de los gobiernos regionales para hacer cumplir las normas que podrían reducir la deforestación.",
+      "quote": "It would also be important to further research the enforcement capacities of subnational governments in terms of the policies in place that may contribute to reducing deforestation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

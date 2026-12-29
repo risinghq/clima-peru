@@ -99,7 +99,8 @@
       ],
       "place": "La Yarada-Los Palos, cuenca del Caplina",
       "period": "2015–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Tacna, el calor invernal aparece como la causa más probable de dos fuertes caídas en la cosecha de aceituna.",
@@ -119,7 +120,8 @@
       ],
       "place": "costa de Tacna",
       "period": "2015–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, la cosecha de aceituna del huerto estudiado en Tacna podría caer 89 % hacia 2051–2070.",
@@ -142,9 +144,30 @@
       ],
       "place": "costa de Tacna",
       "period": "2051–2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre un solo huerto y ocho campañas útiles; sus resultados no se pueden trasladar sin recalibración a otras zonas o variedades. Las proyecciones son estimaciones de sensibilidad: no incluyen cambios de variedades, adaptación ni cambios en la forma de las temperaturas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas diarias de 2015 a 2025 con los registros de cosecha de 11 parcelas de un huerto de Tacna durante ocho temporadas.",
+    "quote": "We combined in situ daily meteorology (2015–2025) with yield records from eleven Sevillana–Ascolana parcels (88 parcel-years over eight seasons) and fitted a year-level log-OLS model with mean chill-window and fruit-growth temperatures, validated by year-block bootstrap, permutation, a closed-form Bayesian posterior, and a parcel-year mixed model."
+  },
+  "recommendations": [
+    {
+      "text": "Sustituir las variedades de olivo por otras que necesiten menos frío y enfriar las copas de los árboles en reposo en la costa peruana.",
+      "quote": "Adaptation strategy should target chill-window temperature through varietal substitution toward lower-chill cultivars and evaporative cooling of the dormant canopy, rather than summer-season heat mitigation."
+    },
+    {
+      "text": "Ampliar la investigación a varios huertos de los valles de Sama, Caplina e Ilo para comprobar si los resultados cambian entre lugares.",
+      "quote": "Inter-parcel variability is small (parcel ICC ≈ 0; Section 2.7), but a multi-farm extension across the Sama, Caplina, and Ilo olive valleys of southern Peru would allow the chill-attribution result to be tested for spatial heterogeneity across the regional climate gradient."
+    },
+    {
+      "text": "Medir el número de aceitunas y el peso de cada fruto en próximas cosechas de Tacna para precisar las causas de las pérdidas.",
+      "quote": "Directly measuring fruit count and individual fruit weight in https://doi.org/10.3390/agronomy16121124 Agronomy 2026, 16, 1124 24 of 30 subsequent campaigns would refine the partition between these two pathways and is identified as a follow-up work item."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

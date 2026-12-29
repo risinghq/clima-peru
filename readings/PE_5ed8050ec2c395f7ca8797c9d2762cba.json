@@ -43,7 +43,8 @@
       ],
       "place": "comunidades de Chalhuas y Sallahuachac",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Chalhuas y Sallahuachac, las vacas producen casi la mitad de leche en la época seca que en la lluviosa.",
@@ -66,9 +67,17 @@
       ],
       "place": "Valle del Mantaro",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La prueba de laboratorio no demuestra que el tratamiento aumente por sí solo la producción de leche en las vacas. La encuesta se realizó en dos comunidades, por lo que sus resultados no representan a todo el Valle del Mantaro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon pajas de cebada y avena con distintos tratamientos en Chalhuas y Sallahuachac, Junín, tras almacenarlas durante un mes.",
+    "quote": "Los tratamientos evaluados fueron: control, 5% de úrea y 2% de úrea + 3% de hidróxido de calcio, siendo las pajas tratadas almacenadas herméticamente en bolsas plásticas durante un mes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

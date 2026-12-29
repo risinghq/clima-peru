@@ -107,7 +107,8 @@
       ],
       "place": "nevado Quelccaya",
       "period": "2014–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el lago Sibinacocha, más de un tercio de las horas con precipitación fueron de lluvia en 2024.",
@@ -131,9 +132,17 @@
       ],
       "place": "lago Sibinacocha",
       "period": "2017–2026",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los registros no cubren todos los años ni tienen la misma duración en cada estación. Las mediciones de temperatura, nieve y precipitación tienen incertidumbres, por lo que no permiten atribuir cambios a una sola causa ni generalizarlos a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron datos del tiempo con cinco estaciones en la cordillera Vilcanota entre 2012 y 2026.",
+    "quote": "Here, we present quality-controlled meteorological datasets (between 2012 and 2026) from five automatic weather stations (AWSs) spanning elevations from 4,895 to 6,349 m: Lake Sibinacocha (4,895 m), Murmurani Alto (5,050 m), Osjollo Anante (5,540 m), Quelccaya Ice Cap (5,650 m), and Ausangate (6,349 m)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

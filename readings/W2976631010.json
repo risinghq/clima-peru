@@ -53,9 +53,28 @@
       ],
       "place": "hogares rurales del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las simulaciones mantienen los mismos cultivos y no incorporan la adaptación de los agricultores. Tampoco incluyen cambios en eventos extremos ni en el empleo y los salarios fuera de la agricultura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo el clima podría afectar la alimentación en el Perú con encuestas de hogares de 2005 a 2012 y proyecciones climáticas para 2050.",
+    "quote": "The data used comes from four principal sources: 1) The National Household Survey (ENAHO, INEI) (four rounds, between 2005 and 2012); 2) Special anthropometric module (ENAHO 2012, INEI); 3) Historic climate data; multiple meteorological seasons (SENAMHI, National Service of Meteorology and Hydrology), and; 4) Future climate scenarios from three different Global Climate Model (ESMs) projections, downscaled to Peru in 10km grids."
+  },
+  "recommendations": [
+    {
+      "text": "Aumentar la inversión en infraestructura y educación rurales, especialmente en las zonas más rezagadas de la sierra.",
+      "quote": "With or without climate change, to fight hunger in Peru the focus must continue on increasing investment on rural public goods (infrastructure and education) with a focalized effort on the most lagging places (especially in the sierra region), and continue with the improved targeting of social protection programs."
+    },
+    {
+      "text": "Mejorar la atención de los programas de protección social para llegar a la población más vulnerable del Perú.",
+      "quote": "In the case of Peru, these policies are those that have been generally emphasized in the literature before the rise in CC awareness, like investment in public goods (education and infrastructure) as a way to alleviate market imperfections, while supporting the most vulnerable population with well-targeted social protection schemes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

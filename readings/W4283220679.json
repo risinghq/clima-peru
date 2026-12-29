@@ -43,9 +43,19 @@
       ],
       "place": "bosque seco El Cañoncillo",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La cifra es una estimación de la biomasa aérea de los algarrobos, no de todo el carbono almacenado en el bosque. El estudio no permite saber cuánto carbono se captura cada año ni cuánto se reducirían las emisiones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron 283 algarrobos en diez parcelas del bosque El Cañoncillo, en La Libertad, y calcularon el carbono de su biomasa aérea con tres ecuaciones.",
+    "quote": "Se midieron 283 individuos de P. pallida que se encuentran dentro de 10 parcelas de 0.1 ha, ubicadas de forma sistemática conforme a los estratos fisiográficos presentes en el algarrobal de 1494.09 ha del bosque."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

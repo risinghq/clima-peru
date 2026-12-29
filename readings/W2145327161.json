@@ -117,7 +117,10 @@
       ],
       "place": "bosque tropical húmedo de la Amazonía peruana",
       "period": "2000–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Ocho de cada diez hectáreas de bosque perdido en la Amazonía peruana se concentraron en San Martín, Loreto, Ucayali, Huánuco y Madre de Dios.",
@@ -144,7 +147,8 @@
       ],
       "place": "San Martín, Loreto, Ucayali, Huánuco y Madre de Dios",
       "period": "2000–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, la sequía extrema de 2005 coincidió con la mayor superficie de bosque quemada entre 2000 y 2011.",
@@ -169,9 +173,22 @@
       ],
       "place": "Amazonía peruana",
       "period": "2005–2006",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras por departamento no permiten medir con precisión la tendencia de cada departamento, porque se repartieron usando un mapa y una muestra pequeña. La categoría de bosque primario puede incluir bosques secundarios maduros difíciles de distinguir.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes de satélite del bosque tropical húmedo de la Amazonía peruana entre 2000 y 2011 para elaborar mapas anuales de pérdida de bosque.",
+    "quote": "The available archive of Landsat imagery (11 654 scenes) was processed and employed for change detection to obtain annual gross forest cover loss maps."
+  },
+  "recommendations": [
+    {
+      "text": "Usar imágenes de satélite ya procesadas para elaborar mapas nacionales de cambios en los bosques.",
+      "quote": "Alternatively, we advocate the use of pre-processed data in the form of national time-series metrics and compo-sites."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

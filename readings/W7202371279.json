@@ -59,7 +59,8 @@
       ],
       "place": "cuenca del río Perené",
       "period": "2000–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En junio y julio, más de ocho de cada diez hectáreas del Perené presentan baja susceptibilidad a deslizamientos.",
@@ -85,9 +86,22 @@
       ],
       "place": "cuenca del río Perené",
       "period": "2000–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El mapa sirve como línea base regional, pero no permite diseñar obras específicas de estabilización. Para eso, los autores señalan que hacen falta estudios geotécnicos locales de campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la propensión a deslizamientos en la cuenca del río Perené con datos de lluvia, pendientes, vegetación y rocas de 2000 a 2024.",
+    "quote": "Utilizando la plataforma Google Earth Engine (GEE), se estructuró un algoritmo de análisis multicriterio automatizado que integró dinámicamente datos climáticos de precipitación del producto CHIRPS v2.0, características de pendientes en grados sexagesimales derivadas de SRTM, la dinámica mensual de la cobertura vegetal mediante el NDVI del sensor MODIS (MOD13Q1) y variables litológicas de INGEMMET para el periodo histórico multianual 2000-2024."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar las zonas prioritarias de la cuenca del Perené con perforaciones, calicatas y pruebas de suelo antes de diseñar obras de estabilización.",
+      "quote": "La integración de los mapas mensuales generados en formato GeoTIFF dentro de entornos SIG permite optimizar la identificación de zonas prioritarias, las cuales deberán ser evaluadas mediante perforaciones diamantinas, calicatas y ensayos normalizados de mecánica de suelos con el fin de asegurar el éxito de las acciones preventivas y mitigar los desastres de origen natural en la selva central."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

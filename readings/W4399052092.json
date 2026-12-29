@@ -76,7 +76,8 @@
       ],
       "place": "Altiplano andino",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La chilligua almacena mucho carbono en sus tallos en los pastizales andinos del Perú, además de crecer en condiciones duras.",
@@ -93,9 +94,29 @@
       ],
       "place": "pastizales andinos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber cuánto carbono almacena la especie ni cuánto contribuye a reducir las emisiones. Tampoco determina cómo cambiarán sus poblaciones con el cambio climático; los autores piden estudios demográficos para evaluarlo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Organizar el manejo y la conservación de la chilligua, en especial en los asentamientos indígenas andinos.",
+      "quote": "Adaptive, strategic and organized management and conservation efforts are essential, particularly in Indigenous Andean settlements, where F. dolichophylla offers multiple applications and benefits."
+    },
+    {
+      "text": "Investigar las poblaciones de chilligua para evaluar el impacto del cambio climático en la especie.",
+      "quote": "Moreover, population and demographic studies are crucial to assess the impact of climate change on this species."
+    },
+    {
+      "text": "Investigar la ecología, la reproducción, las enfermedades o los tipos de chilligua.",
+      "quote": "Further research is needed to explore its ecology, breeding systems, diseases or ecotypes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

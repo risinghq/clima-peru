@@ -43,7 +43,8 @@
       ],
       "place": "cuenca del río Lurín",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El río Lurín alcanza su mayor caudal en marzo, tras meses de descargas elevadas en su cuenca.",
@@ -64,9 +65,17 @@
       ],
       "place": "cuenca del río Lurín",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica los años de medición de las descargas ni permite saber con qué frecuencia ocurren los huaycos en cada zona crítica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las características del terreno, el agua y los riesgos geológicos en la cuenca del río Lurín.",
+    "quote": "El estudio identifica los fenómenos naturales que ocurren en la cuenca, en base al análisis de las características estructurales y litológicas del medio físico, sus características hidrológicas y los riesgos geológicos que la amenazan para, finalmente, proponer su mitigación y prevención."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

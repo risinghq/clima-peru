@@ -118,9 +118,30 @@
       ],
       "place": "Perú",
       "period": "2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide directamente cómo el cambio climático está afectando a estas poblaciones ni demuestra que ya estén desapareciendo. Las prioridades se basan principalmente en registros de distribución y muestras conservadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de bancos de semillas y de presencia de 73 parientes silvestres de la papa en sus zonas de origen, incluido Perú.",
+    "quote": "A Sampling Representativeness Score (SRS) compared the number of germplasm accessions to the total number of samples (germplasm plus species presence records, with or without geographic coordinates), giving a general overview of the sufficiency of accessions per species."
+  },
+  "recommendations": [
+    {
+      "text": "Recolectar primero las cuatro especies ausentes de los bancos de semillas disponibles internacionalmente.",
+      "quote": "We propose three levels of priority for further collecting: first for the four HPS species that are completely lacking from internationally available genebank collections (S. ayacuchense, S. neovavilovii, S. olmosense and S. salasianum); second for the other 28 HPS species occurring in a total of eight countries; and third for the MPS."
+    },
+    {
+      "text": "Recolectar después las otras 28 especies de alta prioridad en los ocho países donde se encuentran.",
+      "quote": "We propose three levels of priority for further collecting: first for the four HPS species that are completely lacking from internationally available genebank collections (S. ayacuchense, S. neovavilovii, S. olmosense and S. salasianum); second for the other 28 HPS species occurring in a total of eight countries; and third for the MPS."
+    },
+    {
+      "text": "Investigar la diversidad y las diferencias genéticas entre poblaciones silvestres y colecciones.",
+      "quote": "Future studies should incorporate morphological and molecular analyses in order to elucidate the diversity and genetic distances within and between populations of wild relatives as well as between genebank collections and in situ reserves [93–95]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

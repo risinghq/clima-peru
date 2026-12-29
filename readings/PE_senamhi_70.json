@@ -93,7 +93,8 @@
       ],
       "place": "cuencas altas del Amazonas",
       "period": "2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía alta, que incluye parte del Perú, las zonas de sedimentación aportan casi tanto al desgaste químico de rocas como los Andes.",
@@ -116,9 +117,17 @@
       ],
       "place": "transición entre los Andes y la llanura amazónica",
       "period": "2011",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio describe el consumo actual de dióxido de carbono y no permite saber cómo cambiará en el futuro. Tampoco demuestra que este proceso compense las emisiones humanas de la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Tomaron muestras cada mes en 27 estaciones de medición de los afluentes de la cuenca alta del Amazonas.",
+    "quote": "Monthly sampling was carried out at 27 gauging stations located in the upper tributaries of the Amazon Basin (from north to south: the Napo, Marañon, Ucayali, Madre de Dios-Beni and Mamore Rivers)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

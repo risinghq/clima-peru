@@ -47,7 +47,8 @@
       ],
       "place": "cuenca del río Virú hasta Huacapongo",
       "period": "1969–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Virú, el balance de agua es favorable entre febrero y abril y deficitario el resto del año, en promedio.",
@@ -71,7 +72,8 @@
       ],
       "place": "cuenca del río Virú hasta Huacapongo",
       "period": "1969–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El mayor déficit de agua del río Virú se concentra en el valle, donde se ubica la mayor actividad agropecuaria.",
@@ -91,9 +93,17 @@
       ],
       "place": "valle de la cuenca del río Virú",
       "period": "1969–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El balance describe las condiciones de 1969–1999 y no permite proyectar cómo cambiará el agua en el futuro. Se refiere al agua superficial hasta Huacapongo y no evalúa las reservas subterráneas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Procesaron datos de lluvia, temperatura, viento, horas de sol, humedad y caudales de la cuenca del río Virú entre 1969 y 1999.",
+    "quote": "En el trabajo de gabinete, se realiza el procesamiento automático de la información de precipitación, temperatura, viento, horas de sol, humedad relativa y caudales medios mensuales de la cuenca del río Virú, con el fin de caracterizar el régimen hidrológico y meteorológico de la cuenca, para lo cual se seleccionó como período el comprendido entre 1969 hasta 1999, abarcando un total de 31 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

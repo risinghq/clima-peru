@@ -64,9 +64,19 @@
       ],
       "place": "centrales hidroeléctricas del Perú",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio representa solo centrales de más de 100 megavatios, no todas las plantas del Perú. Sus resultados son proyecciones bajo escenarios climáticos, no predicciones seguras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la capacidad utilizable de 134 centrales hidroeléctricas en Brasil, Colombia y Perú, con datos satelitales y climáticos para el siglo XXI.",
+    "quote": "Here we present a modeling framework that relies on remotely sensed and global gridded datasets forced by an ensemble of 21 general circulation models (GCMs) under two representative concentration pathways (RCPs) to evaluate climate-induced impacts on hydropower through the 21st century."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

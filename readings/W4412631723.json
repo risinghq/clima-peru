@@ -108,9 +108,34 @@
       ],
       "place": "cuenca del río Huancané",
       "period": "2017–2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones con incertidumbre entre modelos y escenarios. El modelo no incorporó de forma dinámica el retroceso de glaciares ni los cambios de uso del suelo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con datos de lluvias cómo podrían cambiar las sequías en la cuenca del Huancané entre 2017 y 2050, bajo cuatro escenarios climáticos.",
+    "quote": "To evaluate this phenomenon, the monthly Standardized Precipitation Index (SPI) for the period 2017–2050 was estimated, considering the MPI_ESM_MR and ACCESS models (in their different versions) under the RCP 4.5, RCP 8.5, SSP1-2.6 and SSP3-7.0 scenarios."
+  },
+  "recommendations": [
+    {
+      "text": "Construir sistemas de almacenamiento de agua en distintos puntos de la cuenca del Huancané.",
+      "quote": "Adaptive measures should include decentralized water storage infrastructure, efficient irrigation technologies, sustainable land use planning, and the integration of climate indicators like the SPI into early warning systems."
+    },
+    {
+      "text": "Promover tecnologías de riego eficiente en la cuenca del Huancané para reducir las pérdidas de agua.",
+      "quote": "These should include the development of decentralized water storage systems to buffer seasonal shortages, the promotion of efficient irrigation technologies to reduce water losses, and the integration of climate data—such as SPI-based drought forecasts— into early warning and decision-making systems."
+    },
+    {
+      "text": "Incorporar pronósticos de sequía en los sistemas de alerta temprana de la cuenca del Huancané.",
+      "quote": "These should include the development of decentralized water storage systems to buffer seasonal shortages, the promotion of efficient irrigation technologies to reduce water losses, and the integration of climate data—such as SPI-based drought forecasts— into early warning and decision-making systems."
+    },
+    {
+      "text": "Involucrar a las comunidades locales en las decisiones sobre el agua en la cuenca del Huancané.",
+      "quote": "Strengthening local water governance, enhancing hydrometeorological monitoring, and involving local communities in decision-making processes are also key to ensuring equitable and sustainable water use in a changing climate."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -69,7 +69,8 @@
       ],
       "place": "Candarave",
       "period": "enero-marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra norte, la mayoría de estaciones quedó sin lluvia del 3 al 23 de enero.",
@@ -91,7 +92,8 @@
       ],
       "place": "sierra norte",
       "period": "enero de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra central, el lado oriental recibió lluvias desde septiembre, mientras el occidental siguió escaso hasta diciembre.",
@@ -114,9 +116,17 @@
       ],
       "place": "sierra central",
       "period": "septiembre-diciembre de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Desde el 16 de marzo de 2020, alrededor del 65 % de las estaciones convencionales dejó de operar, lo que afectó la cantidad y calidad de las observaciones. La Amazonia tenía una menor densidad de estaciones, por lo que sus resultados son menos representativos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de lluvia de estaciones del Perú entre septiembre de 2019 y abril de 2020 con promedios anteriores.",
+    "quote": "Para evaluar si el periodo lluvioso presentó acumulados superiores o inferiores a su normal climática, se presenta las gráficas diarias de acumulados de precipitación de las estaciones más representativas de cada región y sector."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

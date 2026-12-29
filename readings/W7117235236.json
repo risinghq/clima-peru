@@ -49,7 +49,8 @@
       ],
       "place": "ladera occidental de los Andes Centrales",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2070, el calentamiento sobre los 2.000 metros podría reducir la diversidad de aves en los Andes Centrales del Perú.",
@@ -71,9 +72,26 @@
       ],
       "place": "ladera occidental de los Andes Centrales",
       "period": "hacia 2070",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones indican un probable cambio y descenso de la diversidad, pero no precisan cuántas especies se perderían ni en qué lugares exactos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos publicados y de campo sobre 212 especies de aves con datos ambientales a distintas alturas en el Perú.",
+    "quote": "Using data from the literature and field survey of 212 bird species and environmental data from climate (WorldClim2), primary productivity (NDVI), topographic area, human footprint (HFI), and the mid-domain effect (MDE), we examined how avian diversity is structured along an elevational gradient in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar las zonas de altura media con alta productividad para proteger la diversidad de especies.",
+      "quote": "Our findings highlight the vulnerability of xeric tropical montane ecosystems to climate change and underscore the urgent need to conserve mid-elevation productivity hotspots as refugia for biodiversity."
+    },
+    {
+      "text": "Evaluar la relación entre clima, productividad y diversidad en distintos sistemas montañosos del mundo.",
+      "quote": "These pathways build on existing theory and emphasize the importance of evaluating climate–productivity–diversity relationships across different mountain systems worldwide."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

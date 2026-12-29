@@ -43,7 +43,8 @@
       ],
       "place": null,
       "period": "1980–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En 2012, la quema de leña habría causado casi 6 % de las emisiones nacionales del Perú, según una estimación imprecisa.",
@@ -62,9 +63,25 @@
       ],
       "place": null,
       "period": "2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las cifras de consumo y emisiones son imprecisas porque usan datos del censo de 2007 e índices regionales establecidos en los años ochenta. El estudio no permite conocer con precisión el consumo anual de cada región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Desarrollar nuevos índices de consumo de leña y carbón para generar datos anuales en cada región del Perú.",
+      "quote": "Es necesario desarrollar nuevos índices regionales para generar datos anuales en cada región del país."
+    },
+    {
+      "text": "Considerar el acceso a nuevas fuentes de energía y el tipo de usuario al elaborar los índices regionales.",
+      "quote": "El desarrollo de estos índices debe considerar principalmente el acceso a nuevos medios de energía y el tipo de usuario."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

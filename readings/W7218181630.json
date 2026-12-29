@@ -44,7 +44,10 @@
       ],
       "place": "Reserva Ecológica Nacional Punta Coles",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Punta Coles, la huella de carbono fue menor entre los pescadores de familias más grandes.",
@@ -64,9 +67,19 @@
       ],
       "place": "Reserva Ecológica Nacional Punta Coles",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio identifica asociaciones, pero no permite afirmar que el tamaño familiar cause una huella menor. Sus resultados corresponden a 143 pescadores de Punta Coles y no necesariamente representan a todos los pescadores del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 143 pescadores de Punta Coles entre junio y octubre de 2024 para calcular sus emisiones anuales y compararlas con sus características sociales y económicas.",
+    "quote": "Metodologia - Estudo descritivo-correlacional com 143 pescadores (amostra de 226); questionários validados baseados na calculadora Liblula para pegada de carbono e adaptados do IMARPE para dados socioeconômicos, aplicados entre junho e outubro de 2024; análise de correlação de Spearman via SPSS após processamento em Excel."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

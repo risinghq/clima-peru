@@ -110,9 +110,34 @@
       ],
       "place": "Amazonía sudoriental del Perú",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El método no identifica por sí solo si la pérdida se debe a tala, agricultura, muerte natural de árboles u otra causa. Los mapas de pérdida de biomasa no fueron validados ampliamente en campo fuera de las zonas de prueba.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de radar con mediciones láser e inventarios del bosque en Perú y Gabón, antes y después de la tala.",
+    "quote": "In this study, we used high-quality field measurements from the tropical Forest Degradation Experiment (FODEX), combining unoccupied aerial vehicle (UAV) LiDAR, Terrestrial Laser Scanning (TLS), and field-inventoried data of forest structural change collected in two logging concessions in Gabon and Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo detectar con mayor rapidez las alteraciones del bosque mediante imágenes de radar.",
+      "quote": "However, while future work should explore the possibility of enhancing NRT capability of the CuSum algorithm, the two systems can complement each other in terms of usage and applications."
+    },
+    {
+      "text": "Investigar si combinar dos tipos de señales de radar mejora la detección de cambios en el bosque.",
+      "quote": "Ygorra et al. (2021) has concluded that the best detection of vegetation cover change is achieved when combining both VV and VH; hence, future work should look at adding information from the VH channel, and possibly testing the detection ability of the combined ratio (VH/VV)."
+    },
+    {
+      "text": "Investigar cómo detectar varias alteraciones sucesivas en una misma zona del bosque.",
+      "quote": "A complete analysis of the disturbance trends should include the detection of these secondary change points."
+    },
+    {
+      "text": "Comprobar las estimaciones de pérdida de materia vegetal en distintas áreas y para cambios de diferente intensidad.",
+      "quote": "The output should be validated in different areas and for different magnitudes Frontiers in Forests and Global Change 18 frontiersin.org Aquino et al. 10.3389/gc.2022.1018762 of biomass change, especially for the low-intensity variations."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

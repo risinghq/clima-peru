@@ -65,7 +65,10 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1990–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "La generación hidroeléctrica del Mantaro creció hasta 2006 y luego bajó de forma gradual hasta 2024.",
@@ -88,7 +91,10 @@
       ],
       "place": "Complejo hidroenergético del Mantaro",
       "period": "1990–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Durante El Niño, la cuenca del Mantaro registró fuertes faltas de agua en la época seca, cuando la demanda de energía es mayor.",
@@ -112,9 +118,30 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1990–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis encuentra asociaciones, pero no prueba que la lluvia o El Niño causen por sí solos los cambios en la generación. Sus resultados corresponden a la cuenca del Mantaro y al periodo analizado, no a todo el Perú ni al futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de lluvia, temperatura, caudales y producción hidroeléctrica en la cuenca del Mantaro entre 1990 y 2024.",
+    "quote": "The analysis used meteorological records from Peru's National Meteorology and Hydrology Service, flow rates from the National Water Resources Information System, and production data from the Mantaro Hydroelectric Complex."
+  },
+  "recommendations": [
+    {
+      "text": "Guardar y regular agua en los embalses del Mantaro durante los meses lluviosos para sostener la generación en épocas secas.",
+      "quote": "Pues es necesario fortalecer las estrategias de gestión integrada del agua, donde se prioriza el almacenamiento y regulación durante los meses húmedos para poder asegurar la estabilidad de la generación hidroeléctrica en épocas secas."
+    },
+    {
+      "text": "Fortalecer la vigilancia de las lluvias, temperaturas y caudales en las cabeceras de la cuenca del Mantaro.",
+      "quote": "La dependencia crítica del sistema hidroeléctrico respecto al régimen pluvial resalta la urgencia de fortalecer el monitoreo hidroclimático en cabeceras de cuenca, optimizar la operación y almacenamiento de los embalses durante periodos húmedos, y promover estrategias de diversificación energética que reduzcan la exposición del país a sequías prolongadas."
+    },
+    {
+      "text": "Promover distintas fuentes de energía para reducir la exposición del Perú a sequías prolongadas.",
+      "quote": "La dependencia crítica del sistema hidroeléctrico respecto al régimen pluvial resalta la urgencia de fortalecer el monitoreo hidroclimático en cabeceras de cuenca, optimizar la operación y almacenamiento de los embalses durante periodos húmedos, y promover estrategias de diversificación energética que reduzcan la exposición del país a sequías prolongadas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

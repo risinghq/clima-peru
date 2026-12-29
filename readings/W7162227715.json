@@ -44,9 +44,34 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo no demuestra que cada camino detectado cause deforestación. La cantidad reducida de imágenes y los errores en las etiquetas limitan la precisión y no permiten asegurar que el modelo funcione igual en toda la Amazonía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon programas que identifican caminos en imágenes satelitales de la Amazonía peruana, usando también datos oficiales del Ministerio del Ambiente.",
+    "quote": "En el presente trabajo se desarrolla un modelo de segmentación a partir de imágenes satelitales con el objetivo de identificar los caminos que contribuyen a la deforestación en la Amazonía del Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar y actualizar continuamente los datos oficiales de caminos en la Amazonía peruana por parte del Ministerio del Ambiente.",
+      "quote": "En primer lugar, se recomienda que el MINAM fortalezca la generación de datos espaciales relacionados con la infraestructura vial en la Amazonía, mediante la elaboración de archivos shapefile de mayor calidad, precisión y actualización continua."
+    },
+    {
+      "text": "Incorporar los resultados en la vigilancia de caminos de la Amazonía a cargo del Ministerio del Ambiente.",
+      "quote": "Asimismo, se sugiere que el MINAM incorpore los resultados de este proyecto en sus protocolos de monitoreo e identificación de caminos en la Amazonía, aprovechando las ventajas que ofrecen los modelos de segmentación automática."
+    },
+    {
+      "text": "Ampliar la cantidad y la cobertura geográfica y temporal de las imágenes satelitales para futuras investigaciones.",
+      "quote": "Para futuros trabajos se recomienda ampliar la base de datos de imágenes satelitales, tanto en número como en cobertura geográfica y temporal, con el fin de fortalecer la capacidad de generalización de los modelos."
+    },
+    {
+      "text": "Investigar otros programas para identificar con mayor precisión las formas y trazos de los caminos.",
+      "quote": "Asimismo, sería relevante explorar nuevas arquitecturas de segmentación más recientes, como DeepLabv3+ o enfoques basados en transformadores (Vision Transformers y sus variantes aplicadas a segmentación), que podrían capturar de manera más precisa las formas y trazos de los caminos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

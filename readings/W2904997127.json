@@ -44,7 +44,8 @@
       ],
       "place": "Cordillera Blanca",
       "period": "desde la década de 1970",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los glaciares del Perú incluidos en las mediciones, el retroceso promedio pasó de siete metros en los años setenta a 25 metros en los 2000.",
@@ -65,7 +66,8 @@
       ],
       "place": "glaciares monitoreados del Perú",
       "period": "1970–2000",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Acopampa, Áncash, el caudal de un desborde quedó limitado por un túnel de seguridad minutos después de una avalancha.",
@@ -89,9 +91,19 @@
       ],
       "place": "cuenca del río Chucchún, Acopampa, Carhuaz",
       "period": "2010",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El artículo no presenta proyecciones cuantitativas sobre la futura disponibilidad de agua ni identifica qué comunidades enfrentarán los mayores riesgos. Sus conclusiones sobre el calentamiento global se basan en la coincidencia entre el aumento de temperatura y el retroceso glaciar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron en glaciares representativos del Perú los cambios en su masa, su movimiento y el retroceso de sus extremos a lo largo del tiempo.",
+    "quote": "Las mediciones que se han efectuado en glaciares piloto o representativos han estado relacionadas con el cálculo del balance de masas glaciares, la velocidad del movimiento de los glaciares y verificar instrumentalmente la variación del frente glaciar a través del tiempo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

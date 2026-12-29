@@ -57,7 +57,8 @@
       ],
       "place": "cuenca del río Coata",
       "period": "48 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Coata, las lluvias anuales no muestran una caída clara, pese a una leve tendencia a disminuir.",
@@ -82,7 +83,8 @@
       ],
       "place": "cuenca del río Coata",
       "period": "1994–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Coata, las temperaturas y la lluvia total se asociaron con menor rendimiento de quinua, pero más días lluviosos con mayor rendimiento.",
@@ -106,9 +108,17 @@
       ],
       "place": "cuenca del río Coata",
       "period": "1994–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis identifica relaciones entre clima y rendimiento, pero no demuestra que una variable climática sea la única causa de los cambios agrícolas. La tendencia regional de las lluvias no fue significativa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de 48 años de temperaturas extremas y lluvias de estaciones meteorológicas de la cuenca Coata.",
+    "quote": "Para tal efecto se ha trabajado con las series históricas de temperaturas extremas y precipitaciones pluviales de 48 años de las estaciones meteorológicas seleccionadas en base a tres criterios: longitud de las series, estaciones con datos faltantes y por la consistencia."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

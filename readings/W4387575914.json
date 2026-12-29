@@ -93,7 +93,8 @@
       ],
       "place": "cuenca de la catarata Gocta",
       "period": "2019–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Casi la mitad de las turberas de Gocta está dentro del área protegida de San Pablo de Valera, pero otra parte importante queda en terrenos privados.",
@@ -116,7 +117,8 @@
       ],
       "place": "cuenca de la catarata Gocta",
       "period": "2019–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Valera propuso proteger 10 276 hectáreas en su distrito y San Carlos por su biodiversidad y su aporte a las fuentes de agua.",
@@ -140,9 +142,22 @@
       ],
       "place": "distritos de Valera y San Carlos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que las turberas mantengan por sí solas el caudal de Gocta durante todo el año ni mide cuánto carbono almacenan. El mapa identifica su ubicación, pero no prueba los efectos de la ganadería o del cambio climático sobre ellas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Mapearon las turberas de la cuenca de Gocta con imágenes satelitales y muestras de suelo tomadas en dos visitas, en agosto de 2019 y 2021.",
+    "quote": "Then, by classifying optical, radar and digital elevation models data, we mapped peatland in the jalca of the Gocta drainage area with an overall accuracy of 97.1%."
+  },
+  "recommendations": [
+    {
+      "text": "Acordar entre la asociación de turismo de Cocachimba y la comunidad de San Pablo de Valera la protección de las turberas de su área protegida.",
+      "quote": "Our results suggest that a more effective conservation strategy would be an agreement between the Tourism Association of Cocachimba, which receives most of the waterfall tourism income but does not own land in the drainage area, and the campesino community of San Pablo de Valera to support the protection of peatlands within their PPA."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

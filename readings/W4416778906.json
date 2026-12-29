@@ -75,7 +75,8 @@
       ],
       "place": "organizaciones cafetaleras de Amazonas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Amazonas, los cafetaleros organizados más jóvenes y con menos experiencia son más sensibles al clima y tienen menos acceso a infraestructura y dinero.",
@@ -95,9 +96,34 @@
       ],
       "place": "fincas cafetaleras de Amazonas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe asociaciones y no permite afirmar que una organización o característica cause mayor o menor capacidad de respuesta. Solo incluye miembros de asociaciones y cooperativas de Amazonas, y no calcula la vulnerabilidad climática completa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a 360 cafetaleros organizados de cuatro provincias de Amazonas y proyectaron los resultados a 5 473 productores.",
+    "quote": "The final sample consisted of 360 producers (n), distributed as follows: Rodríguez de Mendoza (137 producers, 38.1%), Utcubamba (106 producers, 29.4%), Luya (87 producers, 24.2%), and Bagua (30 producers, 8.3%)."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar en Luya y Bagua las inversiones en infraestructura resistente al clima y el acceso al crédito para pequeños productores.",
+      "quote": "At the territorial level, provinces such as Luya and Bagua, which combine higher Sensitivity with lower Adaptive Capacity, should be prioritised for investments in climate-resilient infrastructure (e.g., coffee pro-cessing facilities, access roads) and for the development of tailored financial instruments such as credit and risk-management tools for smallholders."
+    },
+    {
+      "text": "Capacitar a mujeres y jóvenes de Amazonas en manejo de riesgos climáticos, finanzas de la finca y diversificación.",
+      "quote": "At the producer level, targeted training and extension in climate-risk management, basic farm finances and diversification strategies for women and young farmers, delivered through producer organisations and local technical services, could help close the gaps in knowledge, networks and assets high-lighted by the SYCACC indices."
+    },
+    {
+      "text": "Fortalecer la gestión y el acceso a mercados diferenciados de las asociaciones de cafetaleros de Amazonas.",
+      "quote": "At the organisational level, association members—who exhibit higher Sensitivity and lower Adaptive Capacity than co-operative members—would benefit from programmes that strengthen management skills, internal governance and access to differentiated markets."
+    },
+    {
+      "text": "Comparar la sensibilidad al clima en otras zonas cafeteras, incluyendo a productores que no pertenecen a organizaciones.",
+      "quote": "A first step would be to replicate and adapt the index-based methodology in other coffee regions—explicitly in-cluding non-organised producers—to compare sensitivity profiles across territories and organisational settings."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

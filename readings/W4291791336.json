@@ -84,7 +84,10 @@
       ],
       "place": "Amazonía peruana",
       "period": "30 años",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En la costa seca del Perú, un algarrobo pequeño puede captar hasta 9 litros de agua cada noche y mantener más húmedo el suelo cercano.",
@@ -108,9 +111,22 @@
       ],
       "place": "bosques secos de Piura",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Es una revisión de 76 trabajos, no una medición conjunta de todos los bosques del Perú. Sus resultados no permiten afirmar que cualquier bosque secundario o plantación produzca los mismos efectos en todos los lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones sobre los beneficios de tres tipos de recuperación de bosques en la costa, los Andes y la Amazonía del Perú.",
+    "quote": "Here, we review the published literature to synthesize the ecosystem services provided by three types of forest transitions: naturally-regenerated secondary forests, agroforestry systems, and tree plantations, in the coastal, Andean, and Amazonian regions of Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cuánto carbono almacenan los cultivos con árboles en la costa peruana.",
+      "quote": "We found no data on carbon stocks for agroforestry systems, suggesting the need for more study in this region."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,9 +44,22 @@
       ],
       "place": "cascada de lagunas de Artizon",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El método estima la susceptibilidad de las lagunas, pero no calcula el tamaño de una inundación ni las zonas que afectaría aguas abajo. Tampoco predice exactamente cuándo ocurrirá un aluvión ni incluye todos los posibles mecanismos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la posibilidad de desbordes en lagunas de la Cordillera Blanca con imágenes tomadas a distancia y mapas del terreno.",
+    "quote": "Based on the input data gained from remotely sensed images and digital terrain models/topographical maps, the susceptibility of glacial lakes to outburst floods is assessed using a combination of decision trees for clarity and numerical calculation for repeatability and reproducibility."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cuánto agua puede retener el valle entre dos lagunas conectadas y calcular la posible inundación.",
+      "quote": "If the upstream situated lake is considered to pose a threat to a downstream situated lake, then we recommend more detailed investiga-tion in order to quantify the retention potential of the valley between these lakes and subsequently the flood modelling."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

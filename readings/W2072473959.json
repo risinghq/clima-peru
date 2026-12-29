@@ -89,9 +89,30 @@
       ],
       "place": "áreas naturales protegidas",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se basa en documentos y conocimiento de expertos; no prueba cómo se repartirán los pagos en la práctica. Tampoco determina cuál será la interpretación legal definitiva en Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones y conocimientos de expertos para analizar las normas sobre derechos al carbono en Perú y otros cuatro países.",
+    "quote": "We assess the status and approaches chosen in emerging carbon-rights legislations in five REDD+ countries based on a literature review and country expert knowledge: Peru, Brazil, Cameroon, Vietnam and Indonesia."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer las iniciativas de titulación de tierras en los países analizados para atender los conflictos por su uso.",
+      "quote": "Therefore, existing land titling initiatives should be strengthened, since forest land use and the absence of land titles have caused conflict [78], particularly when granting titles of various kinds on the same natural resource or degrees are awarded on various natural resources that are located in the same environment."
+    },
+    {
+      "text": "Evitar que los derechos al carbono se superpongan con los derechos de uso de las comunidades indígenas y locales.",
+      "quote": "However, in this case, attention needs to be paid to avoid overlaps with existing (customary) use right of indigenous and local communities [10]."
+    },
+    {
+      "text": "Vincular los beneficios y las responsabilidades de conservar árboles con los derechos de manejo y uso de los bosques.",
+      "quote": "Linking the distribution of financial benefits and the burden of securing the continued existence of trees, i.e., the permanence in emissions reductions to the management and use rights of forests, is essential."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

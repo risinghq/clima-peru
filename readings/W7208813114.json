@@ -50,7 +50,8 @@
       ],
       "place": "Ilave y ciudad de Puno",
       "period": "2015–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, el promedio de las temperaturas mínimas de tres días fue la principal señal en un modelo para anticipar heladas.",
@@ -71,9 +72,24 @@
       ],
       "place": "seis estaciones del altiplano de Puno",
       "period": "2015–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio usó datos de reanálisis y no mediciones directas de las estaciones del Servicio Nacional de Meteorología e Hidrología, por lo que puede no representar todos los efectos locales. La herramienta solo fue evaluada para alertas de uno a tres días, no para pronósticos de 15 a 30 días.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon nueve formas de pronosticar heladas con datos climáticos de seis estaciones de Puno entre 2015 y 2024.",
+    "quote": "El objetivo del presente estudio fue comparar el rendimiento de predicción de nueve algoritmos de aprendizaje automático, centrándose en métodos de aumento por ensamble, para eventos de heladas previstos en seis estaciones de la región de Puno en horizontes de 24, 48 y 72 horas, utilizando datos de reanálisis ERA5- Land de acceso abierto del periodo 2015–2024."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo extender los pronósticos de heladas de Puno a períodos de 15 a 30 días.",
+      "quote": "Las limitaciones del estudio incluyeron las siguientes: (a) no se utilizaron observaciones directas de las estaciones del SENAMHI, lo que generó incertidumbre en la representación local, aunque la resolución de 9 km obtenida para ERA5-Land es adecuada para la escala regional (Muñoz-Sabater et al., 2021); y b) aunque este estudio ofrece una herramienta para la alerta temprana a corto plazo (1 a 3 días), extenderla a pronósticos de subseasonal a mensual (15 a 30 días) es una línea prioritaria de extensión para la gestión estratégica y la planificación meteorológica de la siembra agrícola."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

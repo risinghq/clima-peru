@@ -41,9 +41,26 @@
       ],
       "place": "zona de amortiguamiento del Santuario Nacional Tabaconas Namballe",
       "period": "1990–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se concentró en zonas que ya estaban cubiertas de helechos al final del periodo, por lo que no representa a todos los bosques de la zona. La relación observada con el aire seco no demuestra por sí sola que este haya causado la pérdida de árboles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite y datos sobre la sequedad del aire en zonas con helechos de Tabaconas, entre 1990 y 2020.",
+    "quote": "To test these hypotheses, we used a Planet Lab image to identify patches dominated by bracken fern and then paired these patches with 30-years of tree cover loss, derived from the Landsat archive."
+  },
+  "recommendations": [
+    {
+      "text": "Favorecer la supervivencia y el crecimiento de plantas jóvenes en zonas con helechos mediante la regeneración natural asistida.",
+      "quote": "These findings suggest that restoration efforts should focus on enhancing the survival and growth of seedlings in bracken fern patches through assisted natural regeneration that mitigates future competition."
+    },
+    {
+      "text": "Investigar el paso de las plantas jóvenes a etapas posteriores mediante recuentos repetidos de individuos marcados en zonas con helechos.",
+      "quote": "Understanding demographic conflicts between tree life stages in arrested successional patches will require long-term demographic data, including repeat censuses of marked individuals (Miriti, 2006)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

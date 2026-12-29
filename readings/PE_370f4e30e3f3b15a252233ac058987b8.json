@@ -44,7 +44,8 @@
       ],
       "place": null,
       "period": "2004–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la sierra sur, más lluvias dentro de un rango moderado o alto se asocian con mayor producción agrícola de secano.",
@@ -67,7 +68,8 @@
       ],
       "place": "sierra sur del Perú",
       "period": "2004–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra sur, las variaciones del clima se relacionan con la pobreza de las familias agropecuarias.",
@@ -91,9 +93,34 @@
       ],
       "place": "sierra sur del Perú",
       "period": "2004–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio usa un mismo clima óptimo para todos los cultivos y distritos, y agrupa el clima en rangos. Por eso no permite precisar qué cultivo o ganado es más vulnerable en cada distrito.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la producción y la pobreza de hogares agropecuarios con datos de temperatura y lluvia por distrito en el Perú, entre 2004 y 2014.",
+    "quote": "Utilizando datos de la Enaho y el Tyndall Center, estiman modelos que consideran rangos óptimos climáticos."
+  },
+  "recommendations": [
+    {
+      "text": "Informar a las familias agropecuarias del Perú sobre cómo adaptarse y manejar los riesgos climáticos, con apoyo del Estado.",
+      "quote": "La primera es concientizar a las familias, con el apoyo del Estado, en temas de adaptabilidad y gestión de riesgo."
+    },
+    {
+      "text": "Mejorar la clasificación de la vulnerabilidad de cultivos y ganado para orientar las políticas públicas.",
+      "quote": "La segunda recomendación consiste en contar con mejores categorizaciones de los diferentes niveles de vulnerabilidad por cosechas y ganados, que permitan focalizar de manera eficiente las políticas."
+    },
+    {
+      "text": "Reducir los obstáculos al crédito para impulsar la inversión y los seguros ante desastres en regiones con diversidad de flora y fauna.",
+      "quote": "Por tanto, la tercera recomendación es reducir los cuellos de botella del mercado de capitales para impulsar la inversión y los seguros ante siniestros que limiten el desarrollo competitivo de tales regiones."
+    },
+    {
+      "text": "Investigar la respuesta de las familias agropecuarias ante desastres imprevistos.",
+      "quote": "Por ello, proponemos que este eje sea más apoyado, así como la realización de estudios de economía del comportamiento, para entender mejor la respuesta de las familias agropecuarias ante siniestros no previstos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

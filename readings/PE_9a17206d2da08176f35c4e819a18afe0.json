@@ -42,7 +42,10 @@
       ],
       "place": "zona alta del distrito de Andajes, provincia de Oyón",
       "period": "2025",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Andajes, los pequeños reservorios de agua enfrentan problemas de coordinación, mantenimiento y recursos para ampliarlos.",
@@ -63,9 +66,32 @@
       ],
       "place": "distrito de Andajes, provincia de Oyón",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Por ser un estudio cualitativo de un solo caso, no permite generalizar los resultados a otras zonas ni medir cuánto aumentó la producción agrícola o la seguridad hídrica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a representantes comunales, regantes, funcionarios y autoridades locales en el distrito de Andajes.",
+    "quote": "En esa línea, la recolección de información se realizó mediante una entrevista semiestructurada dirigida a actores representativos del ámbito de estudio: el presidente de la Comunidad Campesina de Andajes; los presidentes de los Comités de Regantes de Andajes; funcionarios públicos responsables de seguimiento y evaluación de políticas públicas, diagnóstico de brechas, formulación y ejecución de inversiones en la UEFSA y del MIDAGRI; y representantes del gobierno local del distrito de Andajes."
+  },
+  "recommendations": [
+    {
+      "text": "Crear estrategias de gestión compartida entre instituciones en Andajes.",
+      "quote": "Para preservar su impacto, se requieren estrategias de co-gestión institucional, diversificación de fuentes hídricas ante el cambio climático, e investigación en hidrometría comparativa y modelos operativos optimizados."
+    },
+    {
+      "text": "Diversificar las fuentes de agua en Andajes ante el cambio climático.",
+      "quote": "Para preservar su impacto, se requieren estrategias de co-gestión institucional, diversificación de fuentes hídricas ante el cambio climático, e investigación en hidrometría comparativa y modelos operativos optimizados."
+    },
+    {
+      "text": "Investigar la medición comparativa del agua y mejores formas de operación en Andajes.",
+      "quote": "Para preservar su impacto, se requieren estrategias de co-gestión institucional, diversificación de fuentes hídricas ante el cambio climático, e investigación en hidrometría comparativa y modelos operativos optimizados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

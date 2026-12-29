@@ -42,7 +42,8 @@
       ],
       "place": "subcuenca de Santa Teresa",
       "period": "1997–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Santa Teresa, tres de cada cuatro productores entrevistados no toman medidas para reducir el daño de eventos extremos.",
@@ -66,7 +67,10 @@
       ],
       "place": "subcuenca de Santa Teresa",
       "period": "2010–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Santa Teresa, las lluvias excesivas pueden bajar la cosecha de palto, aunque la lluvia normal cubre sus necesidades.",
@@ -86,9 +90,22 @@
       ],
       "place": "subcuenca de Santa Teresa",
       "period": "1997–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El propio estudio advierte que la serie histórica de clima y rendimientos es corta y podría sobreestimar la capacidad de predicción. Por eso, la falta de relación detectada entre El Niño o La Niña y las cosechas no es concluyente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los rendimientos del café, la granadilla y el palto en Santa Teresa con datos del clima entre 1997 y 2010, y recogieron opiniones de agricultores y especialistas.",
+    "quote": "La variabilidad del clima y sus impactos en los cultivos de café, granadilla y palto en la subcuenca de Santa Teresa, fueron evaluados en una primera fase a través de información primaria (percepción local) proveniente de la población agrícola y especialistas de la zona; seguidamente utilizando técnicas estadísticas (análisis de varianza y validación cruzada) para evaluar la variabilidad de los rendimientos en función a las variables climáticas y finalmente la relación entre los Eventos El Niño y la Niña en la productividad de los cultivos utilizando el Indice ENOS Multivariado (MEI)."
+  },
+  "recommendations": [
+    {
+      "text": "Profundizar las investigaciones sobre el impacto de la variabilidad del clima en la agricultura, con registros más largos de las cosechas.",
+      "quote": "En efecto, El Niño y La Niña y los eventos climáticos extremos que forman parte de la variabilidad climática natural, siempre significarán pérdidas o ganancias en la actividad agrícola, lo cual demuestra la necesidad de profundizar las investigaciones respecto al impacto de la variabilidad climática, como un diagnóstico base previo para los estudios del cambio climático; para lo cual se requieren contar con series históricas de mayor longitud de registro histórico, principalmente de rendimiento de cultivos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -48,7 +48,8 @@
       ],
       "place": "Aucayacu, Huánuco",
       "period": "abril de 2024–mayo de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Aucayacu, cuando subió la temperatura máxima hubo menos frutos maduros de cacao, aunque la relación fue débil.",
@@ -68,7 +69,8 @@
       ],
       "place": "Aucayacu, Huánuco",
       "period": "abril de 2024–mayo de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Aucayacu, la lluvia de cada semana no se relacionó claramente con ninguna etapa reproductiva del cacao.",
@@ -88,9 +90,22 @@
       ],
       "place": "Aucayacu, Huánuco",
       "period": "abril de 2024–mayo de 2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra asociaciones, pero no permite afirmar que la temperatura o la lluvia causen directamente los cambios del cacao. Sus resultados provienen de 10 plantas, una parcela y un periodo de poco más de un año, por lo que no necesariamente representan todo Huánuco ni otros cultivares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros semanales de 10 plantas de cacao con datos de temperatura y lluvia en Aucayacu, entre abril de 2024 y mayo de 2025.",
+    "quote": "Se monitorearon semanalmente 10 plantas de cacao entre abril de 2024 y mayo de 2025, y se registraron las fases fenológicas de botón floral, floración, fructificación y maduración."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen otras variables del clima y del suelo en el desarrollo del cacao ante el cambio climático.",
+      "quote": "No obstante, debido al carácter correlacional del estudio, las asociaciones identificadas no deben interpretarse con relaciones causa-efecto, por lo que futuras investigaciones deberían incorporar otras variables meteorológicas, propias del suelo y modelos productivos que permitan comprender con mayor precisión la respuesta fenológica del cacao frente a escenarios de cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -100,7 +100,8 @@
       ],
       "place": "humedales altoandinos de las cuencas Vilcanota y La Raya",
       "period": "2019–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Vilcanota y La Raya, el deshielo estabiliza humedales cercanos; su efecto deja de detectarse más allá de unos 12 kilómetros.",
@@ -126,9 +127,17 @@
       ],
       "place": "cuencas de la Cordillera Vilcanota y La Raya",
       "period": "2019–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre solo dos cuencas y el periodo 2019–2025. Sus resultados no permiten afirmar cómo responderá cada humedal en el futuro ni atribuir todos los cambios únicamente al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mapas satelitales de humedales de 2019 a 2025 con datos de lluvia y deshielo en las cuencas de Vilcanota y La Raya.",
+    "quote": "Using high-resolution satellite-based wetland mapping (2019-2025), we employ a sub-catchment-based regression analysis to disentangle the role of precipitation and glacier melt in controlling wetland seasonal and interannual variability."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

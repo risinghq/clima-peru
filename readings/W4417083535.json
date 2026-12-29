@@ -94,7 +94,8 @@
       ],
       "place": "río Itaya, Bajo Belén",
       "period": "2023–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Bajo Belén, la subida y bajada del río permite alternar entre sembrar y pescar durante el año.",
@@ -114,7 +115,10 @@
       ],
       "place": "Bajo Belén",
       "period": "2022–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "Desde la zona de reubicación de Bajo Belén, quienes trabajan o estudian en la ciudad viajan casi tres horas al día.",
@@ -138,9 +142,26 @@
       ],
       "place": "Bajo Belén y zona de reubicación",
       "period": "2012–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio se basa en relatos de dos comunidades de Bajo Belén y no permite generalizar sus resultados a toda la Amazonía peruana. Tampoco compara los efectos de distintas alternativas de reubicación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 41 sesiones de relatos recogidos entre 2022 y 2024 en Bajo Belén, junto al río Itaya.",
+    "quote": "Using a braided approach by weaving living with river rhythmicity, the Capabilities Approach, and Environmental Justice, we analyze 41 storytelling sessions (2022-2024)."
+  },
+  "recommendations": [
+    {
+      "text": "Trabajar con las comunidades de Bajo Belén para crear conocimientos y prácticas frente a los riesgos.",
+      "quote": "Addressing risk and injustice in this context requires engaging meaningfully with communities to co-produce knowledge, practices, and pathways toward futures in which both people and rivers can thrive."
+    },
+    {
+      "text": "Investigar cómo las diferencias dentro de las comunidades influyen en sus prácticas durante sequías e inundaciones extremas.",
+      "quote": "These findings suggest the need for further research into how intra-community differences shape per-ceptions and practices during extreme droughts and floods."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

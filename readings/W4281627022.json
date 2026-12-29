@@ -70,7 +70,8 @@
       ],
       "place": "aguas frente a Paita y Chicama",
       "period": "verano de 2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2015-2016, el calor alcanzó hasta 100 metros de profundidad frente a Paita, Chicama y Callao, ligado a ondas que llegaron del Pacífico ecuatorial.",
@@ -96,7 +97,8 @@
       ],
       "place": "aguas frente a Paita, Chicama y Callao",
       "period": "verano de 2015-2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Vigilar los vientos frente al golfo de Guayaquil y la costa norte podría ayudar a detectar otro Niño Costero.",
@@ -118,9 +120,24 @@
       ],
       "place": "frente al golfo de Guayaquil y la costa norte del Perú",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las mediciones se concentraron en tres estaciones frente a Paita, Chicama y Callao, por lo que no describen con igual detalle toda la costa peruana. Las relaciones con el viento y las ondas no prueban por sí solas que una sola causa haya provocado el calentamiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura y nivel del mar del Pacífico ecuatorial y la costa peruana durante El Niño 2015-2016 y El Niño Costero 2017.",
+    "quote": "El análisis de los datos de la anomalía del nivel del mar y temperatura tanto en el Pacifico Ecuatorial como en la franja costera peruana, permitió estimar la velocidad de propagación de la onda atrapada a la costa durante ambos eventos."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar los vientos frente al golfo de Guayaquil y la costa norte del Perú para identificar eventos similares a El Niño Costero 2017.",
+      "quote": "Por lo tanto, se propone utilizar esta región para monitorear la variabilidad de los vientos e identificar eventos similares a El Niño Costero 2017."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

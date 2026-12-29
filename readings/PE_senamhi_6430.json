@@ -36,9 +36,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto subestimó la lluvia extrema ni permite saber si el método funciona igual en todos los departamentos. Tampoco informa un periodo específico de observaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon predicciones diarias de temperatura y lluvia en el Perú con observaciones, usando datos atmosféricos, relieve y cobertura del suelo.",
+    "quote": "Adicionalmente, se evaluaron nueve configuraciones que incorporan relieve (SRTM) y cobertura del suelo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

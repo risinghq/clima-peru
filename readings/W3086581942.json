@@ -52,7 +52,10 @@
       ],
       "place": "Perú",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, con 15% de vehículos eléctricos, las emisiones de carbono podrían bajar 0,78% bajo ciertas condiciones.",
@@ -71,9 +74,19 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El escenario es ilustrativo y solo reemplaza parte de vehículos que usan gas natural, gasolina y gas licuado. No estima el efecto de sustituir vehículos diésel ni las emisiones de fabricar los vehículos y sus baterías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones del transporte en Perú con datos de consumo de combustibles de 2017 y consideraron su reemplazo parcial por vehículos eléctricos.",
+    "quote": "For illustration purposes, substitution rates of 2%, 5%, 3%, and 5% are considered for natural gas, gasoline motor, liquefied petroleum gas, and gasoline/ethanol, respectively."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

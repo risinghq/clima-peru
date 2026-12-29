@@ -67,9 +67,17 @@
       ],
       "place": "nevado Coropuna",
       "period": "1986–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las imágenes satelitales permiten estimar cambios en la superficie cubierta por glaciares, pero no indican directamente cuánto volumen de hielo se perdió.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite del nevado Coropuna, en la cordillera Ampato, tomadas durante los últimos 30 años.",
+    "quote": "We used Landsat and IRS LISS3 images during the last 30 years due to its better temporal coverage of the study site."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

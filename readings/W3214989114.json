@@ -96,9 +96,17 @@
       ],
       "place": "tres zonas piloto de bosques tropicales húmedos del Perú",
       "period": "2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El método no fue diseñado para calcular toda la superficie deforestada. Puede omitir parcelas menores de una hectárea y áreas cubiertas por troncos, ramas o arbustos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de radar de 2017 y 2018 con alertas de pérdida de bosque en zonas de San Martín, Ucayali y Madre de Dios.",
+    "quote": "Additionally, to assess the advantage of using Sentinel-1 data in the detection of deforestation in the humid season, a multitemporal comparison was made between the deforestation detected with our method and the early warnings alerts ≥ 0.09 ha available in Geobosques."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

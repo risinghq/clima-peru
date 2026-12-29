@@ -74,9 +74,28 @@
       ],
       "place": "Ucayali",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La revisión se basa en asociaciones y no permite demostrar que los incentivos causaron los cambios observados. También excluyó trabajos a los que no se pudo acceder.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones de 2012 a 2022 sobre incentivos y prácticas agrícolas en la cadena del cacao peruano.",
+    "quote": "The eligibility criteria encompassed the following: (i) Studies published between 2012 and 2022."
+  },
+  "recommendations": [
+    {
+      "text": "Crear incentivos para el sector privado y reducir los obstáculos públicos para las prácticas agrícolas sostenibles en el cacao peruano.",
+      "quote": "This review emphasises the importance of creating private-sector incentive models coupled with the reduction of public-sector disincentives, such as penalties, sanc-tions, lack of participatory research, lack of organiz-ational capacity building, and insufficient investment in the public sector."
+    },
+    {
+      "text": "Investigar qué obstáculos frenan la participación pública y privada en las prácticas agrícolas sostenibles del cacao peruano.",
+      "quote": "This highlights the compelling need for more stringent evaluations and qualitative research endeavours to gain a nuanced understand-ing of the barriers that impede public and private sector involvement in the agroecological transition."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

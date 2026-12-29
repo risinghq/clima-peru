@@ -57,7 +57,8 @@
       ],
       "place": "Marcavelica, Lancones y La Brea",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas estudiadas del bosque seco de Piura, casi nueve de cada diez criadores de cabras las crían en pastoreo extensivo.",
@@ -80,7 +81,8 @@
       ],
       "place": "bosque tropical seco de Piura",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Marcavelica, Lancones y La Brea, la educación, la capacitación y la asociación van de la mano con una mejor adaptación al clima entre criadores de cabras.",
@@ -100,9 +102,19 @@
       ],
       "place": "Marcavelica, Lancones y La Brea",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge principalmente percepciones de productores y no demuestra por sí solo que el cambio climático haya causado cada efecto observado. Tampoco prueba que la educación, la capacitación o la asociatividad mejoren la producción, porque no evaluó esas acciones como experimento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las respuestas de 130 criadores de cabras de Marcavelica, Lancones y La Brea mediante estadísticas y comparaciones entre grupos.",
+    "quote": "Data from 130 goat producers were analyzed using descriptive and multivariate statistics (principal component analysis, multiple correspondence analysis, and cluster analysis)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

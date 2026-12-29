@@ -92,7 +92,10 @@
       ],
       "place": "pantano de turbera de la Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Si hay más periodos de sol intenso o baja el agua, una turbera de la Amazonía peruana podría absorber menos carbono y variar más entre años.",
@@ -110,9 +113,16 @@
       ],
       "place": "pantano de turbera de la Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no cuantifica cuánto cambiaría la absorción de carbono bajo distintos escenarios futuros. Tampoco demuestra que el sol intenso y el bajo nivel del agua ocurran siempre al mismo tiempo: señala que sus mecanismos no fueron simultáneos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

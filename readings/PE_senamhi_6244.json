@@ -34,7 +34,8 @@
       ],
       "place": null,
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, el norte del Perú tendría más lluvias e inundaciones, mientras el sur y centro sufrirían sequías prolongadas.",
@@ -51,9 +52,17 @@
       ],
       "place": null,
       "period": "hacia 2050",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto cambiarían la temperatura o las lluvias, ni delimita los departamentos afectados. Tampoco permite saber cuándo ocurrirían exactamente las inundaciones o sequías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Procesaron y mostraron datos climáticos para el Perú hacia 2050, con ejemplos de mapas para Cusco y Piura.",
+    "quote": "Asimismo, la presentación también enseña a procesar y visualizar estos datos climáticos usando Python ejemplificando el flujo con mapas para Cusco y Piura."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

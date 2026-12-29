@@ -99,7 +99,8 @@
       ],
       "place": "yungas peruanas",
       "period": "2090–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, las zonas con nieve de la puna húmeda de los Andes centrales podrían volverse más secas.",
@@ -118,9 +119,26 @@
       ],
       "place": "puna húmeda de los Andes centrales",
       "period": "2090–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones climáticas se basan en un escenario de emisiones altas y tienen incertidumbre, especialmente sobre las lluvias. El estudio no evaluó otros factores que afectan la disponibilidad de agua, como las aguas subterráneas y los cambios de población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de lluvia, evaporación y nieve de 2013–2018 con proyecciones hasta 2100 en las regiones andinas.",
+    "quote": "We also used the CORDEX snowfall simulations (RCP8.5) to assess the variation in snowfall between the reference period of 2013– 2018 and the future periods of 2050–2060 and 2090– 2100."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen el agua subterránea, la población y las actividades agrícolas e industriales en la disponibilidad de agua en zonas pobladas.",
+      "quote": "There are certainly other factors (the evolution of groundwater, popu-lation trends, and various activities including indus-trial and agricultural practices) that influence water availability in densely populated areas, which should be studied further."
+    },
+    {
+      "text": "Investigar cómo interactúan los factores naturales y las actividades humanas para mejorar las proyecciones de sequedad.",
+      "quote": "Future research should continue to explore these interactions to refine our understanding and improve projections of aridity under various climate scenarios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

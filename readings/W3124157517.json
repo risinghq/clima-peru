@@ -52,9 +52,24 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo usa cifras de un inventario nacional y no permite conocer las emisiones de cada planta ni de la cuenca del Rímac.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron información sobre aguas residuales, actividades económicas y clima, y compararon las cuencas del Bogotá, el Valle de México y el Rímac.",
+    "quote": "Este trabajo consiste en una revisión sistemática sobre el impacto de las actividades económicas, las plantas de tratamiento de aguas residuales (ptar) y los factores climáticos (temperatura y precipitación) en la emisión de gases efecto invernadero (gei), enfocándose primero en la cuenca del río Bogotá y posteriormente realizando un análisis comparativo con las cuencas del Valle de México (México) y el río Rímac (Perú)."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar con mayor profundidad las emisiones de las plantas de aguas residuales de México y Perú con las directrices internacionales.",
+      "quote": "En una próxima fase de estudio deberá ejecutarse con mayor profundidad un análisis a la luz de dichas directrices, lo cual no hace parte del alcance del presente trabajo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

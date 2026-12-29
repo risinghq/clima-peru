@@ -60,7 +60,8 @@
       ],
       "place": "Arequipa",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Arequipa, los paneles a 10 grados produjeron más electricidad que los inclinados a 50 grados durante el cultivo de rábanos.",
@@ -83,9 +84,19 @@
       ],
       "place": "Arequipa",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El ensayo fue piloto y se hizo en macetas con rábanos durante 40 días. No permite afirmar que los resultados se repitan en otros cultivos, suelos o parcelas grandes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el crecimiento de rábanos bajo paneles solares con dos inclinaciones y sin sombra en Arequipa, durante 40 días en invierno y primavera.",
+    "quote": "The aim of this study was to design a pilot system to evaluate the effect of solar panel shading at two angles of inclination (10° and 50°) on the growth and production of radish crops during winter and spring."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

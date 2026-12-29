@@ -62,7 +62,8 @@
       ],
       "place": "zona urbana de la provincia de Andahuaylas",
       "period": "2017–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El área urbana de Andahuaylas, Apurímac, creció más de la mitad entre 2017 y 2023.",
@@ -85,7 +86,8 @@
       ],
       "place": "Talavera, Andahuaylas y San Jerónimo",
       "period": "2017–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si la tendencia reciente continúa, la cobertura forestal podría caer 26,50% al 2030 en la zona urbana de Andahuaylas.",
@@ -108,9 +110,17 @@
       ],
       "place": "zona urbana de la provincia de Andahuaylas",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La proyección se basa solo en siete años de datos y no permite atribuir la pérdida a una causa específica. Los autores señalan que la pandemia pudo influir en los resultados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales de 2017 a 2023 en tres distritos urbanos de Andahuaylas y calcularon la superficie de bosque hasta 2030.",
+    "quote": "Para el área de estudio, se utilizaron datos registrados entre los años 2017-2023, a partir de las imágenes NDVI del portal Sentinelhub."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

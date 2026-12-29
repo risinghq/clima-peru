@@ -43,9 +43,19 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La comparación solo cubre la etapa de producción de los materiales, no toda la vida del edificio. Los resultados proceden de modelos de un edificio y una alternativa propuesta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono asociado a los materiales de un edificio residencial de concreto y una propuesta con madera masiva en Lima.",
+    "quote": "El presente estudio se centra en el análisis de ciclo de vida – ACV de un edificio residencial típico de la ciudad de Lima (3 sótanos, 9 pisos más azotea), donde se evaluó el carbono incorporado (etapa de producto: A1 – A3) de un edificio convencional en hormigón armado -erC(HA)- y se comparó a una propuesta híbrida en hormigón armado y madera masiva erH(HA+CLT)-, la categoría de impacto evaluada fue: potencial de calentamiento global (PCG)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

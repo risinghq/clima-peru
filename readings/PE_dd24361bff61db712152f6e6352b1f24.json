@@ -58,9 +58,24 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La tesis no cuantifica cuánto se reducirían las emisiones o la huella de carbono. Sus resultados provienen de simulaciones y validaciones del prototipo, no de una aplicación a gran escala.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron en Lima la resistencia, la facilidad de instalación y la durabilidad de un prototipo de revestimiento hecho con residuos textiles.",
+    "quote": "El prototipo, desarrollado de forma iterativa, fue evaluado en términos de resistencia, facilidad de instalación y durabilidad."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar en Lima la propuesta de reutilizar residuos textiles para fabricar revestimientos de construcción.",
+      "quote": "La propuesta se posiciona como deseable, factible, viable y sostenible, y se recomienda la implementación del modelo ProLab para establecer un nuevo estándar en materiales de construcción ecológicos, impulsando la sostenibilidad y contribuyendo significativamente a la preservación del medio ambiente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

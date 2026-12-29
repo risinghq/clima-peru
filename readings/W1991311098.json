@@ -64,7 +64,8 @@
       ],
       "place": "litoral de Lambayeque",
       "period": "1996–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lambayeque, la tortuga pico de loro fue la más atrapada: representó ocho de cada diez capturas entre 1996 y 1998.",
@@ -89,9 +90,22 @@
       ],
       "place": "litoral de Lambayeque",
       "period": "1996–1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El muestreo cubrió solo 1,13 % de los viajes de la flota. Por eso no permite calcular la captura total de toda la flota ni afirmar que el aumento fue causado únicamente por El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron las capturas de tortugas de la pesca artesanal y las compararon con la temperatura del mar frente a Lambayeque entre enero de 1996 y diciembre de 1998.",
+    "quote": "Se registraron las tortugas capturadas por la flota artesanal entre enero 1996 y diciembre 1998; se identificó las especies capturadas y se analizó la captura por unidad de esfuerzo (CPUE); la información se correlacionó con la temperatura superficial del mar (TSM)."
+  },
+  "recommendations": [
+    {
+      "text": "Reforzar la colaboración entre entidades públicas y privadas para proteger las tortugas marinas, sobre todo ante un fenómeno El Niño.",
+      "quote": "Se recomienda reforzar la colaboración entre entidades públicas y privadas para implementar medidas de manejo adecuadas para la conservación de estas especies amenazadas, sobre todo ante la eventualidad de un fenómeno ENOS."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -71,7 +71,8 @@
       ],
       "place": "glaciares Suyuparina y Quisoquipina, cuenca del río Sallca",
       "period": "1990–2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El volumen del glaciar Quisoquipina se redujo entre 2006 y 2013 en la cordillera Vilcanota, Cusco.",
@@ -94,9 +95,17 @@
       ],
       "place": "glaciar Quisoquipina, cuenca del río Sallca",
       "period": "2006–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El método no calcula el volumen real del glaciar, sino cambios estimados en la masa de nieve. La relación con el clima se basa en un registro de unos 20 años, por lo que no demuestra que una variable climática específica cause el retroceso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y mediciones aéreas de los glaciares Suyuparina y Quisoquipina, en Vilcanota, entre 1990 y 2013.",
+    "quote": "Our methodology is based on a combination of optical, radar and LIDAR data sources, which allowed for constructing coherent temporal series for the both the perimeter and volume changes of the Suyuparina and Quisoquipina glaciers while accounting for the uncertainty in the perimeter detection procedure."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

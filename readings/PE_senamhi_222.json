@@ -55,7 +55,8 @@
       ],
       "place": "región Ucayali",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Ucayali podría mantener lluvias parecidas hacia 2030.",
@@ -79,7 +80,8 @@
       ],
       "place": "región Ucayali",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Ucayali, las temperaturas mínimas podrían subir más en invierno y las máximas, en primavera.",
@@ -103,9 +105,30 @@
       ],
       "place": "región Ucayali",
       "period": "hacia 2030",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son aproximaciones de modelos globales y no describen bien los cambios locales. Los autores piden complementarlas con técnicas de reducción de escala y más observaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon y promediaron las proyecciones de cuatro modelos para Ucayali en 2016–2045 con el clima de 1971–2000.",
+    "quote": "Las proyecciones del clima futuro se basan en “cambios” del promedio de cuatro modelos climáticos de escala global, regrillados a una escala regional, para el escenario de emisiones RCP8.5."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar más estaciones de observación climática en Ucayali o fortalecer las existentes.",
+      "quote": "En ese sentido, es importante fomentar la implementación de un mayor número de estaciones o fortalecer las existentes para mejorar el entendimiento de los factores físicos que modulan el clima local, identificar los procesos de retroalimentación y, principalmente, para determinar la proporción de la variabilidad del clima de largo plazo atribuida a los efectos antropogénicos."
+    },
+    {
+      "text": "Recopilar más información climática en Ucayali, incluida la de la red privada, y verificar su calidad.",
+      "quote": "En el marco de la SCNCC el SENAMHI (2009) hizo hincapié en la necesidad de más y mejor información climática en importantes zonas del país, como por ejemplo, en la Región Ucayali (donde la red de observación es muy limitada), por ello es necesario recopilar mayor cantidad de información, incluyendo la red de observación privada, verificar la calidad de ésta red con la finalidad de complementar los resultados de este trabajo."
+    },
+    {
+      "text": "Combinar métodos de cálculo para obtener proyecciones climáticas más detalladas en Ucayali.",
+      "quote": "La recomendación útil es: combinación de downscaling dinámico y estadístico para llegar a resoluciones aún mayores."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -150,7 +150,8 @@
       ],
       "place": "cuenca del río Tumbes",
       "period": "2007–2008 y 2010–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el río Tumbes, el año húmedo llevó casi diez veces más sedimentos hasta El Tigre que el año normal.",
@@ -174,7 +175,8 @@
       ],
       "place": "río Tumbes, estación El Tigre",
       "period": "2007–2008 y 2010–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Tumbes, durante las crecidas de marzo y abril de 2008, pudo aumentar el sedimento de ciertas rocas de la cuenca.",
@@ -196,9 +198,26 @@
       ],
       "place": "cuenca del río Tumbes",
       "period": "marzo–abril de 2008",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio solo comparó dos años hidrológicos, por lo que no permite representar todos los años húmedos o normales. La causa exacta de la señal del estroncio en las crecidas extremas sigue siendo incierta: también podría influir el tamaño de los granos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron muestras mensuales de sedimentos suspendidos del río Tumbes en 2007–2008 y 2010–2011 y las compararon con datos de lluvia y caudal.",
+    "quote": "We compared these data with the daily discharge and the SPM concentra-tion monitored at this station and with the monthly rainfall data re-corded over the basin (see next sections for details)."
+  },
+  "recommendations": [
+    {
+      "text": "Medir el tamaño de los sedimentos y analizar el material suspendido y disuelto en las mismas muestras de agua del Tumbes.",
+      "quote": "Suspended particulate matter grain size measurements and concomitant geochemical analysis of the particulate and the dissolved fraction of the same water samples would be required to evaluate theses hypotheses."
+    },
+    {
+      "text": "Considerar dónde y a qué altura cae la lluvia al interpretar sedimentos marinos de las cuencas de la costa del Pacífico.",
+      "quote": "The altitudinal and spatial rainfall distribution over these basins also needs to be taken into account in order to in-terpret the geochemistry of these marine core sediments."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

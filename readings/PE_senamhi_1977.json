@@ -50,7 +50,8 @@
       ],
       "place": "Nevado Coropuna",
       "period": "2015–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En enero y febrero, la radiación solar máxima en días nublados en el nevado Coropuna fue cerca de la mitad que en días despejados.",
@@ -73,9 +74,34 @@
       ],
       "place": "Nevado Coropuna",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La nubosidad estimada por satélite todavía no había sido validada en la región. En julio, la estimación pudo ser poco precisa porque casi no hubo nubes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la nubosidad y la radiación en el nevado Coropuna con datos de estaciones e imágenes de satélite de 2015 a 2017.",
+    "quote": "Finally, from the cloud mask we extract the data from one pixel near to the AWS and this was compared to radiation in clear and cloudy days."
+  },
+  "recommendations": [
+    {
+      "text": "Repetir el análisis en otros glaciares, como Quelcaya o Quisoquipina, en Cusco.",
+      "quote": "To replicate this analysis in other glaciers, like Quelcaya or Quisoquipina, both in Cusco due to they have radiation data."
+    },
+    {
+      "text": "Comparar la nubosidad calculada con las observaciones para medir el error e identificar dónde se calcula de más o de menos.",
+      "quote": "To validate the estimated cloudiness with observed values to measure the error, and to identify the regions where they overestimate or underestimate."
+    },
+    {
+      "text": "Aplicar distintos métodos para detectar nubes y determinar cuál es más preciso en la región.",
+      "quote": "To apply different methodologies to obtain cloud masks and determine the most accurate for the region."
+    },
+    {
+      "text": "Usar otros satélites meteorológicos, como el GOES 16, para obtener datos más detallados y frecuentes.",
+      "quote": "Use other meteorological satellites, like the GOES 16. It has better spatial (0.5 and 2 km) and temporal (each 15’) resolution."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

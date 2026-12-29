@@ -70,7 +70,8 @@
       ],
       "place": "Bosque Seco y Selva Alta",
       "period": "2003–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Perú, con un mismo valor de peligro de incendio, la posición esperada del conteo de puntos calientes podía variar 47 puntos porcentuales entre regiones.",
@@ -95,9 +96,19 @@
       ],
       "place": "seis regiones bioclimáticas del Perú",
       "period": "2003–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los puntos calientes del satélite son un indicador de actividad del fuego, no una medida directa del tamaño, daño o impacto del incendio. Los resultados dependen de las seis regiones agrupadas y no permiten afirmar que las diferencias se deban a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Investigar cómo cambian los resultados al usar otras medidas de la actividad de incendios.",
+      "quote": "For at least two reasons, it is also important to see how the substitution of other wildfire parameters can influence the results of this analysis."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

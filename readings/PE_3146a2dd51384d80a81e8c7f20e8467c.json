@@ -42,7 +42,8 @@
       ],
       "place": "litoral peruano",
       "period": "enero-julio de 1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Los desembarques de especies habituales cayeron cerca de 40 % en el litoral peruano durante El Niño de 1983.",
@@ -69,7 +70,8 @@
       ],
       "place": "Santa Rosa, Lomas, Chala y Meca",
       "period": "enero-julio de 1983",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el verano de 1983, los botes artesanales del Perú capturaron por viaje un promedio menor de 400 kilos en el norte y de 170 en el sur.",
@@ -92,9 +94,17 @@
       ],
       "place": "litoral norte y litoral sur del Perú",
       "period": "verano de 1983",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados describen enero-julio de 1983 y comparan con años normales o con el verano anterior; no permiten saber si los cambios continuaron después. Tampoco miden directamente los ingresos o el bienestar de las familias pescadoras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inspeccionaron 21 centros de desembarque del litoral peruano entre enero y julio de 1983 y reunieron encuestas y estadísticas.",
+    "quote": "Los efectos del intenso fenómeno «El Niño» (EN) en verano y otoño del año 1983 sobre la pesquería artesanal se estudiaron a través de viajes de inspección a 21 centros de desembarque a lo largo del litoral peruano, entre enero y julio."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

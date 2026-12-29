@@ -50,7 +50,10 @@
       ],
       "place": "San Andrés de Tupicocha, Huarochirí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Tupicocha, los nuevos sistemas de riego han reducido los pastos y empujado a la comunidad de la ganadería hacia la agricultura.",
@@ -71,7 +74,8 @@
       ],
       "place": "San Andrés de Tupicocha, Huarochirí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tupicocha, acceder al agua de las amunas exige pertenecer a la comunidad y participar en su organización.",
@@ -91,9 +95,19 @@
       ],
       "place": "San Andrés de Tupicocha, Huarochirí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Es una investigación exploratoria basada en entrevistas cualitativas, no en mediciones directas del caudal ni del cambio de pastos. Sus resultados describen percepciones de Tupicocha y no permiten generalizarlos a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a docentes de la Universidad Nacional Agraria La Molina y a comuneros de San Andrés de Tupicocha sobre las amunas y sus cambios.",
+    "quote": "Hoy en día, estos sistemas tienen diferentes formas de entenderse, en tanto se preguntaron a docentes de la Universidad Nacional Agraria La Molina y comuneros de la localidad de San Andrés de Tupicocha, cómo entendían a las amunas y sus innovaciones de acuerdo a tres criterios: beneficios, sostenibilidad y eficiencia."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

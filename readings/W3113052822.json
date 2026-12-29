@@ -55,9 +55,17 @@
       ],
       "place": "Cerro Azul",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica cuánto aumentarían los costos ni presenta mediciones directas de los gastos de los pescadores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con un modelo las decisiones de pesca en Cerro Azul durante tres fases de El Niño y La Niña.",
+    "quote": "Cultural Algorithms (CAPSO) are used to compare the pareto fronts produced for each of three phases: El Niño (residual), La Niña (cooling down); and Back to Normal."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

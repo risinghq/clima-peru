@@ -38,7 +38,10 @@
       ],
       "place": "sierra central del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la sierra central, el ensilaje en bolsas puede conservar el valor nutritivo por años si quedan bien cerradas y sin entrada de aire.",
@@ -56,7 +59,8 @@
       ],
       "place": "sierra central del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra central, el ensilaje puede cubrir hasta casi un tercio de la dieta diaria de una vaca.",
@@ -77,9 +81,29 @@
       ],
       "place": "sierra central del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El manual ofrece recomendaciones y cálculos de ejemplo, pero no presenta un ensayo que mida cuánto aumentan realmente la leche, la carne o los ingresos. Tampoco permite saber si estas técnicas funcionan igual en todas las zonas del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Cultivar forraje en época de lluvias y conservarlo como heno o ensilaje para alimentar al ganado en la sierra central durante la sequía.",
+      "quote": "Frente a estas condiciones existe la necesidad de desarrollar estrategias que disminuyan los efectos negativos de la época seca en la ganadería; buscar fuentes alimenticias forrajeras, aprovechar la época de lluvias para cultivar forraje y luego conservarlo en heno o ensilaje, y de esta manera contribuir al incremento de la disponibilidad de forraje de buena calidad nutritiva para mantener la producción ganadera durante los meses de sequía."
+    },
+    {
+      "text": "Guardar las pacas de heno bajo techo para conservarlas en buen estado.",
+      "quote": "Las pacas de heno deben guardarse bajo techo para conservarlas en buen estado."
+    },
+    {
+      "text": "Tapar nuevamente el depósito de ensilaje con plástico y tierra después de sacar el forraje.",
+      "quote": "Luego de usar el forraje, el silo debe taparse nuevamente con plástico y tierra."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

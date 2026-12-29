@@ -79,7 +79,8 @@
       ],
       "place": "departamento de Arequipa",
       "period": "1988–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las zonas altas de Arequipa, la temperatura mínima sube más que la máxima, pero hay excepciones cerca de grandes proyectos de riego.",
@@ -101,7 +102,8 @@
       ],
       "place": "departamento de Arequipa",
       "period": "1988–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Arequipa, las zonas con temperatura media anual bajo cero se redujeron casi tres cuartas partes entre 1988–1997 y 2008–2017.",
@@ -125,9 +127,17 @@
       ],
       "place": "glaciares del departamento de Arequipa",
       "period": "1988–1997 y 2008–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica tendencias y cambios de superficie, pero no demuestra que la expansión del riego sea la causa de las excepciones de temperatura. Tampoco cuantifica directamente los efectos sobre la disponibilidad de agua o la población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos diarios de lluvia y temperaturas máximas y mínimas en Arequipa entre 1988 y 2017 para identificar cambios a lo largo del tiempo.",
+    "quote": "The daily precipitation (Prec), and maximum (Tmax) and minimum (Tmin) daily air temperature data used in this study came from the Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI) and the National Ocean and Atmospheric Administration's (NOAA) Global Summary of the Day (GSOD)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

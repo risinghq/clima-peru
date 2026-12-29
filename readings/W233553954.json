@@ -38,7 +38,8 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la Amazonía peruana, dejar que el bosque vuelva a crecer podría ayudar a reducir los incendios si se protege durante las sequías.",
@@ -57,9 +58,19 @@
       ],
       "place": "Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto proporcionado no precisa los lugares estudiados ni los años usados para analizar los incendios. Los resultados sobre propagación del fuego dependen de la intensidad de la sequía y de la edad de la vegetación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Elaboraron mapas de áreas quemadas y los combinaron con datos de cobertura del suelo y sequía para calcular cómo influyen en los incendios.",
+    "quote": "Finally I developed maps of burned areas and combined them with the land cover data to model the contribution of land cover changes and variations in drought severity to fire occurrence and spread."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

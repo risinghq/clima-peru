@@ -69,7 +69,8 @@
       ],
       "place": "bahías de Sechura e Independencia",
       "period": "2006–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la bahía de Sechura aumentó la clorofila del agua, lo que podría indicar presiones locales y riesgo de exceso de nutrientes.",
@@ -90,7 +91,8 @@
       ],
       "place": "bahía de Sechura",
       "period": "1997–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si siguen el calentamiento, El Niño y la presión humana, Sechura podría perder estabilidad en los próximos años.",
@@ -111,9 +113,26 @@
       ],
       "place": "bahía de Sechura",
       "period": "los próximos años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los modelos representan principalmente el promedio de un periodo frío de La Niña de 2007–2008, no todas las condiciones posibles. Los autores señalan que hace falta una serie de tiempo más larga para confirmar algunas interpretaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las bahías de Sechura e Independencia con datos ambientales, ecológicos y pesqueros y modelos de sus cadenas alimentarias de 2007 a 2008.",
+    "quote": "For this purpose, we assembled the available ecological and fisheries data and modeled both systems applying the Ecopath with Ecosim mass balance approach to address such differences in trophic structure and energy flows (Christensen and Pauly, 1992; Christensen and Walters, 2004; Heymans et al., 2016)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo las algas grandes aportan restos orgánicos y sirven de refugio a larvas y animales pequeños en las bahías.",
+      "quote": "This is an aspect that could be explored in further trophic modeling studies."
+    },
+    {
+      "text": "Investigar cómo los cambios de temperatura y clorofila podrían afectar la supervivencia y distribución de especies en ambas bahías.",
+      "quote": "This is an interesting question to explore in future simulations, given the apparent trends in SST and Chl-a and their potential consequence in the survival and distribution of such species in both systems."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -94,7 +94,8 @@
       ],
       "place": "cuenca del río Shullcas",
       "period": "1998–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del Shullcas, muy poca del agua subterránea que llega al río proviene del deshielo de los glaciares.",
@@ -118,7 +119,8 @@
       ],
       "place": "cuenca del río Shullcas",
       "period": "1998–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, el caudal del Shullcas podría caer a la mitad hacia fines de siglo por menos lluvia y más evaporación.",
@@ -142,9 +144,26 @@
       ],
       "place": "cuenca del río Shullcas",
       "period": "hacia 2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones no consideran el aumento de la evaporación causado por la vegetación que podría crecer en las zonas liberadas por los glaciares. Los resultados corresponden a la cuenca del Shullcas y no necesariamente se pueden extender a otras cuencas andinas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo que relaciona el clima, los glaciares y las aguas superficiales y subterráneas de la cuenca del Shullcas, con observaciones de 1998 a 2018.",
+    "quote": "From 1998 to 2018, we drove the model with meteorological observations from within the Shullcas Watershed for model calibration and analysis of hydrograph components."
+  },
+  "recommendations": [
+    {
+      "text": "Incluir una representación realista del agua subterránea al calcular cómo afectará el cambio climático al agua de las montañas.",
+      "quote": "Future efforts to model mountain hydrology under climate change should include a realistic groundwater component."
+    },
+    {
+      "text": "Ampliar las mediciones del nivel del agua subterránea, especialmente en las zonas altas donde hay muy pocos datos.",
+      "quote": "Future work should seek to expand groundwater head data, particularly in highlands where piezometer and well data are extremely scarce."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

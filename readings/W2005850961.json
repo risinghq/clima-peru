@@ -48,9 +48,32 @@
       ],
       "place": "jalca cercana a la ciudad de Cajamarca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados son estimaciones económicas, no mediciones de pérdidas efectivamente ocurridas. El texto proporcionado no precisa el periodo evaluado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon y compararon los beneficios económicos de la ganadería y las plantaciones de pinos con el valor de los servicios ambientales cerca de Cajamarca.",
+    "quote": "This study estimates financial returns for local landowners for grazing livestock and plantation forestry and compares these values with estimated values for environmental services under each land use."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar los pastizales de la jalca en la zona estudiada cerca de Cajamarca.",
+      "quote": "The paper concludes that rural development can be best achieved in the study area by promoting conservation of the jalca, encouraging low-impact grazing practices, and targeting pine plantations only for areas of the jalca that are already degraded."
+    },
+    {
+      "text": "Promover prácticas de pastoreo de bajo impacto en la zona estudiada cerca de Cajamarca.",
+      "quote": "The paper concludes that rural development can be best achieved in the study area by promoting conservation of the jalca, encouraging low-impact grazing practices, and targeting pine plantations only for areas of the jalca that are already degraded."
+    },
+    {
+      "text": "Plantar pinos solo en las zonas de la jalca que ya están degradadas, cerca de Cajamarca.",
+      "quote": "The paper concludes that rural development can be best achieved in the study area by promoting conservation of the jalca, encouraging low-impact grazing practices, and targeting pine plantations only for areas of the jalca that are already degraded."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

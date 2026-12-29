@@ -71,9 +71,24 @@
       ],
       "place": "Cota Cota y Pampas de Majes",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "No permite saber cuál de los dos cálculos de luz difusa se acerca a la realidad. Faltaron mediciones directas de sus componentes para validar o ajustar los modelos localmente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron tres años de mediciones de radiación solar y temperatura con datos climáticos para estimar 25 años de producción por hora en Majes y Cota Cota.",
+    "quote": "Three years of local irradiance and temperature measurements were combined with ERA5 reanalysis, using machine learning to correct systematic biases and generate a 25-year hourly climatology, from which irradiance components and PV energy yield were estimated across the full range of tilt and azimuth configurations."
+  },
+  "recommendations": [
+    {
+      "text": "Medir en el lugar los componentes de la radiación solar para comprobar y ajustar los modelos a las condiciones locales.",
+      "quote": "These findings highlight both the value and the current limitations of the workflow, and underscore the need for in-situ component measurements to validate and locally calibrate irradiance decomposition models."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -49,7 +49,10 @@
       ],
       "place": "unidad N° 85 del bosque de producción permanente de Campanilla",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En 150 hectáreas de San Martín, los bonos de carbono podrían dejar más dinero en 20 años que la madera extraída en tres.",
@@ -72,9 +75,19 @@
       ],
       "place": "unidad N° 85 del bosque de producción permanente de Campanilla",
       "period": "hacia 2045",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo evaluó ocho parcelas de una unidad forestal, por lo que sus valores no representan todos los bosques de San Martín. Las ganancias calculadas dependen de mantener los precios y condiciones asumidos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Inventariaron 2 514 árboles en 8 parcelas de 0,25 hectáreas y evaluaron el carbono y la madera comercial en un bosque de San Martín.",
+    "quote": "Se inventariaron 2514 árboles en 8 parcelas de 0,25 ha, identificando 23 especies comerciales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

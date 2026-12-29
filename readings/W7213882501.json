@@ -91,7 +91,8 @@
       ],
       "place": "Andes del norte y centro del Perú",
       "period": "2081–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes del Perú, las zonas con clima favorable para la Clusia podrían desplazarse hacia mayores alturas y reducirse en conjunto.",
@@ -110,9 +111,22 @@
       ],
       "place": "región Andina",
       "period": "2041–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones futuras son escenarios plausibles, no pronósticos comprobados, porque no hubo observaciones independientes del futuro. El modelo representa al género en conjunto y no permite decidir medidas concretas para cada especie o lugar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo las zonas donde el clima podría favorecer a la Clusia en Perú, con 245 registros de presencia y datos climáticos actuales y futuros hasta 2100.",
+    "quote": "We modeled its current and future potential distribution using MaxEnt, based on 245 spatially thinned occurrence records (GBIF) and bioclimatic variables from WorldClim 2.1 selected through Pearson correlation and variance inflation factor filtering."
+  },
+  "recommendations": [
+    {
+      "text": "Precisar las proyecciones para cada especie de Clusia en Perú y comprobarlas con nuevos registros independientes cuando estén disponibles.",
+      "quote": "Because the model represents a genus-level generalization and MaxEnt outputs are a relative measure of discrimination rather than an absolute estimate of accuracy, future work should refine these projections at the species level and incorporate independent validation as new occurrence data become available."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

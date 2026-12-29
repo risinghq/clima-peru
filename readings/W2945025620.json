@@ -44,7 +44,8 @@
       ],
       "place": "provincia de Celendín",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Celendín, bombear agua subterránea con energía solar sería rentable según la propuesta de la tesis.",
@@ -68,9 +69,19 @@
       ],
       "place": "provincia de Celendín",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La tesis propone el sistema, pero el texto no demuestra que haya sido instalado ni probado en campo. Tampoco permite afirmar cuánto tiempo funcionaría ni cuánta agua bombearía realmente durante una sequía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la demanda diaria de agua y evaluaron los costos y beneficios de un sistema de bombeo solar para Celendín con dos tasas de descuento.",
+    "quote": "Se realizo la evaluación económica obteniéndose que para una tasa de interés del 19% obteniéndose el de VAN = S/. 217 284,37 > 0 y la TIR de 47 % ."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

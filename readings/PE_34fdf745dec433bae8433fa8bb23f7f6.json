@@ -43,7 +43,10 @@
       ],
       "place": "hotel Sebastian Palermo, Camaná",
       "period": "2023",
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el hotel Sebastian Palermo de Camaná, un sistema solar podría recortar más de la mitad de sus emisiones.",
@@ -65,9 +68,19 @@
       ],
       "place": "hotel Sebastian Palermo, Camaná",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La reducción solar es una simulación de diseño, no una medición después de instalar el sistema. El cálculo corresponde a un solo hotel y no permite generalizar sus resultados a toda Camaná o Arequipa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones del hotel Sebastian Palermo de Camaná y simularon el rendimiento y costo de un sistema de paneles solares.",
+    "quote": "El uso de simuladores como PVsyst y de software profesional de huella de carbono Air.e HdC han permitido diseñar y evaluar tanto la huella de carbono como el rendimiento del proyecto de paneles solares, estas herramientas son de gran ayuda para el ingeniero al momento de desarrollar un proyecto de paneles solares ya que le permite anticipar el rendimiento y las distintas posibilidades que podrían presentarse en el proyecto."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

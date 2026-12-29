@@ -87,7 +87,8 @@
       ],
       "place": "acuífero Caplina",
       "period": "1985–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre 1985 y 2024, casi la mitad del área de olivares del acuífero Caplina apareció marchita en promedio en las imágenes de verano.",
@@ -110,7 +111,8 @@
       ],
       "place": "acuífero Caplina",
       "period": "1985–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El área de olivares analizada casi se cuadruplicó desde 2005 hasta 2024 en el acuífero Caplina.",
@@ -134,9 +136,26 @@
       ],
       "place": "acuífero Caplina",
       "period": "2005–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El índice de sequía aún no fue validado con sensores de humedad ni mediciones de conductancia de los árboles. Las imágenes solo cubren el verano y no permiten describir todo el año.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de los olivares del acuífero Caplina, en Tacna, durante los veranos de 1985 a 2024.",
+    "quote": "In this study, NDVI, EVI2, SAVI and LST were calculated using Landsat images, specifically during the summers between 1985 and 2024 in the Caplina aquifer of southern Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el riego en las zonas arenosas con métodos agrícolas eficientes que ahorren agua.",
+      "quote": "In sandy areas, it is necessary to optimise the irrigation system with highly efficient and water-saving agricultural methods [12,15]."
+    },
+    {
+      "text": "Investigar la falta de agua en los olivares durante distintas estaciones usando sensores infrarrojos y drones.",
+      "quote": "It is suggested for future research to obtain information from infrared sensors that allow for a more precise identification of water stress in different seasons of the year, as well as the use of UAVs."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

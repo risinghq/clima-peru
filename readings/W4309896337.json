@@ -38,9 +38,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La revisión reúne información publicada, pero no calcula cuánto aportó cada proceso al cambio de un humedal. Tampoco permite atribuir un cambio reciente únicamente al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron publicaciones sobre la historia de los humedales del Perú y las analizaron según su ubicación en la costa, los Andes o la Amazonía.",
+    "quote": "Para ello, se realizó una compilación sistemática de la literatura relacionada a la historia de estos ecosistema usando las plataformas Science Direct, Scopus y Scielo; el análisis fue dividido en humedales costeros, andinos y amazónicos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

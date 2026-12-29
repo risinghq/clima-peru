@@ -44,7 +44,8 @@
       ],
       "place": "costa norte y central",
       "period": "5–15 de marzo de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En marzo, los ríos Coata y Huancané llevaron mucho menos agua de lo habitual en la cuenca del Titicaca.",
@@ -67,9 +68,17 @@
       ],
       "place": "cuenca del Titicaca",
       "period": "marzo de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe las condiciones observadas hasta marzo de 2023 y no permite saber cuánto durarán. Tampoco cuantifica por sí solo los daños concretos en viviendas, cultivos o personas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias y caudales con datos de estaciones y datos de lluvia en el Perú, entre setiembre de 2022 y abril de 2023.",
+    "quote": "El presente informe contiene información sobre la evaluación de las condiciones secas, con énfasis en la zona sur del Perú, en el periodo setiembre 2022 - abril 2023 basado en el análisis espacial y temporal de los productos de monitoreo climático como las anomalías porcentuales de precipitación, días secos consecutivos (CDD);"
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

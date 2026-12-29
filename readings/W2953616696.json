@@ -46,9 +46,22 @@
       ],
       "place": "mar frente a Piura",
       "period": "enero–abril de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos de temperatura provienen de una sola boya frente a Piura y no describen toda la costa. Los autores señalan que se necesita más análisis para determinar qué procesos oceánicos contribuyeron al evento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de una boya frente a Piura del 1 de octubre de 2016 al 30 de septiembre de 2017 para estimar cambios en la temperatura del mar.",
+    "quote": "En la Figura 2 se observa la anomalía de la temperatura del mar estimada a partir de los datos Argo en los primeros 100 m de profundidad desde el 1 de octubre de 2016 al 30 de setiembre de 2017."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar más datos del océano y hacer simulaciones para evaluar el papel de las ondas y otros procesos durante El Niño costero de 2017.",
+      "quote": "Mayor análisis de la información oceánica existente, ya sea con datos observados o reanalysis de alta resolución que puedan resolver con mayor precisión la dinámica oceánica cerca de la costa, como el producto MERCATOR (https://www. mercator-ocean.fr/), así como simulaciones numéricas ANOMALÍA DEL NIVEL DEL MAR EN LA REGIÓN DEL PACÍFICO ECUATORIAL"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

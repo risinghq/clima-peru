@@ -58,9 +58,19 @@
       ],
       "place": "costa del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no informa cuánto se redujeron las pérdidas, las muertes o los daños. Tampoco identifica departamentos concretos ni demuestra que el plan haya sido aplicado durante un desastre real.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron cómo cambian las decisiones según los límites de alerta, los métodos de pronóstico y la aversión al riesgo ante lluvias extremas en la costa peruana.",
+    "quote": "A sensitivity analysis of trigger thresholds, forecast methods, and levels of risk aversion is conducted to recommend optimal actions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

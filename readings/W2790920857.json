@@ -84,9 +84,22 @@
       ],
       "place": "mar frente al norte del Perú",
       "period": "hace 22 000 años hasta el presente",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "La estimación proviene de un solo punto del mar peruano y se basa en restos conservados en sedimentos. No permite afirmar que el cambio haya sido igual en todo el océano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron los poros de 819 organismos diminutos en sedimentos marinos frente al Perú para calcular el nitrato durante la última desglaciación.",
+    "quote": "We determined the pore density of the benthic foraminiferal species B. spissa as a quantitative paleoproxy for [NO3 −] in intermediate waters (1250 m) at the Peruvian continental margin over the last deglaciation."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la comparación de restos en sedimentos a otros lugares del Pacífico para comprobar la relación entre carbono y nitrato.",
+      "quote": "Nevertheless, in order to prove coupling between δ13CDIC and [NO3 −] in intermediate water depths at different locations on glacial/interglacial timescales, a systematic downcore comparison of benthic δ13CFORAM and the pore density of B. spissa needs to be extended."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

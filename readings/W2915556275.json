@@ -70,7 +70,8 @@
       ],
       "place": "glaciares de todo el Perú",
       "period": "2000–2016",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En Perú, los glaciares retrocedieron cuatro veces más rápido entre 2013 y 2016 que entre 2000 y 2013, coincidiendo con un fuerte El Niño.",
@@ -91,7 +92,8 @@
       ],
       "place": "Perú",
       "period": "2013–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, los glaciares pequeños y de menor altura perdieron una mayor proporción de su superficie y muchos podrían desaparecer.",
@@ -109,9 +111,22 @@
       ],
       "place": "Andes tropicales del Perú",
       "period": "2000–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las pérdidas de masa calculadas para 2000–2016 y 2013–2016 pueden estar algo sobreestimadas por la diferencia de fechas y estaciones de las imágenes de 2016. El estudio no calcula directamente cuánto cambiará el agua disponible para cada cuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite para medir los cambios en la superficie y la masa de los glaciares del Perú entre 2000 y 2016.",
+    "quote": "In order to address this issue, this work aims to continue and expand the glacier monitoring of previous studies by carry-ing out a comprehensive analysis of glacier area changes and mass balances throughout the Peruvian cordilleras for the ob-servation period 2000–2016 based on multi-sensor remote sensing data."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar el retroceso de los glaciares y el crecimiento de las lagunas en los Andes tropicales para detectar posibles inundaciones.",
+      "quote": "Considering the revealed findings by this study as well as previously reported values and projections, a further region-wide monitoring of glacier retreat and lake development is highly advisable to identify potential GLOF risks in the tropical Andes, as also suggested by Cook et al. (2016)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

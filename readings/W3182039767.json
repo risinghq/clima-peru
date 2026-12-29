@@ -49,7 +49,10 @@
       ],
       "place": "Colombia, Ecuador y Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Colombia, Ecuador y Perú, el uso de internet se asocia con menor recuperación del bosque al inicio, pero con recuperación a largo plazo.",
@@ -65,9 +68,22 @@
       ],
       "place": "Colombia, Ecuador y Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no permite saber si estos resultados corresponden específicamente al Perú, porque analiza juntos a Colombia, Ecuador y Perú. Tampoco demuestra que el internet o las exportaciones tecnológicas causen por sí solos los cambios ambientales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos sobre el uso de internet, las exportaciones tecnológicas, los ingresos por persona, las emisiones y la pérdida de bosques en Colombia, Ecuador y Perú.",
+    "quote": "The objective of this research was to analyze the relationship between the use of the internet, the export of ICTs and the GDP per capita both in CO2 emissions and in deforestation."
+  },
+  "recommendations": [
+    {
+      "text": "Impulsar la producción de productos de alta tecnología para reducir la contaminación.",
+      "quote": "As a recommendation, the importance of the production of high-tech products is highlighted, since they reduce pollution in the short or long term."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

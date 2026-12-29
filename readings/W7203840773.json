@@ -98,9 +98,32 @@
       ],
       "place": "concesiones Edmilot I y Yesica",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio describe una situación actual y no muestra cómo se recuperan los bosques con el tiempo. No permite comparar con un bosque primario ni medir todo el carbono perdido por la minería.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron 2 063 árboles en 39 parcelas de seis concesiones mineras de la cuenca del Inambari y calcularon cuánto carbono almacenaban.",
+    "quote": "Field inventories were conducted in 39 plots of 0.1 ha, where all trees with DBH ≥ 10 cm were measured."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar la restauración activa o una vigilancia más cercana en las concesiones con menos carbono y árboles más pequeños.",
+      "quote": "Concessions with lower biomass, lower carbon stocks, and simplified diameter structure should be prioritized for active restoration or closer monitoring."
+    },
+    {
+      "text": "Aumentar el número de parcelas en las concesiones del Inambari donde se midieron menos.",
+      "quote": "Future monitoring should increase the number of plots in the less-sampled concessions to improve statistical balance and reduce uncertainty."
+    },
+    {
+      "text": "Incorporar datos sobre los árboles y el carbono en la vigilancia ambiental, los planes de cierre de minas y los programas de restauración.",
+      "quote": "Therefore, structural and carbon baselines should be incorporated into environmental monitoring, mine closure plans, and restoration programs."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

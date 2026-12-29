@@ -60,7 +60,10 @@
       ],
       "place": "comunidad de Santa Cruz de Ayrihuas, junto al río Callacami",
       "period": "2017–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Puno, ciertos nidos bajos y huevos del tero-tero anuncian sequía, granizo y poca cosecha, según los pobladores.",
@@ -81,9 +84,30 @@
       ],
       "place": "altiplano peruano",
       "period": "2017–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las señales no se corroboraron plenamente durante los años observados y los autores las consideran parcialmente acertadas. El estudio recoge interpretaciones comunitarias mediante observación y entrevistas, por lo que no demuestra que el comportamiento del ave cause o prediga por sí solo el clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Observaron al tero-tero y entrevistaron a pastores y agricultores mayores en el altiplano peruano durante tres años.",
+    "quote": "The ethnographic research collected information over three years in the Peruvian highlands through participatory observation and in-depth interviews with elderly shepherds and farmers regarding the relationship between local communities and the small bird."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar los conocimientos tradicionales en la planificación agrícola y la toma de decisiones.",
+      "quote": "Los conocimientos ancestrales expresados mediante la interpretación de señas, sonidos y movimientos de los elementos de la naturaleza deben ser considerados en la planificación agraria y la toma de decisiones para la sustentabilidad socioambiental."
+    },
+    {
+      "text": "Proteger los hábitats naturales de las aves y reducir la contaminación.",
+      "quote": "Se deben implementar medidas para proteger sus hábitats naturales, reducir la contaminación y mitigar el cambio climático."
+    },
+    {
+      "text": "Compartir los conocimientos recogidos sobre el tero-tero para comprender los ecosistemas de los Andes altos.",
+      "quote": "Las evidencias recogidas acerca de las actitudes del Tero-tero deben ser compartidas para promover la incorporación de los conocimientos ecológicos y tradicionales en la mejor comprensión de los ecosistemas altoandinos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

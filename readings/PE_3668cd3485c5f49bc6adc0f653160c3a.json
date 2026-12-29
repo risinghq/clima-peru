@@ -43,7 +43,8 @@
       ],
       "place": "Parque Nacional Huascarán, Cordillera Blanca",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los bosques de Polylepis de Huascarán, algunas aves podrían verse afectadas si las condiciones se vuelven más cálidas y secas.",
@@ -65,7 +66,8 @@
       ],
       "place": "Parque Nacional Huascarán, Cordillera Blanca",
       "period": "null",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Huascarán, proteger bosques grandes y restos de bosques altos de Polylepis ayudaría a conservar el hábitat de aves amenazadas.",
@@ -90,9 +92,26 @@
       ],
       "place": "Cordillera Blanca",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo se realizó en cinco valles de Huascarán durante 2014 y 2015, por lo que no representa a todo el Perú. No demuestra que el cambio climático ya haya causado pérdidas de aves ni que el bosque las amortigüe por sí solo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Contaron aves y registraron características del hábitat en 130 puntos de cinco valles del Parque Nacional Huascarán, durante las temporadas húmeda y seca de 2014 y 2015.",
+    "quote": "In 2014-2015, birds and habitat characteristics were surveyed at 130 point count locations and systematically observed between points during wet and dry seasons."
+  },
+  "recommendations": [
+    {
+      "text": "Proteger los bosques grandes de Polylepis sericea en las zonas más bajas de la Cordillera Blanca.",
+      "quote": "Se sugiere: (a) proteger los grandes remanentes (>10 ha) de los bosques de P. sericea en elevaciones más bajas y (b) mantener todos los relictos de P. weberbaueri, independientemente del tamaño, en elevaciones elevadas (>4.200 m)."
+    },
+    {
+      "text": "Conservar los restos de bosques de Polylepis weberbaueri en las zonas altas de la Cordillera Blanca, sin importar su tamaño.",
+      "quote": "Se sugiere: (a) proteger los grandes remanentes (>10 ha) de los bosques de P. sericea en elevaciones más bajas y (b) mantener todos los relictos de P. weberbaueri, independientemente del tamaño, en elevaciones elevadas (>4.200 m)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

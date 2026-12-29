@@ -77,7 +77,8 @@
       ],
       "place": "vertiente del Pacífico y centro-sur del Perú",
       "period": "1982–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El Niño de 1991-1992 redujo los caudales en casi todo el Perú, salvo en la costa norte del Pacífico.",
@@ -125,7 +126,8 @@
       ],
       "place": "Perú",
       "period": "1991–1992",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En 2016-2017 y 2023-2024, los ríos crecieron sobre todo cerca del Pacífico, de Piura a Tacna.",
@@ -155,9 +157,17 @@
       ],
       "place": "subcuencas cercanas al océano Pacífico, de Piura a Tacna",
       "period": "2016–2017 y 2023–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe compara cinco eventos y no permite afirmar que un El Niño más intenso siempre produzca más inundaciones o sequías. Los caudales simulados se usaron para distribuir espacialmente las anomalías, por lo que los resultados locales pueden diferir de las estaciones observadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon caudales mensuales observados y calculados para 23 estaciones y 11 913 subcuencas del Perú entre 1981 y 2025.",
+    "quote": "Para ello, se utilizaron registros observados de 23 estaciones hidrológicas de CAMELS-PE y datos de caudales mensuales simulados del producto PISCO-GR2M para 11 913 subcuencas, permitiendo caracterizar las anomalías de caudal a escala de estaciones, subcuencas y departamentos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "puente Trujillo, río Rímac",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Una simulación muestra que el agua del Rímac rebasaría un dique de derivación con caudales mayores de 50 m³/s.",
@@ -65,9 +66,22 @@
       ],
       "place": "entrada del canal y dique de derivación del río Rímac",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio simula caudales estables y no representa una avenida que cambie rápidamente el lecho. La cantidad de sedimentos supone que hay material disponible sin límite aguas arriba.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el movimiento del agua en un tramo del río Rímac y calcularon el transporte de sedimentos del fondo.",
+    "quote": "Se ha realizado la simulación del comportamiento hidrodinámico del tramo de río en estudio considerando flujo permanente."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar el mismo procedimiento para evaluar el agua y los sedimentos en los tramos del Rímac aguas abajo de la estación Chosica.",
+      "quote": "Finalmente, se recomienda aplicar el presente procedimiento en la evaluación del comportamiento hidrodinámico y de transporte de sedimentos de fondo de los tramos restantes ubicados aguas debajo de la estación Chosica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

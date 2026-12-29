@@ -93,7 +93,8 @@
       ],
       "place": "56 distritos costeros afectados por el ciclón Yaku",
       "period": "abril–noviembre de 2023",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En el noroeste del Perú, las lluvias extremas de marzo fueron casi la mitad más probables en el periodo histórico más reciente, según simulaciones climáticas.",
@@ -120,9 +121,26 @@
       ],
       "place": "noroeste del Perú",
       "period": "1965–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que cada inundación cause un brote de dengue: el riesgo depende también del calor, las viviendas y las condiciones locales. Las simulaciones climáticas tienen limitaciones para representar lluvias extremas a escala fina.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los casos de dengue observados con una estimación sin ciclón en distritos del Perú y analizaron simulaciones de lluvias en el noroeste.",
+    "quote": "We used a quasi-experimental generalized synthetic control approach to estimate the number of cyclone-attributable cases by comparing observed cases in cyclone-affected districts to a hypothetical counterfactual estimate of cases without the cyclone."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar las pruebas de enfermedades en zonas con pocos recursos y en situaciones de crisis.",
+      "quote": "Further, expanded testing in under-resourced and crisis settings remains critical, as biases in epidemiological data could lead to uneven and incomplete estimates of the true health costs of extreme weather (Kakkar 2012; Clarke et al. 2024)."
+    },
+    {
+      "text": "Mejorar la vigilancia de enfermedades y el seguimiento del clima en lugares propensos a grandes epidemias.",
+      "quote": "However, capturing the extent to which disease burden will increase with climate change requires models that are capable of forecasting large outbreaks driven by extreme weather, as well as enhanced disease surveillance and meteorological monitoring in sites vulnerable to large epidemics of climate-sensitive disease."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -45,7 +45,8 @@
       ],
       "place": "Huamburque, cerca de Chincheros",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huamburque, el maíz produjo menos al cultivarse en nuevas condiciones de suelo.",
@@ -68,7 +69,10 @@
       ],
       "place": "Huamburque, cerca de Chincheros",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Kosñipata, solo el 5% de los plantones de un árbol de la zona más baja sobrevivió al trasladarse a parcelas dos grados más cálidas.",
@@ -91,9 +95,17 @@
       ],
       "place": "Valle de Kosñipata, zona de amortiguamiento del Parque Nacional del Manu",
       "period": "21 meses",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los experimentos se realizaron en sitios concretos y simularon el calentamiento mediante cambios de altura, por lo que no permiten calcular el impacto exacto en todo el Perú. Las pérdidas económicas son estimaciones para agricultores locales, no una predicción nacional.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Cultivaron papa y maíz en Huamburque con suelos y temperaturas de distintas alturas, y siguieron 600 plantones en Kosñipata durante 21 meses.",
+    "quote": "In the first experiment, several varieties of potato and maize were planted at different elevations (and thus temperatures) using either the local soil or soil translocated from higher elevations."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

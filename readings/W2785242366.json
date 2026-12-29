@@ -60,7 +60,8 @@
       ],
       "place": "parte andina de la Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las zonas planas junto al Amazonas y sus afluentes, en una cuenca que incluye al Perú, son muy vulnerables a las inundaciones.",
@@ -78,9 +79,17 @@
       ],
       "place": "río Amazonas y sus afluentes",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La vulnerabilidad se calculó a escala de toda la cuenca con datos sobre el terreno y las condiciones sociales. Los resultados no permiten precisar los daños que sufrirá una localidad en una inundación o sequía concreta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron la vulnerabilidad a sequías e inundaciones en la cuenca amazónica con datos del entorno, la población y sus actividades.",
+    "quote": "Con datos socioeconómicos y biofísicos, se identificaron los sistemas expuestos a estos fenómenos y los diferentes grados de amenaza para los sistemas agropecuarios y la población."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

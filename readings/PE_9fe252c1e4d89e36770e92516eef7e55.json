@@ -56,7 +56,8 @@
       ],
       "place": "cuenca del río Huallaga",
       "period": "2069–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Huallaga, la lluvia y los caudales podrían bajar en el centro-sur y subir hacia el centro-norte y noreste, según el escenario.",
@@ -83,7 +84,8 @@
       ],
       "place": "cuenca del río Huallaga",
       "period": "2035–2065 y 2069–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Huallaga, Rioja y Moyobamba podrían inundarse más, según casi todos los escenarios futuros evaluados.",
@@ -107,9 +109,22 @@
       ],
       "place": "provincias de Huallaga, Rioja y Moyobamba",
       "period": "2035–2065 y 2069–2099",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones cambian según el modelo, el escenario y la zona, por lo que no permiten saber con precisión cuánto lloverá o se inundará cada localidad. El modelo representa con dificultad los caudales extremos y las crecidas rápidas en algunos afluentes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon los caudales y las áreas inundadas de la cuenca del Huallaga con datos de lluvia y escenarios climáticos futuros.",
+    "quote": "La metodología incluyó tres etapas principales: (i) configuración y calibración del modelo hidrológico MGB utilizando la base de datos PISCO, (ii) selección de modelos climáticos globales (GCMs) mediante un criterio de selección para representar climas contrastantes, y (iii) simulación de escenarios de cambio climático y evaluación de señales de alteración en los caudales y áreas de inundación."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo afectará el clima futuro a los ríos y al agua en los Andes peruanos.",
+      "quote": "Para abordar este desafío, es necesario generar estudios que nos permitan comprender el impacto del clima futuro sobre la hidrología en los Andes peruanos (Andrade et al., 2021)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

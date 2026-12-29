@@ -39,9 +39,32 @@
       ],
       "place": "sitio piloto de Ollachea",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio no demuestra que estos pagos funcionen ni calcula cuánto recibirían los mineros. Tampoco confirma que exista una metodología de carbono adecuada para proyectos mineros en Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la viabilidad de conservar bosques con financiamiento de carbono en cuatro sitios mineros piloto, incluido uno en Perú.",
+    "quote": "Carbon feasibility assessment for the ASM entities in all four countries centered around a reasonability assessment as to whether the recent history and extent of forest loss lends itself to the development of a carbon-financed forest conservation initiative."
+  },
+  "recommendations": [
+    {
+      "text": "Trabajar con el gobierno y organizaciones de apoyo a mineros para incorporarlos a programas de reducción de emisiones en Perú y Ghana.",
+      "quote": "Together with an organization supporting the miners on the ground, work with government in certain instances to integrate into an existing government emission reductions program/benefit-sharing scheme; initially, funding could come from grant funders (public, philanthropic) with an interest in FS ASM, but the aim would be to generate a sustainable source of carbon finance for FS ASM through country programs (Ghana, Peru)."
+    },
+    {
+      "text": "Probar la norma para proteger bosques en los sitios evaluados, incluido el de Perú.",
+      "quote": "Pilot the FS-ASM Standard in the countries and sites assessed for feasibility through this project as well as in other countries where stakeholders have expressed an interest (for example, Democratic Republic of Congo, Sierra Leone)."
+    },
+    {
+      "text": "Crear guías y programas de capacitación para que mineros y comunidades puedan aplicar la norma de protección de bosques.",
+      "quote": "Develop concrete guidance and training programs for miners, governments, support organizations, and vulnerable groups like women miners, Indigenous Peoples, and local communities on how to implement the FS-ASM Standard."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

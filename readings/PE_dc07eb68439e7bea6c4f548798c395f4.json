@@ -42,7 +42,8 @@
       ],
       "place": "cuenca del río Itaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La deforestación se asocia con una gran variedad de microclimas en la cuenca del río Itaya.",
@@ -63,9 +64,17 @@
       ],
       "place": "cuenca del río Itaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio propone una clasificación para la cuenca del río Itaya, pero no demuestra que la deforestación cause por sí sola cada cambio microclimático. Tampoco permite generalizar estos resultados a toda la selva baja del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de lluvia, temperatura y pérdida de agua durante 35 años para clasificar los climas de la cuenca del río Itaya.",
+    "quote": "La metodología utilizada fue basado en Thornthwaite (1949)[2], para ello se dispuso de los valores mensuales de evapotranspiración, precipitación y temperaturas de la serie consecutiva de 35 años."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

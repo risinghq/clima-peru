@@ -44,7 +44,8 @@
       ],
       "place": "glaciar Artesonraju",
       "period": "2016–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La radiación solar fue la principal entrada de energía al glaciar Artesonraju durante el periodo estudiado.",
@@ -67,9 +68,17 @@
       ],
       "place": "glaciar Artesonraju",
       "period": "2016–2017",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden al glaciar Artesonraju y al periodo estudiado; no permiten afirmar que el mismo balance ocurra en todos los glaciares del Perú. El balance fue simulado con un modelo y contrastado con observaciones de 20 balizas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los flujos de energía y masa del glaciar Artesonraju y compararon los cambios de altura con observaciones de 20 balizas entre 2016 y 2017.",
+    "quote": "En general, los cambios de altura de la superficie acumulada simuladas están en buen acuerdo con las observaciones (20 valizas de 2016 hasta 2017) con un error porcentual promedio de -4.89% y un error medio cuadrático promedio de 0.39 m."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

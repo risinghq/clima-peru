@@ -66,7 +66,8 @@
       ],
       "place": "Puerto Chicama",
       "period": "2010–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Puerto Chicama, la producción de harina y aceite de pescado alcanzó su máximo en 2013, cuando el mar tuvo su temperatura más baja del periodo.",
@@ -90,9 +91,17 @@
       ],
       "place": "Puerto Chicama",
       "period": "2010–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo analiza Puerto Chicama y los años 2010–2017. La relación encontrada no permite afirmar que la temperatura haya causado los cambios en la pesca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros anuales de temperatura del mar y de producción de harina y aceite de pescado en Puerto Chicama entre 2010 y 2017.",
+    "quote": "Se obtuvieron registros de temperatura superficial del mar promedio anual, expresados en grados centígrados, y por la producción de harina y aceite de pescado, de periodo 2010 al 2017, siendo procesados a través de gráficas, para luego describir sus comportamientos."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

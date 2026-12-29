@@ -71,9 +71,19 @@
       ],
       "place": "Puno",
       "period": "2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no informa cuánto mejoró el rendimiento ni cuánto ahorro produjo el sistema. Tampoco demuestra todavía su funcionamiento en otras viviendas o regiones de gran altitud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Diseñaron un sistema para vigilar el almacenamiento y el rendimiento de instalaciones solares domésticas en Puno, a más de 3 800 metros de altura.",
+    "quote": "To address this gap, we propose an embedded system combining a Raspberry Pi, PZEM-016 energy meter, MQTT protocol, and cloud visualization."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

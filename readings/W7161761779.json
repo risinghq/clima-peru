@@ -40,7 +40,8 @@
       ],
       "place": "Panaillo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Panaillo, los pobladores conservan alimentos y siembran plantas de crecimiento rápido para afrontar las inundaciones.",
@@ -59,9 +60,19 @@
       ],
       "place": "Panaillo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto disponible describe una sola comunidad y no permite afirmar que los resultados se apliquen a toda la Amazonía peruana. Tampoco indica cuánto reducen las pérdidas las prácticas de adaptación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron con métodos participativos cómo los factores físicos y sociales pueden limitar o facilitar la adaptación al clima en Panaillo.",
+    "quote": "Des méthodes participatives sont utilise afin d’examiner la façon dont les facteurs biophysiques et socioéconomiques peuvent contraindre ou faciliter la capacité d’adaptation locale aux risques climatiques au fils du temps."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

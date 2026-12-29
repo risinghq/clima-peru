@@ -46,7 +46,8 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "1965–2010",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la subcuenca del Shullcas falta agua entre mayo y setiembre, con el mayor déficit en julio.",
@@ -67,7 +68,8 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si se cumple el escenario climático 2015-2039, papa y maíz rendirían un poco más en Shullcas, pero no crecería el área agrícola.",
@@ -87,9 +89,22 @@
       ],
       "place": "subcuenca del río Shullcas",
       "period": "2015–2039",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de los escenarios climáticos y no son un pronóstico único. El balance hídrico no cuantificó cuánto aporta el deshielo del Huaytapallana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon en la subcuenca del río Shullcas el agua que escurre, con datos de lluvia y del agua que se evapora o transpiran las plantas.",
+    "quote": "Para la obtención de la lámina de escurrimiento superficial se ha utilizado la metodología del balance hídrico, considerando los valores medios areales de las variables precipitación y ETR (Tabla 3.10)."
+  },
+  "recommendations": [
+    {
+      "text": "Extender el análisis a las subcuencas vecinas a Shullcas donde el deshielo influye en el agua superficial.",
+      "quote": "Extender la metodología de análisis a las subcuencas vecinas a Shullcas y que tengan influencia glaciar en su escurrimiento superficial."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

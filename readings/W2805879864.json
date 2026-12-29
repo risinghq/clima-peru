@@ -76,7 +76,8 @@
       ],
       "place": "costa peruana",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño de 2015, añadir hierro al agua favoreció al fitoplancton lejos de la costa peruana.",
@@ -94,9 +95,17 @@
       ],
       "place": "mar frente a la costa peruana",
       "period": "2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones corresponden al evento de El Niño de 2015 y a las zonas donde se tomaron muestras. La mejora adicional al combinar hierro con cobalto o vitamina B12 no fue estadísticamente significativa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Añadieron hierro, cobalto y vitamina B12 a muestras de agua del Pacífico ecuatorial oriental y de la zona de afloramiento peruana durante El Niño de 2015.",
+    "quote": "Iron (Fe), cobalt (Co), and vitamin B12 addition experiments were performed in the eastern Equatorial Pacific/Peruvian upwelling zone during the 2015 El Niño event."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

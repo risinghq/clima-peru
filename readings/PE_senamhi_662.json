@@ -47,7 +47,8 @@
       ],
       "place": "sierra norte y Áncash",
       "period": "setiembre–noviembre de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Al 10 de noviembre, los cuatro principales reservorios del norte guardaban entre 13% y 34% de su capacidad.",
@@ -74,7 +75,8 @@
       ],
       "place": "reservorios Poechos, San Lorenzo, Tinajones y Gallito Ciego",
       "period": "10 de noviembre de 2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Quilcate, Cajamarca, la papa estaba en mal estado durante la floración por falta de agua y heladas.",
@@ -94,9 +96,34 @@
       ],
       "place": "Quilcate, sur de Cajamarca",
       "period": "octubre de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los pronósticos pueden cambiar y son menos confiables cuanto más lejano es el horizonte. El monitoreo de lluvias tuvo menos estaciones por la pandemia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia acumulada en estaciones de la costa y sierra norte y Áncash, del 1 de setiembre al 8 de noviembre de 2020, con sus valores habituales.",
+    "quote": "En las Figuras 6, 7 y 8, se muestran los acumulados diarios (línea Roja) desde el 1 de setiembre al 8 de noviembre de 2020 para las estaciones de la costa norte (Sausal de Culacan – Piura, Jayanca – Lambayeque y Talla – La Libertad), sierra norte (Ayabaca - Piura, Incahuasi – Lambayeque, Huamachuco – La Libertad y Granja Porcón – Cajamarca) y Áncash (Aija, Malvas, Sihuas y Pomabamba)."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los posibles efectos de la falta de agua en la atención de la demanda de los valles costeros.",
+      "quote": "En base al pronóstico de la oferta hídrica del SENAMHI, se recomienda a instancias competentes a evaluar los potenciales impactos en la atención de la demanda de agua de los valles costeros."
+    },
+    {
+      "text": "Reforzar las acciones de las autoridades para controlar los riesgos derivados de las condiciones climáticas en el norte y Áncash.",
+      "quote": "Las autoridades competentes en el marco del SINAGERD deben realizar y reforzar las acciones correspondientes para controlar los riesgos derivados de la situación climática expuesta."
+    },
+    {
+      "text": "Difundir los pronósticos de riesgos para la agricultura a los gobiernos regionales y sus comités de gestión.",
+      "quote": "Es importante que estos productos sean difundidos por MINAGRI a las Gobiernos Regionales (Gerencias Regionales de Agricultura) y los CGRA (Comités de Gestión Regional Agria), como instrumentos para la toma de decisiones en la planificación y manejo de la campaña agrícola."
+    },
+    {
+      "text": "Seguir los avisos y las actualizaciones de los pronósticos del servicio meteorológico nacional.",
+      "quote": "La confiabilidad de los pronósticos aumenta conforme se acorta el tiempo de anticipación, por lo que se recomienda hacer seguimiento de los avisos y las actualizaciones de los pronósticos del SENAMHI."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

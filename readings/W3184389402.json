@@ -67,9 +67,19 @@
       ],
       "place": "bosque amazónico del Perú",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Es una proyección de un modelo, no una garantía de que la tala se detendrá. El resultado depende de que se aplique la ruta propuesta y de los supuestos del escenario de comparación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los efectos de una ruta para reducir emisiones sobre los cambios de uso del suelo y la agricultura en Perú hasta 2050.",
+    "quote": "The impacts of the pathway are estimated using POLYSYS-Peru, an equilibrium displacement model for the integrated analysis of land-use changes and agriculture."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

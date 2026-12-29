@@ -40,9 +40,24 @@
       ],
       "place": "Cercado de Lima",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de una simulación y requieren validación experimental. El estudio también señala que hace falta evaluar tecnologías para secar previamente los residuos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la generación de electricidad a partir de residuos de comida de hogares del Cercado de Lima, desde su recepción hasta la producción neta.",
+    "quote": "For this reason, a mass and energy balance model were developed to simulate the entire process, from waste reception to net electricity generation, including drying, pyrolysis, primary combustion, post-combustion, heat recovery, and power generation."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar los resultados mediante experimentos y evaluar formas de secar los residuos antes de quemarlos para mejorar el rendimiento energético.",
+      "quote": "These findings suggest that the direct combustion of HFW in Cercado de Lima could provide environmental benefits even when the energy balance is unfavorable, and that experimental validation and evaluation of pre-drying technologies are required to improve energy performance."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

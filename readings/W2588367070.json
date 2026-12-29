@@ -41,9 +41,22 @@
       ],
       "place": "mar frente a la costa sur del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las imágenes por sí solas no permiten determinar qué causa la franja de nubes. Los autores señalan que se necesitan observaciones coordinadas desde satélites y barcos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron imágenes de nubes tomadas por satélites durante varios años en la zona de la corriente del Perú y las compararon con datos de temperatura del mar.",
+    "quote": "Several years of satellite cloud photography were examined to determine to what extent oceanographic phenomena might be revealed through their influence on the local cloud structure."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar observaciones de satélite y de la superficie del mar para entender el origen de la franja de nubes frente al sur del Perú.",
+      "quote": "The isolated cloud band off the coast of southern Peru, and the mid-ocean patches to apparently calm water, are just two examples of oceanographic phenomena which will require a coordinated study of surface and spacecraft observations to properly interpret."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -41,9 +41,17 @@
       ],
       "place": "costa peruana, a 5°S y 15°S",
       "period": "1991–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analizó solo dos transectos y no permite afirmar que el cambio fue igual en toda la costa peruana. Tampoco separa por completo el efecto del viento de otros procesos oceánicos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos recogidos en dos zonas de la costa peruana y simularon la circulación del agua con datos del viento de 1991 a 2000.",
+    "quote": "The numerical simulations were forced with wind products relative to the period of interest (1991-2000)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

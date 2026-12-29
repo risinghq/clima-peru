@@ -58,7 +58,10 @@
       ],
       "place": "Perú",
       "period": "2014–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Más de 80 % de los parques eólicos del Perú está en la costa desértica, donde hay viento durante buena parte del día.",
@@ -82,9 +85,34 @@
       ],
       "place": "costa peruana",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La cartera futura no garantiza que los parques se construyan, porque varios siguen en estudios técnicos o ambientales. El potencial eólico se estimó con mapas y datos que, especialmente en el mar, no tienen suficientes registros históricos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron datos sobre el viento y las características de siete parques eólicos en funcionamiento en el Perú.",
+    "quote": "In addition, the main advantages, benefits, and restrictions in the implementation of this type of energy plants in Peru are presented, according to the following: (i) the mitigation of climate change considering the insertion of renewable energies in the energy matrix; (ii) the potential of the available wind resource; (iii) the characterization of existing wind farm power plants; and (iv) implementation projections of future wind farm power plants."
+  },
+  "recommendations": [
+    {
+      "text": "Estudiar con más detalle cómo afectan al viento en el Perú El Niño, La Niña y el cambio climático.",
+      "quote": "In the case of Peru, the effects on the wind considering the El Niño and La Niña climatic phenomena (ENSO) and the effects of global climate change must be studied in more detail."
+    },
+    {
+      "text": "Estudiar las rutas de la fauna marina para ubicar parques eólicos en el mar peruano con menor impacto ambiental.",
+      "quote": "However, it is necessary to have a study related to the marine fauna routes to identify the areas with the greatest potential and least environmental impact more accurately."
+    },
+    {
+      "text": "Desarrollar energía eólica a pequeña escala en las zonas rurales del Perú para abastecer a comunidades alejadas.",
+      "quote": "Although an important and promising industrial development in renewable energy has been achieved in Peru through the on-shore wind farms in operation, the development and promotion of the implementation of renewable wind energy on a smaller scale still needs to be implemented, especially in rural areas, where it could generating energy supply for remote communities."
+    },
+    {
+      "text": "Evitar que el Gobierno del Perú subsidie la energía eólica terrestre y crear mecanismos de financiación para la energía eólica marina.",
+      "quote": "With respect to economic terms, the government of Peru should avoid subsidizing on-shore wind energy, since it has demonstrated improvements in its efficiency and a reduction in its costs, in such a way as to allow for the realization of a route for off-shore wind energy that will require the creation of financing mechanisms."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

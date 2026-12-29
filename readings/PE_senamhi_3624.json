@@ -75,7 +75,8 @@
       ],
       "place": "La Cruz, Tumbes",
       "period": "septiembre 2023–abril 2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El Niño no aseguró lluvias intensas en la costa norte del Perú: en el verano de 2024 algunas localidades recibieron poca lluvia.",
@@ -100,9 +101,17 @@
       ],
       "place": "costa norte del Perú",
       "period": "verano 2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los datos cubren septiembre de 2023 a abril de 2024, por lo que no describen todo el año. El propio informe señala que hay menos estaciones de observación en la Amazonía, así que sus resultados allí tienen menor detalle.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia de estaciones de todo el Perú entre septiembre de 2023 y abril de 2024.",
+    "quote": "Los datos utilizados comprenden registros de precipitación recopilados desde el 1 de septiembre de 2023 hasta el 30 de abril de 2024."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

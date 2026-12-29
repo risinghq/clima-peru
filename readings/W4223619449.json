@@ -53,7 +53,8 @@
       ],
       "place": "Intercuenca Alto Apurímac",
       "period": "1986–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la franja este del Alto Apurímac, las inundaciones fueron más frecuentes en febrero y 2011 y 2012 fueron años excepcionales.",
@@ -79,7 +80,8 @@
       ],
       "place": "franja este de la Intercuenca Alto Apurímac",
       "period": "1986–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las sequías severas se concentraron en Aymaraes, Antabamba, Paruro y Acomayo, donde aparecieron entre cinco y seis veces en 30 años.",
@@ -105,9 +107,22 @@
       ],
       "place": "provincias de Aymaraes, Antabamba, Paruro y Acomayo",
       "period": "1986–2015",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El método usa solo la lluvia y no incorpora temperatura ni otros factores atmosféricos. Por eso, estos resultados no demuestran por sí solos que las sequías o inundaciones sean causadas por el cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron lluvias medidas y datos de satélite en la intercuenca Alto Apurímac entre 1986 y 2015 para clasificar sequías e inundaciones.",
+    "quote": "Este estudio se enfocó en evaluar la distribución espacial y temporal de las sequías e inundaciones meteorológicas a través de la aplicación del método del índice China-Z (CZI) para el periodo 1986-2015, utilizando datos de precipitación observada y del satélite Tropical Rainfall Measuring Missions (TRMM)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar los factores que condicionan la vulnerabilidad y los peligros climáticos en las zonas altoandinas.",
+      "quote": "Debido al alto grado de vulnerabilidad de los pobla-dores, en relación a la agricultura y la biodiversidad, así como los inminentes peligros climáticos en las zonas altoandinas, es necesario estudiar los factores condi-cionantes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

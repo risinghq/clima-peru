@@ -72,7 +72,8 @@
       ],
       "place": "laguna Palcacocha y Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huaraz, unas 22 500 personas viven en la zona de mayor peligro ante un desborde de la laguna Palcacocha.",
@@ -96,7 +97,8 @@
       ],
       "place": "Huaraz",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Nueva Florida, Huaraz, la mayoría de vecinos encuestados mostró poca preocupación por una inundación de Palcacocha.",
@@ -116,9 +118,26 @@
       ],
       "place": "Nueva Florida, Huaraz",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no determina cuánto del peligro de inundación en Huaraz se debe al cambio climático. La cantidad de personas expuestas durante el día es una estimación, no un conteo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes, datos del censo y entrevistas, y simularon posibles inundaciones en Huaraz por el desborde de Palcacocha.",
+    "quote": "To achieve a comprehensive picture of flood risk in Huaraz and its relation to climate and socioeconomic change, we make use of existing data and information and conduct addi-tional research where needed, including hazard field studies, numerical flood modeling, satellite data analysis, census data and interviews."
+  },
+  "recommendations": [
+    {
+      "text": "Dejar que las personas más afectadas de Huaraz decidan cómo gestionar el riesgo de inundación.",
+      "quote": "However, for reasons of efficiency, ef-fectiveness, and local appropriation and acceptance of mea-sures, it is sensible to leave decisions about what constitutes an acceptable or tolerable risk and how risk governance is implemented to those people who are most directly affected (Kaswan, 2016)."
+    },
+    {
+      "text": "Tomar en serio las perspectivas de los habitantes de Huaraz y promover el diálogo sobre el riesgo de inundación.",
+      "quote": "In fact, locals’ perspectives (e.g., in terms of cultural and spiritual understandings) should be taken se-riously, suggesting a dialogue between differing knowledges about GLOF risk and environmental change more broadly, rather than a hierarchical knowledge exchange."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -39,9 +39,28 @@
       ],
       "place": "cuenca del Quillcay",
       "period": "2020–2050",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las simulaciones exploran escenarios posibles, pero no indican cuáles son los más probables. Los resultados dependen de los supuestos utilizados y requieren contrastarse con la realidad local.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon 6 000 escenarios con un modelo del agua en la cuenca del Quillcay, considerando posibles condiciones climáticas y sociales entre 2020 y 2050.",
+    "quote": "En un estudio de caso en la cuenca del Quillcay (Cordillera Blanca, Perú), se realizan 6000 simulaciones del modelo hidrológico Shaman entre 2020 y 2050."
+  },
+  "recommendations": [
+    {
+      "text": "Definir con actores locales cuándo hay escasez de agua, según las condiciones de cada lugar.",
+      "quote": "Es fundamental implicar a actores locales en este proceso para garantizar una definición de la escasez de agua adaptada al contexto, sin olvidar las limitaciones de los modelos y supuestos aplicados."
+    },
+    {
+      "text": "Definir escenarios sociales y económicos realistas y establecer niveles para determinar la escasez de agua.",
+      "quote": "De ahí la necesidad de definir gamas de escenarios socioeconómicos realistas y de establecer umbrales pertinentes para la escasez de agua."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

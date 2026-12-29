@@ -41,7 +41,8 @@
       ],
       "place": null,
       "period": "2014–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En las granjas acuícolas del Perú, el calor asociado a El Niño no explicó cambios claros en la producción entre 2014 y 2018.",
@@ -58,9 +59,26 @@
       ],
       "place": null,
       "period": "2014–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden al periodo 2014–2018 y usan la temperatura departamental como señal de El Niño. Que la temperatura no resultara significativa no permite afirmar que la acuicultura no sufra ningún efecto climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de establecimientos pesqueros y acuícolas del Perú y temperaturas anuales por departamento entre 2014 y 2018.",
+    "quote": "Primero, al comparar los resultados de la primera regresión de ambas actividades económicas, denotando una mayor sensibilidad de la pesca respecto a la temperatura en base a la información recopilada de la Encuesta Económica Anual del INEI para el periodo comprendido entre los años 2014 y 2018 en Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Enfocar la pesca en productos sustitutos de baja sensibilidad al clima durante estos fenómenos.",
+      "quote": "Ante esto, se recomienda un enfoque sobre productos sustitutos de baja sensibilidad climática."
+    },
+    {
+      "text": "Diversificar las especies cultivadas en las granjas acuícolas del Perú para evitar una reducción del consumo.",
+      "quote": "Debido a que las granjas acuícolas no están tan consolidadas como su contraparte pesquera, se sugiere diversificar el número de especies cultivadas para evitar la reducción del consumo cuando la pesca deja de presentar complicaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

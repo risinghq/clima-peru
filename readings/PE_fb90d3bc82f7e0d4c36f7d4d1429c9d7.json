@@ -42,7 +42,8 @@
       ],
       "place": "Rampac Grande y Hornuyoc, Carhuaz",
       "period": "2016–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la cuenca del Chucchun, un guardián avisó por teléfono y los vecinos con gritos y silbidos tras la caída de hielo en la laguna 513.",
@@ -64,9 +65,28 @@
       ],
       "place": "Laguna 513 y cuenca del río Chucchun, Carhuaz",
       "period": "2010",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El mapa de Rampac Grande no permite predecir cuándo ocurrirá un terremoto ni un deslizamiento. El caso de la laguna 513 es local y no demuestra que la respuesta comunitaria funcione igual en otras cuencas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes, datos del terreno y experiencias de la población en Rampac Grande y Hornuyoc, con participación comunitaria, entre 2016 y 2017.",
+    "quote": "La preparación del inventario de peligros se sustenta en el análisis e integra-ción de diferentes tipos de información: i) información obtenida del análisis de teledetección (imágenes de alta resolución), ii) resultados del mapeo geológico, geomor-fológico y geodinámico en el campo y iii) información histórica y experiencias de la población local."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar construir viviendas en las zonas de peligro muy alto de Rampac Grande y Hornuyoc.",
+      "quote": "No es recomendable para construcción de viviendas."
+    },
+    {
+      "text": "Realizar estudios geológicos detallados antes de construir viviendas en zonas de peligro moderado de Rampac Grande y Hornuyoc.",
+      "quote": "Es recomendable hacer estudios geológicos detallados antes de construir viviendas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "región San Martín",
       "period": "1987–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si continúa la pérdida actual de bosques y cambia el clima, la supervivencia del mono tocón podría empeorar hacia 2050 en San Martín.",
@@ -63,9 +64,17 @@
       ],
       "place": "región San Martín",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar cuántos monos quedan ni que la especie desaparecerá en 2050. Tampoco demuestra que el cambio climático sea la única causa del deterioro futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el hábitat del mono tocón en San Martín entre 1987 y 2017 y calcularon su distribución futura en 2050 con datos de presencia y ausencia.",
+    "quote": "A partir de la premisa anterior, el presente estudio analiza la evolución del hábitat en un período comprendido entre 1987 a 2017, así como el hábitat futuro en el año 2050, en base a técnicas de análisis espacial, muestreo de puntos de presencia/ausencia y el modelamiento de la distribución de especies."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

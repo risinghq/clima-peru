@@ -49,7 +49,8 @@
       ],
       "place": "sierra central y sur del Perú",
       "period": "octubre–noviembre de 2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, el río Ramis llevó 73% menos agua de lo normal entre septiembre de 2022 y abril de 2023.",
@@ -72,7 +73,8 @@
       ],
       "place": "río Ramis",
       "period": "setiembre 2022–abril 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puno, la sequía y las heladas afectaron decenas de miles de hectáreas de cultivos durante la campaña 2022-2023.",
@@ -95,9 +97,23 @@
       ],
       "place": "altiplano de Puno",
       "period": "campaña 2022–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los datos de lluvia podrían cambiar cuando termine la digitalización y el control de calidad de los registros físicos. El informe no permite atribuir todos los daños agrícolas únicamente a la falta de lluvia, porque también menciona heladas y otros factores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Reparar o construir cobertizos para proteger a los animales más vulnerables de las zonas altoandinas.",
+      "quote": "Para los productores pecuarios de las zonas altoandinas, se recomienda reparar/construir los cobertizos para la protección de los animales más vulnerables proveer kit veterinario y alimentos suplementarios."
+    },
+    {
+      "text": "Mantener la vigilancia del peligro por falta de agua en la sierra central y la sierra sur oriental.",
+      "quote": "Debido a que las precipitaciones y caudales fueron deficitarios especialmente en la sierra central y sierra sur oriental, será importante mantener el monitoreo de peligro por déficit hídrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

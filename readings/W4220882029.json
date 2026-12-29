@@ -143,7 +143,8 @@
       ],
       "place": "Cordillera Blanca y Cordillera Vilcanota-Urubamba",
       "period": "1980–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes de Áncash y Cusco, los meses de sequía casi se duplicarían hacia fines de siglo si las emisiones siguen altas.",
@@ -166,7 +167,8 @@
       ],
       "place": "Cordillera Blanca y Cordillera Vilcanota-Urubamba",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes de Áncash y Cusco, podría caer más lluvia en los días más lluviosos hacia 2100, sin que aumente el número de días de lluvia.",
@@ -189,9 +191,17 @@
       ],
       "place": "Cordillera Blanca y Cordillera Vilcanota-Urubamba",
       "period": "1980–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no cuantifica cuánto aumentarían las lluvias más intensas ni cuántos días de helada se perderían. Tampoco demuestra por sí solo impactos concretos en cultivos, energía o ciudades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron un modelo del clima regional ajustado con proyecciones de 30 modelos para las cordilleras Blanca y Vilcanota-Urubamba, con datos de 1980 a 2018.",
+    "quote": "Having created a bias-corrected regional climate model from 1980-2018, we use empirical quantile mapping to statistically downscale 30 CMIP5 models."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

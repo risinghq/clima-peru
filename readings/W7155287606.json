@@ -44,7 +44,8 @@
       ],
       "place": "Huamburque, Chincheros",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huamburque, el maíz produjo menos al cultivarse en condiciones de suelo diferentes.",
@@ -67,7 +68,10 @@
       ],
       "place": "Huamburque, Chincheros",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Kosñipata, casi todas las plántulas de un árbol andino traídas de su límite inferior murieron en un lugar más cálido.",
@@ -91,9 +95,17 @@
       ],
       "place": "valle de Kosñipata",
       "period": "2014–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los experimentos usaron lugares a distintas alturas para simular condiciones más cálidas; no miden directamente el efecto del calentamiento futuro. Los resultados corresponden a las variedades y especies estudiadas y no permiten afirmar que todas las plantas responderán igual.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Cultivaron papa y maíz en suelos de distintas alturas en Huamburque y trasladaron plántulas de un árbol en Kosñipata, donde las observaron durante 21 meses.",
+    "quote": "En este estudio se realizó una serie de experimentos y mediciones en campo para evaluar las respuestas de las plantas al cambio climático en los Andes de Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

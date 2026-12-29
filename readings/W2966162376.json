@@ -42,7 +42,8 @@
       ],
       "place": "región Arequipa",
       "period": "2040–2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Arequipa, el cambio de uso del suelo podría ampliar el espacio para varias especies de plantas Nolana hasta 2080.",
@@ -62,9 +63,17 @@
       ],
       "place": "región Arequipa",
       "period": "2040–2080",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de los escenarios climáticos y de uso del suelo, por lo que no predicen exactamente lo que ocurrirá. El análisis modeló 19 de las 28 especies registradas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la distribución actual y futura de plantas Nolana en Arequipa con registros de herbarios, datos de campo e imágenes satelitales, y proyectaron cambios hasta 2080.",
+    "quote": "Los registros se obtuvieron de las colectas de los herbarios nacionales: HSP, HUSA, USM, MOL, HAO, HUT, HAO y CUZ; muestras digitalizadas de los herbarios F, NY, K y MO; bases de datos digitales de GBIF, TRÓPICOS y LOMAFLOR; revisión de literatura y datos obtenidos en campo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

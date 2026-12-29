@@ -91,9 +91,28 @@
       ],
       "place": "Amazonía central peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Es una comparación observacional de pocos distritos y de un momento; no prueba que un árbol cause por sí solo más almacenamiento ni permite generalizar a todo el Perú. Los autores también advierten que no midieron cambios a largo plazo ni usaron una ecuación específica para el ulcumano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el carbono almacenado en diez cafetales con árboles de sombra y tres sin sombra en Villa Rica, San Luis de Shuaro y Perené.",
+    "quote": "A total of ten AFSs and three control coffee plantations (unshaded coffee) were evaluated."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar el árbol nativo ulcumano en cafetales de la Amazonía central peruana.",
+      "quote": "Consequently, we recommend implementing coffee systems that integrate this native species."
+    },
+    {
+      "text": "Medir a largo plazo y a gran escala el carbono y las emisiones de dióxido de carbono en estos cafetales.",
+      "quote": "However, long-term, large-scale measurements and carbon dioxide emissions in these study systems are needed to fully understand their climate impacts, which can lead to policy recommendations for the sustainable management of ecosystems in the central Peruvian Amazon."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

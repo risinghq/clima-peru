@@ -82,7 +82,10 @@
       ],
       "place": "asentamientos informales de Lima",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Por habitante, una vivienda informal de Lima genera cerca de 450% más gases que una formal, en parte porque la habitan menos personas.",
@@ -105,7 +108,10 @@
       ],
       "place": "viviendas informales de Lima",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lima, desmontar viviendas informales por partes podría reducir 81% las emisiones frente a llevar sus materiales a un relleno.",
@@ -129,9 +135,24 @@
       ],
       "place": "viviendas informales de Lima",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La evaluación compara escenarios de fin de vida, pero no informa sus costos ni las barreras para aplicarlos. Tampoco permite afirmar cuánto se reducirían las emisiones reales si estas medidas se implementaran.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones, el uso de agua y de energía fósil en cuatro etapas de las viviendas informales de Lima y compararon tres formas de manejar sus materiales al final de su vida.",
+    "quote": "A Life Cycle Assessment (LCA) was applied to evaluate total greenhouse gas (GHG) emissions, water use, and fossil energy consumption across these four building consolidation stages."
+  },
+  "recommendations": [
+    {
+      "text": "Adoptar políticas de manejo sostenible de materiales en zonas de rápida urbanización.",
+      "quote": "These findings highlight the environmental benefits of integrating circular economy strategies and the need for sustainable material management policies in rapidly urbanizing areas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

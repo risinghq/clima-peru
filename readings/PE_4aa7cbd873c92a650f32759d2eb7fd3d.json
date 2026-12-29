@@ -44,7 +44,8 @@
       ],
       "place": "cuenca Ramis",
       "period": "45 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca Ramis, las lluvias mostraron una reducción estimada de 0,70 milímetros por año, sin una caída clara.",
@@ -68,9 +69,26 @@
       ],
       "place": "cuenca Ramis",
       "period": "45 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio analiza sobre todo temperatura y lluvia; sus autores advierten que puede dejar fuera plagas, enfermedades, anegamientos y otras causas. También recomiendan usar series de tiempo más largas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de temperaturas y lluvias de nueve estaciones de la cuenca Ramis durante 46 años, junto con datos de rendimiento de cultivos.",
+    "quote": "Para tal efecto se ha trabajado con las series históricas de temperaturas extremas y precipitaciones pluviales de 46 años de las nueve estaciones meteorológicas seleccionados en base de tres criterios: longitud de las series, estaciones con datos faltantes y por la consistencia."
+  },
+  "recommendations": [
+    {
+      "text": "Crear un banco de datos sobre el rendimiento de los cultivos andinos de la zona para evaluaciones posteriores.",
+      "quote": "Se recomienda a los sectores involucrados en el manejo del sistema de cultivos andinos, que se deben implantar banco de datos de los rendimientos de cultivos de la zona y para la evaluación posterior."
+    },
+    {
+      "text": "Investigar los efectos del cambio climático en la producción agropecuaria del altiplano con registros a lo largo del tiempo.",
+      "quote": "Los trabajos de investigación relacionados con efectos del cambio climático deben tener un análisis de series de tiempo con pruebas de bondad de ajuste, para así mostrar las variaciones en la producción de sistemas agropecuarios del altiplano."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

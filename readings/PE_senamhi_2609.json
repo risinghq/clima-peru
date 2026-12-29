@@ -56,7 +56,10 @@
       ],
       "place": "cuenca del río Vilcanota-Urubamba",
       "period": "1965–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del Vilcanota-Urubamba, las lluvias anuales y de diciembre a febrero muestran un posible aumento desde 1998-99.",
@@ -77,9 +80,26 @@
       ],
       "place": "cuenca del río Vilcanota-Urubamba",
       "period": "1965–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no midió los daños ecológicos río abajo, por lo que no confirma sus efectos sobre plantas y animales. La escasez y las inconsistencias de datos también limitan la certeza de las tendencias de lluvia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los registros de lluvia y caudal de 1965 a 1987 y de 1988 a 2016 en la cuenca del Vilcanota-Urubamba.",
+    "quote": "In this study we address this gap by analyzing precipitation and discharge trends using indicators of hydrologic alteration and ecoflow for natural (1965–1987) and altered (1988–2016) flow regime series in the Vilcanota-Urubamba river basin (Southern Peru) to understand the drivers of hydrological change and provide useful information for future water resource planning."
+  },
+  "recommendations": [
+    {
+      "text": "Establecer una red bien distribuida de estaciones de medición en la cuenca del Vilcanota-Urubamba.",
+      "quote": "These data limitations reveal a clear need for a well-established and strategically distributed network of in-situ stations that increases our understanding of the flow regime and its potential changes in view of the combined impacts from climate change and human interventions."
+    },
+    {
+      "text": "Investigar cómo responden los seres vivos y los ecosistemas del río a los cambios en su caudal.",
+      "quote": "Future studies require to integrated biota response and river ecosystems to these alterations, including their relationship with e.g. the morphology, nutrient cycling, sediment transport, ground-water, the risk of climate change and flow variability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

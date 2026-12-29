@@ -69,7 +69,8 @@
       ],
       "place": "Huaca Chotuna",
       "period": "8.º–16.º siglo d. C.",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Los vientos cargados de arena ya cubrieron cerca de la mitad de las laderas de Huaca Chotuna, en Lambayeque.",
@@ -89,9 +90,34 @@
       ],
       "place": "Huaca Chotuna",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no puede medir la erosión de ladrillos individuales ni la arena que el viento deposita en áreas pequeñas. La proyección futura supone que la velocidad de difusión se mantiene constante en el tiempo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Combinaron observaciones de campo y fotografías aéreas con datos del relieve, el agua y el viento en Huaca Chotuna, Lambayeque.",
+    "quote": "The novelty of our approach consists of merging topographic, hydrological, and wind parameters to recognize the sector of the HC with exposure to potentially damaging natural climatic phenomena."
+  },
+  "recommendations": [
+    {
+      "text": "Extender los tubos de drenaje hasta zonas planas alejadas de Huaca Chotuna y de los sedimentos al pie de sus laderas.",
+      "quote": "As a result, we propose extending these drainage tubes to flat areas located away from the HC and from the sediments on the lower flanks."
+    },
+    {
+      "text": "Cubrir toda la estructura de Huaca Chotuna con material impermeable para protegerla.",
+      "quote": "We propose to cover the whole HC structure with impermeable material, a solution also adopted in other huacas, e.g., the Huaca I at Tucume (https: //www.wmf.org/projects/t%C3%BAcume-archaeological-site, accessed on 15 May 2025), and the Huaca de Moche at Trujillo (https://huacasdemoche.pe/proyecto-arqueologico/, accessed on 15 May 2025)."
+    },
+    {
+      "text": "Restringir el acceso a Huaca Chotuna y sus alrededores durante lluvias intensas.",
+      "quote": "Based on the above discussed data, the whole HC structure and surrounding areas should not be accessible during intense rain episodes, whereas the access ramp and the top are relatively safe during the dry season."
+    },
+    {
+      "text": "Retirar cada temporada la arena acumulada por el viento sobre las laderas de Huaca Chotuna.",
+      "quote": "The seasonal removal of sand accumulated by sediment-laden winds above the flanks could also be implemented to preserve the HC architectural structure."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -133,7 +133,8 @@
       ],
       "place": "corredor entre Paita y Chulucanas",
       "period": "2011–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el bosque seco de Piura, el fertilizante triplicó la cobertura vegetal en parcelas regadas para simular las lluvias de un Súper Niño.",
@@ -154,7 +155,8 @@
       ],
       "place": "bosque seco dentro del campus de la Universidad de Piura",
       "period": "2012–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Entre la costa y los Andes de Piura, un exceso de lluvia desordenó las franjas habituales de vegetación y extendió pastos y hierbas.",
@@ -176,9 +178,19 @@
       ],
       "place": "corredor entre Paita y Chulucanas",
       "period": "2011–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones corresponden a cuatro años y no permiten predecir cómo responderá la vegetación en todos los futuros episodios de El Niño. El experimento fue pequeño y se realizó en un solo sitio, por lo que no demuestra que el fertilizante produzca el mismo resultado en todas las chacras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Aumentar la productividad de las tierras agrícolas existentes para conservar los restos de bosque seco en la zona estudiada.",
+      "quote": "Hence, instead of making disappear the last remnants of TDF in the study area, it would be desirable to increase the productivity of already existing farmland."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

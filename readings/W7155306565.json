@@ -44,7 +44,8 @@
       ],
       "place": "Valle del Mantaro",
       "period": "2000–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Valle del Mantaro, Viques es más cálido que Shullcas: la diferencia llega a casi seis grados en enero.",
@@ -67,9 +68,26 @@
       ],
       "place": "Valle del Mantaro",
       "period": "2000–2010",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe diferencias entre estaciones, pero no demuestra que el cambio climático las haya causado. Sus autores señalan que faltaba información de algunas estaciones y que los datos no estaban disponibles para los investigadores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de lluvia de diez estaciones del Valle del Mantaro durante once años, de 2000 a 2010.",
+    "quote": "Se utilizó información estadística de SENAMHI de la precipitación pluvial con datos tabulados de once años comprendido entre el 2000 y 2010, de diez estaciones meteorológicas, con siete ubicados en la margen izquierda Jauja, Ingenio, Comas, Runatullo, Santa Ana, Shullcas, Viques y tres en la margen derecha Huayao, San Juan de Jarpa y Laive."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar una red de estaciones meteorológicas en el valle del Mantaro.",
+      "quote": "Implementar una red de estaciones meteorológicas en el valle del Mantaro"
+    },
+    {
+      "text": "Equipar las estaciones actuales para medir todas las variables meteorológicas.",
+      "quote": "A las estaciones actuales dotar de equipamiento para tomar todas las variables meteorológicas, solo están limitados a la toma de datos de precipitación y temperatura."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -49,9 +49,17 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No permite afirmar que el clima cause esas diferencias. La vulnerabilidad se midió con ingresos y su diversificación, no con daños climáticos observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los ingresos por persona y su diversidad en hogares de Perú, Brasil y México.",
+    "quote": "Vulnerability and resilience indicators are measured by a combination of the level of household incomes per capita and the degree of diversification of these incomes."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

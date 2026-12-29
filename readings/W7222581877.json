@@ -94,7 +94,10 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2080–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Vilcanota-Urubamba, los canales de infiltración podrían reducir 21 % los caudales altos bajo una aplicación teórica a gran escala.",
@@ -118,7 +121,10 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2080–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el Vilcanota-Urubamba, las medidas locales por sí solas no compensarían toda la pérdida de agua en la estación seca causada por el cambio climático.",
@@ -140,9 +146,24 @@
       ],
       "place": "cuenca Vilcanota-Urubamba",
       "period": "2080–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Son escenarios modelados de despliegue máximo, no una demostración de que las medidas funcionarán igual en campo. Los autores señalan grandes incertidumbres sobre la recarga, los recorridos del agua y el tiempo que permanece bajo tierra; además, no pueden extrapolar firmemente la regeneración de pastizales a otros lugares.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con simulaciones del clima y del agua tres prácticas locales en la cuenca del Vilcanota-Urubamba entre 2000–2018 y 2080–2100.",
+    "quote": "We use this combined model to assess the potential impacts of these interventions by comparing flow regimes between 2000–2018 and 2080–2100."
+  },
+  "recommendations": [
+    {
+      "text": "Reunir más datos para investigar cuánto tardan en recuperarse los ecosistemas y cuánto tiempo permanece el agua bajo tierra.",
+      "quote": "Future studies could incorporate larger empirical data sets on critical zone processes to better represent ecosystem recovery times or residence times and spatial resurfacing for sowing practices at large catchment scales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

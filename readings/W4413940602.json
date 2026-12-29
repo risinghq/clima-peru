@@ -85,7 +85,10 @@
       ],
       "place": "zona central del Perú",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Perú, compostar bien las mazorcas de cacao puede reducir las emisiones frente a devolverlas directamente al campo.",
@@ -103,9 +106,19 @@
       ],
       "place": "chacras de cacao del centro del Perú",
       "period": "2022",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis cubre desde el cultivo hasta la salida de la fábrica, no el transporte ni el consumo del chocolate. Los resultados se basan en 21 productoras del centro del Perú y en datos de 2022, por lo que no representan necesariamente a todo el país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Evaluaron la producción de chocolate orgánico en Perú con datos recogidos en chacras y una planta, y prácticas de 21 productoras en 2022.",
+    "quote": "The current study conducts a cradle-to-gate LCA of the production of organic chocolate products in Peru, considering cocoa cultivation practices by a group of 21 female producers located in central Peru in the year 2022."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "quebrada Pedregal, Chosica",
       "period": "hacia un periodo de retorno de 100 años",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la quebrada Pedregal, los depósitos de las orillas del cauce son la principal fuente de sedimentos.",
@@ -62,9 +63,34 @@
       ],
       "place": "quebrada Pedregal, Chosica",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones no fueron validadas con mediciones de agua ni sedimentos en la quebrada. Además, asumieron lluvia uniforme sobre toda el área.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 30 años de lluvias registradas en Chosica y simularon el avance del agua y los sedimentos en la quebrada Pedregal.",
+    "quote": "Se ha realizado la simulación en cascada del fenómeno de iniciación y propagación de flujos de escombros de la quebrada Pedregal utilizando los modelos numéricos TREX y Flo2D."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar cámaras en la quebrada Pedregal para registrar el paso del agua y los sedimentos durante lluvias intensas.",
+      "quote": "Se recomienda instalar cámaras LSPIV o de seguridad para registrar el paso del flujo de agua y sedimentos cuando se activen por lluvias intensas."
+    },
+    {
+      "text": "Aumentar las estaciones que registran la lluvia en tiempo real y estudiar cómo varían las tormentas en el espacio.",
+      "quote": "Sin embargo, se recomienda estudiar la variabilidad espacial de las tormentas y la aumentar la densidad de estaciones de registro de lluvia en tiempo real."
+    },
+    {
+      "text": "Considerar la intensidad media de la lluvia y la duración total de la tormenta para definir cuándo dar una alerta de inundación.",
+      "quote": "Para definir los umbrales de inundación de un sistema de alerta temprana, se recomienda considerar dos variables: la intensidad media de la precipitación y la duración total de la tormenta."
+    },
+    {
+      "text": "Hacer pruebas de minerales en las rocas de Pedregal para comprobar la presencia de material cementado.",
+      "quote": "Se recomienda realizar ensayos de mineralogía de rocas para comprobar esta afirmación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

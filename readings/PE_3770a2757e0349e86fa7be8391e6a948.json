@@ -44,7 +44,10 @@
       ],
       "place": "Área Experimental de Riego de la UNALM, La Molina",
       "period": "2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En La Molina, alternar el riego consumió más agua que mantener el arroz inundado, por la alta filtración del suelo.",
@@ -67,9 +70,32 @@
       ],
       "place": "Área Experimental de Riego de la UNALM, La Molina",
       "period": "2017–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El ensayo se realizó en un área experimental de La Molina, con un solo genotipo y una campaña, por lo que no permite afirmar que los resultados se repitan en todas las zonas arroceras. Los autores recomiendan validar el modelo en campos productores y probar niveles de secado mayores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres formas de riego del arroz en La Molina, entre noviembre de 2017 y abril de 2018, y evaluaron una herramienta que simula su rendimiento.",
+    "quote": "En la presente investigación se evaluó el desempeño del modelo Aquacrop en el cultivo de arroz bajo la técnica de riego inundado con alternancia de humedecimiento y secado, ante dos niveles de potencial hídrico en el suelo durante la etapa de macollamiento, desarrollada en el Área Experimental de Riego de la UNALM durante el 15 de noviembre del año 2017 y el 21 de abril del año 2018."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar la herramienta que simula el rendimiento en zonas arroceras y en áreas de muestreo mayores.",
+      "quote": "Realizar la fase de validación del modelo en zonas productoras de arroz y áreas de muestreo mayores."
+    },
+    {
+      "text": "Evaluar el riego alternado del arroz al brotar los tallos, con tensiones de humedad del suelo mayores a 0,30 bares.",
+      "quote": "Así mismo, evaluar el comportamiento del cultivo bajo la técnica de riego de humedecimiento y secado en la etapa de macollamiento, bajo tensiones de humedad en el suelo mayores a 0.30 bares"
+    },
+    {
+      "text": "Evaluar la apertura de los poros de las hojas de arroz y su relación con la falta de agua.",
+      "quote": "Evaluar la conductancia estomática del cultivo de arroz y relacionarla con el estrés hídrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

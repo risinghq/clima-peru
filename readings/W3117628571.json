@@ -81,7 +81,8 @@
       ],
       "place": "cuencas de Sama, Caplina y Hospicio",
       "period": "1985–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Sama, Caplina y Hospicio, el vigor de los bosques en la sequía se relaciona con la lluvia del mismo año.",
@@ -99,9 +100,22 @@
       ],
       "place": "cabeceras de las cuencas de Sama, Caplina y Hospicio",
       "period": "1985–2011",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo usa imágenes satelitales y no mediciones directas del agua subterránea ni de los ríos. La dependencia del agua subterránea y la presencia de comunidades acuáticas son hipótesis que necesitan confirmación en campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de vegetación y datos de lluvia en las cuencas de Sama, Caplina y Hospicio entre 1985 y 2011.",
+    "quote": "Además, la serie histórica de vigor vegetal (NDVI entre 1985 y 2011) se comparó con datos de precipitación extraídos de la base grillada PISCO."
+  },
+  "recommendations": [
+    {
+      "text": "Describir y entender la dinámica de las comunidades acuáticas de Tacna para incluirlas en los planes regionales de conservación.",
+      "quote": "Describir y entender las dinámicas de esta comunidad resulta urgente para incorporarla en los planes regionales de conservación de la diversidad biológica."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

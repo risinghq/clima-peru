@@ -52,7 +52,8 @@
       ],
       "place": "costa peruana",
       "period": "años 1970–2000s",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Callao, la merluza apareció solo de vez en cuando tras 1980 y, en los noventa, medía en promedio unos 23 centímetros.",
@@ -76,9 +77,22 @@
       ],
       "place": "Callao",
       "period": "1972–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La relación entre la merluza y la anchoveta se basa en observaciones; los autores no pueden descartar que sea accidental. Tampoco pudieron medir con precisión cuánto influyeron los cambios físicos del mar en la reducción del área.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de cruceros y mediciones de merluza desembarcada en Paita, Chimbote y Callao desde los años 1970.",
+    "quote": "En este estudio se ha utilizado información obtenida en los cruceros de los años 1970, y también la frecuencia de longitudes y características biológicas anotadas por las flotas activas en diferentes latitudes, y colectadas por el Instituto del Mar del Perú (IMARPE) en Paita (5°S), Chimbote (9°S) y Callao (12°S)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las relaciones alimentarias y los efectos mutuos entre la merluza y la anchoveta.",
+      "quote": "Futuras investigaciones deberían centrarse más en las relaciones tróficas y los impactos mutuos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

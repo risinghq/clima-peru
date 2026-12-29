@@ -36,9 +36,19 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no precisa cuánto menor fue la huella del espárrago enviado por barco ni identifica las zonas de cultivo en el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones del espárrago importado de Perú por barco y avión con datos de entrevistas a productores de tres años de cultivo y otras fuentes.",
+    "quote": "Der Berechnung lagen hauptsächlich Primärdaten aus drei Anbaujahren zugrunde, die bei Interviews der Betriebsleiter erfragt wurden."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

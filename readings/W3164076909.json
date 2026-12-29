@@ -45,7 +45,8 @@
       ],
       "place": "costa peruana",
       "period": "1979–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La fuerza del viento sobre el mar es mayor frente al tramo de costa entre Lima y Marcona.",
@@ -66,9 +67,17 @@
       ],
       "place": "entre Lima y Marcona",
       "period": "1979–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se basan en datos de viento analizados para el periodo de 1979 a 2019. No permiten afirmar que las fases observadas se repetirán en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de viento frente a la costa peruana entre 1979 y 2019 para conocer sus cambios de largo plazo.",
+    "quote": "Using long term data from ERA5 (1979-2019) the wind forcing in the PUS was analyzed to obtain information about long term trends in the mean state and its variability."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,9 +44,19 @@
       ],
       "place": "Reserva Nacional del Titicaca, sector Puno",
       "period": "2011–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio estima el carbono y su valor con mediciones de campo e imágenes de 2011, pero no demuestra cuánto ingreso se obtendría realmente. Tampoco permite saber cuánto tiempo permanecería almacenado el carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Tomaron muestras de totora y suelo en diez zonas de la Reserva Nacional del Titicaca para calcular la materia orgánica.",
+    "quote": "De cada cuadrante se tomó una muestra de 300 g de totora y sustrato, para calcular la materia orgánica, a través del método de Walkley y Black."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

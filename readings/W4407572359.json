@@ -111,9 +111,22 @@
       ],
       "place": "Laboratorio de Biotecnología de la Universidad Nacional de Trujillo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El experimento se hizo con suspensiones celulares en laboratorio, no con plantas en parcelas. No permite saber si todas las variedades reaccionan igual ni cuánto afectaría la producción en el campo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Cultivaron células de pimiento con cantidades crecientes de sal en un laboratorio de Trujillo y compararon sus respuestas.",
+    "quote": "La fase experimental se realizó en el Laboratorio de Biotecnología de la Universidad Nacional de Trujillo, donde se cultivaron suspensiones celulares a partir de callos, empleando concentraciones crecientes de NaCl (0, 25, 50, 75, 100, 200 y 400 mM, respectivamente), empleando agitador orbital a 130 rpm, considerando las condiciones de 25 ºC de temperatura y oscuridad."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar nuevas variedades de pimiento resistentes a la salinidad.",
+      "quote": "Por tanto, se concluye que concentraciones superiores de 25 mM NaCl son perjudiciales para el cultivo del pimiento, recomendándose desarrollar nuevas variedades resistentes a la salinidad ante la inclemencia del cambio climático."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

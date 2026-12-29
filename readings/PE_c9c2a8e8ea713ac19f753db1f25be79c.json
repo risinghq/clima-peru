@@ -42,7 +42,10 @@
       ],
       "place": "Balsapuerto",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Balsapuerto, el bosque, el río y la chacra sostienen la alimentación de las gestantes Shawi, junto con sus preferencias.",
@@ -63,7 +66,8 @@
       ],
       "place": "Balsapuerto",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Balsapuerto, la ruptura de la alianza matrimonial y las dificultades con programas sociales y servicios de salud agravaron el riesgo de mala alimentación de gestantes Shawi.",
@@ -83,9 +87,19 @@
       ],
       "place": "Balsapuerto",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Por su enfoque cualitativo y sus 25 entrevistas, el estudio no permite calcular cuántas gestantes enfrentan estas dificultades ni atribuirlas solo al clima. Sus resultados corresponden a cuatro comunidades Shawi de Balsapuerto.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Reconocer el clima local, las prácticas alimentarias y los acuerdos sociales al mejorar la nutrición de las gestantes Shawi.",
+      "quote": "Futuras intervenciones para mejorar la nutrición de la gestante Indígena, incluyendo la población Shawi, requieren reconocer la importancia de las condiciones climáticas locales cambiantes, su relación con las practicas alimentarias y los acuerdos sociales preestablecidos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

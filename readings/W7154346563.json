@@ -84,7 +84,10 @@
       ],
       "place": "San Martín de Pangoa, provincia de Satipo",
       "period": "1981–2016 y 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En San Martín de Pangoa, al menos la mitad de los caficultores encuestados no aplica prácticas para conservar el suelo.",
@@ -107,9 +110,30 @@
       ],
       "place": "San Martín de Pangoa, provincia de Satipo",
       "period": "2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que la altura, por sí sola, cause las diferencias: también influyen el manejo, la vegetación, la pendiente y el tipo de suelo. Sus mediciones de suelo corresponden a una sola zona de Junín y a la capa superficial de 0 a 20 centímetros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 173 muestras de suelo de cafetales a tres alturas en San Martín de Pangoa, entre junio y diciembre de 2024.",
+    "quote": "The study was conducted in the central Amazon of Peru, specifically in the district of San Martın de Pangoa, Satipo ́ Province, Junı́n Region, between June and December 2024 (Figure 1)."
+  },
+  "recommendations": [
+    {
+      "text": "Construir terrazas en los cafetales de las zonas bajas y medias de San Martín de Pangoa.",
+      "quote": "In low and mid-altitude zones, where the K index is high and structural stability is limited, the implementation of terraces is recommended to promote the physical protection of labile SOC fractions (69)."
+    },
+    {
+      "text": "Cuidar la cobertura vegetal y reducir la alteración mecánica del suelo en los cafetales altos de San Martín de Pangoa.",
+      "quote": "In higher altitudes, where soils tend to be more stable and clay-rich, management should aim to preserve these favorable conditions through sustainable vegetation cover management and minimal mechanical disturbance, thus promoting stabilization and SOC increase."
+    },
+    {
+      "text": "Aplicar sistemas que combinen árboles y café en las zonas bajas y medias de San Martín de Pangoa.",
+      "quote": "Based on these findings, differentiated management practices are required: in low-and mid-altitude areas, increasing SOC and improving soil structure through terraces and agroforestry systems is recommended, while in high-altitude areas, conserving favorable soil conditions through sustainable vegetation cover management is essential."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

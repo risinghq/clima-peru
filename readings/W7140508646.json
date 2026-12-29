@@ -75,7 +75,8 @@
       ],
       "place": "río Lacramarca, entre Santa Clemencia y Pampadura",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Pampadura, las crecidas extremas simuladas desbordarían la defensa del río y anegarían sobre todo las zonas arroceras.",
@@ -96,9 +97,22 @@
       ],
       "place": "Pampadura",
       "period": "100–140 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La cuenca tiene pocos registros hidrometeorológicos propios y el modelo se calibró con datos de una estación de otra cuenca. Tampoco se incluyeron los aportes del canal Carlos Leight, considerados poco influyentes por el Ministerio de Agricultura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon crecidas del río Lacramarca entre Santa Clemencia y Pampadura con datos históricos de lluvia y proyecciones para 2050.",
+    "quote": "This study is based on projections derived from simulations of water flow behavior in the study area, carried out using HEC-RAS and IBER, and the estimation of design peak discharges modeled with HEC-HMS (version 4.12) for return periods (T) of 50, 100, and 140 years."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar datos locales de lluvia y caudal en futuras investigaciones de la cuenca del Lacramarca.",
+      "quote": "Finally, future investigations could explore additional aspects that may contribute to improving the accuracy of the results obtained in this study and extend the scope of the hydrological analysis, such as incorporating local pluviometric and hydrometric data to improve the calibration and validation of the datasets."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

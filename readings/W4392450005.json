@@ -39,7 +39,8 @@
       ],
       "place": "cuencas mineras del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El cambio climático no encarecería mucho la minería peruana frente a los ingresos del sector, según la estimación.",
@@ -55,9 +56,17 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no identifica cuánto caerá el caudal ni en qué cuencas específicas ocurrirá. Tampoco permite afirmar que todas las cuencas mineras tendrán agua suficiente, porque sus resultados dependen de la mayoría de los modelos usados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el impacto económico en la minería peruana comparando la extracción con y sin cambio climático y valorando la diferencia.",
+    "quote": "El impacto económico es estimado como la variación en los niveles de extracción con/sin cambio climático, valorado por el precio sombra."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

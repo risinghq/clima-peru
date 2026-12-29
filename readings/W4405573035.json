@@ -62,7 +62,8 @@
       ],
       "place": "microcuenca Burlan",
       "period": "1988–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si continúa la tendencia, el bosque seco de Burlan podría reducirse a la mitad para 2031, reemplazado por cultivos y zonas urbanas.",
@@ -85,9 +86,26 @@
       ],
       "place": "microcuenca Burlan",
       "period": "hacia 2031",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La proyección depende de la precisión de las clasificaciones y de la resolución de las imágenes satelitales. El estudio no separa cuánto de los cambios se debe al clima y cuánto a las actividades humanas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de 1988, 1998, 2007 y 2019 para identificar cambios en los cuerpos de agua y el uso del suelo en Amazonas.",
+    "quote": "Se utilizaron imágenes satelitales Landsat de los años 1988, 1998, 2007 y 2019; así como, el Índice de Agua de Diferencia Normalizada (NDWI), para la creación de reportes y representaciones cartográficas del Cambios de Cobertura y Uso de Suelo (CCUS)."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar medidas de conservación y gestión sostenible en los cuerpos de agua estudiados en Amazonas.",
+      "quote": "Los resultados de esta investigación sugieren que, para mitigar las consecuencias adversas en la población y el medio ambiente, se requieren medidas de conservación y estrategias de gestión sostenibles."
+    },
+    {
+      "text": "Investigar formas de anticipar los cambios causados por el clima y las actividades humanas en los cuerpos de agua estudiados.",
+      "quote": "La implementación de métodos sofisticados de monitoreo y conservación; así como, la creación de modelos más precisos, con la finalidad de anticipar las alteraciones causadas por las modificaciones climáticas y la intervención antropogénica en estos ecosistemas, podrían ser temas de investigaciones futuras."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

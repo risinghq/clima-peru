@@ -63,7 +63,8 @@
       ],
       "place": "bahía Independencia",
       "period": "1996–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante El Niño, las vieiras habrían consumido más de la mitad del plancton vegetal producido en la bahía Independencia.",
@@ -87,9 +88,17 @@
       ],
       "place": "bahía Independencia",
       "period": "1998",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El modelo no incluye el circuito microbiano. Sus relaciones de control deben tomarse con cautela porque la serie temporal fue corta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con modelos la alimentación y las capturas en la bahía Independencia en 1996 y 1998, y analizaron datos de capturas y biomasa de 1996 a 2003.",
+    "quote": "To understand these changes, steady-state models of the bay ecosystem trophic structure were constructed and compared for a normal upwelling year (1996) and during an EN (1998), and longer-term dynamics (1996–2003) were explored based on time series of catch and biomass using Ecopath with Ecosim (EwE) software."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

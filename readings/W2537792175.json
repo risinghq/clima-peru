@@ -71,9 +71,17 @@
       ],
       "place": "valle de Llanganuco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las simulaciones sugieren una explicación para la lluvia nocturna, pero no demuestran por sí solas que los vientos y las nubes la causen. El texto no precisa los años de las mediciones de lluvia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Instalaron sensores de temperatura y dos estaciones del tiempo en el valle glaciar de Llanganuco en 2004 y 2005, y compararon sus mediciones con simulaciones del clima.",
+    "quote": "In 2004 and 2005 we installed an autonomous sensor network (ASN) within the glacierized Llanganuco Valley, Cordillera Blanca (9° S), consisting of discrete, cost-effective, automatic temperature loggers located along the valley axis and anchored by two automatic weather stations."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

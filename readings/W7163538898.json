@@ -74,7 +74,8 @@
       ],
       "place": "Andes del sur y Amazonía baja del sur",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, la costa y la Amazonía del norte tienen menor exposición relativa a sequías y condiciones áridas o húmedas persistentes.",
@@ -93,7 +94,8 @@
       ],
       "place": "costa y Amazonía del norte",
       "period": "1981–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hasta 2016, las sequías extremas se concentraron cada vez más en las últimas décadas, sobre todo en los Andes y la Amazonía del Perú.",
@@ -113,9 +115,17 @@
       ],
       "place": "Andes y Amazonía",
       "period": "1981–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio mide exposición a sequías meteorológicas, pero no permite afirmar cuáles fueron sus daños en cultivos, población o ecosistemas. Tampoco proyecta cómo cambiará la sequía en el futuro.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias y varias características de las sequías entre regiones del Perú, usando datos de precipitación de 1981 a 2016.",
+    "quote": "This study benchmarks meteorological drought exposure across Peru using the NIFT (number/intensity/frequency/trend) index and high-resolution precipitation data from the PISCO v. 2.1 dataset for 1981–2016."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

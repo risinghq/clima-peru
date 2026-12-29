@@ -46,9 +46,19 @@
       ],
       "place": "cerca de Iquitos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Se comparó una sola parcela en cada tipo de bosque, por lo que los resultados no representan necesariamente a todos los bosques de la región. Las cantidades de carbono son estimaciones calculadas a partir de mediciones de árboles.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles y lianas en una parcela de bosque primario y otra de bosque secundario cerca de Iquitos, y calcularon su biomasa.",
+    "quote": "We measured diameter at breast height (DBH), tree height, and wood density for trees ≥10 cm DBH and took the diameter of lianas at 30 cm shoot extension, then used published allometric equations to estimate AGB and compare it between forests."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

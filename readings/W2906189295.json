@@ -38,9 +38,17 @@
       ],
       "place": "Perú",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "No calcula cuántas especies se perderían en Perú. Además, presenta una posibilidad basada en un escenario de emisiones altas, no una certeza.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mapas de anfibios amenazados y cambios previstos de temperatura y lluvia en los países de América del Sur hacia 2050.",
+    "quote": "This study was conducted through the use of a geographic information system (GIS) in which the following datasets from ArcGIS Online were utilized: Number of Globally Threatened Amphibian Species, World Temperature Change 2050 Scenario 8.5, World Precipitation Change 2050 Scenario 8.5, and a map of South American countries."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

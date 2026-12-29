@@ -70,7 +70,8 @@
       ],
       "place": "Amazonía de Ucayali y Madre de Dios",
       "period": "2011–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Ucayali y Madre de Dios, no se detectó un efecto claro de los proyectos de protección del bosque en los ingresos forestales.",
@@ -91,7 +92,8 @@
       ],
       "place": "Amazonía de Ucayali y Madre de Dios",
       "period": "2011–2014",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En dos proyectos de Ucayali y Madre de Dios, los hogares aún no recibían dinero por la venta de créditos para compensar emisiones.",
@@ -112,9 +114,24 @@
       ],
       "place": "Amazonía de Ucayali y Madre de Dios",
       "period": "hasta 2014",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio solo evalúa los primeros años de dos proyectos y únicamente los ingresos provenientes del bosque. No permite saber si habrá efectos distintos cuando los proyectos maduren o empiecen a repartir ingresos por carbono.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los ingresos por productos del bosque de hogares dentro y fuera de dos proyectos en la Amazonía peruana, con encuestas de 2011 y 2014.",
+    "quote": "We examine two such projects in the Peruvian Amazon, using panel survey data from over 400 households gathered in 2011 and 2014."
+  },
+  "recommendations": [
+    {
+      "text": "Seguir evaluando los efectos de los dos proyectos de protección del bosque en la Amazonía peruana.",
+      "quote": "Monitoring the impacts of these projects should be an ongoing process."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

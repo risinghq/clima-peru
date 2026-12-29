@@ -76,9 +76,28 @@
       ],
       "place": "distrito de Ate",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio analiza una sola empresa de Ate y los datos de 2023, por lo que no permite generalizar los resultados a toda la industria peruana. Excluye el transporte, la distribución, el uso de la prenda, su disposición final y el agua usada por el consumidor.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los impactos de producir 1 kg de tela acabada con datos de la planta textil de Ate correspondientes a 2023.",
+    "quote": "The entire process was modeled using Sima Pro and primary data from the Peruvian textile company, covering everything from the receipt of the yarn to the final finish, with the functional unit being the production of 1 kg of finished fabric."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el manejo agrícola, el uso de fertilizantes orgánicos y la eficiencia de los procesos textiles.",
+      "quote": "Los resultados refuerzan que, si bien la sustitucion por algod ´ on´ organico y el uso de energ ´ ´ıas renovables disminuyen conside-rablemente los impactos ambientales, es fundamental optimi-zar simultaneamente los manejos agr ´ ´ıcolas, el uso de fertili-zantes organicos y la eficiencia de los procesos industriales ´ para evitar transferencias de impacto entre categor´ıas."
+    },
+    {
+      "text": "Elegir la materia prima textil considerando los costos, los recursos y los efectos ambientales y sociales.",
+      "quote": "Por tanto, la seleccion de materia ´ prima debe basarse en un analisis multicriterio que equilibre ´ eficiencia agr´ıcola, costos, demanda de recursos y externalida-des ambientales y sociales, priorizando modelos productivos que no solo optimicen la rentabilidad, sino que aseguren la regeneracion de los ecosistemas agr ´ ´ıcolas, la resiliencia ante crisis y el cumplimiento de estandares internacionales de ´ sostenibilidad.."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

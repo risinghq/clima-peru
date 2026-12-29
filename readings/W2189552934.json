@@ -40,9 +40,19 @@
       ],
       "place": "Parque de la Papa, Pisac",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuándo se hizo la encuesta ni cuántos agricultores participaron. Tampoco precisa cuánto se han desplazado los cultivos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron restos de plantas del pasado en Chavín de Huántar y encuestaron sobre las prácticas de cultivo en el Parque de la Papa, cerca de Pisac.",
+    "quote": "The second is a survey of changing planting and cultivation techniques in the Parque de la Papa (Potato Park), an area of indigenous bio-cultural patrimony, located above the Peruvian town of Pisac in the Sacred Valley of the Inka."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

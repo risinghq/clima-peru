@@ -42,7 +42,8 @@
       ],
       "place": "quebrada Huascata",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Huascata, una tormenta muy poco frecuente podría arrastrar 73,5 toneladas de sedimentos por la quebrada.",
@@ -65,9 +66,26 @@
       ],
       "place": "quebrada Huascata",
       "period": "tormentas de diseño de 2–500 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las cifras son simulaciones y no mediciones directas del flujo. La quebrada no tiene una estación de lluvia propia y el modelo no representa la erosión en cárcavas, la incisión de canales ni la erosión de bancos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el flujo de agua y sedimentos en la quebrada Huascata con los datos de lluvia registrados en Ñaña durante El Niño Costero de 2017.",
+    "quote": "Además, señala que, se ha realizado la simulación de la producción de agua y sedimentos de la quebrada Huascata utilizando el modelo numérico TREX para el evento El Niño Costero 2017 usando los datos de precipitación registrados en la estación meteorológica de Ñaña."
+  },
+  "recommendations": [
+    {
+      "text": "Desarrollar métodos para analizar en conjunto los peligros causados por lluvias extremas a escala regional.",
+      "quote": "Por lo tanto, es necesario desarrollar métodos apropiados para el análisis integrado del fenómeno a escala regional, a fin de conocer el riesgo de las poblaciones y actividades económicas; así en adelante, estar más preparados frente al peligro inducido por las lluvias extremas."
+    },
+    {
+      "text": "Crear una herramienta que simule el transporte de sedimentos y comprobar sus resultados en campo y con la población local.",
+      "quote": "Dado que el flujo de escombros implica una escala regional, se debería implementar un modelo integrado para simular todo el proceso de transporte de sedimentos desde el inicio hasta la deposición y validar los resultados a partir de la evaluación en campo, manifestaciones de la población local e información como marcas dejadas por eventos ocurridos anteriormente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

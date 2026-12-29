@@ -60,7 +60,8 @@
       ],
       "place": "Tarma, Arequipa y Cusco",
       "period": "2003–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Iquitos, las muertes por neumonía en menores de cinco años tienden a aumentar cuando sube la temperatura mínima.",
@@ -80,7 +81,8 @@
       ],
       "place": "Iquitos",
       "period": "2003–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En siete ciudades del Perú, las muertes por neumonía sugieren un patrón de norte a sur durante el año y el clima, uno de sur a norte.",
@@ -96,9 +98,17 @@
       ],
       "place": "Siete ciudades del Perú",
       "period": "2003–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El diseño observacional no permite afirmar que la temperatura cause las muertes. El estudio analiza siete ciudades y la mayoría de los registros no identifica el organismo causante.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de muertes por neumonía, lluvia y temperaturas en siete ciudades del Perú entre 2003 y 2017.",
+    "quote": "Se calcularon estadísticas descriptivas y se analizó mediante una serie de tiempo a escala mensual la frecuencia de defunciones por neumonía, precipitación acumulada, y la temperatura ambiental máxima y mínima."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

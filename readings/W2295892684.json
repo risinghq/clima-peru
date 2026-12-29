@@ -59,7 +59,8 @@
       ],
       "place": "cuenca Quiroz-Chipillico",
       "period": "2010–2060",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Quiroz-Chipillico, podría faltar parte del agua para riego hacia 2060 si se reduce el páramo y cambia el clima.",
@@ -83,9 +84,17 @@
       ],
       "place": "cuenca Quiroz-Chipillico",
       "period": "hacia 2060",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los autores advierten que los resultados indican tendencias y no cantidades precisas. La falta de datos impidió comprobar el modelo con un período independiente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua disponible en la cuenca Quiroz-Chipillico, en Piura, bajo distintos escenarios entre 2010 y 2060.",
+    "quote": "Following the XLRM assessment, we defined six scenarios that examined changing páramo area and reforestation, population growth rates, infrastructure improvement, irrigation efficiency, and a reservoir implementation to compare against the model’s reference scenario between the years 2010 and 2060."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

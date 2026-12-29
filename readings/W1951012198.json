@@ -104,7 +104,8 @@
       ],
       "place": "Altiplano de Perú y Bolivia",
       "period": "1965–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la época cálida, las noches se hicieron más calientes en casi todas las estaciones del Altiplano de Perú y Bolivia.",
@@ -127,9 +128,26 @@
       ],
       "place": "Altiplano peruano",
       "period": "1965–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir todo el calentamiento a los cambios del Pacífico. Tampoco mide directamente sus efectos sobre cultivos, agua o salud.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales de temperatura de 25 estaciones del Altiplano y las laderas andinas de Bolivia y Perú entre 1965 y 2012.",
+    "quote": "This work analysed the changes in air temperature in 25 meteorological stations in the Altiplano and the surrounding Andean slopes of Bolivia and Peru, and their relationship with El Niño-Southern Oscillation (SO) and the Pacific Decadal Oscillation (PDO)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influye El Niño en los cambios de temperatura del Altiplano en distintos lugares y periodos.",
+      "quote": "Indeed, results stress the need for further research on the effects of ENSO on the spatio-temporal variability of temperature at different temporal scales in the Altiplano."
+    },
+    {
+      "text": "Analizar los posibles efectos del calentamiento en la naturaleza, la población y la economía de la región.",
+      "quote": "The high vulnerability of this region to climate change (Vergara et al., 2007; Chevallier et al., 2011; Rabatel et al., 2013; Rangecroft et al., 2013) means that analysis of the poten-tial effects of warming on this natural system and on the local population and its economy is urgently needed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

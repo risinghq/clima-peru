@@ -46,7 +46,8 @@
       ],
       "place": "microcuenca Yanacocha",
       "period": "1970–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Aun en el escenario más desfavorable, Yanacocha podría mantener agua para Carhuamayo hasta 2030.",
@@ -69,7 +70,8 @@
       ],
       "place": "laguna Yanacocha",
       "period": "2020–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La cobertura vegetal de la microcuenca Yanacocha cayó 24 % entre 1999 y 2019.",
@@ -93,9 +95,34 @@
       ],
       "place": "microcuenca Yanacocha",
       "period": "1999–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo usó temperatura y precipitación; no incluyó viento, humedad, caudal ni escurrimiento. Sus escenarios tampoco incorporaron contaminación, gases de efecto invernadero ni eventos extremos como sequías y heladas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la lluvia y la temperatura de la microcuenca Yanacocha con datos meteorológicos de 1970 a 2019 y estimaron el agua disponible hasta 2030.",
+    "quote": "Para estimar los parámetros de precipitación y temperatura en la microcuenca Yanacocha, se realizó la regionalización del periodo 1970 al 2019 con información del SENAMHI."
+  },
+  "recommendations": [
+    {
+      "text": "Usar métodos ancestrales de cosecha de agua en la sierra altoandina, como pequeños reservorios familiares y cochas.",
+      "quote": "Para combatir el déficit del agua que sufre la sierra altoandina en los meses de estiaje, se recomienda utilizar los conocimientos ancestrales empleando la tecnología hidráulica milenaria mediante el sistema de cosecha de agua como por ejemplo: mini reservorios familiares, represas altoandinas, cochas, amunas y andenería a fin de aumentar la disponibilidad hídrica."
+    },
+    {
+      "text": "Informar a la población por radio y redes sociales sobre las buenas prácticas y el valor del agua.",
+      "quote": "Para fortalecer la cultura respecto al agua en la población se recomienda la sensibilización masiva a través de medios de comunicación (radios y redes sociales) sobre las buenas prácticas y el valor del agua; además se recomienda la capacitación a los docentes sobre la cultura y la gestión del agua con el fin de incorporar estos temas en el programa curricular de la educación básica para forjar futuros ciudadanos con conocimiento, compromiso y conciencia ambiental respecto a la preservación del recurso hídrico."
+    },
+    {
+      "text": "Capacitar a docentes sobre el valor y la gestión del agua para incluir estos temas en la educación básica.",
+      "quote": "Para fortalecer la cultura respecto al agua en la población se recomienda la sensibilización masiva a través de medios de comunicación (radios y redes sociales) sobre las buenas prácticas y el valor del agua; además se recomienda la capacitación a los docentes sobre la cultura y la gestión del agua con el fin de incorporar estos temas en el programa curricular de la educación básica para forjar futuros ciudadanos con conocimiento, compromiso y conciencia ambiental respecto a la preservación del recurso hídrico."
+    },
+    {
+      "text": "Investigar la disponibilidad futura de agua con proyecciones más largas de lluvia y temperatura y considerar sequías y heladas.",
+      "quote": "Se recomienda realizar estudios de sostenibilidad hídrica con más décadas proyectadas de los parámetros meteorológicos de precipitación y temperatura; así también considerar los eventos extremos (sequías y heladas) que afecten la disponibilidad hídrica, como base para la planificación y gestión eficiente del agua."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

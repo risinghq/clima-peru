@@ -43,7 +43,8 @@
       ],
       "place": "departamento de Puno y lago Titicaca",
       "period": "hasta marzo de 1986",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En diciembre de 1986, el reservorio San Lorenzo, en Piura, tenía 10,5 millones de metros cúbicos, apenas por encima de su nivel mínimo.",
@@ -67,9 +68,17 @@
       ],
       "place": "reservorio San Lorenzo",
       "period": "10 de diciembre de 1986",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe describe condiciones y pérdidas de 1986, pero no permite atribuirlas al cambio climático ni generalizarlas fuera de las zonas y fechas reportadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron cada diez días las lluvias, las temperaturas y el agua de ríos y reservorios en varias regiones del país durante 1986.",
+    "quote": "Los boletines presentan un seguimiento decadal exhaustivo sobre el estado de la agricultura nacional frente a los fenómenos agroclimáticos, detallando las variaciones en las precipitaciones y temperaturas que afectan el desarrollo de los cultivos en las diversas regiones del país."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

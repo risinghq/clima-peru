@@ -54,9 +54,22 @@
       ],
       "place": "cuenca del río Ucayali",
       "period": "1970–1999",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo tuvo mediciones de caudal en Requena, por lo que no permite conocer con igual certeza los caudales de cada subcuenca. La evapotranspiración se estimó usando únicamente la temperatura, y los autores señalan que se necesitan otros métodos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon tres modelos para calcular el caudal mensual del Ucayali, usando datos de lluvia, temperatura y caudal de 1978 a 1999.",
+    "quote": "También se compara la capacidad de tres modelos conceptuales de balance hídrico (GR2M, ABCD y Vandewiele) para estimar los caudales del río Ucayali."
+  },
+  "recommendations": [
+    {
+      "text": "Usar otros métodos para calcular la pérdida de agua hacia el aire y analizar mejor los modelos de la cuenca del Ucayali.",
+      "quote": "La evapotranspiración calculada con el método de Thornthwaite utiliza solo los datos de temperatura, aunque otros métodos son necesarios para hacer un mejor análisis de los modelos de balance hídrico."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

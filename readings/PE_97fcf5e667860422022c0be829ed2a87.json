@@ -78,9 +78,17 @@
       ],
       "place": "Mancomunidad de Lima Norte",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El trabajo evalúa escenarios de peligro, pero no indica cuándo ocurrirá un fenómeno de El Niño. Tampoco calcula cuántas personas, viviendas o cultivos serían afectados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con seis modelos la susceptibilidad a movimientos de tierra y el peligro ante El Niño y un terremoto en la Mancomunidad de Lima Norte.",
+    "quote": "SIX SUSCEPTIBILITY MODELS WERE GENERATED USING WEIGHTS OF EVIDENCE, LOGISTIC REGRESSION, MULTILAYER PERCEPTRON, SUPPORT VECTOR MACHINE, RANDOM FOREST, AND NAIVE BAYES METHODS TO PRODUCE QUANTITATIVE SUSCEPTIBILITY MAPS AND ASSESS THE HAZARD ASSOCIATED WITH TWO SCENARIOS: THE FIRST BEING EL NIÑO PHENOMENON AND THE SECOND BEING AN EARTHQUAKE EXCEEDING 8.8 MW."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "bofedal Milloc",
       "period": "2015–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "La humedad de Milloc bajó entre 2020 y 2023, aunque el bofedal recuperó parte del agua después.",
@@ -65,7 +66,8 @@
       ],
       "place": "bofedal Milloc",
       "period": "2015–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2035, la vegetación y la humedad de Milloc podrían estabilizarse ligeramente, según la proyección del estudio.",
@@ -85,9 +87,34 @@
       ],
       "place": "bofedal Milloc",
       "period": "hacia 2035",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio solo analiza la temporada seca y no permite extrapolar sus resultados a otros bofedales. Las correlaciones no prueban que la temperatura sea la única causa de los cambios observados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de la vegetación y la humedad del bofedal Milloc, en Lima, durante las épocas secas de 2015 a 2025.",
+    "quote": "El estudio evalúa el impacto del cambio climático y los servicios ecosistémicos del bofedal Milloc (Lima) mediante teledetección satelital y el análisis de los índices NDVI y NDWI durante la temporada seca entre 2015 y 2025."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer el seguimiento satelital del bofedal Milloc y promover su restauración y la participación de la comunidad.",
+      "quote": "Se concluye que el bofedal atraviesa procesos de degradación progresiva, por lo que se recomienda fortalecer su monitoreo satelital, establecer una normativa nacional de conservación y promover la restauración ecológica y participación comunitaria."
+    },
+    {
+      "text": "Establecer una norma nacional para conservar los bofedales.",
+      "quote": "Se concluye que el bofedal atraviesa procesos de degradación progresiva, por lo que se recomienda fortalecer su monitoreo satelital, establecer una normativa nacional de conservación y promover la restauración ecológica y participación comunitaria."
+    },
+    {
+      "text": "Investigar el movimiento del agua subterránea y el tiempo que permanece el agua en el bofedal Milloc.",
+      "quote": "Priorizar estudios hidrológicos complementarios al uso del índice NDWI como el movimiento del agua subterránea, tiempo de retención hídrica del bofedal, ciclo de descargas en épocas secas y modelamiento del nivel freático."
+    },
+    {
+      "text": "Investigar el agua y la vegetación del bofedal Milloc en la temporada de lluvias para compararlas con la época seca.",
+      "quote": "El estudio se centró en la temporada seca; por ello, se sugiere realizar investigaciones adicionales durante la temporada de lluvias para comparar los niveles de almacenamiento hídrico y cobertura vegetal."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

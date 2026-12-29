@@ -98,7 +98,8 @@
       ],
       "place": "quebrada de Tilacancha",
       "period": "2015–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Chachapoyas, la demanda de agua potable hacia 2035 podría superar en casi la mitad el consumo mínimo reciente y poner en riesgo el abastecimiento.",
@@ -122,9 +123,30 @@
       ],
       "place": "ciudad de Chachapoyas",
       "period": "hacia 2035",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis es descriptivo y la proyección del caudal no incorpora la influencia del fenómeno El Niño-Oscilación del Sur, por lo que puede sobreestimar o subestimar los valores futuros. No permite atribuir cada caída del caudal a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones y analizaron registros de caudal de Tilacancha entre 2015 y 2024 para identificar tendencias.",
+    "quote": "Metodológicamente, se combinó revisión bibliográfica con análisis de series históricas de caudal (2015–2024) proporcionadas por EMUSAP S.A., aplicando estadística descriptiva para identificar tendencias."
+  },
+  "recommendations": [
+    {
+      "text": "Restaurar la vegetación de Tilacancha, regular el uso del suelo y reforzar la conservación mediante una acción entre instituciones.",
+      "quote": "Este panorama demanda una acción interinstitucional urgente para restaurar coberturas, regular el uso del suelo y consolidar mecanismos de conservación, con el fin de evitar una crisis hídrica de gran magnitud."
+    },
+    {
+      "text": "Restaurar Tilacancha con especies nativas, controlar las quemas y recuperar los pastizales degradados.",
+      "quote": "La primera es la restauración ecológica, mediante reforestación con especies nativas, control de quemas en pajonales y recuperación de pastizales degradados."
+    },
+    {
+      "text": "Construir terrazas y zanjas de infiltración y recuperar prácticas de siembra y cosecha de agua en Tilacancha.",
+      "quote": "La segunda corresponde à la gestión de suelos y agua, a través de la implementación de terrazas, zanjas de infiltración, prácticas agrícolas sostenibles y la revitalización de técnicas ancestrales de siembra y cosecha de agua."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

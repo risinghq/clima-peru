@@ -60,7 +60,10 @@
       ],
       "place": "Iquitos",
       "period": "2012–2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Iquitos, el gasto global de electricidad de una casa de madera y su taller fue de 40 dólares al mes en promedio.",
@@ -83,9 +86,22 @@
       ],
       "place": "Iquitos",
       "period": "2012–2021",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El artículo describe una sola vivienda y no compara su consumo con otras casas ni mide el ahorro frente al aire acondicionado. Por eso no permite afirmar que el diseño funcione igual en toda la Amazonía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Presentaron una casa de madera construida en Iquitos entre 2012 y 2013, inspirada en la ventilación de las viviendas tradicionales locales.",
+    "quote": "Deseamos así presentar una obra arquitectónica realizada en la ciudad de Iquitos en los años 2012-2013, concebida con madera de construcción e inspirada en los principios de ventilación de las construcciones tradicionales de culturas locales."
+  },
+  "recommendations": [
+    {
+      "text": "Usar madera y diseños que favorezcan la ventilación en las viviendas de la Amazonía.",
+      "quote": "Es por eso que una arquitectura sostenible deberá prevalecer en el futuro, con el uso de la madera, ampliamente disponible en la Amazonía y un diseño que favorezca la ventilación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

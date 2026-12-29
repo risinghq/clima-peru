@@ -94,7 +94,8 @@
       ],
       "place": "departamento de Ucayali",
       "period": "1970–2000",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En cinco distritos de Ucayali, junto al río Ucayali, podría haber zonas favorables para el shihuahuaco.",
@@ -117,7 +118,8 @@
       ],
       "place": "río Ucayali",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Hacia 2100, el hábitat más favorable para el shihuahuaco podría reducirse en más de 4% en Ucayali.",
@@ -140,9 +142,26 @@
       ],
       "place": "departamento de Ucayali",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El modelo estima la aptitud del hábitat bajo ciertos escenarios climáticos, pero no demuestra que la especie ocupará todas esas zonas. Tampoco permite separar el efecto del clima del de la tala y otras actividades humanas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la distribución actual y futura del shihuahuaco en Ucayali con datos de clima, suelo y relieve y registros de su presencia, mediante un modelo que proyecta dónde podría encontrarse hasta 2100.",
+    "quote": "To model the current and future distribution of Dipteryx spp., 36 variables and attendance data were used."
+  },
+  "recommendations": [
+    {
+      "text": "Conservar las zonas actualmente muy favorables para el shihuahuaco en Ucayali mediante áreas protegidas y programas de restauración.",
+      "quote": "Current highly suitable areas should be conserved through the creation of protected areas and restoration programs."
+    },
+    {
+      "text": "Investigar dónde podrían encontrarse otras especies forestales en el presente y el futuro, combinando métodos y datos de uso del suelo.",
+      "quote": "In future studies, current and future modeling of the potential habitat of other forest species can be considered, regarding the combination with other techniques such as Random Forest, multi-criteria evaluation and correlation with cover types and land use."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -70,9 +70,17 @@
       ],
       "place": "borde noreste de la meseta andina",
       "period": "hace 7 a 0,5 millones de años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El resultado procede de una simulación de procesos ocurridos hace millones de años. No permite determinar cuánto aportó por separado cada factor a la formación de los cañones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon la evolución del relieve y los ríos en los Andes peruanos con datos publicados sobre fallas, elevación del terreno y lluvias.",
+    "quote": "We integrate a surface processes model with published cross-section-derived estimates of structural geometry, kinematics, and shortening rates, as well as precipitation estimates from global atmospheric circulation models, to assess whether the geometry, sequential fault motion, and resulting surface uplift can reproduce plateau morphology."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

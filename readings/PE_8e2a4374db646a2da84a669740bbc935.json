@@ -46,7 +46,8 @@
       ],
       "place": "zonas de amortiguamiento de áreas protegidas en San Martín",
       "period": "2017–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la zona de amortiguamiento de Cordillera Azul, el bosque quedó dividido en parches mucho más pequeños entre 2017 y 2021.",
@@ -70,9 +71,22 @@
       ],
       "place": "zona de amortiguamiento del Parque Nacional Cordillera Azul",
       "period": "2017–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No mide emisiones ni cambios del clima; compara coberturas y fragmentación en 2017 y 2021. Además, no prueba por sí solo qué causa cada cambio.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mapas de uso de la tierra y datos de pérdida de bosque en cuatro zonas cercanas a áreas protegidas de San Martín entre 2017 y 2021.",
+    "quote": "Se utilizó como insumo cartográfico la información espacial de uso y cambio de uso de la tierra proporcionada por Esri Land Cover y la información espacial de bosques y pérdida de bosques de la plataforma Geobosque."
+  },
+  "recommendations": [
+    {
+      "text": "Medir de forma continua y ordenada la fragmentación de los bosques cercanos a las áreas protegidas de San Martín.",
+      "quote": "No obstante, a pesar de la importancia de este ecosistema existe poca información referente a la variabilidad espacio temporal de la vegetación en las adyacentes a estas áreas de conservación, por lo que existe la necesidad de cuantificar en forma continua y sistemática el grado de fragmentación de los bosques de la región San Martín a nivel de las zonas adyacentes a las áreas naturales protegidas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

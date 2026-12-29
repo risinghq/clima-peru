@@ -43,9 +43,19 @@
       ],
       "place": "Huaraz",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de simulaciones de viviendas diseñadas para el estudio; el texto no informa mediciones en viviendas construidas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon mediante simulaciones cinco diseños de viviendas con distintos sistemas de calefacción solar y una construcción típica de Huaraz.",
+    "quote": "The method has consisted in designing 5 solar passive similar housings, but with different system of solar passive heating, relating them to a typical existent construction."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

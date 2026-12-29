@@ -59,7 +59,10 @@
       ],
       "place": "Perú",
       "period": "2004–2011",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Un impuesto al carbono habría empujado a 315 000 personas a la pobreza en Perú durante 2004.",
@@ -78,9 +81,36 @@
       ],
       "place": "Perú",
       "period": "2004",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo supone que las familias no cambian su consumo ni su trabajo ante el impuesto. Tampoco mide efectos en empresas, salud o la economía general.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones ligadas al consumo de hogares del Perú y simularon un impuesto con ayudas en efectivo para 2004, 2007 y 2011.",
+    "quote": "First, we estimate changes in carbon footprints and their drivers over time; second, we simulate the effects of a carbon tax in combination with cash transfers on poverty and inequality for the years 2004, 2007 and 2011 in Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar en el Perú un impuesto al carbono con ayudas en efectivo dirigidas a los hogares de menores ingresos.",
+      "quote": "So, targeted transfers should be used in conjunction with a carbon tax that affects the broader population."
+    },
+    {
+      "text": "Ajustar con el tiempo las ayudas en efectivo y los niveles del impuesto al carbono en el Perú.",
+      "quote": "The paper concludes that, to maximize poverty and inequality reduction, the design of cash transfer programs and tax levels need to be adapted over time."
+    },
+    {
+      "text": "Ajustar las ayudas en efectivo en el Perú para que no pierdan valor por la subida de precios.",
+      "quote": "Finally, transfers should not decrease in real terms (even if the tax level does, i.e. is not adjusted for inflation)."
+    },
+    {
+      "text": "Investigar cómo reducir más la pobreza y las emisiones con impuestos al carbono y ayudas en efectivo a lo largo del tiempo.",
+      "quote": "In conclusion, our paper is a first attempt to estimate the differences over years in the distributional patterns of carbon taxes and cash transfers; given our results and the policy relevance and of the topic, more research is needed to understand how to maximize the poverty and emission reduction potential of environmental fiscal reforms over time."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

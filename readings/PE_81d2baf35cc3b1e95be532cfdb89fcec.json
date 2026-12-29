@@ -50,7 +50,8 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con El Niño, algunas algas diminutas se repliegan hacia la costa peruana y otras de aguas calientes se acercan.",
@@ -73,9 +74,17 @@
       ],
       "place": "costa peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no permite afirmar cómo estos cambios afectaron la pesca, la economía o la salud. Tampoco establece cuánto duraron ni qué los causó además de su asociación con El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los volúmenes y la distribución del plancton frente a la costa peruana en épocas normales y durante El Niño.",
+    "quote": "La biomasa planctónica en la costa peruana normalmente es alta, presentando volúmenes promedios mayores de 3 mi m -3, pero cuando se producen alteraciones como el fenómeno EN encontramos los volúmenes promedio bajos, menores que 1 mi m -3 ."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

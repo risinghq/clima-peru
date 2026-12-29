@@ -46,7 +46,8 @@
       ],
       "place": "costa peruana",
       "period": "2008–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante los años de El Niño, los vientos frente a la costa peruana ejercieron una fuerza inusualmente alta.",
@@ -66,9 +67,17 @@
       ],
       "place": "costa peruana",
       "period": "2008–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados se basan en once años de datos satelitales. Ese periodo no permite asegurar que las variaciones observadas se mantengan a largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos satelitales de la fuerza del viento a lo largo de la costa peruana durante 11 años, de 2008 a 2018.",
+    "quote": "ASCAT wind stress data for the period of 11 years (2008-2018) is analyzed to assess the spatio-temporal variations of the wind stress field, coastal upwelling and Ekman pumping along the Peruvian coast."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

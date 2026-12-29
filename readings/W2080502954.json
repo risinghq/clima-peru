@@ -61,9 +61,22 @@
       ],
       "place": "casquete de hielo Quelccaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no indica durante cuántos años se registraron las temperaturas en Quelccaya. Tampoco permite afirmar que las mismas condiciones se hayan medido en otros glaciares peruanos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Registraron temperaturas diarias a 5 680 m de altura en la cumbre del casquete de hielo de Quelccaya.",
+    "quote": "Meteorological observations at 5680 m on the summit of the Quelccaya Ice Cap, the largest ice mass in the Tropics, indicate that daily maximum temperatures often exceed 0°C from October–May, and rise well above freezing for much of the year around the ice cap margin at 5200 m."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar la vigilancia de las condiciones del clima en las zonas altas de las montañas tropicales.",
+      "quote": "More extensive monitoring of climatic conditions at high elevations in the mountains of the Tropics is urgently needed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

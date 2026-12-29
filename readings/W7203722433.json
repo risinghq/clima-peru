@@ -76,9 +76,19 @@
       ],
       "place": "región Niño 1+2",
       "period": "1997–2025",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El texto no demuestra que el modelo funcione mejor que los modelos operativos en todos los casos: solo dice que puede complementar su información. Tampoco permite afirmar cuánto se reducirán las inundaciones, los daños o los problemas de agua.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrenaron un modelo con temperaturas mensuales del mar de 1854 a 1996 y lo evaluaron con datos de 1997 a 2025.",
+    "quote": "The model is trained using monthly ERSSTv5 sea surface temperature (SST) fields spanning 1854–1996 (with validation over 1997–2013 and testing over 2014–2025) and is assessed using field‐based verification (pattern correlation and spatial error metrics), regional indices, and probabilistic diagnostics from a Monte Carlo (MC) Dropout ConvLSTM ensemble."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

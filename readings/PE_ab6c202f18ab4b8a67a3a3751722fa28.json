@@ -74,9 +74,17 @@
       ],
       "place": "cuenca del río Santa",
       "period": "1970–1999",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El resultado corresponde a la cuenca del río Santa y no permite afirmar que la misma pérdida ocurrió en todos los Andes. El texto tampoco informa cuánto del caudal provino del deshielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la superficie glaciar simulada con imágenes satelitales de 1987 y 1998 y los caudales observados en 16 puntos de la cuenca del río Santa.",
+    "quote": "In pursuit objective (i), a split sample calibration-validation of the model was conducted by comparing the simulated glacier area to Landsat images taken in 1987 and 1998 and observed and simulated river flow at 16 control points in the Rio Santa watershed."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

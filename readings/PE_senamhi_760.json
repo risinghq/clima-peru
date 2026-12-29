@@ -53,7 +53,8 @@
       ],
       "place": "estación de Yauli, Junín",
       "period": "1995–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes del Perú, las nevadas generalizadas tienen dos picos: en verano y entre julio y agosto, cuando ocurren los episodios más intensos.",
@@ -73,7 +74,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1995–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, las nevadas generalizadas de abril a septiembre fueron más intensas y llegaron a menor altura.",
@@ -94,7 +96,8 @@
       ],
       "place": "Andes del centro y sur del Perú",
       "period": "1995–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes peruanos, el 2012 concentró el mayor número de nevadas generalizadas del periodo, con once eventos en todo el año.",
@@ -116,9 +119,26 @@
       ],
       "place": "Andes peruanos",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis contó días con nevada en 35 estaciones, pero no midió directamente el espesor en cada lugar. Por eso no permite estimar la cantidad total de nieve caída en todo el país.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Contaron los días con nevadas registrados en 35 estaciones de los Andes centrales y del sur entre 1995 y 2018.",
+    "quote": "Se utilizaron datos de 35 estaciones meteorológicas convencionales de la red hidrometeorológica del Servicio Nacional de Meteorología e Hidrología del Perú - SENAMHI ubicadas a lo largo de la cordillera central y sur, desde los 3400 m s.n.m en adelante, en el período 1995-2018 (Figura 4.1)."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar un sistema de medición de nevadas con observadores y proyectos en los Andes peruanos.",
+      "quote": "Se recomienda implementar un sistema de medición de nevadas con los observadores del SENAMHI y también con los proyectos en los Andes peruanos, como TAMBOS, para tener mejores análisis en este tipo de investigaciones."
+    },
+    {
+      "text": "Complementar investigaciones similares sobre nevadas con imágenes de satélite.",
+      "quote": "Complementar estudios similares con imágenes de satélite MODIS o GOES-16."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

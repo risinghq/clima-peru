@@ -69,7 +69,8 @@
       ],
       "place": "costa del norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte del Perú, cambios en la circulación del aire podrían alterar el clima habitual cuando llega El Niño.",
@@ -88,9 +89,17 @@
       ],
       "place": "norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no determina con certeza qué causa la alteración durante El Niño, pues la presenta como una posibilidad. Tampoco cuantifica cuánto cambian las lluvias o las temperaturas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de una nueva red de estaciones del norte del Perú con explicaciones basadas en observaciones, datos a distancia y resultados de modelos climáticos regionales.",
+    "quote": "Conceptual models based on observations, remote sensing data, and output of regional climate models are compared with data from a new station network."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -55,9 +55,26 @@
       ],
       "place": "cuenca del río Santa",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa cuánto cambiaron las lluvias ni informa resultados concretos sobre sus tendencias. Tampoco permite atribuir las rachas de lluvia o sequía al calentamiento global.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la frecuencia y los extremos de lluvia con datos de lluvia y temperatura de la cuenca del río Santa entre 1983 y 2019.",
+    "quote": "In addition, we infer associated potential trends in rainfall frequency and extremes, cloud cover and convective intensity for the Rio Santa Basin from CHIRPS rainfall estimates and GRIDSAT brightness temperatures down to a resolution of 4-7km for 1983-2019."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar con datos de distintas fuentes si la lluvia ha disminuido en los Andes centrales.",
+      "quote": "Consequently, it is of great importance to (i) evaluate the validity of this drying by trend analyses from different sources and (ii) understand the implications of a potential large-scale trend from a local perspective that takes into account the heterogeneity of rainfall distributions in complex terrain."
+    },
+    {
+      "text": "Investigar cómo afectaría una posible tendencia de cambio de lluvia a gran escala en lugares de relieve complejo.",
+      "quote": "Consequently, it is of great importance to (i) evaluate the validity of this drying by trend analyses from different sources and (ii) understand the implications of a potential large-scale trend from a local perspective that takes into account the heterogeneity of rainfall distributions in complex terrain."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

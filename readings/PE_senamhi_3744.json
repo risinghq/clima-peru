@@ -51,7 +51,8 @@
       ],
       "place": "Santa Anita y Ñaña, Lima Este",
       "period": "2018–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante la ola de calor de enero de 2019, San Juan de Lurigancho tuvo la mayor diferencia de calor urbano por la noche.",
@@ -75,7 +76,8 @@
       ],
       "place": "San Juan de Lurigancho",
       "period": "enero de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Lima, la diferencia de calor entre zonas urbanas y Ancón tendió a ser mayor cuando el aire estaba más seco.",
@@ -95,9 +97,34 @@
       ],
       "place": "Lima norte y Ancón",
       "period": "2018–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones solo cubrieron ocho estaciones y no representan por igual todos los distritos de Lima. Las olas de calor se analizaron con pocos años de datos, así que no permiten generalizar su frecuencia ni probar causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas del aire de seis estaciones urbanas y dos rurales de Lima Metropolitana entre 2018 y 2020.",
+    "quote": "En el presente estudio se determinó las Islas de Calor Urbano (ICU) en Lima Metropolitana en el periodo 2018-2020 utilizando 6 estaciones meteorológicas en el espacio urbano (Jesús María, La Molina, San Juan de Lurigancho, Santa Anita, San Martin de Porres y Ate ) y 2 estaciones en el espacio rural (Ñaña y Ancón)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar un sistema de vigilancia del calor urbano en Lima Metropolitana y mejorar la red de estaciones meteorológicas.",
+      "quote": "Es un hecho la existencia de ICU en Lima Metropolitana, por ende, es de necesidad implementar un sistema de vigilancia de ICU, optimizando la red de observación meteorológica automática, además de modelos urbanos parametrizados de ICU sumado a variables demográficas, espaciales y ambientales, que sirva como una herramienta de gestión y sostenibilidad urbana."
+    },
+    {
+      "text": "Aumentar la cantidad de estaciones meteorológicas automáticas en Lima Metropolitana.",
+      "quote": "Se recomienda incrementar la cobertura de estaciones meteorológicas automáticas en Lima Metropolitana para continuar con el desarrollo de estudios en el campo de la climatología urbana, considerando que solo los registros amplios y continuos de datos permitirán profundizar las investigaciones sobre potenciales impactos de la variabilidad climática y las ICU."
+    },
+    {
+      "text": "Investigar cómo se comporta el calor urbano en Lima Metropolitana durante las olas de calor y ante temperaturas extremas.",
+      "quote": "La relación de las ICU y las temperaturas máximas del aire pueden tener una relación no lineal, siendo necesario profundizar los estudios sobre la dinámica de la meteorología urbana a fin de conocer el comportamiento de las ICU respecto a valores extremos de la temperatura del aire y olas de calor."
+    },
+    {
+      "text": "Evaluar cómo podría cambiar el calor urbano en Lima Metropolitana y cómo afecta la contaminación del aire.",
+      "quote": "Finalmente, se recomienda continuar el desarrollo de estudios complementarios como la evaluación de proyecciones de ICU con los escenarios climáticos en la ciudad de Lima Metropolitana, dado que el calentamiento urbano es uno de los aspectos más resaltantes en la lista de riesgos debido al cambio climático; asimismo, evaluar los efectos de las ICU en los niveles de contaminación atmosférica, dado sus impactos en la salud de la población."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

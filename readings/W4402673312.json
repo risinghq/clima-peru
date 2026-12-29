@@ -72,7 +72,8 @@
       ],
       "place": "Perú",
       "period": "2012–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El conocimiento indígena aparece poco en las políticas peruanas de clima y alimentación, y sus visiones del mundo casi no se consideran.",
@@ -92,7 +93,8 @@
       ],
       "place": "Perú",
       "period": "2012–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "De 18 políticas peruanas de clima y alimentación, 12 no informan si participaron pueblos indígenas y solo una dice haber buscado su consentimiento.",
@@ -112,9 +114,26 @@
       ],
       "place": "Perú",
       "period": "2012–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis mide la inclusión nominal en los textos de las políticas, no su aplicación real. Los autores señalan que no permite saber si esa inclusión se traduce en acciones ni qué efecto tiene la Plataforma de Pueblos Indígenas frente al Cambio Climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el texto y el lenguaje de 21 políticas peruanas sobre alimentación y cambio climático publicadas entre 2012 y 2023.",
+    "quote": "We do so by developing and presenting an intercultural justice framework, through a textual and discursive analysis of 21 Peruvian policies related to food security and climate change."
+  },
+  "recommendations": [
+    {
+      "text": "Dar prioridad a las visiones, conocimientos y prioridades de los pueblos indígenas en las soluciones al cambio climático.",
+      "quote": "Thus, solutions to climate change should privilege Indigenous worldviews, knowledge, and priorities considering as equally valid as other types of knowledge and ways of living [26, 100]."
+    },
+    {
+      "text": "Investigar cómo se lleva a la práctica la inclusión de los pueblos indígenas expresada en las políticas peruanas.",
+      "quote": "Further research could be undertaken to ana-lyse, for example, how nominal inclusions translate into policy implementation."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

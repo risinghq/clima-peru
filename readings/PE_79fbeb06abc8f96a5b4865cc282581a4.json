@@ -48,7 +48,10 @@
       ],
       "place": "caserío Las Juntas, Íllimo",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Las Juntas, una sola fumigación no bastó y las familias recurrieron a la humareda para ahuyentar zancudos.",
@@ -69,7 +72,10 @@
       ],
       "place": "caserío Las Juntas, Íllimo",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Las Juntas, las familias cocinaron en ollas comunes para alimentar a quienes lo perdieron todo por las inundaciones.",
@@ -90,7 +96,10 @@
       ],
       "place": "caserío Las Juntas, Íllimo",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Las Juntas, la ayuda llegó por separado y no alcanzó a toda la población afectada.",
@@ -111,9 +120,19 @@
       ],
       "place": "caserío Las Juntas, Íllimo",
       "period": "2016",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio recoge las experiencias de ocho madres de un solo caserío. No permite medir cuántas personas enfermaron ni demostrar que las medidas evitaron enfermedades.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a 8 madres de Las Juntas, Íllimo, sobre sus experiencias de prevención ante la tormenta de 1998.",
+    "quote": "La muestra fue no probabilística, estuvo conformada por 8 madres de 35 – 65 años de edad, porque ellas vivieron la presencia de la tormenta El Niño en el año 1998, las cuales fueron determinadas por la técnica de saturación y redundancia."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

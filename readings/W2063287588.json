@@ -46,9 +46,22 @@
       ],
       "place": "La Joya",
       "period": "julio de 1964",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los cálculos se basan en mediciones cercanas al mediodía durante una semana con cielo despejado. Para separar los efectos de las partículas, los autores tuvieron que hacer supuestos y señalan que sería deseable una base más segura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon cómo las partículas desvían y absorben la luz usando mediciones con cielo despejado en La Joya, Kew y O’Neill.",
+    "quote": "Measurements of diffuse radiation from the sky, in addition to global radiation, are used to specify scattering versus absorption components of aerosol attenuation for clear-sky conditions with known liquid water content and Rayleigh scattering."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo varía el efecto de las nubes sobre la luz solar según su cobertura, altura y grosor.",
+      "quote": "For climatonomical calcula-tions, it would be desirable to know the sta-tistical relationship between attenuation para-meters and degree of cloudiness at all tropo-spheric levels, including overcasts of different thicknesses."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

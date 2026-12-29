@@ -65,7 +65,8 @@
       ],
       "place": "región Huánuco",
       "period": "2016–2045, centrado en 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2030, la lluvia en la selva de Huánuco podría subir menos de 9 %, dentro de su variación habitual.",
@@ -91,7 +92,8 @@
       ],
       "place": "región Huánuco",
       "period": "2016–2045, centrado en 2030",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "Entre 1965 y 2012, las noches se calentaron en Huánuco y Tingo María, con el mayor aumento en la ciudad de Huánuco.",
@@ -116,7 +118,8 @@
       ],
       "place": "Huánuco y Tingo María",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tingo María, las lluvias fueron más frecuentes y breves, con menor intensidad diaria y más periodos de días secos consecutivos.",
@@ -137,9 +140,26 @@
       ],
       "place": "Tingo María",
       "period": "1965–2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones son una primera aproximación: no aplicaron técnicas de reducción de escala y los modelos representan de forma limitada el relieve regional. El propio estudio advierte que la lluvia es más incierta que la temperatura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon proyecciones del clima de Huánuco para 2016-2045, con emisiones altas, con el clima de 1971-2000.",
+    "quote": "El horizonte de evaluación corresponde al time-slice 2016-2045 centrado en el año 2030, bajo el contexto del nuevo escenario pesimista de altas emisiones RCP8.5, habiéndose considerado como período de línea de base climática 1971-2000."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar métodos para obtener proyecciones del clima más detalladas a nivel local en Huánuco.",
+      "quote": "En este estudio si bien se presenta la información de escenarios a escala espacial de ~50 Km, la recomendación útil es la combinación de técnicas de reducción de escala de tipo dinámica y estadística para llegar a resoluciones espaciales aún mayores que permitan identificar la señal de cambio climático a nivel local, debiéndose implementar en el plazo más próximo."
+    },
+    {
+      "text": "Investigar con más detalle los efectos de El Niño y La Niña en la selva y la sierra de Huánuco.",
+      "quote": "El general El ENOS muestra impactos diferentes en la selva y sierra de la Región Huánuco, por lo que amerita estudios más detalladas y a escala local."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

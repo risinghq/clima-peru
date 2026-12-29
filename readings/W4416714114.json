@@ -88,7 +88,8 @@
       ],
       "place": "distintas regiones productoras de palta del Perú",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La producción de palta tendría mayores riesgos para la biodiversidad en la Amazonía y las zonas altas andinas que en la costa desértica.",
@@ -108,9 +109,22 @@
       ],
       "place": "Amazonía, tierras altas andinas y desierto costero del Perú",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los resultados de agua y biodiversidad dependen mucho del lugar y no permiten aplicar una sola cifra a todo el país. El análisis describe impactos ambientales, pero no demuestra por sí solo que un sistema cause cambios climáticos o pérdidas de biodiversidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recogieron datos de 80 productores pequeños y medianos de palta en el Perú durante 2023 y calcularon los impactos ambientales de su producción.",
+    "quote": "Primary data were collected from 80 small and medium-sized producers (i.e., 355 ha) for the year 2023 to build the life cycle inventory, which was supported by the ecoinvent database."
+  },
+  "recommendations": [
+    {
+      "text": "Optimizar el uso de fertilizantes, adoptar riego eficiente y mejorar su medición en los sistemas de producción de palta del Perú.",
+      "quote": "Optimizing fertilizer use and adopting efficient irrigation methods, while improving irrigation measurements, were identified as key strategies to reduce environmental burdens across all systems."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

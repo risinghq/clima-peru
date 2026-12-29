@@ -75,7 +75,8 @@
       ],
       "place": "glaciar Palcaraju, sobre la laguna Palcacocha",
       "period": "2017–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En partes del glaciar Palcaraju, el hielo se movió más rápido en la época seca y más lento en la de lluvias.",
@@ -95,7 +96,8 @@
       ],
       "place": "glaciar Palcaraju",
       "period": "2017–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Una zona del glaciar Palcaraju señalada como posible origen de una avalancha perdió hielo y extensión entre 2013 y 2020.",
@@ -115,9 +117,22 @@
       ],
       "place": "glaciar Palcaraju, sobre la laguna Palcacocha",
       "period": "2013–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La ausencia de señales de una avalancha inminente solo corresponde al periodo observado y no descarta cambios posteriores. El análisis del movimiento pudo no detectar inestabilidades menores de 60 metros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el movimiento de la superficie del glaciar Palcaraju con imágenes de satélite durante 3,2 años, de 2017 a 2020.",
+    "quote": "We used synthetic aperture radar offset tracking to reconstruct a unique record of ice surface velocities for a 3.2 year period (15 January 2017–6 April 2020), for the Palcaraju glacier located above Laguna Palcacocha, Cordillera Blanca, Peru."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener la observación continua del glaciar Palcaraju para detectar cambios y señales de una avalancha de hielo inminente.",
+      "quote": "However, continuous observations, for which our study provides an important baseline, would be necessary to assess whether the behavior of the glacier changes over time, and to detect indications for an imminent ice avalanche."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

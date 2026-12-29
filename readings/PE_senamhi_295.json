@@ -42,9 +42,19 @@
       ],
       "place": "estación El Tigre",
       "period": "abril de 2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio representa un solo evento, ocurrido en abril de 2017, y un tramo de unos 30 kilómetros del río Tumbes. Sus resultados no permiten afirmar cómo serían las inundaciones en otros tramos, cuencas o lluvias futuras.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": null,
+  "recommendations": [
+    {
+      "text": "Seleccionar estaciones de lluvia o caudal con al menos 30 años de registros para estimar sus valores máximos.",
+      "quote": "Se recomienda seleccionar estaciones (precipitación y/o caudal) con un registro de información de al menos 30 años, con el fin de tener mayor confianza al estimar la precipitación y/o caudal máximos usando el modelo probabilístico que mejor se ajuste a los datos observados."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

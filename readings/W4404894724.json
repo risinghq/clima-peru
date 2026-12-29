@@ -55,7 +55,8 @@
       ],
       "place": "Puerto Maldonado",
       "period": "1970–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Puerto Maldonado no se detectó un cambio sostenido en las lluvias mensuales, estacionales ni anuales entre 1970 y 2023.",
@@ -75,7 +76,8 @@
       ],
       "place": "Puerto Maldonado",
       "period": "1970–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tambopata, donde aumentó la deforestación, también tendieron a subir las temperaturas, pero no apareció una relación clara con la lluvia.",
@@ -96,9 +98,22 @@
       ],
       "place": "Tambopata, Madre de Dios",
       "period": "1985–2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra asociaciones, pero no permite afirmar que la deforestación haya causado el aumento de temperatura. Los resultados corresponden principalmente a la estación de Puerto Maldonado y no necesariamente representan toda la Amazonía peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de lluvia y temperatura de una estación de Puerto Maldonado entre 1970 y 2023, y los compararon con la pérdida de bosque.",
+    "quote": "Rainfall and temperature data for the Puerto Maldonado station from 1970 to 2023 was used."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar políticas para conservar el ambiente y frenar el avance de la agricultura, la minería y la industria forestal en Madre de Dios.",
+      "quote": "Therefore, the local society and public authorities need to have and implement public policies (Silva et al., 2023) aimed at environmental conservation of Madre de Dios and to try to stop the advances in agriculture, mining and forestry industry."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

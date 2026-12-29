@@ -40,9 +40,24 @@
       ],
       "place": "Lima",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio compara escenarios para una tonelada de residuos, pero no informa cuánto se reducirían las emisiones en toda Lima. Tampoco demuestra los resultados de una implementación real a gran escala.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la huella de carbono de una tonelada de residuos verdes municipales en Lima bajo cuatro formas de manejo.",
+    "quote": "Métodos Este estudio analizó la huella de carbono del manejo de una tonelada de residuos verdes municipales (RVM) en Lima Perú bajo 4 escenarios diferentes: 1) Disposición final en relleno sanitario autorizado, 2) Disposición final en un vertedero, 3) compostaje y 4) producción de biocarbón, utilizando un reactor Kon-Tiki de bajo costo y tecnología."
+  },
+  "recommendations": [
+    {
+      "text": "Flexibilizar los requisitos de tecnología para vender créditos por la eliminación de carbono mediante biocarbón.",
+      "quote": "Conclusión Argumentamos que los estándares utilizados por las plataformas nacientes para comercializar los créditos de eliminación de carbono generados por el biocarbón deberían ablandar el requisito de tecnología para favorecer el compromiso y la participación de los participantes del mercado a pequeña escala en los países de bajos ingresos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

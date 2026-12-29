@@ -71,7 +71,8 @@
       ],
       "place": "tierras bajas de la Amazonía peruana",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cuencas andinas del Perú podrían aumentar las lluvias y el agua disponible, y las inundaciones podrían ser más graves.",
@@ -90,9 +91,17 @@
       ],
       "place": "cuencas andinas del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones representan distintos futuros posibles y no predicen exactamente qué ocurrirá. El estudio no permite atribuir cambios a un departamento específico ni estimar daños concretos para cada población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las condiciones futuras del agua en el Perú con proyecciones de diez modelos del clima bajo dos escenarios y datos de 72 estaciones de caudal.",
+    "quote": "For that, we bias-adjusted and statistically downscaled CMIP6 climate projections of 10 climate models under two Shared Socioeconomic Pathways (SSP1-2.6 and SSP5-8.5) to obtain a range of possible future regional climatic conditions."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

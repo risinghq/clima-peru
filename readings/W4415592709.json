@@ -63,7 +63,10 @@
       ],
       "place": "provincia de Chanchamayo",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Chanchamayo, los cultivos con árboles guardan 2,4 veces más carbono en la vegetación sobre el suelo que las chacras.",
@@ -86,9 +89,28 @@
       ],
       "place": "microcuenca del río Toro",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio midió reservas de carbono, no el intercambio de gases ni cuánto tiempo tardaría en recuperarse el bosque. Tampoco permite saber si las familias adoptarían estas prácticas o cuánto costarían.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron el carbono del suelo y de la vegetación viva y muerta en 61 parcelas de cuatro usos de tierra en Chanchamayo.",
+    "quote": "Using destructive and non-destructive sampling, 61 plots (0.1 ha each) were assessed, measuring live and dead aboveground biomass, fine roots, and soil organic carbon down to 1 meter."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar el cuidado del suelo y la recuperación de la vegetación en los ecosistemas de montaña para reducir la pérdida de carbono.",
+      "quote": "These findings underscore the need to integrate soil management and the restoration of vegetation structure as complementary strategies for climate change mitigation in mountain ecosystems."
+    },
+    {
+      "text": "Seguir a largo plazo el carbono del suelo y de la vegetación en bosques en recuperación y cultivos con árboles.",
+      "quote": "While this study highlights important variations across the gradients of land-use intensification, fu-ture research could also emphasize long-term monitoring of aboveground and soil carbon to track recovery in regenerating forests and agrofor-estry systems."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

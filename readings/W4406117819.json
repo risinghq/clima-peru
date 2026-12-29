@@ -64,7 +64,8 @@
       ],
       "place": "departamento de Lima",
       "period": "2003–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Lima, la probabilidad de huaicos predomina cerca de ríos y zonas urbanas, sobre todo en los valles.",
@@ -89,9 +90,34 @@
       ],
       "place": "departamento de Lima",
       "period": "2003–2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El mapa usa puntos de ocurrencia y no registra toda el área afectada por cada huaico. Los autores advierten que algunos datos son poco detallados y que nuevos datos podrían cambiar el resultado.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos la probabilidad de huaicos en Lima usando 1 650 registros de 2003 a 2021 y datos del terreno y las lluvias.",
+    "quote": "In addition to the study area location, the map in Figure 1 shows 1650 huaico locations, as inventoried by Peru’s Geological, Mining, and Metallurgical Institute (INGEMMET) [50], during the period from 2003 to 2021."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar las zonas de Lima donde pueden ocurrir huaicos para evitar ocuparlas o desocuparlas.",
+      "quote": "Furthermore, these areas could be evaluated to avoid occupying or even vacate them."
+    },
+    {
+      "text": "Educar continuamente a los habitantes de Lima sobre los riesgos de huaicos e instalar sistemas que detengan los flujos.",
+      "quote": "Regarding public policies, residents should be continuously educated about the risks of huaicos, and structural measures, such as systems to dam the flow, can be implemented to minimize the impacts of huaicos."
+    },
+    {
+      "text": "Comparar en futuros cálculos para Lima las lluvias previstas con los datos históricos de lluvia.",
+      "quote": "However, future work could incorporate projected precipitation data as an input variable for comparison with those based on historical data."
+    },
+    {
+      "text": "Investigar si los datos anuales de lluvia permiten calcular mejor la probabilidad de huaicos que los promedios mensuales.",
+      "quote": "The question remains as to whether the annual precipita-tion data can fit the models better than a month’s average data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

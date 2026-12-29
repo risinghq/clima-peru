@@ -67,9 +67,22 @@
       ],
       "place": "cordillera Blanca",
       "period": "siglos XVII–XIX",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las fechas de la cordillera Blanca proceden de estudios anteriores. La comparación no permite establecer por sí sola qué cambios del clima causaron el retroceso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron líquenes sobre rocas en Charquini, Bolivia, para fechar antiguas huellas de glaciares y compararon las fechas con las de la cordillera Blanca, en el Perú.",
+    "quote": "Results obtained in the Charquini area are first compared with other dating performed in the Peruvian Cordillera Blanca and then with the fluctuations of documented glaciers in the Northern Hemisphere."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar con otras señales del clima si las lluvias disminuyeron en Bolivia durante el siglo XIX.",
+      "quote": "Further studies using other climate prox-ies are needed to confirm this low precipitation trend in Bolivia during the 19th century, but the ice core re-trieved by Thompson et al. [53] on the Quelccaya ice cap (southern Peru) brought some support to this find-ing."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

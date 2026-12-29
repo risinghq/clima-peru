@@ -43,7 +43,8 @@
       ],
       "place": "valle de San Lorenzo",
       "period": "2016–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los 16 sectores de San Lorenzo, la salinidad sigue dañando los terrenos porque el agua se estanca en drenes sin funcionar.",
@@ -66,7 +67,8 @@
       ],
       "place": "Sector Hidráulico de San Lorenzo",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En San Lorenzo, solo se había recuperado menos de un tercio de los canales y seguía pendiente la mayor parte del sistema de riego.",
@@ -90,9 +92,19 @@
       ],
       "place": "Sector Hidráulico de San Lorenzo",
       "period": "2022",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio es un caso cualitativo basado principalmente en entrevistas, por lo que sus resultados no representan a toda Piura. No mide con precisión cuánto cayó la productividad ni permite atribuir cada daño exclusivamente al Fenómeno El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a agricultores y representantes locales en San Lorenzo, Piura, y analizaron sus respuestas junto con la teoría y los antecedentes.",
+    "quote": "La metodología empleada para describir e interpretar las consecuencias del fenómeno El Niño considera un tipo de estudio de caso, en vista que se explica de una manera descriptiva la situación social, económica y productiva que afecta a los agricultores del Sector Hidráulico de San Lorenzo, donde se procedió a realizar la entrevista personal, para posteriormente realizar el procesamiento mediante el método hermenéutico, que nos permite luego verificar mediante la triangulación entre el marco teórico y los antecedentes, para ello se consideraron las categorías identificadas."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

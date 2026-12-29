@@ -59,7 +59,8 @@
       ],
       "place": "nevado de Quelccaya",
       "period": "hacia 2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El glaciar Artesonraju probablemente sobreviviría después de 2100, pero con una extensión mucho menor.",
@@ -78,9 +79,17 @@
       ],
       "place": "glaciar Artesonraju",
       "period": "después de 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de escenarios de emisiones y de la relación observada entre la altura de congelación y la acumulación de nieve. El texto proporcionado no precisa cuánto se reduciría cada glaciar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos históricos de la altura de congelación con simulaciones de 35 modelos en cuatro glaciares de los Andes tropicales.",
+    "quote": "The changes in FLH at each site are estimated based on ERA5 reanalysis data and then compared with historical simulations from 35 different CMIP6 models."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

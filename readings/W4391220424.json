@@ -42,7 +42,8 @@
       ],
       "place": "Tacna",
       "period": "1970–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las lluvias de verano que se forman al este de los Andes rara vez benefician a las llanuras costeras de Tacna.",
@@ -63,9 +64,22 @@
       ],
       "place": "Tacna",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones del viento en la costa y en las capas altas del aire son limitadas. Las estimaciones de lluvia presentan un sesgo hacia valores más altos al comienzo del invierno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias de invierno en Tacna con las temperaturas del océano Pacífico y otros datos del tiempo entre 1970 y 2022.",
+    "quote": "Point-to-field correlations between May–September rainfall in Tacna and 700 hPa zonal wind, SST, net OLR, and 500 hPa meridional winds are illustrated in Figure 4a–d for the period of 1970–2022."
+  },
+  "recommendations": [
+    {
+      "text": "Gestionar con cuidado el ambiente en Tacna para sostener a la población y la producción agrícola.",
+      "quote": "Thus, water resources in Tacna are strained beyond the carrying capacity, and careful environmental management is needed to sustain the local population and agricultural production."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

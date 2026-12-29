@@ -102,7 +102,8 @@
       ],
       "place": "Cusco",
       "period": "agosto de 2014–febrero de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Cusco, la capa donde la nieve se convierte en lluvia estuvo por encima del extremo inferior de glaciares cercanos cerca de una quinta parte del tiempo.",
@@ -125,9 +126,17 @@
       ],
       "place": "glaciares cercanos a Cusco",
       "period": "agosto de 2014–febrero de 2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite saber si estos patrones cambiaron a largo plazo ni cuánto afectaron el balance de los glaciares. Tampoco demuestra que la lluvia sobre los glaciares se deba al cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la lluvia con radares en Cusco entre agosto de 2014 y febrero de 2015 y en La Paz entre octubre de 2015 y febrero de 2017.",
+    "quote": "Vertically pointing 24.1-GHz Micro Rain Radars in Cusco, Peru (3350 m MSL, August 2014–February 2015), and La Paz, Bolivia (3440 m MSL, October 2015–February 2017), provided continuous 1-min profiles of reflectivity and Doppler velocity."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

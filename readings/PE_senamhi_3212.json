@@ -64,7 +64,8 @@
       ],
       "place": "cuenca del río Urubamba",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En invierno, las lluvias altoandinas de la cuenca del Urubamba podrían caer entre 15 % y 40 %, aunque Ccatcca sería una excepción.",
@@ -88,9 +89,22 @@
       ],
       "place": "parte altoandina de la cuenca del Urubamba",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones usan un solo escenario de emisiones y deben entenderse como una aproximación, no como un pronóstico exacto. La lluvia es mucho más incierta que la temperatura y puede cambiar según el lugar y la estación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con cinco modelos las lluvias y temperaturas en la cuenca del Urubamba hacia 2030 y las compararon con 1971-2000.",
+    "quote": "Se estimaron las proyecciones y cambios de la precipitación y temperatura para la media centrada en el 2030 (a partir del periodo 201.6-204/.l relativo al período de referencia L97L-2OO0, en aquellas estaciones representativas de la cuenca con series históricas extensas (1965-2010)."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar más estaciones meteorológicas para cubrir la mayor parte de la cuenca del Urubamba.",
+      "quote": "En ese senüdo, es importante fomentar la implementación de un mayor número de estaciones que permitan, en el mediano plazo, contar con series climáticas suficientes paracubrir la mayor parte de la cuenca."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

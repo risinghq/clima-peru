@@ -41,7 +41,8 @@
       ],
       "place": "norte del Perú",
       "period": "2081-2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia fines de siglo, el movimiento del agua asociado al afloramiento podría aumentar cerca de 17° S, en invierno y primavera.",
@@ -65,9 +66,30 @@
       ],
       "place": "alrededor de 17° S",
       "period": "2081-2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones se hicieron solo para el escenario más pesimista de emisiones. No incluyen las corrientes geostróficas ni otros cambios del océano, por lo que no permiten calcular por sí solas el afloramiento total ni sus efectos sobre la productividad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon proyecciones detalladas del viento frente a Perú con observaciones y datos de 12 modelos para 1995-2014 y tres periodos futuros hasta 2100.",
+    "quote": "El modelo con mejor desempeño se aplicó para realizar la reducción de escala de 12 modelos del CMIP6 en cuatro periodos: histórico (1995-2014), futuro cercano (2021-2040), futuro intermedio (2046-2065) y futuro lejano (2081-2100)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo otras corrientes marinas contribuyen al ascenso de aguas profundas frente a Perú.",
+      "quote": "En ese sentido, es necesario complementar este estudio con uno en donde se analice también la contribución del flujo geostrófico sobre el afloramiento."
+    },
+    {
+      "text": "Proyectar los vientos frente a Perú con escenarios intermedios y de reducción de emisiones para comparar sus efectos.",
+      "quote": "Sería relevante realizar el downscaling del viento para escenarios intermedios (como SSP2-4.5) o de mitigación (como SSP1-2.6), con el fin de comparar trayectorias alternativas del cambio climático y sus efectos sobre los vientos en el sistema de afloramiento peruano."
+    },
+    {
+      "text": "Simular el mar con los vientos originales y los de mayor detalle para medir qué aporta ese mayor detalle.",
+      "quote": "Finalmente, se recomienda realizar simulaciones oceánicas adicionales que consideren las diferencias entre los vientos originales de los GCM y los vientos regionalizados, a fin de cuantificar el valor agregado del downscaling estadístico en términos oceanográficos."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

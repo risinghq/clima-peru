@@ -51,9 +51,26 @@
       ],
       "place": "quebrada Payhua",
       "period": "2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las medidas de infraestructura natural son propuestas, no una prueba de que ya hayan reducido los huaicos o la erosión. Los promedios de lluvia describen la zona, pero no permiten anticipar cuándo ocurrirá un evento extremo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron información recogida en las quebradas Pedregal, Cusipata y Payhua y calcularon la pérdida de suelo por acción del agua.",
+    "quote": "Contiene información de la fase de generación y análisis de información relacionada a la caracterización de medio físico y biológico de las quebradas a partir del análisis de información in-situ."
+  },
+  "recommendations": [
+    {
+      "text": "Recuperar las terrazas de la parte alta de la quebrada Payhua para retener el suelo y las rocas sueltas.",
+      "quote": "En la parte alta de la quebrada de Payhua, existen 222 en las dos márgenes derecha e izquierda, una superficie aproximada de 36 has que deben ser rehabilitadas para retener el suelo y material de rocas suelto en las laderas empinadas, evitando así que cuando llueva se arrastre el material suelo a la quebrada."
+    },
+    {
+      "text": "Estabilizar las laderas de la quebrada Pedregal y después plantar molle, huarango y parquinsonia.",
+      "quote": "Los taludes de la estrecha quebrada de pedregal, deben ser estabilizados geotécnicamente y luego instalar medidas de infraestructura natural como reforestación con molle, huarango, parquinsonia principalmente."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

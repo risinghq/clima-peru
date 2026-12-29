@@ -56,7 +56,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1962–2020",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     },
     {
       "message": "En los distritos peruanos con glaciares, creció la población mientras cayó drásticamente la reserva de hielo estimada por persona.",
@@ -78,9 +79,26 @@
       ],
       "place": "distritos con presencia de glaciares",
       "period": "1962–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El cálculo del volumen glaciar se hizo con un modelo y no mide directamente el agua disponible en cada cuenca. La relación entre población y reserva por habitante no demuestra por sí sola que una cause la otra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon fotografías aéreas, imágenes y censos, y calcularon el volumen de hielo en las cordilleras de los Andes peruanos entre 1962 y 2020.",
+    "quote": "La metodología fue utilizar las fotografías aéreas e imágenes (Sentinel y Spot) para identificar los glaciares y validarla con puntos de GPS en algunos glaciares, DEM para el modelo de GlabTop que calcula el volumen de glaciares y los censos poblacionales en la demarcación de los distritos con presencia de glaciares."
+  },
+  "recommendations": [
+    {
+      "text": "Monitorear continuamente los glaciares de los Andes peruanos y gestionar sus recursos hídricos.",
+      "quote": "Los cambios decrecientes en los tamaños de glaciares situados en los Andes peruanos requieren la importancia de un monitoreo continuo y la necesidad de gestionar adecuadamente estos recursos vulnerables en una población creciente continua."
+    },
+    {
+      "text": "Realizar un análisis reciente y exhaustivo de los glaciares tropicales.",
+      "quote": "Por ello es necesario un análisis exhaustivo reciente de los glaciares tropicales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

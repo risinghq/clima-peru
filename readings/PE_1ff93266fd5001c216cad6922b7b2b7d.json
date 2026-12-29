@@ -41,7 +41,8 @@
       ],
       "place": "margen costero peruano",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Frente a Perú, podría llover más si el dióxido de carbono llega a cuadruplicarse.",
@@ -60,7 +61,8 @@
       ],
       "place": "margen costero peruano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Frente a Perú, el mar podría producir menos alimento para la vida marina y tener menos oxígeno si el dióxido de carbono se cuadruplica.",
@@ -78,9 +80,17 @@
       ],
       "place": "margen costero peruano",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El escenario de cuatro veces el dióxido de carbono no indica cuándo ocurrirían esos cambios ni equivale a un pronóstico. La productividad y el oxígeno fueron difíciles de simular.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos del clima pasado con simulaciones del mar y la lluvia en dos zonas frente al norte y sur del Perú, para el pasado y el futuro.",
+    "quote": "Los datos paleo para el margen costero de Perú se sintetizaron y salidas (Temperatura Superficial del Mar-TSM, Precipitación-PR, Productividad Integrada-INTPP, Concentración Mínima de Oxígeno-O2MIN) para los modelos CMIP5 del HM, Pre-Industrial y 4CO2 fueron evaluadas para estudiar el estado promedio en dos sub-áreas del norte y sur de Perú."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,7 +57,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2005",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Las olas de calor estudiadas en la Amazonía peruana coincidieron con un patrón de aire descendente que favorece el calentamiento.",
@@ -80,9 +81,22 @@
       ],
       "place": "Amazonía peruana",
       "period": "1995–2005",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La nota no permite afirmar que las olas de calor estén aumentando por el cambio climático. La regla se basa en estaciones de la selva baja y en la temperatura máxima, por lo que no describe toda la Amazonía ni el calor nocturno.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las temperaturas máximas con sus valores extremos históricos en estaciones de la Amazonía peruana para analizar cuatro olas de calor entre 1995 y 2005.",
+    "quote": "En la tabla 7, se detalla la evolución diaria de las temperaturas máximas en las estaciones monitoreadas y la comparación con su respectivo percentil 95."
+  },
+  "recommendations": [
+    {
+      "text": "Usar al menos cuatro estaciones para identificar olas de calor en el norte, centro y sur de la Amazonía peruana, en proporción de 2:1:1.",
+      "quote": "Como mínimo se sugiere utilizar 4 estaciones meteorológicas, las cuales deberán ser tomadas en la proporción 2:1:1 (norte:centro:sur respectivamente)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

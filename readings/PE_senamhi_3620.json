@@ -42,9 +42,34 @@
       ],
       "place": "carretera Puquina-Omate",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados corresponden a una sola carretera y se basan en predicciones del modelo, no en el seguimiento completo de un pavimento construido. Los autores señalan que hace falta calibrar nacionalmente el modelo de fisuras longitudinales para mejorar su confiabilidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el deterioro del pavimento de la carretera Puquina-Omate usando datos del clima, tránsito y materiales locales.",
+    "quote": "Las variables de diseño fueron procesadas con el software MEPDG versión 1.100 para predecir el deterioro del pavimento flexible."
+  },
+  "recommendations": [
+    {
+      "text": "Calibrar para el Perú los modelos que calculan el deterioro del pavimento.",
+      "quote": "Además, para incrementar la confiabilidad de los deterioros calculados se recomienda la calibración nacional de los modelos de deterioro considerados en la metodología MEPDG."
+    },
+    {
+      "text": "Estudiar cuánto influye cada dato de diseño en el cálculo del deterioro del pavimento.",
+      "quote": "Futuras investigaciones deben estudiar la sensibilidad que tienen las variables de diseño en el cálculo de deterioro del pavimento flexible."
+    },
+    {
+      "text": "Crear un mapa del Perú por zonas con los datos climáticos para el diseño de pavimentos.",
+      "quote": "En base a esto se recomienda que futuras investigaciones puedan enfocarse en crear un mapa zonificado con todas las variables climáticas de la metodología MEPDG, el cual permitirá acelerar su implementación como modelo predominante de diseño de pavimentos."
+    },
+    {
+      "text": "Calibrar para el Perú el cálculo de las propiedades de la mezcla asfáltica con materiales del país.",
+      "quote": "Se recomienda que estudios posteriores calibren nacionalmente el modelo de Witczak que calcula la curva maestra para adaptarlo a la realidad nacional de materiales de pavimentación."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

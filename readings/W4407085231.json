@@ -59,9 +59,17 @@
       ],
       "place": "mar frente a la costa del Perú",
       "period": "2012–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Los datos de captura provienen de la pesca comercial china y no representan necesariamente toda la pesca de pota frente al Perú. La relación observada no permite afirmar por sí sola que el viento haya causado los cambios en la captura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo la relación entre los movimientos del mar y la pota, usando datos de viento y de pesca comercial china frente al Perú entre 2012 y 2020.",
+    "quote": "This study employed a generalized additive model (GAM) to analyze the effects of Ekman pumping and transport on the abundance and distribution of jumbo flying squid (Dosidicus gigas) using wind field data and Chinese commercial fishing catch data off Peru from 2012 to 2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

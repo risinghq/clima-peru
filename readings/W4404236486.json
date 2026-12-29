@@ -40,9 +40,19 @@
       ],
       "place": null,
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no permite saber si la reducción se mantiene en vuelos comerciales a gran escala. Tampoco demuestra que el combustible sea rentable, porque señala costos altos y diferencias de rendimiento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las emisiones del combustible fósil con las de una mezcla al 30% hecha con aceite de cocina usado, en Perú durante 2019.",
+    "quote": "La metodología implicó comparar las emisiones de combustibles fósiles con SAF al 30%, elaborado con aceite usado de cocina, logrando una reducción del 28% en las emisiones de gases de efecto invernadero."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -104,9 +104,19 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no precisa cuándo ocurrirían las emisiones ni en qué lugares exactos. Tampoco permite saber cuánto de ese carbono se emitirá realmente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Mapearon con gran detalle el carbono de la vegetación sobre el suelo y las amenazas por cambios de uso de la tierra en Perú.",
+    "quote": "Using a new high-resolution carbon mapping approach applied to Perú, a megadiverse country undergoing rapid land use change, we found that at least 0.8 Pg of aboveground carbon stocks are at imminent risk of emission from land use activities."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

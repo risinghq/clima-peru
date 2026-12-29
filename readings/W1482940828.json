@@ -39,7 +39,8 @@
       ],
       "place": "Andes centrales del Perú",
       "period": "1870–2003",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En los Andes centrales del Perú, las lluvias aumentaron junto con la radiación solar de verano durante los últimos miles de años.",
@@ -59,9 +60,17 @@
       ],
       "place": "cueva de Huagapo",
       "period": "Holoceno",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "Las estalagmitas ofrecen información indirecta sobre lluvias antiguas. El texto no precisa cuánto cambiaron esas lluvias ni permite atribuir su cambio a una sola causa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de lluvia y temperatura con simulaciones del clima y analizaron muestras de cuevas de los Andes centrales del Perú.",
+    "quote": "In order to address high-resolution climate changes over modern and ancient timescales, this research integrates instrumental records with model simulations and proxy reconstructions from geologic archives."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

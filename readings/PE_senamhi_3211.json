@@ -63,9 +63,26 @@
       ],
       "place": "cuenca del río Mantaro",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "No es un pronóstico exacto: el estudio presenta una aproximación basada en un solo escenario de emisiones y varios modelos. Sus resultados son más representativos en los puntos con observaciones y no permiten calcular por sí solos los impactos en cultivos o población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con cinco modelos las posibles lluvias y temperaturas en la cuenca del Mantaro hacia 2030, tomando como referencia 1971-2000.",
+    "quote": "El SENAMHI-Perú, institución técnica ejecutora del PRAA, ha desarrollado escenarios climáticos futuros para la cuenca del río Mantaro para el año 2030, de las variables precipitación y temperaturas del aire extremas, basados en cinco modelos globales del IPCC AR4 y la implementación de técnicas de regionalización del clima local, bajo el escenario de emisión A1B del IPCC, considerándose un análisis de las incertidumbres asociadas."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar más estaciones de medición para cubrir la mayor parte de la cuenca del Mantaro.",
+      "quote": "En ese senüdo, es importante fomentar la implementación de un mayor número de estaciones que permitan, en el mediano plazo, contar con series climáticas suficientes paracubrir la mayor parte de la cuenca."
+    },
+    {
+      "text": "Recopilar y revisar más registros climáticos de larga duración para la cuenca del Mantaro.",
+      "quote": "En el marco de la SCNCC el SENAMHI (2009) hizo hincapié en la necesidad de más y mejor información climática en importantes zonas del país, como p. ej. la parte alta y baja de la cuenca del Mantaro, por ello es necesario recopilar mayor cantidad de información, incluyendo la red de observación y registro privada, que tengan registros con períodos largos de información, verificar la calidad de ésta con la finalidad de complementar el análisis desarrollado en el presente trabajo y explicar de manera más plausible las características decadales y mulüdecadales que modulan el clima de largo plazo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

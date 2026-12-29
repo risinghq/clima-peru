@@ -103,7 +103,8 @@
       ],
       "place": "cuenca baja del río Piura",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca baja del Piura, las zonas junto a ríos y con poca pendiente son las más expuestas a inundaciones.",
@@ -125,9 +126,26 @@
       ],
       "place": "cuenca baja del río Piura",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El mapa se basa principalmente en la inundación del El Niño costero de 2017 y no representa necesariamente otros eventos o regiones del Perú. La extensión inundada también puede estar incompleta por la disponibilidad limitada de imágenes de radar.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de radar tomadas antes y durante las lluvias de 2017 para identificar las zonas inundadas en Piura.",
+    "quote": "To map the extent of flooding during the 2017 Coastal ENSO event, Sentinel-1 radar images were analyzed."
+  },
+  "recommendations": [
+    {
+      "text": "Combinar distintas fuentes de datos y eventos climáticos para mejorar los mapas de inundación a escala regional y nacional.",
+      "quote": "It is essential to conduct further research that integrates multiple data sources and diverse hydrometeorological events to improve the generalization and applicability of the models at regional and national levels."
+    },
+    {
+      "text": "Investigar cómo distintos métodos para ajustar los datos afectan la estabilidad de los modelos de zonas inundables.",
+      "quote": "Future studies are encouraged to explore the impact of different normalization techniques through sensitivity analyses to evaluate their effect on the stability of principal components and derived susceptibility models."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

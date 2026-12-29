@@ -54,9 +54,19 @@
       ],
       "place": "Argentina, Bolivia, Chile y Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis es documental y correlacional, por lo que no demuestra que una fuente de energía cause por sí sola más o menos emisiones. La proyección de ventas depende de que continúen las tendencias observadas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron documentos y aplicaron una prueba estadística con datos de publicaciones sobre Argentina, Bolivia, Chile y Perú.",
+    "quote": "A documentary analysis was conducted, and a hypothesis test statistic was applied based on the data found in the literature."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

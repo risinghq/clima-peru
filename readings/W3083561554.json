@@ -51,7 +51,8 @@
       ],
       "place": "Andes peruanos",
       "period": "1970–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con el Pacífico tropical más cálido, aumenta el riesgo de sequía en zonas andinas del Perú, en las vertientes del Pacífico sur, Titicaca y la Amazonía.",
@@ -72,9 +73,17 @@
       ],
       "place": "vertiente del Pacífico, cuenca del Titicaca y vertiente amazónica",
       "period": "1970–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio identifica tendencias y asociaciones, pero no demuestra que El Niño sea la causa directa de cada sequía. La relación con el riesgo durante El Niño solo fue clara al usar el índice oceánico mencionado por los autores.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las sequías en ocho regiones de los Andes peruanos entre 1970 y 2018, usando datos de precipitación y señales del océano y la atmósfera.",
+    "quote": "Finally, a characterization using a trend analysis, correlation with oceanic-atmospheric indices and a drought risk assessment during El Niño Southern Oscillation (ENSO) was performed."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

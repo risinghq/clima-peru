@@ -40,7 +40,8 @@
       ],
       "place": "ecosistema norte de la Corriente de Humboldt",
       "period": "1972–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante El Niño, la medusa se extendió por el mar peruano junto a larvas de sardina y anchoveta; en años neutros quedó cerca de la costa.",
@@ -60,7 +61,8 @@
       ],
       "place": "ecosistema norte de la Corriente de Humboldt",
       "period": "1982–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En un año cálido tipo El Niño, las capturas accidentales de medusas y las pérdidas pesqueras podrían ser mayores en el Perú.",
@@ -79,9 +81,34 @@
       ],
       "place": "pesquerías del litoral peruano",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La coincidencia espacial con huevos y larvas no demuestra que la medusa se alimente de ellos. Las pérdidas se calcularon con dos casos piloto y años sin grandes proliferaciones; el aumento futuro es una proyección, no una medición.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de medusas de campañas científicas en aguas peruanas entre 1972 y 2014.",
+    "quote": "Los datos del análisis temporal provienen de una data histórica de 45 años (1972-2014), realizados por las campañas científicas de recursos pelágicos del Instituto del Mar del Perú, ejecutadas desde la frontera con Ecuador hasta la frontera con Chile y desde la costa hasta las 150 millas náuticas."
+  },
+  "recommendations": [
+    {
+      "text": "Identificar las zonas donde se concentran las medusas en el mar peruano para orientar la pesca y reducir pérdidas.",
+      "quote": "Es por eso que es importante identificar zonas de recurrencia o “hot spots” (Capitulo 3) de esta medusa para orientar la distribución espacial del esfuerzo pesquero y de esta manera minimizar las pérdidas económicas."
+    },
+    {
+      "text": "Analizar las pérdidas pesqueras en el Perú durante años con mayor abundancia de medusas.",
+      "quote": "Por lo tanto se recomendaría en investigaciones futuras realizar este tipo de análisis en años con mayores abundancias de esta especie."
+    },
+    {
+      "text": "Analizar dónde coinciden las zonas de concentración de medusas y las embarcaciones pesqueras en el Perú.",
+      "quote": "Adicionalmente se recomendaría realizar un análisis de traslape entre las zonas Hot-spot y la flota pesquera, de esta manera podríamos cuantificar las implicancias económicas, ecológicas y antropogénicas en una de las pesquerías más importantes a nivel mundial."
+    },
+    {
+      "text": "Investigar cómo influyen el sol y los vientos en las proliferaciones de medusas en la zona del codo Perú-Chile.",
+      "quote": "Para poder responder esta pregunta se necesitarían también hacer estudios futuros con respecto al efecto de la insolación superficial y el patrón e intensidad de los vientos en la zona del codo Perú – Chile, donde también se producen buenas proliferaciones de esta especie, aparentemente desligadas de fenómenos de calentamiento a macro escala."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

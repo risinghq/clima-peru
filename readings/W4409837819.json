@@ -86,7 +86,8 @@
       ],
       "place": "valle del Mantaro",
       "period": "2018–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En un observatorio del valle del Mantaro, 14 de 21 lluvias intensas ocurrieron en meses de transición entre temporadas.",
@@ -109,9 +110,22 @@
       ],
       "place": "valle del Mantaro",
       "period": "2018–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos provienen de un solo observatorio en el valle del Mantaro, así que no representan necesariamente a todos los Andes del Perú. Las señales observadas son posibles alertas tempranas, pero el estudio no demuestra que por sí solas permitan predecir cada tormenta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia del observatorio de Huancayo, en el valle del Mantaro, de enero de 2018 a abril de 2022 y datos climáticos de 1965 a 2018.",
+    "quote": "This study presents an in-depth analysis of precipitation patterns, surface energy balance (SEB) components, and atmospheric vertical gradients (AVG) in the Huancayo Geophysical Observatory (HYGO) situated in an agricultural region inside the Mantaro valley within the central Andes of Peru, utilizing data from January 2018 to April 2022 and climatic-scale data from 1965 to 2018."
+  },
+  "recommendations": [
+    {
+      "text": "Ajustar el modelo que pronostica lluvias intensas y actualizar los datos de suelo y vegetación en los Andes centrales.",
+      "quote": "These findings highlight the need for further calibration of the ARPS model, particularly its drag and exchange coefficients, and for updating satellite-derived soil and surface cover data."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

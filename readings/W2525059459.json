@@ -39,7 +39,8 @@
       ],
       "place": "plataforma continental de Pisco",
       "period": "últimos dos siglos",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Pisco, los sedimentos indican que los ríos llevaron más agua al mar durante la Pequeña Edad de Hielo.",
@@ -60,9 +61,17 @@
       ],
       "place": "plataforma continental de Pisco",
       "period": "Pequeña Edad de Hielo",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los cambios en el viento y el caudal se infieren de los sedimentos, no de mediciones directas. El estudio no establece con certeza qué causó la intensificación reciente del viento.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron capas de sedimentos marinos frente a Pisco para reconstruir el transporte de partículas por el viento y los ríos durante el último milenio.",
+    "quote": "The aim of the study is unmixing and reconstructs the patters of terrigenous (aeolian and fluvial) sedimentation as well as the most important processes that control the input of this material to understand how these components reflect atmospheric climate variability during the last millennium."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

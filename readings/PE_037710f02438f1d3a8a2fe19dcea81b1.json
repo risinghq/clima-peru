@@ -43,7 +43,8 @@
       ],
       "place": "departamento de Piura",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Ayabaca y Huancabamba tienen población, viviendas e infraestructura muy expuestas a deslizamientos durante lluvias de El Niño.",
@@ -63,7 +64,8 @@
       ],
       "place": "provincias de Ayabaca y Huancabamba",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Talara y Sechura gastaron menos del 80% del presupuesto que tenían asignado para atender la gestión del riesgo en 2023.",
@@ -85,9 +87,17 @@
       ],
       "place": "provincias de Talara y Sechura",
       "period": "2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La investigación describe la gestión del riesgo y la exposición, pero no demuestra qué medidas reducen efectivamente los daños. Tampoco permite afirmar que el presupuesto no ejecutado haya causado una emergencia.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron información sobre daños, zonas expuestas y gasto público para reducir la vulnerabilidad y atender emergencias en las provincias de Piura durante 2023.",
+    "quote": "A qualitative approach was employed, focusing primarily on the collection of information regarding the damages and losses caused by this phenomenon, the identification of exposed zones and elements (such as population, housing, and infrastructure) susceptible to floods and landslides associated with rains from this event, as well as public spending on vulnerability reduction and emergency response to natural disasters in each province of the department of Piura in 2023."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

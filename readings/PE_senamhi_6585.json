@@ -37,9 +37,26 @@
       ],
       "place": "territorio peruano",
       "period": "diciembre de 2007",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "No fue posible comparar diciembre de 2007 con el sensor satelital OMI porque no había datos disponibles. El propio informe advierte que los valores bajos de Marcapomacocha podrían deberse al espectrofotómetro y recomienda una revisión especializada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los datos diarios de ozono sobre el Perú y Sudamérica con promedios históricos, usando mapas elaborados con información de varias fuentes.",
+    "quote": "Asimismo, presenta un análisis de la distribución espacial del ozono en el territorio peruano y sudamericano, contrastándolo con los promedios climatológicos históricos y los datos de referencia proporcionados por la Organización Meteorológica Mundial."
+  },
+  "recommendations": [
+    {
+      "text": "Encargar a especialistas una revisión del equipo de medición de ozono de Marcapomacocha en un laboratorio adecuado.",
+      "quote": "Se puede concluir también que se ha ido agudizando la brecha que se ha venido presentando y que ha sido creciente en los últimos años por lo que seria necesario tomar decisiones respecto a la operatividad del espectrofotómetro Dobson y a una revisión especializada por expertos y en un laboratorio pertinente."
+    },
+    {
+      "text": "Contactar a los expertos de los centros que reciben los datos de Marcapomacocha para conocer su opinión sobre su calidad.",
+      "quote": "Sería recomendable que se logre establecer comunicación con los expertos de estos centros a fin de conocer cuál es su apreciación especto a estos datos para tener la certeza de que contamos con datos de calidad y poder tomarlos en cuenta con confianza en los estudios e investigaciones que puedan realizarse."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

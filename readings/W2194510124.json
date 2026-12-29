@@ -73,7 +73,10 @@
       ],
       "place": "Lima-Callao",
       "period": "2014–2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Lima y Callao podrían afrontar un déficit de agua si sube la demanda y disminuyen las lluvias en las cuencas.",
@@ -97,7 +100,8 @@
       ],
       "place": "Lima-Callao",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Reducir el consumo y ampliar el suministro podrían evitar un déficit de agua en Lima y Callao bajo un escenario pesimista.",
@@ -121,9 +125,36 @@
       ],
       "place": "Lima-Callao",
       "period": "hacia 2030",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las medidas y sus costos simulan situaciones hipotéticas y dependen de supuestos que pueden cambiar. El déficit de agua corresponde a un escenario pesimista, no a una predicción segura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron datos sobre el uso de agua y energía en Lima y Callao, y evaluaron medidas y sus costos hasta 2030.",
+    "quote": "Evaluamos en forma realista el desempeño de cada medida, de sus costos y de los ahorros que probablemente se alcanzarían durante su ciclo de desarrollo, y consideramos su ámbito de aplicación en Lima-Callao hasta el año 2030."
+  },
+  "recommendations": [
+    {
+      "text": "Implementar un programa educativo sobre el uso eficiente del agua en Lima y Callao.",
+      "quote": "Implementar un programa educativo sobre el uso eficiente del agua en la ciudad."
+    },
+    {
+      "text": "Crear una autoridad municipal que gestione las redes y los sistemas de transporte de Lima y Callao.",
+      "quote": "Crear una autoridad municipal de transporte responsable de la gestión de los sistemas y las redes de transporte en toda la ciudad."
+    },
+    {
+      "text": "Modernizar la red eléctrica de Lima y Callao para reducir pérdidas y permitir mayor uso de energías renovables.",
+      "quote": "Modernizar la red para reducir las pérdidas por transmisión, permitir un mayor uso de energías renovables y reducir los problemas de conectividad."
+    },
+    {
+      "text": "Investigar con más detalle la conveniencia de medidas como los techos ecológicos en Lima y Callao.",
+      "quote": "Llevar a cabo estudios más detallados sobre la conveniencia de las medidas (por ejemplo, los techos ecológicos)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

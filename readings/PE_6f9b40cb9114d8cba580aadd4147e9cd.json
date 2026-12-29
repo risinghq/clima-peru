@@ -126,7 +126,8 @@
       ],
       "place": "costa del Perú",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Según el tipo de El Niño, la costa peruana puede sufrir lluvias torrenciales o quedar con lluvias casi normales.",
@@ -145,9 +146,26 @@
       ],
       "place": "costa del Perú",
       "period": "1997–2016",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La revisión no permite predecir con exactitud qué tipo de El Niño ocurrirá ni cuánto lloverá en cada localidad. Los autores señalan que otras variaciones del clima pueden reforzar o contrarrestar sus efectos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon las lluvias y temperaturas en Sudamérica durante episodios de El Niño y La Niña en el Pacífico oriental y central.",
+    "quote": "Here, we examine variability in EP and CP impacts through composites based on EP El Niño, CP El Niño, EP La Niña and CP La Niña events identified in Fig. 3b,c."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar los registros indirectos del clima del pasado para conocer períodos más antiguos.",
+      "quote": "A coordinated international effort is, therefore, needed to close the observational, theoretical and modelling gaps currently limiting progress, with specific efforts in extending palaeoclimate proxies further back in time, reducing systematic model errors and improving simulations of ENSO diversity and teleconnections."
+    },
+    {
+      "text": "Reducir los errores persistentes en los modelos del clima y mejorar sus simulaciones de los tipos de El Niño y sus efectos lejanos.",
+      "quote": "A coordinated international effort is, therefore, needed to close the observational, theoretical and modelling gaps currently limiting progress, with specific efforts in extending palaeoclimate proxies further back in time, reducing systematic model errors and improving simulations of ENSO diversity and teleconnections."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

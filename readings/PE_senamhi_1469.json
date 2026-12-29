@@ -43,7 +43,8 @@
       ],
       "place": "costa norte del Perú",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En los Andes, las noches y días cálidos podrían aumentar más de la mitad hacia 2050.",
@@ -73,7 +74,8 @@
       ],
       "place": "Andes del Perú",
       "period": "2036–2065",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía, la intensidad de las lluvias podría bajar 10% en promedio y habría menos días de lluvia intensa.",
@@ -104,9 +106,17 @@
       ],
       "place": "Amazonia peruana",
       "period": "2036–2065",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Son proyecciones bajo un escenario de altas emisiones, no un pronóstico. En varias zonas de la Amazonia, los cambios en la intensidad de la lluvia no tienen una señal clara.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon proyecciones de lluvia y temperatura extrema de tres modelos para el Perú entre 2036 y 2065 con el periodo 1981-2005.",
+    "quote": "La metodología consistió en estimar y analizar los cambios de los extremos climáticos en el periodo 2036-2065 relativo al periodo de referencia 1981-2005."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -68,7 +68,8 @@
       ],
       "place": "frente a Paita",
       "period": "marzo de 2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Al norte de Pimentel, el mar estuvo principalmente oxigenado durante los cruceros de medición de 2015 y 2016.",
@@ -91,9 +92,17 @@
       ],
       "place": "plataforma continental al norte de Pimentel",
       "period": "2015–2016",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las observaciones cubren solo algunos meses y dos secciones frente a la costa norte. No permiten afirmar que estos cambios ocurrieron durante todo el año ni en toda la costa peruana.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos de temperatura, salinidad, oxígeno y corrientes recogidos en viajes de medición frente al Perú en 2015 y 2016.",
+    "quote": "Los datos empleados fueron obtenidos durante los cruceros de evaluación de merluza (Merluccius gayi peruanus, Ginsburg, 1954) y los cruceros bio-oceanográficos del Programa Presupuestal 0068 El Niño realizados por el IMARPE, que incluyen los parámetros de temperatura, salinidad con los que se calcularon las corrientes geostróficas (corrientes relativas) y oxígeno disuelto hasta las 100 mn de la costa y 500 m de profundidad."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

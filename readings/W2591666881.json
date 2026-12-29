@@ -105,7 +105,8 @@
       ],
       "place": "cuenca Pastaza-Marañón",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si llegan nuevas carreteras a la cuenca Pastaza-Marañón, podrían cambiar el agua que mantiene intactas sus turberas.",
@@ -126,9 +127,36 @@
       ],
       "place": "cuenca Pastaza-Marañón",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Las predicciones climáticas para zonas remotas son inciertas. Los efectos de las represas sobre las turberas no han sido estudiados.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Examinaron las amenazas y las opciones para conservar turberas tropicales, con ejemplos de la cuenca Pastaza-Marañón en la Amazonía peruana.",
+    "quote": "We examined the services provided by large, intact tropical peatlands, factors threatening them, and opportunities to conserve them."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar las áreas protegidas de la cuenca Pastaza-Marañón lo antes posible.",
+      "quote": "Thus, several governance models can and should be used as soon as possible to increase the area protected within the PMFB and elsewhere before commercial interests expand into these regions and make protection politically infeasible."
+    },
+    {
+      "text": "Dar prioridad a la protección de 240 000 hectáreas de bosques de turbera sin protección en la cuenca Pastaza-Marañón.",
+      "quote": "Our carbon mapping and analysis of threats suggest that similar schemes should be applied, as a priority, to the 240,000 ha of currently unprotected but especially carbon‐dense and sensitive domed pole forest peatlands in the PMFB."
+    },
+    {
+      "text": "Tomar en cuenta el carbono almacenado en la turba en los programas de conservación de carbono.",
+      "quote": "The UN's REDD+ involves monitoring the 5 carbon pools identified by the Intergovernmental Panel on Climate Change (Penman et al. 2003), including belowground biomass and soil organic matter, which means peat carbon stocks should be explicitly taken into account."
+    },
+    {
+      "text": "Investigar qué tan vulnerables son las turberas tropicales al cambio climático futuro.",
+      "quote": "Further research to determine the vulnerability of tropical peatlands to future climate change is badly needed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

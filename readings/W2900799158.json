@@ -42,7 +42,8 @@
       ],
       "place": "subcuenca del río Quillcay",
       "period": "2017–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la subcuenca del Quillcay, algunas iniciativas de adaptación no se consolidan porque son puntuales o temporales.",
@@ -64,9 +65,24 @@
       ],
       "place": "subcuenca del río Quillcay",
       "period": "2011–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Es un estudio exploratorio y cualitativo basado principalmente en 20 entrevistas, por lo que no mide cuántas personas enfrentan esos cambios ni permite generalizar a todo Áncash. Tampoco evalúa si las estrategias propuestas reducen realmente los daños del cambio climático.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron entrevistas a 20 autoridades, funcionarios y especialistas sobre iniciativas de adaptación en la subcuenca del Quillcay.",
+    "quote": "No obstante para el desarrollo de la investigación se realizará preliminarmente el análisis en base a 20 entrevistas pertenecientes a autoridades, funcionarios y especialistas de entidades públicas y ONG del primer y segundo grupo."
+  },
+  "recommendations": [
+    {
+      "text": "Diseñar y probar estrategias prácticas de adaptación en la subcuenca del Quillcay, combinando saberes técnicos, científicos y tradicionales.",
+      "quote": "Existe necesidad de explicitar las mejores estrategias, diseñarlas de manera sistemática y probarlas bajo pautas metodológicas que tienen que ver con la especificidad de los temas con aspectos prácticos que sean de interés para la población objetivo, combinar los conocimientos técnicos y científicos con los tradicionales, construyendo lazos de confianza para fortalecer así, las capacidades locales de adaptación con resultados más eficaces."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

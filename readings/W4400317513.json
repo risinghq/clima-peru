@@ -50,9 +50,32 @@
       ],
       "place": "Lima",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El cálculo supone que toda el agua usada es potable y emplea datos de extracción de materiales de Brasil adaptados a Lima. No permite determinar los efectos directos sobre las comunidades ni los ecosistemas locales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon los impactos ambientales de un metro cúbico de concreto para viviendas en Lima, usando datos sobre sus materiales y procesos.",
+    "quote": "The inputs and outputs of each unit process were simulated using the Ecoinvent v3.8 database."
+  },
+  "recommendations": [
+    {
+      "text": "Buscar fuentes de calor sin emisiones y capturar el carbono generado al producir cemento en el Perú.",
+      "quote": "To address emissions effectively, exploring alternatives for emission-free heat sources and implementing carbon capture technologies in decarbonization is imperative."
+    },
+    {
+      "text": "Buscar alternativas al cemento tradicional y reducir el impacto ambiental del transporte de arena.",
+      "quote": "The study also highlights the importance of exploring alternatives to traditional cement, implementing sustainable water management practices, and reducing the environmental impact of transportation, particularly sand usage."
+    },
+    {
+      "text": "Complementar la evaluación ambiental del concreto con una evaluación de sus efectos sociales.",
+      "quote": "Hence, it is central to complement the LCA analysis with the SLCA to describe how concrete activity affects all stakeholders, i.e., workers, the local community, society, consumers, children and value chain actors (suppliers) [10]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

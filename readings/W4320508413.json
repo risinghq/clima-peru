@@ -74,7 +74,8 @@
       ],
       "place": "cuenca del río Santa",
       "period": "2000–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca del río Santa, el inicio de la temporada de crecimiento de las plantas varió hasta dos meses entre años.",
@@ -99,9 +100,26 @@
       ],
       "place": "cuenca del río Santa",
       "period": "2000–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos de lluvia no coinciden sobre cómo cambió la precipitación anual, y el estudio no pudo determinar con certeza la causa del reverdecimiento. Tampoco permite afirmar si aumentaron las sequías locales, el granizo o las heladas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de satélite y datos de lluvia de 2000 a 2020 y de humedad del suelo desde 2015 en la cuenca del río Santa.",
+    "quote": "By combining MODIS Aqua and Terra vegetation indices (VIs), datasets of precipitation (both for 2000–2020) and soil moisture (since 2015), we explore recent spatio-temporal changes in the vegetation growing season."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar los pronósticos del inicio de la temporada de crecimiento en la cuenca del río Santa.",
+      "quote": "In consideration of the high variability in SOS and associ-ated challenges for farmers, we suggest that future research should attempt to improve SOS forecasts derived from at-mospheric circulation patterns."
+    },
+    {
+      "text": "Ampliar y mejorar las mediciones locales para conocer la relación entre la vegetación y el agua en los Andes.",
+      "quote": "Although remote sensing nowadays provides information at unprecedented spatial resolution, we also emphasize the need for more and high-quality local mea-surements (e.g., automatic weather stations, flux measure-ments and Long Term Ecological Research (LTER) sites) to broaden the knowledge on the coupling between vegetation and hydroclimatic components in the Andes."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

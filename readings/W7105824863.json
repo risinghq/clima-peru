@@ -74,9 +74,32 @@
       ],
       "place": "Madre de Dios",
       "period": "2015–2025",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La revisión reúne estudios distintos y algunas cifras provienen de biomasa lignocelulósica similar, no de ensayos amazónicos. No permite asegurar que todos los suelos, cultivos o proyectos serán igual de rentables.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron publicaciones científicas de 2015 a 2025 sobre biocarbón producido o aplicado en la Amazonía o a partir de materiales amazónicos.",
+    "quote": "Se realizó una revisión sistemática de la literatura científica publicada entre 2015-2025 utilizando las bases de datos Scopus, Web of Science, ScienceDirect y Google Scholar."
+  },
+  "recommendations": [
+    {
+      "text": "Capacitar en comunidades amazónicas sobre producción, manejo seguro de equipos, calidad del biocarbón y comercialización.",
+      "quote": "Los programas de extensión deben abordar aspectos técnicos de producción, manejo seguro de equipos, control de calidad del producto y estrategias de comercialización (Herpin et al., 2002)."
+    },
+    {
+      "text": "Desarrollar protocolos para caracterizar el biocarbón según los materiales regionales y sus usos.",
+      "quote": "Es necesario desarrollar protocolos de caracterización adaptados a materias primas regionales y condiciones de aplicación específicas (Verheijen et al., 2010)."
+    },
+    {
+      "text": "Optimizar los equipos de producción de biocarbón para las condiciones húmedas de la Amazonía peruana.",
+      "quote": "Los diseños de reactores deben optimizarse para condiciones tropicales con alta humedad ambiental y limitaciones en infraestructura de soporte técnico (Mitchell et al., 2015)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

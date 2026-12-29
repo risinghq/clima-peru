@@ -47,9 +47,19 @@
       ],
       "place": "línea de transmisión Cajamarca–Carhuamayo",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo cuantifica las emisiones de la construcción, pero no las de toda la vida útil de la línea. Tampoco demuestra cuánto reducirían las medidas propuestas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones por consumo de combustible y electricidad en la construcción de la línea de transmisión Cajamarca-Carhuamayo.",
+    "quote": "El trabajo se realizó en base a 2 alcances; el alcance 1 originado por el consumo de combustible y el alcance 2 originado por el consumo de energía eléctrica, de las cuales el alcance 1 representan al 93% con 3756 toneladas de CO2 frente al 7% de del alcance 2 con 269 toneladas de CO2 equivalente, esto se debe a que para este proyecto por ser de construcción su principal insumo para el desarrollo de sus actividades es el combustible."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

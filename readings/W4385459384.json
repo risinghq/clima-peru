@@ -69,7 +69,8 @@
       ],
       "place": "norte de Apurímac",
       "period": "2003–2022",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El matorral andino concentra la mayor superficie con probabilidad muy alta de incendios en Apurímac.",
@@ -94,9 +95,22 @@
       ],
       "place": "Apurímac",
       "period": "2003–2022",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "No permite saber cuándo ocurrirá un incendio ni afirmar que una sola condición lo causa. No incorporó la estacionalidad ni la heterogeneidad detallada de la vegetación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la probabilidad de incendios en Apurímac con 1 312 registros de 2003 a 2022 y datos ambientales.",
+    "quote": "El objetivo de este estudio fue desarrollar un mapa de probabilidad de incendios forestales, basándose en 1312 registros recopilados entre 2003 y 2022, utilizando Sistemas de Información Geográfica (SIG) y algoritmo de aprendizaje automático MaxEnt."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar las áreas afectadas por incendios en Apurímac para comprender mejor sus impactos.",
+      "quote": "Además, se recomienda realizar evaluaciones posteriores de las áreas afectadas por incendios para comprender mejor los impactos de los incendios forestales (Christensen, 2015)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

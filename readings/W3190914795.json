@@ -44,7 +44,10 @@
       ],
       "place": "zona altoandina de Tacna y Puno",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En La Yarada, Tacna, una norma permitió regularizar licencias pese a la veda, en medio de conflictos por el agua.",
@@ -65,9 +68,17 @@
       ],
       "place": "acuífero costero La Yarada",
       "period": "1998–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La revisión documentaria no permite medir cuánto aportó el cambio climático a la escasez ni demostrar que causó cada conflicto. Tampoco calcula cuánta agua se perdió o cuánto duraron las paralizaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron documentos sobre sucesos y conflictos por el uso del agua en la región de Tacna, en el sur del Perú.",
+    "quote": "Basados en una revisión sistemática documentaria acerca de sucesos en la zona de estudio, establecemos que no solo nos enfrentamos a problemas de aridez y cambio climático, en los últimos años se han presentado problemas sociales, conflictos de uso y se transgrede la ley de Recursos Hídricos, sin darse prioridad de uso de acuerdo con lo que ella estipula."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -72,7 +72,8 @@
       ],
       "place": "ciudad de Tacna",
       "period": "1985–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "La expansión urbana de Tacna se relacionó con una fuerte reducción de la vegetación.",
@@ -92,9 +93,17 @@
       ],
       "place": "ciudad de Tacna",
       "period": "1985–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las temperaturas son de la superficie, no necesariamente del aire que respiran las personas. El análisis encuentra asociaciones entre urbanización, vegetación y calor, pero no demuestra por sí solo que una cause la otra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron imágenes satelitales de Tacna de 1985 a 2020 para comparar el calor de la superficie con la vegetación, las zonas construidas y la población.",
+    "quote": "We propose a comprehensive study of the urban heat island phenomenon, with the objective of (1) determining the spatial and temporal variations of the urban heat islands (UHIs), in the period 1985 to 2020; (2) analyzing the relationship between the UHI and influencing factors such as vegetation, urban area, and population, using indices calculated with satellite images."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -44,7 +44,8 @@
       ],
       "place": "costa peruana",
       "period": "2022–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Entre mayo y agosto de 2023, el valor exportado de harina de pescado en el Perú se mantuvo bajo mientras el mar estaba más cálido.",
@@ -66,9 +67,30 @@
       ],
       "place": "costa peruana",
       "period": "mayo–agosto de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La coincidencia temporal no permite afirmar que El Niño Costero causó la caída. El estudio no separó el efecto de precios, inventarios, cuotas, estacionalidad ni otros factores productivos y comerciales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 36 registros mensuales del valor de las exportaciones de harina de pescado y de la temperatura del mar en el Perú entre 2022 y 2024.",
+    "quote": "A descriptive quantitative study was conducted using documentary analysis of the fisheries and aquaculture statistical yearbooks of the Ministry of Production (PRODUCE) and the historical series of the Coastal El Niño Index (ICEN) published by the Peruvian Marine Institute (IMARPE), utilizing 36 monthly observations."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar el seguimiento del mar y las alertas de El Niño Costero en la planificación de las empresas pesqueras exportadoras peruanas.",
+      "quote": "En este contexto, resulta importante que las empresas pesqueras exportadoras incorporen el seguimiento de los indicadores oceanográficos y las alertas de El Niño Costero en sus procesos de planificación productiva, comercial y financiera."
+    },
+    {
+      "text": "Preparar a las empresas pesqueras ante posibles reducciones de captura, administrar sus existencias y prever el dinero necesario para operar.",
+      "quote": "La preparación frente a posibles alteraciones en la disponibilidad de anchoveta debe contemplar escenarios de reducción de capturas, administración de inventarios, previsión de necesidades de capital de trabajo y medidas orientadas a proteger la continuidad laboral y el capital humano, considerando que una menor actividad extractiva puede ocasionar paralizaciones temporales de las plantas de procesamiento y afectar la estabilidad económica de los trabajadores y sus familias."
+    },
+    {
+      "text": "Investigar cómo se relacionan los volúmenes exportados, los precios, las existencias y las cuotas de captura con el valor exportado.",
+      "quote": "Futuras investigaciones podrían incorporar volúmenes exportados, precios, inventarios y cuotas de captura para profundizar en estas relaciones."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

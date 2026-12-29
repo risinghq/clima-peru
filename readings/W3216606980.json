@@ -47,9 +47,32 @@
       ],
       "place": "Cusco",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Los resultados provienen de una simulación de una vivienda típica, no de una prueba en viviendas habitadas. Los autores señalan que falta evaluar la duración y el mantenimiento de los materiales naturales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon mejoras en una vivienda rural típica del Cusco con datos de un año climático representativo, basados en el período de 1980 a 1999.",
+    "quote": "To carry out this study a dynamic energy simulation was performed, using the typical meteorological year (IWEC) provided by ASHRAE."
+  },
+  "recommendations": [
+    {
+      "text": "Facilitar mejoras térmicas en viviendas informales mediante orientación básica y capacitación para que sus habitantes puedan hacerlas.",
+      "quote": "To enhance indoor comfort as well as health conditions in informal settlements, where users do not own the property they live in, the communities should facilitate energy retrofit projects, showing controlled solutions, offering basic consultancy and training some reliable DIY, to minimize transformation costs."
+    },
+    {
+      "text": "Evaluar cuánto duran los materiales de origen natural usados para aislar las viviendas.",
+      "quote": "Moreover, the evaluation of the durability of the bio-based materials solutions should be checked, since these materials might require more maintenance and substitution than the conventional ones."
+    },
+    {
+      "text": "Investigar otras formas de reducir la necesidad de iluminación artificial, como las ventanas en el techo.",
+      "quote": "However, a number of aspects are still to be investigated, such as the implementation of other passive strategies, for example, the use of skylights to reduce the need for artificial lighting."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

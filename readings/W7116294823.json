@@ -41,7 +41,8 @@
       ],
       "place": "glaciar Palcaraju",
       "period": "1880–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El peligro de un aluvión desde la laguna Palcacocha hacia Huaraz ha aumentado desde el siglo XIX.",
@@ -62,9 +63,17 @@
       ],
       "place": "laguna Palcacocha y Huaraz",
       "period": "siglo XIX–1941",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La evaluación del peligro compara características de la laguna y el glaciar; no permite predecir cuándo ocurrirá un aluvión. La estimación del retroceso del glaciar depende de cálculos sobre su respuesta al clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon el retroceso estimado del glaciar Palcaraju desde 1880 con los cambios que podrían ocurrir por variaciones naturales del clima.",
+    "quote": "Our statistical analysis compares the estimated retreat of Palcaraju glacier with a PDF of the modelled natural length variability of the glacier in the absence of a temperature trend."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

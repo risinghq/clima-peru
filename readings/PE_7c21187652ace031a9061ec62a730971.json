@@ -37,9 +37,19 @@
       ],
       "place": "Andes peruanos",
       "period": "1994–2012",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El estudio no permite afirmar que estas decisiones aumenten los ingresos o reduzcan las pérdidas de los agricultores. Tampoco identifica medidas públicas que hayan apoyado esa adaptación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de censos agrarios por distrito de los Andes peruanos de 1994 y 2012, teniendo en cuenta otras condiciones climáticas y sociales.",
+    "quote": "Using agrarian census data from 1994 and 2012 (district panel), the author finds that - controlling for other climate conditions and socio-economic factors - , an increase in intraseasonal climate variability leads farmers in colder areas (<11˚C during the growing season) to concentrate their crop portfolio into more tolerant crops and reduce intercropping (a practice potentially efficient at controlling pest and disease)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

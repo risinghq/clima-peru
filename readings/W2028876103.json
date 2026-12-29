@@ -84,7 +84,8 @@
       ],
       "place": "cuencas amazónicas del Perú",
       "period": "1969–2004",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa norte del Perú, la lluvia y los caudales aumentaron cerca de 250 % frente al promedio durante los El Niño extremos de 1982–1983 y 1997–1998.",
@@ -110,7 +111,8 @@
       ],
       "place": "cuencas costeras del norte del Perú",
       "period": "1982–1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En casi todas las cuencas costeras del Perú cambió el caudal mínimo sin cambiar la lluvia; la actividad humana podría explicarlo.",
@@ -143,9 +145,22 @@
       ],
       "place": "cuencas costeras del Perú",
       "period": "1969–2004",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no demuestra que la actividad humana sea la causa de los cambios costeros. En algunas cuencas amazónicas, la escasez de estaciones de lluvia genera incertidumbre sobre la disminución observada.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos mensuales de lluvia y caudal en cuencas del Pacífico, el Titicaca y el Amazonas entre 1969 y 2004.",
+    "quote": "Rainfall and runoff data collected by the Peruvian National Service of Meteorology and Hydrology (SENAMHI) and controlled under the Hydrogeodynamics of the Amazon Basin (HyBAm) project is the basis of this basin-scale study that covers the 1969–2004 period."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si las actividades humanas cambiaron el caudal de los ríos de la costa peruana.",
+      "quote": "This means that human activity may have changed runoff in this region of Peru, but this hypothesis deserves more study."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

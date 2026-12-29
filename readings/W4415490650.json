@@ -114,7 +114,8 @@
       ],
       "place": "Amazonía peruana",
       "period": "2023–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En las cuencas de Tamshiyacu y Madre de Dios, las sequías extremas trajeron menos lluvia, escorrentía y entrada neta de humedad por el aire.",
@@ -136,9 +137,22 @@
       ],
       "place": "cuencas de Tamshiyacu y Madre de Dios",
       "period": "2003–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos no permiten atribuir por sí solos las sequías a la deforestación o al cambio climático. Las estimaciones de evaporación se validaron con observaciones de solo 2018–2019 y los satélites tuvieron algunos meses faltantes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la lluvia y el agua que sale de la tierra y las plantas con datos de satélites y estaciones en la Amazonía peruano-ecuatoriana entre 2003 y 2024.",
+    "quote": "It extends previous work by incorporating multiple datasets for precipitation (CHIRPS, MSWEP, and ERA5) and evapotranspiration (ERA5, GLDAS, Amazon-Paca, and observations from the Quistococha flux tower) and comparing three drought indices: Maximum Cumulative Water Deficit (MCWD), Standardized Precipitation Evapotranspiration Index (SPEI), and self-calibrated Palmer Drought Severity Index (scPDSI)."
+  },
+  "recommendations": [
+    {
+      "text": "Ampliar los lugares de observación en la Amazonía peruano-ecuatoriana para evaluar mejor las fuentes de datos.",
+      "quote": "To have a more complete assessment of the performance of reanalysis datasets in the region, more observational sites covering the Peruvian–Ecuadorian Amazon region are needed."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

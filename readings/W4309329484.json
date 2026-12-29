@@ -82,9 +82,26 @@
       ],
       "place": "Amazonía peruana",
       "period": "2017–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubrió solo los paneles 1 y 2 del inventario, no toda la Amazonía ni todo el país. En algunas zonas hubo pocas parcelas, por lo que sus resultados podrían cambiar cuando avance el inventario.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon un mapa mundial de biomasa con datos del inventario forestal en cuatro zonas de la Amazonía peruana y calcularon el margen de error.",
+    "quote": "We used model-assisted estimators with data from the country’s NFI and explored hybrid inferential techniques to account for the sources of uncertainty associated with the integration of remote sensing-based products and NFI plot data."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar en distintos países cómo contribuyen los mapas de biomasa a los cálculos nacionales, en especial en bosques tropicales húmedos.",
+      "quote": "We encourage further cross-country case studies that reflect a wider range of AGB distributions, especially within humid tropical forests, to further assess the contribution of global biomass maps to (sub)national AGB estimates and finally GHG monitoring and reporting."
+    },
+    {
+      "text": "Investigar cómo la forma de distribuir las parcelas forestales afecta la precisión de los cálculos de biomasa.",
+      "quote": "Foreseeing the increasing contribution of open-source remote sensing-based products for national and subnational forest-related estimation and management, future work should assess the contribution of remote sensing-based products under different NFI plot configurations, how well the spatial plot configuration captures local AGB variability and ultimately, how the configuration affects the precision of the estimates (Næsset et al., 2020)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

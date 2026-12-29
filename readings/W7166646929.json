@@ -47,7 +47,8 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En comunidades altoandinas de Puno, se quema bosta e ichu y se construyen cobertizos para enfrentar las heladas.",
@@ -67,7 +68,10 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Puno, un entrevistado cuenta que algunas familias desisten de pedir ayuda por los trámites y las demoras.",
@@ -87,9 +91,36 @@
       ],
       "place": "Puno",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las entrevistas recogen experiencias y percepciones de doce personas seleccionadas por sus funciones; no permiten saber cuán extendidas están esas experiencias en Puno. El estudio tampoco midió si las heladas han cambiado de frecuencia o intensidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron en Puno a doce autoridades, especialistas y representantes de productores y de la sociedad civil, de forma presencial y virtual.",
+    "quote": "El recojo de información se realizó principalmente mediante entrevistas semiestructuradas, desarrolladas de forma presencial y virtual según las condiciones geográficas, climáticas y de disponibilidad de los participantes."
+  },
+  "recommendations": [
+    {
+      "text": "Fortalecer la coordinación entre los niveles de gobierno para enfrentar las heladas en Puno.",
+      "quote": "Frente a ello, se proponen fortalecer la coordinación entre niveles de gobierno, promover cultivos y sistemas productivos resilientes al frío, articular conocimientos ancestrales con innovación tecnológica y consolidar la gestión comunitaria del riesgo mediante sistemas de alerta temprana y comités locales."
+    },
+    {
+      "text": "Promover cultivos y formas de producción resistentes al frío en Puno.",
+      "quote": "Frente a ello, se proponen fortalecer la coordinación entre niveles de gobierno, promover cultivos y sistemas productivos resilientes al frío, articular conocimientos ancestrales con innovación tecnológica y consolidar la gestión comunitaria del riesgo mediante sistemas de alerta temprana y comités locales."
+    },
+    {
+      "text": "Fortalecer en Puno la gestión comunitaria del riesgo con alertas tempranas y comités locales.",
+      "quote": "Frente a ello, se proponen fortalecer la coordinación entre niveles de gobierno, promover cultivos y sistemas productivos resilientes al frío, articular conocimientos ancestrales con innovación tecnológica y consolidar la gestión comunitaria del riesgo mediante sistemas de alerta temprana y comités locales."
+    },
+    {
+      "text": "Unir los conocimientos ancestrales con nuevas tecnologías para enfrentar las heladas en Puno.",
+      "quote": "Frente a ello, se proponen fortalecer la coordinación entre niveles de gobierno, promover cultivos y sistemas productivos resilientes al frío, articular conocimientos ancestrales con innovación tecnológica y consolidar la gestión comunitaria del riesgo mediante sistemas de alerta temprana y comités locales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

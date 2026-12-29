@@ -43,9 +43,17 @@
       ],
       "place": "río Piura",
       "period": "2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La propuesta es conceptual y no está diseñada para una cuenca específica. El documento no calcula qué proporción de los daños por inundaciones se evitaría.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la capacidad de cuatro presas de referencia con el caudal máximo del río Piura en 2017.",
+    "quote": "Escala honesta: un día a 3.468 m³/s —el caudal punta del río Piura en 2017 (SENAMHI)— son unos 300 hm³, por lo que los 505 hm³ del sistema equivalen a unos 1,7 días de caudal punta."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

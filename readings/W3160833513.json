@@ -50,7 +50,8 @@
       ],
       "place": "comunidad de Phinaya, al pie del glaciar Quelccaya",
       "period": "últimos 5 años",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Phinaya, una mayor percepción del riesgo climático se relacionó con más disposición a tomar medidas de adaptación.",
@@ -70,7 +71,10 @@
       ],
       "place": "comunidad de Phinaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Phinaya, recibir información sobre sequías se relacionó con una menor percepción del riesgo climático.",
@@ -91,9 +95,17 @@
       ],
       "place": "comunidad de Phinaya",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio solo encuestó a 200 personas de la comunidad de Phinaya mediante preguntas cerradas en línea, por lo que sus resultados no representan a todas las comunidades andinas. Las relaciones encontradas no prueban causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron por internet a 200 habitantes de Phinaya sobre eventos extremos vividos durante los cinco años anteriores.",
+    "quote": "The total number of participants (N=200) belonged to the Phinaya community located at the bottom of the Quelccaya glacier (5650 mamsl)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

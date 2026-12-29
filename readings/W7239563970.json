@@ -50,9 +50,24 @@
       ],
       "place": "Cerro Azul",
       "period": "1982–1986",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "La comparación se basa en una simulación construida con registros antiguos de pesca. Los datos no aportan información directa sobre cómo se comunicaban los pescadores entre sí.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon la pesca artesanal en Cerro Azul con datos observados entre 1982 y 1986 para comparar las ganancias y el esfuerzo de los viajes.",
+    "quote": "In this paper Cultural Algorithms are used to develop a multi-objective agent-based model of artisanal (traditional offshore) fishing behavior in coastal Peru, Cerro Azul."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las causas de los vacíos en las curvas de resultados de las simulaciones de pesca en Cerro Azul.",
+      "quote": "Future work will be to investigate those areas of the curve to identify the reasons why."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,7 +57,10 @@
       ],
       "place": "Langui, Cusco",
       "period": "hacia 2026",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Langui, una mejora de la vivienda podría reducir el malestar por frío y calor a poco más de una quinta parte, por 2 347 dólares adicionales.",
@@ -80,7 +83,10 @@
       ],
       "place": "Langui, Cusco",
       "period": "hacia 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En Langui, el paso del calor por el cielo raso influye más en el malestar general, y el color de los muros, en el frío de los dormitorios.",
@@ -100,9 +106,36 @@
       ],
       "place": "Langui, Cusco",
       "period": "hacia 2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El análisis representa una sola vivienda Sumaq Wasi en Langui y se basa principalmente en simulaciones calibradas con mediciones de una semana. Los autores advierten que la entrada de aire fue restringida y que sus resultados podrían cambiar con otras viviendas o condiciones de uso.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con simulaciones cambios en una vivienda de Langui, ajustadas con temperaturas medidas del 1 al 8 de mayo de 2023.",
+    "quote": "For this reason, calibration was carried out by comparing simulated and measured indoor air temperatures from 1-8 May 2023 (Figure 4)."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar la comodidad durante todo el día y la noche al diseñar viviendas en Langui.",
+      "quote": "A comprehensive design strategy should therefore consider comfort across the full 24-hour cycle."
+    },
+    {
+      "text": "Investigar cómo reducir la entrada de aire en las viviendas Sumaq Wasi y medir su efectividad.",
+      "quote": "Future research should address the uncertainties associated with modeling infiltration and evaluating the effectiveness of measures intended to reduce it."
+    },
+    {
+      "text": "Evaluar medidas que aprovechen el sol y reduzcan los picos de calor durante el día en Langui.",
+      "quote": "Future work should quantify this trade-off and evaluate measures (e.g., selective glazing, internal blinds, or adjustable shutters) to capture solar gains while moderating daytime temperature peaks."
+    },
+    {
+      "text": "Considerar si los colores oscuros son aceptables para la comunidad al pintar las viviendas.",
+      "quote": "Although darker wall colors would offer the greatest benefit, cultural acceptability should be considered."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -42,7 +42,8 @@
       ],
       "place": "Cajabamba, Hualgayoc y San Ignacio",
       "period": "2010–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Hualgayoc, casi tres de cada cuatro familias queman rastrojos para enfrentar las heladas.",
@@ -65,9 +66,32 @@
       ],
       "place": "provincia de Hualgayoc",
       "period": "2010–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Por ser un estudio transversal y correlacional, no permite afirmar que el cambio climático cause esas prácticas ni que estas reduzcan sus efectos. Sus resultados corresponden a familias de tres provincias y no a todo el Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron a familias campesinas de Cajabamba, Hualgayoc y San Ignacio, en Cajamarca, sobre el clima y sus prácticas de cuidado del ambiente.",
+    "quote": "La investigación se realizó los distritos de Cajabamba, Cachachi y Valle de Condebamaba (Cajabamba); Hualgayoc, Bambamarca y Chugur (Hualgayoc) y San Ignacio, Chirinos y Tabaconas (San Ignacio) de la Región Cajamarca, La unidad de estudio han sido las familias campesinas."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar los conocimientos andinos en las políticas ambientales de Cajamarca.",
+      "quote": "Por ello es necesario incorporar en el diseño, elaboración e implementación de políticas ambientales, nuevas formas de mirar al problema, recurriendo a la racionalidad ambiental (patrones culturales, intereses personales y colectivos, valores y significaciones) del hombre altoandino, frente al cambio climático, desarrollando enfoques teóricos y metodológicos que incorporen conocimientos y manejo socio ambiental del saber andino."
+    },
+    {
+      "text": "Convocar a pobladores altoandinos, expertos y entidades con datos del clima para preparar políticas ambientales en Cajamarca.",
+      "quote": "Paso 1: Para tal acción se sugiere la convocatoria, para participar activamente, de los actores involucrados directamente (población altoandina de la región), de las dependencias técnicas que cuentan con información estadística sobre la variación climática de la Región, y académicos expertos en la temática (profesionales 86 ligados a temas de desarrollo y medio ambiente, Gestión de Riesgos Ambientales y afines)."
+    },
+    {
+      "text": "Diseñar un sistema de seguimiento y evaluación de los planes, programas y proyectos ambientales de Cajamarca.",
+      "quote": "Se debe diseñar, de acuerdo a las características de los planes, programas y proyectos, un sistema de seguimiento y evaluación, que permita hacer la toma de decisión en forma oportuna, y medir su eficiencia y eficacia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

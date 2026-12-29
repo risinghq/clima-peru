@@ -50,7 +50,8 @@
       ],
       "place": null,
       "period": "2003–agosto de 2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, solo diez sitios de proyectos atendían a la vez los efectos del cambio climático y la reducción de emisiones.",
@@ -69,9 +70,30 @@
       ],
       "place": null,
       "period": "2003–agosto de 2013",
-      "interest": 2
+      "interest": 2,
+      "responses": []
     }
   ],
   "limits": "El estudio revisa proyectos e investigaciones seleccionados, no todas las iniciativas del país. La distribución geográfica no demuestra por sí sola que una estrategia sea más efectiva ni explica completamente sus causas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron y ubicaron en mapas investigaciones y proyectos sobre cambio climático, bosques, agricultura y uso de la tierra en Perú.",
+    "quote": "Se revisaron y mapearon proyectos e investigaciones científicas sobreadaptación y mitigación del cambio climático en los bosques, el uso de la tierra yla agricultura en Perú."
+  },
+  "recommendations": [
+    {
+      "text": "Evaluar los posibles efectos negativos entre las medidas de adaptación y de reducción de emisiones en los proyectos.",
+      "quote": "En el análisis se encontró también que aun cuando los diez proyectos incluyen ambas estrategias, no reconocen los posibles aspectos negativos; por ejemplo, los proyectos de mitigación pueden aumentar la vulnerabilidad o los proyectos de adaptación pueden aumentar emisiones de gases, lo que hace necesario evaluar estas interacciones negativas."
+    },
+    {
+      "text": "Dar incentivos a quienes desarrollan proyectos para que evalúen y prueben ambas respuestas y generen pruebas que las respalden.",
+      "quote": "A nivel de la toma de decisiones, hacen falta incentivos para que los desarrolladores de proyectos apuesten por evaluar y probar ambas estrategias y, a su vez, generen evidencias que las apoyen y sustenten."
+    },
+    {
+      "text": "Investigar cómo los suelos agrícolas, los bosques andinos y los bosques secos de la costa norte pueden guardar carbono.",
+      "quote": "Este análisis da un ejemplo de oportunidades de mitigación en el uso del suelo en la sierra, pero falta investigación sobre esta u otras oportunidades en la sierra y la selva, como el secuestro de carbono en suelos agrícolas, bosques andinos y bosques secos de la costa norte, o en la contribución del sector agrícola o forestal a la producción de energía limpia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

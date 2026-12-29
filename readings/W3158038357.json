@@ -69,7 +69,8 @@
       ],
       "place": "nevados Huallanca, Ananea, Ticlla y Barroso",
       "period": "2016–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En comunidades peruanas cercanas a glaciares, pobladores dijeron que no fueron consultados antes de entregar derechos mineros.",
@@ -96,9 +97,17 @@
       ],
       "place": "comunidades indígenas periféricas de los cuatro nevados",
       "period": "2017–2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide directamente cuánto hielo se perdió ni demuestra que la minería haya causado por sí sola esa pérdida. Sus resultados se basan en cuatro nevados y no permiten generalizar la cobertura minera a todos los glaciares del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes satelitales y registros mineros de cuatro nevados peruanos y verificaron los datos en campo entre septiembre de 2017 y abril de 2018.",
+    "quote": "La cantidad de derechos mineros autorizados por el Ministerio de Energía y Minas se obtuvo de la cartografía del catastro minero del Portal de la Infraestructura de Datos Espaciales del Perú y del GEOCATMIN del INGEMMET, la validez y la fiabilidad de ambos datos tanto ráster y vectorial han sido constatados con la exploración en situ, con visitas a las zonas glaciares durante el mes de septiembre del 2017 hasta abril del 2018."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

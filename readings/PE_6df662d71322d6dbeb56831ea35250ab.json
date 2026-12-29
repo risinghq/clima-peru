@@ -50,9 +50,17 @@
       ],
       "place": "estación meteorológica de Tamshiyacu",
       "period": "2003–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El trabajo evaluó solo tres de las 51 estaciones amazónicas y calculó la irradiación a partir de temperatura y latitud. No demuestra por sí solo los efectos del cambio climático ni la precisión del software fuera de esas estaciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un programa la irradiación solar en Iquitos, Nauta y Tamshiyacu, usando la ubicación y las temperaturas diarias de 2003 a 2013.",
+    "quote": "Se calculó para cada estación meteorológica la irradiación solar extraterrestre y la irradiación solar terrestre, para lo cual el software SISA necesitó como datos de entrada, la latitud y los datos diarios de máxima y mínima temperatura facilitados por el SENAMHI."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

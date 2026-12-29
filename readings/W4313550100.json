@@ -57,7 +57,8 @@
       ],
       "place": "Valle del Colca",
       "period": "2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En una vivienda rural del Colca, aislar el techo por dentro podría reducir casi una cuarta parte de la energía necesaria para calentarla.",
@@ -80,7 +81,10 @@
       ],
       "place": "Valle del Colca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "Cambiar la paja por calamina en el techo del Colca podría aumentar mucho la energía necesaria para calentar la vivienda.",
@@ -103,7 +107,10 @@
       ],
       "place": "Valle del Colca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En el Colca, mejorar el techo del dormitorio costaría 115 dólares en materiales y transporte, sin contar la mano de obra.",
@@ -126,9 +133,30 @@
       ],
       "place": "Valle del Colca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los resultados de las mejoras provienen de simulaciones y no de viviendas intervenidas. Los autores advierten que el programa usado tiene limitaciones de precisión y recomiendan complementar la evaluación con otros programas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos del clima de 2018 en Sibayo y Cotacota, compararon mejoras de una vivienda mediante simulaciones y calcularon sus costos.",
+    "quote": "Se analizan las condiciones climáticas, se evalúan escenarios de mejora térmica a través de simulaciones y se presenta una valoración comparativa de costos."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar las mejoras de las viviendas del Valle del Colca por etapas, empezando por los dormitorios.",
+      "quote": "Se recomienda aplicar las mejoras progresivamente, priorizando el espacio de estancia nocturna para minimizar costos."
+    },
+    {
+      "text": "Sustituir las cocinas tradicionales del Valle del Colca por colectores solares de bajo costo o cocinas mejoradas.",
+      "quote": "Se recomienda sustituir estos equipos por colectores solares de bajo costo (San Juan et al., 2010) o por “cocinas mejoradas” que disminuyen los niveles de partículas contaminantes hasta más del 90% (Abanto y Montenegro, 2016)."
+    },
+    {
+      "text": "Evitar el aislamiento del piso de las viviendas del Valle del Colca.",
+      "quote": "Plantear un aislamiento en el piso evita las transferencias de calor mencionadas entre los espacios interiores y el terreno, por lo que, a pesar de mejorarse empíricamente la regulación de humedad interior, esta es una estrategia que no se recomendaría aplicar."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

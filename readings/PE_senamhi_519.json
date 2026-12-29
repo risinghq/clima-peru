@@ -71,7 +71,8 @@
       ],
       "place": "sierra norte del Perú",
       "period": "enero de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra central, el lado oriental recibió más lluvias desde septiembre, mientras en el occidental fueron escasas hasta diciembre.",
@@ -95,7 +96,8 @@
       ],
       "place": "sierra central",
       "period": "septiembre–diciembre de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Timicurillo, Loreto, marzo pasó con 31 días seguidos de muy poca lluvia.",
@@ -119,9 +121,17 @@
       ],
       "place": "Timicurillo, Loreto",
       "period": "marzo de 2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Desde el 16 de marzo, la pandemia dejó sin operar a cerca del 65 % de las estaciones convencionales, por lo que los datos posteriores son menos completos. La Amazonía también tuvo una menor densidad de estaciones de observación.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia de estaciones meteorológicas del Perú entre el 1 de septiembre de 2019 y el 30 de abril de 2020.",
+    "quote": "Los datos utilizados son los registros de precipitación del 1 de setiembre del 2019 al 30 de abril del 2020, tomados en las estaciones meteorológicas convencionales de la red del SENAMHI-Perú emplazadas a nivel nacional en las regiones andino-costera y andino-amazónica, siendo la región amazónica la que presenta una menor densidad de puntos de observación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

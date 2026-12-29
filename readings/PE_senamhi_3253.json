@@ -42,7 +42,8 @@
       ],
       "place": "Lomas de Lachay",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra central y sureste, las lluvias se concentran entre primavera y otoño, mientras en invierno son escasas.",
@@ -71,7 +72,8 @@
       ],
       "place": "sierra central y sureste del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la selva norte, cerca de Ecuador y Colombia, llueve todo el año: más en invierno y menos en verano.",
@@ -91,9 +93,17 @@
       ],
       "place": "selva norte del Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio describe patrones de lluvia, pero no determina sus causas ni permite proyectar cómo cambiarán en el futuro. Algunas estaciones tienen registros de solo cinco años, por lo que sus promedios son menos representativos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Recopilaron y seleccionaron registros de lluvia de 111 estaciones del Perú, con períodos de información de 5 a 48 años.",
+    "quote": "Para iniciar el estudio se recopiló y seleccionó información de un grupo de 111 estaciones, las cuales sirvieron de base para la elaboración del presente estudio."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

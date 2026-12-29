@@ -44,7 +44,8 @@
       ],
       "place": null,
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Las lluvias más intensas de cada año tendieron a aumentar en Huacamarcanga, Julcán y Quiruvilca.",
@@ -63,7 +64,8 @@
       ],
       "place": "Huacamarcanga, Julcán y Quiruvilca",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En seis estaciones de La Libertad, la cantidad de lluvia acumulada cada año mostró una tendencia creciente.",
@@ -82,9 +84,30 @@
       ],
       "place": null,
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las estaciones tienen periodos de observación diferentes, interrupciones y años con datos insuficientes; los registros faltantes no se completaron. El análisis no permite atribuir las tendencias observadas a una causa específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros de lluvia de diez estaciones de La Libertad durante años de El Niño Costero y años neutros; los periodos variaron según la estación.",
+    "quote": "Posteriormente, se compararon las precipitaciones de estos años con las registradas durante años neutros y se calcularon anomalías respecto a las medias históricas de cada estación."
+  },
+  "recommendations": [
+    {
+      "text": "Completar los registros de lluvia de La Libertad con datos de estaciones cercanas y de clima similar para futuras investigaciones.",
+      "quote": "Se recomienda que, en futuras investigaciones, se realice un proceso de completar los registros de precipitación mediante métodos estadísticos adecuados, considerando la información de estaciones meteorológicas cercanas y con características climáticas similares."
+    },
+    {
+      "text": "Analizar otros indicadores de El Niño para profundizar en su relación con las lluvias de La Libertad.",
+      "quote": "Se recomienda incorporar otros índices climáticos asociados al fenómeno ENSO, por como por ejemplo el Índice Niño Oceánico (ONI) y los índices E y C, además del ICEN, con el propósito de ampliar la caracterización de los eventos, diferenciar los patrones de variabilidad del Pacífico ecuatorial y profundizar en el análisis de su relación con las precipitaciones en la región La Libertad."
+    },
+    {
+      "text": "Comparar las lluvias durante El Niño Costero y La Niña Costera en futuras investigaciones en La Libertad.",
+      "quote": "Se recomienda que futuras investigaciones consideren además de ENSO- Niño Costero, ENSO-Niña Costero con el propósito de analizar y comparar el comportamiento de las precipitaciones bajo ambas condiciones climáticas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

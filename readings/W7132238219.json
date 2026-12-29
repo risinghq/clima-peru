@@ -43,7 +43,8 @@
       ],
       "place": "Sechura y Paracas",
       "period": "2021–2024",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la costa peruana no hubo una diferencia clara de vulnerabilidad climática entre los cultivos acuícolas de alta y baja intensidad.",
@@ -62,7 +63,8 @@
       ],
       "place": "costa del Perú",
       "period": "2021–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa peruana, las cadenas de langostino y concha de abanico no mostraron una diferencia clara para recuperarse ante el cambio climático.",
@@ -84,9 +86,17 @@
       ],
       "place": "cadenas productivas de langostino y concha de abanico",
       "period": "2021–2024",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "La vulnerabilidad se estimó con puntajes de expertos y perfiles de especies, no con observaciones directas de daños climáticos futuros. La resiliencia solo se evaluó para langostino y concha de abanico, porque eran las cadenas con información suficiente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la vulnerabilidad de 19 cadenas de cultivo marino en la costa peruana con puntajes de expertos basados en perfiles de las especies.",
+    "quote": "Posteriormente, se seleccionó un panel de expertos que usó los perfiles, para asignar puntajes a los atributos de cada una de las especies."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

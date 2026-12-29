@@ -60,7 +60,8 @@
       ],
       "place": "sector Este de los Andes del sur",
       "period": "1981–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Durante La Niña, se observan más episodios secos y calurosos en los sectores Este y Centro de los Andes del sur del Perú.",
@@ -86,9 +87,17 @@
       ],
       "place": "sectores Este y Centro de los Andes del sur",
       "period": "1981–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio encuentra asociaciones con El Niño y La Niña, pero no demuestra que estas fases causen los episodios. Tampoco mide directamente los daños en cultivos, agua, ecosistemas o población.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros diarios de temperatura y lluvia de 12 estaciones del sur del Perú entre enero y marzo de 1981 a 2018, junto con datos espaciales.",
+    "quote": "El análisis de datos diarios de temperatura máxima (Tmáx ≥ T90) y precipitación (Pd ≤P20), calculados sobre 1981–2010 y procedentes de 12 estaciones SENAMHI y productos PIS-CO, revela que entre 1981–2018 todos los sectores climáticos (Noroeste, Centro–Oeste, Centro y Este) muestran incrementos claros en frecuencia y duración de los CDHE du-rante enero–marzo."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

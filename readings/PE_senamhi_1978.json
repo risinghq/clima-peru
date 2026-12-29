@@ -77,9 +77,22 @@
       ],
       "place": "cordilleras del Perú",
       "period": "hacia 2100",
-      "interest": 5
+      "interest": 5,
+      "responses": []
     }
   ],
   "limits": "La estimación simplifica varios procesos y flujos importantes. No considera posibles cambios futuros en la precipitación ni en otras variables del clima.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con proyecciones del clima y la altura de la nieve la extensión de los glaciares en las cordilleras del Perú a fines del siglo XXI.",
+    "quote": "As a third step, we derive projected changes of snowfall level heights from GCMs for the RCP2.6 and 8.5 emission scenarios and use them to roughly estimate the end of XXI century glaciation for the Peruvian Cordilleras."
+  },
+  "recommendations": [
+    {
+      "text": "Mejorar el manejo del agua a escala local y regional en el Perú.",
+      "quote": "In both cases, but even more so for the high-emission scenario, adaptation will play a critical role and should focus on improvements in water resource management which is essential on a local to regional scale."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

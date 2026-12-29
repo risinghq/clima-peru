@@ -57,7 +57,8 @@
       ],
       "place": "La Molina",
       "period": "2066–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Con emisiones altas, en La Molina la lluvia futura podría caer 66 % o multiplicarse varias veces, según el modelo.",
@@ -81,7 +82,8 @@
       ],
       "place": "La Molina",
       "period": "2006–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, las noches más cálidas podrían quitar el frío que la quinua necesita para florecer en La Molina.",
@@ -101,9 +103,30 @@
       ],
       "place": "La Molina",
       "period": "hacia 2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Es un preprint no revisado por pares. Las lluvias son muy inciertas entre modelos y el estudio se concentra en La Molina, no en toda la costa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon seis modelos del clima con datos de lluvia y temperatura de La Molina de 1975 a 2005 para proyectar el clima entre 2006 y 2100.",
+    "quote": "This study presents an analysis of climate variables—specifically maximum and minimum temperatures and precipitation—for the period 2006-2100 in La Molina."
+  },
+  "recommendations": [
+    {
+      "text": "Seleccionar variedades de quinua resistentes al calor y ajustar las fechas de siembra en La Molina.",
+      "quote": "Adaptation would require selecting heat-tolerant quinoa varieties and adjusting planting dates to optimize crop development in a warmer climate."
+    },
+    {
+      "text": "Mejorar los sistemas de drenaje para el cultivo de quinua en La Molina.",
+      "quote": "This divergence underscores the need to implement flexible adaptation strategies—such as improved drainage systems and the selection of quinoa varieties resistant to both dry and humid conditions—to ensure crop sustainability in the face of climate uncertainty."
+    },
+    {
+      "text": "Aplicar riego eficiente y dar sombra a los cultivos de quinua en La Molina.",
+      "quote": "To adapt, it will be crucial to implement strategies such as precision irrigation, shading, or the selection of heat-tolerant quinoa varieties to mitigate yield losses and ensure crop sustainability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

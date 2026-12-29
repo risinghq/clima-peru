@@ -41,7 +41,8 @@
       ],
       "place": "cordillera Vilcabamba",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Vilcabamba, los antiguos glaciares habrían respondido más a las lluvias cuando el clima era más frío.",
@@ -61,9 +62,22 @@
       ],
       "place": "cordillera Vilcabamba",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no simuló el comportamiento futuro de los glaciares ni permite calcular la velocidad de su retroceso. Las estimaciones del clima antiguo admiten varias combinaciones de temperatura y precipitación y no incluyen el efecto aislante de los escombros sobre el hielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos cómo cambiaba la longitud de los glaciares al variar la temperatura y las lluvias en tres valles de Vilcabamba, usando datos del clima y huellas de glaciares antiguos.",
+    "quote": "Glacier sensitivity to specific climate parameters was tested by individually perturbing temperature and precipitation and comparing glacier length responses."
+  },
+  "recommendations": [
+    {
+      "text": "Simular la evolución de los glaciares de Vilcabamba con temperaturas y lluvias previstas para estimar la rapidez de su futuro retroceso.",
+      "quote": "However, to test this hypothesis and predict the future retreat rate of present-day glaciers in the Vilcabamba, projected temperature and precipitation values would need to be applied to drive transient glacier simulations into the future."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

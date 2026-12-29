@@ -55,9 +55,36 @@
       ],
       "place": "Olmos",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Son resultados de una simulación estable para un solo lugar y una condición solar; no representan cambios horarios ni vientos reales. No se modelaron una turbina detallada, los costos ni la resistencia de la estructura.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon con simulaciones cuatro formas de chimenea solar usando datos meteorológicos de Olmos, Perú.",
+    "quote": "The four chimney geometries were evaluated under representative midday conditions for Olmos (700 W/m2; Table 3)."
+  },
+  "recommendations": [
+    {
+      "text": "Evitar las chimeneas solares ensanchadas solo en la parte superior por las pérdidas de flujo y sus menores ganancias de potencia.",
+      "quote": "The vertical-to-divergent (flared-top) concept should be avoided due to its tendency to induce flow separation and its relatively modest gains."
+    },
+    {
+      "text": "Investigar cómo los cambios de radiación solar y viento afectan el funcionamiento de las chimeneas ensanchadas.",
+      "quote": "• Transient meteorology: Evaluate how hourly fluctuations in solar irradiance and ambient wind affect the stability and efficiency of divergent flows."
+    },
+    {
+      "text": "Investigar cómo la pérdida de presión de una turbina afecta el flujo de aire en las chimeneas solares.",
+      "quote": "• Interaction between the turbine and the flow: Determine the impact of pressure loss on established flow patterns by incorporating a detailed turbine model."
+    },
+    {
+      "text": "Comparar los costos de construir chimeneas solares no cilíndricas con el aumento de potencia que ofrecen.",
+      "quote": "• Economic viability: Conduct a cost-benefit analysis to balance the increase in output power with the construction costs and material requirements of non-cylindrical chimney structures."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

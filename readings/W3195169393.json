@@ -41,7 +41,10 @@
       ],
       "place": "valle del río Mantaro",
       "period": "2019",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En el valle del Mantaro, muchos agricultores consideraron insuficiente la ayuda recibida tras las heladas de 2018.",
@@ -61,7 +64,10 @@
       ],
       "place": "valle del río Mantaro",
       "period": "2018–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En la cuenca del Cunas, el conflicto por el reservorio Yanacocha frenó los intentos de mejorar el acceso al agua.",
@@ -81,9 +87,19 @@
       ],
       "place": "cuenca del río Cunas",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "Las entrevistas recogen experiencias de agricultores de tres cuencas y no permiten afirmar que representen a todos los agricultores del valle o del país. El estudio no midió directamente los cambios del clima ni evaluó la administración de los recursos entre instituciones.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Entrevistaron a agricultores, observaron reuniones y analizaron documentos en el valle del Mantaro, entre febrero y julio de 2019.",
+    "quote": "El presente estudio utiliza la investigación de campo que llevé a cabo en el valle del río Mantaro, entre febrero y julio de 2019."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

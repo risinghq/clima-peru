@@ -169,7 +169,8 @@
       ],
       "place": "zonas tropicales del Perú",
       "period": "1997–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En zonas áridas y templadas de varios países, incluido el Perú, los periodos muy secos se asocian con más muertes por diarrea.",
@@ -189,9 +190,22 @@
       ],
       "place": "zonas áridas y templadas del Perú",
       "period": "1997–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no identifica qué microbios causaron las muertes ni demuestra que la lluvia las haya causado directamente. Sus resultados provienen de países de ingresos medios y no representan necesariamente a todos los países.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron las muertes diarias por diarrea y la lluvia acumulada en 28 días en 29 lugares de ocho países, incluido el Perú, entre 1997 y 2019.",
+    "quote": "Daily counts of diarrheal mortality and 28-day cumulative precipitation from 1997 to 2019 were analyzed across 29 locations in eight middle-income countries (Argentina, Brazil, Costa Rica, India, Peru, the Philippines, South Africa, and Thailand)."
+  },
+  "recommendations": [
+    {
+      "text": "Considerar las diferencias entre zonas climáticas al calcular las futuras muertes por diarrea asociadas a la lluvia en el mundo.",
+      "quote": "It is crucial to consider climate-specific variations when generating global projections of future precipitation-related diarrheal mortality."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

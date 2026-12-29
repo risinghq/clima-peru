@@ -46,9 +46,26 @@
       ],
       "place": "manglares de Tumbes",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El texto no precisa el periodo de la proyección de lluvias. Los autores señalan que aún falta estimar cuánto sedimento llega por el fondo de los ríos durante episodios extremos de El Niño.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la lluvia futura en los manglares de Tumbes con modelos climáticos cuyos errores corrigieron, para un nivel intermedio de emisiones.",
+    "quote": "Con el cambio climático, se encontró que la precipitación podría aumentar entre 0% hasta un 60%, después de corregir los errores en los modelos climáticos, bajo un escenario de emisiones de gases de efecto invernadero intermedio (Ramos, 2014)."
+  },
+  "recommendations": [
+    {
+      "text": "Estimar los sedimentos que son arrastrados por el fondo durante los eventos extraordinarios de El Niño.",
+      "quote": "Un tema pendiente es la estimación de la contribución de los sedimentos arrastrados en el fondo durante eventos El Niño extraordinarios (Quincho, 2015)."
+    },
+    {
+      "text": "Investigar si las aguas sin tratar del cultivo de langostino dañan las plantas y los animales de los manglares.",
+      "quote": "Otro aspecto criticado del cultivo de langostino es la eliminación de aguas sin tratar en los manglares que pueden dañar la flora y la fauna, sin embargo hacen falta estudios que lo confirmen."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -54,9 +54,28 @@
       ],
       "place": "valle del Mantaro",
       "period": "50 años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "Es una proyección de un modelo, no una medición futura en parcelas. Los autores señalan que no evaluaron la factibilidad económica y práctica de aplicar estiércol a distintas escalas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron 100 muestras de suelo de la cuenca del Alto Mantaro y simularon durante 50 años cambios en el carbono con y sin aplicación anual de estiércol.",
+    "quote": "The RothC model was used to simulate changes in soil organic carbon stocks under two contrasting agricultural management scenarios: one without manure application and another with annual application of one ton of manure per hectare."
+  },
+  "recommendations": [
+    {
+      "text": "Hacer que los gobiernos locales apoyen a los agricultores para facilitar prácticas agrícolas que reduzcan las emisiones de carbono.",
+      "quote": "To facilitate the adoption of these sustainable practices, it is crucial for local government agencies to actively engage with and empower farmers, enabling them to achieve low-carbon agriculture while maintaining adequate yields."
+    },
+    {
+      "text": "Investigar si aplicar estiércol a distintas escalas es viable en la práctica y en términos económicos, así como otras formas de manejo.",
+      "quote": "This study positively addressed the existing knowledge gap regarding SOC dynamics in the understudied Peruvian Andean region, opening the possibility that further research could explore the economic and practical feasibility of manure application at different scale approach, as well as other potential management practices."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

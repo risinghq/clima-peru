@@ -69,9 +69,22 @@
       ],
       "place": "glaciar Cuchillacocha",
       "period": "2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El deshielo adicional es una estimación calculada, no una pérdida medida directamente en el borde. Las mediciones abarcaron un periodo corto y el efecto podría variar durante la temporada seca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon cálculos del deshielo con datos de temperatura del glaciar Cuchillacocha y las rocas cercanas durante 14 días.",
+    "quote": "The measurements are extrapolated to a 14 day period by using the longwave flux calculated from the edge temperature sensors measurements (Fig. 7)."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar el calor que llega a los bordes de los glaciares tropicales en más lugares y con distintas formas de borde.",
+      "quote": "This significant energy flux should be investigated at more locations, with special attention given to the variation in margin geometry and the variation in view factors along the glacier margin."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

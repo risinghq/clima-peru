@@ -77,9 +77,26 @@
       ],
       "place": "cuenca del Pastaza-Marañón",
       "period": "diciembre de 2011 y 2012",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones se hicieron solo al final de la estación seca o durante la transición a lluvias, por lo que no describen los cambios entre estaciones. El muestreo de microbios llegó hasta 30 centímetros de profundidad y no permite evaluar capas más profundas.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon muestras de suelo y gases de siete turberas de la cuenca del Pastaza-Marañón, recogidas en diciembre de 2011 y 2012.",
+    "quote": "Samples were collected in December of 2011 and December of 2012 near the end of the “dry” season or a transitional period to rainy conditions."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar las variaciones del flujo de metano en la Amazonía con métodos y referencias comunes para mejorar las estimaciones regionales.",
+      "quote": "The observed differences between studies are likely explained by the different sampling design, inclusion or not of temporal component in either study, and methodological differences in gas collection indicating further studies, common methodologies and common benchmarks are still needed to better understand CH4 flux variation in the Amazon and develop more accurate regional estimates."
+    },
+    {
+      "text": "Comparar más turberas del norte para conocer mejor las preferencias de los grupos de microbios, como los Bathyarchaeota.",
+      "quote": "However, since Northern peatlands have been shown to hold significant variation in microbial diversity, a more comprehensive comparison against more sites is required to better assess Bathyarchaeota or other group’s preferences."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

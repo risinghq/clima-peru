@@ -49,7 +49,8 @@
       ],
       "place": "provincia de San Martín",
       "period": "enero de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En enero, AHORA y VOCES no publicaron noticias sobre bosques, plagas ni enfermedades vinculadas al cambio climático en San Martín.",
@@ -70,7 +71,8 @@
       ],
       "place": "provincia de San Martín",
       "period": "enero de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En enero, AHORA y VOCES informaron más sobre problemas ambientales que sobre soluciones en San Martín.",
@@ -90,9 +92,30 @@
       ],
       "place": "provincia de San Martín",
       "period": "enero de 2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis cubrió solo 27 ejemplares de AHORA y VOCES de enero de 2019, elegidos por conveniencia. No permite afirmar que la cobertura sea igual durante todo el año, en otros medios o en toda la región.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon 27 ejemplares de cada diario, AHORA y VOCES, de la provincia de San Martín, durante enero de 2019, mediante una revisión de documentos y un cuestionario.",
+    "quote": "Con relación a la muestra, esta fue de 27 ejemplares de cada diario (AHORA y VOCES), mientras la técnica de la investigación fue documental o biográfica y se utilizó como instrumento el cuestionario."
+  },
+  "recommendations": [
+    {
+      "text": "Crear una sección o página dedicada a temas ambientales en los medios de comunicación.",
+      "quote": "De igual modo los empresarios periodísticos, estos deben tener políticas institucionales en favor del ambiente, creando una sección o página exclusivamente a la difusión de temas ambientales."
+    },
+    {
+      "text": "Difundir en la prensa escrita artículos científicos sobre soluciones a los problemas ambientales, con lenguaje sencillo.",
+      "quote": "Por último, se debe utilizar a la prensa escrita para difundir los artículos científicos generados por las universidades o investigadores en temas relacionados a resolver la problemática ambiental, con un lenguaje simple para informar y de esa manera sensibilizar a la población."
+    },
+    {
+      "text": "Investigar cómo se informa sobre el cambio climático en otras regiones del país y en otros medios.",
+      "quote": "It is also recommendable to do research in other regions of the country to verify if the same press situation is happening there as well and do it using other media sources such as television, radio stations, social networks, magazines, etc."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

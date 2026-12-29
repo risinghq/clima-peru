@@ -69,9 +69,19 @@
       ],
       "place": "Arequipa",
       "period": "febrero–noviembre de 2024",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La prueba se hizo en un puesto médico de laboratorio en Arequipa, no en una comunidad aislada real. Los autores no pudieron medir directamente la eficiencia del almacenamiento de las baterías.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron la temperatura y la electricidad de una estación móvil que abastecía un puesto médico simulado en Arequipa durante 10 meses.",
+    "quote": "Temperature sensors and electrical sensors were installed to evaluate the performance of the prototype in charging and discharging scenarios."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

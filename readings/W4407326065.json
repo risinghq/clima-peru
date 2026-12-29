@@ -54,7 +54,8 @@
       ],
       "place": "Perú",
       "period": "2021–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la costa, asegurar el agua resulta más difícil por las condiciones naturales que en la sierra y la selva.",
@@ -75,9 +76,34 @@
       ],
       "place": "costa del Perú",
       "period": "2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El índice compara empresas prestadoras, pero no demuestra que el agua llegue de forma segura a cada hogar. Sus condiciones naturales cambian poco y no dependen de lo que haga cada empresa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon la seguridad del abastecimiento de agua de 50 empresas en el Perú con datos de 2021, 2022 y 2023.",
+    "quote": "El índice de seguridad de abastecimiento de agua fue aplicado por SUNASS a las 50 empresas prestadoras de servicios de saneamiento, determinando el nivel de seguridad para cada una de ellas."
+  },
+  "recommendations": [
+    {
+      "text": "Adquirir depósitos de emergencia para las empresas de agua del Perú.",
+      "quote": "Considerando que para la mayoría de las empresas prestadoras sería difícil adquirir y mantener un número adecuado de camiones cisterna acorde a su número de conexiones domiciliarias, una alternativa adecuada sería la adquisición de depósitos de emergencia (“bladders”)."
+    },
+    {
+      "text": "Revisar las normas de inversión en el Perú para mejorar la seguridad del abastecimiento de agua.",
+      "quote": "Si se quiere mejorar la seguridad de los sistemas de abastecimiento de agua, será necesario revisar esta normativa."
+    },
+    {
+      "text": "Priorizar el financiamiento para las empresas de agua con mayor riesgo de desabastecimiento en el Perú.",
+      "quote": "Esta oficina, así como las propias empresas prestadoras podrían utilizar el indicador ISAA para priorizar el otorgamiento de financiamiento de inversiones para mitigar los casos de mayor riesgo de seguridad hídrica."
+    },
+    {
+      "text": "Ajustar los planes de emergencia de las empresas de agua del Perú para cumplir las normas.",
+      "quote": "Para maximizar su impacto se requiere promover soluciones innovadoras (bladders), y ajustar los planes de emergencia para cumplir estándares regulatorios."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -57,7 +57,8 @@
       ],
       "place": "subcuenca de Parón",
       "period": "hacia 2050",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "El aporte de los glaciares de Parón podría bajar de 1,58 a 0,54 metros cúbicos por segundo hacia 2050.",
@@ -81,9 +82,26 @@
       ],
       "place": "subcuenca de Parón",
       "period": "2006–2016 a 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones dependen de escenarios de lluvia y retroceso glaciar, porque no existe una tendencia futura clara de la precipitación. El modelo no pudo calibrarse con caudales medidos en la salida final de la subcuenca.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo el agua disponible en Parón para 2006-2016 y escenarios de 2030-2050, con datos de lluvia, glaciares y demanda de agua.",
+    "quote": "This study analyzes the water balance of this sub-basin using a semi-distributed hydrological model for the present (2006-2016) and future (2030-2050), considering different scenarios of precipitation variation, glacial melting, and increased water demand."
+  },
+  "recommendations": [
+    {
+      "text": "Mantener en Parón un caudal mínimo socialmente aceptable de más de 2 metros cúbicos por segundo.",
+      "quote": "These results highlight the need to keep a socially acceptable minimum water flow (>2 m³/s) to avoid critical levels of water scarcity in the dry months and to address the needs of local water users."
+    },
+    {
+      "text": "Gestionar la laguna Parón de forma coordinada entre sectores y usuarios, considerando el riesgo de desbordes.",
+      "quote": "La regulación de la laguna Parón debe ser gestionada dentro de un marco integrado de la gestión hídrica y del riesgo de desastres, promoviendo un proceso multisectorial y multiactor, respetando los intereses de los usuarios del agua, y definiendo umbrales críticos del nivel del espejo de agua frente a un posible desborde de la laguna (Haeberli & Drenkhan, 2022)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

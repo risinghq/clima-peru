@@ -59,7 +59,8 @@
       ],
       "place": "sistema de la corriente de Humboldt del norte",
       "period": "2013–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el norte del mar peruano, las especies coincidieron menos en años de anomalías ambientales fuertes.",
@@ -78,9 +79,22 @@
       ],
       "place": "sistema de la corriente de Humboldt del norte",
       "period": "2013–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que el oxígeno o la temperatura causen por sí solos los cambios. Tampoco explica bien las variaciones en la abundancia, porque esos modelos tuvieron poco poder explicativo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon registros acústicos de seis grupos de especies pelágicas con las condiciones ambientales y su ubicación en el mar del norte peruano, durante los veranos de 2013 a 2019.",
+    "quote": "We fitted year‐specific Joint Species Distribution Models (JSDMs) to acoustic data for six pelagic taxa from summer surveys collected by the Instituto del Mar del Perú (IMARPE) between 2013 and 2019."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar y gestionar en conjunto la coincidencia de especies pelágicas en el mar del norte peruano, usando el oxígeno y la temperatura como señales tempranas.",
+      "quote": "For ecosystem‐based management, these results support monitoring and managing co‐occurrence of pelagic taxa jointly, using oxygen and temperature conditions as early indicators of community reorganization under ENSO and climate variability."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

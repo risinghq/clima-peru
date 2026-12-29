@@ -52,7 +52,8 @@
       ],
       "place": "cuenca del río Colca aguas arriba de la represa Condoroma",
       "period": "2030–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, el norte de la cuenca alta del Colca podría recibir mucha más lluvia a fines de siglo.",
@@ -73,7 +74,8 @@
       ],
       "place": "cuenca del río Colca aguas arriba de la represa Condoroma",
       "period": "2070–2100",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Si las emisiones siguen altas, la cuenca alta del Colca podría calentarse más de 4 °C en algunos sectores hacia fines de siglo.",
@@ -97,9 +99,22 @@
       ],
       "place": "cuenca del río Colca aguas arriba de la represa Condoroma",
       "period": "2070–2100",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "Las proyecciones de lluvia y caudal son inciertas, especialmente si las emisiones siguen altas. Los grandes aumentos porcentuales de caudal en la temporada seca pueden representar cantidades pequeñas de agua, porque parten de niveles históricamente bajos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con un modelo los caudales futuros de la cuenca alta del Colca usando proyecciones del clima para 2030–2060 y 2070–2100.",
+    "quote": "This study assesses future water availability under climate-change scenarios using the GR4J hydrological model, calibrated via the PSO algorithm and forced with CMIP6 projections under SSP2-4.5 and SSP5-8.5 for the near-future (2030–2060) and far-future (2070–2100) horizons."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar proyecciones del clima en la operación de la represa Condoroma y en los planes de agua a largo plazo.",
+      "quote": "Incorporating climate-change projections into reservoir operation and long-term water-management strategies will therefore be essential to improve system resilience, since decisions must account not only for projected mean inflow increases but also for uncertainty in the timing, magnitude, and variability of future runoff."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

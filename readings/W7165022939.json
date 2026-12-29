@@ -79,7 +79,10 @@
       ],
       "place": "INIA Vista Florida",
       "period": "2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "En Lambayeque, las imágenes satelitales podrían ser más útiles para vigilar emisiones del arroz entre los 103 y 107 días después de la siembra.",
@@ -101,9 +104,24 @@
       ],
       "place": "INIA Vista Florida",
       "period": "2026",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo se hizo en un solo lugar y durante una sola campaña, con pocos datos. Sus autores indican que las fechas y descriptores necesitan validación en varios lugares y temporadas antes de usarse de forma operativa.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon ocho vuelos e imágenes de satélite con mediciones de gases en una parcela de arroz de Lambayeque durante una campaña.",
+    "quote": "In a single-site, single-season exploratory study at INIA Vista Florida (Lambayeque, Peru), eight UAV flights were paired with eight PlanetScope SuperDove scenes (|Δ|≤1 d) and closed-chamber CH4, N2O and CO2 fluxes under four water regimes (CF, AWD5, AWD10, AWD20; 96 sub-plot × date observations)."
+  },
+  "recommendations": [
+    {
+      "text": "Comprobar las etapas propuestas para vigilar gases en varios lugares y campañas antes de usarlas en la práctica.",
+      "quote": "These exploratory windows and sensor-native descriptors need multi-site, multi-season validation before operational use."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

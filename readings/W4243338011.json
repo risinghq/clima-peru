@@ -36,9 +36,19 @@
       ],
       "place": "Perú",
       "period": "en los próximos años",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El texto no indica cuánto aumentarían las emisiones ni en qué años. La predicción no permite afirmar por sí sola que ese aumento cause daños concretos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon dos formas de predecir las emisiones de dióxido de carbono en Perú con datos anuales del Banco Mundial.",
+    "quote": "Ante ello, la presente investigación tiene como principal objetivo encontrar el mejor modelo de predicción de las emisiones de dióxido de carbono (CO2) en el Perú, mediante la evaluación comparativa de los métodos ARIMA y Redes Neuronales Artificiales."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

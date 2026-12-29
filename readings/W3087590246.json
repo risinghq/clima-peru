@@ -78,9 +78,30 @@
       ],
       "place": "Madre de Dios",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no mide si las intervenciones redujeron la deforestación. Además, el uso observado después de perder bosque puede ser temporal y no reflejar la causa de largo plazo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes de pérdida de bosque de 2001 a 2014, datos de ubicación y encuestas en Madre de Dios y otros cuatro lugares.",
+    "quote": "This study consists of three parts, that is, assessments of (1) DD drivers, (2) REDD+ interventions, and (3) their alignment."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar si otras acciones atienden a quienes realizan minería en Madre de Dios.",
+      "quote": "Further re-search is needed to verify whether other interventions target mining agents specifically or if indeed this driver is currently not addressed sufficiently."
+    },
+    {
+      "text": "Adaptar las acciones para reducir la pérdida de bosque a las condiciones de cada lugar.",
+      "quote": "This calls for a locally tailored ap-proach when designing and implementing REDD+ interventions."
+    },
+    {
+      "text": "Investigar cómo cambian con el tiempo las causas de la pérdida y el deterioro de los bosques.",
+      "quote": "These dynamics should be studied in more detail, and be taken duly into account when designing, im-plementing or evaluating REDD+ interventions."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

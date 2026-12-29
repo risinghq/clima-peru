@@ -45,9 +45,20 @@
       ],
       "place": "zona rural de Anta",
       "period": "2017",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion",
+        "mitigacion"
+      ]
     }
   ],
   "limits": "No permite saber si la reducción se mantiene durante varios años ni si produce los mismos resultados en otras zonas rurales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Encuestaron y registraron viviendas rurales de Anta, Cusco, y evaluaron el aporte de cuatro estrategias para abrigarlas.",
+    "quote": "En una segunda parte se aplicó una encuesta y registro de las viviendas, lo que ayudó a definir los parámetros de confort térmico en la zona de estudio."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

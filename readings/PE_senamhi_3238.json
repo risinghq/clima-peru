@@ -42,9 +42,22 @@
       ],
       "place": "Ica",
       "period": "1997-1998",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El informe no permite atribuir cada daño únicamente a El Niño, porque no separa sus efectos de otras causas. Sus pronósticos podían anticipar la ocurrencia, pero no su intensidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura del aire y lluvia en la costa peruana durante los fenómenos de El Niño de 1982-83 y 1997-98.",
+    "quote": "Relacionando el fenómeno actual, con el ocurrido los años 1982-83 (Fig. N\" 1), podemos decir lo siguiente :"
+  },
+  "recommendations": [
+    {
+      "text": "Instruir y organizar a la población en prevención de desastres para prepararla para el futuro.",
+      "quote": "Que se instruya y se organice a la población en prevención de desastres, para que estén mejor preparados en elfuturo."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

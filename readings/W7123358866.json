@@ -53,9 +53,34 @@
       ],
       "place": "mar frente a La Punta",
       "period": "2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Cada combinación de luz y agua profunda se probó en una sola bolsa, por lo que no se puede separar bien su efecto de la variación natural. El experimento tampoco permite saber si los cambios se mantendrían en el mar abierto o con afloramientos repetidos.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon comunidades de organismos marinos en bolsas con distintas cantidades de luz y agua profunda frente al Callao, del 28 de febrero al 3 de abril de 2020.",
+    "quote": "During the CUSCO campaign, eight off-shore mesocosms were deployed to simulate varying upwelling intensities (0%, 15%, 30%, and 45% deep-water addition) under high-light (HL) and low-light (LL) scenarios representing austral summer and winter conditions."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cómo influyen las larvas de peces en las comunidades marinas mediante bolsas paralelas sin larvas.",
+      "quote": "Future studies could disentangle these factors by maintaining parallel mesocosms without fish larvae or by explicitly incorporating higher‐trophic‐level manipulations into the experimental design."
+    },
+    {
+      "text": "Combinar observaciones en el mar con experimentos en bolsas para investigar los efectos de la luz y el afloramiento.",
+      "quote": "Future studies integrating high‐resolution field monitoring with mesocosm experiments will be essential to validate and refine our understanding of how variable upwelling intensity and light conditions drive protistan plankton dynamics in the HCS."
+    },
+    {
+      "text": "Variar también la temperatura del agua en futuros experimentos para conocer cómo interactúa con otros factores.",
+      "quote": "Especially incorporating water temperature as an additional manipulated factor in such experiments would further clarify how multiple environmental drivers interact to shape community composition, trophic strategies, and ecosystem functioning."
+    },
+    {
+      "text": "Investigar cómo el parasitismo afecta la captura de carbono y su traslado hacia las profundidades del mar.",
+      "quote": "Yet, parasitism has been associated with enhanced particulate carbon fluxes, highlighting the need to quantify these opposing mechanisms (Anderson et al. 2023)."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

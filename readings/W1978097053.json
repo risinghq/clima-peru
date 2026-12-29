@@ -42,7 +42,8 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 2
+      "interest": 2,
+      "responses": []
     },
     {
       "message": "En los diarios peruanos, la adaptación al cambio climático recibió menos atención que la reducción de emisiones.",
@@ -57,9 +58,17 @@
       ],
       "place": "Perú",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El texto proporcionado no precisa qué diarios ni qué años se analizaron. Por eso no permite saber si los resultados representan a toda la prensa peruana o siguen vigentes.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron el contenido de noticias sobre cambio climático en diarios del Perú y compararon las de periodistas peruanos con las de agencias.",
+    "quote": "Additionally, the role of foreign voices is assessed by comparing the coverage by Peruvian reporters with the coverage by wire services, and by determining the types of sources present in the articles."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

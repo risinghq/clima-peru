@@ -100,7 +100,8 @@
       ],
       "place": "Tarata",
       "period": "1964–2013",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Tacna, los episodios de calor extremo durante el día aumentaron en casi todas las estaciones, salvo Calana.",
@@ -122,9 +123,26 @@
       ],
       "place": "estaciones meteorológicas de Tacna",
       "period": "1964–2013",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite atribuir los cambios únicamente a las emisiones ni extenderlos a todo el Perú. Sus resultados corresponden a estaciones de la región Tacna y al periodo 1964–2013.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon temperaturas de estaciones meteorológicas con datos reconstruidos y analizaron cambios de temperatura en Tacna entre 1964 y 2013.",
+    "quote": "This paper analyzes trends in annual time series of maximum (TX), minimum (TN), and mean (TM) temperatures recorded at meteorological stations of the Servicio Nacional Meteorológico e Hidrológico of Peru (SENAMHI) and those obtained through NASA’s MERRA-2 reanalysis (Modern Era Retrospective Analysis for Research and Applications, Version 2); as well as temperature-derived climate change indices in the Tacna region, Peru, between 1964 and 2013."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar y controlar más los nevados y glaciares andinos ante el riesgo de retroceso.",
+      "quote": "Furthermore, the upward trend in daytime temperatures in the Andes Mountains Range (+0.062 °C yr -1 ) suggests a greater risk of glacial retreat, which requires greater control and monitoring of Andean snow-capped mountains and glaciers."
+    },
+    {
+      "text": "Basar las decisiones de producción agrícola en datos sobre cambios del clima para definir límites adecuados para los cultivos.",
+      "quote": "Therefore, agricultural production decisions should be based on evidence (climate change indices) that allow for the definition of agroclimatic thresholds."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

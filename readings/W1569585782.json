@@ -39,9 +39,17 @@
       ],
       "place": "región noreste amazónica del Perú",
       "period": "finales del siglo XXI",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El trabajo usa un pseudoescenario y dos simulaciones, por lo que no permite afirmar cuánto lloverá exactamente en el futuro. Los efectos también cambian según la simulación y el lugar del Perú.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Simularon el clima del noreste amazónico del Perú con temperaturas del aire y el océano 3 K mayores y lo compararon con proyecciones para finales del siglo XXI.",
+    "quote": "Para ello, fue realizado la simulación numérica de pseudoescenario de cambio climático (PEC) con el modelo climático regional RegCM4, en el cual la temperatura atmosférica y oceánica fueron aumentadas en 3K."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

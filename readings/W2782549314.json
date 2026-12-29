@@ -44,9 +44,32 @@
       ],
       "place": "fundo El Bosque, provincia de Tambopata",
       "period": "2012",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La estimación corresponde al fundo El Bosque y no permite generalizar a todos los bosques de Madre de Dios. Los autores señalan que medir por especie o usar árboles tumbados podría dar mayor precisión.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron árboles y recogieron muestras de hojas y otras plantas en 10 parcelas del fundo El Bosque, en Tambopata, para calcular el carbono almacenado.",
+    "quote": "No obstante debemos indicar que los resultados obtenidos fueron efectuados de la medición de 533 individuos distribuidos en las 10 parcelas y sub-parcelas de muestreo."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar cuánto carbono almacena cada especie de árbol en la Amazonía.",
+      "quote": "Efectuar estudios de Stock de carbono por especie, puesto que los resultados obtenidos nos darán una mayor precisión al momento de cuantificar stock de Carbono."
+    },
+    {
+      "text": "Medir árboles tumbados en el fundo El Bosque para calcular el carbono almacenado.",
+      "quote": "Realizar la misma tesis con el método destructivo o medición de árboles tumbados, puesto que ello implica en una mayor precisión al momento de determinar el stock de carbono."
+    },
+    {
+      "text": "Medir el carbono almacenado en otro bosque del mismo tipo para comparar los resultados.",
+      "quote": "Realizar investigaciones similares en otro lugar, con el mismo tipo de bosque para poder comparar resultados"
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

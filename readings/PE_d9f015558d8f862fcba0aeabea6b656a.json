@@ -51,7 +51,8 @@
       ],
       "place": "zona costera frente a Máncora",
       "period": "noviembre–diciembre 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Huacho aparecieron especies capaces de causar mareas rojas, junto con el plancton dominante de diatomeas.",
@@ -72,9 +73,26 @@
       ],
       "place": "bahía de Huacho",
       "period": "noviembre 2018",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las campañas fueron puntuales y no permiten describir cómo cambian estas condiciones durante todo el año. La presencia de especies capaces de causar mareas rojas no demuestra que haya ocurrido una floración dañina.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Tomaron muestras y midieron el agua y la vida marina frente a Huacho del 22 al 29 de noviembre y frente a Máncora del 5 al 13 de diciembre de 2018.",
+    "quote": "Los trabajos de mar, a bordo de la embarcación Imarpe IV (Fig. 5, Anexo), se realizaron del 22 al 29 de noviembre 2018 en la bahía de Huacho (Fig. 6, Anexo), y entre el 5 y 13 de diciembre 2018 en la zona norte frente a Máncora (Fig. 7, Anexo)."
+  },
+  "recommendations": [
+    {
+      "text": "Vigilar los eventos oceánicos extremos en Huacho y Máncora para alimentar sistemas de alerta temprana.",
+      "quote": "Se recomienda continuar monitoreando ambas zonas piloto, vigilando la ocurrencia de eventos extremos oceánicos asociados al cambio climático, como insumo para sistemas de alerta temprana; y estimar periódicamente la vulnerabilidad socio-ecológica al cambio climático para evaluar la eficacia de las medidas de adaptación actuales o futuras que se vayan a implementar."
+    },
+    {
+      "text": "Evaluar periódicamente la vulnerabilidad de las comunidades y los ecosistemas de Huacho y Máncora ante el cambio climático.",
+      "quote": "Se recomienda continuar monitoreando ambas zonas piloto, vigilando la ocurrencia de eventos extremos oceánicos asociados al cambio climático, como insumo para sistemas de alerta temprana; y estimar periódicamente la vulnerabilidad socio-ecológica al cambio climático para evaluar la eficacia de las medidas de adaptación actuales o futuras que se vayan a implementar."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -40,7 +40,8 @@
       ],
       "place": "Perú",
       "period": "2003–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En el Perú, septiembre fue el mes con más incendios detectados entre 2003 y 2017.",
@@ -59,9 +60,34 @@
       ],
       "place": "Perú",
       "period": "2003–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El satélite no detecta todos los incendios, sobre todo los pequeños, breves o cubiertos por nubes. Los autores señalan que 15 años no bastan para evaluar el efecto del cambio climático y que las tendencias deben confirmarse con otros satélites y más años.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los focos de calor detectados por satélite en América del Sur entre 2003 y 2017, por país, mes y año.",
+    "quote": "The data were categorized according to country, month and year in order to analyze trends and seasonal and spatial variations."
+  },
+  "recommendations": [
+    {
+      "text": "Analizar datos de otros satélites para confirmar las tendencias y los cambios anuales de incendios en América del Sur.",
+      "quote": "Despite the AQUA has being used as reference satellite by the INPE, data from others satellites should be analyzed in order to confirm the trends and annual changes in the wildland fire occurrence found in this study."
+    },
+    {
+      "text": "Investigar las diferencias en los incendios entre regiones de cada país de América del Sur, sobre todo los más extensos.",
+      "quote": "Future studies that address the differences in the wildland fire occurrence in different regions and states of each country, especially in those with large territorial extension, are recommended in order to obtain more accurate data at a higher spatial resolution."
+    },
+    {
+      "text": "Analizar los cambios en el uso del suelo y otros factores que influyen en los incendios en América del Sur.",
+      "quote": "Analyses of other factors that influence wildland fire occurrence, such as changes in land use, should be done in order to justify the found results."
+    },
+    {
+      "text": "Continuar evaluando los datos de los años siguientes para confirmar las tendencias de incendios en América del Sur.",
+      "quote": "Also, data from the next years need to continue being evaluated to confirm the trends observed in this study."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

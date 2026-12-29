@@ -69,7 +69,8 @@
       ],
       "place": "cuenca de la laguna Sibinacocha",
       "period": "1984–2019",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la cuenca de Sibinacocha, la nieve retrocedió más en las zonas situadas a menor altura.",
@@ -92,9 +93,22 @@
       ],
       "place": "cuenca de la laguna Sibinacocha",
       "period": "1984–2019",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El análisis se basa en imágenes de satélite y datos meteorológicos reconstruidos. No permite atribuir la pérdida de nieve a una causa específica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon datos de temperatura y precipitación con 35 imágenes de satélite de la cuenca de Sibinacocha entre 1984 y 2019.",
+    "quote": "The present study evaluates the snow cover in this basin associated with changes in air temperatures and precipitation during the period 1984 to 2019."
+  },
+  "recommendations": [
+    {
+      "text": "Investigar más en la cuenca de Sibinacocha para apoyar decisiones sobre agricultura, manejo del agua y biodiversidad.",
+      "quote": "In fact, from this contribution of the study comes the need to carry out more research in this region, especially to support decisions covering agriculture, water resources management and biodiversity studies."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

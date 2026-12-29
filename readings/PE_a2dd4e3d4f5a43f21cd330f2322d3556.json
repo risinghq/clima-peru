@@ -47,9 +47,24 @@
       ],
       "place": "Central Hidroeléctrica de Callahuanca",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El trabajo demuestra la metodología en la Central Hidroeléctrica de Callahuanca, pero no cuantifica cuánto bajaron los costos ni prueba sus resultados en otras centrales. Para adaptarla se necesitan mediciones y parámetros propios de cada unidad.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Midieron potencia y rendimiento a distintas cargas en los cuatro grupos de la central Callahuanca, incluyendo la temperatura del agua.",
+    "quote": "El procedimiento inicia con las pruebas de potencias y rendimientos a diversas condiciones de carga practicadas a la central en estudio."
+  },
+  "recommendations": [
+    {
+      "text": "Aplicar el método propuesto en centrales hidroeléctricas con grupos gemelos para ajustar el agua y la potencia de cada unidad.",
+      "quote": "Por lo tanto, es necesario aplicar la metodología propuesta con la finalidad de lograr el mejor ajuste de caudal y potencia operativa de cada unidad para la condición de máxima eficiencia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

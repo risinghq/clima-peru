@@ -55,7 +55,8 @@
       ],
       "place": "Perú",
       "period": "2000–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el Perú, las zonas de transición hacia la llanura amazónica concentran el mayor riesgo de erosión por la lluvia.",
@@ -73,7 +74,8 @@
       ],
       "place": "Amazonía baja peruana",
       "period": "2000–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la Amazonía central del Perú, aumentó el poder erosivo de la lluvia en dos temporadas, pero bajó en el norte y sur de la selva baja.",
@@ -92,9 +94,26 @@
       ],
       "place": "Amazonía peruana",
       "period": "2000–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El producto subestima las tormentas extremas en algunas regiones, lo que puede reducir la erosividad calculada. La escasez de estaciones limita la corrección, especialmente en la región 8.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon el poder de desgaste de la lluvia en el Perú entre 2000 y 2020, combinando datos de satélite con registros de estaciones meteorológicas.",
+    "quote": "This study evaluates the performance of a new gridded dataset of RE and ED in Peru (PISCO_reed) by merging data from the IMERG v06 product, through a new calibration approach with hourly records of automatic weather stations, during the period of 2000-2020."
+  },
+  "recommendations": [
+    {
+      "text": "Instalar sistemas de seguimiento de la erosión y los sedimentos en cuencas experimentales del Perú.",
+      "quote": "We must understand the physical processes of soil erosion, for this reason it is important to implement a monitoring system for erosion and sediment production in experimental basins."
+    },
+    {
+      "text": "Incluir la erosión del suelo en la política nacional del Perú, identificando y vigilando las zonas agrícolas más vulnerables.",
+      "quote": "For this reason, soil erosion in Peru should be part of Urgent National Policy, aiming at the identification and monitoring of areas more vulnerable to the loss of agricultural soils and promoting actions to prevent, mitigate or reverse its effects on desertification and soil degradation processes [27,28]."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

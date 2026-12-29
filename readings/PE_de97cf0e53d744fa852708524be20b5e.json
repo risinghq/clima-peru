@@ -44,7 +44,8 @@
       ],
       "place": "provincia de Acomayo",
       "period": "2000–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Acomayo, entre 2000 y 2017 hubo lluvias algo escasas durante la siembra y lluvias en abril, mayo y junio.",
@@ -65,7 +66,8 @@
       ],
       "place": "provincia de Acomayo",
       "period": "2000–2017",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Acomayo, producir más alimentos no evitó que muchas familias pasaran meses con comida insuficiente entre 2000 y 2017.",
@@ -85,7 +87,8 @@
       ],
       "place": "provincia de Acomayo",
       "period": "2000–2017",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "Hacia 2050, la producción de papa podría aumentar en Acomayo en un escenario de mayor temperatura y menos lluvias.",
@@ -109,9 +112,34 @@
       ],
       "place": "provincia de Acomayo",
       "period": "hacia 2050",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "El estudio no permite afirmar que la variabilidad climática haya causado por sí sola los cambios en la producción, porque también influyeron el área sembrada y cosechada. Las proyecciones hasta 2050 dependen de que continúen las tendencias observadas y no evalúan otros cambios económicos o sociales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de producción, temperatura y lluvias de Acomayo entre 2000 y 2017 y los usaron para calcular la producción hasta 2050.",
+    "quote": "Para ello se analizó la información de la producción agroalimentaria proporcionada por el Ministerio de Agricultura y Riego y la información de las variaciones climatológicas del Servicio Nacional de Meteorología e Hidrología del Perú – SENAMHI, de los años 2000 al 2017, utilizando la regresión lineal simple con la información de cada variable independiente cosecha, temperatura y precipitaciones y se analizó la influencia de los factores que intervienen en la producción agroalimentaria con el análisis de regresión lineal múltiple."
+  },
+  "recommendations": [
+    {
+      "text": "Priorizar obras de riego con apoyo técnico para cuidar y usar el agua en Acomayo.",
+      "quote": "A la organización comunal, autoridades locales y regionales priorizar obras de infraestructura de riego, acompañadas de apoyo técnico para la siembra, cosecha, mantenimiento y conservación del agua., forestación y reforestación con especies nativas como la qeuña, el molle, el pino, el qolle etc."
+    },
+    {
+      "text": "Capacitar y asesorar a los agricultores de Acomayo sobre cambio climático y producción de alimentos.",
+      "quote": "A las autoridades locales, regionales y nacionales priorizar la presencia del estado en la Provincia de Acomayo a través de capacitación, asesoramiento y apoyo técnico en temas relacionados al cambio climático y la producción agroalimentaria."
+    },
+    {
+      "text": "Gestionar más estaciones de medición del clima para contar con datos de temperatura y lluvia por distrito en Acomayo.",
+      "quote": "Recomendar a los gobiernos locales y/o regionales la gestión ante SENAMHI para la instalación de mayor número de estaciones agrometeorologícas y ubicarlas estratégicamente a efectos de cubrir con la información de temperatura y precipitación más específica por distrito."
+    },
+    {
+      "text": "Investigar en distritos de Acomayo la relación entre clima, producción de alimentos, desnutrición y anemia.",
+      "quote": "Realizar investigaciones en áreas específicas de distrito o zona de estación agrometeorológica a efectos de contar con información más exacta de temperatura, precipitación, la producción de alimentos y su relación con los niveles de desnutrición crónica y anemia."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

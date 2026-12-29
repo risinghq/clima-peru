@@ -63,7 +63,8 @@
       ],
       "place": null,
       "period": "setiembre 2020–abril 2021",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Perú, la falta de lluvia dañó cultivos y favoreció la propagación de incendios, aunque muchos cultivos se recuperaron.",
@@ -84,7 +85,10 @@
       ],
       "place": null,
       "period": "noviembre 2020 y febrero 2021",
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "adaptacion"
+      ]
     },
     {
       "message": "En partes de Huancavelica, Junín, La Libertad y Puno hubo sequías extraordinarias, sin precedentes recientes, en noviembre o febrero.",
@@ -112,9 +116,17 @@
       ],
       "place": "Pilchaca, Lircay, Crucero, Putina, Salpo y Huayao",
       "period": "noviembre 2020 y febrero 2021",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "La pandemia redujo a 78% la información de las estaciones convencionales y la Amazonía tuvo menos puntos de observación. El informe no permite atribuir todas las lluvias o sequías únicamente a La Niña, porque también intervinieron factores locales y la circulación atmosférica.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron registros de lluvia de estaciones meteorológicas del Perú entre el 1 de setiembre de 2020 y el 30 de abril de 2021.",
+    "quote": "Los datos utilizados son los registros de precipitación del 1 de setiembre del 2020 al 30 de abril del 2021, tomados en las estaciones meteorológicas convencionales de la red del SENAMHI-Perú emplazadas a nivel nacional en las regiones andino-costera y andino-amazónica, siendo la región amazónica la que presenta una menor densidad de puntos de observación."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

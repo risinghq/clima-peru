@@ -49,9 +49,30 @@
       ],
       "place": "tres regiones de los Andes peruanos",
       "period": "2009–2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los datos abarcan áreas grandes y no describen cambios puntuales. El estudio no permite afirmar efectos directos sobre cultivos, glaciares o lluvias porque no incorporó esas variables ni validó los resultados ampliamente con estaciones en tierra.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron datos mensuales de temperatura del mar y del aire medido por satélite en tres regiones andinas, de septiembre de 2009 a septiembre de 2023.",
+    "quote": "Se descargaron los datos de la temperatura cercana a la superficie medidos por el sensor AIRS para tres regiones andinas, para tres alturas geopotenciales de 500hPa, 400hPa y 300hPa."
+  },
+  "recommendations": [
+    {
+      "text": "Incorporar datos de otros satélites y mediciones en tierra para comprender la influencia de El Niño y La Niña en la temperatura del aire.",
+      "quote": "Para una mejor comprensión de la influencia de los eventos El Niño – La Niña sobre la temperatura del aire, se puede ampliar el rango de datos, considerando datos de otros sensores o plataformas satelitales, así como la incorporación de datos in situ."
+    },
+    {
+      "text": "Usar datos satelitales y mediciones en tierra para comprender cómo los cambios de temperatura afectan a los glaciares de los Andes peruanos.",
+      "quote": "Para comprender como esto afecta a los glaciares de los andes peruano se requieren datos con menor resolución espacial y de datos in situ."
+    },
+    {
+      "text": "Ampliar el análisis de la temperatura del aire a otras alturas sobre los Andes peruanos.",
+      "quote": "El estudio se puede ampliar para otras altitudes menores 300hPa, como a 250hPa, también se puede trabajar con la temperatura de brillo de sensores multiespectrales."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

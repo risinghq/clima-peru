@@ -64,7 +64,10 @@
       ],
       "place": "Puno, Lima y Moquegua",
       "period": null,
-      "interest": 4
+      "interest": 4,
+      "responses": [
+        "mitigacion"
+      ]
     },
     {
       "message": "La central solar Rubí en Moquegua tendría una huella de más de medio millón de toneladas equivalentes de dióxido de carbono durante su vida útil.",
@@ -87,9 +90,19 @@
       ],
       "place": "Central Solar Rubí",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El análisis solo considera tres sistemas fotovoltaicos y usa una herramienta de cálculo propia. No permite generalizar estos resultados a todos los sistemas solares del Perú ni compararlos con otras fuentes de energía.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon la energía invertida y las emisiones durante la vida útil de tres sistemas solares en Puno, el techo del Instituto de Ingenieros de Minas del Perú y Moquegua.",
+    "quote": "Para ello, se realizó un balance energético o energy payback time (EPBT) y un dimensionamiento de la huella de carbono que produce cada sistema en su tiempo de vida."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

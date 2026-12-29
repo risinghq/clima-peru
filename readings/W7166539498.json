@@ -76,9 +76,34 @@
       ],
       "place": "cordillera Blanca",
       "period": "1984–2018",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El estudio examinó una selección de glaciares y no permite calcular la pérdida de toda la cordillera. Los trazos de los participantes tuvieron errores y variaron considerablemente.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon los contornos de glaciares de la cordillera Blanca trazados por participantes en imágenes satelitales de 1984 y 2018.",
+    "quote": "Participants mapped glacier change from Landsat imagery for two different years, 1984 and 2018, with analysis of glacier extents mapped by both ‘expert’ and ‘non-expert’ participant groups supporting assessment of the value of GlacierMap as a data generation activity."
+  },
+  "recommendations": [
+    {
+      "text": "Capacitar a quienes participan en proyectos de ciencia ciudadana para que puedan completar la tarea.",
+      "quote": "Appropriate training is essential to equip participants with the skillset required for successful completion of the exercise (and data generation)."
+    },
+    {
+      "text": "Revisar la calidad de los datos reunidos por participantes en proyectos de ciencia ciudadana.",
+      "quote": "Quality checks by researchers are required and an important part of the process, e.g. manual removal of scribbles within GlacierMap."
+    },
+    {
+      "text": "Probar las herramientas con las personas a quienes están dirigidas antes de difundirlas ampliamente.",
+      "quote": "Piloting tools with target groups prior to wider rollout is important for testing this."
+    },
+    {
+      "text": "Facilitar el acceso presencial a herramientas digitales cuando las personas afectadas tengan acceso limitado.",
+      "quote": "In cases such as this, in-person engagement that makes digital tools ac-cessible should be an integral part of the research design."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

@@ -53,7 +53,8 @@
       ],
       "place": "glaciar Llaca",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el glaciar Llaca, tras el frente, las mayores pérdidas de hielo ocurrieron junto a paredes de hielo expuesto y pozas de deshielo.",
@@ -72,7 +73,8 @@
       ],
       "place": "glaciar Llaca",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "El terreno junto a la laguna Llaca se hundió en dos zonas, señal de que podría haber hielo enterrado.",
@@ -95,9 +97,17 @@
       ],
       "place": "laguna Llaca",
       "period": "2014–2015",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Las mediciones abarcan un año y solo una parte del glaciar y de la zona junto a la laguna. El movimiento de rocas y otras formas de la superficie puede afectar la interpretación de los cambios de altura en puntos individuales.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Compararon imágenes aéreas de la parte baja del glaciar Llaca y la laguna cercana, tomadas en 2014 y 2015.",
+    "quote": "Using a custom designed hexacopter built for high-altitude (4000–6000 m a. s. l. ) operation, we completed repeat aerial surveys (2014 and 2015) of the debris-covered Llaca Glacier tongue and proglacial lake system."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

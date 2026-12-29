@@ -46,7 +46,8 @@
       ],
       "place": "altiplano peruano y boliviano",
       "period": "última glaciación",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "Durante la última glaciación, el lago Titicaca habría enviado mucho más agua hacia el sur que en tiempos recientes.",
@@ -66,9 +67,17 @@
       ],
       "place": "lago Titicaca",
       "period": "última glaciación",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     }
   ],
   "limits": "Los cálculos dependen de supuestos sobre la evaporación, la lluvia y la humedad durante la glaciación. El autor señala que entonces no se contaba con una fecha precisa para la última glaciación y los antiguos lagos del altiplano.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las condiciones de la última glaciación en el altiplano de Perú y Bolivia con datos del clima y del agua de los lagos.",
+    "quote": "Starting from the present climatic conditions at the snow line and the altitudinal gradient of the air temperature near the ground the paper discusses the different values of the climatic elements which resulted in the depression of the snow line during the ice age."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

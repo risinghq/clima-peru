@@ -47,7 +47,8 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "1920–2014",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En el río Rímac, los caudales máximos podrían seguir bajando durante las próximas décadas.",
@@ -69,9 +70,19 @@
       ],
       "place": "cuenca del río Rímac",
       "period": "2020–2050",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "adaptacion"
+      ]
     }
   ],
   "limits": "El informe atribuye la caída observada a las obras de regulación y trasvase y a un clima de menor aporte pluviométrico, pero no separa cuánto corresponde a cada causa. La proyección no permite saber cómo cambiará cada crecida concreta.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los caudales máximos anuales del río Rímac de 1920 a 2014 en tramos de 20 años y proyectaron sus cambios hasta 2050.",
+    "quote": "Se ha realizado el ajuste de 76 muestras o ventana móvil de caudales máximos de 20 años de longitud cada una para todo el período de análisis 1920 - 2014."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

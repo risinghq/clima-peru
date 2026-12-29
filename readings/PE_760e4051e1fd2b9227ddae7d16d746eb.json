@@ -44,9 +44,28 @@
       ],
       "place": "Universidad Nacional del Altiplano Puno",
       "period": "2019",
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "El estudio cubre solo los vehículos de la universidad y un año de registros. La relación con el consumo de combustible no demuestra por sí sola efectos en la salud ni una causa adicional.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Revisaron documentos sobre el combustible consumido por 134 vehículos de la Universidad Nacional del Altiplano en Puno durante 2019 y calcularon sus emisiones.",
+    "quote": "Para la recolección de datos de aplicó la técnica de revisión documental y para el cálculo de la huella de carbono la metodología de emisiones de GEIs."
+  },
+  "recommendations": [
+    {
+      "text": "Definir políticas y acciones internas para compensar las emisiones de la Universidad Nacional del Altiplano.",
+      "quote": "Se recomienda definir políticas y acciones internas con la finalidad de compensar sus emisiones evaluadas a través del cálculo de su Huella de carbono, con fines de convertirse en el mediano plazo en una institución de carbón neutral, que redundaría en el cuidado del medio ambiente."
+    },
+    {
+      "text": "Formar un grupo de especialistas para evaluar de manera permanente las emisiones en la universidad y en la ciudad de Puno.",
+      "quote": "Se sugiere implementar un grupo de trabajo, principalmente con especialistas de ingeniería industrial y derecho ambiental, para realizar evaluaciones permanentes en la Universidad y en la ciudad de Puno, debido a que la medición de la huella de carbono es una herramienta útil de gestión para conocer las conductas o acciones que están contribuyendo a aumentar nuestras emisiones y cómo podemos mejorarlas."
+    }
+  ],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

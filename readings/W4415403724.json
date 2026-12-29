@@ -90,7 +90,8 @@
       ],
       "place": "glaciar Queshque, Cordillera Blanca",
       "period": "2008–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En Queshque, las simulaciones indican que el lago aumentó la pérdida de hielo y redujo las diferencias entre las simulaciones.",
@@ -113,7 +114,8 @@
       ],
       "place": "glaciar Queshque, Cordillera Blanca",
       "period": "2010–2020",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En Queshque, la temperatura subió unos 0,15 °C por década entre 1962 y 2020, mientras el glaciar perdía más hielo del que ganaba.",
@@ -136,9 +138,17 @@
       ],
       "place": "glaciar Queshque, Cordillera Blanca",
       "period": "1962–2020",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El trabajo estudia un solo glaciar, por lo que no permite afirmar que los mismos cambios ocurran igual en toda la Cordillera Blanca o el Perú. Los autores también advierten que el modelo puede sobreestimar la profundidad del lago y el desprendimiento de hielo.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon con modelos los cambios del glaciar Queshque entre 1962 y 2020, usando datos del clima, del terreno bajo el hielo y de cambios en la altura de su superficie.",
+    "quote": "We use observations of glacier surface height change (1962–2008), bed topography, and climatology to evaluate the relative drivers of Queshque's evolution from 1962–2020."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

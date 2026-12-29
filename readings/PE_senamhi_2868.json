@@ -44,7 +44,8 @@
       ],
       "place": "zonas altoandinas de Arequipa, Tacna y Puno",
       "period": "mayo–junio de 2023",
-      "interest": 3
+      "interest": 3,
+      "responses": []
     },
     {
       "message": "En la sierra sur, los pastos perdieron calidad y hubo problemas respiratorios y muertes entre animales vulnerables.",
@@ -70,7 +71,8 @@
       ],
       "place": "sierra sur",
       "period": "mayo–junio de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     },
     {
       "message": "En la sierra central, el frío afectó el rendimiento final de los cultivos sembrados tarde.",
@@ -88,9 +90,17 @@
       ],
       "place": "sierra central",
       "period": "mayo–junio de 2023",
-      "interest": 4
+      "interest": 4,
+      "responses": []
     }
   ],
   "limits": "El análisis cubre solo mayo y junio de 2023 y se basa en estaciones meteorológicas, por lo que no describe cada comunidad. El pronóstico del trimestre siguiente no permite anticipar extremos diarios.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Analizaron los registros diarios de temperatura mínima de estaciones de la región andina entre mayo y junio de 2023.",
+    "quote": "Se han utilizado datos de temperatura mínima del aire registrados diariamente entre mayo – junio 2023, en las estaciones meteorológicas convencionales de la red del SENAMHI-Perú, emplazadas en el ámbito de la región andina (ver Mapa 1)."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }

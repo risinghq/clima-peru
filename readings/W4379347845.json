@@ -56,9 +56,19 @@
       ],
       "place": "cuenca del Marañón, Amazonía peruana",
       "period": null,
-      "interest": 3
+      "interest": 3,
+      "responses": [
+        "mitigacion"
+      ]
     }
   ],
   "limits": "La cifra es una estimación para un campo específico y una comparación entre dos formas de completar los pozos. No permite afirmar que el mismo ahorro se logre en todos los campos petroleros.",
-  "checker": "gpt-6.1-terra"
+  "checker": "gpt-6.1-terra",
+  "method": {
+    "text": "Calcularon las emisiones y el consumo de energía de pozos con y sin control autónomo del flujo en un campo petrolero de la Amazonía peruana.",
+    "quote": "For example, the amounts of carbon intensity, GHG emission and energy consumption from the field have been estimated to been reduced by up to 56%, 64% and 78% respectively with AICD completions compared to a case of non-AICD completion such as stand-alone screen (SAS) was installed in the wells instead."
+  },
+  "recommendations": [],
+  "describer": "gpt-6.1-terra",
+  "labeller": "gpt-6.1-terra"
 }
