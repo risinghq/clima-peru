@@ -1,0 +1,97 @@
+{
+  "study": {
+    "id": "W4399480820",
+    "title": "Extreme coastal El Niño events are tightly linked to the development of the Pacific Meridional Modes",
+    "year": 2024,
+    "kind": "article",
+    "source": "npj Climate and Atmospheric Science",
+    "authors": [
+      {
+        "name": "Cristian Martinez‐Villalobos",
+        "institutions": [
+          "Universidad Adolfo Ibáñez",
+          "Data Observatory Foundation"
+        ]
+      },
+      {
+        "name": "Boris Dewitte",
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université Toulouse III - Paul Sabatier",
+          "Universidad Católica del Norte",
+          "Centre Européen de Recherche et de Formation Avancée en Calcul Scientifique",
+          "Climat, Environnement, Couplages et Incertitudes"
+        ]
+      },
+      {
+        "name": "René Garreaud",
+        "institutions": [
+          "Center for Climate and Resilience Research",
+          "Universidad de Chile"
+        ]
+      },
+      {
+        "name": "Leandra Loyola",
+        "institutions": [
+          "Universidad Adolfo Ibáñez"
+        ]
+      }
+    ],
+    "citations": 38,
+    "doi": "10.1038/s41612-024-00675-5",
+    "url": "https://doi.org/10.1038/s41612-024-00675-5",
+    "open_url": "https://www.nature.com/articles/s41612-024-00675-5.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "Una Niña costera puede traer mucha menos lluvia al mar frente al norte del Perú y Ecuador.",
+      "explanation": "Los autores calcularon la lluvia asociada a distintos eventos con datos del Pacífico y simulaciones. La menor lluvia podría acompañar sequías en una región ya árida.",
+      "quote": "For example, Coastal La Ni˜na event of type 2 are associated with a decrease in precipitation in the Ni˜no 1+2 region of more than 50% (50th percentile).",
+      "figure": {
+        "value": "50 %",
+        "meaning": "Reducción de lluvia superada en la mitad de eventos"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "mar frente a Perú y Ecuador",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En el mar frente a Perú y Ecuador, un Niño costero intenso como el de 2017 sería poco frecuente.",
+      "explanation": "Los autores estimaron la frecuencia con simulaciones basadas en registros del Pacífico. El intervalo entre eventos puede variar mucho alrededor del promedio.",
+      "quote": "Events with an anomaly comparable to the 2017 event (about 1\noC) are very rare, occurring on average approx\u0002imately once every 90 years for Coastal El Ni˜no\nevents.",
+      "figure": {
+        "value": "90 años",
+        "meaning": "Intervalo promedio estimado entre eventos de esa intensidad"
+      },
+      "kind": "observado",
+      "zones": [
+        "mar"
+      ],
+      "regions": [],
+      "topics": [
+        "oceano",
+        "el-nino",
+        "riesgos"
+      ],
+      "place": "mar frente a Perú y Ecuador",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El registro observado es demasiado corto para estimar por sí solo la frecuencia de estos eventos. Las estimaciones dependen de simulaciones y los intervalos reales entre eventos pueden variar mucho.",
+  "checker": "gpt-6.1-terra"
+}

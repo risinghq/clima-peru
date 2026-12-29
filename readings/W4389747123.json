@@ -1,0 +1,105 @@
+{
+  "study": {
+    "id": "W4389747123",
+    "title": "Inventario Nacional de Glaciares y Lagunas de Origen Glaciar 2023",
+    "year": 2023,
+    "kind": "report",
+    "source": null,
+    "authors": [
+      {
+        "name": "Yadira Curo",
+        "institutions": []
+      },
+      {
+        "name": "Gladis Celmi",
+        "institutions": []
+      },
+      {
+        "name": "Mayra Mejía",
+        "institutions": []
+      },
+      {
+        "name": "Juan de Dios Fernández Vega",
+        "institutions": []
+      }
+    ],
+    "citations": 10,
+    "doi": "10.36580/inaigem.document17",
+    "url": "https://doi.org/10.36580/inaigem.document17",
+    "open_url": "https://doi.org/10.36580/inaigem.document17"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "El Perú perdió más de la mitad de la superficie de sus glaciares en casi seis décadas.",
+      "explanation": "El inventario comparó imágenes de satélite con los registros del primer inventario nacional. La pérdida reduce las reservas de hielo que alimentan ríos y lagunas.",
+      "quote": "Teniendo como referencia al primer Inventario Nacional de Glaciares, publicado por Hidrandina \nen el año 1989, se ha estimado una pérdida de 1348.75 km2 de superficie glaciar en 58 años, \nsiendo 56.22 % el porcentaje total de pérdida.",
+      "figure": {
+        "value": "56,22 %",
+        "meaning": "Superficie glaciar perdida"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "Perú",
+      "period": "1962–2020",
+      "interest": 5
+    },
+    {
+      "message": "En el Perú, más de la mitad de los glaciares están en pendientes propensas a avalanchas.",
+      "explanation": "El inventario examinó la inclinación del terreno donde se encuentran los glaciares. Esto ayuda a identificar zonas donde hacen falta estudios detallados de peligro.",
+      "quote": "Tal es el caso de la pendiente, cuyos resultados indican que \nel 59 % de los glaciares a nivel nacional se encuentran en pendientes superiores a los 25°, \nhaciéndolos susceptibles a generar desplomes o avalanchas que podrían afectar a las \npoblaciones y ecosistemas situados cuenca abajo.",
+      "figure": {
+        "value": "59 %",
+        "meaning": "Glaciares en pendientes pronunciadas"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares",
+        "riesgos"
+      ],
+      "place": "Perú",
+      "period": "2020",
+      "interest": 4
+    },
+    {
+      "message": "En Lima, catorce lagunas junto a glaciares podrían seguir creciendo y representar un peligro.",
+      "explanation": "El inventario identificó estas lagunas mediante imágenes de satélite. Su ubicación sirve para orientar estudios más detallados sobre los peligros para las poblaciones.",
+      "quote": "En el departamento de Lima, 939 son lagunas periglaciares y 14 son proglaciares; \nestas últimas cubren una superficie de 0.64 km2 y presentan potencial de seguir cre\u0002ciendo y representar peligro (figura 109).",
+      "figure": {
+        "value": "14 lagunas",
+        "meaning": "Lagunas en contacto con glaciares"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "glaciares",
+        "riesgos",
+        "agua"
+      ],
+      "place": "departamento de Lima",
+      "period": "2020",
+      "interest": 3
+    }
+  ],
+  "limits": "El inventario usa imágenes de 2020 y no incluye lagunas menores de 5 000 metros cuadrados. La inclinación y la ubicación de las lagunas ayudan a identificar posibles peligros, pero no determinan por sí solas el riesgo para una población.",
+  "checker": "gpt-6.1-terra"
+}

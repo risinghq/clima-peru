@@ -1,0 +1,104 @@
+{
+  "study": {
+    "id": "W7162004707",
+    "title": "Are the Poor More Exposed to Climate Hazards in Latin America?",
+    "year": 2026,
+    "kind": "report",
+    "source": "World Bank, Washington, DC eBooks",
+    "authors": [
+      {
+        "name": "Ben James Brunckhorst",
+        "institutions": []
+      },
+      {
+        "name": "Miki Khanh Doan",
+        "institutions": []
+      },
+      {
+        "name": "Alejandro De la Fuente",
+        "institutions": []
+      },
+      {
+        "name": "Samuel Freije-Rodríguez",
+        "institutions": []
+      },
+      {
+        "name": "Catalina García",
+        "institutions": []
+      },
+      {
+        "name": "Minh Cong Nguyen",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1596/1813-9450-11389",
+    "url": "https://doi.org/10.1596/1813-9450-11389",
+    "open_url": "https://openknowledge.worldbank.org/bitstreams/658ae251-fed0-40e9-baef-02435ca83a55/download"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En el Perú, las personas pobres están más expuestas a peligros climáticos que quienes no son pobres.",
+      "explanation": "Se cruzaron mapas de pobreza con mapas de cinco peligros y datos de población. Las sequías y los deslizamientos explican buena parte de la diferencia entre ambos grupos.",
+      "quote": "Exposure rate to any risk for the poor is 52.1 percent, whereas it is 17.0\npercent for the non-poor: a 35.1-percentage points difference.",
+      "figure": {
+        "value": "52,1 %",
+        "meaning": "Personas pobres expuestas a algún peligro"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Perú",
+      "period": "alrededor de 2020",
+      "interest": 5
+    },
+    {
+      "message": "En el Perú, las personas pobres están más expuestas a varios peligros climáticos a la vez.",
+      "explanation": "Se combinaron mapas de peligros con estimaciones de población y pobreza. La diferencia frente a quienes no son pobres también aparece al considerar dos o tres peligros juntos.",
+      "quote": "But in \nthe case of Peru, a large percentage of the poor are exposed to two or three hazards (14.9 percent) \nand well above the rates of the non-poor (3.5 percent) (Table 25).",
+      "figure": {
+        "value": "14,9 %",
+        "meaning": "Personas pobres expuestas a dos o tres peligros"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "riesgos",
+        "sociedad"
+      ],
+      "place": "Perú",
+      "period": "alrededor de 2020",
+      "interest": 4
+    },
+    {
+      "message": "En numerosos municipios de los Andes peruanos, mucha gente está expuesta tanto a sequías como a deslizamientos.",
+      "explanation": "Se compararon mapas de peligros con la distribución de la población. Los autores plantean que las políticas se ajusten a los peligros de cada lugar.",
+      "quote": "On the other hand, numerous municipalities along the Andean Mountain, from north to south, have high \npopulation exposure to both droughts and landslides.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Andes peruanos",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "Las estimaciones indican dónde vive la población expuesta a peligros graves, no cuántas personas sufrirán daños. Los resultados dependen de los límites elegidos para definir esos peligros y no incluyen movimientos posteriores de población.",
+  "checker": "gpt-6.1-terra"
+}

@@ -1,0 +1,51 @@
+{
+  "study": {
+    "id": "W7240557928",
+    "title": "Sistema de presas escalonadas — De la crecida al desarrollo",
+    "year": 2026,
+    "kind": "preprint",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      {
+        "name": "Luis David Pech Varguez",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5281/zenodo.24634879",
+    "url": "https://doi.org/10.5281/zenodo.24634879",
+    "open_url": "https://zenodo.org/records/24634880/files/sistema-presas-escalonadas.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "Las presas propuestas en Piura almacenarían menos de dos días de caudal si el río mantuviera su máximo de 2017.",
+      "explanation": "El cálculo compara la capacidad planteada con el caudal máximo registrado durante El Niño costero. Sirve para dimensionar la propuesta frente a una crecida histórica.",
+      "quote": "Los 505 hm³ del sistema equivalen, por tanto, a unos 1,7 días de caudal punta del Piura en 2017.",
+      "figure": {
+        "value": "1,7 días",
+        "meaning": "Equivalencia de la capacidad frente al caudal máximo"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "riesgos",
+        "el-nino"
+      ],
+      "place": "río Piura",
+      "period": "2017",
+      "interest": 3
+    }
+  ],
+  "limits": "La propuesta es conceptual y no está diseñada para una cuenca específica. El documento no calcula qué proporción de los daños por inundaciones se evitaría.",
+  "checker": "gpt-6.1-terra"
+}

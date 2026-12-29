@@ -1,0 +1,84 @@
+{
+  "study": {
+    "id": "W7252707028",
+    "title": "Greater focus needed on life cycle air pollution from road transportation in highly congested and understudied cities",
+    "year": 2027,
+    "kind": "article",
+    "source": "Environmental Science: Advances",
+    "authors": [
+      {
+        "name": "Nicolas Paris",
+        "institutions": [
+          "McGill University"
+        ]
+      },
+      {
+        "name": "Yovitza Romero",
+        "institutions": [
+          "Carl von Ossietzky Universität Oldenburg"
+        ]
+      },
+      {
+        "name": "Sarah Marie Jordaan",
+        "institutions": [
+          "McGill University"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.1039/d6va00347h",
+    "url": "https://doi.org/10.1039/d6va00347h",
+    "open_url": "https://doi.org/10.1039/d6va00347h"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En Lima, reducir la congestión podría bajar hasta en un tercio las emisiones de partículas de los vehículos.",
+      "explanation": "Los autores compararon el tránsito estimado en 2023 con escenarios de circulación más fluida. La reducción depende de alcanzar esas condiciones y no se evaluó una medida concreta.",
+      "quote": "These results suggest that common LCA methods underestimate air pollution (6–7%), and that reducing traffic congestion in the study area could substantially reduce GHG (up to 23%), PM10 (up to 35%), and PM2.5 (up to 30%) emissions from road vehicles.",
+      "figure": {
+        "value": "35 %",
+        "meaning": "Reducción máxima estimada de partículas gruesas"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "ciudades",
+        "salud"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2023",
+      "interest": 4
+    },
+    {
+      "message": "En Lima, las emisiones del tráfico se concentran en las horas punta y en zonas del centro, norte y oeste.",
+      "explanation": "Los investigadores combinaron conteos y velocidades vehiculares para estimar dónde y cuándo se generan emisiones. Esto ayuda a identificar zonas que requieren más atención al evaluar la contaminación del tránsito.",
+      "quote": "With higher vehicle traffic and slower vehicle speed leading to higher EFs, we observe higher levels of GHG (Fig. 2c) and PM emissions (SI A14) during the morning (7–9 am) and evening (5–7 pm) rush hours and around the city's central area, northern part, western part, and a road segment in the south of the city (identified within black boxes in Fig. 2c).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "ciudades",
+        "salud"
+      ],
+      "place": "Lima Metropolitana",
+      "period": "2023",
+      "interest": 3
+    }
+  ],
+  "limits": "Los cálculos anuales se basan en conteos de vehículos de solo dos días representativos y presentan una incertidumbre considerable. El estudio abarcó 33 de los 50 distritos del área metropolitana y no evaluó medidas concretas para reducir la congestión.",
+  "checker": "gpt-6.1-terra"
+}

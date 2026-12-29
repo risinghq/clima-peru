@@ -1,0 +1,91 @@
+{
+  "study": {
+    "id": "W7161633999",
+    "title": "Glacier shrinkage in the Peruvian and Bolivian Andes from a deep learning-based multi-temporal inventory (2016–2024)",
+    "year": 2026,
+    "kind": "article",
+    "source": "Annals of Glaciology",
+    "authors": [
+      {
+        "name": "Diego Pacheco-Ferrada",
+        "institutions": [
+          "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+        ]
+      },
+      {
+        "name": "Thorsten Seehaus",
+        "institutions": [
+          "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+        ]
+      }
+    ],
+    "citations": 4,
+    "doi": "10.1017/aog.2026.10053",
+    "url": "https://doi.org/10.1017/aog.2026.10053",
+    "open_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EE45A87649BCCE478883D15E86E7BE7B/S0260305526100536a.pdf/div-class-title-glacier-shrinkage-in-the-peruvian-and-bolivian-andes-from-a-deep-learning-based-multi-temporal-inventory-2016-2024-div.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "Los glaciares de los Andes peruanos y bolivianos perdieron cerca de una séptima parte de su superficie en ocho años.",
+      "explanation": "Los autores compararon imágenes de satélite tomadas entre 2016 y 2024. El seguimiento de estos cambios ayuda a evaluar la futura disponibilidad de agua en las cuencas de montaña.",
+      "quote": "Relative to the first year of the study period (2016), an overall loss of glacier area of 201.6±99 km2(≈ 14.7%) was observed across the region by 2024 (Fig. 5a, Table 4).",
+      "figure": {
+        "value": "14,7 %",
+        "meaning": "Superficie glaciar perdida entre 2016 y 2024"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "Andes de Perú y Bolivia",
+      "period": "2016–2024",
+      "interest": 4
+    },
+    {
+      "message": "En las zonas húmedas de los Andes peruanos, cientos de glaciares se redujeron hasta quedar muy pequeños o desaparecer.",
+      "explanation": "Los autores compararon un inventario basado en imágenes de 1998 con observaciones posteriores. El conteo ayuda a identificar dónde los glaciares pequeños se están perdiendo.",
+      "quote": "The regional distribution shows that the Peruvian wet outer tropics (CR1 and CR2) hosted the greatest number of glaciers with areas below the detection limit (270 and 308, respectively), both with mean elevations slightly below 5000 m a.s.l.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "Andes peruanos húmedos",
+      "period": "1998–2016",
+      "interest": 4
+    },
+    {
+      "message": "En los Andes de Perú y Bolivia, medir glaciares después de El Niño ayudaría a distinguirlos de la nieve pasajera.",
+      "explanation": "Los autores compararon imágenes de distintos años y detectaron rasgos parecidos a un glaciar donde un glaciar boliviano ya había desaparecido. Los atribuyen a restos de nieve persistente. Elegir esas fechas puede mejorar los inventarios de hielo, sobre todo para los glaciares pequeños.",
+      "quote": "We emphasize that for an optimal mapping of glacier area, it should be performed after El Niño years.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [],
+      "topics": [
+        "glaciares",
+        "el-nino"
+      ],
+      "place": "Andes de Perú y Bolivia",
+      "period": "2016–2024",
+      "interest": 2
+    }
+  ],
+  "limits": "Las cifras conjuntas de pérdida incluyen glaciares de Perú y Bolivia y no permiten separar cuánto perdió cada país. Las imágenes no permiten determinar con certeza si los glaciares más pequeños desaparecieron por completo; la nieve pasajera también puede confundirse con hielo glaciar.",
+  "checker": "gpt-6.1-terra"
+}

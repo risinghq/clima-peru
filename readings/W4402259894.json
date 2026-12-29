@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "W4402259894",
+    "title": "Climatic & Anthropogenic Hazards to the Nasca World Heritage: Application of Remote Sensing, AI, and Flood Modelling",
+    "year": 2024,
+    "kind": "conference-paper",
+    "source": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+    "authors": [
+      {
+        "name": "Masato Sakai",
+        "institutions": [
+          "Yamagata University"
+        ]
+      },
+      {
+        "name": "Marcus Freitag",
+        "institutions": [
+          "IBM Research - Thomas J. Watson Research Center"
+        ]
+      },
+      {
+        "name": "Akihisa Sakurai",
+        "institutions": [
+          "Yamagata University"
+        ]
+      },
+      {
+        "name": "Conrad M Albrecht",
+        "institutions": [
+          "Yamagata University",
+          "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)"
+        ]
+      },
+      {
+        "name": "Hendrik F. Hamann",
+        "institutions": [
+          "Yamagata University",
+          "IBM Research - Thomas J. Watson Research Center"
+        ]
+      }
+    ],
+    "citations": 3,
+    "doi": "10.1109/igarss53475.2024.10642513",
+    "url": "https://doi.org/10.1109/igarss53475.2024.10642513",
+    "open_url": "https://elib.dlr.de/204342/1/2405.11814v1.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En Nasca, la carretera Panamericana desvía el agua de las lluvias hacia los geoglifos del árbol y la mano.",
+      "explanation": "Los investigadores simularon el recorrido del agua y visitaron la zona con especialistas del Ministerio de Cultura. La mano ya había sido afectada por una lluvia intensa en 2019.",
+      "quote": "It is apparent that two additional geoglyphs (the tree and hand geoglyphs) are now in the path of the water diverted by the highway.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "riesgos",
+        "tiempo"
+      ],
+      "place": "pampa de Nasca",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "Un paso de agua bajo la Panamericana podría reducir el peligro de erosión para los geoglifos de Nasca.",
+      "explanation": "Los investigadores simularon una crecida con un conducto bajo la carretera. El resultado sirve para evaluar una posible medida de protección del patrimonio.",
+      "quote": "(e) Mitigated flow mostly takes the path through the culvert under the highway.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "ica"
+      ],
+      "topics": [
+        "riesgos",
+        "agua"
+      ],
+      "place": "pampa de Nasca",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "La simulación inicial no representa situaciones en que el agua se divide en varios cauces. No se sabe cuántos geoglifos han sido destruidos por inundaciones.",
+  "checker": "gpt-6.1-terra"
+}

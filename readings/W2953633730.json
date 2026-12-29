@@ -1,0 +1,93 @@
+{
+  "study": {
+    "id": "W2953633730",
+    "title": "Extreme Orographic Rainfall in the Eastern Andes Tied to Cold Air Intrusions",
+    "year": 2019,
+    "kind": "article",
+    "source": "Frontiers in Environmental Science",
+    "authors": [
+      {
+        "name": "Masih Eghdami",
+        "institutions": [
+          "Duke University"
+        ]
+      },
+      {
+        "name": "Ana Paula Barros",
+        "institutions": [
+          "Duke University"
+        ]
+      }
+    ],
+    "citations": 29,
+    "doi": "10.3389/fenvs.2019.00101",
+    "url": "https://doi.org/10.3389/fenvs.2019.00101",
+    "open_url": "https://www.frontiersin.org/articles/10.3389/fenvs.2019.00101/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En la cuenca del río Madre de Dios, la lluvia fue más intensa durante las entradas de aire frío en todas las estaciones.",
+      "explanation": "Compararon registros de cinco pluviómetros entre 2012 y 2017 con los días de llegada de aire frío. La relación también apareció en una estación situada por encima del límite de los árboles.",
+      "quote": "Although each station shows a different diurnal cycle, there is a systematic increase of the rainfall intensity at all times of the day in all seasons during CAI events with maximum enhancement at San Pedro (∼ 1, 500 m).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "cuenca del río Madre de Dios",
+      "period": "2012–2017",
+      "interest": 4
+    },
+    {
+      "message": "En los Andes peruanos, la lluvia de madrugada llegó a duplicar su intensidad durante las entradas de aire frío.",
+      "explanation": "Compararon observaciones satelitales de la temporada lluviosa entre 1997 y 2014. El aumento se observó en las laderas bajas de la zona estudiada.",
+      "quote": "The diurnal cycle of CAI maximum rainfall intensity shows increases up to 100% (Figure 13A) and higher values of volumetric rainfall (Figure 13E) in the early morning compared to non-CAI conditions in the orographic envelope between 500 and 1,500 m.",
+      "figure": {
+        "value": "100 %",
+        "meaning": "Aumento máximo de intensidad de lluvia"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "agua"
+      ],
+      "place": "laderas orientales de los Andes peruanos",
+      "period": "1997–2014",
+      "interest": 4
+    },
+    {
+      "message": "Una lluvia intensa en la cuenca del río Madre de Dios quedó fuera de las mediciones de los satélites.",
+      "explanation": "Los pluviómetros registraron el aguacero del 4 de octubre de 2013. El episodio muestra que una lluvia muy localizada puede pasar inadvertida desde el espacio.",
+      "quote": "Long-duration localized heavy rainfall (> 6 h, < 10 km2) was recorded by raingauges on October 4, 2013 at mid-elevations (~ 1, 500 m) in the Peruvian Andes, which was not apparent in infrared or microwave measurements from either geostationary or polar orbiting satellites.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "riesgos"
+      ],
+      "place": "cuenca del río Madre de Dios",
+      "period": "2013",
+      "interest": 3
+    }
+  ],
+  "limits": "Los registros satelitales pueden subestimar la lluvia en las montañas y representar áreas más grandes que los pluviómetros. La simulación del aguacero de 2013 calculó menos lluvia que la medida y situó su máxima intensidad más tarde.",
+  "checker": "gpt-6.1-terra"
+}

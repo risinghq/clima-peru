@@ -1,0 +1,90 @@
+{
+  "study": {
+    "id": "W2055778577",
+    "title": "Four Decades of Andean Timberline Migration and Implications for Biodiversity Loss with Climate Change",
+    "year": 2013,
+    "kind": "article",
+    "source": "PLoS ONE",
+    "authors": [
+      {
+        "name": "David A. Lutz",
+        "institutions": [
+          "Dartmouth College",
+          "Wake Forest University"
+        ]
+      },
+      {
+        "name": "Rebecca Powell",
+        "institutions": [
+          "Wake Forest University"
+        ]
+      },
+      {
+        "name": "Miles R. Silman",
+        "institutions": [
+          "Wake Forest University"
+        ]
+      }
+    ],
+    "citations": 94,
+    "doi": "10.1371/journal.pone.0074496",
+    "url": "https://doi.org/10.1371/journal.pone.0074496",
+    "open_url": "https://doi.org/10.1371/journal.pone.0074496"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En el valle de Kosñipata, el borde del bosque subió más en zonas protegidas que en zonas sin protección.",
+      "explanation": "Compararon fotografías aéreas de 1963 con imágenes satelitales de 2005. El avance fue desigual y gran parte del borde permaneció en su lugar.",
+      "quote": "In areas that are currently protected, we delineated 40.8 km of timberline in the 1963 imagery; by 2005, 29% of that length (,11.7 km) had migrated in a direction of increasing elevation, and less than 1% (,0.3 km) had moved to lower elevations (Table 1).",
+      "figure": {
+        "value": "29 %",
+        "meaning": "Borde del bosque protegido que subió"
+      },
+      "kind": "observado",
+      "zones": [
+        "selva-alta",
+        "puna"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad"
+      ],
+      "place": "valle de Kosñipata",
+      "period": "1963–2005",
+      "interest": 3
+    },
+    {
+      "message": "En el valle de Kosñipata, el borde del bosque podría quedarse muy rezagado si la temperatura sube hacia 2100.",
+      "explanation": "Los autores compararon el avance observado en fotografías e imágenes satelitales con el desplazamiento necesario bajo un escenario de calentamiento. El rezago podría dificultar que las especies del bosque se trasladen a zonas más altas.",
+      "quote": "However, rates in both protected (0.24 m yr(-1)) and unprotected (0.05 m yr(-1)) areas are only 0.5-2.3% of the rates needed to stay in equilibrium with projected climate by 2100.",
+      "figure": {
+        "value": "0,5–2,3 %",
+        "meaning": "Avance observado frente al necesario para 2100"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "puna"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "bosques",
+        "biodiversidad"
+      ],
+      "place": "valle de Kosñipata",
+      "period": "hacia 2100",
+      "interest": 4
+    }
+  ],
+  "limits": "La comparación entre zonas protegidas y no protegidas no permite separar los efectos del fuego y del ganado. La proyección supone un calentamiento de 5 °C y que el ritmo observado de avance del bosque se mantiene; ese ritmo podría cambiar.",
+  "checker": "gpt-6.1-terra"
+}

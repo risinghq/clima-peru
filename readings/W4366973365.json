@@ -1,0 +1,83 @@
+{
+  "study": {
+    "id": "W4366973365",
+    "title": "ESTIMATION OF DEGLACIATION IN THE SUB-BASIN OF THE QUILLCAY RIVER – PERU, IN THE FACE OF CLIMATE CHANGE",
+    "year": 2023,
+    "kind": "article",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      {
+        "name": "Flor Jara",
+        "institutions": []
+      },
+      {
+        "name": "Mejía, Abel",
+        "institutions": []
+      },
+      {
+        "name": "Teófanes Mejía",
+        "institutions": []
+      },
+      {
+        "name": "Gerardo Máximo Revelo Sánchez",
+        "institutions": []
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5281/zenodo.7860577",
+    "url": "https://doi.org/10.5281/zenodo.7860577",
+    "open_url": "https://doi.org/10.5281/zenodo.7860577"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En la cuenca del río Quillcay, cerca de Huaraz, la superficie cubierta de nieve se redujo más de una cuarta parte.",
+      "explanation": "Compararon imágenes satelitales tomadas durante la época seca. La pérdida deja menos superficie de nieve en las montañas de la cuenca.",
+      "quote": "The result of the deglaciation of snow cover in the 35 years of analysis resulted in a decrease of 27.82% compared to 1986.",
+      "figure": {
+        "value": "27,82 %",
+        "meaning": "Reducción de la superficie cubierta de nieve"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "cuenca del río Quillcay",
+      "period": "1986–2021",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del río Quillcay, los glaciares podrían perder hacia 2056 más de dos tercios del volumen que tenían en 1986.",
+      "explanation": "Los autores prolongaron la tendencia calculada a partir de imágenes satelitales. Es una estimación de la cantidad de hielo que podría quedar en la cuenca.",
+      "quote": "The projection was made until 2056 and the trend of glacier cover is to decrease its volume by 69.5% compared to 1986 due to the constant deglaciation of glaciers due to climate change.",
+      "figure": {
+        "value": "69,5 %",
+        "meaning": "Reducción proyectada del volumen glaciar desde 1986"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "cuenca del río Quillcay",
+      "period": "1986–2056",
+      "interest": 4
+    }
+  ],
+  "limits": "El volumen de hielo se estimó a partir de la superficie observada, no se midió directamente. La proyección supone que continúa la tendencia calculada y no permite saber con certeza cuánto hielo quedará.",
+  "checker": "gpt-6.1-terra"
+}

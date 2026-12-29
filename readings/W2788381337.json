@@ -1,0 +1,103 @@
+{
+  "study": {
+    "id": "W2788381337",
+    "title": "Climate change and agriculture: farmer adaptation to extreme heat",
+    "year": 2026,
+    "kind": "report",
+    "source": null,
+    "authors": [
+      {
+        "name": "Fernando M. Aragón",
+        "institutions": [
+          "Simon Fraser University"
+        ]
+      },
+      {
+        "name": "Francisco Oteiza",
+        "institutions": [
+          "Institute for Fiscal Studies"
+        ]
+      },
+      {
+        "name": "Juan Pablo Rud",
+        "institutions": [
+          "Institute for Fiscal Studies",
+          "Royal Holloway University of London"
+        ]
+      }
+    ],
+    "citations": 15,
+    "doi": "10.1920/wp.ifs.2018.w1806",
+    "url": "https://doi.org/10.1920/wp.ifs.2018.w1806",
+    "open_url": "https://ifs.org.uk/sites/default/files/output_url_files/WP201806.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En la costa y la sierra, los agricultores usan más tierra y trabajo familiar cuando hace mucho calor.",
+      "explanation": "Se compararon encuestas a hogares agrícolas con temperaturas registradas por satélite entre 2007 y 2015. Los autores interpretan estos cambios como una forma de reducir las pérdidas de producción.",
+      "quote": "We find that farmers respond to extreme temperature by increasing use of land and domestic labor.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "costa y sierra del Perú",
+      "period": "2007–2015",
+      "interest": 3
+    },
+    {
+      "message": "En la costa y la sierra, el calor extremo se relacionó con menos cereales y más tubérculos.",
+      "explanation": "Se comparó la producción declarada por hogares agrícolas con las temperaturas de sus localidades. Los autores consideran que el cambio de cultivos podría ayudar a afrontar el calor, aunque no compensaría todas las pérdidas.",
+      "quote": "We find that extreme heat reduces the quantity (in absolute and relative terms) of cereals, but increases the production of tubers.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "costa y sierra del Perú",
+      "period": "2007–2015",
+      "interest": 4
+    },
+    {
+      "message": "En la costa peruana, la producción agrícola podría caer entre 8 % y 19 % si suben las temperaturas.",
+      "explanation": "Los autores simularon aumentos uniformes de temperatura de 1,5 a 3 grados a partir de datos de hogares y satélites. El cálculo toma en cuenta cambios en el uso de la tierra ante el calor.",
+      "quote": "The coast, with an arid semi-tropical climate, would suffer large losses (between 8-19% of total output).",
+      "figure": {
+        "value": "8–19 %",
+        "meaning": "Caída proyectada de la producción agrícola costera"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "costa del Perú",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El estudio excluyó la Amazonía y no permite extender sus resultados a esa zona. Las proyecciones no consideran cambios en las lluvias, inundaciones ni menor acceso al agua por el retroceso de los glaciares.",
+  "checker": "gpt-6.1-terra"
+}

@@ -1,0 +1,74 @@
+{
+  "study": {
+    "id": "W4401582962",
+    "title": "Energy Performance Design and Analysis of a Passive Collector System Applied to an Andean House",
+    "year": 2024,
+    "kind": "conference-paper",
+    "source": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)",
+    "authors": [
+      {
+        "name": "Francisco Soto",
+        "institutions": []
+      },
+      {
+        "name": "Rubén Alfredo Salcedo",
+        "institutions": []
+      }
+    ],
+    "citations": 2,
+    "doi": "10.18687/laccei2024.1.1.745",
+    "url": "https://doi.org/10.18687/laccei2024.1.1.745",
+    "open_url": "https://laccei.org/LACCEI2024-CostaRica/full-papers/Contribution_745_final_a.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En una simulación para Cusco, una vivienda que capta calor del sol fue más cálida que una tradicional.",
+      "explanation": "Compararon dos diseños de vivienda durante los meses fríos, con una revisión más detallada de siete días. El resultado apunta a una forma de aprovechar el sol para calentar ambientes.",
+      "quote": "On average, over a seven-day period, gains of 95 kWh/day were attained. They represent an average increase in air, radiant, and operating temperatures of 6°C, 12°C, and 9°C, respectively, compared to those of MB.",
+      "figure": {
+        "value": "6 °C",
+        "meaning": "Aumento promedio de la temperatura del aire interior"
+      },
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Cusco",
+      "period": null,
+      "interest": 3
+    },
+    {
+      "message": "En la simulación para Cusco, la vivienda que capta calor del sol perdió su ventaja térmica por la noche.",
+      "explanation": "Los autores compararon las temperaturas de dos diseños de vivienda durante el día y la noche. Plantean mejorar el aislamiento nocturno para reducir la pérdida del calor acumulado.",
+      "quote": "Nevertheless, at night, both modules attain almost the same temperature.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Cusco",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los resultados provienen de simulaciones y no de una vivienda construida. Los autores recomiendan construir el modelo para examinar su funcionamiento con mayor detalle.",
+  "checker": "gpt-6.1-terra"
+}

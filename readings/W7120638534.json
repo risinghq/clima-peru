@@ -1,0 +1,73 @@
+{
+  "study": {
+    "id": "W7120638534",
+    "title": "Simulation of future climate change on the water resources of an andean-amazonian basin, Peru",
+    "year": 2023,
+    "kind": "dissertation",
+    "source": "Repositório Institucional da UFLA (Universidade Federal de Lavras)",
+    "authors": [
+      {
+        "name": "Leonidas Arias Baltazar",
+        "institutions": [
+          "Universidade Federal de Lavras"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": null,
+    "url": "https://repositorio.ufla.br/handle/1/56649",
+    "open_url": "https://repositorio.ufla.br/handle/1/56649"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "Si las emisiones siguen altas, el agua que escurre por la cuenca del Chicllarazo podría caer cerca de una quinta parte.",
+      "explanation": "Se combinaron proyecciones de cuatro modelos climáticos para el siglo XXI. Una reducción podría afectar al sistema Cachi, que abastece a Ayacucho y sus áreas de riego.",
+      "quote": "The hydrological impacts simulated with the SWAT model for the 21st century for the mean ensemble were a reduction in annual runoff of 12.3 and 20.4% for RCPs 4.5 and 8.5, respectively, and, individually for each model, the runoff projections signal was similar to those of precipitation.",
+      "figure": {
+        "value": "20,4 %",
+        "meaning": "Reducción proyectada del agua que escurre cada año"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "agua"
+      ],
+      "place": "cuenca del río Chicllarazo",
+      "period": "siglo XXI",
+      "interest": 4
+    },
+    {
+      "message": "En la cuenca del Chicllarazo, las temperaturas máximas podrían subir más de tres grados si las emisiones siguen altas.",
+      "explanation": "Se promediaron las proyecciones de cuatro modelos climáticos para el siglo XXI. El cálculo describe un posible clima futuro en la principal fuente de agua del sistema Cachi.",
+      "quote": "For the mean ensemble of the models for the RCPs 4.5 and 8.5 in the XXI century, an increase in maximum temperatures of 2.3 and 3.1°C, respectively, and in minimum temperatures of 1.2 and 1.8°C, respectively, were obtained.",
+      "figure": {
+        "value": "3,1 °C",
+        "meaning": "Aumento proyectado de las temperaturas máximas"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "ayacucho"
+      ],
+      "topics": [
+        "tiempo"
+      ],
+      "place": "cuenca del río Chicllarazo",
+      "period": "siglo XXI",
+      "interest": 4
+    }
+  ],
+  "limits": "Las proyecciones son una primera aproximación: había pocos datos observados para ajustar los cálculos. Los modelos discrepan sobre si la lluvia y el agua que escurre aumentarán o disminuirán.",
+  "checker": "gpt-6.1-terra"
+}

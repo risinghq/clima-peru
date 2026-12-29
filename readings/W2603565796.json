@@ -1,0 +1,103 @@
+{
+  "study": {
+    "id": "W2603565796",
+    "title": "Monitoring tropical debris-covered glacier dynamics from high-resolution unmanned aerial vehicle photogrammetry, Cordillera Blanca, Peru",
+    "year": 2017,
+    "kind": "article",
+    "source": "The Cryosphere",
+    "authors": [
+      {
+        "name": "Oliver Wigmore",
+        "institutions": [
+          "Institute of Arctic and Alpine Research",
+          "University of Colorado Boulder",
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Bryan Greenwood Mark",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      }
+    ],
+    "citations": 111,
+    "doi": "10.5194/tc-11-2463-2017",
+    "url": "https://doi.org/10.5194/tc-11-2463-2017",
+    "open_url": "https://tc.copernicus.org/articles/11/2463/2017/tc-11-2463-2017.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "El glaciar Llaca, en Áncash, perdió hielo aunque su borde casi no retrocedió durante un año.",
+      "explanation": "Se compararon imágenes aéreas de la parte baja del glaciar tomadas en 2014 y 2015. Medir solo la superficie que ocupa puede ocultar pérdidas de hielo.",
+      "quote": "No notable changes in glacier area or terminus position were measured between the two survey dates despite the large re\u0002duction in ice volume (156 000 m3 of ice loss).",
+      "figure": {
+        "value": "156 000 m³",
+        "meaning": "Volumen de hielo perdido en la zona estudiada"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "glaciar Llaca",
+      "period": "2014–2015",
+      "interest": 3
+    },
+    {
+      "message": "En el glaciar Llaca, tras el frente, las mayores pérdidas de hielo ocurrieron junto a paredes de hielo expuesto y pozas de deshielo.",
+      "explanation": "Los investigadores compararon imágenes aéreas de la parte baja del glaciar entre 2014 y 2015. Identificar estas zonas ayuda a entender dónde se concentra el deshielo.",
+      "quote": "Apart from the calving face, the most dra\u0002matic areas of surface ablation are associated with exposed ice cliffs and melt ponds (Figs. 9 and 11).",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "glaciar Llaca",
+      "period": "2014–2015",
+      "interest": 3
+    },
+    {
+      "message": "El terreno junto a la laguna Llaca se hundió en dos zonas, señal de que podría haber hielo enterrado.",
+      "explanation": "Las imágenes aéreas permitieron comparar la superficie entre 2014 y 2015. El posible deshielo bajo los sedimentos puede cambiar las pozas cercanas a la laguna.",
+      "quote": "Additionally, two locations experienced large el\u0002evation changes with surface lowering of 5–10 m recorded over the study period (Fig. 13), suggesting the melting of buried blocks of remnant glacial ice within the sediments.",
+      "figure": {
+        "value": "5–10 m",
+        "meaning": "Hundimiento del terreno en dos zonas"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "laguna Llaca",
+      "period": "2014–2015",
+      "interest": 3
+    }
+  ],
+  "limits": "Las mediciones abarcan un año y solo una parte del glaciar y de la zona junto a la laguna. El movimiento de rocas y otras formas de la superficie puede afectar la interpretación de los cambios de altura en puntos individuales.",
+  "checker": "gpt-6.1-terra"
+}

@@ -1,0 +1,95 @@
+{
+  "study": {
+    "id": "W4403202874",
+    "title": "El Niño enhances snow-line rise and ice loss on the Quelccaya Ice Cap, Peru",
+    "year": 2024,
+    "kind": "article",
+    "source": "The Cryosphere",
+    "authors": [
+      {
+        "name": "Kara A. Lamantia",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Laura J. Larocca",
+        "institutions": [
+          "Arizona State University"
+        ]
+      },
+      {
+        "name": "Lonnie G. Thompson",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Bryan Greenwood Mark",
+        "institutions": [
+          "Byrd Polar and Climate Research Center",
+          "The Ohio State University"
+        ]
+      }
+    ],
+    "citations": 12,
+    "doi": "10.5194/tc-18-4633-2024",
+    "url": "https://doi.org/10.5194/tc-18-4633-2024",
+    "open_url": "https://tc.copernicus.org/articles/18/4633/2024/tc-18-4633-2024.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "El glaciar Quelccaya perdió más de un tercio de su superficie entre 1985 y 2022.",
+      "explanation": "Compararon imágenes satelitales tomadas cerca del final de la temporada seca. La reducción afecta una reserva de agua importante para las comunidades cercanas.",
+      "quote": "Between 1985 and 2022, the QIC lost ∼58 % and ∼37 % of its SCA and TA, respectively.",
+      "figure": {
+        "value": "37 %",
+        "meaning": "Reducción de la superficie total del glaciar"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco",
+        "puno"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "glaciar Quelccaya",
+      "period": "1985–2022",
+      "interest": 4
+    },
+    {
+      "message": "Durante dos episodios fuertes de El Niño, la nieve que cubría el Quelccaya se redujo casi a la mitad o más.",
+      "explanation": "Compararon imágenes satelitales de antes y durante los episodios de 1998 y 2016. La nieve se recuperó después del primero, pero solo parcialmente después del segundo.",
+      "quote": "We observed a ∼ 59 % reduction in SCA from 1997 to 1998 and a 49 % reduction from 2015 to 2016.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco",
+        "puno"
+      ],
+      "topics": [
+        "glaciares",
+        "el-nino"
+      ],
+      "place": "glaciar Quelccaya",
+      "period": "1997–2016",
+      "interest": 3
+    }
+  ],
+  "limits": "No hubo imágenes utilizables para algunos años por las nubes o nevadas recientes. El descenso de la nieve durante La Niña de 2021–2022 fue un solo caso y no permite afirmar que volverá a ocurrir.",
+  "checker": "gpt-6.1-terra"
+}

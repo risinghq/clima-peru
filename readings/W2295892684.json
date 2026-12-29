@@ -1,0 +1,91 @@
+{
+  "study": {
+    "id": "W2295892684",
+    "title": "Modeling of Andean Páramo Ecosystems’ Hydrological Response to Environmental Change",
+    "year": 2016,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "Francisco Flores-López",
+        "institutions": [
+          "Stockholm Environment Institute"
+        ]
+      },
+      {
+        "name": "Stephanie E. Galaitsi",
+        "institutions": [
+          "Stockholm Environment Institute"
+        ]
+      },
+      {
+        "name": "Marisa I. Escobar",
+        "institutions": [
+          "Stockholm Environment Institute"
+        ]
+      },
+      {
+        "name": "David Purkey",
+        "institutions": [
+          "Stockholm Environment Institute"
+        ]
+      }
+    ],
+    "citations": 54,
+    "doi": "10.3390/w8030094",
+    "url": "https://doi.org/10.3390/w8030094",
+    "open_url": "https://www.mdpi.com/2073-4441/8/3/94/pdf?version=1457606535"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En Piura, el agua que nace en el páramo podría disminuir si se reduce su extensión, aun con más lluvia.",
+      "explanation": "Se compararon escenarios de lluvia, temperatura y uso del suelo en la cuenca Quiroz-Chipillico. La menor disponibilidad de agua podría afectar a quienes la usan río abajo.",
+      "quote": "However, as Figure 3 shows, having more rain than the reference scenario does not produce more headflow—in fact, there is less headflow starting between 2035 and 2040, even in the optimistic scenario.",
+      "figure": null,
+      "kind": "proyectado",
+      "zones": [
+        "puna"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "tiempo"
+      ],
+      "place": "cuenca Quiroz-Chipillico",
+      "period": "2010–2060",
+      "interest": 4
+    },
+    {
+      "message": "En Quiroz-Chipillico, podría faltar parte del agua para riego hacia 2060 si se reduce el páramo y cambia el clima.",
+      "explanation": "Se calcularon las necesidades de riego y el agua disponible bajo distintos escenarios futuros. Los cambios también incluyen una expansión de la agricultura y mejoras de infraestructura.",
+      "quote": "The unmet demand increases through time between 0% unmet demand at the beginning of the simulation (2010) to 5%–7% unmet demand by 2060 based on the annual average, as shown in Figure 6.",
+      "figure": {
+        "value": "5 %–7 %",
+        "meaning": "Demanda anual de riego que quedaría sin cubrir"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "valles",
+        "costa"
+      ],
+      "regions": [
+        "piura"
+      ],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "cuenca Quiroz-Chipillico",
+      "period": "hacia 2060",
+      "interest": 4
+    }
+  ],
+  "limits": "Los autores advierten que los resultados indican tendencias y no cantidades precisas. La falta de datos impidió comprobar el modelo con un período independiente.",
+  "checker": "gpt-6.1-terra"
+}

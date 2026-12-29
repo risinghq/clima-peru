@@ -1,0 +1,129 @@
+{
+  "study": {
+    "id": "W2194510124",
+    "title": "La economía de ciudades resilientes y de bajas emisiones de carbono: Lima-Callao, Perú",
+    "year": 2015,
+    "kind": "book",
+    "source": "Inter-American Development Bank eBooks",
+    "authors": [
+      {
+        "name": "Andy Gouldson",
+        "institutions": []
+      },
+      {
+        "name": "Faye McAnulla",
+        "institutions": [
+          "Inter-American Development Bank"
+        ]
+      },
+      {
+        "name": "Paola Sakai",
+        "institutions": [
+          "Inter-American Development Bank"
+        ]
+      },
+      {
+        "name": "Andrew Heshedahl Sudmant",
+        "institutions": [
+          "Inter-American Development Bank"
+        ]
+      },
+      {
+        "name": "Sofia Castro",
+        "institutions": [
+          "Inter-American Development Bank"
+        ]
+      },
+      {
+        "name": "Cayo Ramos",
+        "institutions": [
+          "Inter-American Development Bank"
+        ]
+      }
+    ],
+    "citations": 1,
+    "doi": "10.18235/0012732",
+    "url": "https://doi.org/10.18235/0012732",
+    "open_url": "https://publications.iadb.org/publications/spanish/document/La-economía-de-ciudades-resilientes-y-de-bajas-emisiones-de-carbono-Lima-Callao-Perú.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En Lima y Callao, las emisiones seguirían creciendo incluso si se aplicaran todas las medidas rentables evaluadas.",
+      "explanation": "Se evaluaron medidas de ahorro de energía y reducción de emisiones en varios sectores. Se compararon las emisiones proyectadas con las de 2014. Los ahorros de las medidas por sí solos no detendrían el aumento total de emisiones.",
+      "quote": "En caso de implementarse todas las medidas costo-efectivas, en 2030 las \nemisiones se incrementarían en un 38% respecto \nde los niveles de 2014, y en caso de aplicarse las \nmedidas económicamente neutras, dichas emisiones \naumentarían un 20% respecto de los niveles de 2014.",
+      "figure": {
+        "value": "38 %",
+        "meaning": "Aumento de emisiones con todas las medidas rentables"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "energia",
+        "ciudades"
+      ],
+      "place": "Lima-Callao",
+      "period": "2014–2030",
+      "interest": 4
+    },
+    {
+      "message": "Lima y Callao podrían afrontar un déficit de agua si sube la demanda y disminuyen las lluvias en las cuencas.",
+      "explanation": "Se calcularon escenarios de oferta y demanda de agua bajo distintos efectos del cambio climático. El resultado ayuda a dimensionar las inversiones para afrontar una posible escasez.",
+      "quote": "Pronosticamos que el peor escenario para Lima\u0002Callao –que implica un incremento del 21% de la \ndemanda de agua, asociado a una baja del 7% de las \nprecipitaciones en los ríos que alimentan a Lima\u0002Callao como resultado del cambio climático– \nsería un déficit de agua del 29% en el año 2030.",
+      "figure": {
+        "value": "29 %",
+        "meaning": "Déficit de agua en el escenario pesimista"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "agua",
+        "riesgos"
+      ],
+      "place": "Lima-Callao",
+      "period": "hacia 2030",
+      "interest": 4
+    },
+    {
+      "message": "Reducir el consumo y ampliar el suministro podrían evitar un déficit de agua en Lima y Callao bajo un escenario pesimista.",
+      "explanation": "Se evaluó un paquete que prioriza medidas para reducir la demanda y añade obras de suministro. La inversión generaría ahorros por una menor facturación de agua.",
+      "quote": "Esta inversión, que incrementaría los costos \npero que también generaría ahorros por medio de \nuna menor facturación de agua, tendría un plazo \nde recuperación de 7,4 años.",
+      "figure": {
+        "value": "7,4 años",
+        "meaning": "Plazo estimado para recuperar la inversión"
+      },
+      "kind": "solucion",
+      "zones": [
+        "costa"
+      ],
+      "regions": [
+        "lima",
+        "callao"
+      ],
+      "topics": [
+        "agua",
+        "ciudades"
+      ],
+      "place": "Lima-Callao",
+      "period": "hacia 2030",
+      "interest": 4
+    }
+  ],
+  "limits": "Las medidas y sus costos simulan situaciones hipotéticas y dependen de supuestos que pueden cambiar. El déficit de agua corresponde a un escenario pesimista, no a una predicción segura.",
+  "checker": "gpt-6.1-terra"
+}

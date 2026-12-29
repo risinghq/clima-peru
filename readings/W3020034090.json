@@ -1,0 +1,106 @@
+{
+  "study": {
+    "id": "W3020034090",
+    "title": "Medición y análisis del aerosol de carbono negro en el observatorio de Huancayo, Peru",
+    "year": 2017,
+    "kind": "article",
+    "source": "Revista boliviana de física",
+    "authors": [
+      {
+        "name": "Luis Gerardo Ruiz-Suárez",
+        "institutions": []
+      },
+      {
+        "name": "Christian Torres",
+        "institutions": []
+      },
+      {
+        "name": "Detlev Helmig",
+        "institutions": [
+          "NSF National Center for Atmospheric Research"
+        ]
+      },
+      {
+        "name": "Jacques Hueber",
+        "institutions": [
+          "Institute of Arctic and Alpine Research"
+        ]
+      }
+    ],
+    "citations": 9,
+    "doi": null,
+    "url": "http://www.scielo.org.bo/pdf/rbf/v30n30/v30n30_a03.pdf",
+    "open_url": "http://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1562-38232017000100003"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En el observatorio de Huancayo, cerca de cuatro de cada diez partes del carbono negro se atribuyeron a la quema de biomasa.",
+      "explanation": "Los investigadores midieron el aire entre junio y diciembre de 2015 y calcularon el aporte de esa fuente. La estimación ayuda a identificar de dónde proviene este contaminante.",
+      "quote": "Ademas, basado en el algoritmo de Sandradewi, se estimó que el 41.27 % del CN se relacionan con las fuentes de quemas de biomasa.",
+      "figure": {
+        "value": "41,27 %",
+        "meaning": "Parte del carbono negro atribuida a quemas"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "salud"
+      ],
+      "place": "Observatorio de Huancayo",
+      "period": "junio–diciembre de 2015",
+      "interest": 3
+    },
+    {
+      "message": "En el observatorio de Huancayo se registró más carbono negro en la temporada seca que en la lluviosa.",
+      "explanation": "Los investigadores compararon las mediciones del aire de junio a diciembre de 2015. La diferencia ayuda a identificar cuándo se acumula más este contaminante.",
+      "quote": "En el periodo seco el promedio de la concentracion de CN fue 0.95 ´ ± 0.21\nµg/m3 y de %qB fue 51.11 ± 11.18 %. Mientras que\nen periodo lluvioso fue 0.65 ± 0.21 µg/m3 y 32.64 ±\n15.74 %, respectivamente.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "salud"
+      ],
+      "place": "Observatorio de Huancayo",
+      "period": "junio–diciembre de 2015",
+      "interest": 3
+    },
+    {
+      "message": "En el observatorio de Huancayo, las mayores concentraciones de carbono negro se asociaron principalmente a vientos del este.",
+      "explanation": "Se compararon las mediciones del aire con la dirección y fuerza del viento. Los datos indican desde qué dirección llegó aire más contaminado, pero no identifican con certeza su origen.",
+      "quote": "Haciendo uso de diagramas polares de dos variables de la librería OpenAir del software estadístico R, fue posible identificar altas concentraciones de CN provenientes de diferentes direcciones, siendo mas dominante las provenientes del sector este con vientos que llegan hasta los 4 m/s.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "valles"
+      ],
+      "regions": [
+        "junin"
+      ],
+      "topics": [
+        "tiempo",
+        "salud"
+      ],
+      "place": "Observatorio de Huancayo",
+      "period": "junio–diciembre de 2015",
+      "interest": 3
+    }
+  ],
+  "limits": "Las mediciones abarcaron solo parte de 2015 y faltaron varios días por problemas de energía. En agosto se midió únicamente durante tres días, por lo que los autores consideran que el promedio de ese mes podría no ser representativo.",
+  "checker": "gpt-6.1-terra"
+}

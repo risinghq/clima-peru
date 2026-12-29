@@ -1,0 +1,78 @@
+{
+  "study": {
+    "id": "W2043615283",
+    "title": "Spatial variability of annual precipitation and ENSO events in western Peru",
+    "year": 1990,
+    "kind": "article",
+    "source": "Hydrological Sciences Journal",
+    "authors": [
+      {
+        "name": "Thomas D. Tapley",
+        "institutions": [
+          "Johns Hopkins University"
+        ]
+      },
+      {
+        "name": "Peter R. Waylen",
+        "institutions": [
+          "University of Florida"
+        ]
+      }
+    ],
+    "citations": 84,
+    "doi": "10.1080/02626669009492444",
+    "url": "https://doi.org/10.1080/02626669009492444",
+    "open_url": "https://www.tandfonline.com/doi/pdf/10.1080/02626669009492444?download=true"
+  },
+  "source": "abstract",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En los años de El Niño, la costa norte recibió casi el doble de lluvia que en los años sin ese fenómeno.",
+      "explanation": "Se compararon los registros anuales de estaciones desde la costa norte hasta las alturas del sur. El contraste ayuda a entender cómo cambia la lluvia entre regiones durante El Niño.",
+      "quote": "Simple descriptive statistics of rainfalls within the two sub-samples indicate that during ENSO years the Altiplano and southern highland regions experience drought, with an average reduction of mean annual precipitation of 18%, while the north coastal region is receiving over 88% above non-ENSO rainfall.",
+      "figure": {
+        "value": "más de 88 %",
+        "meaning": "Lluvia adicional frente a años sin El Niño"
+      },
+      "kind": "observado",
+      "zones": [
+        "costa"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "el-nino"
+      ],
+      "place": "costa norte del Perú",
+      "period": null,
+      "interest": 4
+    },
+    {
+      "message": "En los años de El Niño, las alturas del sur y el Altiplano recibieron menos lluvia de lo habitual.",
+      "explanation": "Se compararon los registros anuales de estaciones desde la costa norte hasta las alturas del sur. El resultado contrasta con el aumento de lluvias observado en la costa norte durante esos años.",
+      "quote": "Simple descriptive statistics of rainfalls within the two sub-samples indicate that during ENSO years the Altiplano and southern highland regions experience drought, with an average reduction of mean annual precipitation of 18%, while the north coastal region is receiving over 88% above non-ENSO rainfall.",
+      "figure": {
+        "value": "18 %",
+        "meaning": "Reducción promedio de la lluvia anual"
+      },
+      "kind": "observado",
+      "zones": [
+        "valles",
+        "puna"
+      ],
+      "regions": [],
+      "topics": [
+        "tiempo",
+        "el-nino"
+      ],
+      "place": "Altiplano y alturas del sur del Perú",
+      "period": null,
+      "interest": 4
+    }
+  ],
+  "limits": "El texto no precisa los años cubiertos por los registros ni identifica las estaciones de cada región.",
+  "checker": "gpt-6.1-terra"
+}

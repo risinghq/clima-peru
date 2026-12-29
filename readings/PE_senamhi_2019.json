@@ -3,8 +3,8 @@
     "id": "PE_senamhi_2019",
     "title": "A new climate and glacier baseline for the Cordillera Vilcanota, Peru, reduces critical information gaps",
     "year": 2013,
-    "kind": "report",
-    "source": "Servicio Nacional de Meteorología e Hidrología del Perú",
+    "kind": "conference-abstract",
+    "source": "EGUGA",
     "authors": [
       {
         "name": "Nadine Salzmann",
@@ -23,27 +23,56 @@
         "institutions": []
       },
       {
-        "name": "Bryan G. Mark",
+        "name": "Bryan Greenwood Mark",
         "institutions": []
       },
       {
-        "name": "Alejo Cochachin",
+        "name": "Alejo R. Cochachin",
         "institutions": []
       },
       {
-        "name": "Wilson Suarez",
+        "name": "Wilson Suárez",
+        "institutions": []
+      },
+      {
+        "name": "Claudia Giráldez",
         "institutions": []
       }
     ],
     "citations": 0,
     "doi": null,
-    "url": "https://hdl.handle.net/20.500.12542/2019",
-    "open_url": "https://hdl.handle.net/20.500.12542/2019"
+    "url": "http://ui.adsabs.harvard.edu/abs/2013EGUGA..1513853S/abstract",
+    "open_url": null
   },
-  "source": "abstract",
-  "reader": "gpt-5.6-luna",
+  "source": "full",
+  "reader": "gpt-6.1-terra",
   "judge": "gpt-6.1-terra",
-  "date": "2026-12-28",
-  "findings": [],
-  "limits": null
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "La cordillera Vilcanota perdió cerca de un tercio de su superficie glaciar desde 1985.",
+      "explanation": "Los investigadores analizaron datos de satélite y otras fuentes para comparar los cambios en los glaciares. La pérdida afecta una reserva de agua que abastece a la región Cusco.",
+      "quote": "Based on our data, we found only marginal glacier changes between 1962 and 1985, but a massive ice loss since 1985 (about 30% of area and about 45% of volume).",
+      "figure": {
+        "value": "30 %",
+        "meaning": "Superficie glaciar perdida desde 1985"
+      },
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "cusco"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "cordillera Vilcanota",
+      "period": "desde 1985",
+      "interest": 4
+    }
+  ],
+  "limits": "El texto no precisa hasta qué año se calculó la pérdida glaciar. Los datos disponibles no permiten explicar por completo sus causas.",
+  "checker": "gpt-6.1-terra"
 }

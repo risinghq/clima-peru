@@ -1,0 +1,113 @@
+{
+  "study": {
+    "id": "W7213505289",
+    "title": "The operating limits of crop reallocation as a water adaptation strategy under climate change: evidence from Bolivia, Peru and Guatemala",
+    "year": 2026,
+    "kind": "preprint",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      {
+        "name": "Tommaso Casu",
+        "institutions": [
+          "Politecnico di Milano"
+        ]
+      },
+      {
+        "name": "Nikolas Galli",
+        "institutions": [
+          "Politecnico di Milano"
+        ]
+      },
+      {
+        "name": "Davide Danilo Chiarelli",
+        "institutions": [
+          "Politecnico di Milano"
+        ]
+      },
+      {
+        "name": "Harsh Nanesha",
+        "institutions": [
+          "Politecnico di Milano"
+        ]
+      },
+      {
+        "name": "Camilla Govoni",
+        "institutions": [
+          "Politecnico di Milano"
+        ]
+      },
+      {
+        "name": "Maria Cristina Rulli",
+        "institutions": [
+          "Politecnico di Milano"
+        ]
+      }
+    ],
+    "citations": 0,
+    "doi": "10.5281/zenodo.22816659",
+    "url": "https://doi.org/10.5281/zenodo.22816659",
+    "open_url": "https://zenodo.org/records/22816660/files/articolo%20TOM.pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En Perú, cambiar dónde se cultiva podría ahorrar agua de riego, pero no evitaría un mayor déficit de agua para los cultivos de secano.",
+      "explanation": "Se compararon distribuciones de cultivos bajo distintos escenarios de clima y alimentación hacia 2050 y 2100. El cálculo mantiene fija el área de cultivos como el café, que concentran parte de la falta de agua de lluvia.",
+      "quote": "Peru provides the clearest example: blue-water consumption declines by 79.2-93.4% in all configurations, while the rainfed deficit increases by 17.6-75.6%.",
+      "figure": null,
+      "kind": "solucion",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Perú",
+      "period": "hacia 2050 y 2100",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, si se mantienen los cultivos actuales, el cambio climático podría aumentar en más de un tercio el agua necesaria para riego.",
+      "explanation": "Se calcularon las necesidades de agua de los cultivos con escenarios climáticos hacia 2050 y 2100. La comparación permite estimar la presión adicional sobre el riego si no cambia la distribución agrícola.",
+      "quote": "The increase ranges from +19.1% to +65.2% in Bolivia, from +34.1% to +43.4% in Peru, and from +14.6% to +96.5% in Guatemala.",
+      "figure": {
+        "value": "34,1 % a 43,4 %",
+        "meaning": "Aumento estimado del agua necesaria para riego"
+      },
+      "kind": "proyectado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Perú",
+      "period": "hacia 2050 y 2100",
+      "interest": 4
+    },
+    {
+      "message": "En Perú, más de un tercio de las tierras de riego afronta escasez de agua durante todo el año.",
+      "explanation": "Se estimó mes a mes la disponibilidad de agua y la demanda en las zonas agrícolas. La escasez también puede afectar otros usos que compiten por el agua.",
+      "quote": "In Peru, 82.5% of irrigated area experiences at least seven scarce months and 37.3% is scarce year-round, while Bolivia shows 67.9% and 33.6%, respectively.",
+      "figure": {
+        "value": "37,3 %",
+        "meaning": "Tierras de riego con escasez todo el año"
+      },
+      "kind": "observado",
+      "zones": [],
+      "regions": [],
+      "topics": [
+        "agua",
+        "agricultura"
+      ],
+      "place": "Perú",
+      "period": "2020",
+      "interest": 5
+    }
+  ],
+  "limits": "Los cálculos futuros suponen cosechas que requieren insumos y tecnología que muchos pequeños agricultores no tienen. Tampoco consideran la pérdida de glaciares ni el aumento futuro del consumo de agua doméstico e industrial.",
+  "checker": "gpt-6.1-terra"
+}

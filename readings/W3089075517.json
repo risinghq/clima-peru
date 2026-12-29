@@ -1,0 +1,63 @@
+{
+  "study": {
+    "id": "W3089075517",
+    "title": "ERS-1/2 and Sentinel-1 SAR Data Mining for Flood Hazard and Risk Assessment in Lima, Peru",
+    "year": 2020,
+    "kind": "article",
+    "source": "Applied Sciences",
+    "authors": [
+      {
+        "name": "Nancy Alvan Romero",
+        "institutions": [
+          "University of Rome Tor Vergata",
+          "Agenzia Spaziale Italiana"
+        ]
+      },
+      {
+        "name": "Francesca Cigna",
+        "institutions": [
+          "Agenzia Spaziale Italiana"
+        ]
+      },
+      {
+        "name": "Deodato Tapete",
+        "institutions": [
+          "Agenzia Spaziale Italiana"
+        ]
+      }
+    ],
+    "citations": 17,
+    "doi": "10.3390/app10186598",
+    "url": "https://doi.org/10.3390/app10186598",
+    "open_url": "https://www.mdpi.com/2076-3417/10/18/6598/pdf"
+  },
+  "source": "abstract",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En la cuenca del río Rímac, las zonas afectadas por inundaciones se concentraron en las riberas y la llanura.",
+      "explanation": "Compararon imágenes de radar tomadas antes, durante y después de las inundaciones asociadas a El Niño. El resultado señala sectores de la cuenca donde las crecidas causaron cambios.",
+      "quote": "These are mostly concentrated along the riverbanks and plain, where low-lying topography and gentle slopes (≤5°), together with the presence of alluvial deposits, also indicate greater susceptibility to flooding.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "costa",
+        "valles"
+      ],
+      "regions": [
+        "lima"
+      ],
+      "topics": [
+        "riesgos",
+        "el-nino"
+      ],
+      "place": "cuenca del río Rímac",
+      "period": "1997–1998 y 2017–2018",
+      "interest": 3
+    }
+  ],
+  "limits": "Las imágenes identifican cambios asociados a inundaciones, pero no todos corresponden a terrenos cubiertos por agua. El mapa de riesgo considera futuras inundaciones de gravedad similar a las observadas.",
+  "checker": "gpt-6.1-terra"
+}

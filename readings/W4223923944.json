@@ -1,0 +1,121 @@
+{
+  "study": {
+    "id": "W4223923944",
+    "title": "Planning for Adaptation: A System Approach to Understand the Value Chain's Role in Supporting Smallholder Coffee Farmers' Adaptive Capacity in Peru",
+    "year": 2022,
+    "kind": "article",
+    "source": "Frontiers in Climate",
+    "authors": [
+      {
+        "name": "Laura V. Morales",
+        "institutions": [
+          "World Agroforestry Centre"
+        ]
+      },
+      {
+        "name": "Valentina Robiglio",
+        "institutions": [
+          "World Agroforestry Centre"
+        ]
+      },
+      {
+        "name": "María Baca",
+        "institutions": [
+          "World Agroforestry Centre"
+        ]
+      },
+      {
+        "name": "Christian Bunn",
+        "institutions": [
+          "International Center for Tropical Agriculture"
+        ]
+      },
+      {
+        "name": "Martin Reyes",
+        "institutions": [
+          "World Agroforestry Centre"
+        ]
+      }
+    ],
+    "citations": 28,
+    "doi": "10.3389/fclim.2022.788369",
+    "url": "https://doi.org/10.3389/fclim.2022.788369",
+    "open_url": "https://www.frontiersin.org/articles/10.3389/fclim.2022.788369/pdf"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En San Martín, casi la mitad del terreno con clima apto para el café podría dejar de serlo hacia 2030.",
+      "explanation": "Los autores compararon las zonas con clima apto para cultivar café en 2016 con las proyectadas para 2030. Las pérdidas previstas se concentran en las zonas más bajas.",
+      "quote": "Having more suitable area currently at low elevations, San Martin, which has over half of the total suitable area in the three regions, is expected to lose 43% of its currently suitable area for coffee production (accounting for much of the entire study region’s loss), a much higher percentage than the other two (Table 1).",
+      "figure": {
+        "value": "43 %",
+        "meaning": "Terreno apto para café que perdería condiciones favorables"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "selva-alta",
+        "selva-baja"
+      ],
+      "regions": [
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "San Martín",
+      "period": "2016–2030",
+      "interest": 4
+    },
+    {
+      "message": "En tres zonas cafetaleras del nororiente, los agricultores asociados tenían más acceso a semillas y capacitación.",
+      "explanation": "En 2016 entrevistaron a 84 pequeños productores de Lonya Grande, San Ignacio y Moyobamba. La comparación apunta a que las organizaciones locales pueden ayudar a sus integrantes a enfrentar cambios del clima.",
+      "quote": "Interviewed farmers with organizational affiliation had greater adaptive capacity than unaffiliated peers, with notably greater access to quality seed, information, and training, and increased use of best management practices (Supplementary Figure S2), supporting the idea that cooperatives and other base organizations are locally important for decreasing key limitations in adaptive capacity and hence, vulnerability of farmers.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "amazonas",
+        "cajamarca",
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "sociedad"
+      ],
+      "place": "Lonya Grande, San Ignacio y Moyobamba",
+      "period": "2016",
+      "interest": 3
+    },
+    {
+      "message": "En las zonas bajas de tres distritos cafetaleros, agricultores reportaron más problemas de calor y sequía.",
+      "explanation": "Las entrevistas se realizaron en Lonya Grande, San Ignacio y Moyobamba en 2016. Los productores asociaron el calor y la sequía con daños al fruto y una mayor presencia de la broca del café.",
+      "quote": "Increasing issues with heat and drought that exacerbate coffee borer (Hypothenemus hampei) infestation and damage coffee berries were reported in low zones (900–1,200 m.a.s.l.) of all three districts.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "selva-alta"
+      ],
+      "regions": [
+        "amazonas",
+        "cajamarca",
+        "san-martin"
+      ],
+      "topics": [
+        "agricultura",
+        "tiempo"
+      ],
+      "place": "Lonya Grande, San Ignacio y Moyobamba",
+      "period": "2016",
+      "interest": 3
+    }
+  ],
+  "limits": "Las proyecciones dependen de un escenario de emisiones y no predicen con certeza lo que ocurrirá en cada finca. Las entrevistas abarcaron tres distritos y la muestra de empresas fue pequeña.",
+  "checker": "gpt-6.1-terra"
+}

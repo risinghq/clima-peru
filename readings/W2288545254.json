@@ -1,0 +1,90 @@
+{
+  "study": {
+    "id": "W2288545254",
+    "title": "Evaluating Glacier Volume Changes since the Little Ice Age Maximum and Consequences for Stream Flow by Integrating Models of Glacier Flow and Hydrology in the Cordillera Blanca, Peruvian Andes",
+    "year": 2018,
+    "kind": "article",
+    "source": "Water",
+    "authors": [
+      {
+        "name": "K. I. Huh",
+        "institutions": [
+          "California State Polytechnic University"
+        ]
+      },
+      {
+        "name": "Michel Baraër",
+        "institutions": [
+          "École de Technologie Supérieure"
+        ]
+      },
+      {
+        "name": "Bryan Greenwood Mark",
+        "institutions": [
+          "The Ohio State University"
+        ]
+      },
+      {
+        "name": "Yushin Ahn",
+        "institutions": [
+          "California State University, Fresno"
+        ]
+      }
+    ],
+    "citations": 11,
+    "doi": "10.3390/w10121732",
+    "url": "https://doi.org/10.3390/w10121732",
+    "open_url": "https://www.mdpi.com/2073-4441/10/12/1732/pdf?version=1543230073"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En Yanamarey, el agua en época seca podría caer más de tres cuartas partes hacia 2050 frente a 1850 si sigue el retroceso del glaciar.",
+      "explanation": "Los autores reconstruyeron el hielo pasado y calcularon el agua que llegaría al cauce con una lluvia constante. La reducción afectaría la disponibilidad de agua en los meses secos.",
+      "quote": "During the whole studied time period, from 1850 to 2050 AD, the yearly discharge (Q) did not change much (around 13.3% reduction; 0.15 m3s\n−1\nto 0.13 m3s\n−1\n); however, the dry season discharge\n(Qdry) decreased significantly along with the recession of glacier surface area (over 77.8% reduction;\n0.09 m3s\n−1\nto 0.02 m3s\n−1\n).",
+      "figure": {
+        "value": "77,8 %",
+        "meaning": "Reducción estimada del agua en época seca"
+      },
+      "kind": "proyectado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "glaciar Yanamarey",
+      "period": "1850–2050",
+      "interest": 4
+    },
+    {
+      "message": "En las cuencas de Yanamarey y Queshque, el caudal habría tenido varios picos durante el retroceso de los glaciares.",
+      "explanation": "Los autores calcularon los caudales a partir de la extensión reconstruida de ambos glaciares y de imágenes de su superficie. El resultado sugiere que la pérdida de hielo puede acompañarse de varias subidas y bajadas del agua disponible.",
+      "quote": "The hydrographs from the water balance model revealed multiple peaks of both mean annual\nand dry season discharge in both catchments that have never been shown in previous research in the\nsame mountain range.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares",
+        "agua"
+      ],
+      "place": "cuencas de Yanamarey y Queshque",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Los cálculos mantienen constante la lluvia y no permiten reconstruir los cambios reales de caudal de cada año. Para la cuenca de Yanayacu, donde está el glaciar Queshque, no había mediciones de caudal disponibles.",
+  "checker": "gpt-6.1-terra"
+}

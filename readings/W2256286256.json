@@ -1,0 +1,48 @@
+{
+  "study": {
+    "id": "W2256286256",
+    "title": "Mapping debris-covered glaciers in the Cordillera Blanca, Peru : an object-based image analysis approach.",
+    "year": 2015,
+    "kind": "dissertation",
+    "source": "ThinkIR: The University of Louisville's Institutional Repository (University of Louisville)",
+    "authors": [
+      {
+        "name": "Donald J. Biddle",
+        "institutions": [
+          "University of Louisville"
+        ]
+      }
+    ],
+    "citations": 11,
+    "doi": "10.18297/etd/2220",
+    "url": "https://doi.org/10.18297/etd/2220",
+    "open_url": "https://ir.library.louisville.edu/cgi/viewcontent.cgi?article=3251&context=etd"
+  },
+  "source": "full",
+  "reader": "gpt-6.1-terra",
+  "judge": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "findings": [
+    {
+      "message": "En la Cordillera Blanca habría zonas de hielo cubierto por rocas que faltan en los inventarios previos.",
+      "explanation": "Un análisis automatizado identificó posibles zonas de glaciares cubiertos por rocas que no aparecen en la base de referencia. Harán falta visitas de campo para confirmar qué hay en ellas y completar el inventario.",
+      "quote": "The OBIA and machine learning techniques introduced in this thesis identified more than 3km2of potential debris-covered glacier in the Cordillera Blanca range that is not reflected in the benchmark GLIMS database.",
+      "figure": null,
+      "kind": "observado",
+      "zones": [
+        "nieve"
+      ],
+      "regions": [
+        "ancash"
+      ],
+      "topics": [
+        "glaciares"
+      ],
+      "place": "Cordillera Blanca",
+      "period": null,
+      "interest": 3
+    }
+  ],
+  "limits": "Las imágenes no permiten confirmar si hay hielo bajo las rocas; se necesita comprobarlo en campo. La resolución de las imágenes también dificulta precisar los límites de estas zonas.",
+  "checker": "gpt-6.1-terra"
+}
