@@ -77,6 +77,18 @@ async function needPack(assets: Fetcher, path: string) {
 export const readShell = (assets: Fetcher) => needFile(assets, "/");
 export const readManifest = once((assets) => needJson<Manifest>(assets, "/manifest.json"));
 
+const keptStyles = new Map<string, string>();
+
+export async function readStyles(assets: Fetcher, path: string): Promise<string> {
+  const kept = keptStyles.get(path);
+  if (kept !== undefined) return kept;
+
+  const file = await needFile(assets, path);
+  const styles = await file.text();
+  keptStyles.set(path, styles);
+  return styles;
+}
+
 export const readColumns = once((assets) => needJson<Columns>(assets, "/data/findings.json"));
 export const readAuthors = once((assets) => needJson<Authors>(assets, "/data/authors.json"));
 

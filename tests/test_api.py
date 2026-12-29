@@ -10,7 +10,7 @@ import pytest
 from httpx2 import Client
 from jsonschema import Draft202012Validator, validate
 
-from .conftest import DENGUE_ID, GLACIER_ID, POTATO_ID
+from .conftest import DENGUE_ID, GLACIER_ID, POTATO_ID, STYLES
 
 
 DOCS = Path(__file__).parent.parent / "web" / "public" / "api"
@@ -264,7 +264,9 @@ def test_a_page_comes_with_its_words_and_asks_for_its_own_code(client: Client) -
 
     body = study.partition('<div id="app">')[2]
     assert "Se recomienda medir el espesor del hielo en estudios futuros." in body
-    assert re.search(r'rel="stylesheet" href="/assets/study.css"', study)
+    for styles in STYLES.values():
+        assert study.count(f"<style>{styles}</style>") == 1
+    assert not re.search(r'rel="stylesheet"(?![^>]* disabled)', study)
     assert re.search(r'rel="modulepreload" href="/assets/study.js"', study)
 
     listed = [each in search for each in ("Retroceso glaciar", "dengue in Piura", "Potato yields")]

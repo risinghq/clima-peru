@@ -94,9 +94,9 @@ reads what its question needs, and an instance keeps it in memory:
 The Worker writes each page. `pages.ts` calls
 [`entry-server.tsx`](../web/src/entry-server.tsx), which renders the same
 components as the browser and takes their data straight from `api.ts`. The page
-holds its words and its data, so the browser asks the API for nothing and then
-takes the page over. An unknown page gets the site's own not-found screen with
-status 404.
+holds its words, its data and its styles, so the browser shows it at once, asks
+the API for nothing and then takes the page over. An unknown page gets the
+site's own not-found screen with status 404.
 
 Cloudflare keeps the pages and the answers, and drops them with each deploy. It
 does not keep an answer that was ranked without the model, or a page that holds

@@ -26,16 +26,22 @@ SHELL = """<!doctype html>
 <meta name="description" content="Todo">
 <meta property="og:title" content="Qué sabe la ciencia">
 <meta property="og:description" content="Todo">
+<link rel="stylesheet" crossorigin href="/assets/index.css">
 </head><body><div id="app"></div></body></html>"""
 
 MANIFEST = {
-    "index.html": {"file": "assets/index.js"},
+    "index.html": {"file": "assets/index.js", "css": ["assets/index.css"]},
     "src/pages/study.tsx": {
         "file": "assets/study.js",
         "css": ["assets/study.css"],
         "imports": ["index.html", "_quote.js"],
     },
     "_quote.js": {"file": "assets/quote.js"},
+}
+
+STYLES = {
+    "assets/index.css": "body { color: black }",
+    "assets/study.css": "h1::after { content: '$&' }",
 }
 
 # A few axes for each subject, so a test decides what is near what. web/worker/sample-server.ts
@@ -183,6 +189,9 @@ def client(sample_server: Path, tmp_path_factory: pytest.TempPathFactory) -> Ite
     site = tmp_path_factory.mktemp("site")
     (site / "index.html").write_text(SHELL)
     (site / "manifest.json").write_text(json.dumps(MANIFEST))
+    (site / "assets").mkdir()
+    for path, styles in STYLES.items():
+        (site / path).write_text(styles)
 
     collection = Collection(READINGS, [WATER])
     vectors = subject_vectors([text_of(each) for each in collection.findings])

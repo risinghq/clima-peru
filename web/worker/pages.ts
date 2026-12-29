@@ -3,7 +3,7 @@
 
 import { type WrittenPage, writePage } from "../src/entry-server.tsx";
 import { answerApi } from "./api.ts";
-import { readManifest, readShell } from "./data.ts";
+import { readManifest, readShell, readStyles } from "./data.ts";
 import { fontsOf, type Manifest } from "./page-files.ts";
 
 // The browser asks each time, so a deploy shows at once. Cloudflare answers from its own copy,
@@ -41,11 +41,30 @@ async function write(request: Request, env: Env, manifest: Manifest) {
   };
 
   try {
-    return { ...(await writePage(request, manifest, readApi)), isWhole };
+    const page = await writePage(request, manifest, readApi);
+    return { ...page, head: await withStyles(page.head, env.ASSETS), isWhole };
   } catch (error) {
     console.error("The page was not written.", error);
     return null;
   }
+}
+
+const STYLES_LINK = /<link rel="stylesheet" href="([^"]+)">/g;
+
+/**
+ * Puts the styles inside the page, so its words show without a second trip. The links stay for
+ * Solid and Vite, which look for one before they ask for a file, and `disabled` ones ask nothing.
+ */
+async function withStyles(head: string, assets: Fetcher): Promise<string> {
+  const paths = [...head.matchAll(STYLES_LINK)].map(([, path]) => path!);
+  const styles = new Map(
+    await Promise.all(paths.map(async (path) => [path, await readStyles(assets, path)] as const)),
+  );
+  return head.replace(
+    STYLES_LINK,
+    (_, path: string) =>
+      `<style>${styles.get(path)}</style><link rel="stylesheet" href="${path}" disabled>`,
+  );
 }
 
 function fill(shell: Response, page: WrittenPage, manifest: Manifest): Response {
@@ -57,7 +76,9 @@ function fill(shell: Response, page: WrittenPage, manifest: Manifest): Response 
     .on("head", {
       element: (head) => void head.append(fontLinks(manifest) + page.head, { html: true }),
     })
-    // The words are in the page already, so its styles and fonts come before its code.
+    // `page.head` holds these styles too.
+    .on('link[rel="stylesheet"]', { element: (link) => void link.remove() })
+    // The words are in the page already, so its fonts come before its code.
     .on('script[type="module"], link[rel="modulepreload"]', {
       element: (code) => void code.setAttribute("fetchpriority", "low"),
     })
