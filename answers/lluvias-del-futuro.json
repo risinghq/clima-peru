@@ -2,35 +2,37 @@
   "slug": "lluvias-del-futuro",
   "question": "¿Lloverá más o menos en el Perú?",
   "short": {
-    "text": "No hay una sola respuesta: hacia 2050, una proyección calcula entre 10 y 20 % más lluvia en promedio en el Perú, pero otras prevén menos en gran parte del país. El cambio variaría según la zona.",
+    "text": "No hay una sola respuesta: podría llover más en algunas zonas y menos en otras. Las proyecciones también discrepan sobre el cambio en el Perú.",
     "findings": [
-      "PE_senamhi_2151-df22",
-      "PE_senamhi_3995-70e0"
+      "PE_senamhi_3995-70e0",
+      "W7155311496-c1c4",
+      "W3201468056-ffda"
     ]
   },
   "known": [
     {
-      "text": "Varios estudios coinciden en que la costa norte podría recibir más lluvia al año. Uno también proyecta aumentos en la costa central.",
+      "text": "Varios estudios coinciden en que la costa norte podría recibir más lluvia anual. Uno proyecta también que gran parte del Perú tendría entre 15 % y 30 % menos lluvia anual en 2036–2065, bajo un escenario de emisiones altas.",
       "findings": [
         "PE_senamhi_3995-70e0",
+        "W3002487503-6dc6",
         "W4220810878-65d7"
       ]
     },
     {
-      "text": "En San Martín, hacia 2050 podría llover hasta 20 % menos en otoño, invierno y primavera, pero hasta 20 % más en verano, si las emisiones siguen altas.",
+      "text": "En San Martín, hacia 2050 podría llover hasta 20 % menos en otoño, invierno y primavera. En verano, la lluvia aumentaría sobre todo en la zona oriental y en las provincias del sur.",
       "findings": [
         "PE_senamhi_4556-b1ad"
       ]
     },
     {
-      "text": "Las lluvias fuertes podrían ser más frecuentes y acumular más agua en el Perú entre 2035 y 2065. En los Andes centrales, también aumentarían los episodios de lluvia fuerte por hora hacia 2070–2080.",
+      "text": "Varios estudios coinciden en que las lluvias fuertes podrían intensificarse en la costa norte y presentarse con mayor frecuencia en las zonas evaluadas de los Andes centrales. Eso no indica por sí solo cuánto llovería en total durante el año.",
       "findings": [
-        "PE_senamhi_2825-69b7",
+        "PE_senamhi_1469-692c",
         "W4401426657-a4da"
       ]
     },
     {
-      "text": "En la cuenca amazónica de los Andes centrales y del sur del Perú llovió menos en total entre 1965 y 2010, aunque hubo más días de lluvia y aumentaron algunos aguaceros fuertes. La mayoría de las tendencias de largo plazo no fueron estadísticamente significativas.",
+      "text": "En la cuenca amazónica de los Andes centrales y del sur del Perú, entre 1965 y 2010 llovió menos en total, aunque hubo más días de lluvia y aumentaron algunos aguaceros fuertes. La mayoría de las tendencias de largo plazo no fueron lo bastante claras para descartar que se debieran al azar.",
       "findings": [
         "W2790250208-4900"
       ]
@@ -38,7 +40,15 @@
   ],
   "disputed": [
     {
-      "text": "Para la costa sur, un estudio proyecta mucha más lluvia anual hacia 2050 y otro proyecta menos entre 2041 y 2070. Los estudios usan escenarios y periodos distintos.",
+      "text": "Una proyección indica menos lluvia anual en gran parte del Perú, mientras que otro estudio señala que la mayoría de sus modelos prevé más lluvia hacia 2050. Los resultados pueden cambiar según el modelo y el nivel de detalle usado.",
+      "findings": [
+        "PE_senamhi_3995-70e0",
+        "W7155311496-c1c4",
+        "W3201468056-ffda"
+      ]
+    },
+    {
+      "text": "Para la costa sur, un estudio proyecta mucha más lluvia anual hacia 2050 y otro proyecta una disminución para 2041–2070. Usaron distintas proyecciones y escenarios.",
       "findings": [
         "PE_senamhi_2197-b3dc",
         "W4220810878-65d7"
@@ -47,20 +57,28 @@
   ],
   "missing": [
     {
-      "text": "Las proyecciones nacionales y regionales no permiten saber cuánto cambiará la lluvia en cada localidad. Harían falta más observaciones y proyecciones locales más detalladas.",
+      "text": "Falta precisar cuánto cambiaría la lluvia en cada departamento y localidad. Harían falta más mediciones locales y proyecciones con mayor detalle.",
       "findings": [
-        "PE_senamhi_2151-df22",
+        "W7155311496-c1c4",
         "PE_senamhi_222-5332"
       ]
     },
     {
-      "text": "Para estimar mejor los cambios en lluvias muy poco frecuentes en el Perú, hacen falta registros históricos más largos y evaluar más modelos.",
+      "text": "Para comparar mejor los posibles cambios según las emisiones, habría que proyectar la lluvia bajo otros niveles de emisiones; algunas estimaciones disponibles usan solo un escenario de emisiones altas.",
       "findings": [
-        "PE_senamhi_2825-69b7"
+        "PE_senamhi_3995-70e0",
+        "PE_senamhi_2197-b3dc"
       ]
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "text": "En Apurímac se comparó la lluvia disponible con el agua que necesitan los cultivos. El estudio concluyó que la lluvia no alcanza para iniciar muchos de ellos y que se necesita riego complementario.",
+      "findings": [
+        "PE_senamhi_452-ac0d"
+      ]
+    }
+  ],
   "writer": "gpt-6.1-terra",
-  "date": "2026-12-28"
+  "date": "2026-12-29"
 }

@@ -21,6 +21,8 @@ THEMES: dict[str, tuple[str, ...]] = {
         "sequias-en-los-andes",
         "el-nino-mas-fuerte",
         "danos-de-el-nino",
+        "la-nina",
+        "saber-antes-si-llovera",
         "huaicos-e-inundaciones",
         "alerta-temprana",
         "friajes",

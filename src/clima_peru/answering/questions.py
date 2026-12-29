@@ -72,6 +72,25 @@ QUESTIONS = (
         ("inundaciones de El Niño en Piura", "pérdidas por El Niño", "salud y El Niño"),
     ),
     Question(
+        "la-nina",
+        "¿Qué cambia en el Perú con La Niña?",
+        (
+            "lluvias y sequías durante La Niña",
+            "caudal de los ríos durante La Niña",
+            "pesca y mar frío durante La Niña",
+            "cosechas durante La Niña",
+        ),
+    ),
+    Question(
+        "saber-antes-si-llovera",
+        "¿Se puede saber con meses de anticipación si lloverá?",
+        (
+            "anticipar la lluvia con la temperatura del mar",
+            "pronóstico de El Niño con meses de ventaja",
+            "predecir el caudal de los ríos con meses de anticipación",
+        ),
+    ),
+    Question(
         "huaicos-e-inundaciones",
         "¿Qué zonas pueden sufrir huaicos e inundaciones?",
         ("huaicos lluvia intensa", "riesgo de inundación", "deslizamientos"),
@@ -173,7 +192,7 @@ QUESTIONS = (
     ),
     Question(
         "malaria-y-otras-enfermedades",
-        "Además del dengue, ¿qué enfermedades cambian con el clima?",
+        "¿Cómo influye el clima en la malaria y otras enfermedades?",
         ("malaria clima Loreto", "diarrea temperatura", "leishmaniasis bartonelosis"),
     ),
     Question(

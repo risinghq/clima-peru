@@ -2,29 +2,36 @@
   "slug": "nivel-del-mar",
   "question": "¿Subirá el mar en nuestras costas?",
   "short": {
-    "text": "En Chérrepe, una proyección considera la subida del mar hacia 2100. En Talara ya se observó una subida, pero esos datos no permiten saber cuánto subirá en toda la costa peruana.",
+    "text": "El mar ya subió en Paita y Talara durante los periodos estudiados. Esas mediciones no permiten saber cuánto subirá en el futuro en toda la costa peruana.",
     "findings": [
-      "W7200101121-99d9",
+      "W2562985101-be14",
       "W4308780870-75d0"
     ]
   },
   "known": [
     {
-      "text": "En Chérrepe, la zona céntrica y baja podría ser la más expuesta al avance del mar hacia 2100. La proyección considera un escenario desfavorable.",
+      "text": "En Paita, el nivel del mar subió 0,24 centímetros por año entre 1988 y 2003. También fluctuó más durante El Niño.",
       "findings": [
-        "W7200101121-99d9"
+        "W2562985101-be14"
       ]
     },
     {
-      "text": "En Talara, el nivel del mar subió 6,79 milímetros por año entre 1979 y 1997. La velocidad cambió mucho en otros periodos.",
+      "text": "En Talara, el nivel del mar subió 6,79 milímetros por año entre 1979 y 1997. La velocidad cambió mucho en otros periodos, así que no es una tasa fija.",
       "findings": [
         "W4308780870-75d0"
       ]
     },
     {
-      "text": "Durante grandes fenómenos de El Niño, el mar en Talara llegó a estar 0,38 metros sobre el promedio local. Esas subidas aumentan temporalmente la exposición de la costa.",
+      "text": "Durante los grandes fenómenos de El Niño, el mar llegó a estar 0,38 metros sobre el promedio local en Talara. Frente a la costa peruana también se observó un mar más alto durante El Niño.",
       "findings": [
-        "W4308780870-df99"
+        "W4308780870-df99",
+        "W1967334238-e22f"
+      ]
+    },
+    {
+      "text": "Hacia 2100, la zona céntrica y baja de Chérrepe podría ser la más expuesta al avance del mar. El diagnóstico consideró la cercanía a la costa, la altitud y el estado de las edificaciones.",
+      "findings": [
+        "W7200101121-99d9"
       ]
     },
     {
@@ -37,27 +44,27 @@
   "disputed": [],
   "missing": [
     {
-      "text": "Haría falta medir y proyectar el nivel del mar en más puntos de la costa para saber cuánto subiría en otras localidades. La proyección de Chérrepe se limita a ese balneario y la subida medida en Talara no representa toda la costa.",
+      "text": "Para saber cómo cambia el nivel del mar en toda la costa peruana, habría que medirlo en más lugares y durante distintos periodos. Los resultados de Talara no se pueden extender a toda la costa.",
       "findings": [
-        "W7200101121-99d9",
         "W4308780870-75d0"
       ]
     },
     {
-      "text": "Haría falta evaluar los posibles daños de una subida del mar entre Lurín y Pucusana; el estudio identificó sectores vulnerables, pero no calculó esos daños.",
+      "text": "Para estimar cuánto subiría el mar en el futuro en las costas del Perú, harían falta proyecciones del nivel del mar. Las mediciones de Paita y Talara corresponden a periodos pasados.",
       "findings": [
-        "PE_4ada26128f91b38559ed5d87bb290cb1-4d55"
+        "W2562985101-be14",
+        "W4308780870-75d0"
       ]
     }
   ],
   "actions": [
     {
-      "text": "En Paita se compararon las temperaturas bajo el mar con las subidas del nivel del mar. Su coincidencia respalda el uso de ese punto para alertar sobre El Niño costero, aunque no se determinó con cuánta anticipación aparecería la señal.",
+      "text": "En Paita se evaluó el uso de la temperatura bajo el mar como señal de alerta de El Niño costero: sus cambios coincidieron con subidas del nivel del mar. El estudio no determinó con cuánto tiempo de anticipación aparece la señal.",
       "findings": [
         "PE_3e8ea4b36474985b8e4478778a1a6901-8edc"
       ]
     }
   ],
   "writer": "gpt-6.1-terra",
-  "date": "2026-12-26"
+  "date": "2026-12-29"
 }
