@@ -17,7 +17,7 @@ from clima_peru.labels import (
 )
 from clima_peru.lareferencia import Record
 from clima_peru.openalex import Authorship, Work
-from clima_peru.paper import Author, Paper
+from clima_peru.paper import Author, Paper, Study
 
 
 TAG = re.compile(r"<[^>]+>")
@@ -112,7 +112,29 @@ def _with_deposits(papers: Sequence[Paper], deposits: Iterable[Paper]) -> list[P
     return list(chosen.values())
 
 
-def _identities(paper: Paper) -> list[str]:
+def keep_published_ids(papers: Sequence[Paper], published: Iterable[Study]) -> list[Paper]:
+    """The papers, each with the id the site already gave its study.
+
+    A search may find in OpenAlex a study first read from a repository. Its page and the
+    answers that cite it need the first id.
+    """
+    listed = {paper.id for paper in papers}
+    moved = {
+        key: study.id for study in published if study.id not in listed for key in _identities(study)
+    }
+
+    def keep(paper: Paper) -> Paper:
+        first = next((moved[key] for key in _identities(paper) if key in moved), None)
+        if first is None or first in listed:
+            return paper
+
+        listed.add(first)
+        return msgspec.structs.replace(paper, id=first)
+
+    return [keep(paper) for paper in papers]
+
+
+def _identities(paper: Study) -> list[str]:
     """What only the copies of one study share. A repository may date its copy a year later."""
     title = _title_key(paper.title)
     if len(title.split()) < DISTINCT_TITLE_WORDS:

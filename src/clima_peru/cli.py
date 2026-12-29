@@ -9,7 +9,7 @@ from pathlib import Path
 import msgspec
 
 from clima_peru.answering.write import load_answers, write_answers
-from clima_peru.corpus import select_papers
+from clima_peru.corpus import keep_published_ids, select_papers
 from clima_peru.embedder import Embedder
 from clima_peru.finding_record import FindingRecord, records_of
 from clima_peru.lareferencia import Record, fetch_records
@@ -114,7 +114,8 @@ def _papers() -> list[Paper]:
     works = msgspec.json.decode(gzip.decompress(CANDIDATES.read_bytes()), type=list[Work])
     records = msgspec.json.decode(gzip.decompress(REPOSITORIES.read_bytes()), type=list[Record])
     senamhi = read_list(SENAMHI.read_bytes()) if SENAMHI.exists() else []
-    return select_papers(works, records, senamhi)
+    papers = select_papers(works, records, senamhi)
+    return keep_published_ids(papers, [each.study for each in load_readings(READINGS)])
 
 
 def main() -> None:

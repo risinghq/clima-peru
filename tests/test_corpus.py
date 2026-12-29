@@ -3,7 +3,7 @@ from typing import Any
 import msgspec
 import pytest
 
-from clima_peru.corpus import select_papers
+from clima_peru.corpus import keep_published_ids, select_papers
 from clima_peru.lareferencia import Record
 from clima_peru.openalex import Work
 from clima_peru.paper import Author, Paper
@@ -131,3 +131,15 @@ def test_a_deposit_of_a_known_study_only_adds_its_copies() -> None:
     assert paper.id.startswith("W")
     assert paper.year == 2018
     assert "https://repositorio.edu.pe/tesis.pdf" in paper.copies
+
+
+def test_a_published_study_keeps_its_id_when_another_catalogue_lists_it() -> None:
+    published = select_papers([], [deposit()])
+    listed_later = record(THESIS, "Se midió en el Perú.", publication_year=2018)
+    unrelated = record("Cambio climático en el Perú", doi=None)
+
+    papers = keep_published_ids(select_papers([listed_later, unrelated], [deposit()]), published)
+
+    ids = {paper.title: paper.id for paper in papers}
+    assert ids[THESIS] == "PE_1"
+    assert ids["Cambio climático en el Perú"].startswith("W")

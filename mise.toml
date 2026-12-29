@@ -6,6 +6,8 @@ bun = "1.5.0"
 [env]
 # uv prefers the Python that mise installs over one of its own.
 UV_PYTHON_PREFERENCE = "system"
+# Optional. Holds OPENALEX_API_KEY, which `clima fetch` needs.
+_.file = ".env"
 
 [tasks.install]
 description = "Install the Python and web dependencies from the lockfiles"

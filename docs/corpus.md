@@ -5,12 +5,12 @@ These rules decide which studies are read. The code is in
 
 ## Candidates
 
-`clima fetch` downloads records from two open catalogues. Neither needs an API
-key.
+`clima fetch` downloads records from two open catalogues.
 
 [OpenAlex](https://openalex.org) holds journal articles from everywhere. The
 command asks it for the works that have an author at an institution in Peru, or
-the keyword "Peru" whoever wrote them, and match one of these:
+that name Peru in the title or abstract whoever wrote them, and match one of
+these:
 
 - Sustainable Development Goal 13, climate action.
 - The keyword "climate change".
@@ -19,6 +19,11 @@ the keyword "Peru" whoever wrote them, and match one of these:
 
 It stops with an error when one filter matches more than 10,000 works, because
 numbered pages end there.
+
+OpenAlex gives each address a daily budget, and a full fetch costs more than the
+one without a key. A free key gives ten times as much. Ask for one at
+<https://openalex.org/settings/api> and write `OPENALEX_API_KEY=...` to `.env`,
+which git ignores and mise loads.
 
 [LA Referencia](https://www.lareferencia.info) gathers the repositories of
 Peru's universities and public institutes, such as SENAMHI, INAIGEM and IMARPE.
@@ -55,14 +60,16 @@ A candidate is read when all of these hold:
 A repository often holds a copy of a study that another catalogue records too.
 The two are one study when they share the title or the DOI. The study keeps the
 record of the first catalogue, in the order above, and the repository gives one
-more place to find its text.
+more place to find its text. A study that the site already published keeps its
+id, even when a later fetch finds it in another catalogue.
 
 These rules let in works that name Peru only in passing. The model that reads
 them decides: it writes no finding for a work that is not about Peru.
 
-A study by authors abroad is missing when OpenAlex does not give it the keyword
-"Peru". A thesis or report is missing when its institution does not share its
-repository with LA Referencia.
+A study by authors abroad is missing when its title and abstract do not name
+Peru, or when OpenAlex does not tie it to a climate subject. A thesis or report
+is missing when its institution does not share its repository with LA
+Referencia.
 
 ## Full texts
 

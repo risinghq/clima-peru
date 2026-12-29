@@ -1,9 +1,10 @@
 """Reads candidate works from OpenAlex, whose records are CC0.
 
-Only stored-field filters are used. OpenAlex throttles keyless text search, and
-`corpus.py` reads the words of each record anyway.
+A page of a text search costs ten times a page of any other filter. All of them
+together cost more than the daily budget without a key, and less than the one of a free key.
 """
 
+import os
 import time
 
 from collections.abc import Sequence
@@ -20,7 +21,9 @@ BATCH_SIZE = 50
 # Numbered pages stop here. Cursor paging goes further but needs a key.
 RESULT_LIMIT = 10_000
 PARALLEL_REQUESTS = 5
-ATTEMPTS = 4
+# In seconds. A new account may spend a tenth of its daily budget every five minutes. Once the
+# whole budget is spent, OpenAlex asks for a wait of hours, which ends the command.
+LONGEST_WAIT = 300
 TOO_MANY_REQUESTS = 429
 
 # Subjects whose studies often leave out the words "climate change".
@@ -40,15 +43,19 @@ SUBJECTS = "|".join(
         "water-resources",
     )
 )
-# By an author in Peru, or about Peru by anyone.
-CANDIDATE_FILTERS = tuple(
-    f"{country},{subject}"
-    for country in ("authorships.countries:PE", "keywords.id:peru")
-    for subject in (
-        "sustainable_development_goals.id:13",
-        "keywords.id:climate-change",
-        f"keywords.id:{SUBJECTS}",
-    )
+CLIMATE_ACTION = "sustainable_development_goals.id:13"
+KEYWORDS = ("keywords.id:climate-change", f"keywords.id:{SUBJECTS}")
+# The forms `labels.PERU` accepts.
+NAMES_PERU = "title_and_abstract.search:(peru OR peruvian OR peruano OR peruana)"
+# Together, the works about climate action that name Peru pass the limit of numbered pages.
+PERIODS = ("<2015", "2015-2020", "2021-2023", ">2023")
+
+CANDIDATE_FILTERS = (
+    # By an author in Peru.
+    *(f"authorships.countries:PE,{each}" for each in (CLIMATE_ACTION, *KEYWORDS)),
+    # By anyone, about Peru.
+    *(f"{NAMES_PERU},{each}" for each in KEYWORDS),
+    *(f"{NAMES_PERU},{CLIMATE_ACTION},publication_year:{each}" for each in PERIODS),
 )
 
 
@@ -116,10 +123,16 @@ class _CopiesPage(msgspec.Struct):
 
 def fetch_candidates() -> list[Work]:
     """Every work that matches a candidate filter, once each."""
-    with httpx2.Client(base_url=BASE_URL, timeout=60) as client:
+    with _open_client() as client:
         found = [work for each in CANDIDATE_FILTERS for work in _fetch_filter(client, each)]
 
     return list({work.id: work for work in found}.values())
+
+
+def _open_client() -> httpx2.Client:
+    key = os.environ.get("OPENALEX_API_KEY")
+    headers = {"Authorization": f"Bearer {key}"} if key else {}
+    return httpx2.Client(base_url=BASE_URL, headers=headers, timeout=60)
 
 
 def _fetch_filter(client: httpx2.Client, work_filter: str) -> list[Work]:
@@ -156,7 +169,7 @@ def fetch_open_copies(ids: Sequence[str]) -> dict[str, list[str]]:
     batches = [ids[start : start + BATCH_SIZE] for start in range(0, len(ids), BATCH_SIZE)]
 
     with (
-        httpx2.Client(base_url=BASE_URL, timeout=60) as client,
+        _open_client() as client,
         ThreadPoolExecutor(PARALLEL_REQUESTS) as pool,
     ):
 
@@ -190,11 +203,14 @@ def _addresses(copies: Sequence[Copy]) -> list[str]:
 
 def _get_works(client: httpx2.Client, parameters: dict[str, str | int]) -> bytes:
     response = client.get("/works", params=parameters)
+    pause, waited = 1, 0
 
-    for attempt in range(1, ATTEMPTS):
-        if response.status_code != TOO_MANY_REQUESTS:
+    while response.status_code == TOO_MANY_REQUESTS:
+        pause = max(2 * pause, int(response.headers.get("Retry-After", 0)))
+        waited += pause
+        if waited > LONGEST_WAIT:
             break
-        time.sleep(2**attempt)
+        time.sleep(pause)
         response = client.get("/works", params=parameters)
 
     response.raise_for_status()
