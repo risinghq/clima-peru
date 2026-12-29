@@ -101,7 +101,9 @@ Commit `readings/` and `answers/`. The next deploy publishes them.
 
 ## Correct one
 
-Edit its JSON file and open a pull request. Leave `quote` as the study has it. A
-finding's id comes from its quote, and answers cite that id. Run
-`uv run pytest tests/test_published.py` to check that the labels exist and that
-every answer still rests on its findings.
+Edit its JSON file and open a pull request. Leave `quote` as the study has it,
+except for letters its PDF lost, such as "coee" for "coffee". A finding's id
+comes from its quote, so a mended quote needs its new id in the answers that
+cite it. Run `uv run pytest tests/test_published.py` to check that the labels
+exist, that no letter is broken and that every answer still rests on its
+findings.

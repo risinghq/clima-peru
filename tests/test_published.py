@@ -16,6 +16,8 @@ from clima_peru.reading.library import load_readings
 ROOT = Path(__file__).parent.parent
 # Names such as RCP 4.5 keep their point, so only a number with a unit counts.
 ENGLISH_DECIMAL = re.compile(r"\d\.\d+ ?(?:%|°C|mm|km|kg|ha\b|hect|m³|toneladas)")
+# What a PDF's own fonts leave: control characters, private ones and Tamil letters.
+BROKEN_LETTER = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u0b80-\u0bff\ue000-\uf8ff\ufffd]")
 
 
 def test_every_finding_has_known_labels() -> None:
@@ -36,17 +38,30 @@ def test_every_number_with_a_unit_is_written_in_spanish() -> None:
     assert faults == []
 
 
-def test_no_title_name_or_quote_shows_a_broken_letter() -> None:
+def test_nothing_published_shows_a_broken_letter() -> None:
     shown = {
         reading.study.id: [
             reading.study.title,
+            reading.limits or "",
             *(author.name for author in reading.study.authors),
-            *(record.finding.quote for record in records_of(reading)),
+            *(
+                text
+                for record in records_of(reading)
+                for text in (
+                    record.finding.message,
+                    record.finding.explanation,
+                    record.finding.quote,
+                )
+            ),
         ]
         for reading in load_readings(ROOT / "readings")
     }
-    broken = [study for study, texts in shown.items() if set("\ufffd\x02") & set("".join(texts))]
-    assert broken == []
+    broken = {
+        study: found[0]
+        for study, texts in shown.items()
+        if (found := BROKEN_LETTER.search(" ".join(texts)))
+    }
+    assert broken == {}
 
 
 def test_every_question_has_one_theme() -> None:
