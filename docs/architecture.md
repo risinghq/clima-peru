@@ -13,6 +13,7 @@ saved PDFs ---- clima pdfs ---> data/texts/
                                    |
                               clima read ----> readings/<study>.json
                               clima describe ->     |
+                              clima label ---->     |
                               clima answer --> answers/<question>.json
                                                     |
                               clima build ---> data/corpus.sqlite --> Litestar

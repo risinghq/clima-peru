@@ -1,9 +1,8 @@
-"""Asks a model how a study was made, what it advises, and what its findings help people do."""
+"""Asks a model how a study was made and what it advises."""
 
 import re
 
 from collections.abc import Sequence
-from typing import Annotated
 
 import msgspec
 
@@ -11,7 +10,7 @@ from clima_peru.finding_record import LINE_HYPHEN
 from clima_peru.paper import Paper
 from clima_peru.reading.codex import ask
 from clima_peru.reading.excerpts import fitted
-from clima_peru.reading.finding import CheckedFinding, Passage, Response
+from clima_peru.reading.finding import CheckedFinding, Passage
 from clima_peru.reading.instructions import DESCRIBE
 
 
@@ -22,9 +21,6 @@ CUT_WORD = re.compile(r"(?<=[^\W\d_])-\s*\n\s*(?=[^\W\d_])")
 class Description(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     method: Passage | None
     recommendations: list[Passage]
-    responses: Annotated[
-        list[list[Response]], msgspec.Meta(description="One list for each finding, in order")
-    ]
 
 
 def describe(

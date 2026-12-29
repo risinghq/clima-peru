@@ -62,5 +62,7 @@ class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     checker: str | None = None
     method: Passage | None = None
     recommendations: list[Passage] = []
-    # The model that wrote the method, the recommendations and the responses, or None until one does.
+    # The model that wrote the method and the recommendations, or None until one does.
     describer: str | None = None
+    # The model that chose the responses of the findings, or None until one does.
+    labeller: str | None = None

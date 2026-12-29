@@ -22,6 +22,7 @@ from clima_peru.reading.library import (
     explain_readings,
     import_pdfs,
     judge_readings,
+    label_readings,
     load_readings,
     read_papers,
 )
@@ -85,6 +86,10 @@ def describe() -> None:
     describe_readings(_papers(), TEXTS, READINGS)
 
 
+def label() -> None:
+    label_readings(READINGS)
+
+
 def answer() -> None:
     build()
 
@@ -141,6 +146,8 @@ def main() -> None:
     checking.set_defaults(run=check)
     describing = commands.add_parser("describe", help="add how each study was made with a model")
     describing.set_defaults(run=describe)
+    labelling = commands.add_parser("label", help="mark findings on adaptation and mitigation")
+    labelling.set_defaults(run=label)
     commands.add_parser("answer", help="answer the questions with a model").set_defaults(run=answer)
     commands.add_parser("build", help="make the file the API serves").set_defaults(run=build)
 

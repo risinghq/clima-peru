@@ -20,7 +20,7 @@ from clima_peru.reading.judge import Verdict
 from clima_peru.reading.scans import can_read_scans
 from clima_peru.reading.texts import MAX_BYTES, fetch_text, read_pdf
 
-from .conftest import GLACIER, glacier_paper
+from .conftest import GLACIER, POTATO, glacier_paper
 
 
 # PDFium comes without types.
@@ -263,8 +263,8 @@ def test_describing_asks_again_for_a_miscopied_method_and_drops_unproven_advice(
     miscopied = msgspec.structs.replace(GLACIER.method, quote=f"{GLACIER.method.quote} x")
     invented = msgspec.structs.replace(advice, text="Medir el hielo de 7777 glaciares.")
     answers = [
-        Description(miscopied, [advice, invented], [["adaptacion"]]),
-        Description(GLACIER.method, [], [[]]),
+        Description(miscopied, [advice, invented]),
+        Description(GLACIER.method, []),
     ]
 
     def describe(*_: object) -> Description:
@@ -278,5 +278,39 @@ def test_describing_asks_again_for_a_miscopied_method_and_drops_unproven_advice(
     (described,) = library.load_readings(readings)
     assert described.method == GLACIER.method
     assert described.recommendations == [advice]
-    assert described.findings[0].responses == ["adaptacion"]
     assert answers == []
+
+
+def test_a_label_two_answers_agree_on_reaches_its_study_and_one_out_of_order_marks_nothing(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    plain = msgspec.structs.replace(POTATO.findings[0], responses=[])
+    for each in (GLACIER, msgspec.structs.replace(POTATO, findings=[plain, plain])):
+        library.write_reading(tmp_path, each)
+
+    first: list[dict[str, object]] = [
+        {"number": 1, "responses": []},
+        {"number": 2, "responses": ["adaptacion"]},
+        {"number": 3, "responses": ["adaptacion", "mitigacion"]},
+    ]
+    on_the_marked: list[dict[str, object]] = [
+        {"number": 1, "responses": []},
+        {"number": 2, "responses": ["mitigacion"]},
+    ]
+    answers = [first[::-1], first, on_the_marked]
+
+    def ask(*asked: Any) -> object:
+        return msgspec.convert({"labels": answers.pop(0)}, asked[-1])
+
+    monkeypatch.setattr("clima_peru.reading.label.ask", ask)
+
+    library.label_readings(tmp_path)
+    assert [each.labeller for each in library.load_readings(tmp_path)] == [None, None]
+
+    # The last run finds every reading labelled and asks nothing.
+    for _ in range(2):
+        library.label_readings(tmp_path)
+    responses = [
+        [each.responses for each in reading.findings] for reading in library.load_readings(tmp_path)
+    ]
+    assert responses == [[[]], [[], ["mitigacion"]]]

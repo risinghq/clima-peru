@@ -51,17 +51,27 @@ uv run clima describe
 ```
 
 For each study with findings, a model writes how it was made and what its
-authors recommend, each with a sentence of the study. It also says whether a
-finding serves adaptation, mitigation or neither.
+authors recommend, each with a sentence of the study.
 
 Code drops a passage whose quote is not in the text or whose numbers are not in
-the study. No second model judges these passages, and code cannot prove the
-adaptation and mitigation labels. The page shows the quote of a recommendation
-but not that of a method, because one sentence seldom holds a whole method. The
-API gives both.
+the study. No second model judges these passages. The page shows the quote of a
+recommendation but not that of a method, because one sentence seldom holds a
+whole method. The API gives both.
 
-A reading holds the model that described it in `describer`, so a run that stops
-can be started again.
+## Mark adaptation and mitigation
+
+```sh
+uv run clima label
+```
+
+A model reads the findings of several studies together and marks the ones about
+what people do to be harmed less by the climate, and the ones about the gases
+that warm the planet. A finding about a harm or a risk gets no mark, and most
+findings have none. It is asked again about the ones it marked, and a mark stays
+only when both answers agree. Code cannot prove a mark, so some are wrong.
+
+A reading holds the models that did both steps in `describer` and `labeller`, so
+a run that stops can be started again.
 
 ## Say each thing once
 
@@ -107,6 +117,7 @@ uv run clima fetch
 uv run clima texts
 uv run clima read
 uv run clima describe
+uv run clima label
 uv run clima build
 ```
 

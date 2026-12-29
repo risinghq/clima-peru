@@ -2,6 +2,7 @@
 
 from collections.abc import Callable, Sequence
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from itertools import batched
 from pathlib import Path
 from subprocess import TimeoutExpired
 
@@ -21,6 +22,7 @@ from clima_peru.reading.interpret import (
     explain_repeated,
     interpret,
     judge_again,
+    label_together,
 )
 from clima_peru.reading.texts import fetch_text, open_client, read_pdf
 
@@ -28,6 +30,8 @@ from clima_peru.reading.texts import fetch_text, open_client, read_pdf
 DOWNLOADS = 16
 # With more at once the model's account answers 429 and studies time out.
 READERS = 12
+# Studies in one question about labels, some twenty findings.
+LABELLED_TOGETHER = 12
 # An abstract shorter than this says what was studied, not what was found.
 MIN_ABSTRACT = 500
 
@@ -154,7 +158,7 @@ def check_readings(papers: Sequence[Paper], texts: Path, readings: Path) -> None
 
 
 def describe_readings(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
-    """Add the method, the recommendations and the responses to the readings with findings."""
+    """Add the method and the recommendations to the readings with findings."""
     bare = {
         each.study.id: each
         for each in load_readings(readings)
@@ -171,6 +175,22 @@ def describe_readings(papers: Sequence[Paper], texts: Path, readings: Path) -> N
         return f"{method}, {len(result.reading.recommendations)} recommendations{_notes(result)}"
 
     _run_all(waiting, describe, READERS)
+
+
+def label_readings(readings: Path) -> None:
+    """Mark which findings inform adaptation or mitigation, for the readings not yet marked."""
+    waiting = [each for each in load_readings(readings) if each.findings and each.labeller is None]
+    batches = list(batched(waiting, LABELLED_TOGETHER, strict=False))
+
+    def label(batch: Sequence[Reading]) -> str:
+        labelled = label_together(batch)
+        for each in labelled:
+            write_reading(readings, each)
+
+        marked = sum(bool(each.responses) for reading in labelled for each in reading.findings)
+        return f"{marked} findings marked in {len(batch)} studies"
+
+    _run_named(batches, label, READERS, name=lambda batch: batch[0].study.id)
 
 
 def _notes(result: Interpretation) -> str:
@@ -198,17 +218,22 @@ def _best_text(paper: Paper, texts: Path) -> tuple[str, Source]:
 
 
 def _run_all(papers: Sequence[Paper], job: Callable[[Paper], str], workers: int) -> None:
-    """Run the job on every paper. One that fails is reported and left for the next run."""
+    _run_named(papers, job, workers, name=lambda paper: paper.id)
+
+
+def _run_named[Item](
+    items: Sequence[Item], job: Callable[[Item], str], workers: int, name: Callable[[Item], str]
+) -> None:
+    """Run the job on every item. One that fails is reported and left for the next run."""
     with ThreadPoolExecutor(workers) as pool:
-        running = {pool.submit(job, paper): paper for paper in papers}
+        running = {pool.submit(job, item): name(item) for item in items}
 
         for done, future in enumerate(as_completed(running), start=1):
-            paper = running[future]
             try:
                 outcome = future.result()
             except (ModelError, OSError, TimeoutExpired, httpx2.HTTPError) as error:
                 outcome = f"failed: {error}"
-            print(f"[{done}/{len(papers)}] {paper.id} {outcome}", flush=True)
+            print(f"[{done}/{len(items)}] {running[future]} {outcome}", flush=True)
 
 
 def _pdf_file(pdfs: Path, paper: Paper) -> Path:
