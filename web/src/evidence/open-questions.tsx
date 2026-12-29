@@ -58,7 +58,8 @@ function ThemeQuestions(props: { questions: OpenQuestion[] }) {
     })),
   );
 
-  return <Accordion items={items()} defaultValue={[props.questions[0]!.slug]} />;
+  // Closing the last question while another opens would move the one the reader pressed.
+  return <Accordion items={items()} defaultValue={[props.questions[0]!.slug]} multiple />;
 }
 
 /** The questions research has not settled, one theme at a time. */
