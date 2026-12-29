@@ -5,6 +5,8 @@
 
 import { writeFile } from "node:fs/promises";
 
+import { optimize } from "svgo";
+
 import * as andes from "./drawing/andes.ts";
 import * as coast from "./drawing/coast.ts";
 import * as earth from "./drawing/earth.ts";
@@ -107,7 +109,8 @@ const write = (name: string, text: string) =>
 const picture = (box: Box, marks: Marks) => {
   const body = marks.join("");
   const clips = body.includes("clip-path") ? earth.clips : "";
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${box.join(" ")}">${clips}${body}</svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${box.join(" ")}">${clips}${body}</svg>`;
+  return optimize(svg, { multipass: true, floatPrecision: 1 }).data;
 };
 
 await write("section.svg", picture(page, whole));

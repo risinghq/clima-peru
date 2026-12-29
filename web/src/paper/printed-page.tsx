@@ -1,7 +1,8 @@
 import "./printed-page.css";
 import { createSignal, For } from "solid-js";
 
-import picture from "./page.webp";
+import large from "./page-1200.avif";
+import small from "./page-800.avif";
 
 /** The size of the printed page, in points. */
 const PAGE = { width: 612.283, height: 802.205 };
@@ -22,7 +23,15 @@ const percent = (part: number, whole: number) => `${(part / whole) * 100}%`;
 function Sheet(props: { alt: string }) {
   return (
     <div class="printed-sheet">
-      <img src={picture} alt={props.alt} width="1600" height="2096" loading="lazy" />
+      <img
+        src={large}
+        srcset={`${small} 800w, ${large} 1200w`}
+        sizes="(min-width: 64rem) 34rem, 88vw"
+        alt={props.alt}
+        width="1600"
+        height="2096"
+        loading="lazy"
+      />
       <For each={SENTENCE}>
         {([left, top, right, bottom]) => (
           <span
