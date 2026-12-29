@@ -4,7 +4,7 @@ import { createSignal, For, Show } from "solid-js";
 
 import type { Counts, Facets } from "../api.ts";
 import { count } from "../format.ts";
-import { FINDING_KINDS, REGIONS, STUDY_KINDS, TOPICS } from "../labels.ts";
+import { FINDING_KINDS, REGIONS, RESPONSES, STUDY_KINDS, TOPICS } from "../labels.ts";
 import { yearIn, type Facet, type Query } from "./query.ts";
 
 type FilterProps = {
@@ -59,6 +59,22 @@ function FacetList(props: {
   );
 }
 
+/** Who signs the studies. Part of the name is enough. */
+function Author(props: FilterProps) {
+  return (
+    <label class="facet facet-field">
+      <span class="facet-title">Autor</span>
+      <input
+        type="search"
+        maxlength="100"
+        autocomplete="off"
+        value={props.query.author}
+        onChange={(event) => props.onChange({ author: event.currentTarget.value.trim() })}
+      />
+    </label>
+  );
+}
+
 /** The years of the studies. A field left empty has no limit. */
 function Years(props: FilterProps) {
   const field = (side: "since" | "until", label: string) => (
@@ -79,7 +95,7 @@ function Years(props: FilterProps) {
   return (
     <fieldset class="facet">
       <legend>Año del estudio</legend>
-      <div class="facet-years">
+      <div class="facet-years facet-field">
         {field("since", "Desde")}
         {field("until", "Hasta")}
       </div>
@@ -103,6 +119,8 @@ export function Filters(props: FilterProps) {
       {facet("kinds", "Qué se hizo", FINDING_KINDS)}
       {facet("topics", "Tema", TOPICS)}
       {facet("regions", "Región", REGIONS)}
+      {facet("responses", "Aporta a", RESPONSES)}
+      <Author {...props} />
       <Years {...props} />
       {facet("publications", "Publicado como", STUDY_KINDS)}
     </div>

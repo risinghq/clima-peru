@@ -11,12 +11,12 @@ import msgspec
 import numpy as np
 
 from clima_peru.embedder import Vectors
-from clima_peru.finding_record import FindingRecord, records_of
+from clima_peru.finding_record import FindingRecord, records_of, with_plain_passages
 from clima_peru.store import Store
 
 
 Sort = Literal["relevance", "interest", "newest"]
-FACETS = ("zones", "topics", "regions", "kinds", "publications")
+FACETS = ("zones", "topics", "regions", "kinds", "responses", "publications")
 
 WORD = re.compile(r"\w+")
 STOPWORDS = frozenset(
@@ -116,7 +116,10 @@ class Filters(msgspec.Struct, frozen=True):
     topics: frozenset[str] = frozenset()
     regions: frozenset[str] = frozenset()
     kinds: frozenset[str] = frozenset()
+    responses: frozenset[str] = frozenset()
     publications: frozenset[str] = frozenset()
+    # Words of one author's name, in any order. Each may be only the start of a word.
+    author: str = ""
     # The first and the last year of publication, both included.
     since: int | None = None
     until: int | None = None
@@ -129,6 +132,7 @@ class Facets(msgspec.Struct, frozen=True):
     topics: dict[str, int]
     regions: dict[str, int]
     kinds: dict[str, int]
+    responses: dict[str, int]
     publications: dict[str, int]
 
 
@@ -144,13 +148,18 @@ class Library:
         self._store = store
         self._embedder = embedder
 
-        self.readings = {each.study.id: each for each in store.readings()}
+        self.readings = {each.study.id: with_plain_passages(each) for each in store.readings()}
         self.answers = {each.slug: each for each in store.answers()}
 
         records = [record for each in self.readings.values() for record in records_of(each)]
         self.findings = {record.id: record for record in records}
         self._ids, self._vectors = store.vectors()
         self._rows = {finding_id: row for row, finding_id in enumerate(self._ids)}
+
+        self._names = {
+            study_id: [_words(author.name) for author in reading.study.authors]
+            for study_id, reading in self.readings.items()
+        }
 
         self._answers_citing: defaultdict[str, list[str]] = defaultdict(list)
         for answer in self.answers.values():
@@ -161,6 +170,9 @@ class Library:
     def search(self, question: str, filters: Filters, sort: Sort) -> Results:
         asked = bool(question.strip())
         found = self._rank(question) if asked else list(self.findings.values())
+        if filters.author.strip():
+            signed = self._studies_by(filters.author)
+            found = [each for each in found if each.study_id in signed]
 
         matching = [each for each in found if _passes(each, filters)]
         if sort == "newest":
@@ -182,6 +194,15 @@ class Library:
 
     def answers_citing(self, finding_id: str) -> list[str]:
         return self._answers_citing.get(finding_id, [])
+
+    def _studies_by(self, author: str) -> set[str]:
+        """The studies where the name of one author has every word given."""
+        starts = _words(author)
+
+        def is_named(name: list[str]) -> bool:
+            return all(any(word.startswith(start) for word in name) for start in starts)
+
+        return {study_id for study_id, names in self._names.items() if any(map(is_named, names))}
 
     def _rank(self, question: str) -> list[FindingRecord]:
         words = _telling_words(question)
@@ -207,12 +228,14 @@ class Library:
 
 def _telling_words(question: str) -> set[str]:
     """The words that tell findings apart; all of them when the question has no others."""
-    # Accents go, as they do in the word index.
-    plain = "".join(
-        letter for letter in normalize("NFD", question.lower()) if not combining(letter)
-    )
-    words = set(WORD.findall(plain)) - STOPWORDS
+    words = set(_words(question)) - STOPWORDS
     return words - CORPUS_WORDS or words
+
+
+def _words(text: str) -> list[str]:
+    """The words of a text without accents, as the word index keeps them."""
+    plain = "".join(letter for letter in normalize("NFD", text.lower()) if not combining(letter))
+    return WORD.findall(plain)
 
 
 def _values(record: FindingRecord, facet: str) -> list[str]:

@@ -55,6 +55,36 @@ def test_values_of_one_facet_widen_and_facets_narrow(client: Client) -> None:
     assert studies(client, "?publication=article&since=2020&until=2021") == ["W3"]
 
 
+@pytest.mark.parametrize(
+    ("author", "expected"),
+    [
+        ("Quíspe, ANA", ["W1", "W3"]),
+        ("quis", ["W1", "W3"]),
+        ("uispe", []),
+        # Both words belong to one person, not to two authors.
+        ("Ana Rojas", []),
+    ],
+)
+def test_an_author_is_found_by_the_words_of_the_name(
+    client: Client, author: str, expected: list[str]
+) -> None:
+    assert studies(client, f"?author={author}") == expected
+
+
+def test_an_author_narrows_the_counts_and_the_download(client: Client) -> None:
+    body = client.get("/api/findings?author=quispe").json()
+    download = client.get("/api/findings/export?format=ris&author=rojas").text
+
+    assert (body["total"], body["studies"]) == (2, 2)
+    assert body["facets"]["regions"] == {"ancash": 1, "puno": 1}
+    assert re.findall("AU  - (.*)", download) == ["Luis Rojas"]
+
+
+def test_a_finding_is_found_by_the_response_it_informs(client: Client) -> None:
+    assert studies(client, "?response=adaptacion") == ["W3"]
+    assert studies(client, "?response=mitigacion") == []
+
+
 def test_a_facet_counts_what_choosing_another_value_would_show(client: Client) -> None:
     facets = client.get("/api/findings?zone=costa").json()["facets"]
 
@@ -68,7 +98,8 @@ def test_a_search_downloads_whole_as_a_table(client: Client) -> None:
 
     assert response.headers["content-disposition"] == 'attachment; filename="clima-peru.csv"'
     assert [each["id"] for each in rows] == [GLACIER_ID, POTATO_ID]
-    assert rows[1]["cifra"] == "20 %"
+    assert (rows[1]["cifra"], rows[1]["respuesta"]) == ("20 %", "adaptacion")
+    assert rows[0]["recomendaciones"] == "Medir el espesor del hielo."
 
 
 def test_a_download_can_stop_after_its_first_findings(client: Client) -> None:
@@ -108,6 +139,8 @@ def test_a_study_comes_with_its_findings_limits_and_the_answers_that_cite_it(
 
     assert body["study"]["authors"] == [{"name": "Ana Quispe", "institutions": ["INAIGEM"]}]
     assert body["limits"] == "No midieron el espesor del hielo."
+    assert body["method"]["text"] == "Compararon imágenes de satélite de 2000 y 2020."
+    assert [each["text"] for each in body["recommendations"]] == ["Medir el espesor del hielo."]
     assert [each["id"] for each in body["findings"]] == [GLACIER_ID]
     assert [each["slug"] for each in body["findings"][0]["questions"]] == ["agua-de-los-glaciares"]
     assert {each["id"] for each in body["related"]} == {DENGUE_ID, POTATO_ID}

@@ -13,6 +13,7 @@ import pytest
 from clima_peru.paper import Paper
 from clima_peru.reading import library
 from clima_peru.reading.check import Correction
+from clima_peru.reading.describe import Description
 from clima_peru.reading.finding import CheckedFinding, Finding, Reading, Source
 from clima_peru.reading.interpret import Interpretation
 from clima_peru.reading.judge import Verdict
@@ -245,3 +246,37 @@ def test_checking_corrects_an_explanation_once_and_adds_no_unproven_number(
     (checked,) = library.load_readings(readings)
     assert checked.findings == [msgspec.structs.replace(first, explanation=supported), second]
     assert asked == [first.message, second.message]
+
+
+def test_describing_asks_again_for_a_miscopied_method_and_drops_unproven_advice(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    assert GLACIER.method
+    bare = msgspec.structs.replace(GLACIER, method=None, recommendations=[], describer=None)
+    readings = tmp_path / "readings"
+    readings.mkdir()
+    library.write_reading(readings, bare)
+    paper = glacier_paper()
+    advice = GLACIER.recommendations[0]
+    (tmp_path / f"{paper.id}.txt").write_text(f"{GLACIER.method.quote}\n{advice.quote}")
+
+    miscopied = msgspec.structs.replace(GLACIER.method, quote=f"{GLACIER.method.quote} x")
+    invented = msgspec.structs.replace(advice, text="Medir el hielo de 7777 glaciares.")
+    answers = [
+        Description(miscopied, [advice, invented], [["adaptacion"]]),
+        Description(GLACIER.method, [], [[]]),
+    ]
+
+    def describe(*_: object) -> Description:
+        return answers.pop(0)
+
+    monkeypatch.setattr("clima_peru.reading.interpret.describe", describe)
+    # The second run finds the reading described and leaves it alone.
+    for _ in range(2):
+        library.describe_readings([paper], tmp_path, readings)
+
+    (described,) = library.load_readings(readings)
+    assert described.method == GLACIER.method
+    assert described.recommendations == [advice]
+    assert described.findings[0].responses == ["adaptacion"]
+    assert answers == []

@@ -23,10 +23,15 @@ counted word. The word index ignores accents and accepts simple plurals.
 
 ## Filters
 
-The filters are zone, topic, region, kind, type of publication and the years
-between which the study came out. Two values of one filter widen the results.
-Two different filters narrow them. The count beside each value says how many
-findings it would show under the other filters.
+The filters are zone, topic, region, kind, adaptation or mitigation, type of
+publication, author and the years between which the study came out. Two values
+of one filter widen the results. Two different filters narrow them. The count
+beside each value says how many findings it would show under the other filters.
+
+An author matches when one name holds every word typed, in any order. A word may
+be only the start of the one in the name. Accents and capitals do not matter.
+The catalogues write a person's name in more than one way, such as "A. Quispe"
+and "Ana Quispe", and the filter does not join them.
 
 A download takes the same filters, so the file holds what the page shows. It
 holds every result and not only the current page.

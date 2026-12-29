@@ -29,7 +29,7 @@ from clima_peru.embedder import Embedder
 from clima_peru.export import as_bibtex, as_csv, as_ris
 from clima_peru.finding_record import FindingRecord, records_of
 from clima_peru.paper import Study
-from clima_peru.reading.finding import CheckedFinding, Reading, Source
+from clima_peru.reading.finding import CheckedFinding, Passage, Reading, Source
 from clima_peru.search import Embeds, Facets, Filters, Library, Results, Sort
 from clima_peru.store import Store
 
@@ -95,6 +95,8 @@ class FindingCard(msgspec.Struct, frozen=True):
 
 class FindingPage(msgspec.Struct, frozen=True):
     total: int
+    # How many studies the findings of every page come from.
+    studies: int
     page: int
     pages: int
     findings: list[FindingCard]
@@ -127,6 +129,9 @@ class StudyDetail(msgspec.Struct, frozen=True):
     study: Study
     source: Source
     date: str
+    # How the study was made and what its authors advise, each with the sentence that says so.
+    method: Passage | None
+    recommendations: list[Passage]
     limits: str | None
     findings: list[StudyFinding]
     related: list[FindingCard]
@@ -182,7 +187,9 @@ def results_of(
     topic: FromQuery[list[str] | None] = None,
     region: FromQuery[list[str] | None] = None,
     kind: FromQuery[list[str] | None] = None,
+    response: FromQuery[list[str] | None] = None,
     publication: FromQuery[list[str] | None] = None,
+    author: Annotated[str, QueryParameter(max_length=100)] = "",
     since: FromQuery[int | None] = None,
     until: FromQuery[int | None] = None,
     sort: FromQuery[Sort] = "relevance",
@@ -193,7 +200,9 @@ def results_of(
         topics=frozenset(topic or ()),
         regions=frozenset(region or ()),
         kinds=frozenset(kind or ()),
+        responses=frozenset(response or ()),
         publications=frozenset(publication or ()),
+        author=author,
         since=since,
         until=until,
     )
@@ -207,11 +216,13 @@ def list_findings(
     page: Annotated[int, QueryParameter(ge=1)] = 1,
 ) -> FindingPage:
     """Busca por palabras y por significado. Un filtro repetido, como `zone`, amplía la
-    búsqueda; dos filtros distintos la reducen."""
+    búsqueda; dos filtros distintos la reducen. `author` busca en los nombres de los autores,
+    completos o en parte."""
     start = (page - 1) * PAGE_SIZE
 
     return FindingPage(
         total=len(results.findings),
+        studies=len({each.study_id for each in results.findings}),
         page=page,
         pages=-(-len(results.findings) // PAGE_SIZE),
         findings=[_card(library, each) for each in results.findings[start : start + PAGE_SIZE]],
@@ -260,8 +271,8 @@ def read_evidence(library: NamedDependency[Library]) -> Evidence:
 
 @get("/studies/{study_id:str}", summary="Leer un estudio", sync_to_thread=False)
 def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> StudyDetail:
-    """Un estudio con sus hallazgos, las citas que los prueban y las preguntas que ayuda a
-    responder. El identificador es el de OpenAlex, como `W2039871205`, o el de un
+    """Un estudio con sus hallazgos, las citas que los prueban, cómo se hizo, qué recomiendan sus
+    autores y las preguntas que ayuda a responder. El identificador es el de OpenAlex, como `W2039871205`, o el de un
     repositorio peruano, que empieza con `PE_`."""
     reading = _reading_named(library, study_id)
     records = records_of(reading)
@@ -269,6 +280,8 @@ def read_study(library: NamedDependency[Library], study_id: FromPath[str]) -> St
         study=reading.study,
         source=reading.source,
         date=reading.date,
+        method=reading.method,
+        recommendations=reading.recommendations,
         limits=reading.limits,
         findings=[
             StudyFinding(

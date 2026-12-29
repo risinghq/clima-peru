@@ -3,14 +3,14 @@ import { For, Show } from "solid-js";
 
 import type { StudyDetail } from "../api.ts";
 import { shortList } from "../format.ts";
-import { REGIONS, TOPICS } from "../labels.ts";
+import { REGIONS, RESPONSES, TOPICS } from "../labels.ts";
 import { RegionLocator } from "../map/region-locator.tsx";
 import { findingsHref } from "../search/query.ts";
 import { ZONES } from "../section/zones.ts";
 
 const ZONE_NAMES = Object.fromEntries(ZONES.map((zone) => [zone.slug, zone.name]));
 
-type Group = "zones" | "topics" | "regions";
+type Group = "zones" | "topics" | "regions" | "responses";
 
 /** What the findings of the study are about, each label once. */
 export const labelsOf = (detail: StudyDetail, group: Group) => [
@@ -54,6 +54,7 @@ export function StudyReference(props: { detail: StudyDetail }) {
         <LabelRow name="Temas" group="topics" slugs={labels("topics")} names={TOPICS} />
         <LabelRow name="Zonas" group="zones" slugs={labels("zones")} names={ZONE_NAMES} />
         <LabelRow name="Regiones" group="regions" slugs={labels("regions")} names={REGIONS} />
+        <LabelRow name="Aporta a" group="responses" slugs={labels("responses")} names={RESPONSES} />
         <Show when={study().doi}>
           {(doi) => (
             <>

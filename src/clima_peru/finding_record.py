@@ -6,7 +6,7 @@ from collections import Counter
 
 import msgspec
 
-from clima_peru.reading.finding import CheckedFinding, Reading
+from clima_peru.reading.finding import CheckedFinding, Passage, Reading
 from clima_peru.units import in_plain_form
 
 
@@ -41,6 +41,20 @@ def records_of(reading: Reading) -> list[FindingRecord]:
         )
 
     return records
+
+
+def with_plain_passages(reading: Reading) -> Reading:
+    """The reading with what the study says of itself in the units people use."""
+    method = reading.method
+    return msgspec.structs.replace(
+        reading,
+        method=_plain_passage(method) if method else None,
+        recommendations=[_plain_passage(each) for each in reading.recommendations],
+    )
+
+
+def _plain_passage(passage: Passage) -> Passage:
+    return msgspec.structs.replace(passage, text=in_plain_form(passage.text))
 
 
 def _in_plain_form(finding: CheckedFinding) -> CheckedFinding:

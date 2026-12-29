@@ -15,7 +15,7 @@ export const sentences = (parts: (string | null | undefined)[]) =>
     .map((part) => `${part!.charAt(0).toUpperCase()}${part!.slice(1)}.`)
     .join(" ");
 
-const SHOWN_NAMES = 6;
+export const SHOWN_NAMES = 6;
 
 /** The first names of a list, and how many are left out. */
 export function shortList(names: string[]) {

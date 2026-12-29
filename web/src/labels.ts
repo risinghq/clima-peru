@@ -1,6 +1,6 @@
 // The Spanish names of the slugs the API uses. The zones are in section/zones.ts.
 
-import type { FindingKind } from "./api.ts";
+import type { FindingKind, Response } from "./api.ts";
 
 export const TOPICS: Record<string, string> = {
   tiempo: "Lluvia y temperatura",
@@ -23,6 +23,11 @@ export const FINDING_KINDS: Record<FindingKind, string> = {
   observado: "Se midió",
   proyectado: "Se proyecta",
   solucion: "Se probó como solución",
+};
+
+export const RESPONSES: Record<Response, string> = {
+  adaptacion: "La adaptación al cambio",
+  mitigacion: "La mitigación del cambio",
 };
 
 export const REGIONS: Record<string, string> = {

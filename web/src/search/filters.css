@@ -11,7 +11,8 @@
   padding: 0;
   border: 0;
 
-  & legend {
+  & legend,
+  & .facet-title {
     margin-bottom: var(--space-2);
     padding: 0;
     font-weight: var(--weight-strong);
@@ -47,7 +48,9 @@
     gap: var(--space-1);
     font-size: var(--text-base);
   }
+}
 
+.facet-field {
   & input {
     width: 100%;
     height: 2.75rem;

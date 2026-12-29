@@ -9,12 +9,13 @@ from clima_peru.labels import REGIONS, TOPICS
 from clima_peru.paper import Paper, study_of
 from clima_peru.reading.check import check
 from clima_peru.reading.codex import ModelError, ask
+from clima_peru.reading.describe import describe
 from clima_peru.reading.excerpts import fitted
 from clima_peru.reading.explain import explain_again, is_repeated
-from clima_peru.reading.finding import CheckedFinding, Finding, Reading, Source
+from clima_peru.reading.finding import CheckedFinding, Finding, Passage, Reading, Source
 from clima_peru.reading.instructions import INTERPRET
 from clima_peru.reading.judge import Verdict, apply, judge
-from clima_peru.reading.proof import fault
+from clima_peru.reading.proof import fault, passage_fault
 
 
 READER = "gpt-6.1-terra"
@@ -82,6 +83,39 @@ def check_reading(paper: Paper, text: str, reading: Reading) -> Interpretation:
 
     checked = msgspec.structs.replace(reading, findings=findings, checker=JUDGE)
     return Interpretation(checked, notes)
+
+
+def describe_reading(paper: Paper, text: str, reading: Reading) -> Interpretation:
+    """The same reading with how the study was made, what it advises and what each finding helps."""
+    answer = describe(paper, text, reading.findings, READER)
+    if len(answer.responses) != len(reading.findings):
+        message = f"{len(answer.responses)} responses for {len(reading.findings)} findings"
+        raise ModelError(message)
+
+    notes: list[tuple[str, str]] = []
+    method = _proven([answer.method] if answer.method else [], text, notes)
+    if answer.method and not method:
+        # Most often one letter of the quote was miscopied, and a second try gets it right.
+        again = describe(paper, text, reading.findings, READER).method
+        method = _proven([again] if again else [], text, notes)
+
+    described = msgspec.structs.replace(
+        reading,
+        method=method[0] if method else None,
+        recommendations=_proven(answer.recommendations, text, notes),
+        findings=[
+            msgspec.structs.replace(finding, responses=sorted(set(responses)))
+            for finding, responses in zip(reading.findings, answer.responses, strict=True)
+        ],
+        describer=READER,
+    )
+    return Interpretation(described, notes)
+
+
+def _proven(passages: Sequence[Passage], text: str, notes: list[tuple[str, str]]) -> list[Passage]:
+    pairs = [(each, passage_fault(each, text)) for each in passages]
+    notes += [(each.text, f"dropped, {reason}") for each, reason in pairs if reason]
+    return [each for each, reason in pairs if reason is None]
 
 
 def _corrected(

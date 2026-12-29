@@ -73,11 +73,15 @@
 
   .findings-drawer {
     display: block;
-    margin-inline-start: auto;
+  }
+
+  /* The count is the first row, and the ways to change the list the second. */
+  .findings-bar > p {
+    flex-basis: 100%;
   }
 
   .findings-sort {
-    width: 100%;
+    flex: 1;
     margin: 0;
   }
 }

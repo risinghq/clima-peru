@@ -17,6 +17,7 @@ from clima_peru.openalex import Work, fetch_candidates
 from clima_peru.paper import Paper
 from clima_peru.reading.library import (
     check_readings,
+    describe_readings,
     download_texts,
     explain_readings,
     import_pdfs,
@@ -80,6 +81,10 @@ def check() -> None:
     check_readings(_papers(), TEXTS, READINGS)
 
 
+def describe() -> None:
+    describe_readings(_papers(), TEXTS, READINGS)
+
+
 def answer() -> None:
     build()
 
@@ -134,6 +139,8 @@ def main() -> None:
     explaining.set_defaults(run=explain)
     checking = commands.add_parser("check", help="correct explanations the study does not support")
     checking.set_defaults(run=check)
+    describing = commands.add_parser("describe", help="add how each study was made with a model")
+    describing.set_defaults(run=describe)
     commands.add_parser("answer", help="answer the questions with a model").set_defaults(run=answer)
     commands.add_parser("build", help="make the file the API serves").set_defaults(run=build)
 

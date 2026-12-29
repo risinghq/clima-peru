@@ -20,6 +20,7 @@ CSV_COLUMNS = (
     "cifra",
     "significado_de_la_cifra",
     "tipo",
+    "respuesta",
     "zonas",
     "regiones",
     "temas",
@@ -34,6 +35,8 @@ CSV_COLUMNS = (
     "publicacion",
     "doi",
     "enlace",
+    "metodo",
+    "recomendaciones",
 )
 
 # The entry type of each kind of publication, as OpenAlex names the kinds.
@@ -94,6 +97,7 @@ def as_csv(rows: Iterable[tuple[FindingRecord, Reading]]) -> str:
                 finding.figure.value if finding.figure else "",
                 finding.figure.meaning if finding.figure else "",
                 finding.kind,
+                "; ".join(finding.responses),
                 "; ".join(finding.zones),
                 "; ".join(finding.regions),
                 "; ".join(finding.topics),
@@ -108,6 +112,8 @@ def as_csv(rows: Iterable[tuple[FindingRecord, Reading]]) -> str:
                 study.kind,
                 study.doi or "",
                 study.url,
+                reading.method.text if reading.method else "",
+                " ".join(each.text for each in reading.recommendations),
             ]
         )
     return text.getvalue()

@@ -3,11 +3,13 @@
 import { useNavigate, useSearchParams } from "@solidjs/router";
 
 export type Sort = "relevance" | "interest" | "newest";
-export type Facet = "zones" | "topics" | "regions" | "kinds" | "publications";
+export type Facet = "zones" | "topics" | "regions" | "kinds" | "responses" | "publications";
 export type ExportFormat = "csv" | "bib" | "ris";
 
 export type Query = Record<Facet, string[]> & {
   text: string;
+  /** An author's name, or part of it. */
+  author: string;
   /** The years of the studies, both included. Null leaves that side open. */
   since: number | null;
   until: number | null;
@@ -21,7 +23,9 @@ export const EMPTY: Query = {
   topics: [],
   regions: [],
   kinds: [],
+  responses: [],
   publications: [],
+  author: "",
   since: null,
   until: null,
   sort: "relevance",
@@ -34,6 +38,7 @@ const FACETS: Record<Facet, { address: string; api: string }> = {
   topics: { address: "tema", api: "topic" },
   regions: { address: "region", api: "region" },
   kinds: { address: "tipo", api: "kind" },
+  responses: { address: "respuesta", api: "response" },
   publications: { address: "publicacion", api: "publication" },
 };
 const FACET_NAMES = Object.keys(FACETS) as Facet[];
@@ -57,7 +62,9 @@ export function parseQuery(params: Params): Query {
     topics: list("topics"),
     regions: list("regions"),
     kinds: list("kinds"),
+    responses: list("responses"),
     publications: list("publications"),
+    author: one("autor").slice(0, 100),
     since: yearIn(one("desde")),
     until: yearIn(one("hasta")),
     sort: SORTS[one("orden")] ?? "relevance",
@@ -71,6 +78,7 @@ export function findingsHref(query: Partial<Query>) {
   const values = {
     q: full.text.trim(),
     ...Object.fromEntries(FACET_NAMES.map((name) => [FACETS[name].address, full[name].join(",")])),
+    autor: full.author.trim(),
     desde: String(full.since ?? ""),
     hasta: String(full.until ?? ""),
     orden: sortName(full.sort) ?? "",
@@ -88,6 +96,7 @@ function apiFilters(query: Query) {
   // The API sorts by relevance unless it is told otherwise.
   if (query.sort !== EMPTY.sort) search.set("sort", query.sort);
   if (query.text) search.set("q", query.text);
+  if (query.author) search.set("author", query.author);
   if (query.since) search.set("since", String(query.since));
   if (query.until) search.set("until", String(query.until));
 
@@ -122,6 +131,7 @@ export const exportHref = (format: ExportFormat, query: Query) =>
 
 export const countFilters = (query: Query) =>
   FACET_NAMES.reduce((total, name) => total + query[name].length, 0) +
+  Number(query.author !== "") +
   Number(query.since !== null) +
   Number(query.until !== null);
 

@@ -94,6 +94,43 @@ con su nombre. Cambia solo lo necesario, con palabras de todos los días, sin si
 agregues datos y no repitas el mensaje.
 """
 
+DESCRIBE = """\
+Presentas un estudio sobre el clima del Perú a una alcaldesa, un agricultor o una periodista que ya
+leyó sus hallazgos. Cuentas cómo se hizo, qué recomienda y a qué ayuda cada hallazgo. Usas solo lo
+que está en el texto que recibes.
+
+method: cómo se hizo el estudio. text son una o dos oraciones, de 80 a 260 caracteres, que empiezan
+con lo que hicieron los autores («Midieron», «Compararon», «Encuestaron a», «Calcularon con un
+modelo») y dicen con qué datos, dónde y durante cuánto tiempo, si el estudio lo dice. Nada de
+resultados. Un modelo o un índice se explica por lo que hace, no por su nombre. quote es la oración
+del estudio que mejor lo prueba. Null si el texto no cuenta cómo se hizo.
+recommendations: de cero a cuatro cosas que los autores piden o aconsejan hacer a partir de su
+estudio, las más útiles y concretas primero, sin repetirse. text es una oración de 40 a 170
+caracteres que empieza con un verbo en infinitivo y dice qué hacer, dónde y, si el estudio lo dice,
+quién («Proteger los bofedales de la cuenca del Santa del pastoreo excesivo»). quote es la oración
+donde los autores lo recomiendan, con sus palabras de consejo («se recomienda», «debería», «es
+necesario», «should»). Un resultado, el objetivo del estudio, la utilidad del estudio («puede servir
+para la gestión del agua»), una acción que ya se hizo o lo que aconsejan otros autores NO es una
+recomendación. Tampoco un consejo para una campaña agrícola, un mes o una temporada que ya pasó, ni
+la cautela al usar un índice o un modelo. Pedir más investigación cuenta solo si dice qué falta investigar. La mayoría de los
+resúmenes no recomienda nada: devuelve entonces la lista vacía.
+responses: una entrada por cada hallazgo, en el mismo orden, con las respuestas al cambio climático
+sobre las que informa. La mayoría de los hallazgos no lleva ninguna: lista vacía.
+  «adaptacion»: el hallazgo trata de algo que las personas hacen o pueden hacer para que el clima
+  les dañe menos, o para reponerse: una práctica, una obra, una variedad resistente, un sistema de
+  alerta, un ahorro de agua, cuidar un ecosistema que protege, o por qué la gente se adapta o no.
+  Que algo cambie o dañe (menos lluvia, más dengue, menor cosecha) no es adaptación.
+  «mitigacion»: el hallazgo trata de reducir o evitar gases que calientan el planeta, de cuánto
+  emite una actividad o un lugar, o de cuánto carbono guardan o pierden los bosques, los suelos o los
+  bofedales. También de usar energía limpia en lugar de combustibles o de gastar menos energía.
+
+quote, siempre: la oración EXACTA del texto, copiada letra por letra en su idioma original, con sus
+errores, de 40 a 500 caracteres. Una sola cita continua, sin cortes ni puntos suspensivos.
+text, siempre: español sencillo, palabras de todos los días, sin siglas ni jerga, sin «el estudio» ni
+raya larga. Los miles van con espacio y los decimales con coma. Los números están en el texto; no
+conviertas unidades. No agregues nada que los autores no digan.
+"""
+
 JUDGE = f"""\
 Eres el editor que revisa hallazgos sobre el clima del Perú antes de publicarlos. Otra persona los
 escribió a partir de un estudio. Los leerán una alcaldesa, un agricultor o una periodista. Para

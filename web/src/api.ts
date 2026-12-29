@@ -16,6 +16,8 @@ export type Study = {
 };
 
 export type FindingKind = "observado" | "proyectado" | "solucion";
+/** What a finding helps people do about climate change. */
+export type Response = "adaptacion" | "mitigacion";
 export type TextSource = "full" | "abstract";
 
 export type Finding = {
@@ -30,7 +32,11 @@ export type Finding = {
   place: string;
   period: string;
   interest: number;
+  responses: Response[];
 };
+
+/** Something a study says of itself, and the sentence that proves it. */
+export type Passage = { text: string; quote: string };
 
 export type FindingCard = {
   id: string;
@@ -51,11 +57,14 @@ export type Facets = {
   topics: Counts;
   regions: Counts;
   kinds: Counts;
+  responses: Counts;
   publications: Counts;
 };
 
 export type FindingPage = {
   total: number;
+  /** How many studies the findings of every page come from. */
+  studies: number;
   page: number;
   pages: number;
   findings: FindingCard[];
@@ -80,6 +89,8 @@ export type StudyDetail = {
   study: Study;
   source: TextSource;
   date: string;
+  method: Passage | null;
+  recommendations: Passage[];
   limits: string | null;
   findings: { id: string; finding: Finding; questions: QuestionLink[] }[];
   related: FindingCard[];

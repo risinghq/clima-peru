@@ -12,6 +12,8 @@ Zone = Literal["mar", "costa", "valles", "puna", "nieve", "selva-alta", "selva-b
 Source = Literal["full", "abstract"]
 # 5 would open the news, 1 is for specialists.
 Interest = Literal[1, 2, 3, 4, 5]
+# What people do about climate change: live with it, or cause less of it.
+Response = Literal["adaptacion", "mitigacion"]
 
 
 class Figure(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
@@ -38,6 +40,14 @@ class CheckedFinding(Finding, frozen=True, forbid_unknown_fields=True):
     """A finding whose quote is proven and that the judge let through."""
 
     interest: Interest
+    responses: list[Response] = []
+
+
+class Passage(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+    """Something the study says of itself, and the sentence that proves it."""
+
+    text: str
+    quote: str
 
 
 class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
@@ -50,3 +60,7 @@ class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     limits: str | None
     # The model that held the explanations against the whole study, or None until one does.
     checker: str | None = None
+    method: Passage | None = None
+    recommendations: list[Passage] = []
+    # The model that wrote the method, the recommendations and the responses, or None until one does.
+    describer: str | None = None

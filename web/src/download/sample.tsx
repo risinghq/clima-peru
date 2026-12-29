@@ -4,7 +4,7 @@ import { createMemo, For, Show } from "solid-js";
 import type { ExportFormat } from "../search/query.ts";
 import { rowsOf } from "./csv.ts";
 
-/** One line of the table, turned on its side: twenty-one columns do not fit across a page. */
+/** One line of the table, turned on its side: its columns do not fit across a page. */
 function FirstRow(props: { csv: string }) {
   const cells = createMemo(() => {
     const [names = [], values = []] = rowsOf(props.csv);

@@ -8,7 +8,7 @@ import { createMemo, Errored, For, isPending, Loading, Show } from "solid-js";
 import { listFindings } from "../api.ts";
 import { FindingRow } from "../findings/finding-row.tsx";
 import { PagesNav } from "../findings/pages-nav.tsx";
-import { findings } from "../format.ts";
+import { findings, studies } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
@@ -112,7 +112,10 @@ export function FindingsPage() {
 
               <section aria-label="Resultados">
                 <div class="findings-bar">
-                  <p role="status">{findings(results().total)}</p>
+                  <p role="status">
+                    {findings(results().total)}
+                    <Show when={results().total}> de {studies(results().studies)}</Show>
+                  </p>
                   <Show when={countFilters(query())}>
                     <Button variant="ghost" size="sm" onClick={clear}>
                       Quitar filtros

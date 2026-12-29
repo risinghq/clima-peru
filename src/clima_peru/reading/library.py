@@ -17,6 +17,7 @@ from clima_peru.reading.finding import Reading, Source
 from clima_peru.reading.interpret import (
     Interpretation,
     check_reading,
+    describe_reading,
     explain_repeated,
     interpret,
     judge_again,
@@ -150,6 +151,26 @@ def check_readings(papers: Sequence[Paper], texts: Path, readings: Path) -> None
         return f"{len(result.notes)} explanations were wrong{_notes(result)}"
 
     _run_all(waiting, check, READERS)
+
+
+def describe_readings(papers: Sequence[Paper], texts: Path, readings: Path) -> None:
+    """Add the method, the recommendations and the responses to the readings with findings."""
+    bare = {
+        each.study.id: each
+        for each in load_readings(readings)
+        if each.findings and each.describer is None
+    }
+    waiting = [each for each in papers if each.id in bare and _best_text(each, texts)[0]]
+    print(f"{len(bare) - len(waiting)} studies have no text here to describe")
+
+    def describe(paper: Paper) -> str:
+        result = describe_reading(paper, _best_text(paper, texts)[0], bare[paper.id])
+        write_reading(readings, result.reading)
+
+        method = "a method" if result.reading.method else "no method"
+        return f"{method}, {len(result.reading.recommendations)} recommendations{_notes(result)}"
+
+    _run_all(waiting, describe, READERS)
 
 
 def _notes(result: Interpretation) -> str:

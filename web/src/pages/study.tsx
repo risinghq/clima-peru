@@ -3,22 +3,48 @@ import { LinkButton } from "@risinghq/ui/solid/button";
 import { useParams } from "@solidjs/router";
 import { createMemo, For, Show } from "solid-js";
 
-import { readStudy, type QuestionLink, type StudyDetail } from "../api.ts";
+import {
+  readStudy,
+  type Author,
+  type Passage,
+  type QuestionLink,
+  type StudyDetail,
+} from "../api.ts";
 import { CopyButton } from "../copy-button.tsx";
 import { FindingRow } from "../findings/finding-row.tsx";
 import { datedContextOf, figureNotSaid } from "../findings/not-said.ts";
 import { Quote } from "../findings/quote.tsx";
-import { longDate, shorten, shortList } from "../format.ts";
+import { longDate, shorten, shortList, SHOWN_NAMES } from "../format.ts";
 import { STUDY_KINDS } from "../labels.ts";
 import { PageTitle } from "../layout/page-hero.tsx";
 import { RecordPage } from "../layout/record-page.tsx";
 import { usePageTitle } from "../page-title.ts";
+import { findingsHref } from "../search/query.ts";
 import { useView } from "../section/camera.ts";
 import { placeOfZone, PLACES } from "../section/places.ts";
 import { labelsOf, StudyReference } from "./study-reference.tsx";
 
 const authorNames = (detail: StudyDetail) =>
   shortList(detail.study.authors.map((author) => author.name));
+
+/** The same names, each a link to everything its author signed. */
+function AuthorLinks(props: { authors: Author[] }) {
+  const others = () => props.authors.length - SHOWN_NAMES;
+
+  return (
+    <p class="lead study-authors">
+      <For each={props.authors.slice(0, SHOWN_NAMES)}>
+        {(author, place) => (
+          <>
+            {place() > 0 ? ", " : ""}
+            <a href={findingsHref({ author: author.name })}>{author.name}</a>
+          </>
+        )}
+      </For>
+      <Show when={others() > 0}> y {others()} más</Show>
+    </p>
+  );
+}
 
 /** What fits above the drawing at every width. One title in a hundred is longer. */
 const TITLE_ROOM = 200;
@@ -41,7 +67,7 @@ function Head(props: { detail: StudyDetail }) {
       <Show when={study().title.length > TITLE_ROOM}>
         <p class="study-whole-title">{study().title}</p>
       </Show>
-      <p class="lead">{authorNames(props.detail)}</p>
+      <AuthorLinks authors={study().authors} />
       <p>
         {STUDY_KINDS[study().kind] ?? "Documento"}, {study().year}
         {/* An institute that signs its own report is named once. */}
@@ -111,9 +137,30 @@ function Finding(props: { each: StudyDetail["findings"][number]; detail: StudyDe
   );
 }
 
+/** What the study advises, with the sentence where it says so. One sentence may hold several. */
+function Recommendations(props: { passages: Passage[] }) {
+  const byQuote = createMemo(() => [...Map.groupBy(props.passages, (passage) => passage.quote)]);
+
+  return (
+    <section class="study-note">
+      <h2>Lo que recomienda</h2>
+      <ul class="study-advice">
+        <For each={byQuote()}>
+          {([quote, passages]) => (
+            <li>
+              <For each={passages}>{(passage) => <p>{passage.text}</p>}</For>
+              <blockquote>«{quote}»</blockquote>
+            </li>
+          )}
+        </For>
+      </ul>
+    </section>
+  );
+}
+
 function Limits(props: { detail: StudyDetail }) {
   return (
-    <section class="study-limits">
+    <section class="study-note">
       <h2>Lo que este estudio no permite saber</h2>
       <div>
         <Show when={props.detail.limits}>
@@ -146,6 +193,17 @@ function StudyRead(props: { detail: StudyDetail }) {
       >
         {(each) => <Finding each={each} detail={props.detail} />}
       </For>
+      <Show when={props.detail.method}>
+        {(method) => (
+          <section class="study-note">
+            <h2>Cómo se hizo</h2>
+            <p>{method().text}</p>
+          </section>
+        )}
+      </Show>
+      <Show when={props.detail.recommendations.length}>
+        <Recommendations passages={props.detail.recommendations} />
+      </Show>
       <Limits detail={props.detail} />
       <Show when={props.detail.related.length}>
         <section class="study-related">

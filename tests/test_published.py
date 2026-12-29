@@ -11,13 +11,12 @@ from clima_peru.answering.write import load_answers
 from clima_peru.finding_record import records_of
 from clima_peru.labels import REGIONS, TOPICS
 from clima_peru.reading.library import load_readings
+from clima_peru.reading.proof import BROKEN_LETTER
 
 
 ROOT = Path(__file__).parent.parent
 # Names such as RCP 4.5 keep their point, so only a number with a unit counts.
 ENGLISH_DECIMAL = re.compile(r"\d\.\d+ ?(?:%|°C|mm|km|kg|ha\b|hect|m³|toneladas)")
-# What a PDF's own fonts leave: control characters, private ones and Tamil letters.
-BROKEN_LETTER = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u0b80-\u0bff\ue000-\uf8ff\ufffd]")
 
 
 def test_every_finding_has_known_labels() -> None:
@@ -44,6 +43,12 @@ def test_nothing_published_shows_a_broken_letter() -> None:
             reading.study.title,
             reading.limits or "",
             *(author.name for author in reading.study.authors),
+            *(
+                text
+                for passage in (reading.method, *reading.recommendations)
+                if passage
+                for text in (passage.text, passage.quote)
+            ),
             *(
                 text
                 for record in records_of(reading)

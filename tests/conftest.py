@@ -12,7 +12,7 @@ from clima_peru.app import create_app
 from clima_peru.embedder import Vectors
 from clima_peru.finding_record import records_of
 from clima_peru.paper import Author, Paper, Study
-from clima_peru.reading.finding import CheckedFinding, Figure, Reading
+from clima_peru.reading.finding import CheckedFinding, Figure, Passage, Reading
 from clima_peru.store import write_store
 
 
@@ -69,6 +69,17 @@ GLACIER = Reading(
         )
     ],
     limits="No midieron el espesor del hielo.",
+    method=Passage(
+        text="Compararon imágenes de satélite de 2000 y 2020.",
+        quote="Se compararon imágenes satelitales de los años 2000 y 2020.",
+    ),
+    recommendations=[
+        Passage(
+            text="Medir el espesor del hielo.",
+            quote="Se recomienda medir el espesor del hielo en estudios futuros.",
+        )
+    ],
+    describer="describer",
 )
 
 
@@ -119,6 +130,7 @@ POTATO = reading(
         topics=["agricultura", "agua"],
         place="Altiplano",
         interest=4,
+        responses=["adaptacion"],
     ),
 )
 READINGS = [GLACIER, DENGUE, POTATO]

@@ -42,6 +42,27 @@ A reading keeps the unit of the study. `src/clima_peru/units.py` shows megagrams
 and larger units as tonnes when a finding is published, and writes thousands
 with a space.
 
+## Describe the studies
+
+A second command adds what the page of a study shows beside its findings:
+
+```sh
+uv run clima describe
+```
+
+For each study with findings, a model writes how it was made and what its
+authors recommend, each with a sentence of the study. It also says whether a
+finding serves adaptation, mitigation or neither.
+
+Code drops a passage whose quote is not in the text or whose numbers are not in
+the study. No second model judges these passages, and code cannot prove the
+adaptation and mitigation labels. The page shows the quote of a recommendation
+but not that of a method, because one sentence seldom holds a whole method. The
+API gives both.
+
+A reading holds the model that described it in `describer`, so a run that stops
+can be started again.
+
 ## Say each thing once
 
 The page shows the figure, the place and the period under the message.
@@ -85,6 +106,7 @@ The commands need the [Codex CLI](https://github.com/openai/codex), signed in.
 uv run clima fetch
 uv run clima texts
 uv run clima read
+uv run clima describe
 uv run clima build
 ```
 

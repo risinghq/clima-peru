@@ -13,6 +13,13 @@
   }
 }
 
+.study-authors a {
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
 .study-whole-title {
   max-width: 48rem;
   font-weight: 600;
@@ -90,7 +97,7 @@
   }
 }
 
-.study-limits,
+.study-note,
 .study-related {
   display: grid;
   gap: var(--space-4) var(--space-16);
@@ -103,16 +110,38 @@
   }
 }
 
-.study-limits > div {
+.study-note > :not(h2) {
   display: grid;
   gap: var(--space-4);
   max-width: 42rem;
   line-height: 1.55;
+}
 
-  & a {
-    color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
+.study-note a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.study-advice {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  & li + li {
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--border);
+  }
+
+  & p + p {
+    margin-top: var(--space-2);
+  }
+
+  & blockquote {
+    margin: var(--space-2) 0 0;
+    color: var(--fg-muted);
+    font-size: var(--text-base);
+    overflow-wrap: anywhere;
   }
 }
 
@@ -127,7 +156,7 @@
     grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
   }
 
-  .study-limits,
+  .study-note,
   .study-related {
     grid-template-columns: minmax(0, 16rem) minmax(0, 1fr);
   }
