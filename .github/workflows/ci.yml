@@ -23,3 +23,4 @@ jobs:
       - uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
       - run: mise run install
       - run: mise run check
+      - run: mise run prove

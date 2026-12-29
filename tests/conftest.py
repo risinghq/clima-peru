@@ -13,7 +13,7 @@ from clima_peru.answering.answer import Answer, Statement
 from clima_peru.finding_record import records_of
 from clima_peru.paper import Author, Paper, Study
 from clima_peru.published import Collection
-from clima_peru.reading.finding import CheckedFinding, Figure, Passage, Reading
+from clima_peru.reading.finding import CheckedFinding, Figure, Made, Passage, Reading
 from clima_peru.site_data import write_site_data
 from clima_peru.vectors import MODEL, Vectors, text_of
 
@@ -72,8 +72,7 @@ GLACIER = Reading(
         open_url="https://example.org/glaciar.pdf",
     ),
     source="full",
-    reader="reader",
-    judge="judge",
+    text="0123456789abcdef",
     date="2026-12-20",
     findings=[
         CheckedFinding(
@@ -101,13 +100,13 @@ GLACIER = Reading(
             quote="Se recomienda medir el espesor del hielo en estudios futuros.",
         )
     ],
-    describer="describer",
+    made={"read": Made(model="reader", rules="older"), "judge": Made(model="judge", rules="older")},
 )
 
 
 def glacier_paper(abstract: str = "") -> Paper:
-    fields = msgspec.to_builtins(GLACIER.study) | {"abstract": abstract, "copies": []}
-    return msgspec.convert(fields, Paper)
+    own = {"abstract": abstract, "copies": [], "licences": ["cc-by"]}
+    return msgspec.convert(msgspec.to_builtins(GLACIER.study) | own, Paper)
 
 
 def reading(study_id: str, title: str, year: int, author: str, finding: CheckedFinding) -> Reading:

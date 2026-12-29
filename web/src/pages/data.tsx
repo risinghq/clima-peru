@@ -29,8 +29,14 @@ function Citing() {
         <p>
           Si usas un hallazgo, cita también su estudio: cada fila trae sus autores y su DOI. La
           licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a> te
-          deja copiarlos, cambiarlos y publicarlos. El código y cada lectura están en{" "}
-          <a href="https://github.com/risinghq/clima-peru">GitHub</a>.
+          deja copiarlos, cambiarlos y publicarlos.
+        </p>
+        <p>
+          Cada lectura está en un{" "}
+          <a href="https://huggingface.co/datasets/risinghq/clima-peru">conjunto con versiones</a>,
+          junto a los textos que se pueden compartir. El código está en{" "}
+          <a href="https://github.com/risinghq/clima-peru">GitHub</a> y comprueba las citas en esos
+          textos.
         </p>
       </div>
     </section>

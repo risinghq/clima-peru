@@ -1,4 +1,4 @@
-"""What a reading holds. Each study has one file in `readings/`, open to correction."""
+"""What a reading holds. Each study has one file."""
 
 from typing import Annotated, Literal
 
@@ -58,24 +58,25 @@ class Change(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     outcome: str
 
 
+class Made(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
+    """What did one step of a reading."""
+
+    model: str
+    # Empty in a reading from before they were recorded.
+    rules: str
+
+
 class Reading(msgspec.Struct, frozen=True, forbid_unknown_fields=True):
     study: Study
     source: Source
-    reader: str
-    judge: str
+    # The fingerprint of the text that holds every quote here, or None when none was recorded.
+    text: str | None
     date: str
+    # The one that matters most is first.
     findings: list[CheckedFinding]
     limits: str | None
-    # The model that held the explanations against the whole study, or None until one does.
-    checker: str | None = None
     method: Passage | None = None
     recommendations: list[Passage] = []
-    # The model that wrote the method and the recommendations, or None until one does.
-    describer: str | None = None
-    # The model that chose the responses of the findings, or None until one does.
-    labeller: str | None = None
-    # The fingerprint of the text that holds every quote here, or None when none was recorded.
-    text: str | None = None
-    # The rules each step ran with. A reading from before they were recorded lacks them.
-    rules: dict[str, str] = {}
+    # By the name of the step. One that is missing has not run.
+    made: dict[str, Made] = {}
     changes: list[Change] = []

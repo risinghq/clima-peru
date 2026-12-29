@@ -6,98 +6,74 @@ each one, and the site says so.
 
 ## Read the studies
 
-`clima read` handles each paper in `src/clima_peru/reading`:
-
-1. `interpret.py` gives the text to a model. It uses the abstract and the open
-   full text when there is one, and otherwise an abstract of at least 500
-   characters.
-2. `proof.py` drops a finding whose quote is not in the text or has letters its
-   PDF lost, or whose numbers are not in the quote. A date may come from
-   elsewhere in the paper. It also drops one whose explanation only repeats the
-   message.
-3. `judge.py` asks a model whether the quote supports the message and is a
-   result of the study itself. It sees the finding and the passage, not how the
-   reader got there. It can pass the finding, correct it or drop it. A corrected
-   finding is proven again.
-4. `check.py` gives a model the whole study, or the opening and the end of a
-   long one. It corrects what an explanation says and the study does not.
-
-The result is `readings/<study id>.json`. A study with no finding worth telling
-keeps a file with an empty list, so it is not read again. A study read from its
-abstract is read again when `clima texts` brings its full text. If the second
-reading has no finding, the study keeps the ones it had.
-
-When the rules of the judge in `instructions.py` change, judge the older
-findings again. This drops or corrects findings and keeps the quotes, so the ids
-that answers cite stay valid. Reading the study again would swap good findings
-for others.
+One command does it all, and does only what is missing:
 
 ```sh
-uv run clima judge --before 2026-12-26
+uv run clima read --dry-run
+uv run clima read
 ```
 
-The day is the one the rules changed. A reading holds the day it was last
-judged, so a run that stops can be started again.
+It needs the [Codex CLI](https://github.com/openai/codex), signed in.
+`CODEX_HOME` selects the account. Each study goes through six steps, in
+`src/clima_peru/reading`:
 
-A reading keeps the unit of the study. `src/clima_peru/units.py` shows megagrams
-and larger units as tonnes when a finding is published, and writes thousands
-with a space.
+| Step       | File           | What it does                                                         |
+| ---------- | -------------- | -------------------------------------------------------------------- |
+| `read`     | `interpret.py` | A model proposes findings from each part of the study                |
+| `judge`    | `judging.py`   | Another model corrects or drops each one, and keeps at most four     |
+| `explain`  | `explain.py`   | Writes again an explanation that only repeats its message            |
+| `check`    | `check.py`     | A model holds each explanation against the study and corrects it     |
+| `describe` | `describe.py`  | Says how the study was made, what it advises and what it cannot show |
+| `label`    | `label.py`     | Marks the findings about adaptation or mitigation                    |
 
-## Describe the studies
+A study without a finding worth telling stops after the judge. It keeps a file
+with an empty list.
 
-A second command adds what the page of a study shows beside its findings:
+**The text.** A study is read from its full text when there is one, and
+otherwise from an abstract of at least 500 characters. A model passes over the
+middle of a long text, so a text over 80,000 characters is read in parts of
+about the same length. The later steps get the start and the end of a long
+study, and what is around each quote.
 
-```sh
-uv run clima describe
-```
+**The proof.** After the reader and after the judge, `proof.py` drops a finding
+whose quote is not in the text or has letters its PDF lost, or whose numbers are
+not in the quote. A date may come from elsewhere in the study. The same proof
+holds each method and each recommendation.
 
-For each study with findings, a model writes how it was made and what its
-authors recommend, each with a sentence of the study.
+**The judge.** `models.py` names the model of each step, and none of them judges
+its own work. The judge sees each finding with the passage around its quote. It
+does not know which model wrote it. When a study is read again, the findings it
+had compete with the new ones, and on the same sentence the old one stays, so
+the ids that answers cite last as long as they deserve to.
 
-Code drops a passage whose quote is not in the text or whose numbers are not in
-the study. No second model judges these passages. The page shows the quote of a
-recommendation but not that of a method, because one sentence seldom holds a
-whole method. The API gives both.
+No second model judges the methods, the recommendations or the labels. The page
+of a study shows the quote of a recommendation but not that of a method, because
+one sentence seldom holds a whole method. The API gives both.
 
-## Mark adaptation and mitigation
+## Know what made a reading
 
-```sh
-uv run clima label
-```
+Each reading has the model and the rules of every step in `made`, and in `text`
+a fingerprint of the text it was read from. The rules are a hash of the model,
+its effort, its instructions and the form of its answer. `clima read` compares
+them with the code. It starts at the first step that is missing or has other
+rules, and runs the ones after it too, because they work on its result. New text
+starts from the first step.
 
-A model reads the findings of several studies together and marks the ones about
-what people do to be harmed less by the climate, and the ones about the gases
-that warm the planet. A finding about a harm or a risk gets no mark, and most
-findings have none. It is asked again about the ones it marked, and a mark stays
-only when both answers agree. Code cannot prove a mark, so some are wrong.
+`data/asked` keeps every answer of a model, word for word, under the hash of
+what it was asked. A run that stops can be started again, and asks nothing
+twice. `changes` in a reading lists what the checks dropped or corrected.
 
-A reading holds the models that did both steps in `describer` and `labeller`, so
-a run that stops can be started again.
+The readings from before 2026-12-29 name their models but not their rules, which
+were not recorded.
 
 ## Say each thing once
 
 The page shows the figure, the place and the period under the message.
 `web/src/findings/not-said.ts` leaves out the ones the message already gives.
 
-An explanation must add to its message. `clima read` asks the model again when
-one only repeats it. This does the same for the readings that exist. It keeps
-the old text when the new one is no better or fails the proof, and it changes no
-quote:
-
-```sh
-uv run clima explain
-```
-
-A new explanation can say something the study does not. Check them afterwards:
-
-```sh
-uv run clima check
-```
-
-A reading holds the model that checked it in `checker`. The command takes only
-the readings without one, so a run that stops can be started again. It prints
-each correction. "Not corrected" marks one that failed the proof: read that
-study and correct the explanation by hand.
+A reading keeps the unit of the study. `src/clima_peru/units.py` shows megagrams
+and larger units as tonnes when a finding is published, and writes thousands
+with a space.
 
 ## Answer the questions
 
@@ -108,63 +84,40 @@ checks the ids and the numbers, and a second model checks the meaning. A
 statement that fails is dropped. When the short answer fails, no answer is
 written.
 
+The command writes only the answers that have no file in `data/answers`. Delete
+one to write it again. A new reading can drop a finding that an answer cites,
+and the tests name that answer.
+
 ## Add new studies
 
-The commands need the [Codex CLI](https://github.com/openai/codex), signed in.
-`CODEX_HOME` selects the account.
-
 ```sh
-uv run clima fetch
-uv run clima texts
-uv run clima read
-uv run clima describe
-uv run clima label
-uv run clima build
+uv run clima update
 ```
 
-Each command skips what is done, so a run that stops can be started again. This
-reads chosen studies again:
+It lists the studies again, looks for the texts of the new ones, reads them and
+embeds their findings. The search needs the
+[Cloudflare CLI](https://developers.cloudflare.com/workers/ai/), and `--profile`
+names its account. Then [release the data](deploy.md#release-new-data).
+
+To read chosen studies only:
 
 ```sh
-uv run clima read --again W2295383965 PE_senamhi_459
+uv run clima read W2295383965 PE_senamhi_459
 ```
-
-A new reading can drop a finding that an answer cites. The tests name that
-answer. To answer a question again, delete its file. Answer them all again after
-a large batch of studies:
-
-```sh
-rm answers/*.json
-uv run clima answer
-```
-
-Commit `readings/` and `answers/`. The next deploy publishes them.
 
 ## Prove them again
 
-This proves every published quote and number again. It needs `data/texts`, calls
-no model and takes about half a minute:
+This looks for every published quote and number in the texts again. It calls no
+model:
 
 ```sh
-uv run clima prove
+mise run prove
 ```
 
 It prints each claim that does not hold and exits with an error when there is
-one. Read those studies again. Run it after a change to `proof.py`, because a
-new rule applies to old readings too.
-
-A reading says where it came from:
-
-| Field                                                 | Holds                                     |
-| ----------------------------------------------------- | ----------------------------------------- |
-| `reader`, `judge`, `checker`, `describer`, `labeller` | The model that did each step              |
-| `rules`                                               | A fingerprint of each step's instructions |
-| `text`                                                | A fingerprint of the text that proves it  |
-
-`clima prove` counts the readings made with other rules than today's and the
-texts that changed. The readings from before 2026-12-29 do not hold their rules,
-because they were not recorded. `clima prove --record` writes the fingerprint of
-the text into the readings that hold.
+one. CI runs it on the texts whose licence lets anyone share them. With the
+other texts in `data/texts`, `clima prove` covers those studies too. Run it
+after a change to `proof.py`, because a new rule applies to old readings too.
 
 ## Measure how often they are right
 
@@ -177,14 +130,16 @@ uv run clima repeat
 uv run clima evaluate
 ```
 
-`sample` writes 60 findings and 40 studies without any, each with the passage
-that decides. The ids alone decide the draw, so the same readings give the same
-sample. Someone judges the sheet and writes `evaluation/labels.json`. `repeat`
-reads 80 studies a second time into `evaluation/repeat` and spends model quota.
-`evaluate` works out the rates for all the readings, with a 95 % interval.
+`sample` draws findings and studies without any, from each kind of text and each
+reader. The ids alone decide the draw, so the same readings give the same
+sample. Each finding comes with the passage that decides. For a study without
+findings, a stronger model reads the whole text and proposes what it would tell.
+Someone judges the sheet and writes `data/evaluation/labels.json`. `repeat`
+reads a sample a second time, with no memory of the first. `evaluate` works out
+the rates for all the readings, with a 95 % interval.
 
-Claude Opus 5.6 judged the sample on 2026-12-29. It is not the model that wrote
-the findings, but it is not a person either:
+Claude Opus 5.6 judged the sample of release 2026.12.29. It is not the model
+that wrote the findings, but it is not a person either:
 
 | Rate                                                      | Value | Interval   |
 | --------------------------------------------------------- | ----- | ---------- |
@@ -194,14 +149,28 @@ the findings, but it is not a person either:
 | A second reading agrees on whether there is a finding     | 84 %  | 73 to 91 % |
 | A second reading takes the finding from the same sentence | 36 %  | 24 to 51 % |
 
+The third rate was judged from the start of each study, so it was too low. A
+second sample of 80, judged from the whole text, found something to tell in 9 of
+40 studies read in full and in 5 of 40 read from the abstract.
+
 A finding corrected later keeps its verdict, so mending the sample does not
 raise the rate. After a change to the instructions, draw and judge a new sample.
 When the numbers change, change `web/src/pages/method.tsx`.
 
 ## Correct one
 
-Edit its JSON file and open a pull request. Never change `quote`. A finding's id
-comes from it, and `clima prove` refuses one that is not in the study. When the
-quote is the problem, read the study again. Run
-`uv run pytest tests/test_published.py` to check that the labels exist, that no
-letter is broken and that every answer still rests on its findings.
+Add it to `corrections.json` with the id of the finding and the reason, and open
+a pull request:
+
+```json
+[
+  {
+    "finding": "W2295383965-1a2b",
+    "reason": "The study gives the loss per decade",
+    "message": "El glaciar perdió la mitad de su hielo en diez años."
+  }
+]
+```
+
+`explanation` replaces the explanation, and `"drop": true` takes the finding
+out. A quote cannot be corrected: when it is the problem, drop the finding.

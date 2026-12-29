@@ -161,7 +161,7 @@ function Recommendations(props: { passages: Passage[] }) {
 function Limits(props: { detail: StudyDetail }) {
   return (
     <section class="study-note">
-      <h2>Lo que este estudio no permite saber</h2>
+      <h2>{props.detail.limits ? "Lo que este estudio no permite saber" : "Cómo se leyó"}</h2>
       <div>
         <Show when={props.detail.limits}>
           <p>{props.detail.limits}</p>

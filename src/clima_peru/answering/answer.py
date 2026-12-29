@@ -1,4 +1,4 @@
-"""What an answer holds. Each question has one file in `answers/`, open to correction."""
+"""What an answer holds. Each question has one file."""
 
 import msgspec
 

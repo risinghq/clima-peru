@@ -13,8 +13,10 @@ from clima_peru.answering.questions import QUESTIONS, Question
 from clima_peru.files import write_whole
 from clima_peru.finding_record import FindingRecord
 from clima_peru.jobs import run_jobs
-from clima_peru.reading.codex import MODEL, ModelError, Step
+from clima_peru.reading import models
+from clima_peru.reading.codex import ModelError
 from clima_peru.reading.finding import Reading
+from clima_peru.reading.memory import Memory, Step
 
 
 WRITERS = 6
@@ -41,18 +43,20 @@ class _Verdicts(msgspec.Struct, forbid_unknown_fields=True):
     verdicts: list[_Verdict]
 
 
-WRITE = Step(MODEL, "medium", instructions.ANSWER, _Draft)
-CHECK = Step("gpt-5.6-luna", "medium", instructions.CHECK, _Verdicts)
+WRITE = Step("answer", models.READER, "medium", instructions.ANSWER, _Draft)
+CHECK = Step("check answer", models.JUDGE, "medium", instructions.CHECK, _Verdicts)
 
 
-def write_answers(readings: Sequence[Reading], search: Search, answers: Path) -> int:
+def write_answers(
+    memory: Memory, readings: Sequence[Reading], search: Search, answers: Path
+) -> int:
     """Write each answer that has no file yet. One that fails is left for the next run."""
     answers.mkdir(parents=True, exist_ok=True)
     by_study = {each.study.id: each for each in readings}
     waiting = [each for each in QUESTIONS if not (answers / f"{each.slug}.json").exists()]
 
     def write(question: Question) -> str:
-        answer, notes = _answer(question, _gather(question, search), by_study)
+        answer, notes = _answer(memory, question, _gather(question, search), by_study)
         body = msgspec.json.format(msgspec.json.encode(answer), indent=2)
         write_whole(answers / f"{question.slug}.json", body + b"\n")
         return "\n    ".join([f"{len(answer.known)} known", *notes])
@@ -73,17 +77,20 @@ def _gather(question: Question, search: Search) -> dict[str, FindingRecord]:
 
 
 def _answer(
-    question: Question, findings: Mapping[str, FindingRecord], readings: Mapping[str, Reading]
+    memory: Memory,
+    question: Question,
+    findings: Mapping[str, FindingRecord],
+    readings: Mapping[str, Reading],
 ) -> tuple[Answer, list[str]]:
     # A model that copies an id made of random letters can write another one. It copies "12" well.
     numbered = {str(number): each for number, each in enumerate(findings.values(), start=1)}
     evidence = "\n\n".join(
         _evidence(number, each, readings[each.study_id]) for number, each in numbered.items()
     )
-    draft = WRITE.ask(f"Pregunta: {question.text}\n\n{evidence}")
+    draft = memory.ask(WRITE, f"Pregunta: {question.text}\n\n{evidence}")
 
     notes: list[str] = []
-    supported = _supported(draft, numbered, readings, notes)
+    supported = _supported(memory, draft, numbered, readings, notes)
     if draft.short not in supported:
         message = f"the short answer does not hold: {'; '.join(notes)}"
         raise ModelError(message)
@@ -112,6 +119,7 @@ def _answer(
 
 
 def _supported(
+    memory: Memory,
     draft: _Draft,
     findings: Mapping[str, FindingRecord],
     readings: Mapping[str, Reading],
@@ -126,7 +134,7 @@ def _supported(
     asked = "\n\n".join(
         _claim(place, each, findings, readings) for place, each in enumerate(proven, start=1)
     )
-    verdicts = CHECK.ask(asked).verdicts
+    verdicts = memory.ask(CHECK, asked).verdicts
     if len(verdicts) != len(proven):
         message = f"{len(verdicts)} verdicts for {len(proven)} statements"
         raise ModelError(message)

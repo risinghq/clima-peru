@@ -16,7 +16,7 @@ MIN_ABSTRACT = 500
 
 
 def best_text(paper: Paper, texts: Path) -> tuple[str, Source]:
-    file = _text_file(texts, paper.id)
+    file = text_file(texts, paper.id)
     text = file.read_text() if file.exists() else ""
     if text:
         # A file may lack the abstract, which is where a study states its main results.
@@ -31,15 +31,15 @@ def fingerprint(text: str) -> str:
 
 
 def was_tried(texts: Path, paper_id: str) -> bool:
-    return _text_file(texts, paper_id).exists() or _failure_file(texts, paper_id).exists()
+    return text_file(texts, paper_id).exists() or _failure_file(texts, paper_id).exists()
 
 
 def has_text(texts: Path, paper_id: str) -> bool:
-    return _text_file(texts, paper_id).exists()
+    return text_file(texts, paper_id).exists()
 
 
 def keep_text(texts: Path, paper_id: str, text: str) -> None:
-    write_whole(_text_file(texts, paper_id), text.encode(errors="replace"))
+    write_whole(text_file(texts, paper_id), text.encode(errors="replace"))
     _failure_file(texts, paper_id).unlink(missing_ok=True)
 
 
@@ -58,7 +58,7 @@ def load_readings(readings: Path) -> list[Reading]:
     return [msgspec.json.decode(each.read_bytes(), type=Reading) for each in files]
 
 
-def _text_file(texts: Path, paper_id: str) -> Path:
+def text_file(texts: Path, paper_id: str) -> Path:
     return texts / f"{paper_id}.txt"
 
 

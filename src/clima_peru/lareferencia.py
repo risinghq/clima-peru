@@ -64,6 +64,8 @@ class Record(msgspec.Struct):
     institution: str | None = msgspec.field(name="instname_str", default=None)
     pages: list[str] = msgspec.field(name="url", default_factory=list)
     files: list[str] = msgspec.field(name="bitstream_url_str_mv", default_factory=list)
+    # Such as CC_BY_NC_ND.
+    licences: list[str] = msgspec.field(name="enr_license_l1_str_mv", default_factory=list)
 
 
 class _Result(msgspec.Struct):
@@ -73,10 +75,6 @@ class _Result(msgspec.Struct):
 class _Page(msgspec.Struct):
     count: int = msgspec.field(name="resultCount")
     records: list[_Result] = []
-
-
-def is_repository_id(study_id: str) -> bool:
-    return study_id.startswith(ID_PREFIX)
 
 
 def fetch_records() -> list[Record]:

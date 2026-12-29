@@ -1,48 +1,56 @@
 # Architecture
 
-Models read each study once and their results are committed as JSON. A build
-turns that JSON into the files of the site and its API. A Cloudflare Worker
-serves them.
+Models read each study and write one JSON file for it. That data is published
+apart from the code, as a versioned dataset, and this repository names the
+version it goes with. A build turns the data into the files of the site and its
+API. A Cloudflare Worker serves them.
 
 ```text
-OpenAlex ------ clima fetch --> data/candidates.json.gz
-LA Referencia - clima fetch --> data/repositories.json.gz
-SENAMHI ------- a browser ----> data/senamhi.json
-open copies --- clima texts --> data/texts/
-saved PDFs ---- clima pdfs ---> data/texts/
-                                   |
-                              clima read ----> readings/<study>.json
-                              clima describe ->     |
-                              clima label ---->     |
-                              clima answer --> answers/<question>.json
-                              clima embed ---> vectors/findings.txt
-                                                    |
-                              clima build ---> web/dist/data --> Worker
+Where the studies are                  What is written about them
 
-data/texts/ and readings/ -- clima prove ----> the claims that do not hold
-evaluation/ and readings/ -- clima evaluate -> how often the readings are right
+OpenAlex ------ clima fetch --+
+LA Referencia - clima fetch --+        readings/ <-- clima read <--> asked/
+SENAMHI ------- a browser ----+--+         |
+                                 +-->      +-- clima answer --> answers/
+open copies --- clima texts --+--+         +-- clima embed ---> vectors.txt
+saved PDFs ---- clima pdfs ---+
+
+data/ -- clima release --> Hugging Face, and its version in release.json
+release.json -- clima pull --> data/ -- clima build --> web/dist/data --> Worker
 ```
 
-Git holds `readings/`, `answers/`, `vectors/` and `evaluation/`. `clima build`
-needs only the first three, so a deploy calls no model and downloads no study.
-`data/` is ignored. The commands above fill it, except SENAMHI's part, which a
-person downloads with a browser.
+All of it is in `data/`, which Git ignores. `places.py` holds every path. Git
+holds the code and two files about the data:
 
-A model does not write the same thing twice, so the readings are kept and not
-rebuilt. What repeats exactly is their proof: the same texts and readings always
-give the same result.
+- `release.json` has the version and the hash of each of its files. To publish
+  new data is to commit a new `release.json`.
+- `corrections.json` has what a person corrected. It is applied when the
+  readings are loaded, so reading a study again does not undo it.
+
+A deploy calls no model and downloads no study. It pulls the release and builds
+from it.
+
+A model does not write the same thing twice. So `asked/` keeps each answer as it
+came, with what the model was told. Everything after an answer is plain code
+that gives the same result again.
 
 ## What holds at each step
 
-- A finding in `readings/` has a quote that is in the text of its study, and its
-  numbers are in that quote. A model asked apart agreed that both say the same.
-- A method or a recommendation in `readings/` has a quote that is in the text of
-  its study. No second model judged it.
-- A statement in `answers/` cites findings that exist, and its numbers are in
+- A finding has a quote that is in the text of its study, and its numbers are in
+  that quote. A model asked apart agreed that both say the same.
+- A method or a recommendation has a quote that is in the text of its study. No
+  second model judged it.
+- A reading names the model and the rules of each of its steps, and the text it
+  comes from. When one of them changes, `clima read` runs that step again and
+  the ones after it.
+- A statement of an answer cites findings that exist, and its numbers are in
   them.
 - The id of a finding comes from its quote. Correcting the message keeps the id,
   and the answers that cite it stay valid.
-- Every finding has a vector of its current text, or the build stops.
+- Every finding has a vector of its current text, or the build and the release
+  stop.
+- Data is released only when `clima prove` passes. A released version never
+  changes.
 - A file is written whole or not at all, so a run that stops leaves none cut.
 - A command that fails for some items does the rest and exits with an error.
 
@@ -55,7 +63,10 @@ These are in `src/clima_peru`.
 | Module              | Job                                                        |
 | ------------------- | ---------------------------------------------------------- |
 | `cli.py`            | The `clima` commands                                       |
-| `openalex.py`       | Downloads the candidate records and finds open copies      |
+| `places.py`         | Says where each part of the data is                        |
+| `release.py`        | Packs, publishes and pulls the data                        |
+| `corrections.py`    | Applies what a person corrected                            |
+| `openalex.py`       | Downloads the candidate records                            |
 | `lareferencia.py`   | Downloads the records of Peru's repositories               |
 | `senamhi.py`        | Reads the list of SENAMHI's library                        |
 | `corpus.py`         | Selects the papers to read                                 |
@@ -72,11 +83,16 @@ These are in `src/clima_peru`.
 | `jobs.py`           | Runs many items at once and counts the ones that fail      |
 | `paging.py`         | Tells a whole list of records from one cut short           |
 
-These are the parts of `reading/` that are not a step of the reading:
+In `reading/`, `interpret.py` reads one study and runs the steps it lacks. Each
+other step has its file: `judging.py`, `explain.py`, `check.py`, `describe.py`
+and `label.py`. `models.py` says which model does each one, and
+`instructions.py` what it is told. The rest are:
 
 | Module          | Job                                                            |
 | --------------- | -------------------------------------------------------------- |
-| `library.py`    | Chooses which studies each command handles                     |
+| `library.py`    | Brings the readings of many studies up to date                 |
+| `memory.py`     | Asks a model each question once, and keeps the answer          |
+| `excerpts.py`   | Cuts a long study into the parts that a model is given         |
 | `files.py`      | Keeps the text and the reading of each study                   |
 | `downloads.py`  | Fills `data/texts` from open copies or saved PDFs              |
 | `proof.py`      | Decides whether a text proves a claim                          |

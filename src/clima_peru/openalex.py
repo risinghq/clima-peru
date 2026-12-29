@@ -7,7 +7,6 @@ together cost more than the daily budget without a key, and less than the one of
 import os
 import time
 
-from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor
 
 import httpx2
@@ -18,8 +17,6 @@ from clima_peru.paging import demand_whole
 
 BASE_URL = "https://api.openalex.org"
 PAGE_SIZE = 100
-# How many ids one filter may name.
-BATCH_SIZE = 50
 # Numbered pages stop here. Cursor paging goes further but needs a key.
 RESULT_LIMIT = 10_000
 PARALLEL_REQUESTS = 5
@@ -71,8 +68,13 @@ class Authorship(msgspec.Struct):
 
 
 class Location(msgspec.Struct):
+    """One place that holds a work."""
+
     source: Named | None = None
+    is_oa: bool = False
+    license: str | None = None
     landing_page_url: str | None = None
+    pdf_url: str | None = None
 
 
 class OpenAccess(msgspec.Struct):
@@ -95,6 +97,7 @@ class Work(msgspec.Struct):
     authorships: list[Authorship]
     primary_location: Location | None
     open_access: OpenAccess
+    locations: list[Location] = []
 
 
 class _Meta(msgspec.Struct):
@@ -104,23 +107,6 @@ class _Meta(msgspec.Struct):
 class _Page(msgspec.Struct):
     meta: _Meta
     results: list[Work]
-
-
-class Copy(msgspec.Struct):
-    """One place that holds a work."""
-
-    is_oa: bool = False
-    pdf_url: str | None = None
-    landing_page_url: str | None = None
-
-
-class _Copies(msgspec.Struct):
-    id: str
-    locations: list[Copy]
-
-
-class _CopiesPage(msgspec.Struct):
-    results: list[_Copies]
 
 
 def fetch_candidates() -> list[Work]:
@@ -166,43 +152,6 @@ def _fetch_page(client: httpx2.Client, work_filter: str, page: int) -> _Page:
         "page": page,
     }
     return msgspec.json.decode(_get_works(client, parameters), type=_Page)
-
-
-def fetch_open_copies(ids: Sequence[str]) -> dict[str, list[str]]:
-    """The addresses of the open copies of each work, by its short id."""
-    batches = [ids[start : start + BATCH_SIZE] for start in range(0, len(ids), BATCH_SIZE)]
-
-    with (
-        _open_client() as client,
-        ThreadPoolExecutor(PARALLEL_REQUESTS) as pool,
-    ):
-
-        def fetch(batch: Sequence[str]) -> _CopiesPage:
-            return _fetch_copies(client, batch)
-
-        pages = list(pool.map(fetch, batches))
-
-    return {
-        work.id.rpartition("/")[2]: _addresses(work.locations)
-        for page in pages
-        for work in page.results
-    }
-
-
-def _fetch_copies(client: httpx2.Client, ids: Sequence[str]) -> _CopiesPage:
-    parameters: dict[str, str | int] = {
-        "filter": f"openalex:{'|'.join(ids)}",
-        "select": "id,locations",
-        "per_page": BATCH_SIZE,
-    }
-    return msgspec.json.decode(_get_works(client, parameters), type=_CopiesPage)
-
-
-def _addresses(copies: Sequence[Copy]) -> list[str]:
-    found = [
-        url for copy in copies if copy.is_oa for url in (copy.pdf_url, copy.landing_page_url) if url
-    ]
-    return list(dict.fromkeys(found))
 
 
 def _get_works(client: httpx2.Client, parameters: dict[str, str | int]) -> bytes:

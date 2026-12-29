@@ -18,7 +18,7 @@ from clima_peru.reading.evaluation import (
     evaluate,
     words_of,
 )
-from clima_peru.reading.files import load_readings, write_reading
+from clima_peru.reading.files import fingerprint, write_reading
 from clima_peru.reading.finding import Reading
 
 from .conftest import DENGUE, GLACIER, POTATO
@@ -50,11 +50,12 @@ CATALOGUED: dict[str, object] = {
 def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     """A checkout with one study that was read and its text."""
     (tmp_path / "data/texts").mkdir(parents=True)
-    (tmp_path / "readings").mkdir()
+    (tmp_path / "data/readings").mkdir()
+    (tmp_path / "corrections.json").write_text("[]")
     for catalogue, records in (("candidates", [CATALOGUED]), ("repositories", [])):
         packed = gzip.compress(msgspec.json.encode(records))
         (tmp_path / f"data/{catalogue}.json.gz").write_bytes(packed)
-    write_reading(tmp_path / "readings", GLACIER)
+    write_reading(tmp_path / "data/readings", GLACIER)
 
     monkeypatch.chdir(tmp_path)
     return tmp_path
@@ -65,33 +66,34 @@ def run(monkeypatch: pytest.MonkeyPatch, *arguments: str) -> None:
     cli.main()
 
 
-def test_proving_records_the_text_and_says_when_it_changes(
+def test_proving_says_when_a_text_is_not_the_one_that_was_read(
     project: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
     text = project / f"data/texts/{GLACIER.study.id}.txt"
     text.write_text(PROVEN)
+    # A study is read with its abstract before its text.
+    was_read = fingerprint(f"Glaciares del Perú\n\n{PROVEN}")
+    write_reading(project / "data/readings", msgspec.structs.replace(GLACIER, text=was_read))
 
-    run(monkeypatch, "prove", "--record")
-    (recorded,) = load_readings(project / "readings")
-    assert recorded.text
-    assert msgspec.structs.replace(recorded, text=GLACIER.text) == GLACIER
+    run(monkeypatch, "prove")
+    said = capsys.readouterr().out
+    assert "3 of 3 claims hold in 1 studies" in said
+    assert "0 texts are not the ones that were read" in said
 
     text.write_text(f"{PROVEN} Una línea nueva.")
-    capsys.readouterr()
     run(monkeypatch, "prove")
-    assert f"1 texts changed since they were recorded {GLACIER.study.id}" in capsys.readouterr().out
+    said = capsys.readouterr().out
+    assert f"1 texts are not the ones that were read {GLACIER.study.id}" in said
 
 
-def test_proving_fails_and_records_nothing_when_a_quote_is_not_in_the_text(
+def test_proving_fails_when_a_quote_is_not_in_the_text(
     project: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     without_the_finding = PROVEN.replace(GLACIER.findings[0].quote, "")
     (project / f"data/texts/{GLACIER.study.id}.txt").write_text(without_the_finding)
 
     with pytest.raises(SystemExit, match="1 failed"):
-        run(monkeypatch, "prove", "--record")
-
-    assert load_readings(project / "readings") == [GLACIER]
+        run(monkeypatch, "prove")
 
 
 def label(reading: Reading, *faults: str) -> FindingLabel:

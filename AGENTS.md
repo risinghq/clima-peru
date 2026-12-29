@@ -17,10 +17,18 @@ When a rule for choosing studies or checking findings changes, change
 a message or an explanation changes, run `clima embed`, or the build stops. When
 `reading/proof.py` changes, run `clima prove`: old readings must pass it too.
 
-`readings/` and `answers/` are published data. Never change a `quote`: it is the
-study's own sentence, and the finding's id comes from it. `clima read` and
-`clima answer` spend model quota, so run them only when asked. `clima embed`
-costs a fraction of a cent.
+The data is in `data/`, which Git ignores, and `release.json` names the version
+to pull. Do not edit a reading: write what is wrong in `corrections.json`. Never
+change a `quote`: it is the study's own sentence, and the finding's id comes
+from it.
+
+`clima read`, `clima update`, `clima sample`, `clima repeat` and `clima answer`
+spend model quota, so run them only when asked. `clima embed` costs a fraction
+of a cent. `clima release` publishes for good.
+
+A change to an instruction, a model or the form of an answer in `reading/` makes
+every study due for that step and the ones after it. `clima read --dry-run` says
+how many.
 
 Do not copy texts from the IGP observatory that inspired this site. They are
 signed work with no licence to reuse. See [docs/readme.md](docs/readme.md) for

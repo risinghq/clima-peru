@@ -7,6 +7,8 @@ import hashlib
 
 from collections import Counter
 from collections.abc import Callable, Sequence
+from concurrent.futures import ThreadPoolExecutor
+from itertools import repeat
 from math import sqrt
 from pathlib import Path
 from typing import Literal
@@ -16,18 +18,23 @@ import msgspec
 from clima_peru.finding_record import records_of
 from clima_peru.jobs import run_jobs
 from clima_peru.paper import Paper
+from clima_peru.reading import models
 from clima_peru.reading.excerpts import passage_of
 from clima_peru.reading.files import best_text, fingerprint, load_readings, write_reading
 from clima_peru.reading.finding import CheckedFinding, Reading
-from clima_peru.reading.interpret import interpret
+from clima_peru.reading.interpret import INTERPRET, bring_up_to_date, propose
 from clima_peru.reading.library import READERS
-from clima_peru.reading.proof import MIN_QUOTE, letters_of
+from clima_peru.reading.memory import Memory
+from clima_peru.reading.proof import fault, same_place
 
 
 # How many are drawn for each source and reader.
-FINDINGS_EACH = 15
-SILENT_EACH = 10
-REPEATED_EACH = 10
+FINDINGS_EACH = 30
+SILENT_EACH = 20
+REPEATED_EACH = 15
+
+# It is told the same as the reader, and thinks for longer.
+AUDIT = msgspec.structs.replace(INTERPRET, name="audit", model=models.AUDITOR, effort="medium")
 
 # What may be wrong with a finding. `quote` does not hold the whole message, though the study does.
 # `choice` is a true sentence that is not a result of the study.
@@ -80,7 +87,9 @@ class _Shown(msgspec.Struct, frozen=True):
     study: str
 
 
-def write_sheet(papers: Sequence[Paper], texts: Path, readings: Path, sheet: Path) -> None:
+def write_sheet(
+    memory: Memory, papers: Sequence[Paper], texts: Path, readings: Path, sheet: Path
+) -> None:
     """Write what a person or a model must judge, each with the part of the study that decides."""
     loaded = load_readings(readings)
     by_id = {each.id: each for each in papers}
@@ -99,17 +108,36 @@ def write_sheet(papers: Sequence[Paper], texts: Path, readings: Path, sheet: Pat
             )
 
     silent = [each for each in loaded if not each.findings]
-    for each in _drawn(silent, SILENT_EACH, _study_key):
-        if paper := by_id.get(each.study.id):
-            shown = paper.abstract or best_text(paper, texts)[0][:3_000]
-            parts.append(f"## {paper.id} silent\n{paper.title} ({paper.year})\n{shown}\n")
+    drawn = [each.study.id for each in _drawn(silent, SILENT_EACH, _study_key)]
+    papers_drawn = [by_id[each] for each in drawn if each in by_id]
+    with ThreadPoolExecutor(READERS) as pool:
+        parts += pool.map(_silent_part, repeat(memory), papers_drawn, repeat(texts))
 
     sheet.write_text("\n".join(parts))
     print(f"{len(parts)} to judge in {sheet}")
 
 
-def read_sample_again(papers: Sequence[Paper], texts: Path, readings: Path, repeats: Path) -> int:
-    """Read a sample of the studies a second time, beside the readings that are published."""
+def _silent_part(memory: Memory, paper: Paper, texts: Path) -> str:
+    """What another model finds in the whole of a study that was left without findings.
+
+    A person cannot read them all to see that there is nothing. Judging what is proposed is enough,
+    and a study where nothing is proposed counts as well read.
+    """
+    text, source = best_text(paper, texts)
+    proposed = [
+        f"message: {each.message}\nexplanation: {each.explanation}\nquote: {each.quote}\n"
+        f"passage: {passage_of(text, each.quote)}\n"
+        for each in propose(memory, AUDIT, paper, text)
+        if fault(each, paper, text) is None
+    ]
+    shown = "\n".join(proposed) or "nothing proposed\n"
+    return f"## {paper.id} silent\n{paper.title} ({paper.year}, {source})\n{shown}"
+
+
+def read_sample_again(
+    memory: Memory, papers: Sequence[Paper], texts: Path, readings: Path, repeats: Path
+) -> int:
+    """Read a sample a second time, with a memory that holds none of the first answers."""
     repeats.mkdir(parents=True, exist_ok=True)
     loaded = load_readings(readings)
     silent = [each for each in loaded if not each.findings]
@@ -122,7 +150,7 @@ def read_sample_again(papers: Sequence[Paper], texts: Path, readings: Path, repe
 
     def read(paper: Paper) -> str:
         text, source = best_text(paper, texts)
-        reading = interpret(paper, text, source)
+        reading = bring_up_to_date(memory, paper, text, source, earlier=None)
         write_reading(repeats, reading)
         return f"{len(reading.findings)} findings"
 
@@ -190,7 +218,7 @@ def _repeat_rates(
     studies = Counter((*_group(each), bool(each.findings)) for each in readings)
 
     found = [
-        (_group(old), any(_same_place(each, other) for other in new.findings))
+        (_group(old), any(same_place(each.quote, other.quote) for other in new.findings))
         for old, new in pairs
         for each in old.findings
     ]
@@ -230,12 +258,6 @@ def _wilson(share: float, count: float) -> tuple[float, float]:
     return max(0.0, (middle - spread) / scale), min(1.0, (middle + spread) / scale)
 
 
-def _same_place(finding: CheckedFinding, other: CheckedFinding) -> bool:
-    quote, second = letters_of(finding.quote), letters_of(other.quote)
-    starts = range(max(1, len(quote) - MIN_QUOTE + 1))
-    return any(quote[start : start + MIN_QUOTE] in second for start in starts)
-
-
 def _findings_of(readings: Sequence[Reading]) -> list[_Shown]:
     return [
         _Shown(record.id, _group(reading), finding, reading.study.id)
@@ -245,7 +267,7 @@ def _findings_of(readings: Sequence[Reading]) -> list[_Shown]:
 
 
 def _group(reading: Reading) -> Group:
-    return reading.source, reading.reader
+    return reading.source, reading.made[INTERPRET.name].model
 
 
 def _finding_key(shown: _Shown) -> tuple[str, Group]:

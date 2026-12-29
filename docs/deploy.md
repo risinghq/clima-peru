@@ -11,12 +11,28 @@ mise run build
 mise run deploy
 ```
 
-The build calls no model and downloads no study. It writes three things:
+`mise run install` pulls the data that `release.json` names, and the build uses
+it. The build calls no model and downloads no study. It writes three things:
 
 - `web/dist`, the code and styles for the browser
 - `web/build`, the Worker, which holds the pages too
-- `web/dist/data`, the data of the API, from `readings/`, `answers/` and
-  `vectors/`
+- `web/dist/data`, the data of the API
+
+## Release new data
+
+New readings, answers or vectors reach the site as a new version of the
+[dataset](https://huggingface.co/datasets/risinghq/clima-peru). Publishing one
+needs the `hf` command, signed in to an account of the organization:
+
+```sh
+uv run clima release --dry-run
+uv run clima release
+```
+
+The command proves every finding first and stops when one does not hold. The
+version is today's date unless you give another. It writes `release.json`.
+Commit that file, and its deploy publishes the data. To go back, restore the
+earlier `release.json`.
 
 ## Credentials
 

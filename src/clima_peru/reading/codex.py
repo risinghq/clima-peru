@@ -1,6 +1,5 @@
 """Asks a model through the Codex CLI, with its shell and the web off."""
 
-import hashlib
 import json
 import subprocess
 import tempfile
@@ -10,32 +9,44 @@ from pathlib import Path
 import msgspec
 
 
-# It reads the studies, and is asked apart to judge what it wrote.
-MODEL = "gpt-6.1-terra"
-TIMEOUT_SECONDS = 420
+# The longest studies take a model some minutes.
+TIMEOUT_SECONDS = 900
+OUT_OF_QUOTA = "usage limit"
+
+# What the CLI would offer or explain to a model that writes code. Each question would carry it all,
+# and it is longer than most abstracts.
+UNUSED_TOOLS = (
+    "shell_tool",
+    "unified_exec",
+    "view_image",
+    "image_generation",
+    "apps",
+    "plugins",
+    "goals",
+    "multi_agent",
+)
+UNUSED_EXPLANATIONS = (
+    "include_permissions_instructions",
+    "include_apps_instructions",
+    "include_environment_context",
+    "skills.include_instructions",
+)
 
 
 class ModelError(RuntimeError):
     """The model gave no usable answer."""
 
 
-class Step[Answer](msgspec.Struct, frozen=True):
-    """One thing a model is asked to do, the same way each time."""
+class QuotaError(ModelError):
+    """The account can ask nothing more for now, so the rest of a run would fail too."""
 
-    model: str
-    effort: str
-    instructions: str
-    answer: type[Answer]
 
-    def ask(self, question: str) -> Answer:
-        return ask(self.model, self.effort, self.instructions, question, self.answer)
+class Reply(msgspec.Struct, frozen=True):
+    """What the model wrote, word for word, and the tokens it took."""
 
-    @property
-    def rules(self) -> str:
-        """Changes when the model, its effort, its instructions or the form of its answer do."""
-        schema = msgspec.json.schema(self.answer)
-        told = json.dumps([self.model, self.effort, self.instructions, schema], sort_keys=True)
-        return hashlib.sha256(told.encode()).hexdigest()[:12]
+    text: str
+    tokens_read: int
+    tokens_written: int
 
 
 class _Item(msgspec.Struct):
@@ -43,23 +54,30 @@ class _Item(msgspec.Struct):
     text: str = ""
 
 
+class _Usage(msgspec.Struct):
+    input_tokens: int = 0
+    output_tokens: int = 0
+
+
 class _Event(msgspec.Struct):
     type: str
     item: _Item | None = None
     error: dict[str, object] | None = None
+    usage: _Usage | None = None
 
 
-def ask[Answer](
-    model: str, effort: str, instructions: str, question: str, answer: type[Answer]
-) -> Answer:
-    """One question, one answer of the given type. The account is `CODEX_HOME`."""
+def ask(model: str, effort: str, instructions: str, question: str, schema: bytes) -> Reply:
+    """One question, one answer in the form of the schema. The account is `CODEX_HOME`."""
     with tempfile.TemporaryDirectory(prefix="clima-ask-") as name:
         folder = Path(name)
-        schema = folder / "schema.json"
-        schema.write_bytes(msgspec.json.encode(msgspec.json.schema(answer)))
+        form = folder / "schema.json"
+        form.write_bytes(schema)
+        # In place of what the CLI tells a model by itself, which is about writing code.
+        told = folder / "instructions.txt"
+        told.write_text(instructions)
         # From a file, since the CLI at times waits for a pipe to close.
         asked = folder / "question.txt"
-        asked.write_text(question)
+        asked.write_text(question, errors="replace")
 
         with asked.open() as stdin:
             done = subprocess.run(
@@ -69,11 +87,16 @@ def ask[Answer](
                     *("--model", model),
                     *("--effort", effort),
                     *("--sandbox", "read-only"),
-                    *("--disable", "shell_tool"),
+                    *(word for tool in UNUSED_TOOLS for word in ("--disable", tool)),
                     *("--web-search", "disabled"),
                     *("--config", 'approval_policy="never"'),
-                    *("--config", f"developer_instructions={json.dumps(instructions)}"),
-                    *("--output-schema", str(schema)),
+                    *(
+                        word
+                        for name in UNUSED_EXPLANATIONS
+                        for word in ("--config", f"{name}=false")
+                    ),
+                    *("--config", f"model_instructions_file={json.dumps(str(told))}"),
+                    *("--output-schema", str(form)),
                     "--ignore-user-config",
                     "--ignore-rules",
                     "--ephemeral",
@@ -89,10 +112,10 @@ def ask[Answer](
                 check=False,
             )
 
-    return _answer_in(done, answer)
+    return _reply_in(done)
 
 
-def _answer_in[Answer](done: subprocess.CompletedProcess[str], answer: type[Answer]) -> Answer:
+def _reply_in(done: subprocess.CompletedProcess[str]) -> Reply:
     events = [
         msgspec.json.decode(line, type=_Event)
         for line in done.stdout.splitlines()
@@ -103,10 +126,14 @@ def _answer_in[Answer](done: subprocess.CompletedProcess[str], answer: type[Answ
     ]
     # A run that broke may leave a first message that is not the answer.
     if done.returncode or not messages:
-        failures = [str(each.error) for each in events if each.error]
-        raise ModelError((" ".join(failures) or done.stderr or done.stdout)[:300])
+        failures = " ".join(str(each.error) for each in events if each.error)
+        problem = failures or done.stderr or done.stdout
+        kind = QuotaError if OUT_OF_QUOTA in problem.lower() else ModelError
+        raise kind(problem[:300])
 
-    try:
-        return msgspec.json.decode(messages[-1], type=answer)
-    except msgspec.DecodeError as error:
-        raise ModelError(str(error)) from error
+    used = [each.usage for each in events if each.usage]
+    return Reply(
+        messages[-1],
+        sum(each.input_tokens for each in used),
+        sum(each.output_tokens for each in used),
+    )

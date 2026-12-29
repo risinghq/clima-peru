@@ -16,7 +16,7 @@ from clima_peru.labels import (
     without_accents,
 )
 from clima_peru.lareferencia import Record
-from clima_peru.openalex import Authorship, Work
+from clima_peru.openalex import Authorship, Location, Work
 from clima_peru.paper import Author, Paper, Study
 
 
@@ -106,8 +106,12 @@ def _with_deposits(papers: Sequence[Paper], deposits: Iterable[Paper]) -> list[P
             chosen[deposit.id] = deposit
             held |= dict.fromkeys(_identities(deposit), deposit.id)
         else:
-            copies = list(dict.fromkeys([*chosen[same].copies, *deposit.copies]))
-            chosen[same] = msgspec.structs.replace(chosen[same], copies=copies)
+            known = chosen[same]
+            chosen[same] = msgspec.structs.replace(
+                known,
+                copies=list(dict.fromkeys([*known.copies, *deposit.copies])),
+                licences=sorted({*known.licences, *deposit.licences}),
+            )
 
     return list(chosen.values())
 
@@ -172,8 +176,20 @@ def _read_work(work: Work) -> Paper | None:
         doi=work.doi and work.doi.removeprefix("https://doi.org/"),
         url=work.doi or (location and location.landing_page_url) or work.id,
         open_url=work.open_access.oa_url,
-        copies=[],
+        copies=_open_addresses(work.locations),
+        licences=sorted({each.license for each in work.locations if each.license}),
     )
+
+
+def _open_addresses(locations: Sequence[Location]) -> list[str]:
+    found = [
+        url
+        for each in locations
+        if each.is_oa
+        for url in (each.pdf_url, each.landing_page_url)
+        if url
+    ]
+    return list(dict.fromkeys(found))
 
 
 def _read_author(authorship: Authorship) -> Author:
@@ -231,6 +247,7 @@ def _read_record(record: Record) -> Paper | None:
         url=f"https://doi.org/{doi}" if doi else record.pages[0],
         open_url=record.pages[0],
         copies=[*record.pages, *record.files],
+        licences=[each.lower().replace("_", "-") for each in record.licences],
     )
 
 

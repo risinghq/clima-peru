@@ -9,6 +9,7 @@ from clima_peru.answering import proof as answer_proof
 from clima_peru.answering.answer import Statement
 from clima_peru.finding_record import records_of
 from clima_peru.reading import proof
+from clima_peru.reading.excerpts import passage_of
 from clima_peru.reading.finding import Figure
 
 from .conftest import GLACIER, GLACIER_ID, glacier_paper
@@ -50,6 +51,17 @@ def test_a_decimal_may_be_said_as_a_whole_number() -> None:
     quote = "entre 2000 y 2020. La lluvia subió 1.6 mm."
 
     assert fault_of(quote=quote, figure=None, message="La lluvia subió 2 milímetros.") is None
+
+
+def test_the_passage_of_a_quote_is_not_that_of_another_that_opens_alike() -> None:
+    opening = "La temperatura media anual de la cuenca"
+    gap = "Otra cosa. " * 300
+    text = f"{opening} es de 8 °C.{gap}{opening} subirá 2,4 °C hacia\n2050.{gap}"
+
+    passage = passage_of(text, f"{opening} subirá 2,4 °C hacia 2050.")
+
+    assert "2050" in passage
+    assert "8 °C" not in passage
 
 
 @pytest.mark.parametrize(

@@ -6,8 +6,6 @@ from collections.abc import Iterator
 from functools import lru_cache
 from unicodedata import combining, normalize
 
-import msgspec
-
 from clima_peru.finding_record import LINE_HYPHEN
 from clima_peru.numbers import numbers_in, rounded_in
 from clima_peru.paper import Study
@@ -32,19 +30,6 @@ def faults_of(reading: Reading, text: str) -> Iterator[tuple[str, str]]:
     for passage in _passages(reading):
         if reason := passage_fault(passage, text):
             yield passage.text, reason
-
-
-def proven(reading: Reading, text: str) -> Reading:
-    """The reading with only what the text proves."""
-    method = reading.method
-    return msgspec.structs.replace(
-        reading,
-        findings=[each for each in reading.findings if fault(each, reading.study, text) is None],
-        method=method if method and passage_fault(method, text) is None else None,
-        recommendations=[
-            each for each in reading.recommendations if passage_fault(each, text) is None
-        ],
-    )
 
 
 def _passages(reading: Reading) -> list[Passage]:
@@ -83,6 +68,13 @@ def passage_fault(passage: Passage, text: str) -> str | None:
     if invented:
         return f"the paper lacks {', '.join(sorted(invented))}"
     return None
+
+
+def same_place(quote: str, other: str) -> bool:
+    """Whether two quotes share enough of a sentence to be the same one."""
+    first, second = letters_of(quote), letters_of(other)
+    starts = range(max(1, len(first) - MIN_QUOTE + 1))
+    return any(first[start : start + MIN_QUOTE] in second for start in starts)
 
 
 def _quote_fault(quote: str, text: str) -> str | None:

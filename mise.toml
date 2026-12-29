@@ -10,8 +10,16 @@ UV_PYTHON_PREFERENCE = "system"
 _.file = ".env"
 
 [tasks.install]
-description = "Install the Python and web dependencies from the lockfiles"
-run = ["uv sync --locked", "bun install --cwd web --frozen-lockfile"]
+description = "Install the dependencies from the lockfiles and pull the data"
+run = [
+  "uv sync --locked",
+  "bun install --cwd web --frozen-lockfile",
+  "uv run clima pull",
+]
+
+[tasks.prove]
+description = "Prove the published findings on the texts that may be shared"
+run = ["uv run clima pull --evidence", "uv run clima prove"]
 
 [tasks.build]
 description = "Build everything the Worker serves in web/dist"

@@ -74,12 +74,15 @@ Referencia.
 
 ## Full texts
 
-`clima texts` tries the open copies that OpenAlex lists, Europe PMC and the
+`clima texts` tries the open copies that the catalogues list, Europe PMC and the
 copies in Peruvian repositories. When a copy is a page of a DSpace repository,
 which most Peruvian universities run, `dspace.py` asks the repository for its
 files. A text is kept only when it holds most of the words of the title near its
-start, so a cookie page or another paper is not taken for the study. The texts
-stay in `data/texts` and are not published.
+start, so a cookie page or another paper is not taken for the study.
+
+A release holds a text only when every licence that the catalogues state for the
+study is CC BY, CC BY-SA, CC0 or public domain. Of the others it holds the
+address and a fingerprint of the text.
 
 Some publishers and repositories turn programs away with an error or a bot
 check. Their studies are read from the abstract until a person opens the site in

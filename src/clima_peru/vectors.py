@@ -1,4 +1,4 @@
-"""The meaning of every finding as a vector, kept in git like the findings themselves.
+"""The meaning of every finding as a vector, kept and released with the findings.
 
 A build and a deploy then call no model. Only `clima embed` and `clima answer` do.
 """

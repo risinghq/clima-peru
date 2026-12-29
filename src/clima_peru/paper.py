@@ -3,6 +3,10 @@
 import msgspec
 
 
+# The ones that ask at most for the author's name and for the same licence.
+FREE_LICENCES = frozenset({"cc-by", "cc-by-sa", "cc0", "public-domain"})
+
+
 class Author(msgspec.Struct, frozen=True):
     name: str
     institutions: list[str]
@@ -28,8 +32,15 @@ class Paper(Study, frozen=True):
     """A study with what only its reader needs."""
 
     abstract: str
-    # Addresses in Peru's repositories that may hold the full text.
+    # Open addresses that may hold the full text.
     copies: list[str]
+    # Every licence a catalogue gives for a copy, as OpenAlex writes them: cc-by, cc-by-nc-nd.
+    licences: list[str]
+
+    @property
+    def is_free(self) -> bool:
+        """Whether anyone may publish its text again. A copy under a closer licence rules it out."""
+        return bool(self.licences) and FREE_LICENCES.issuperset(self.licences)
 
 
 def study_of(paper: Paper) -> Study:

@@ -123,14 +123,19 @@ def test_leaves_out_deposits_that_are_not_studies_of_perus_climate(records: list
     assert select_papers([], records) == []
 
 
-def test_a_deposit_of_a_known_study_only_adds_its_copies() -> None:
-    known = record(THESIS, "Se midió en el Perú.", publication_year=2018)
+def test_a_deposit_of_a_known_study_only_adds_its_copies_and_their_licences() -> None:
+    journal = {"is_oa": True, "license": "cc-by", "pdf_url": "https://revista.pe/1.pdf"}
+    known = record(THESIS, "Se midió en el Perú.", publication_year=2018, locations=[journal])
+    assert only(known).is_free
 
-    (paper,) = select_papers([known], [deposit()])
+    closer = deposit(enr_license_l1_str_mv=["CC_BY_NC_ND"])
+    (paper,) = select_papers([known], [closer])
 
     assert paper.id.startswith("W")
     assert paper.year == 2018
+    assert paper.copies[0] == "https://revista.pe/1.pdf"
     assert "https://repositorio.edu.pe/tesis.pdf" in paper.copies
+    assert not paper.is_free
 
 
 def test_a_published_study_keeps_its_id_when_another_catalogue_lists_it() -> None:

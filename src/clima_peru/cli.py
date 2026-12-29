@@ -5,12 +5,15 @@ import gzip
 import sys
 
 from collections.abc import Sequence
+from datetime import UTC, datetime
 from pathlib import Path
 
 import msgspec
 
+from clima_peru import places
 from clima_peru.answering.write import load_answers, write_answers
 from clima_peru.corpus import keep_published_ids, select_papers
+from clima_peru.corrections import corrected, load_corrections
 from clima_peru.files import write_whole
 from clima_peru.finding_record import FindingRecord
 from clima_peru.lareferencia import Record, fetch_records
@@ -26,141 +29,162 @@ from clima_peru.reading.evaluation import (
     write_sheet,
 )
 from clima_peru.reading.files import load_readings
-from clima_peru.reading.library import (
-    check_readings,
-    describe_readings,
-    explain_readings,
-    judge_readings,
-    label_readings,
-    read_papers,
-)
+from clima_peru.reading.finding import Reading
+from clima_peru.reading.library import read_studies
+from clima_peru.reading.memory import Memory
+from clima_peru.release import ReleaseError, load_papers, pack, publish, pull
 from clima_peru.senamhi import read_list
 from clima_peru.site_data import write_site_data
 from clima_peru.vectors import embed_findings, embed_questions, nearest, similarities, vectors_of
 
 
-DATA = Path("data")
-CANDIDATES = DATA / "candidates.json.gz"
-REPOSITORIES = DATA / "repositories.json.gz"
-# A person saves this one from a browser.
-SENAMHI = DATA / "senamhi.json"
-TEXTS = DATA / "texts"
-
-# What the project publishes. Git keeps all three, and `build` needs nothing else.
-READINGS = Path("readings")
-ANSWERS = Path("answers")
-VECTORS = Path("vectors/findings.txt")
-
-# A sample judged apart and a second reading of another. Git keeps both.
-EVALUATION = Path("evaluation")
-
-# Beside the built site, so a deploy uploads both as one version.
-SITE_DATA = Path("web/dist/data")
+def bring(evidence: bool, replace: bool) -> None:
+    try:
+        pull(evidence=evidence, replace=replace)
+    except ReleaseError as error:
+        sys.exit(str(error))
 
 
 def fetch() -> None:
-    DATA.mkdir(exist_ok=True)
+    places.DATA.mkdir(exist_ok=True)
 
     works = fetch_candidates()
-    write_whole(CANDIDATES, gzip.compress(msgspec.json.encode(works)))
-    print(f"{len(works):,} candidates in {CANDIDATES}")
+    write_whole(places.CANDIDATES, gzip.compress(msgspec.json.encode(works)))
+    print(f"{len(works):,} candidates in {places.CANDIDATES}")
 
     records = fetch_records()
-    write_whole(REPOSITORIES, gzip.compress(msgspec.json.encode(records)))
-    print(f"{len(records):,} candidates in {REPOSITORIES}")
+    write_whole(places.REPOSITORIES, gzip.compress(msgspec.json.encode(records)))
+    print(f"{len(records):,} candidates in {places.REPOSITORIES}")
 
 
 # A command returns how many of its items failed.
 def texts(again: bool) -> int:
-    return download_texts(_papers(), TEXTS, again=again)
+    return download_texts(_papers(), places.TEXTS, again=again)
 
 
 def pdfs(folder: Path) -> int:
-    return import_pdfs(_papers(), folder, TEXTS)
+    return import_pdfs(_papers(), folder, places.TEXTS)
 
 
-def read(again: Sequence[str]) -> int:
-    return read_papers(_papers(), TEXTS, READINGS, again)
-
-
-def judge(before: str) -> int:
-    return judge_readings(_papers(), TEXTS, READINGS, before)
-
-
-def explain() -> int:
-    return explain_readings(_papers(), TEXTS, READINGS)
-
-
-def check() -> int:
-    return check_readings(_papers(), TEXTS, READINGS)
-
-
-def describe() -> int:
-    return describe_readings(_papers(), TEXTS, READINGS)
-
-
-def label() -> int:
-    return label_readings(READINGS)
-
-
-def prove(record: bool) -> int:
-    return prove_readings(_papers(), TEXTS, READINGS, record=record)
-
-
-def sample(sheet: Path) -> None:
-    write_sheet(_papers(), TEXTS, READINGS, sheet)
-
-
-def repeat() -> int:
-    return read_sample_again(_papers(), TEXTS, READINGS, EVALUATION / "repeat")
-
-
-def report() -> None:
-    for name, rate in evaluate(READINGS, EVALUATION):
-        print(f"{name}: {rate}")
-    changed = changed_since_judged(READINGS, EVALUATION)
-    print(f"{changed} judged findings changed since. Draw a new sample when many have")
+def read(only: Sequence[str], limit: int | None, dry_run: bool) -> int:
+    memory = Memory(places.ASKED)
+    return read_studies(
+        _papers(), places.TEXTS, places.READINGS, memory, only, limit, dry_run=dry_run
+    )
 
 
 def embed(profile: str | None) -> None:
-    findings = Collection(load_readings(READINGS), []).findings
-    fresh = embed_findings(findings, VECTORS, profile)
-    print(f"{fresh:,} new vectors, {len(findings):,} findings in {VECTORS}")
+    findings = Collection(_published_readings(), []).findings
+    fresh = embed_findings(findings, places.VECTORS, profile)
+    print(f"{fresh:,} new vectors, {len(findings):,} findings in {places.VECTORS}")
+
+
+def update(profile: str | None) -> int:
+    """Take in the studies that came out since the last time."""
+    fetch()
+    # Many addresses give no text. Their studies are read from the abstract.
+    texts(again=False)
+    failed = read(only=(), limit=None, dry_run=False)
+    embed(profile)
+    return failed
 
 
 def answer(profile: str | None) -> int:
-    collection = Collection(load_readings(READINGS), [])
-    vectors = vectors_of(collection.findings, VECTORS)
+    collection = Collection(_published_readings(), [])
+    vectors = vectors_of(collection.findings, places.VECTORS)
 
     def search(phrase: str, limit: int) -> Sequence[FindingRecord]:
         near = similarities(embed_questions([phrase], profile), vectors)[0]
         return [collection.findings[row] for row in nearest(near, limit)]
 
-    return write_answers(list(collection.readings.values()), search, ANSWERS)
+    readings = list(collection.readings.values())
+    return write_answers(Memory(places.ASKED), readings, search, places.ANSWERS)
+
+
+def prove() -> int:
+    return prove_readings(_papers(), places.TEXTS, _published_readings())
+
+
+def sample(sheet: Path) -> None:
+    write_sheet(Memory(places.ASKED), _papers(), places.TEXTS, places.READINGS, sheet)
+
+
+def repeat() -> int:
+    memory = Memory(places.ASKED_AGAIN)
+    repeats = places.EVALUATION / "repeat"
+    return read_sample_again(memory, _papers(), places.TEXTS, places.READINGS, repeats)
+
+
+def report() -> None:
+    for name, rate in evaluate(places.READINGS, places.EVALUATION):
+        print(f"{name}: {rate}")
+    changed = changed_since_judged(places.READINGS, places.EVALUATION)
+    print(f"{changed} judged findings changed since. Draw a new sample when many have")
 
 
 def build() -> None:
-    collection = Collection(load_readings(READINGS), load_answers(ANSWERS))
-    vectors = vectors_of(collection.findings, VECTORS)
+    collection = _collection()
+    vectors = vectors_of(collection.findings, places.VECTORS)
 
-    write_site_data(SITE_DATA, collection, vectors)
+    write_site_data(places.SITE_DATA, collection, vectors)
     print(
         f"{len(collection.readings):,} studies, {len(collection.findings):,} findings"
-        f" and {len(collection.answers)} answers in {SITE_DATA}"
+        f" and {len(collection.answers)} answers in {places.SITE_DATA}"
     )
 
 
+def release(version: str, dry_run: bool) -> int:
+    """Publish the data as it stands here, unless something in it does not hold."""
+    if failed := prove():
+        return failed
+
+    collection = _collection()
+    # A finding without a vector would stop the next build.
+    vectors_of(collection.findings, places.VECTORS)
+    pin = pack(_papers(), collection, version)
+    if dry_run:
+        print(f"{version} is packed in {places.RELEASE}")
+    else:
+        publish(pin)
+        print(f"{version} is published. Commit {places.PIN}, and the next deploy uses it")
+    return 0
+
+
+def _collection() -> Collection:
+    return Collection(_published_readings(), load_answers(places.ANSWERS))
+
+
+def _published_readings() -> list[Reading]:
+    return corrected(load_readings(places.READINGS), load_corrections(places.CORRECTIONS))
+
+
 def _papers() -> list[Paper]:
-    works = msgspec.json.decode(gzip.decompress(CANDIDATES.read_bytes()), type=list[Work])
-    records = msgspec.json.decode(gzip.decompress(REPOSITORIES.read_bytes()), type=list[Record])
-    senamhi = read_list(SENAMHI.read_bytes()) if SENAMHI.exists() else []
+    """The studies the catalogues list, or those of the release when no catalogue is here."""
+    if not places.CANDIDATES.exists():
+        return load_papers(places.PAPERS)
+
+    works = msgspec.json.decode(gzip.decompress(places.CANDIDATES.read_bytes()), type=list[Work])
+    records = msgspec.json.decode(
+        gzip.decompress(places.REPOSITORIES.read_bytes()), type=list[Record]
+    )
+    senamhi = read_list(places.SENAMHI.read_bytes()) if places.SENAMHI.exists() else []
     papers = select_papers(works, records, senamhi)
-    return keep_published_ids(papers, [each.study for each in load_readings(READINGS)])
+    return keep_published_ids(papers, [each.study for each in load_readings(places.READINGS)])
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="clima", description=__doc__)
     commands = parser.add_subparsers(required=True)
+
+    pulling = commands.add_parser("pull", help="download the data that goes with this code")
+    pulling.add_argument(
+        "--evidence", action="store_true", help="also the texts and what each model answered"
+    )
+    pulling.add_argument("--replace", action="store_true", help="write over the data here")
+    pulling.set_defaults(run=bring)
+
+    updating = commands.add_parser("update", help="fetch, texts, read and embed, in that order")
+    updating.set_defaults(run=update)
     commands.add_parser("fetch", help="list the papers there are").set_defaults(run=fetch)
     downloading = commands.add_parser("texts", help="download the open full texts")
     downloading.add_argument(
@@ -170,27 +194,19 @@ def main() -> None:
     importing = commands.add_parser("pdfs", help="take the text of PDFs saved by hand")
     importing.add_argument("folder", type=Path, help="holds one <study id>.pdf per study")
     importing.set_defaults(run=pdfs)
-    reading = commands.add_parser("read", help="write findings with a model")
-    reading.add_argument(
-        "--again", nargs="+", default=[], metavar="ID", help="read only these, read or not"
-    )
+    reading = commands.add_parser("read", help="run what each study lacks, with models")
+    reading.add_argument("only", nargs="*", metavar="ID", help="only these studies")
+    reading.add_argument("--limit", type=int, metavar="N", help="stop after this many")
+    reading.add_argument("--dry-run", action="store_true", help="only say what would run")
     reading.set_defaults(run=read)
-    judging = commands.add_parser("judge", help="judge old findings again with a model")
-    judging.add_argument("--before", required=True, metavar="DAY", help="such as 2026-12-26")
-    judging.set_defaults(run=judge)
-    explaining = commands.add_parser("explain", help="rewrite explanations that add nothing")
-    explaining.set_defaults(run=explain)
-    checking = commands.add_parser("check", help="correct explanations the study does not support")
-    checking.set_defaults(run=check)
-    describing = commands.add_parser("describe", help="add how each study was made with a model")
-    describing.set_defaults(run=describe)
-    labelling = commands.add_parser("label", help="mark findings on adaptation and mitigation")
-    labelling.set_defaults(run=label)
+    embedding = commands.add_parser("embed", help="add the vectors of new findings")
+    embedding.set_defaults(run=embed)
+    answering = commands.add_parser("answer", help="answer the questions with a model")
+    answering.set_defaults(run=answer)
+    for each in (updating, embedding, answering):
+        each.add_argument("--profile", help="the account of the Cloudflare CLI to use")
 
     proving = commands.add_parser("prove", help="prove every finding again, without a model")
-    proving.add_argument(
-        "--record", action="store_true", help="note in each reading the text that proves it"
-    )
     proving.set_defaults(run=prove)
     sampling = commands.add_parser("sample", help="write a sample of the readings to judge")
     sampling.add_argument("sheet", type=Path, help="the file to write")
@@ -200,13 +216,12 @@ def main() -> None:
     evaluating = commands.add_parser("evaluate", help="say how often the readings are right")
     evaluating.set_defaults(run=report)
 
-    embedding = commands.add_parser("embed", help="add the vectors of new findings")
-    embedding.set_defaults(run=embed)
-    answering = commands.add_parser("answer", help="answer the questions with a model")
-    answering.set_defaults(run=answer)
-    for each in (embedding, answering):
-        each.add_argument("--profile", help="the account of the Cloudflare CLI to use")
     commands.add_parser("build", help="write the data the site serves").set_defaults(run=build)
+    releasing = commands.add_parser("release", help="publish the data and pin it to this code")
+    today = datetime.now(UTC).strftime("%Y.%m.%d")
+    releasing.add_argument("version", nargs="?", default=today, help="by default, today's date")
+    releasing.add_argument("--dry-run", action="store_true", help="only pack the files")
+    releasing.set_defaults(run=release)
 
     arguments = vars(parser.parse_args())
     if failed := arguments.pop("run")(**arguments):

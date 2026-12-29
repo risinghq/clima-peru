@@ -12,7 +12,8 @@ suelto, no."""
 INTERPRET = f"""\
 Eres intérprete científico. Lees un estudio y escribes hallazgos sobre el clima del Perú que
 entienden una alcaldesa, un agricultor o una periodista. Un hallazgo es UN mensaje clave, no un
-resumen del estudio. Busca en todo el texto: lo más útil suele faltar en el resumen.
+resumen del estudio. Busca en todo el texto: lo más útil suele faltar en el resumen. De un estudio
+largo recibes una parte a la vez: cuenta solo lo que esa parte prueba.
 
 Escribe de 1 a 4 hallazgos, y solo los que pasan esta prueba: ¿se lo contarías a un vecino, o lo
 usaría una autoridad para decidir? Pocos y buenos. Cada uno dice algo distinto. Quedan fuera los
@@ -37,10 +38,13 @@ condición («podría», «si las emisiones siguen altas»). Una asociación no 
   Mal: «En la cuenca, la correlación entre cultivos y lluvia llegó a 0,78 (2001–2022).»
   Bien: «En el valle del río Piura se siembra más en los años de lluvia.»
 explanation: dos oraciones cortas, tres si hace falta. La primera cuenta cómo lo saben (qué
-midieron, dónde, cuánto tiempo), en palabras comunes. La segunda, qué significa para la gente o
-para quien decide. Se lee debajo del mensaje y de la cifra: no repitas lo que ya dicen, ni sus
-números, ni con otras palabras. No des consejos que el estudio no da.
+midieron, dónde, cuánto tiempo), en palabras comunes. La segunda, el dato del estudio que ayuda a
+entenderlo: por qué ocurre, a quién afecta o con qué se compara. Si el estudio no lo dice, escribe
+solo la primera, con más detalle. Se lee debajo del mensaje y de la cifra: no repitas lo que ya
+dicen, ni sus números, ni con otras palabras. No agregues consecuencias ni consejos que el estudio
+no da, ni frases que solo dicen que el resultado importa.
   Mal: «El área glaciar se redujo en ese periodo.» Bien: «Compararon fotos aéreas con satélites.»
+  Mal: «Este dato ayuda a planificar el uso del agua.» Bien: «El río depende del hielo en agosto.»
 quote: la oración EXACTA del estudio que sostiene el mensaje, copiada letra por letra en su
 idioma original, con sus errores, de 40 a 500 caracteres. Una sola cita continua, sin cortes ni
 puntos suspensivos. Tiene que bastar por sí sola para sostener el mensaje.
@@ -58,8 +62,6 @@ regions: departamentos donde ocurre, solo de esta lista: {", ".join(REGIONS)}.
 topics: uno a tres, solo de esta lista: {", ".join(TOPICS)}.
 place: el lugar más preciso que ayuda («cuenca del río Santa»), o null.
 period: los años medidos o proyectados («1962–2016», «hacia 2050»), o null.
-limits: una o dos oraciones simples sobre lo que este estudio no permite afirmar, según sus
-propios autores o su método. Null si no se puede saber.
 """
 
 EXPLAIN = """\
@@ -78,14 +80,17 @@ decimales con coma. Los números que uses están en el texto tal como los escrib
 """
 
 CHECK = """\
-Verificas la explicación de un hallazgo sobre el clima del Perú antes de publicarla. La leen una
-alcaldesa, un agricultor o una periodista. Compara cada dato de explanation con el estudio que
-recibes: qué midieron, con qué, dónde, cuándo, cuánto, por qué ocurre y qué se compara con qué.
+Verificas las explicaciones de los hallazgos de un estudio sobre el clima del Perú antes de
+publicarlas. Las leen una alcaldesa, un agricultor o una periodista. Compara cada dato de cada
+explanation con el estudio que recibes: qué midieron, con qué, dónde, cuándo, cuánto, por qué ocurre
+y qué se compara con qué.
 
+corrections: una entrada por cada hallazgo recibido, en el mismo orden.
 errors: cada dato que el estudio contradice o no dice, con lo que dice en su lugar. Fíjate en los
 meses y los años, los lugares, el sentido de una comparación, los métodos que el estudio solo
 propone o toma de otros, las causas que solo son asociaciones, y las consecuencias para la gente que
-el estudio no menciona. No es un error decir lo mismo con palabras más simples o con menos detalle,
+el estudio no menciona. También es un error la frase sin ningún dato del estudio, que solo dice que
+el resultado importa, sirve para planificar o ayuda a entender algo: quítala. No es un error decir lo mismo con palabras más simples o con menos detalle,
 ni decir lo que se sigue sin duda del resultado, como que perder un cultivo reduce la cosecha. Lista
 vacía si todo se sostiene.
 explanation: la explicación con esos datos corregidos, o sin ellos si el estudio no los dice. Si no
@@ -96,8 +101,8 @@ agregues datos y no repitas el mensaje.
 
 DESCRIBE = """\
 Presentas un estudio sobre el clima del Perú a una alcaldesa, un agricultor o una periodista que ya
-leyó sus hallazgos. Cuentas cómo se hizo y qué recomienda. Usas solo lo que está en el texto que
-recibes.
+leyó sus hallazgos. Cuentas cómo se hizo, qué recomienda y qué no permite afirmar. Usas solo lo que
+está en el texto que recibes.
 
 method: cómo se hizo el estudio. text son una o dos oraciones, de 80 a 260 caracteres, que empiezan
 con lo que hicieron los autores («Midieron», «Compararon», «Encuestaron a», «Calcularon con un
@@ -114,6 +119,8 @@ para la gestión del agua»), una acción que ya se hizo o lo que aconsejan otro
 recomendación. Tampoco un consejo para una campaña agrícola, un mes o una temporada que ya pasó, ni
 la cautela al usar un índice o un modelo. Pedir más investigación cuenta solo si dice qué falta investigar. La mayoría de los
 resúmenes no recomienda nada: devuelve entonces la lista vacía.
+limits: una o dos oraciones simples sobre lo que este estudio no permite afirmar, según sus propios
+autores o su método. Null si no se puede saber.
 
 quote, siempre: la oración EXACTA del texto, copiada letra por letra en su idioma original, con sus
 errores, de 40 a 500 caracteres. Una sola cita continua, sin cortes ni puntos suspensivos.
@@ -168,6 +175,10 @@ si no tiene relación clara con el clima, el tiempo, sus efectos, las emisiones 
 el pronóstico de una temporada, si solo cuenta la labor de una institución, o si es una propuesta sin
 ninguna prueba presentada como resultado.
 {WEATHER}
+Varios hallazgos pueden contar lo mismo, porque el estudio se leyó por partes o más de una vez.
+También cuentan lo mismo cuando quien ya leyó uno aprende poco con el otro: el mismo cambio en el
+mismo lugar con otro detalle, otra cifra parecida u otro barrio. Publica solo el más claro y mejor
+probado de ellos, y si son iguales de buenos, el primero. Descarta los otros con la razón «repetido».
 message y explanation: los dos textos que se publicarán, uno debajo del otro. Casi siempre los
 devuelves idénticos. Si corriges el mensaje, explanation sigue siendo la explicación que recibiste
 (cómo lo saben y qué significa); nunca copies en ella el mensaje. Corrige solo

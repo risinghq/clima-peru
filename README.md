@@ -14,8 +14,9 @@ finding beside the sentence that proves it. The studies come from
   search downloads as CSV, BibTeX or RIS.
 - **Gaps**: how many findings each topic has in each region, and what the
   studies say is still not known.
-- **Open data**: every reading is a JSON file in [`readings`](readings), and a
-  correction is a pull request.
+- **Open data**: every reading, and the texts whose licence allows it, in a
+  [dataset](https://huggingface.co/datasets/risinghq/clima-peru) with versions.
+  A correction is a pull request to [`corrections.json`](corrections.json).
 - **A public API**, with its reference at `/api/docs`.
 
 A program checks that each quote is in its study and that the numbers match. A
@@ -31,17 +32,20 @@ mise run install
 mise run serve
 ```
 
-Open <http://localhost:8787>. This needs no account and no API key. The search
-on your machine goes by words, because the search by meaning needs a Cloudflare
-account.
+Open <http://localhost:8787>. This needs no account and no API key. The second
+command also downloads about 10 MB of data. The search on your machine goes by
+words, because the search by meaning needs a Cloudflare account.
+
+To check the findings yourself, run `mise run prove`. It downloads the texts
+that may be shared and looks for every quote and number in them, without a
+model.
 
 The [manual](docs/readme.md) covers how findings are written, the search,
 development and deployment.
 
 ## Licences
 
-The code is under the [MIT license](LICENSE). The findings and answers in
-`readings` and `answers` are under
+The code is under the [MIT license](LICENSE). The findings and answers are under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The quotes belong to
 the authors of each study. The page in `web/src/paper/page.webp` is from
 [Seehaus et al., 2019](https://doi.org/10.5194/tc-13-2537-2019), under

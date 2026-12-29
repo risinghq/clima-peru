@@ -33,8 +33,8 @@ When the model does not answer, the words decide alone.
 
 ## Vectors
 
-The vectors of the findings are in `vectors/findings.txt`, one line for each
-text. After a finding is added or corrected, bring the file up to date:
+The vectors of the findings are in `data/vectors.txt`, one line for each text.
+After a finding is added or corrected, bring the file up to date:
 
 ```sh
 uv run clima embed

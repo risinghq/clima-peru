@@ -9,10 +9,9 @@ from pathlib import Path
 import msgspec
 
 from clima_peru.paper import Paper
-from clima_peru.reading.excerpts import MAX_CHARACTERS
-from clima_peru.reading.files import best_text, fingerprint, load_readings, write_reading
+from clima_peru.reading.files import best_text, fingerprint
 from clima_peru.reading.finding import Reading
-from clima_peru.reading.interpret import RULES
+from clima_peru.reading.interpret import STEPS
 from clima_peru.reading.proof import faults_of
 
 
@@ -24,14 +23,13 @@ class _Proof(msgspec.Struct, frozen=True):
     """What the text of one study says of its reading."""
 
     text: str
-    characters: int
     # What the text does not prove, and why.
     faults: list[tuple[str, str]]
 
 
-def prove_readings(papers: Sequence[Paper], texts: Path, readings: Path, *, record: bool) -> int:
-    """How many claims their study does not prove. `record` notes the text that proved the rest."""
-    claiming = [each for each in load_readings(readings) if _claims(each)]
+def prove_readings(papers: Sequence[Paper], texts: Path, readings: Sequence[Reading]) -> int:
+    """How many claims their study does not prove."""
+    claiming = [each for each in readings if _claims(each)]
     by_id = {each.id: each for each in papers}
     selected = [each for each in claiming if each.study.id in by_id]
 
@@ -39,11 +37,6 @@ def prove_readings(papers: Sequence[Paper], texts: Path, readings: Path, *, reco
         asked = ([by_id[each.study.id] for each in selected], selected, repeat(texts))
         proofs = pool.map(_prove, *asked, chunksize=BATCH)
         pairs = [(each, proof) for each, proof in zip(selected, proofs, strict=True) if proof]
-
-    if record:
-        for reading, proof in pairs:
-            if not proof.faults and reading.text != proof.text:
-                write_reading(readings, msgspec.structs.replace(reading, text=proof.text))
 
     _report(claiming, pairs)
     return sum(len(proof.faults) for _, proof in pairs)
@@ -54,7 +47,7 @@ def _prove(paper: Paper, reading: Reading, texts: Path) -> _Proof | None:
     text, _ = best_text(paper, texts)
     if not text:
         return None
-    return _Proof(fingerprint(text), len(text), list(faults_of(reading, text)))
+    return _Proof(fingerprint(text), list(faults_of(reading, text)))
 
 
 def _claims(reading: Reading) -> int:
@@ -74,26 +67,14 @@ def _report(claiming: Sequence[Reading], pairs: Sequence[tuple[Reading, _Proof]]
     absent = len(claiming) - len(pairs)
     print(f"{absent:,} studies with claims have no text here")
 
-    changed = [
-        reading.study.id for reading, proof in pairs if reading.text not in {None, proof.text}
-    ]
-    print(f"{len(changed):,} texts changed since they were recorded {' '.join(changed)}".rstrip())
-    unrecorded = sum(reading.text is None for reading, _ in pairs)
-    print(f"{unrecorded:,} readings do not say which text they come from")
+    changed = [reading.study.id for reading, proof in pairs if reading.text != proof.text]
+    print(f"{len(changed):,} texts are not the ones that were read {' '.join(changed)}".rstrip())
 
-    long = sum(proof.characters > MAX_CHARACTERS for _, proof in pairs)
-    print(f"{long:,} studies are too long, so a model read only their opening and their end")
-
-    for step, count in _by_rules(claiming).items():
-        print(f"{step}: {count}")
+    for step in STEPS:
+        ran = Counter(_rules_of(each, step.name) == step.rules for each in claiming)
+        print(f"{step.name}: {ran[True]:,} with today's rules, {ran[False]:,} with others")
 
 
-def _by_rules(readings: Sequence[Reading]) -> dict[str, str]:
-    """For each step, how many readings ran with today's rules."""
-    counts: dict[str, str] = {}
-    for step, now in RULES.items():
-        ran_with = Counter(each.rules.get(step) for each in readings)
-        today, unrecorded = ran_with[now], ran_with[None]
-        other = len(readings) - today - unrecorded
-        counts[step] = f"{today:,} with today's rules, {other:,} with others, {unrecorded:,} unsaid"
-    return counts
+def _rules_of(reading: Reading, step: str) -> str:
+    made = reading.made.get(step)
+    return made.rules if made else ""
