@@ -36,6 +36,19 @@ def test_every_number_with_a_unit_is_written_in_spanish() -> None:
     assert faults == []
 
 
+def test_no_title_name_or_quote_shows_a_broken_letter() -> None:
+    shown = {
+        reading.study.id: [
+            reading.study.title,
+            *(author.name for author in reading.study.authors),
+            *(record.finding.quote for record in records_of(reading)),
+        ]
+        for reading in load_readings(ROOT / "readings")
+    }
+    broken = [study for study, texts in shown.items() if set("\ufffd\x02") & set("".join(texts))]
+    assert broken == []
+
+
 def test_every_question_has_one_theme() -> None:
     themed = [slug for slugs in THEMES.values() for slug in slugs]
 

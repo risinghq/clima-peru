@@ -10,6 +10,10 @@ from clima_peru.reading.finding import CheckedFinding, Reading
 from clima_peru.units import in_plain_form
 
 
+# What a PDF's text holds in place of the hyphen that ends a line.
+LINE_HYPHEN = "\x02"
+
+
 class FindingRecord(msgspec.Struct, frozen=True):
     """A finding ready to serve, addressed by its own id."""
 
@@ -48,5 +52,6 @@ def _in_plain_form(finding: CheckedFinding) -> CheckedFinding:
         finding,
         message=in_plain_form(finding.message),
         explanation=in_plain_form(finding.explanation),
+        quote=finding.quote.replace(LINE_HYPHEN, "-"),
         figure=figure,
     )
