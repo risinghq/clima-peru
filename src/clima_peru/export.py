@@ -78,56 +78,51 @@ BIBTEX_SPECIAL = re.compile(r"([&%$#_{}])")
 SPACES = re.compile(r"\s+")
 
 
-def as_csv(rows: Iterable[tuple[FindingRecord, Reading]]) -> str:
-    """One finding in each line, with its study repeated beside it."""
-    text = io.StringIO()
+def csv_header() -> str:
     # Without this mark a spreadsheet reads the accents wrong.
-    text.write("\ufeff")
-    writer = csv.writer(text)
-    writer.writerow(CSV_COLUMNS)
+    return "\ufeff" + _csv_line(CSV_COLUMNS)
 
-    for record, reading in rows:
-        finding, study = record.finding, reading.study
-        writer.writerow(
-            [
-                record.id,
-                finding.message,
-                finding.explanation,
-                finding.quote,
-                finding.figure.value if finding.figure else "",
-                finding.figure.meaning if finding.figure else "",
-                finding.kind,
-                "; ".join(finding.responses),
-                "; ".join(finding.zones),
-                "; ".join(finding.regions),
-                "; ".join(finding.topics),
-                finding.place,
-                finding.period,
-                reading.source,
-                study.id,
-                study.title,
-                "; ".join(each.name for each in study.authors),
-                study.year,
-                study.source or "",
-                study.kind,
-                study.doi or "",
-                study.url,
-                reading.method.text if reading.method else "",
-                " ".join(each.text for each in reading.recommendations),
-            ]
-        )
+
+def csv_row(record: FindingRecord, reading: Reading) -> str:
+    """A finding in one line, with its study beside it."""
+    finding, study = record.finding, reading.study
+    return _csv_line(
+        [
+            record.id,
+            finding.message,
+            finding.explanation,
+            finding.quote,
+            finding.figure.value if finding.figure else "",
+            finding.figure.meaning if finding.figure else "",
+            finding.kind,
+            "; ".join(finding.responses),
+            "; ".join(finding.zones),
+            "; ".join(finding.regions),
+            "; ".join(finding.topics),
+            finding.place,
+            finding.period,
+            reading.source,
+            study.id,
+            study.title,
+            "; ".join(each.name for each in study.authors),
+            study.year,
+            study.source or "",
+            study.kind,
+            study.doi or "",
+            study.url,
+            reading.method.text if reading.method else "",
+            " ".join(each.text for each in reading.recommendations),
+        ]
+    )
+
+
+def _csv_line(values: Iterable[object]) -> str:
+    text = io.StringIO()
+    csv.writer(text).writerow(values)
     return text.getvalue()
 
 
-def as_bibtex(studies: Iterable[Study]) -> str:
-    return "\n".join(_bibtex_entry(each) for each in studies)
-
-
-def as_ris(studies: Iterable[Study]) -> str:
-    return "\n".join(_ris_entry(each) for each in studies)
-
-
-def _bibtex_entry(study: Study) -> str:
+def bibtex_entry(study: Study) -> str:
     entry_type = BIBTEX_TYPES.get(study.kind, "misc")
     fields = {
         "title": f"{{{_bibtex_text(study.title)}}}",
@@ -143,7 +138,7 @@ def _bibtex_entry(study: Study) -> str:
     return f"@{entry_type}{{{_bibtex_key(study)},\n" + ",\n".join(lines) + "\n}\n"
 
 
-def _ris_entry(study: Study) -> str:
+def ris_entry(study: Study) -> str:
     lines = [
         ("TY", RIS_TYPES.get(study.kind, "GEN")),
         ("TI", _one_line(study.title)),

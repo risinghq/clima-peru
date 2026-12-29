@@ -2,7 +2,6 @@ import "./findings.css";
 import { Button } from "@risinghq/ui/solid/button";
 import { EmptyState, Skeleton } from "@risinghq/ui/solid/elements";
 import { Drawer } from "@risinghq/ui/solid/overlay";
-import { Select } from "@risinghq/ui/solid/select";
 import { createMemo, Errored, For, isPending, Loading, Show } from "solid-js";
 
 import { listFindings } from "../api.ts";
@@ -12,6 +11,7 @@ import { findings, studies } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
+import { NativeSelect } from "../native-select.tsx";
 import { usePageTitle } from "../page-title.ts";
 import { Filters } from "../search/filters.tsx";
 import {
@@ -20,12 +20,12 @@ import {
   EMPTY,
   exportHref,
   findingsHref,
-  useQuery,
   type ExportFormat,
   type Query,
   type Sort,
 } from "../search/query.ts";
 import { SearchBox } from "../search/search-box.tsx";
+import { useQuery } from "../search/use-query.ts";
 import { useView } from "../section/camera.ts";
 import { ZonePicker } from "../section/zone-picker.tsx";
 
@@ -126,13 +126,14 @@ export function FindingsPage() {
                       {filters()}
                     </Drawer>
                   </div>
-                  <Select
-                    class="findings-sort"
-                    aria-label="Orden"
-                    options={sorts()}
-                    value={sort()}
-                    onValueChange={(value) => change({ sort: value as Sort })}
-                  />
+                  <div class="findings-sort">
+                    <NativeSelect
+                      aria-label="Orden"
+                      options={sorts()}
+                      value={sort()}
+                      onChange={(value) => change({ sort: value as Sort })}
+                    />
+                  </div>
                 </div>
 
                 <Show

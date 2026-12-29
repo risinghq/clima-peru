@@ -3,15 +3,21 @@
 Use the pinned tools from `mise.toml`. Run `mise run check` before handing off
 changes. Text on the site is plain Spanish. Code and documentation are English.
 
-Two things live in both halves and must agree: the slugs in
-`src/clima_peru/labels.py` with the names in `web/src/labels.ts`, and the site
-paths in `src/clima_peru/app.py` with the routes in `web/src/app.tsx`. When a
-rule for choosing studies or checking findings changes, change
-`web/src/pages/method.tsx` too, because it explains the rules to visitors.
+Three things live in two places and must agree:
+
+- The slugs in `src/clima_peru/labels.py` with the names in `web/src/labels.ts`.
+- The files that `src/clima_peru/site_data.py` writes with the types in
+  `web/worker/data.ts`.
+- The site paths in `web/worker/pages.ts` with the routes in `web/src/app.tsx`.
+
+When a rule for choosing studies or checking findings changes, change
+`web/src/pages/method.tsx` too, because it explains the rules to visitors. When
+a message or an explanation changes, run `clima embed`, or the build stops.
 
 `readings/` and `answers/` are published data. Never change a `quote`: it is the
 study's own sentence, and the finding's id comes from it. `clima read` and
-`clima answer` spend model quota, so run them only when asked.
+`clima answer` spend model quota, so run them only when asked. `clima embed`
+costs a fraction of a cent.
 
 Do not copy texts from the IGP observatory that inspired this site. They are
 signed work with no licence to reuse. See [docs/readme.md](docs/readme.md) for

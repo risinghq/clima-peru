@@ -1,9 +1,8 @@
 import "./home.css";
 import { useNavigate } from "@solidjs/router";
-import { createMemo, Errored, For, Loading } from "solid-js";
+import { createMemo, Errored, For, lazy, Loading } from "solid-js";
 
-import { readEvidence, readOverview, type Evidence, type Overview } from "../api.ts";
-import { CoverageMap } from "../evidence/coverage-map.tsx";
+import { readEvidence, readOverview, type Overview } from "../api.ts";
 import { studies } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
 import { Sheet } from "../layout/sheet.tsx";
@@ -15,6 +14,11 @@ import { useView } from "../section/camera.ts";
 import { SkyZones } from "../section/sky.tsx";
 import { ZoneName } from "../section/zone-name.tsx";
 import { ZONES } from "../section/zones.ts";
+
+/** Apart from the page, because its outlines and data would arrive before the title. */
+const CoverageMap = lazy(() =>
+  import("../evidence/coverage-map.tsx").then((file) => ({ default: file.CoverageMap })),
+);
 
 function ZoneLinks(props: { overview: Overview | undefined }) {
   return (
@@ -46,7 +50,7 @@ function Welcome(props: { overview: Overview }) {
               Leímos {studies(props.overview.studies)}
             </Loading>
           </Errored>{" "}
-          y contamos en español lo que encontraron. <a href="/metodo">Cómo lo hicimos</a>
+          y resumimos lo que encontraron. <a href="/metodo">Cómo lo hicimos</a>
         </p>
       </section>
       <SkyZones label="El Perú, del mar a la selva">
@@ -60,18 +64,15 @@ function Welcome(props: { overview: Overview }) {
   );
 }
 
-function Sections(props: { overview: Overview; evidence: Evidence }) {
+function Questions(props: { overview: Overview }) {
   return (
-    <>
-      <section class="home-questions">
-        <h2>Lo que la gente pregunta</h2>
-        <ThemeTabs questions={props.overview.questions} />
-        <a class="home-more" href="/preguntas">
-          Ver todas las preguntas
-        </a>
-      </section>
-      <CoverageMap overview={props.overview} evidence={props.evidence} />
-    </>
+    <section class="home-questions">
+      <h2>Lo que la gente pregunta</h2>
+      <ThemeTabs questions={props.overview.questions} />
+      <a class="home-more" href="/preguntas">
+        Ver todas las preguntas
+      </a>
+    </section>
   );
 }
 
@@ -87,7 +88,10 @@ export function HomePage() {
       <Sheet>
         <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
           <Loading fallback={<div class="home-questions" aria-busy="true" />}>
-            <Sections overview={overview()} evidence={evidence()} />
+            <Questions overview={overview()} />
+          </Loading>
+          <Loading fallback={<div class="home-map-wait" aria-busy="true" />}>
+            <CoverageMap overview={overview()} evidence={evidence()} />
           </Loading>
         </Errored>
       </Sheet>

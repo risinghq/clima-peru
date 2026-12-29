@@ -28,13 +28,12 @@ the site:
 ```sh
 mise install
 mise run install
-mise run corpus
-bun run --cwd web build
 mise run serve
 ```
 
-Open <http://localhost:8000>. This needs no account and no API key. The first
-build takes a few minutes, because it downloads a small language model.
+Open <http://localhost:8787>. This needs no account and no API key. The search
+on your machine goes by words, because the search by meaning needs a Cloudflare
+account.
 
 The [manual](docs/readme.md) covers how findings are written, the search,
 development and deployment.

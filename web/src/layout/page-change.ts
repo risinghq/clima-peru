@@ -2,13 +2,13 @@ import "./page-change.css";
 import { useBeforeLeave, useLocation, usePreloadRoute } from "@solidjs/router";
 import { createEffect } from "solid-js";
 
-import { settled } from "../api.ts";
+import { settled } from "../unfinished.ts";
 import { glide } from "./glide.ts";
 
 /** As long as the old words take to fade: --fade-out in brand.css. */
 const FADE_OUT = 120;
 
-/** How long the old page may wait for the data of the new one. */
+/** How long the old page may wait for the code and the data of the new one. */
 const PATIENCE = 300;
 
 const wait = (time: number) => new Promise<void>((resolve) => setTimeout(resolve, time));

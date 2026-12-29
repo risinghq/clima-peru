@@ -1,7 +1,0 @@
-[Unit]
-Description=clima-peru: bring this host to master
-
-[Service]
-Type=oneshot
-ExecStart=%h/deploy/clima-peru/deploy/deploy.sh
-TimeoutStartSec=30min

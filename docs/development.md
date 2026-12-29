@@ -10,28 +10,24 @@ mise run check
 
 ## Work on the site
 
-The API needs the corpus file and the built site to start, so build both once:
-
-```sh
-mise run corpus
-bun run --cwd web build
-```
-
-Then run the API and the Vite server in two terminals:
+Run the Worker and the Vite server in two terminals:
 
 ```sh
 mise run serve
-bun run --cwd web dev
+mise run dev
 ```
 
-Vite sends `/api` to `http://localhost:8000`.
+`mise run serve` builds everything and serves it on port 8787. Vite serves the
+site on port 5173, reloads what changes and sends `/api` to the Worker.
 
-The API reads two variables:
+The local Worker has no model, so its search goes by words. With a Cloudflare
+account, run `node_modules/.bin/wrangler dev` in `web` to search by meaning too.
 
-| Variable       | Meaning                                | Default              |
-| -------------- | -------------------------------------- | -------------------- |
-| `CLIMA_CORPUS` | The corpus file                        | `data/corpus.sqlite` |
-| `CLIMA_SITE`   | The folder of the built site, to serve | none                 |
+## Keep the first load small
+
+`mise run check` measures what each page loads before it shows, and fails above
+the limit in [`check-size.ts`](../web/scripts/check-size.ts). Each page is its
+own file, so import a heavy component from the page that uses it.
 
 ## Change a label
 

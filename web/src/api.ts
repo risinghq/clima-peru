@@ -1,4 +1,6 @@
-// The API's answers, as src/clima_peru/app.py shapes them.
+// The API's answers, as src/clima_peru/published.py shapes them.
+
+import { track } from "./unfinished.ts";
 
 export type Author = { name: string; institutions: string[] };
 
@@ -154,7 +156,6 @@ async function fetchAnswer<Answer>(path: string): Promise<Answer> {
 
 /** Every answer of this visit. The data only changes when the site is deployed. */
 const answers = new Map<string, Promise<unknown>>();
-const unfinished = new Set<Promise<unknown>>();
 
 /** Reads a path once, so a page can be asked for before it is opened. */
 function read<Answer>(
@@ -164,15 +165,11 @@ function read<Answer>(
   const known = answers.get(path);
   if (known) return known as Promise<Answer>;
 
-  const answer = load(path);
+  const answer = track(load(path));
   answers.set(path, answer);
-  unfinished.add(answer);
-  answer.catch(() => answers.delete(path)).finally(() => unfinished.delete(answer));
+  answer.catch(() => answers.delete(path));
   return answer;
 }
-
-/** Waits for what is being read now, whether it arrives or fails. */
-export const settled = () => Promise.allSettled(unfinished);
 
 // The studies' own words stay as they are.
 const VERBATIM = new Set(["quote", "title"]);

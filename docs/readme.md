@@ -8,4 +8,4 @@
 5. [Design](design.md): the one drawing, the two heights and what each motion is
    for.
 6. [Development](development.md): run, check and change the project.
-7. [Deploy](deploy.md): put the site on a host.
+7. [Deploy](deploy.md): publish the site on Cloudflare.

@@ -35,9 +35,9 @@ function Notes() {
           página del estudio lo dice.
         </p>
         <p>
-          También faltan estudios, porque solo buscamos en dos catálogos abiertos. Por eso, una
-          región con más hallazgos es una región más investigada, no una donde el clima cambie más.
-          Antes de citar un hallazgo, lee el estudio original.
+          También faltan estudios, porque solo buscamos en catálogos abiertos. Por eso, una región
+          con más hallazgos es una región más investigada, no una donde el clima cambie más. Antes
+          de citar un hallazgo, lee el estudio original.
         </p>
       </section>
       <section>
@@ -45,8 +45,9 @@ function Notes() {
         <p>
           Los artículos vienen sobre todo de <a href="https://openalex.org">OpenAlex</a>, un
           catálogo abierto de la investigación mundial. Las tesis y los informes de institutos como
-          Senamhi, Inaigem e Imarpe vienen de los repositorios peruanos que reúne{" "}
-          <a href="https://www.lareferencia.info">LA Referencia</a>.
+          Inaigem e Imarpe vienen de los repositorios peruanos que reúne{" "}
+          <a href="https://www.lareferencia.info">LA Referencia</a>, y los del Senamhi, de{" "}
+          <a href="https://repositorio.senamhi.gob.pe">su biblioteca</a>.
         </p>
         <p>
           Entran los trabajos que tratan del clima y nombran al Perú o a una de sus regiones. Quedan
@@ -91,7 +92,7 @@ export function MethodPage() {
   return (
     <article>
       <PageHero>
-        <PageTitle text={"Una máquina lee.\nTú puedes comprobarlo."} />
+        <PageTitle text={"El sistema lee el texto y tú\npuedes revisar el resultado"} />
       </PageHero>
       <Sheet>
         <div class="page method-reading">

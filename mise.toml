@@ -13,14 +13,28 @@ _.file = ".env"
 description = "Install the Python and web dependencies from the lockfiles"
 run = ["uv sync --locked", "bun install --cwd web --frozen-lockfile"]
 
-[tasks.corpus]
-description = "Build the file the API serves from readings/ and answers/"
-run = "uv run clima build"
+[tasks.build]
+description = "Build everything the Worker serves in web/dist"
+# Vite empties the folder first.
+run = ["bun run --cwd web build", "uv run clima build"]
 
 [tasks.serve]
-description = "Serve the API and the built site on port 8000"
-env = { CLIMA_SITE = "web/dist" }
-run = "uv run uvicorn --factory clima_peru.app:from_environment"
+description = "Serve the Worker and the built site on port 8787. Search uses words only"
+depends = ["build"]
+dir = "web"
+run = "node_modules/.bin/wrangler dev --local"
+
+[tasks.dev]
+description = "Serve the site on port 5173 and reload what changes. `mise run serve` gives it the API"
+run = "bun run --cwd web dev"
+
+[tasks.deploy]
+description = "Publish web/dist and the Worker on Cloudflare"
+dir = "web"
+run = [
+  "bun scripts/keep-last-release.ts",
+  "node_modules/.bin/wrangler deploy",
+]
 
 [tasks.fix]
 description = "Apply safe lint fixes and format every file"
@@ -52,14 +66,14 @@ dir = "web"
 run = "node_modules/.bin/oxlint --deny-warnings"
 
 [tasks."check:web-types"]
-description = "Types of the site"
+description = "Types of the site and of the Worker"
 dir = "web"
-run = "node_modules/.bin/tsc --noEmit"
+run = ["node_modules/.bin/tsc --noEmit", "node_modules/.bin/tsc --noEmit -p worker"]
 
 [tasks."check:web-build"]
-description = "Bundle of the site"
+description = "Bundle of the site, and the size of what each page loads first"
 dir = "web"
-run = "node_modules/.bin/vite build"
+run = "bun scripts/check-size.ts"
 
 [tasks."check:format"]
 description = "Format of the web source, Markdown, YAML and JSON"

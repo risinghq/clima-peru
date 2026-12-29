@@ -1,49 +1,64 @@
 import { createRouter } from "@solidjs/router";
-import { Errored } from "solid-js";
+import { Errored, lazy, type Component } from "solid-js";
 
 import { listFindings, readEvidence, readOverview, readQuestion, readStudy } from "./api.ts";
 import { Failure } from "./layout/failure.tsx";
 import { Frame } from "./layout/frame.tsx";
-import { DataPage } from "./pages/data.tsx";
-import { FindingsPage } from "./pages/findings.tsx";
-import { GapsPage } from "./pages/gaps.tsx";
-import { HomePage } from "./pages/home.tsx";
-import { MethodPage } from "./pages/method.tsx";
-import { MissingPage } from "./pages/missing.tsx";
-import { QuestionPage } from "./pages/question.tsx";
-import { QuestionsPage } from "./pages/questions.tsx";
-import { StudyPage } from "./pages/study.tsx";
 import { apiSearch, parseQuery } from "./search/query.ts";
+import { track } from "./unfinished.ts";
+
+/** A page whose code is read when a link to it is pointed at, or when it opens. */
+const page = (load: () => Promise<Component>) =>
+  lazy(() => track(load().then((component) => ({ default: component }))));
 
 // Each route reads its data when a link to it is pointed at or pressed, so the page has its
-// words when it opens.
+// words when it opens. worker/pages.ts names the same files and data for a first visit.
 const Router = createRouter({
   routes: [
     {
       path: "/",
-      component: HomePage,
+      component: page(() => import("./pages/home.tsx").then((file) => file.HomePage)),
       preload: () => void Promise.allSettled([readOverview(), readEvidence()]),
     },
     {
       path: "/hallazgos",
-      component: FindingsPage,
+      component: page(() => import("./pages/findings.tsx").then((file) => file.FindingsPage)),
       preload: ({ location }) => void listFindings(apiSearch(parseQuery(location.query))),
     },
-    { path: "/preguntas", component: QuestionsPage, preload: () => void readOverview() },
+    {
+      path: "/preguntas",
+      component: page(() => import("./pages/questions.tsx").then((file) => file.QuestionsPage)),
+      preload: () => void readOverview(),
+    },
     {
       path: "/preguntas/:slug",
-      component: QuestionPage,
+      component: page(() => import("./pages/question.tsx").then((file) => file.QuestionPage)),
       preload: ({ params }) => void readQuestion(params.slug ?? ""),
     },
     {
       path: "/estudios/:id",
-      component: StudyPage,
+      component: page(() => import("./pages/study.tsx").then((file) => file.StudyPage)),
       preload: ({ params }) => void readStudy(params.id ?? ""),
     },
-    { path: "/vacios", component: GapsPage, preload: () => void readEvidence() },
-    { path: "/datos", component: DataPage, preload: () => void readOverview() },
-    { path: "/metodo", component: MethodPage, preload: () => void readOverview() },
-    { path: "*rest", component: MissingPage },
+    {
+      path: "/vacios",
+      component: page(() => import("./pages/gaps.tsx").then((file) => file.GapsPage)),
+      preload: () => void readEvidence(),
+    },
+    {
+      path: "/datos",
+      component: page(() => import("./pages/data.tsx").then((file) => file.DataPage)),
+      preload: () => void readOverview(),
+    },
+    {
+      path: "/metodo",
+      component: page(() => import("./pages/method.tsx").then((file) => file.MethodPage)),
+      preload: () => void readOverview(),
+    },
+    {
+      path: "*rest",
+      component: page(() => import("./pages/missing.tsx").then((file) => file.MissingPage)),
+    },
   ],
 });
 

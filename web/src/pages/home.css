@@ -58,6 +58,12 @@
   }
 }
 
+/* The ground of the map until the map arrives. */
+.home-map-wait {
+  min-height: 56rem;
+  background: linear-gradient(var(--dusk), var(--ember));
+}
+
 .home-more {
   justify-self: center;
   padding-block: var(--space-2);

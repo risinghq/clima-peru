@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "clima",
+  "account_id": "87dbfa4b79d775c28dda68b15f58a0cb",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-28",
+  "routes": [{ "pattern": "clima.rising.sh", "custom_domain": true }],
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    // The home is a file too, and the Worker adds its links to it.
+    "run_worker_first": ["/", "/api/*", "!/api/docs", "!/api/docs/*"],
+  },
+  "ai": { "binding": "AI" },
+  "observability": { "enabled": true },
+}

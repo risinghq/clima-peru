@@ -1,8 +1,8 @@
 # Architecture
 
 Models read each study once and their results are committed as JSON. A build
-turns that JSON into one SQLite file. A web process reads the file and serves
-the API and the site.
+turns that JSON into the files of the site and its API. A Cloudflare Worker
+serves them.
 
 ```text
 OpenAlex ------ clima fetch --> data/candidates.json.gz
@@ -15,13 +15,14 @@ saved PDFs ---- clima pdfs ---> data/texts/
                               clima describe ->     |
                               clima label ---->     |
                               clima answer --> answers/<question>.json
+                              clima embed ---> vectors/findings.txt
                                                     |
-                              clima build ---> data/corpus.sqlite --> Litestar
+                              clima build ---> web/dist/data --> Worker
 ```
 
-Git holds `readings/` and `answers/`. `clima build` needs nothing else, so a
-deploy calls no model and downloads no study. `data/` is ignored and can be made
-again.
+Git holds `readings/`, `answers/` and `vectors/`. `clima build` needs nothing
+else, so a deploy calls no model and downloads no study. `data/` is ignored and
+can be made again.
 
 ## What holds at each step
 
@@ -33,8 +34,7 @@ again.
   them.
 - The id of a finding comes from its quote. Correcting the message keeps the id,
   and the answers that cite it stay valid.
-- `store.py` writes a draft and renames it over the old file, so a reader never
-  opens half a corpus.
+- Every finding has a vector of its current text, or the build stops.
 
 [Findings](findings.md) explains the first two rules.
 
@@ -42,27 +42,49 @@ again.
 
 These are in `src/clima_peru`.
 
-| Module              | Job                                                          |
-| ------------------- | ------------------------------------------------------------ |
-| `cli.py`            | The `clima` commands                                         |
-| `openalex.py`       | Downloads the candidate records and finds open copies        |
-| `lareferencia.py`   | Downloads the records of Peru's repositories                 |
-| `senamhi.py`        | Reads the list of SENAMHI's library                          |
-| `corpus.py`         | Selects the papers to read                                   |
-| `reading/`          | Turns the text of a paper into checked findings              |
-| `answering/`        | Holds the questions and answers them from the findings       |
-| `numbers.py`        | Reads the numbers of a text, for the proofs                  |
-| `finding_record.py` | Gives each finding its id                                    |
-| `labels.py`         | The topics and regions, and the test of what is about Peru   |
-| `embedder.py`       | Turns text into vectors                                      |
-| `vector_cache.py`   | Keeps the vectors of earlier builds in `data/vectors.sqlite` |
-| `store.py`          | Writes and reads `corpus.sqlite`, with its word index        |
-| `search.py`         | Holds everything in memory, ranks, filters and counts        |
-| `export.py`         | Writes findings and references as CSV, BibTeX and RIS        |
-| `app.py`            | The API, and the built site beside it                        |
+| Module              | Job                                                        |
+| ------------------- | ---------------------------------------------------------- |
+| `cli.py`            | The `clima` commands                                       |
+| `openalex.py`       | Downloads the candidate records and finds open copies      |
+| `lareferencia.py`   | Downloads the records of Peru's repositories               |
+| `senamhi.py`        | Reads the list of SENAMHI's library                        |
+| `corpus.py`         | Selects the papers to read                                 |
+| `reading/`          | Turns the text of a paper into checked findings            |
+| `answering/`        | Holds the questions and answers them from the findings     |
+| `numbers.py`        | Reads the numbers of a text, for the proofs                |
+| `finding_record.py` | Gives each finding its id                                  |
+| `labels.py`         | The topics and regions, and the test of what is about Peru |
+| `vectors.py`        | Turns text into vectors, and keeps those of the findings   |
+| `published.py`      | Shapes what each page shows                                |
+| `export.py`         | Writes findings and references as CSV, BibTeX and RIS      |
+| `site_data.py`      | Writes the files that the Worker reads                     |
 
-`reading/codex.py` is the one place that calls a model. It runs the Codex CLI
-with its shell and the web turned off, because the text of a paper is untrusted.
+`reading/codex.py` is the one place that calls a language model. It runs the
+Codex CLI with its shell and the web turned off, because the text of a paper is
+untrusted.
+
+## The Worker
+
+These are in `web/worker`. The Worker has no database.
+
+| Module          | Job                                                        |
+| --------------- | ---------------------------------------------------------- |
+| `index.ts`      | Sends a request to the API or to a page                    |
+| `api.ts`        | Answers `/api`                                             |
+| `parameters.ts` | Reads and checks the parameters of a search                |
+| `data.ts`       | Reads the files of `clima build`, and keeps the search's   |
+| `search.ts`     | Ranks, filters and counts, as [Search](search.md) explains |
+| `pages.ts`      | Answers a page with its status, title and first requests   |
+| `page-files.ts` | Finds the scripts, styles and fonts of a page              |
+
+An answer that is the same for everyone, such as a study, is one file. A search
+reads three: `findings.json` with what it filters by, `words.json` and
+`vectors.bin`. An instance keeps them in memory, and starts to read them with
+the first page it serves.
+
+A page is the built `index.html` with links to what it needs first, so the
+browser asks for its code and its data at once. An unknown page gets the site's
+own not-found screen with status 404.
 
 ## The API
 
@@ -75,11 +97,11 @@ with its shell and the web turned off, because the text of a paper is untrusted.
 | `/api/questions/{slug}`  | One answer and every finding it cites                 |
 | `/api/evidence`          | Findings per topic and region, gaps and disagreements |
 | `/api/overview`          | The totals, the zones, the regions and the questions  |
-| `/api/health`            | How many findings the process serves                  |
+| `/api/health`            | How many findings the Worker serves                   |
 | `/api/docs`              | The API reference                                     |
 
-With `CLIMA_SITE` set, the same process serves the built site. An unknown page
-gets the site's own not-found screen with status 404.
+The reference is `web/public/api/docs/openapi.json`, written by hand. Change it
+with the API.
 
 ## The site
 

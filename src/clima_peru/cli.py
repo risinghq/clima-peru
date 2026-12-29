@@ -1,4 +1,4 @@
-"""The `clima` command: reads papers, answers questions and builds the file the API serves."""
+"""The `clima` command: reads papers, answers questions and writes the data the site serves."""
 
 import argparse
 import gzip
@@ -10,11 +10,11 @@ import msgspec
 
 from clima_peru.answering.write import load_answers, write_answers
 from clima_peru.corpus import keep_published_ids, select_papers
-from clima_peru.embedder import Embedder
-from clima_peru.finding_record import FindingRecord, records_of
+from clima_peru.finding_record import FindingRecord
 from clima_peru.lareferencia import Record, fetch_records
 from clima_peru.openalex import Work, fetch_candidates
 from clima_peru.paper import Paper
+from clima_peru.published import Collection
 from clima_peru.reading.library import (
     check_readings,
     describe_readings,
@@ -26,10 +26,9 @@ from clima_peru.reading.library import (
     load_readings,
     read_papers,
 )
-from clima_peru.search import Filters, Library
 from clima_peru.senamhi import read_list
-from clima_peru.store import Store, write_store
-from clima_peru.vector_cache import embed_cached
+from clima_peru.site_data import write_site_data
+from clima_peru.vectors import embed_findings, embed_questions, nearest, similarities, vectors_of
 
 
 DATA = Path("data")
@@ -38,12 +37,14 @@ REPOSITORIES = DATA / "repositories.json.gz"
 # A person saves this one from a browser.
 SENAMHI = DATA / "senamhi.json"
 TEXTS = DATA / "texts"
-CORPUS = DATA / "corpus.sqlite"
-VECTORS = DATA / "vectors.sqlite"
 
-# What the project publishes. Git keeps both folders, and `build` needs nothing else.
+# What the project publishes. Git keeps all three, and `build` needs nothing else.
 READINGS = Path("readings")
 ANSWERS = Path("answers")
+VECTORS = Path("vectors/findings.txt")
+
+# Beside the built site, so a deploy uploads both as one version.
+SITE_DATA = Path("web/dist/data")
 
 
 def fetch() -> None:
@@ -90,33 +91,31 @@ def label() -> None:
     label_readings(READINGS)
 
 
-def answer() -> None:
-    build()
+def embed(profile: str | None) -> None:
+    findings = Collection(load_readings(READINGS), []).findings
+    fresh = embed_findings(findings, VECTORS, profile)
+    print(f"{fresh:,} new vectors, {len(findings):,} findings in {VECTORS}")
 
-    store = Store(CORPUS)
-    try:
-        library = Library(store, Embedder())
 
-        def search(phrase: str, limit: int) -> Sequence[FindingRecord]:
-            return library.search(phrase, Filters(), "relevance").findings[:limit]
+def answer(profile: str | None) -> None:
+    collection = Collection(load_readings(READINGS), [])
+    vectors = vectors_of(collection.findings, VECTORS)
 
-        write_answers(list(library.readings.values()), search, ANSWERS)
-    finally:
-        store.close()
+    def search(phrase: str, limit: int) -> Sequence[FindingRecord]:
+        near = similarities(embed_questions([phrase], profile), vectors)[0]
+        return [collection.findings[row] for row in nearest(near, limit)]
+
+    write_answers(list(collection.readings.values()), search, ANSWERS)
 
 
 def build() -> None:
-    DATA.mkdir(exist_ok=True)
-    readings = load_readings(READINGS)
-    answers = load_answers(ANSWERS)
+    collection = Collection(load_readings(READINGS), load_answers(ANSWERS))
+    vectors = vectors_of(collection.findings, VECTORS)
 
-    findings = [record.finding for each in readings for record in records_of(each)]
-    vectors = embed_cached(VECTORS, [f"{each.message} {each.explanation}" for each in findings])
-
-    write_store(CORPUS, readings, answers, vectors)
+    write_site_data(SITE_DATA, collection, vectors)
     print(
-        f"{len(readings):,} studies, {len(findings):,} findings"
-        f" and {len(answers)} answers in {CORPUS}"
+        f"{len(collection.readings):,} studies, {len(collection.findings):,} findings"
+        f" and {len(collection.answers)} answers in {SITE_DATA}"
     )
 
 
@@ -148,8 +147,14 @@ def main() -> None:
     describing.set_defaults(run=describe)
     labelling = commands.add_parser("label", help="mark findings on adaptation and mitigation")
     labelling.set_defaults(run=label)
-    commands.add_parser("answer", help="answer the questions with a model").set_defaults(run=answer)
-    commands.add_parser("build", help="make the file the API serves").set_defaults(run=build)
+
+    embedding = commands.add_parser("embed", help="add the vectors of new findings")
+    embedding.set_defaults(run=embed)
+    answering = commands.add_parser("answer", help="answer the questions with a model")
+    answering.set_defaults(run=answer)
+    for each in (embedding, answering):
+        each.add_argument("--profile", help="the account of the Cloudflare CLI to use")
+    commands.add_parser("build", help="write the data the site serves").set_defaults(run=build)
 
     arguments = vars(parser.parse_args())
     arguments.pop("run")(**arguments)

@@ -45,6 +45,12 @@ would pass behind the words.
 
 Teal is only in the drawing.
 
+## Quotes and numbers
+
+The words of a study are in the display face, without a box, after a hanging «.
+The numbers that prove the message are marked in `--sun`. The figure of a
+finding has the same mark, so the eye goes from one to the other.
+
 ## Motion
 
 Each motion has one reason. A motion without one is left out.
@@ -56,6 +62,9 @@ Each motion has one reason. A motion without one is left out.
 | The words of a page, by fading  | It softens the change of text                                  |
 | Wind, rain, snow and the sea    | The drawing is a living place                                  |
 | The name of a region on the map | It answers the pointer                                         |
+| The panel of an accordion       | It shows which question the text came out of                   |
+| The label of a copy button      | It confirms the copy, then goes back                           |
+| The marks of a quote, by a link | They show which sentence the link was about                    |
 
 Nothing appears because the reader scrolled to it.
 

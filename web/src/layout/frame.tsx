@@ -1,7 +1,7 @@
 import "./frame.css";
 import { Site, SiteHeader, SkipLink } from "@risinghq/ui/solid/shell";
 import { useLocation } from "@solidjs/router";
-import { For, type ParentProps } from "solid-js";
+import { For, Loading, type ParentProps } from "solid-js";
 
 import { Sky } from "../section/sky.tsx";
 import { Brand } from "./brand.tsx";
@@ -51,7 +51,10 @@ export function Frame(props: ParentProps) {
           logo={<Brand />}
           links={location.pathname === "/" ? undefined : <PageLinks />}
         />
-        <main id="main">{props.children}</main>
+        <main id="main">
+          {/* The sky and the header do not wait for the code of the first page. */}
+          <Loading>{props.children}</Loading>
+        </main>
       </div>
     </Site>
   );

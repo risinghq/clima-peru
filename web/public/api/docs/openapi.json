@@ -1,0 +1,1475 @@
+{
+  "info": {
+    "title": "Clima Perú",
+    "version": "2",
+    "description": "Lo que los estudios encontraron sobre el clima del Perú, cada hallazgo con la cita que lo prueba.\n\nSe usa sin clave. Los datos tienen la licencia CC BY 4.0."
+  },
+  "openapi": "3.1.0",
+  "servers": [
+    {
+      "url": "/"
+    }
+  ],
+  "paths": {
+    "/api/findings": {
+      "get": {
+        "summary": "Buscar hallazgos",
+        "description": "Busca por palabras y por significado. Un filtro repetido, como `zone`, amplía la\nbúsqueda; dos filtros distintos la reducen. `author` busca en los nombres de los autores,\ncompletos o en parte.",
+        "operationId": "ApiFindingsListFindings",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 300,
+              "default": ""
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "zone",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "topic",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "region",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "response",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "publication",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "author",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100,
+              "default": ""
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "since",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "until",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": ["relevance", "interest", "newest"],
+              "default": "relevance"
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1.0,
+              "default": 1
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Request fulfilled, document follows",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FindingPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request syntax or unsupported method",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "status_code": {
+                      "type": "integer"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "extra": {
+                      "additionalProperties": {},
+                      "type": ["null", "object", "array"]
+                    }
+                  },
+                  "type": "object",
+                  "required": ["detail", "status_code"],
+                  "description": "Validation Exception",
+                  "examples": [
+                    {
+                      "status_code": 400,
+                      "detail": "Bad Request",
+                      "extra": {}
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/api/findings/export": {
+      "get": {
+        "summary": "Descargar hallazgos",
+        "description": "Todos los hallazgos de una búsqueda en CSV, o sus estudios en BibTeX o RIS. Lee los\nmismos filtros que la búsqueda. Con `limit`, solo los primeros hallazgos.",
+        "operationId": "ApiFindingsExportExportFindings",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 300,
+              "default": ""
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "zone",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "topic",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "region",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "response",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "publication",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "author",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100,
+              "default": ""
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "since",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "until",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": ["relevance", "interest", "newest"],
+              "default": "relevance"
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": ["csv", "bib", "ris"],
+              "default": "csv"
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "oneOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "minimum": 1
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Request fulfilled, document follows",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request syntax or unsupported method",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "status_code": {
+                      "type": "integer"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "extra": {
+                      "additionalProperties": {},
+                      "type": ["null", "object", "array"]
+                    }
+                  },
+                  "type": "object",
+                  "required": ["detail", "status_code"],
+                  "description": "Validation Exception",
+                  "examples": [
+                    {
+                      "status_code": 400,
+                      "detail": "Bad Request",
+                      "extra": {}
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/api/studies/{study_id}": {
+      "get": {
+        "summary": "Leer un estudio",
+        "description": "Un estudio con sus hallazgos, las citas que los prueban, cómo se hizo, qué recomiendan sus\nautores y las preguntas que ayuda a responder. El identificador es el de OpenAlex, como `W2039871205`, o el de un\nrepositorio peruano, que empieza con `PE_`.",
+        "operationId": "ApiStudiesStudyIdReadStudy",
+        "parameters": [
+          {
+            "name": "study_id",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true,
+            "deprecated": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Request fulfilled, document follows",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudyDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request syntax or unsupported method",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "status_code": {
+                      "type": "integer"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "extra": {
+                      "additionalProperties": {},
+                      "type": ["null", "object", "array"]
+                    }
+                  },
+                  "type": "object",
+                  "required": ["detail", "status_code"],
+                  "description": "Validation Exception",
+                  "examples": [
+                    {
+                      "status_code": 400,
+                      "detail": "Bad Request",
+                      "extra": {}
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/api/studies/{study_id}/cite": {
+      "get": {
+        "summary": "Citar un estudio",
+        "description": "La referencia de un estudio, para un gestor como Zotero o Mendeley.",
+        "operationId": "ApiStudiesStudyIdCiteCiteStudy",
+        "parameters": [
+          {
+            "name": "study_id",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true,
+            "deprecated": false
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": ["bib", "ris"],
+              "default": "bib"
+            },
+            "required": false,
+            "deprecated": false,
+            "allowEmptyValue": false,
+            "allowReserved": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Request fulfilled, document follows",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request syntax or unsupported method",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "status_code": {
+                      "type": "integer"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "extra": {
+                      "additionalProperties": {},
+                      "type": ["null", "object", "array"]
+                    }
+                  },
+                  "type": "object",
+                  "required": ["detail", "status_code"],
+                  "description": "Validation Exception",
+                  "examples": [
+                    {
+                      "status_code": 400,
+                      "detail": "Bad Request",
+                      "extra": {}
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/api/questions/{slug}": {
+      "get": {
+        "summary": "Leer una respuesta",
+        "description": "La respuesta a una pregunta, con cada hallazgo que cita. Los nombres de las preguntas\nestán en `/api/overview`.",
+        "operationId": "ApiQuestionsSlugReadQuestion",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true,
+            "deprecated": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Request fulfilled, document follows",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnswerDetail"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request syntax or unsupported method",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "status_code": {
+                      "type": "integer"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "extra": {
+                      "additionalProperties": {},
+                      "type": ["null", "object", "array"]
+                    }
+                  },
+                  "type": "object",
+                  "required": ["detail", "status_code"],
+                  "description": "Validation Exception",
+                  "examples": [
+                    {
+                      "status_code": 400,
+                      "detail": "Bad Request",
+                      "extra": {}
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/api/overview": {
+      "get": {
+        "summary": "Ver el resumen",
+        "description": "Cuántos estudios y hallazgos hay, por zona y por región, y todas las preguntas.",
+        "operationId": "ApiOverviewReadOverview",
+        "responses": {
+          "200": {
+            "description": "Request fulfilled, document follows",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Overview"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/api/evidence": {
+      "get": {
+        "summary": "Ver qué se estudió y qué falta",
+        "description": "Cuántos hallazgos hay de cada tema en cada región, y qué queda sin resolver.",
+        "operationId": "ApiEvidenceReadEvidence",
+        "responses": {
+          "200": {
+            "description": "Request fulfilled, document follows",
+            "headers": {},
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Evidence"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Answer": {
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "short": {
+            "$ref": "#/components/schemas/Statement"
+          },
+          "known": {
+            "items": {
+              "$ref": "#/components/schemas/Statement"
+            },
+            "type": "array"
+          },
+          "disputed": {
+            "items": {
+              "$ref": "#/components/schemas/Statement"
+            },
+            "type": "array"
+          },
+          "missing": {
+            "items": {
+              "$ref": "#/components/schemas/Statement"
+            },
+            "type": "array"
+          },
+          "actions": {
+            "items": {
+              "$ref": "#/components/schemas/Statement"
+            },
+            "type": "array"
+          },
+          "writer": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          }
+        },
+        "type": "object",
+        "required": [
+          "actions",
+          "date",
+          "disputed",
+          "known",
+          "missing",
+          "question",
+          "short",
+          "slug",
+          "writer"
+        ],
+        "title": "Answer"
+      },
+      "AnswerDetail": {
+        "properties": {
+          "answer": {
+            "$ref": "#/components/schemas/Answer"
+          },
+          "findings": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/FindingCard"
+            },
+            "type": "object"
+          },
+          "theme": {
+            "type": "string"
+          },
+          "related": {
+            "items": {
+              "$ref": "#/components/schemas/QuestionLink"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": ["answer", "findings", "related", "theme"],
+        "title": "AnswerDetail"
+      },
+      "Author": {
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "institutions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": ["institutions", "name"],
+        "title": "Author"
+      },
+      "CheckedFinding": {
+        "properties": {
+          "message": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          },
+          "figure": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Figure"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["observado", "proyectado", "solucion"]
+          },
+          "zones": {
+            "items": {
+              "type": "string",
+              "enum": ["mar", "costa", "valles", "puna", "nieve", "selva-alta", "selva-baja"]
+            },
+            "type": "array"
+          },
+          "regions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "topics": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "place": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "period": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "interest": {
+            "type": "integer",
+            "enum": [1, 2, 3, 4, 5]
+          },
+          "responses": {
+            "items": {
+              "type": "string",
+              "enum": ["adaptacion", "mitigacion"]
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "explanation",
+          "figure",
+          "interest",
+          "kind",
+          "message",
+          "period",
+          "place",
+          "quote",
+          "regions",
+          "topics",
+          "zones"
+        ],
+        "title": "CheckedFinding"
+      },
+      "Evidence": {
+        "properties": {
+          "topics": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "regions": {
+            "additionalProperties": {
+              "additionalProperties": {
+                "type": "integer"
+              },
+              "type": "object"
+            },
+            "type": "object"
+          },
+          "missing": {
+            "items": {
+              "$ref": "#/components/schemas/OpenPoint"
+            },
+            "type": "array"
+          },
+          "disputed": {
+            "items": {
+              "$ref": "#/components/schemas/OpenPoint"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": ["disputed", "missing", "regions", "topics"],
+        "title": "Evidence"
+      },
+      "Facets": {
+        "properties": {
+          "zones": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "topics": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "regions": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "kinds": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "responses": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "publications": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          }
+        },
+        "type": "object",
+        "required": ["kinds", "publications", "regions", "responses", "topics", "zones"],
+        "title": "Facets"
+      },
+      "Figure": {
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "The number with its unit, such as '−38 %'"
+          },
+          "meaning": {
+            "type": "string",
+            "description": "What it measures, in under 12 words"
+          }
+        },
+        "type": "object",
+        "required": ["meaning", "value"],
+        "title": "Figure"
+      },
+      "FindingCard": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "finding": {
+            "$ref": "#/components/schemas/CheckedFinding"
+          },
+          "study_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "authors": {
+            "type": "string"
+          },
+          "publication": {
+            "type": "string"
+          },
+          "venue": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": ["full", "abstract"]
+          }
+        },
+        "type": "object",
+        "required": [
+          "authors",
+          "finding",
+          "id",
+          "publication",
+          "source",
+          "study_id",
+          "title",
+          "venue",
+          "year"
+        ],
+        "title": "FindingCard"
+      },
+      "FindingPage": {
+        "properties": {
+          "total": {
+            "type": "integer"
+          },
+          "studies": {
+            "type": "integer"
+          },
+          "page": {
+            "type": "integer"
+          },
+          "pages": {
+            "type": "integer"
+          },
+          "findings": {
+            "items": {
+              "$ref": "#/components/schemas/FindingCard"
+            },
+            "type": "array"
+          },
+          "facets": {
+            "$ref": "#/components/schemas/Facets"
+          }
+        },
+        "type": "object",
+        "required": ["facets", "findings", "page", "pages", "studies", "total"],
+        "title": "FindingPage"
+      },
+      "OpenPoint": {
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "theme": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "type": "object",
+        "required": ["question", "slug", "text", "theme"],
+        "title": "OpenPoint"
+      },
+      "Overview": {
+        "properties": {
+          "studies": {
+            "type": "integer"
+          },
+          "full_texts": {
+            "type": "integer"
+          },
+          "findings": {
+            "type": "integer"
+          },
+          "first_year": {
+            "type": "integer"
+          },
+          "last_year": {
+            "type": "integer"
+          },
+          "zones": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "regions": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object"
+          },
+          "questions": {
+            "items": {
+              "$ref": "#/components/schemas/QuestionLink"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "findings",
+          "first_year",
+          "full_texts",
+          "last_year",
+          "questions",
+          "regions",
+          "studies",
+          "zones"
+        ],
+        "title": "Overview"
+      },
+      "Passage": {
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          }
+        },
+        "type": "object",
+        "required": ["quote", "text"],
+        "title": "Passage"
+      },
+      "QuestionLink": {
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "theme": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "short": {
+            "type": "string"
+          },
+          "studies": {
+            "type": "integer"
+          },
+          "full_texts": {
+            "type": "integer"
+          },
+          "first_year": {
+            "type": "integer"
+          },
+          "last_year": {
+            "type": "integer"
+          },
+          "disputed": {
+            "type": "integer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "disputed",
+          "first_year",
+          "full_texts",
+          "last_year",
+          "question",
+          "short",
+          "slug",
+          "studies",
+          "theme"
+        ],
+        "title": "QuestionLink"
+      },
+      "Statement": {
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "findings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": ["findings", "text"],
+        "title": "Statement"
+      },
+      "Study": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "source": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "authors": {
+            "items": {
+              "$ref": "#/components/schemas/Author"
+            },
+            "type": "array"
+          },
+          "citations": {
+            "type": "integer"
+          },
+          "doi": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "url": {
+            "type": "string"
+          },
+          "open_url": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "authors",
+          "citations",
+          "doi",
+          "id",
+          "kind",
+          "open_url",
+          "source",
+          "title",
+          "url",
+          "year"
+        ],
+        "title": "Study"
+      },
+      "StudyDetail": {
+        "properties": {
+          "study": {
+            "$ref": "#/components/schemas/Study"
+          },
+          "source": {
+            "type": "string",
+            "enum": ["full", "abstract"]
+          },
+          "date": {
+            "type": "string"
+          },
+          "method": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Passage"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "recommendations": {
+            "items": {
+              "$ref": "#/components/schemas/Passage"
+            },
+            "type": "array"
+          },
+          "limits": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "findings": {
+            "items": {
+              "$ref": "#/components/schemas/StudyFinding"
+            },
+            "type": "array"
+          },
+          "related": {
+            "items": {
+              "$ref": "#/components/schemas/FindingCard"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "findings",
+          "limits",
+          "method",
+          "recommendations",
+          "related",
+          "source",
+          "study"
+        ],
+        "title": "StudyDetail"
+      },
+      "StudyFinding": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "finding": {
+            "$ref": "#/components/schemas/CheckedFinding"
+          },
+          "questions": {
+            "items": {
+              "$ref": "#/components/schemas/QuestionLink"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "required": ["finding", "id", "questions"],
+        "title": "StudyFinding"
+      }
+    }
+  }
+}

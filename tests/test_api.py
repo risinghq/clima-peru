@@ -1,16 +1,18 @@
 import csv
 import io
+import json
 import re
+
+from pathlib import Path
 
 import pytest
 
-from litestar import Litestar
-from litestar.testing import TestClient
+from httpx2 import Client
 
 from .conftest import DENGUE_ID, GLACIER_ID, POTATO_ID
 
 
-Client = TestClient[Litestar]
+DOCS = Path(__file__).parent.parent / "web" / "public" / "api"
 
 
 def studies(client: Client, address: str) -> list[str]:
@@ -47,6 +49,10 @@ def test_a_question_with_no_answer_is_empty_not_an_error(client: Client, questio
 
     assert response.status_code == 200
     assert response.json()["total"] == 0
+
+
+def test_words_still_find_when_the_model_is_away(client: Client) -> None:
+    assert studies(client, "?q=Altiplano") == ["W3"]
 
 
 def test_values_of_one_facet_widen_and_facets_narrow(client: Client) -> None:
@@ -170,14 +176,15 @@ def test_the_overview_counts_the_collection(client: Client) -> None:
 
 
 def test_the_api_documents_itself_with_a_pinned_reference(client: Client) -> None:
-    page = client.get("/api/docs")
-    schema = client.get("/api/docs/openapi.json").json()
+    page = (DOCS / "docs.html").read_text()
+    paths = json.loads((DOCS / "docs" / "openapi.json").read_text())["paths"]
 
-    assert page.status_code == 200
     # An unpinned script left this page blank when its publisher changed the format.
-    assert re.search(r'src="https://[^"]+@\d+\.\d+\.\d+"', page.text)
-    assert "/api/findings" in schema["paths"]
-    assert all(each["get"]["description"] for each in schema["paths"].values())
+    assert re.search(r'src="https://[^"]+@\d+\.\d+\.\d+"', page)
+    assert all(each["get"]["description"] for each in paths.values())
+    for path in paths:
+        address = path.format(study_id="W1", slug="agua-de-los-glaciares")
+        assert client.get(address).status_code == 200, address
 
 
 def test_the_evidence_counts_topics_by_region_and_names_what_is_missing(client: Client) -> None:
@@ -190,13 +197,36 @@ def test_the_evidence_counts_topics_by_region_and_names_what_is_missing(client: 
     ]
 
 
-def test_site_addresses_open_the_page_and_others_do_not(client: Client) -> None:
-    pages = ("/", "/hallazgos", "/preguntas/agua", "/estudios/W1", "/vacios", "/datos", "/metodo")
-    for address in pages:
-        assert "Clima Perú" in client.get(address).text
+def test_each_page_has_its_own_name_and_the_site_has_no_others(client: Client) -> None:
+    names = {
+        "/": "Qué sabe la ciencia",
+        "/hallazgos": "Hallazgos",
+        "/preguntas": "Preguntas",
+        "/preguntas/agua-de-los-glaciares": "¿Qué pasará con el agua?",
+        "/estudios/W1": "Retroceso glaciar en la Cordillera Blanca",
+        "/vacios": "Lo que falta investigar",
+        "/datos/": "Datos abiertos",
+        "/metodo": "Cómo se hizo",
+    }
+    for address, name in names.items():
+        page = client.get(address)
+        assert (page.status_code, f"<title>{name} | rising.sh</title>" in page.text) == (200, True)
 
-    assert client.get("/nada").status_code == 404
-    assert "immutable" in client.get("/assets/app.js").headers["cache-control"]
+    for address in ("/nada", "/estudios/W999", "/preguntas/nada", "/assets/old.js"):
+        assert client.get(address).status_code == 404
+
+
+def test_a_page_asks_at_once_for_the_code_and_the_data_it_needs(client: Client) -> None:
+    study = client.get("/estudios/W1").text
+    search = client.get("/hallazgos?zona=costa,nieve&q=agua").text
+
+    assert re.findall(r'"modulepreload" crossorigin href="([^"]+)"', study) == [
+        "/assets/study.js",
+        "/assets/quote.js",
+    ]
+    assert '<link rel="stylesheet" crossorigin href="/assets/study.css">' in study
+    assert 'as="fetch" crossorigin href="/api/studies/W1"' in study
+    assert "/api/findings?q=agua&amp;zone=costa&amp;zone=nieve&amp;page=1" in search
 
 
 def test_a_site_page_answers_head_without_a_body(client: Client) -> None:

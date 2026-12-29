@@ -1,6 +1,5 @@
 // The search as the address holds it, and as the API reads it.
-
-import { useNavigate, useSearchParams } from "@solidjs/router";
+// The Worker uses it too, so it holds nothing of the browser.
 
 export type Sort = "relevance" | "interest" | "newest";
 export type Facet = "zones" | "topics" | "regions" | "kinds" | "responses" | "publications";
@@ -134,16 +133,3 @@ export const countFilters = (query: Query) =>
   Number(query.author !== "") +
   Number(query.since !== null) +
   Number(query.until !== null);
-
-/** The query in the address, and a way to change part of it. */
-export function useQuery() {
-  const [params] = useSearchParams();
-  const navigate = useNavigate();
-  const query = () => parseQuery(params);
-
-  // A changed search starts again at its first page.
-  const change = (part: Partial<Query>) =>
-    navigate(findingsHref({ ...query(), page: 1, ...part }), { scroll: false });
-
-  return [query, change] as const;
-}

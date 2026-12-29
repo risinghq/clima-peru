@@ -1,39 +1,55 @@
-from collections.abc import Iterator, Sequence
+import json
+import subprocess
 
+from collections.abc import Iterator, Sequence
+from pathlib import Path
+
+import httpx2 as httpx
 import msgspec
 import numpy as np
 import pytest
 
-from litestar import Litestar
-from litestar.testing import TestClient
-
 from clima_peru.answering.answer import Answer, Statement
-from clima_peru.app import create_app
-from clima_peru.embedder import Vectors
 from clima_peru.finding_record import records_of
 from clima_peru.paper import Author, Paper, Study
+from clima_peru.published import Collection
 from clima_peru.reading.finding import CheckedFinding, Figure, Passage, Reading
-from clima_peru.store import write_store
+from clima_peru.site_data import write_site_data
+from clima_peru.vectors import SCALE, Vectors, text_of
 
 
-# One axis for each subject, so a test decides what is near what.
-SUBJECTS = ("glaci", "dengue", "papa", "potato")
-SAME_MEANING = {"potato": "papa"}
+SAMPLE_SERVER = Path(__file__).parent.parent / "web" / "worker" / "sample-server.ts"
+
+SHELL = """<!doctype html>
+<html><head>
+<title>Qué sabe la ciencia | rising.sh</title>
+<meta name="description" content="Todo">
+<meta property="og:title" content="Qué sabe la ciencia">
+<meta property="og:description" content="Todo">
+</head><body></body></html>"""
+
+MANIFEST = {
+    "index.html": {"file": "assets/index.js"},
+    "src/pages/study.tsx": {
+        "file": "assets/study.js",
+        "css": ["assets/study.css"],
+        "imports": ["index.html", "_quote.js"],
+    },
+    "_quote.js": {"file": "assets/quote.js"},
+}
+
+# A few axes for each subject, so a test decides what is near what. web/worker/sample-server.ts
+# gives a question the same ones.
+SUBJECTS = ("glaci", "dengue", "papa")
+# One component alone would not fit in the byte that holds it.
+AXES_PER_SUBJECT = 16
 
 
-class SubjectEmbedder:
-    """Points a text at the subjects it names."""
-
-    def embed(self, texts: Sequence[str]) -> Vectors:
-        vectors = np.full((len(texts), len(SUBJECTS) + 1), 0.0, dtype=np.float32)
-        for row, text in enumerate(texts):
-            for subject in SUBJECTS:
-                if subject in text.lower():
-                    vectors[row, SUBJECTS.index(SAME_MEANING.get(subject, subject))] = 1
-            if not vectors[row].any():
-                vectors[row, -1] = 1
-
-        return vectors / np.linalg.norm(vectors, axis=1, keepdims=True)
+def subject_vectors(texts: Sequence[str]) -> Vectors:
+    """Point each text at the one subject it names."""
+    named = [[subject in text.lower() for subject in SUBJECTS] for text in texts]
+    axes = np.repeat(np.array(named, dtype=np.int8), AXES_PER_SUBJECT, axis=1)
+    return axes * np.int8(SCALE / AXES_PER_SUBJECT**0.5)
 
 
 GLACIER = Reading(
@@ -152,19 +168,22 @@ WATER = Answer(
 
 # The API only reads, so every test can ask the same one.
 @pytest.fixture(scope="session")
-def client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient[Litestar]]:
-    folder = tmp_path_factory.mktemp("clima")
-    embedder = SubjectEmbedder()
-    findings = [finding for each in READINGS for finding in each.findings]
-    vectors = embedder.embed([f"{each.message} {each.explanation}" for each in findings])
+def client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[httpx.Client]:
+    """Ask the Worker over HTTP, with the files a build would give it."""
+    site = tmp_path_factory.mktemp("site")
+    (site / "index.html").write_text(SHELL)
+    (site / "manifest.json").write_text(json.dumps(MANIFEST))
 
-    corpus = folder / "corpus.sqlite"
-    write_store(corpus, READINGS, [WATER], [vector.tobytes() for vector in vectors])
+    collection = Collection(READINGS, [WATER])
+    vectors = subject_vectors([text_of(each) for each in collection.findings])
+    write_site_data(site / "data", collection, vectors)
 
-    site = folder / "site"
-    (site / "assets").mkdir(parents=True)
-    (site / "index.html").write_text("<title>Clima Perú</title>")
-    (site / "assets" / "app.js").write_text("export {}")
-
-    with TestClient(create_app(corpus, site, embedder)) as opened:
-        yield opened
+    command = ["bun", str(SAMPLE_SERVER), str(site)]
+    with subprocess.Popen(command, stdout=subprocess.PIPE, text=True) as server:
+        assert server.stdout is not None
+        address = server.stdout.readline().strip()
+        try:
+            with httpx.Client(base_url=address) as opened:
+                yield opened
+        finally:
+            server.terminate()
