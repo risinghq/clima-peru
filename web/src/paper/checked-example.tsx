@@ -41,7 +41,7 @@ const CHECKS = [
   },
   {
     name: "Dicen lo mismo",
-    about: "Otro modelo compara la frase con el hallazgo y busca diferencias.",
+    about: "En otra consulta, un modelo compara la frase con el hallazgo y busca diferencias.",
   },
 ];
 

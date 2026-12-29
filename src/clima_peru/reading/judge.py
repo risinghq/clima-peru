@@ -1,4 +1,4 @@
-"""A second model weighs each finding against the passage it cites."""
+"""A model asked apart from the reader weighs each finding against the passage it cites."""
 
 from collections.abc import Sequence
 from typing import Annotated, Literal

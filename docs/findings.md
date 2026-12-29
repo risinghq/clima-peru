@@ -14,12 +14,12 @@ each one, and the site says so.
 2. `proof.py` drops a finding whose quote is not in the text, or whose numbers
    are not in the quote. A date may come from elsewhere in the paper. It also
    drops one whose explanation only repeats the message.
-3. `judge.py` asks a second model whether the quote supports the message and is
-   a result of the study itself. It can pass the finding, correct it or drop it.
-   A corrected finding is proven again.
-4. `check.py` gives that second model the whole study, or the opening and the
-   end of a long one. It corrects what an explanation says and the study does
-   not.
+3. `judge.py` asks a model whether the quote supports the message and is a
+   result of the study itself. It sees the finding and the passage, not how the
+   reader got there. It can pass the finding, correct it or drop it. A corrected
+   finding is proven again.
+4. `check.py` gives a model the whole study, or the opening and the end of a
+   long one. It corrects what an explanation says and the study does not.
 
 The result is `readings/<study id>.json`. A study with no finding worth telling
 keeps a file with an empty list, so it is not read again. A study read from its

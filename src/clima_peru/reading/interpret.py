@@ -17,9 +17,9 @@ from clima_peru.reading.judge import Verdict, apply, judge
 from clima_peru.reading.proof import fault
 
 
-READER = "gpt-5.6-luna"
+READER = "gpt-6.1-terra"
 JUDGE = "gpt-6.1-terra"
-EFFORT = "medium"
+EFFORT = "low"
 
 
 class _Answer(msgspec.Struct, forbid_unknown_fields=True):

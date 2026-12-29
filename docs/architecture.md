@@ -25,7 +25,7 @@ again.
 ## What holds at each step
 
 - A finding in `readings/` has a quote that is in the text of its study, and its
-  numbers are in that quote. A second model agreed that both say the same.
+  numbers are in that quote. A model asked apart agreed that both say the same.
 - A statement in `answers/` cites findings that exist, and its numbers are in
   them.
 - The id of a finding comes from its quote. Correcting the message keeps the id,

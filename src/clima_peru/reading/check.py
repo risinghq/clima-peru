@@ -1,4 +1,4 @@
-"""A second model holds each explanation against the whole study.
+"""A model asked apart from the reader holds each explanation against the whole study.
 
 The judge sees only the passage of the quote, and the proof only knows whether a number is there.
 """

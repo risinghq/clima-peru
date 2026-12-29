@@ -16,7 +16,7 @@ The score of a finding adds three things:
 - Up to 0.35 for the share of the question's words that the finding holds. Words
   such as "cambio", "climático" and "Perú" do not count, because nearly every
   finding has them.
-- 0.03 for each step of its interest, from 1 to 5, which the second model set.
+- 0.03 for each step of its interest, from 1 to 5, which the judge set.
 
 A finding is a result when its cosine is at least 0.5 or when it holds every
 counted word. The word index ignores accents and accepts simple plurals.

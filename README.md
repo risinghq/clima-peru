@@ -19,8 +19,8 @@ finding beside the sentence that proves it. The studies come from
 - **A public API**, with its reference at `/api/docs`.
 
 A program checks that each quote is in its study and that the numbers match. A
-second model checks the meaning. No person has reviewed every finding, so read
-the study before you cite one.
+model then compares the meaning of both, apart from the reading. No person has
+reviewed every finding, so read the study before you cite one.
 
 Install the pinned tools with [mise](https://mise.jdx.dev), then build and start
 the site:
