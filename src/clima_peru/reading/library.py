@@ -13,7 +13,7 @@ from clima_peru.reading.memory import Memory
 
 
 # The model's account takes this many at once without refusing any.
-READERS = 20
+READERS = 40
 
 
 def read_studies(

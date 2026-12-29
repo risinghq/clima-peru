@@ -32,6 +32,7 @@ from clima_peru.reading.files import load_readings
 from clima_peru.reading.finding import Reading
 from clima_peru.reading.library import read_studies
 from clima_peru.reading.memory import Memory
+from clima_peru.reading.review import write_review
 from clima_peru.release import ReleaseError, load_papers, pack, publish, pull
 from clima_peru.senamhi import read_list
 from clima_peru.site_data import write_site_data
@@ -113,6 +114,10 @@ def repeat() -> int:
     memory = Memory(places.ASKED_AGAIN)
     repeats = places.EVALUATION / "repeat"
     return read_sample_again(memory, _papers(), places.TEXTS, places.READINGS, repeats)
+
+
+def review(sheet: Path) -> None:
+    write_review(_papers(), places.TEXTS, _published_readings(), sheet)
 
 
 def report() -> None:
@@ -213,6 +218,9 @@ def main() -> None:
     sampling.set_defaults(run=sample)
     repeating = commands.add_parser("repeat", help="read a sample a second time with a model")
     repeating.set_defaults(run=repeat)
+    reviewing = commands.add_parser("review", help="write a spreadsheet for a specialist to judge")
+    reviewing.add_argument("sheet", type=Path, help="the CSV file to write")
+    reviewing.set_defaults(run=review)
     evaluating = commands.add_parser("evaluate", help="say how often the readings are right")
     evaluating.set_defaults(run=report)
 

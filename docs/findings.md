@@ -157,6 +157,16 @@ A finding corrected later keeps its verdict, so mending the sample does not
 raise the rate. After a change to the instructions, draw and judge a new sample.
 When the numbers change, change `web/src/pages/method.tsx`.
 
+A climate specialist can judge a sample without this repository:
+
+```sh
+uv run clima review revision.csv
+```
+
+It writes about 100 findings in a spreadsheet in Spanish. Each row has the
+finding, the sentence and the text around it, and columns to fill in. What the
+specialist corrects goes in `corrections.json`.
+
 ## Correct one
 
 Add it to `corrections.json` with the id of the finding and the reason, and open

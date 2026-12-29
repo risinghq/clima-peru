@@ -78,7 +78,7 @@ class Rate(msgspec.Struct, frozen=True):
         return f"{self.share:.0%} ({self.low:.0%} to {self.high:.0%}, from {self.sampled})"
 
 
-class _Shown(msgspec.Struct, frozen=True):
+class Shown(msgspec.Struct, frozen=True):
     """A published finding with what groups it."""
 
     id: str
@@ -95,7 +95,7 @@ def write_sheet(
     by_id = {each.id: each for each in papers}
     parts: list[str] = []
 
-    for each in _drawn(_findings_of(loaded), FINDINGS_EACH, _finding_key):
+    for each in drawn_findings(loaded, FINDINGS_EACH):
         if paper := by_id.get(each.study):
             text, source = best_text(paper, texts)
             found = each.finding
@@ -258,9 +258,14 @@ def _wilson(share: float, count: float) -> tuple[float, float]:
     return max(0.0, (middle - spread) / scale), min(1.0, (middle + spread) / scale)
 
 
-def _findings_of(readings: Sequence[Reading]) -> list[_Shown]:
+def drawn_findings(readings: Sequence[Reading], each: int) -> list[Shown]:
+    """So many findings from each group, always the same ones."""
+    return _drawn(_findings_of(readings), each, _finding_key)
+
+
+def _findings_of(readings: Sequence[Reading]) -> list[Shown]:
     return [
-        _Shown(record.id, _group(reading), finding, reading.study.id)
+        Shown(record.id, _group(reading), finding, reading.study.id)
         for reading in readings
         for record, finding in zip(records_of(reading), reading.findings, strict=True)
     ]
@@ -270,7 +275,7 @@ def _group(reading: Reading) -> Group:
     return reading.source, reading.made[INTERPRET.name].model
 
 
-def _finding_key(shown: _Shown) -> tuple[str, Group]:
+def _finding_key(shown: Shown) -> tuple[str, Group]:
     return shown.id, shown.group
 
 
