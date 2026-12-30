@@ -17,14 +17,17 @@ const SUN = [
   { ring: "disc", radius: 210 },
 ];
 
+/** With one dot for each finding, the dots of the coast touch and its regions look the same. */
+const FINDINGS_PER_DOT = 5;
+
 /**
  * Every dot of a region in one path: a line without length shows only its round ends. An element
- * for each of the 7,000 dots took the browser half a second to style on a slow phone.
+ * for each dot took the browser half a second to style on a slow phone.
  */
 const drawDots = (dots: Dot[]) =>
   dots.map(({ x, y }) => `M${x.toFixed(1)} ${y.toFixed(1)}h0`).join("");
 
-/** Peru with one dot per finding, inside the region it speaks of. A region leads to its findings. */
+/** Peru with more dots where there are more findings. A region leads to its findings. */
 export function FindingsMap(props: {
   counts: Counts;
   /** The region in hand, or an empty text. */
@@ -73,7 +76,10 @@ export function FindingsMap(props: {
                 onClick={(event) => open(event, slug)}
               >
                 <path d={path} />
-                <path class="findings-map-dots" d={drawDots(scatter(slug, countOf(slug)))} />
+                <path
+                  class="findings-map-dots"
+                  d={drawDots(scatter(slug, Math.ceil(countOf(slug) / FINDINGS_PER_DOT)))}
+                />
               </a>
             </g>
           )}
