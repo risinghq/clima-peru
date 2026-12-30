@@ -65,6 +65,18 @@ def test_the_abstract_comes_back_in_order_without_markup() -> None:
     assert only(record("Rain", abstract)).abstract == "the climate of the Andes & Peru"
 
 
+def test_a_title_and_a_name_show_no_letter_the_catalogue_lost() -> None:
+    paper = only(
+        record(
+            "El Ni\ufffdo/La Ni\ufffda and rainfall in Peru",
+            authorships=[{"author": {"display_name": "Kun\ufffd Shi"}, "institutions": []}],
+        )
+    )
+
+    assert paper.title == "El Niño/La Niña and rainfall in Peru"
+    assert [author.name for author in paper.authors] == ["Kun Shi"]
+
+
 @pytest.mark.parametrize(
     "source",
     [

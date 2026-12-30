@@ -87,8 +87,8 @@ The questions are in `src/clima_peru/answering/questions.py`, in the words
 people use. `clima answer` searches the findings for each one and gives them to
 a model, which may use nothing else. Every statement cites its findings. Code
 checks the ids and the numbers, and a second model checks the meaning. A
-statement that fails is dropped. When the short answer fails, no answer is
-written.
+statement that fails is dropped. When the short answer fails, the writer is told
+why and tries again. After three refusals no answer is written.
 
 The command writes only the answers that have no file in `data/answers`. Delete
 one to write it again. A new reading can drop a finding that an answer cites,
@@ -144,20 +144,22 @@ Someone judges the sheet and writes `data/evaluation/labels.json`. `repeat`
 reads a sample a second time, with no memory of the first. `evaluate` works out
 the rates for all the readings, with a 95 % interval.
 
-Claude Opus 5.6 judged the sample of release 2026.12.29. It is not the model
-that wrote the findings, but it is not a person either:
+Claude Opus 5.6 judged 61 findings and 40 studies without any, all from release
+2026.12.30. It is not the model that wrote the findings, but it is not a person
+either:
 
-| Rate                                                      | Value | Interval   |
-| --------------------------------------------------------- | ----- | ---------- |
-| Findings whose message and figure are right               | 97 %  | 86 to 99 % |
-| Findings with no fault at all                             | 83 %  | 68 to 92 % |
-| Studies without findings that had one                     | 15 %  | 7 to 30 %  |
-| A second reading agrees on whether there is a finding     | 84 %  | 73 to 91 % |
-| A second reading takes the finding from the same sentence | 36 %  | 24 to 51 % |
+| Rate                                                      | Value | Interval    |
+| --------------------------------------------------------- | ----- | ----------- |
+| Findings whose message and figure are right               | 100 % | 93 to 100 % |
+| Findings with no fault at all                             | 83 %  | 71 to 91 %  |
+| Studies without findings that had one                     | 5 %   | 1 to 18 %   |
+| A second reading agrees on whether there is a finding     | 96 %  | 87 to 99 %  |
+| A second reading takes the finding from the same sentence | 63 %  | 50 to 74 %  |
 
-The third rate was judged from the start of each study, so it was too low. A
-second sample of 80, judged from the whole text, found something to tell in 9 of
-40 studies read in full and in 5 of 40 read from the abstract.
+Half of the faults are a quote that does not hold the whole message, while a
+sentence beside it does. In release 2026.12.29, 9 of 40 silent studies read in
+full had something to tell, and 5 of 40 read from the abstract. The second
+readings agreed in 84 %, and on the sentence in 36 %.
 
 A finding corrected later keeps its verdict, so mending the sample does not
 raise the rate. After a change to the instructions, draw and judge a new sample.

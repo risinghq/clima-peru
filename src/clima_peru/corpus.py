@@ -24,6 +24,9 @@ TAG = re.compile(r"<[^>]+>")
 NOT_WORD = re.compile(r"\W+")
 ABSTRACT_HEADING = re.compile(r"^(?:abstract|resumen|summary)\b[\s.:]*", re.IGNORECASE)
 DOI = re.compile(r"\b10\.\d{4,}/\S+")
+# What a catalogue writes for a letter it could not read.
+LOST_LETTER = "\ufffd"
+EL_NINO = re.compile(rf"\b(Ni){LOST_LETTER}([oa])", re.IGNORECASE)
 YEAR = re.compile(r"\d{4}")
 
 # OpenAlex keeps these as works, but they are parts of a paper or a data file.
@@ -148,7 +151,7 @@ def _identities(paper: Study) -> list[str]:
 
 
 def _read_work(work: Work) -> Paper | None:
-    title = _clean(work.display_name or "")
+    title = _mend(_clean(work.display_name or ""))
     abstract = _clean_abstract(_ordered_words(work))
     text = f"{title}. {abstract}"
 
@@ -194,7 +197,7 @@ def _open_addresses(locations: Sequence[Location]) -> list[str]:
 
 def _read_author(authorship: Authorship) -> Author:
     institutions = [each.display_name for each in authorship.institutions if each.display_name]
-    return Author(name=authorship.author.display_name or "", institutions=institutions)
+    return Author(name=_mend(authorship.author.display_name or ""), institutions=institutions)
 
 
 def _ordered_words(work: Work) -> str:
@@ -271,6 +274,11 @@ def _title_key(title: str) -> str:
 
 def _clean_abstract(text: str) -> str:
     return ABSTRACT_HEADING.sub("", _clean(text))
+
+
+def _mend(name: str) -> str:
+    """A title or a person's name without lost letters. Only the one in El Niño can be known."""
+    return EL_NINO.sub(r"\1ñ\2", name).replace(LOST_LETTER, "")
 
 
 def _clean(text: str) -> str:

@@ -22,6 +22,8 @@ from clima_peru.reading.memory import Memory, Step
 WRITERS = 6
 # The question and each thing it looks for bring this many findings.
 FINDINGS_PER_SEARCH = 30
+# How many times a short answer may be refused before the question is left without one.
+DRAFTS = 3
 
 Search = Callable[[str, int], Sequence[FindingRecord]]
 
@@ -87,13 +89,8 @@ def _answer(
     evidence = "\n\n".join(
         _evidence(number, each, readings[each.study_id]) for number, each in numbered.items()
     )
-    draft = memory.ask(WRITE, f"Pregunta: {question.text}\n\n{evidence}")
-
-    notes: list[str] = []
-    supported = _supported(memory, draft, numbered, readings, notes)
-    if draft.short not in supported:
-        message = f"the short answer does not hold: {'; '.join(notes)}"
-        raise ModelError(message)
+    asked = f"Pregunta: {question.text}\n\n{evidence}"
+    draft, supported, notes = _draft_that_holds(memory, asked, numbered, readings)
 
     def with_ids(statement: Statement) -> Statement:
         ids = [numbered[number].id for number in statement.findings]
@@ -116,6 +113,37 @@ def _answer(
         rules={"write": WRITE.rules, "check": CHECK.rules},
     )
     return answer, notes
+
+
+def _draft_that_holds(
+    memory: Memory,
+    question: str,
+    findings: Mapping[str, FindingRecord],
+    readings: Mapping[str, Reading],
+) -> tuple[_Draft, list[Statement], list[str]]:
+    """A draft whose short answer holds, its statements that do, and notes on the others.
+
+    The writer is told why a short answer was refused. Asked the same again, the memory would
+    only repeat the refused one.
+    """
+    asked = question
+    refused = ""
+    for _ in range(DRAFTS):
+        draft = memory.ask(WRITE, asked)
+        notes: list[str] = []
+        supported = _supported(memory, draft, findings, readings, notes)
+        if draft.short in supported:
+            return draft, supported, notes
+
+        refused = next(each for each in notes if each.endswith(draft.short.text))
+        asked = (
+            f"{asked}\n\nUn revisor rechazó esta respuesta corta: {draft.short.text}\n"
+            f"Su motivo: {refused}\n"
+            "Escribe la respuesta de nuevo. En la corta, di solo lo que sostienen sus hallazgos."
+        )
+
+    message = f"the short answer does not hold: {refused}"
+    raise ModelError(message)
 
 
 def _supported(

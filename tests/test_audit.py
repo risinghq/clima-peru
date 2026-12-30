@@ -96,6 +96,15 @@ def test_proving_fails_when_a_quote_is_not_in_the_text(
         run(monkeypatch, "prove")
 
 
+def test_a_silent_study_whose_text_is_gone_is_not_sampled(
+    project: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    write_reading(project / "data/readings", msgspec.structs.replace(GLACIER, findings=[]))
+
+    run(monkeypatch, "sample", "sheet.md")
+    assert "0 to judge" in capsys.readouterr().out
+
+
 def label(reading: Reading, *faults: str) -> FindingLabel:
     (record,) = records_of(reading)
     judged = {"id": record.id, "words": words_of(reading.findings[0]), "faults": faults}

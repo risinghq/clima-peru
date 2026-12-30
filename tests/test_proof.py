@@ -69,6 +69,7 @@ def test_the_passage_of_a_quote_is_not_that_of_another_that_opens_alike() -> Non
     [
         (Statement("El glaciar perdió 48 % de su área.", [GLACIER_ID]), None),
         (Statement("El glaciar perdió 60 % de su área.", [GLACIER_ID]), "lack 60"),
+        (Statement("Perdió 3 718 435 950,94 toneladas.", [GLACIER_ID]), "say it rounded"),
         (Statement("El glaciar se achicó.", []), "cites nothing"),
         (Statement("El glaciar se achicó.", ["W9-1"]), "no finding W9-1"),
     ],

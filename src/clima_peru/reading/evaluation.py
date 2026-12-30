@@ -106,9 +106,10 @@ def write_sheet(
                 f"quote: {found.quote}\npassage: {passage_of(text, found.quote)}\n"
             )
 
-    silent = [each for each in loaded if not each.findings]
-    drawn = [each.study.id for each in _drawn(silent, SILENT_EACH, _study_key)]
-    papers_drawn = [by_id[each] for each in drawn if each in by_id]
+    # A catalogue may have dropped an abstract since it was read, which leaves nothing to judge.
+    with_text = {each.id for each in papers if best_text(each, texts)[0]}
+    silent = [each for each in loaded if not each.findings and each.study.id in with_text]
+    papers_drawn = [by_id[each.study.id] for each in _drawn(silent, SILENT_EACH, _study_key)]
     with ThreadPoolExecutor(READERS) as pool:
         parts += pool.map(_silent_part, repeat(memory), papers_drawn, repeat(texts))
 

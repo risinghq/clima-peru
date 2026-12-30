@@ -32,14 +32,13 @@ function Notes() {
         <p>
           Nadie revisó los hallazgos uno por uno. Las comprobaciones atrapan muchos errores, no
           todos. Cuando no pudimos abrir un estudio completo, el modelo leyó solo el resumen, y la
-          página del estudio lo dice. De los textos muy largos, como algunas tesis, leyó el
-          principio y el final.
+          página del estudio lo dice.
         </p>
         <p>
-          Para medir los errores, otro modelo revisó una muestra al azar. De 60 hallazgos, 7 tenían
-          algún defecto, y en 2 de ellos el error estaba en la cifra. De 40 estudios en los que no
-          encontramos nada que contar, 5 sí tenían algo. Leer un estudio dos veces tampoco da
-          siempre los mismos hallazgos.
+          Para medir los errores, otro modelo revisó una muestra al azar. De 61 hallazgos, 8 tenían
+          algún defecto. El más común fue una cita que no probaba todo el mensaje, aunque el estudio
+          sí. De 40 estudios en los que no encontramos nada que contar, 2 sí tenían algo. Leer un
+          estudio dos veces tampoco da siempre los mismos hallazgos.
         </p>
         <p>
           También faltan estudios, porque solo buscamos en catálogos abiertos. Por eso, una región
