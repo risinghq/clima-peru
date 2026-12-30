@@ -170,7 +170,7 @@ function Limits(props: { detail: StudyDetail }) {
           El {longDate(props.detail.date)} el sistema leyó{" "}
           {props.detail.source === "full"
             ? "el texto completo"
-            : "solo el resumen, porque el texto completo no es abierto"}
+            : "solo el resumen, porque no pudimos obtener el texto completo"}
           . <a href="https://github.com/risinghq/clima-peru/issues">Avisa si algo está mal</a>.
         </p>
       </div>
