@@ -1,19 +1,29 @@
 """Brings the readings of many studies up to date. A run that stops can be started again."""
 
+import hashlib
+
 from collections import Counter
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
+from itertools import batched
 from pathlib import Path
 
 from clima_peru.jobs import run_jobs
 from clima_peru.paper import Paper
 from clima_peru.reading.files import best_text, load_readings, write_reading
-from clima_peru.reading.finding import Reading
-from clima_peru.reading.interpret import bring_up_to_date, steps_due
+from clima_peru.reading.finding import Finding, Reading
+from clima_peru.reading.interpret import (
+    INTERPRET,
+    bring_up_to_date,
+    propose_from_abstracts,
+    steps_due,
+)
 from clima_peru.reading.memory import Memory
 
 
-# The model's account takes this many at once without refusing any.
-READERS = 40
+# The account answers about 19 questions a minute for the reader's model. More at once only wait.
+READERS = 24
+# Ten at once were read as well as one by one, in a tenth of the questions.
+ABSTRACTS_TOGETHER = 10
 
 
 def read_studies(
@@ -39,15 +49,52 @@ def read_studies(
     _report(waiting, due, len(chosen))
     if dry_run:
         return 0
+    return read_each(memory, waiting, texts, earlier, readings)
+
+
+def read_each(
+    memory: Memory,
+    papers: Sequence[Paper],
+    texts: Path,
+    earlier: Mapping[str, Reading],
+    readings: Path,
+) -> int:
+    """Write the reading of each study, up to date. Return how many failed."""
+    together = [each for each in papers if _is_read_with_others(each, texts, earlier)]
+    proposed = _read_abstracts(memory, together)
+    unread = {each.id for each in together} - proposed.keys()
 
     def read(paper: Paper) -> str:
         text, source = best_text(paper, texts)
         before = earlier.get(paper.id)
-        after = bring_up_to_date(memory, paper, text, source, before)
+        after = bring_up_to_date(memory, paper, text, source, before, proposed.get(paper.id))
         write_reading(readings, after)
         return _outcome(before, after)
 
-    return run_jobs(waiting, read, READERS, name=lambda paper: paper.id)
+    ready = [each for each in papers if each.id not in unread]
+    return len(unread) + run_jobs(ready, read, READERS, name=lambda paper: paper.id)
+
+
+def _is_read_with_others(paper: Paper, texts: Path, earlier: Mapping[str, Reading]) -> bool:
+    text, source = best_text(paper, texts)
+    due = steps_due(earlier.get(paper.id), text, source)
+    return source == "abstract" and INTERPRET.name in due
+
+
+def _read_abstracts(memory: Memory, papers: Sequence[Paper]) -> dict[str, list[Finding]]:
+    """What the reader finds in each abstract. Those of a question that failed are missing."""
+    # A model compares what it reads at once, so no batch is of one kind, such as one journal.
+    mixed = sorted(papers, key=lambda paper: hashlib.sha256(paper.id.encode()).digest())
+    proposed: dict[str, list[Finding]] = {}
+
+    def read(batch: Sequence[Paper]) -> str:
+        found = propose_from_abstracts(memory, batch)
+        proposed.update(zip((each.id for each in batch), found, strict=True))
+        return f"{sum(map(len, found))} findings proposed from {len(batch)} abstracts"
+
+    batches = list(batched(mixed, ABSTRACTS_TOGETHER, strict=False))
+    run_jobs(batches, read, READERS, name=lambda batch: f"abstracts from {batch[0].id}")
+    return proposed
 
 
 def _chosen(papers: Sequence[Paper], only: Sequence[str]) -> list[Paper]:
@@ -66,7 +113,7 @@ def _due(paper: Paper, texts: Path, earlier: Reading | None) -> list[str]:
     # What was read from a full text is not read again from less, when that text is not here.
     if not text or (earlier and earlier.source == "full" and source == "abstract"):
         return []
-    return steps_due(earlier, text)
+    return steps_due(earlier, text, source)
 
 
 def _report(waiting: Sequence[Paper], due: dict[str, list[str]], chosen: int) -> None:

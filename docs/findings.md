@@ -14,26 +14,31 @@ uv run clima read
 ```
 
 It needs the [Codex CLI](https://github.com/openai/codex), signed in.
-`CODEX_HOME` selects the account. Each study goes through six steps, in
+`CODEX_HOME` selects the account. Each study goes through four steps, in
 `src/clima_peru/reading`:
 
-| Step       | File           | What it does                                                         |
-| ---------- | -------------- | -------------------------------------------------------------------- |
-| `read`     | `interpret.py` | A model proposes findings from each part of the study                |
-| `judge`    | `judging.py`   | Another model corrects or drops each one, and keeps at most four     |
-| `explain`  | `explain.py`   | Writes again an explanation that only repeats its message            |
-| `check`    | `check.py`     | A model holds each explanation against the study and corrects it     |
-| `describe` | `describe.py`  | Says how the study was made, what it advises and what it cannot show |
-| `label`    | `label.py`     | Marks the findings about adaptation or mitigation                    |
+| Step      | File           | What it does                                                      |
+| --------- | -------------- | ----------------------------------------------------------------- |
+| `read`    | `interpret.py` | A model proposes findings from each part of the study             |
+| `judge`   | `judging.py`   | Another model corrects or drops each one, and keeps at most four  |
+| `explain` | `explain.py`   | Writes again an explanation that only repeats its message         |
+| `check`   | `check.py`     | A model corrects each explanation against the study and labels it |
+
+`check` also says how the study was made, what it advises and what it cannot
+show. It is one question because each question carries the text of the study.
 
 A study without a finding worth telling stops after the judge. It keeps a file
 with an empty list.
+
+The run stops when the account has no quota left, or when ten answers in a row
+fail. Run the command again to go on from there.
 
 **The text.** A study is read from its full text when there is one, and
 otherwise from an abstract of at least 500 characters. A model passes over the
 middle of a long text, so a text over 80,000 characters is read in parts of
 about the same length. The later steps get the start and the end of a long
-study, and what is around each quote.
+study, and what is around each quote. Abstracts are read ten to a question,
+because the account limits the questions a minute and not their size.
 
 **The proof.** After the reader and after the judge, `proof.py` drops a finding
 whose quote is not in the text or has letters its PDF lost, or whose numbers are
@@ -61,7 +66,8 @@ starts from the first step.
 
 `data/asked` keeps every answer of a model, word for word, under the hash of
 what it was asked. A run that stops can be started again, and asks nothing
-twice. `changes` in a reading lists what the checks dropped or corrected.
+twice, except for a few abstracts that now share a question with others.
+`changes` in a reading lists what the checks dropped or corrected.
 
 The readings from before 2026-12-29 name their models but not their rules, which
 were not recorded.

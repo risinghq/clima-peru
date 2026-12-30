@@ -84,9 +84,9 @@ These are in `src/clima_peru`.
 | `paging.py`         | Tells a whole list of records from one cut short           |
 
 In `reading/`, `interpret.py` reads one study and runs the steps it lacks. Each
-other step has its file: `judging.py`, `explain.py`, `check.py`, `describe.py`
-and `label.py`. `models.py` says which model does each one, and
-`instructions.py` what it is told. The rest are:
+other step has its file: `judging.py`, `explain.py` and `check.py`. `models.py`
+says which model does each one, and `instructions.py` what it is told. The rest
+are:
 
 | Module          | Job                                                            |
 | --------------- | -------------------------------------------------------------- |

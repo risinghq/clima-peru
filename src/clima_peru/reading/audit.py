@@ -11,7 +11,7 @@ import msgspec
 from clima_peru.paper import Paper
 from clima_peru.reading.files import best_text, fingerprint
 from clima_peru.reading.finding import Reading
-from clima_peru.reading.interpret import STEPS
+from clima_peru.reading.interpret import steps_of
 from clima_peru.reading.proof import faults_of
 
 
@@ -70,11 +70,12 @@ def _report(claiming: Sequence[Reading], pairs: Sequence[tuple[Reading, _Proof]]
     changed = [reading.study.id for reading, proof in pairs if reading.text != proof.text]
     print(f"{len(changed):,} texts are not the ones that were read {' '.join(changed)}".rstrip())
 
-    for step in STEPS:
-        ran = Counter(_rules_of(each, step.name) == step.rules for each in claiming)
-        print(f"{step.name}: {ran[True]:,} with today's rules, {ran[False]:,} with others")
-
-
-def _rules_of(reading: Reading, step: str) -> str:
-    made = reading.made.get(step)
-    return made.rules if made else ""
+    today = Counter(
+        step.name
+        for each in claiming
+        for step in steps_of(each.source)
+        if (made := each.made.get(step.name)) and made.rules == step.rules
+    )
+    for step in steps_of("full"):
+        ran = today[step.name]
+        print(f"{step.name}: {ran:,} with today's rules, {len(claiming) - ran:,} with others")

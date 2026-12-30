@@ -16,14 +16,13 @@ from typing import Literal
 import msgspec
 
 from clima_peru.finding_record import records_of
-from clima_peru.jobs import run_jobs
 from clima_peru.paper import Paper
 from clima_peru.reading import models
 from clima_peru.reading.excerpts import passage_of
-from clima_peru.reading.files import best_text, fingerprint, load_readings, write_reading
+from clima_peru.reading.files import best_text, fingerprint, load_readings
 from clima_peru.reading.finding import CheckedFinding, Reading
-from clima_peru.reading.interpret import INTERPRET, bring_up_to_date, propose
-from clima_peru.reading.library import READERS
+from clima_peru.reading.interpret import INTERPRET, propose
+from clima_peru.reading.library import READERS, read_each
 from clima_peru.reading.memory import Memory
 from clima_peru.reading.proof import fault, same_place
 
@@ -148,14 +147,8 @@ def read_sample_again(
         for each in _drawn(part, REPEATED_EACH, _study_key)
     } - {each.study.id for each in load_readings(repeats)}
 
-    def read(paper: Paper) -> str:
-        text, source = best_text(paper, texts)
-        reading = bring_up_to_date(memory, paper, text, source, earlier=None)
-        write_reading(repeats, reading)
-        return f"{len(reading.findings)} findings"
-
     waiting = [each for each in papers if each.id in drawn and best_text(each, texts)[0]]
-    return run_jobs(waiting, read, READERS, name=lambda paper: paper.id)
+    return read_each(memory, waiting, texts, {}, repeats)
 
 
 def evaluate(readings: Path, folder: Path) -> list[tuple[str, Rate]]:

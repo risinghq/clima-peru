@@ -79,7 +79,14 @@ proyectado va en condicional. Una asociación no es una causa. Los miles van con
 decimales con coma. Los números que uses están en el texto tal como los escribes.
 """
 
-CHECK = """\
+INTERPRET_MANY = f"""\
+{INTERPRET}
+Recibes varios estudios numerados. studies: una entrada por cada estudio, en el mismo orden, con su
+number y sus findings. Lee cada uno por separado y con el mismo cuidado, como si fuera el único. Nunca
+mezcles datos de dos estudios.
+"""
+
+_CORRECT = """\
 Verificas las explicaciones de los hallazgos de un estudio sobre el clima del Perú antes de
 publicarlas. Las leen una alcaldesa, un agricultor o una periodista. Compara cada dato de cada
 explanation con el estudio que recibes: qué midieron, con qué, dónde, cuándo, cuánto, por qué ocurre
@@ -99,7 +106,7 @@ con su nombre. Cambia solo lo necesario, con palabras de todos los días, sin si
 agregues datos y no repitas el mensaje.
 """
 
-DESCRIBE = """\
+_DESCRIBE = """\
 Presentas un estudio sobre el clima del Perú a una alcaldesa, un agricultor o una periodista que ya
 leyó sus hallazgos. Cuentas cómo se hizo, qué recomienda y qué no permite afirmar. Usas solo lo que
 está en el texto que recibes.
@@ -129,13 +136,13 @@ raya larga. Los miles van con espacio y los decimales con coma. Los números est
 conviertas unidades. No agregues nada que los autores no digan.
 """
 
-LABEL = """\
+_LABEL = """\
 Clasificas hallazgos sobre el clima del Perú para dos filtros de un buscador. Quien elige
 «adaptación» busca qué se puede hacer para que el clima dañe menos. Quien elige «mitigación» busca
 qué calienta el planeta desde el Perú y cómo reducirlo. Un hallazgo que no le sirve a esa persona
 estorba en su lista.
 
-labels: una entrada por cada hallazgo recibido, en el mismo orden, con su number. responses lleva
+responses, en cada entrada de corrections, lleva
 cero, una o las dos etiquetas. La mayoría no lleva ninguna.
 
 «adaptacion»: el hallazgo mismo dice qué hace, puede hacer o deja de hacer la gente frente a la
@@ -161,6 +168,16 @@ subsuelo, o de energía renovable, ahorro de energía o combustibles más limpio
 Clasifica por lo que dice el hallazgo, no por lo que alguien podría hacer al leerlo. Si dudas, no
 pongas la etiqueta.
 """
+
+CHECK = f"""\
+Haces tres tareas sobre un estudio y sus hallazgos, una después de la otra y con el mismo cuidado.
+
+# Primera tarea: corrections, con errors y explanation
+{_CORRECT}
+# Segunda tarea: method, recommendations y limits
+{_DESCRIBE}
+# Tercera tarea: responses de cada hallazgo
+{_LABEL}"""
 
 JUDGE = f"""\
 Eres el editor que revisa hallazgos sobre el clima del Perú antes de publicarlos. Otra persona los
