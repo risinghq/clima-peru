@@ -116,11 +116,17 @@ def ask(model: str, effort: str, instructions: str, question: str, schema: bytes
 
 
 def _reply_in(done: subprocess.CompletedProcess[str]) -> Reply:
-    events = [
-        msgspec.json.decode(line, type=_Event)
-        for line in done.stdout.splitlines()
-        if line.startswith("{")
-    ]
+    try:
+        # Not `splitlines`, which also cuts at characters that JSON leaves inside a string.
+        events = [
+            msgspec.json.decode(line, type=_Event)
+            for line in done.stdout.split("\n")
+            if line.startswith("{")
+        ]
+    except msgspec.DecodeError as error:
+        message = f"the CLI printed an event that cannot be read: {error}"
+        raise ModelError(message) from error
+
     messages = [
         each.item.text for each in events if each.item and each.item.type == "agent_message"
     ]
