@@ -7,13 +7,14 @@ import threading
 from collections.abc import Iterator, Sequence
 from pathlib import Path
 from typing import Any
+from urllib.parse import urljoin
 from xml.etree import ElementTree
 
 import httpx2
 import msgspec
 import pypdfium2 as pdfium  # pyright: ignore[reportMissingTypeStubs]
 
-from clima_peru.reading.dspace import file_addresses, files_address, item_address
+from clima_peru.reading import dspace
 from clima_peru.reading.scans import can_read_scans, common_share, is_garbled, read_scan
 
 
@@ -36,6 +37,18 @@ WORD = re.compile(r"\w{4,}")
 PMC_PAGE = re.compile(r"ncbi\.nlm\.nih\.gov/(?:pmc/)?articles/(?:PMC)?(\d+)")
 PDF_ADDRESS = re.compile(rb"""citation_pdf_url["'][^>]*?content=["']([^"']+)""")
 PDF_ADDRESS_REVERSED = re.compile(rb"""content=["']([^"']+)["'][^>]*?citation_pdf_url""")
+# The link of a journal's own page to its file (OJS), or a repository's to a bitstream.
+FILE_LINK = re.compile(
+    rb"""(?:href|src)=["']([^"']*(?:article/(?:view|download)/\d+/\d+"""
+    rb"""|/bitstream/[^"']+|/retrieve/[0-9a-f-]{36}[^"']*|\.pdf(?:\?[^"']*)?)[^"']*)["']""",
+    re.IGNORECASE,
+)
+# How a site asks for a cookie before it serves a page: a page that holds only a
+# script, which the script sends to an address ending in _set_cookie.php.
+COOKIE_DEST = re.compile(rb"""var\s+dest\s*=\s*["']([^"']+)["']""")
+COOKIE_SETTER = re.compile(rb"""[\w:/.\-]*_set_cookie\.php""")
+PAGE_SCRIPT = re.compile(rb"""<script[^>]+src=["']([^"']+\.js[^"']*)["']""")
+MINED_LINKS = 12
 REFERENCES = re.compile(
     r"\n\s*(?:\d+\.?\s*)?(?:references|referencias(?: bibliogr[aá]ficas)?|bibliograf[ií]a"
     r"|literature cited|literatura citada)\s*\n",
@@ -100,7 +113,7 @@ class _Web:
         found = self.open(url)
         return found and found.body
 
-    def open(self, url: str) -> _Download | None:
+    def open(self, url: str, *, _passed_cookie_wall: bool = False) -> _Download | None:
         try:
             with self._client.stream("GET", url, headers=AGENT, follow_redirects=True) as response:
                 if response.status_code != OK:
@@ -111,10 +124,51 @@ class _Web:
                     body += chunk
                     if len(body) > MAX_BYTES:
                         return self._refuse(url, "too large")
-                return _Download(str(response.url), bytes(body))
         except (httpx2.HTTPError, httpx2.InvalidURL, ValueError) as error:
             # A server may redirect to something that is no address, which is a ValueError.
             return self._refuse(url, type(error).__name__)
+
+        found = _Download(str(response.url), bytes(body))
+        if not _passed_cookie_wall and (setter := self._cookie_setter(found)):
+            # The setter's answer is the page behind the wall, cookie in hand.
+            return self.open(setter, _passed_cookie_wall=True) or found
+        return found
+
+    def resolve(self, url: str) -> str:
+        """The address a shortener sends to, or the last one its chain reached."""
+        for _ in range(5):
+            try:
+                with self._client.stream(
+                    "GET", url, headers=AGENT, follow_redirects=False
+                ) as response:
+                    if response.status_code in (301, 302, 303, 307, 308):
+                        target = response.headers.get("location")
+                        if target:
+                            url = urljoin(url, target)
+                            continue
+                    return url
+            except httpx2.HTTPError, httpx2.InvalidURL, ValueError:
+                return url
+        return url
+
+    def _cookie_setter(self, page: _Download) -> str | None:
+        """The address that hands out the cookie a page's script waits for, if any."""
+        if len(page.body) > 16_000 or not (dest := COOKIE_DEST.search(page.body)):
+            return None
+
+        found = COOKIE_SETTER.search(page.body)
+        if not found:
+            for source in PAGE_SCRIPT.findall(page.body):
+                script = self.download(urljoin(page.url, source.decode(errors="replace")))
+                if script and (found := COOKIE_SETTER.search(script)):
+                    break
+        if not found:
+            return None
+
+        setter = found[0].decode(errors="replace")
+        if not setter.startswith("http"):
+            setter = urljoin(page.url, setter)
+        return f"{setter}?dest={dest[1].decode(errors='replace')}"
 
     def _refuse(self, url: str, reason: str) -> None:
         self.refusals.append(f"{url} {reason}")
@@ -136,31 +190,82 @@ def _texts_at(web: _Web, url: str) -> Iterator[str]:
     """The text at an address, or those of the files its page leads to."""
     found = web.open(url)
     if found is None:
-        return
-    if _is_pdf(found.body):
-        yield _pdf_text(found.body)
-        return
+        addresses = _recovered(web, url)
+    else:
+        if _is_pdf(found.body):
+            yield _pdf_text(found.body)
+            return
+        if _is_text(found.body):
+            yield found.body.decode(errors="replace")
+            return
+        addresses = _addresses_in(web, found)
 
-    for address in _addresses_in(web, found):
+    for address in addresses:
         body = web.download(address)
         if body and _is_pdf(body):
             yield _pdf_text(body)
-        elif body and address.endswith("/content"):
+        elif body and _is_text(body):
             yield body.decode(errors="replace")
 
 
+def _recovered(web: _Web, url: str) -> Iterator[str]:
+    """A repository's files behind an address that refused: its handle, or its bitstream's."""
+    target = web.resolve(url) if dspace.is_shortener(url) else url
+    if handled := dspace.handle_of(target):
+        host, handle = handled
+        for api in dspace.item_searches(host, handle):
+            item = web.open(api)
+            if item and (parts := dspace.item_parts(item.url, item.body)):
+                listing = web.download(dspace.bundles_address(*parts))
+                if listing:
+                    yield from dspace.file_addresses(listing, MAX_BYTES)
+                return
+    else:
+        yield from dspace.bitstream_contents(target)
+
+
 def _addresses_in(web: _Web, page: _Download) -> Iterator[str]:
-    """The PDF a page names for search engines, then the files its repository lists."""
+    """The PDF a page names for search engines, the files it links, then its repository's."""
     named = PDF_ADDRESS.search(page.body) or PDF_ADDRESS_REVERSED.search(page.body)
     if named:
         yield html.unescape(named[1].decode(errors="replace"))
 
-    described = item_address(page.url, page.body)
-    item = web.open(described) if described else page
-    listed = item and files_address(item.url)
-    listing = web.download(listed) if listed else None
-    if listing:
-        yield from file_addresses(listing, MAX_BYTES)
+    yield from _mined_links(page)
+
+    described = _described_item(web, page)
+    for listed in dspace.files_addresses((described or page).url):
+        listing = web.download(listed)
+        if listing:
+            yield from dspace.file_addresses(listing, MAX_BYTES)
+            return
+
+
+def _described_item(web: _Web, page: _Download) -> _Download | None:
+    """The item a blank repository page stands for, asked of its API."""
+    for api in dspace.item_addresses(page.url, page.body):
+        item = web.open(api)
+        if item and dspace.item_parts(item.url, item.body):
+            return item
+    return None
+
+
+def _mined_links(page: _Download) -> Iterator[str]:
+    """The same-site addresses of files a page links: OJS galleys, bitstreams, PDFs."""
+    host = page.url.split("/")[2]
+    seen: set[str] = set()
+    for found in FILE_LINK.finditer(page.body):
+        address = urljoin(page.url, html.unescape(found[1].decode(errors="replace")))
+        if address.split("/")[2] != host or address in seen:
+            continue
+        seen.add(address)
+        yield address
+        if len(seen) >= MINED_LINKS:
+            return
+
+
+def _is_text(body: bytes) -> bool:
+    # A markup page starts with <, an API answer with { or [; a text file with words.
+    return not body.lstrip().startswith((b"<", b"{", b"["))
 
 
 def _is_pdf(body: bytes) -> bool:

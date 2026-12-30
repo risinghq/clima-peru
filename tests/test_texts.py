@@ -59,18 +59,27 @@ def repository(request: httpx2.Request) -> httpx2.Response:
     return httpx2.Response(404)
 
 
+LINES_A_PAGE = 45
+
+
 def typed_page(lines: Sequence[str]) -> bytes:
-    """A PDF with one page of text. It has no table of offsets, which PDFium rebuilds."""
-    shown = " ".join(f"({line}) Tj T*" for line in lines)
-    content = f"BT /F 12 Tf 16 TL 50 740 Td {shown} ET"
+    """A PDF with the lines on as many pages as they take. It has no table of offsets."""
+    pages = [lines[start : start + LINES_A_PAGE] for start in range(0, len(lines), LINES_A_PAGE)]
+    page_objects = " ".join(f"{3 + 2 * number} 0 R" for number in range(len(pages)))
+    font_object = 3 + 2 * len(pages)
     objects = [
         "<< /Type /Catalog /Pages 2 0 R >>",
-        "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
-        "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R"
-        " /Resources << /Font << /F 5 0 R >> >> >>",
-        f"<< /Length {len(content)} >>\nstream\n{content}\nendstream",
-        "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+        f"<< /Type /Pages /Kids [{page_objects}] /Count {len(pages)} >>",
     ]
+    for number, page in enumerate(pages):
+        shown = " ".join(f"({line}) Tj T*" for line in page)
+        content = f"BT /F 12 Tf 16 TL 50 740 Td {shown} ET"
+        objects += [
+            "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents"
+            f" {4 + 2 * number} 0 R /Resources << /Font << /F {font_object} 0 R >> >> >>",
+            f"<< /Length {len(content)} >>\nstream\n{content}\nendstream",
+        ]
+    objects.append("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>")
     body = "".join(f"{number} 0 obj\n{each}\nendobj\n" for number, each in enumerate(objects, 1))
     return f"%PDF-1.4\n{body}trailer << /Root 1 0 R >>\n%%EOF".encode("ascii")
 
@@ -110,6 +119,146 @@ def test_a_repository_gives_its_own_text_when_the_pdf_is_too_large(page: str) ->
         text, _ = fetch_text(client, TITLE, [page])
 
     assert text == BODY
+
+
+def test_a_migrated_repository_is_found_by_its_handle() -> None:
+    """An /xmlui/handle/ address that is gone still resolves through the repository's API."""
+
+    def migrated(request: httpx2.Request) -> httpx2.Response:
+        address = str(request.url)
+        if address == "https://repositorio.edu.pe/xmlui/handle/1/9":
+            return httpx2.Response(404)
+        if address == "https://repositorio.edu.pe/backend/api/pid/find?id=1/9":
+            return httpx2.Response(200, json={"uuid": "ce33260e-6000-414e-ac0d-03c3d900451c"})
+        if address == (
+            "https://repositorio.edu.pe/backend/api/core/items"
+            "/ce33260e-6000-414e-ac0d-03c3d900451c/bundles?embed=bitstreams"
+        ):
+            bundles = [bundle("TEXT", "tesis.pdf.txt", 9_000)]
+            return httpx2.Response(200, json={"_embedded": {"bundles": bundles}})
+        if address == f"{FILES}/tesis.pdf.txt/content":
+            return httpx2.Response(200, text=BODY)
+        return httpx2.Response(404)
+
+    with httpx2.Client(transport=httpx2.MockTransport(migrated)) as client:
+        text, _ = fetch_text(client, TITLE, ["https://repositorio.edu.pe/xmlui/handle/1/9"])
+
+    assert text == BODY
+
+
+def test_a_shortener_is_followed_to_the_repository_when_its_target_is_gone() -> None:
+    """hdl.handle.net names the repository; the dead /xmlui page it sends to still resolves."""
+
+    def resolves(request: httpx2.Request) -> httpx2.Response:
+        address = str(request.url)
+        if address == "http://hdl.handle.net/10396/16300":
+            return httpx2.Response(
+                302, headers={"location": "https://repositorio.edu.pe/xmlui/handle/1/9"}
+            )
+        if address == "https://repositorio.edu.pe/xmlui/handle/1/9":
+            return httpx2.Response(404)
+        if address == "https://repositorio.edu.pe/server/api/pid/find?id=1/9":
+            return httpx2.Response(200, json={"uuid": "ce33260e-6000-414e-ac0d-03c3d900451c"})
+        return repository(request)
+
+    # The first try follows the redirect into the dead page; the recovery resolves it.
+    with httpx2.Client(transport=httpx2.MockTransport(resolves)) as client:
+        text, _ = fetch_text(client, TITLE, ["http://hdl.handle.net/10396/16300"])
+
+    assert text == BODY
+
+
+def test_a_cookie_wall_is_answered_with_its_setter() -> None:
+    """A page that only holds a script is opened through the setter the script names."""
+    wall = (
+        b'<html><script>var dest="/xmlui/handle/1/9";</script>'
+        b'<script src="/wall.js"></script></html>'
+    )
+    script = b'var url = "https://repositorio.edu.pe/wall_set_cookie.php?dest=" + dest;'
+
+    def walled(request: httpx2.Request) -> httpx2.Response:
+        address = str(request.url)
+        if address == "https://repositorio.edu.pe/xmlui/handle/1/9":
+            return httpx2.Response(200, content=wall)
+        if address == "https://repositorio.edu.pe/wall.js":
+            return httpx2.Response(200, content=script)
+        if address == "https://repositorio.edu.pe/wall_set_cookie.php?dest=/xmlui/handle/1/9":
+            return httpx2.Response(302, headers={"location": "/tesis.pdf.txt"})
+        if address == "https://repositorio.edu.pe/tesis.pdf.txt":
+            return httpx2.Response(200, text=BODY)
+        return httpx2.Response(404)
+
+    with httpx2.Client(transport=httpx2.MockTransport(walled)) as client:
+        text, _ = fetch_text(client, TITLE, ["https://repositorio.edu.pe/xmlui/handle/1/9"])
+
+    assert text == BODY
+
+
+def test_a_repository_text_file_is_the_text() -> None:
+    """A /bitstream/<handle>/<index>/name.pdf.txt address is the text itself, not a page."""
+
+    def texts_only(request: httpx2.Request) -> httpx2.Response:
+        address = str(request.url)
+        if address == "https://repositorio.edu.pe/bitstream/1/5/6/tesis.pdf.txt":
+            return httpx2.Response(200, text=BODY)
+        return httpx2.Response(404)
+
+    with httpx2.Client(transport=httpx2.MockTransport(texts_only)) as client:
+        text, _ = fetch_text(
+            client, TITLE, ["https://repositorio.edu.pe/bitstream/1/5/6/tesis.pdf.txt"]
+        )
+
+    assert text == BODY
+
+
+def test_a_dead_bitstream_address_is_asked_of_the_api() -> None:
+    """A /bitstreams/<uuid>/download that is gone is tried under each API base."""
+    title = "Retroceso glaciar en la cordillera blanca"
+    pdf = typed_page([title, "El hielo perdio la mitad de su area."] * 300)
+
+    def moved(request: httpx2.Request) -> httpx2.Response:
+        address = str(request.url)
+        if (
+            address
+            == "https://repositorio.edu.pe/bitstreams/ce33260e-6000-414e-ac0d-03c3d900451c/download"
+        ):
+            return httpx2.Response(404)
+        if address.endswith("/api/core/bitstreams/ce33260e-6000-414e-ac0d-03c3d900451c/content"):
+            if "/backend/" in address:
+                return httpx2.Response(200, content=pdf)
+            return httpx2.Response(404)
+        return httpx2.Response(404)
+
+    with httpx2.Client(transport=httpx2.MockTransport(moved)) as client:
+        text, _ = fetch_text(
+            client,
+            title,
+            ["https://repositorio.edu.pe/bitstreams/ce33260e-6000-414e-ac0d-03c3d900451c/download"],
+        )
+
+    assert text is not None and text.startswith(title)
+
+
+def test_a_journal_page_leads_to_the_file_it_links() -> None:
+    """An OJS page with no citation_pdf_url is mined for its galley link."""
+    title = "Retroceso glaciar en la cordillera blanca"
+    pdf = typed_page([title, "El hielo perdio la mitad de su area."] * 300)
+    page = b'<html><a href="/index.php/journal/article/download/10/20">PDF</a></html>'
+
+    def journal(request: httpx2.Request) -> httpx2.Response:
+        address = str(request.url)
+        if address == "https://revista.edu.pe/index.php/journal/article/view/10":
+            return httpx2.Response(200, content=page)
+        if address == "https://revista.edu.pe/index.php/journal/article/download/10/20":
+            return httpx2.Response(200, content=pdf)
+        return httpx2.Response(404)
+
+    with httpx2.Client(transport=httpx2.MockTransport(journal)) as client:
+        text, _ = fetch_text(
+            client, title, ["https://revista.edu.pe/index.php/journal/article/view/10"]
+        )
+
+    assert text is not None and text.startswith(title)
 
 
 def test_a_failed_download_says_why_and_is_tried_again_only_when_asked(
