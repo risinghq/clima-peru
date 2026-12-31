@@ -57,7 +57,7 @@ function Sentence(props: { pieces: Piece[] }) {
 export function CheckedExample() {
   return (
     <section class="checked" data-ground="ink">
-      <div class="page">
+      <div class="ui-page">
         <figure class="checked-page">
           <PrintedPage alt="Página 2545 del estudio, con un mapa de los glaciares y la frase marcada" />
           <figcaption>

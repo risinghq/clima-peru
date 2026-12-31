@@ -7,11 +7,9 @@
       "dependencies": {
         "@fontsource-variable/instrument-sans": "^6.0.0",
         "@fontsource/young-serif": "^6.0.1",
-        "@risinghq/ui": "^0.0.50",
+        "@risinghq/ui": "0.0.59",
         "@solidjs/router": "^2.0.1",
         "@solidjs/web": "^2.0.6",
-        "@ui-sdk/core": "0.1.0-beta.26",
-        "@ui-sdk/solid": "0.1.0-beta.26",
         "lucide": "^1.96.0",
         "solid-js": "^2.0.6",
       },
@@ -263,7 +261,7 @@
 
     "@poppinss/exception": ["@poppinss/exception@1.2.3", "", {}, "sha512-dCED+QRChTVatE9ibtoaxc+WkdzOSjYTKi/+uacHWIsfodVfpsueo3+DKpgU5Px8qXjgmXkSvhXvSCz3fnP9lw=="],
 
-    "@risinghq/ui": ["@risinghq/ui@0.0.50", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" }, "peerDependencies": { "@fontsource-variable/bricolage-grotesque": "^5.3.2", "@fontsource-variable/geist": "^5.3.0", "@fontsource-variable/geist-mono": "^5.3.0", "@fontsource-variable/ibm-plex-sans": "^5.3.1", "@fontsource-variable/instrument-sans": "^5.3.1", "@fontsource-variable/inter": "^5.3.1", "@fontsource-variable/source-serif-4": "^5.3.2", "@fontsource/ibm-plex-mono": "^5.3.2", "@solidjs/web": "^2.0.5", "@ui-sdk/core": "0.1.0-beta.26", "@ui-sdk/react": "0.1.0-beta.26", "@ui-sdk/solid": "0.1.0-beta.26", "@ui-sdk/vue": "0.1.0-beta.26", "astro": "^7", "lightningcss": "^1.30", "lucide": "^1", "maplibre-gl": "^6.23.0", "playwright": "^1.50", "react": "^19", "solid-js": "^2.0.5", "tailwindcss": "^4.3.0", "vite": "^8", "vue": "^3.5" }, "optionalPeers": ["@fontsource-variable/bricolage-grotesque", "@fontsource-variable/geist", "@fontsource-variable/geist-mono", "@fontsource-variable/ibm-plex-sans", "@fontsource-variable/instrument-sans", "@fontsource-variable/inter", "@fontsource-variable/source-serif-4", "@fontsource/ibm-plex-mono", "@solidjs/web", "@ui-sdk/core", "@ui-sdk/react", "@ui-sdk/solid", "@ui-sdk/vue", "astro", "lightningcss", "lucide", "maplibre-gl", "playwright", "react", "solid-js", "tailwindcss", "vite", "vue"], "bin": { "ui": "packages/build/dist/cli.mjs" } }, "sha512-q8z1tdgZ5zSNCxcFSK5UeWx2qKgprMt+qVzxlurqwEjluoV9vyHgPLfRAJPruGG8uHdcbE4tHyBfagCBpmmIuQ=="],
+    "@risinghq/ui": ["@risinghq/ui@0.0.59", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" }, "peerDependencies": { "@fontsource-variable/bricolage-grotesque": "^5.3.2", "@fontsource-variable/geist": "^5.3.0", "@fontsource-variable/geist-mono": "^5.3.0", "@fontsource-variable/ibm-plex-sans": "^5.3.1", "@fontsource-variable/instrument-sans": "^5.3.1", "@fontsource-variable/inter": "^5.3.1", "@fontsource-variable/source-serif-4": "^5.3.2", "@fontsource/ibm-plex-mono": "^5.3.2", "@solidjs/web": "^2.0.5", "@ui-sdk/core": "0.1.0-beta.26", "@ui-sdk/react": "0.1.0-beta.26", "@ui-sdk/solid": "0.1.0-beta.26", "@ui-sdk/svelte": "0.1.0-beta.26", "@ui-sdk/vue": "0.1.0-beta.26", "astro": "^7", "lightningcss": "^1.30", "lucide": "^1", "maplibre-gl": "^6.23.0", "playwright": "^1.50", "react": "^19.2", "solid-js": "^2.0.5", "svelte": "^5.46.4", "tailwindcss": "^4.3.0", "three": "^0.188.0", "vite": "^8", "vue": "^3.5" }, "optionalPeers": ["@fontsource-variable/bricolage-grotesque", "@fontsource-variable/geist", "@fontsource-variable/geist-mono", "@fontsource-variable/ibm-plex-sans", "@fontsource-variable/instrument-sans", "@fontsource-variable/inter", "@fontsource-variable/source-serif-4", "@fontsource/ibm-plex-mono", "@solidjs/web", "@ui-sdk/core", "@ui-sdk/react", "@ui-sdk/solid", "@ui-sdk/svelte", "@ui-sdk/vue", "astro", "lightningcss", "lucide", "maplibre-gl", "playwright", "react", "solid-js", "svelte", "tailwindcss", "three", "vite", "vue"], "bin": { "ui": "packages/build/dist/cli.mjs" } }, "sha512-aIOLizJN8t6/QXg48SWgjMxgLc6oGofPH3e6yDYRzknAx6vKsgYAArl1XavbR9zMfChakCrRMLy1sVQ6cG4Ruw=="],
 
     "@rolldown/binding-android-arm-eabi": ["@rolldown/binding-android-arm-eabi@1.6.0", "", { "os": "android", "cpu": "arm" }, "sha512-YMjMgmqf/nk+tzo2uKPmggduG4Ep9PU55Q9neFpo1b22ptLEl0+Ojww4pPh9uFaI7En7ylfX/RUh9WU6RBGq6w=="],
 
@@ -378,10 +376,6 @@
     "@typescript/typescript-win32-arm64": ["@typescript/typescript-win32-arm64@7.1.2", "", { "os": "win32", "cpu": "arm64" }, "sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA=="],
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.1.2", "", { "os": "win32", "cpu": "x64" }, "sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ=="],
-
-    "@ui-sdk/core": ["@ui-sdk/core@0.1.0-beta.26", "", {}, "sha512-VP0AQxU2PBtFuVSXFUew4p80KVy0HuQY9rDKTgqO6C3ipRDeVSEsG7gX/nT3pJmm0Lb0ecXF6aJnURHsvcUuqw=="],
-
-    "@ui-sdk/solid": ["@ui-sdk/solid@0.1.0-beta.26", "", { "peerDependencies": { "@solidjs/web": "^2.0.0", "@ui-sdk/core": "^0.1.0-beta.26", "solid-js": "^2.0.0" } }, "sha512-fsp8TVdKVJdEqWr9xazbRZGHhr4eoNHI80qEvjaDYl/nyVNS5HaPNeWbqbNPTj+LectZ6IlVQQLX1Mmi8uCjBg=="],
 
     "boolbase": ["boolbase@1.0.0", "", {}, "sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww=="],
 

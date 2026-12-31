@@ -1,7 +1,9 @@
 import "./frame.css";
 import { Site, SiteHeader, SkipLink } from "@risinghq/ui/solid/shell";
+import { WordsProvider } from "@risinghq/ui/solid/words";
+import { SPANISH } from "@risinghq/ui/words/es";
 import { useLocation } from "@solidjs/router";
-import { createMemo, For, Loading, type ParentProps } from "solid-js";
+import { For, Loading, type ParentProps } from "solid-js";
 
 import { Sky } from "../section/sky.tsx";
 import { Brand } from "./brand.tsx";
@@ -37,27 +39,27 @@ function PageLinks() {
  */
 export function Frame(props: ParentProps) {
   const location = useLocation();
-  // The header reads its links more than once, and each read would build them again.
-  const links = createMemo(() => (location.pathname === "/" ? undefined : <PageLinks />));
   usePageChange();
 
   return (
-    <Site>
-      <SkipLink>Ir al contenido</SkipLink>
-      <div class="frame">
-        <Sky />
-        <SiteHeader
-          class="frame-header"
-          data-ground="sky"
-          position="static"
-          logo={<Brand />}
-          links={links()}
-        />
-        <main id="main">
-          {/* The sky and the header do not wait for the code of the first page. */}
-          <Loading>{props.children}</Loading>
-        </main>
-      </div>
-    </Site>
+    <WordsProvider words={SPANISH}>
+      <Site>
+        <SkipLink>Ir al contenido</SkipLink>
+        <div class="frame">
+          <Sky />
+          <SiteHeader
+            class="frame-header"
+            data-ground="sky"
+            position="static"
+            logo={<Brand />}
+            links={location.pathname === "/" ? undefined : <PageLinks />}
+          />
+          <main id="main">
+            {/* The sky and the header do not wait for the code of the first page. */}
+            <Loading>{props.children}</Loading>
+          </main>
+        </div>
+      </Site>
+    </WordsProvider>
   );
 }

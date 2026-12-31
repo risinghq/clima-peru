@@ -1,6 +1,6 @@
 /* Only the words of a page come and go. The sky, the header and the sheet stay. */
 .home-words,
-.page-hero > .page,
+.page-hero > .ui-page,
 .sheet > *,
 .sky-zones > * {
   transition: opacity var(--fade-in) var(--ease-out);
@@ -12,7 +12,7 @@
 }
 
 /* The home page has no links in its header. */
-.frame-header :is(.site-links, .site-menu) {
+.frame-header :is(.ui-site-links, .ui-site-menu) {
   transition: opacity var(--fade-in) var(--ease-out);
 }
 
@@ -20,11 +20,11 @@
   [data-page-change="enter"]
     :is(
       .home-words,
-      .page-hero > .page,
+      .page-hero > .ui-page,
       .sheet > *,
       .sky-zones > *,
-      .frame-header .site-links,
-      .frame-header .site-menu
+      .frame-header .ui-site-links,
+      .frame-header .ui-site-menu
     ) {
     opacity: 0;
   }

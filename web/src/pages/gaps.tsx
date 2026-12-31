@@ -58,7 +58,7 @@ export function GapsPage() {
         <PageTitle text="Lo que falta investigar" />
       </PageHero>
       <Sheet>
-        <div class="page gaps">
+        <div class="ui-page gaps">
           <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
             <Loading fallback={<Skeleton style={{ height: "60rem" }} />}>
               <Gaps evidence={evidence()} />

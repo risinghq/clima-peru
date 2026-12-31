@@ -19,8 +19,8 @@ export function Nowhere(props: { reason: string }) {
   useView(() => PLACES["selva-baja"]);
 
   return (
-    <div class="page nowhere">
-      <p class="lead">{props.reason}</p>
+    <div class="ui-page nowhere">
+      <p class="ui-lead">{props.reason}</p>
       <LinkButton variant="primary" href="/hallazgos">
         Ver todos los hallazgos
       </LinkButton>
@@ -33,7 +33,7 @@ function Unavailable(props: { error: unknown; onRetry: () => void }) {
     <Show
       when={isNotFound(props.error)}
       fallback={
-        <div class="page nowhere">
+        <div class="ui-page nowhere">
           <Failure onRetry={props.onRetry} />
         </div>
       }
@@ -69,7 +69,7 @@ export function RecordPage(props: RecordPageProps) {
         <Errored fallback={(error, retry) => <Unavailable error={error()} onRetry={retry} />}>
           <Loading
             fallback={
-              <div class="page nowhere" aria-busy="true" aria-label="Cargando">
+              <div class="ui-page nowhere" aria-busy="true" aria-label="Cargando">
                 <Skeleton style={{ width: "100%", height: "24rem" }} />
               </div>
             }

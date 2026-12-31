@@ -18,11 +18,11 @@
   background: none;
   backdrop-filter: none;
 
-  & .site-links {
+  & .ui-site-links {
     margin-inline-start: auto;
   }
 
-  & .site-links a {
+  & .ui-site-links a {
     color: var(--fg);
     font-size: 1rem;
 
@@ -36,7 +36,7 @@
 }
 
 @media (max-width: 47.99rem) {
-  .frame-header .site-menu {
+  .frame-header .ui-site-menu {
     margin-inline-start: auto;
   }
 }
