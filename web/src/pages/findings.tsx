@@ -1,16 +1,16 @@
 import "./findings.css";
 import { Button } from "@risinghq/ui/solid/button";
 import { EmptyState, Skeleton } from "@risinghq/ui/solid/elements";
+import { Pagination } from "@risinghq/ui/solid/pagination";
+import { Select } from "@risinghq/ui/solid/select";
 import { createMemo, Errored, For, isPending, Loading, Show } from "solid-js";
 
 import { listFindings } from "../api.ts";
 import { FindingRow } from "../findings/finding-row.tsx";
-import { PagesNav } from "../findings/pages-nav.tsx";
 import { findings, studies } from "../format.ts";
 import { Failure } from "../layout/failure.tsx";
 import { PageHero, PageTitle } from "../layout/page-hero.tsx";
 import { Sheet } from "../layout/sheet.tsx";
-import { NativeSelect } from "../native-select.tsx";
 import { usePageHead } from "../page-head.ts";
 import { FiltersButton } from "../search/filters-button.tsx";
 import { Filters } from "../search/filters.tsx";
@@ -96,19 +96,19 @@ export function FindingsPage() {
       <Sheet>
         <Errored
           fallback={(_, retry) => (
-            <div class="page section">
+            <div class="ui-page ui-section">
               <Failure onRetry={retry} />
             </div>
           )}
         >
           <Loading
             fallback={
-              <div class="page section" aria-busy="true" aria-label="Cargando hallazgos">
+              <div class="ui-page ui-section" aria-busy="true" aria-label="Cargando hallazgos">
                 <Skeleton style={{ height: "40rem" }} />
               </div>
             }
           >
-            <div class="page findings" data-pending={isPending(() => results()) || undefined}>
+            <div class="ui-page findings" data-pending={isPending(() => results()) || undefined}>
               <aside class="findings-filters" aria-label="Filtros">
                 {filters()}
               </aside>
@@ -128,11 +128,11 @@ export function FindingsPage() {
                     <FiltersButton>{filters()}</FiltersButton>
                   </div>
                   <div class="findings-sort">
-                    <NativeSelect
+                    <Select
                       aria-label="Orden"
                       options={sorts()}
                       value={sort()}
-                      onChange={(value) => change({ sort: value as Sort })}
+                      onValueChange={(value) => change({ sort: value as Sort })}
                     />
                   </div>
                 </div>
@@ -152,10 +152,10 @@ export function FindingsPage() {
                     <For each={results().findings}>{(card) => <FindingRow card={card} />}</For>
                   </ul>
                   <Show when={results().pages > 1}>
-                    <PagesNav
-                      pages={results().pages}
+                    <Pagination
+                      pageCount={results().pages}
                       page={results().page}
-                      hrefOf={(page) => findingsHref({ ...query(), page })}
+                      getHref={(page) => findingsHref({ ...query(), page })}
                     />
                   </Show>
                 </Show>

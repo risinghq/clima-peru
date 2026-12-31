@@ -58,8 +58,8 @@ export function DataPage() {
         <PageTitle text="Datos abiertos" />
       </PageHero>
       <Sheet>
-        <div class="page data">
-          <p class="lead">
+        <div class="ui-page data">
+          <p class="ui-lead">
             <Errored fallback="Todos los hallazgos y sus estudios">
               <Loading fallback="Todos los hallazgos y sus estudios">
                 <Size overview={overview()} />

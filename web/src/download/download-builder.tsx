@@ -2,6 +2,7 @@ import "./download-builder.css";
 import { LinkButton } from "@risinghq/ui/solid/button";
 import { SegmentedControl } from "@risinghq/ui/solid/choice";
 import { Skeleton } from "@risinghq/ui/solid/elements";
+import { Select } from "@risinghq/ui/solid/select";
 import { createMemo, createSignal, Errored, isPending, Loading, Show } from "solid-js";
 
 import { listFindings, readSample } from "../api.ts";
@@ -9,7 +10,6 @@ import { CopyButton } from "../copy-button.tsx";
 import { findings } from "../format.ts";
 import { REGIONS, TOPICS } from "../labels.ts";
 import { Failure } from "../layout/failure.tsx";
-import { NativeSelect } from "../native-select.tsx";
 import {
   apiHref,
   apiSearch,
@@ -85,18 +85,18 @@ export function DownloadBuilder() {
     <section class="download" aria-label="Descargar los datos">
       <div class="download-choice">
         <h2>Elige qué llevarte</h2>
-        <NativeSelect label="Tema" options={TOPIC_OPTIONS} value={topic()} onChange={setTopic} />
-        <NativeSelect
+        <Select label="Tema" options={TOPIC_OPTIONS} value={topic()} onValueChange={setTopic} />
+        <Select
           label="Región"
           options={REGION_OPTIONS}
           value={region()}
-          onChange={setRegion}
+          onValueChange={setRegion}
         />
-        <NativeSelect
+        <Select
           label="Año del estudio"
           options={YEAR_OPTIONS}
           value={since()}
-          onChange={setSince}
+          onValueChange={setSince}
         />
         <SegmentedControl
           label="Formato"

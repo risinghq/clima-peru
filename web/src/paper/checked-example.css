@@ -2,7 +2,7 @@
   padding-block: var(--space-16) var(--space-24);
   overflow: clip;
 
-  & > .page {
+  & > .ui-page {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-12);
@@ -111,7 +111,7 @@
 }
 
 @media (min-width: 64rem) {
-  .checked > .page {
+  .checked > .ui-page {
     grid-template-columns: minmax(0, 34rem) minmax(0, 1fr);
     gap: var(--space-16) clamp(var(--space-12), 6vw, var(--space-24));
   }

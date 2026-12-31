@@ -26,7 +26,7 @@ const READING =
 
 function Notes() {
   return (
-    <div class="page method-notes">
+    <div class="ui-page method-notes">
       <section>
         <h2>Lo que puede fallar</h2>
         <p>
@@ -104,8 +104,8 @@ export function MethodPage() {
         <PageTitle text={"El sistema lee el texto y tú\npuedes revisar el resultado"} />
       </PageHero>
       <Sheet>
-        <div class="page method-reading">
-          <p class="lead">
+        <div class="ui-page method-reading">
+          <p class="ui-lead">
             <Errored fallback={READING}>
               <Loading fallback={READING}>
                 <Read overview={overview()} />

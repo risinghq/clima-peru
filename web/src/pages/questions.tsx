@@ -46,7 +46,7 @@ export function QuestionsPage() {
         <PageTitle text="Preguntas que la gente se hace" />
       </PageHero>
       <Sheet>
-        <div class="page questions-index">
+        <div class="ui-page questions-index">
           <Errored fallback={(_, retry) => <Failure onRetry={retry} />}>
             <Loading fallback={<Skeleton style={{ height: "40rem" }} />}>
               <Themes questions={overview().questions} />

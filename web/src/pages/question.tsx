@@ -41,7 +41,7 @@ function asText(detail: AnswerDetail) {
 function Proofs(props: { detail: AnswerDetail; cited: string[] }) {
   return (
     <section class="proofs" data-ground="ink">
-      <div class="page">
+      <div class="ui-page">
         <h2>Lo que dicen los estudios</h2>
         <ol>
           <For each={props.cited}>
@@ -73,7 +73,7 @@ function Proofs(props: { detail: AnswerDetail; cited: string[] }) {
 function Related(props: { theme: Theme; questions: QuestionLink[] }) {
   return (
     <Show when={props.questions.length}>
-      <section class="page question-related">
+      <section class="ui-page question-related">
         <h2>{props.theme.name}</h2>
         <QuestionList questions={props.questions} />
       </section>
@@ -101,8 +101,8 @@ function Answered(props: { detail: AnswerDetail }) {
 
   return (
     <>
-      <div class="page question-body">
-        <p class="lead">
+      <div class="ui-page question-body">
+        <p class="ui-lead">
           {answer().short.text}
           <Citations findings={answer().short.findings} numberOf={numberOf} />
         </p>

@@ -35,7 +35,7 @@ function AuthorLinks(props: { authors: Author[] }) {
   const others = () => props.authors.length - SHOWN_NAMES;
 
   return (
-    <p class="lead study-authors">
+    <p class="ui-lead study-authors">
       <For each={props.authors.slice(0, SHOWN_NAMES)}>
         {(author, place) => (
           <>
@@ -182,7 +182,7 @@ function StudyRead(props: { detail: StudyDetail }) {
   useHashScroll();
 
   return (
-    <div class="page study">
+    <div class="ui-page study">
       <Head detail={props.detail} />
       <StudyReference detail={props.detail} />
       <For

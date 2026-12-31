@@ -30,7 +30,7 @@ export function PageTitle(props: PageTitleProps) {
 export function PageHero(props: ParentProps) {
   return (
     <header class="page-hero" data-ground="sky">
-      <div class="page">{props.children}</div>
+      <div class="ui-page">{props.children}</div>
     </header>
   );
 }
